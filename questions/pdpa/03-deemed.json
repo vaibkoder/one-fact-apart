@@ -1,0 +1,690 @@
+{
+ "topic": "deemed",
+ "title": "Deemed consent",
+ "blurb": "Conduct, contract and notification, and where each route stops.",
+ "questions": [
+  {
+   "id": "pdpa-deemed-01",
+   "pre": "A florist takes a customer's mobile number while she orders a bouquet, then uses it to",
+   "a": "confirm when delivery will arrive",
+   "b": "invite her to paid flower workshops",
+   "post": ". Nothing was said about purposes.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Deemed consent by conduct needs a purpose notice at collection, so neither use is covered.",
+     "right": false,
+     "why_not": "Conduct-based deemed consent needs no prior notification."
+    },
+    {
+     "text": "Conduct covers only purposes objectively obvious from why the data was handed over.",
+     "right": true
+    },
+    {
+     "text": "Providing a number covers related offers from the same business that a customer would expect.",
+     "right": false,
+     "why_not": "The purposes are those objectively obvious from why she handed it over."
+    }
+   ],
+   "advice_a": "Go ahead: consent is deemed for using the number to complete and report on her order.",
+   "advice_b": "Do not rely on deemed consent; obtain express consent and meet the Do Not Call requirements.",
+   "law": "Consent is deemed where an individual voluntarily provides data for a purpose and it is reasonable to do so. The PDPC limits this to purposes objectively obvious and reasonably appropriate in the circumstances.",
+   "takeaway": "Deemed consent stops at the errand the data was given for.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, deemed consent by conduct",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M09",
+    "S016"
+   ],
+   "support": [
+    {
+     "quote": "are objectively obvious and reasonably appropriate from the surrounding",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "voluntarily provides the personal data to the organisation for that purpose",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-02",
+   "pre": "A retailer's assessment for a new use, relying on notification and opt-out, finds that after safeguards",
+   "a": "no adverse effect on customers is likely",
+   "b": "some adverse effect on customers is still likely",
+   "post": ". May it proceed that way?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A residual adverse effect is acceptable if the opt-out period is lengthened to match.",
+     "right": false,
+     "why_not": "The length of the window does not cure a likely adverse effect."
+    },
+    {
+     "text": "Notification cannot be used where a likely adverse effect remains.",
+     "right": true
+    },
+    {
+     "text": "The retailer may proceed if its legitimate interests outweigh the residual effect.",
+     "right": false,
+     "why_not": "That balancing belongs to a different exception, not to notification."
+    }
+   ],
+   "advice_a": "Proceed: notify customers, give a reasonable opt-out period and manner, wait for it to expire and keep the assessment.",
+   "advice_b": "Do not rely on deemed consent by notification; redesign, obtain express consent or test another exception.",
+   "law": "Section 15A requires a determination that the proposed processing is not likely to have an adverse effect. The PDPC's view is that residual likely adverse effect bars reliance; legitimate interests instead allows a balancing test.",
+   "takeaway": "Notification has no balancing test; legitimate interests does.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15A(4)–(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15A-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, assessments",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA First Schedule Pt 3 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M13",
+    "M26"
+   ],
+   "support": [
+    {
+     "quote": "measures, organisations will not be able to rely on deemed",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "organisations) outweigh any likely residual adverse effect on the individual.",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-03",
+   "pre": "A fitness app has assessed a new use of existing user data and found no likely adverse effect. It will notify users and allow opt-out before",
+   "a": "using the data to suggest workout plans",
+   "b": "using the data to email paid-plan promotions",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Promotions may follow an opt-out notice where the assessment finds no adverse effect.",
+     "right": false,
+     "why_not": "Regulation 13 excludes direct marketing messages from s 15A whatever the assessment says."
+    },
+    {
+     "text": "Existing users may be sent offers about the app they already use, as a continuing purpose.",
+     "right": false,
+     "why_not": "A promotional email is a new purpose, and s 15A cannot supply consent for it."
+    },
+    {
+     "text": "The regulations shut notification out for sending direct marketing messages.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed once the reasonable opt-out period expires, excluding users who object.",
+   "advice_b": "Do not rely on opt-out; obtain express consent for the promotional messages.",
+   "law": "Deemed consent by notification does not apply to the prescribed purpose of sending a message for an applicable marketing purpose (s 15A(3), reg 13).",
+   "takeaway": "Opt-out by notice never delivers marketing consent.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15A(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15A-",
+     "kind": "act"
+    },
+    {
+     "label": "PDP Regulations reg 13",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr13-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M13"
+   ],
+   "support": [
+    {
+     "quote": "the prescribed purpose is the sending of a message to the individual for an applicable purpose specified in the Tenth Schedule to the Act.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-04",
+   "pre": "An association wants to track members' movements with sensors at its members-only fair. It can tell them",
+   "a": "by email a month beforehand, with opt-out",
+   "b": "by signs at the door as they enter",
+   "post": ". Its assessment finds no adverse effect.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The individual needs a reasonable period in which to opt out before collection starts.",
+     "right": true
+    },
+    {
+     "text": "Signs suffice if they are prominent and members can decline by not entering the hall.",
+     "right": false,
+     "why_not": "A reasonable opt-out period is required before collection begins."
+    },
+    {
+     "text": "A members-only event allows the association to rely on deemed consent from membership itself.",
+     "right": false,
+     "why_not": "Membership does not show consent to sensor tracking."
+    }
+   ],
+   "advice_a": "Rely on notification once the period expires; honour objections and keep the assessment.",
+   "advice_b": "Do not rely on opt-out by signage; obtain consent or notify far enough ahead to allow a real choice.",
+   "law": "The organisation must take reasonable steps to notify the intention and purpose, and a reasonable period and manner to object. The PDPC says notification should not be relied on where there is no reasonable opportunity to opt out.",
+   "takeaway": "A sign at the door gives notice but no opt-out period.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15A(4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15A-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, opt-out period",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M13"
+   ],
+   "support": [
+    {
+     "quote": "by notification should not be relied on where individuals would not have a reasonable",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-05",
+   "pre": "An insurer relies on deemed consent by notification for a new analytics use. A copy of its assessment is demanded by",
+   "a": "an affected policyholder",
+   "b": "the Personal Data Protection Commission",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Individuals affected may see it, as the access obligation covers assessments about them.",
+     "right": false,
+     "why_not": "The guidelines say it need not be given to individuals."
+    },
+    {
+     "text": "The assessment is kept for the regulator; individuals have no entitlement to it.",
+     "right": true
+    },
+    {
+     "text": "It is commercially sensitive, so it may be withheld even from the Commission absent a direction.",
+     "right": false,
+     "why_not": "The PDPC expects it to be provided on request."
+    }
+   ],
+   "advice_a": "You need not hand over the assessment; answer her queries about the purpose and how to withdraw.",
+   "advice_b": "Provide the retained assessment to the Commission.",
+   "law": "The organisation must retain the assessment throughout reliance (reg 14(3)). The PDPC's view is that it must be provided to the Commission on request but need not be given to individuals.",
+   "takeaway": "Keep it for the regulator; you need not publish it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 14(3)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr13-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, retaining the assessment",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M13"
+   ],
+   "support": [
+    {
+     "quote": "individuals who request for it as it may contain commercially sensitive information.",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The organisation must retain a copy of its assessment",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-06",
+   "pre": "A retailer's valid opt-out notice reached a customer's inbox. The period has lapsed without objection, and her system shows she",
+   "a": "opened the email",
+   "b": "never opened the email",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The test is reasonable steps to notify and no objection, not proof of reading.",
+     "right": true
+    },
+    {
+     "text": "Consent is deemed only if the organisation can show the notice was actually read.",
+     "right": false,
+     "why_not": "The statutory test is reasonable steps to notify and no objection."
+    },
+    {
+     "text": "Silence cannot be consent, so she must still click to accept before the new use.",
+     "right": false,
+     "why_not": "Section 15A deems consent where no objection is given within the period."
+    }
+   ],
+   "advice_a": "Treat her as deemed to consent for the notified purpose, provided the notification method was a reasonable one; honour later withdrawal.",
+   "advice_b": null,
+   "law": "Consent is deemed where the organisation takes reasonable steps to bring the required information to attention and the individual does not object before the period expires. The notification must be adequate and effective.",
+   "takeaway": "Reasonable steps, not a read receipt.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15A(2), (4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15A-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, adequate notification",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M13",
+    "S018"
+   ],
+   "support": [
+    {
+     "quote": "the individual does not notify the organisation, before the expiry of the period",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "take reasonable steps to bring the following information to the attention of the individual",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-07",
+   "pre": "A customer buys furniture and the retailer passes his address to a new delivery firm. The sales contract",
+   "a": "says nothing about who delivers",
+   "b": "promises delivery only by in-house staff",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The delivery firm is a data intermediary, so passing the address is not a disclosure that matters.",
+     "right": false,
+     "why_not": "The contractual promise binds what the retailer may disclose whatever the recipient's role."
+    },
+    {
+     "text": "Contractual restrictions on onward disclosure survive the statutory deeming.",
+     "right": true
+    },
+    {
+     "text": "Disclosure reasonably necessary to perform the sale overrides a term about who delivers.",
+     "right": false,
+     "why_not": "Section 15(9) preserves contractual restrictions on disclosure."
+    }
+   ],
+   "advice_a": "Rely on contractual deemed consent, limiting the data to what delivery reasonably requires.",
+   "advice_b": "Do not pass the address on that basis; obtain his agreement to vary the term, or deliver in-house.",
+   "law": "Consent to disclosure reasonably necessary for performance is deemed (s 15(6)), but this does not affect contractual obligations restricting what may be disclosed or for what purposes (s 15(9)).",
+   "takeaway": "Read the customer contract before invoking deemed consent.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(6) and (9)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M12",
+    "S050"
+   ],
+   "support": [
+    {
+     "quote": "do not affect any obligation under the contract between P and A that specifies or restricts",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-08",
+   "pre": "A customer's online order needs delivery. Her address reaches the driver's company from",
+   "a": "the retailer directly",
+   "b": "the retailer's logistics partner, which subcontracted it",
+   "post": ". Is her fresh consent needed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Contractual deemed consent passes down the chain as far as performance reasonably requires.",
+     "right": true
+    },
+    {
+     "text": "Deemed consent reaches only the first recipient, so the subcontractor needs its own basis.",
+     "right": false,
+     "why_not": "Section 15(7) carries the treatment to further organisations."
+    },
+    {
+     "text": "The subcontractor is deemed consented only if the customer was told it might be used.",
+     "right": false,
+     "why_not": "No notice of the subcontractor is required where disclosure is reasonably necessary."
+    }
+   ],
+   "advice_a": "No: consent is deemed along the delivery chain where reasonably necessary; keep each party within that purpose.",
+   "advice_b": null,
+   "law": "Section 15(6) deems consent to disclosure by A to B, and onward, where reasonably necessary to perform the contract with the individual; s 15(7) applies it recursively.",
+   "takeaway": "The chain can be long, provided each link is necessary.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(6)–(7)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, contractual necessity",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M12",
+    "S047"
+   ],
+   "support": [
+    {
+     "quote": "Where an organisation collects personal data disclosed to it by B under subsection (6)(c)",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "would also be able to rely on deemed consent by contractual necessity to",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-09",
+   "pre": "A tour company passes a booked traveller's details to a travel insurer",
+   "a": "because he asked it to arrange cover",
+   "b": "to sell the insurer a sales lead",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Arranging insurance for travellers is in their interest, so either passing of details is covered.",
+     "right": false,
+     "why_not": "A sales lead serves no contract made at his request or reasonably in his interest."
+    },
+    {
+     "text": "A standing agency agreement between the two companies is enough for both disclosures.",
+     "right": false,
+     "why_not": "The company's commercial contract with the insurer does not by itself satisfy the test."
+    },
+    {
+     "text": "The extended route needs a contract made at his request or reasonably in his interest.",
+     "right": true
+    }
+   ],
+   "advice_a": "Disclose what the insurer reasonably needs for the cover he requested.",
+   "advice_b": "Do not disclose on deemed consent; obtain his express consent for the referral first.",
+   "law": "Section 15(6)(a)(ii) covers disclosure reasonably necessary for a contract between A and B entered at P's request, or which a reasonable person would consider in P's interest.",
+   "takeaway": "The other contract must be for him, not for your revenue.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(6)(a)(ii)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M12",
+    "S048",
+    "S049"
+   ],
+   "support": [
+    {
+     "quote": "which is entered into at P’s request, or which a reasonable person would consider to be in P’s interest",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-10",
+   "pre": "A customer gave his details for a maintenance contract still running today. He signed it in",
+   "a": "2019",
+   "b": "2023",
+   "post": ". The provider now needs a subcontractor to perform it.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The extended deemed consent applies only to contracts made on or after 1 February 2021.",
+     "right": false,
+     "why_not": "Section 15(8) applies it to earlier contracts still in force then."
+    },
+    {
+     "text": "Data collected under an older contract is covered for any purpose it could then serve.",
+     "right": false,
+     "why_not": "The same necessity limits apply to older data."
+    },
+    {
+     "text": "Contractual deemed consent reaches earlier contracts that remained in force on 1 February 2021.",
+     "right": true
+    }
+   ],
+   "advice_a": "Share what is reasonably necessary to perform the contract, subject to any contractual restriction on disclosure.",
+   "advice_b": null,
+   "law": "Section 15(8) applies the performance route to data provided before 1 February 2021 under a contract still in force then; s 15(9) restrictions still apply.",
+   "takeaway": "A live legacy contract gets the same performance route.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(8)–(9)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M12",
+    "M19",
+    "S053"
+   ],
+   "support": [
+    {
+     "quote": "apply to personal data provided before 1 February 2021 by an individual to an organisation in relation to a contract that the individual entered into before that date",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-11",
+   "pre": "A patron now tells a restaurant to stop using her number for booking reminders. Her consent was originally",
+   "a": "given expressly on a form",
+   "b": "only deemed, from leaving her number",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Deemed consent arises from conduct and ends only when the underlying relationship ends.",
+     "right": false,
+     "why_not": "Section 16 expressly includes deemed consent."
+    },
+    {
+     "text": "A deemed consent may be revoked instantly, without the notice and consequences steps.",
+     "right": false,
+     "why_not": "The same reasonable notice and consequences steps apply."
+    },
+    {
+     "text": "The right to withdraw covers deemed consent exactly as it covers express consent.",
+     "right": true
+    }
+   ],
+   "advice_a": "Stop the reminders on reasonable notice, tell her the likely consequences, and pass the instruction to any intermediary.",
+   "advice_b": null,
+   "law": "An individual may, on reasonable notice, withdraw any consent given or deemed given; the organisation must explain likely consequences and cease, subject to other legal bases.",
+   "takeaway": "Deemed consent is revocable too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 16(1)–(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M18",
+    "M09"
+   ],
+   "support": [
+    {
+     "quote": "withdraw any consent given, or deemed to have been given under this Act",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-12",
+   "pre": "A patient books a health screening and hands over her medical history. The clinic",
+   "a": "gives her a written purpose statement",
+   "b": "gives her no purpose statement",
+   "post": ". May it use the history for that screening?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Without a purpose statement the clinic lacks consent, since notification precedes any consent.",
+     "right": false,
+     "why_not": "Section 20(1) does not apply where consent is deemed by conduct."
+    },
+    {
+     "text": "Consent is deemed from her conduct, and s 20(1) notification is then not required.",
+     "right": true
+    },
+    {
+     "text": "Medical history is sensitive, so only express consent after notification will serve.",
+     "right": false,
+     "why_not": "The Act imposes no such condition on deemed consent."
+    }
+   ],
+   "advice_a": "Yes: use it for the screening she booked. Give notice before any use beyond that.",
+   "advice_b": null,
+   "law": "Consent is deemed where data is voluntarily provided for a purpose and it is reasonable to do so (s 15(1)); the s 20(1) notification duty does not apply where consent is deemed under s 15 (s 20(3)(a)).",
+   "takeaway": "Obvious purpose, no notice needed; new purpose, start again.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 20(3)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, deemed consent example",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M09",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "the individual is deemed to have consented to the collection, use or disclosure (as the case may be) under section 15 or 15A",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "it is reasonable that the individual would voluntarily provide the data.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-deemed-13",
+   "pre": "A customer applies to a finance company for a car loan. Without telling her, the company passes her application details to",
+   "a": "a firm that verifies her income",
+   "b": "an accessory shop seeking leads",
+   "post": ", before any contract is signed.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 15(3) starts only once the contract is signed, so consent is needed for both.",
+     "right": false,
+     "why_not": "Section 15(3) applies before signing; s 15(6) applies after."
+    },
+    {
+     "text": "Section 15(3) reaches only disclosures reasonably necessary to conclude her contract.",
+     "right": true
+    },
+    {
+     "text": "Section 15(3) covers disclosures to suppliers connected with the car she is buying.",
+     "right": false,
+     "why_not": "Connection is not the test; necessity to conclude the contract is."
+    }
+   ],
+   "advice_a": "Rely on contract-stage deemed consent; send the verifier only what concluding the loan contract reasonably needs.",
+   "advice_b": "Do not send; obtain consent or find another basis first.",
+   "law": "Data given with a view to a contract is deemed consented for disclosure to and use by others where reasonably necessary to conclude it (s 15(3)).",
+   "takeaway": "Necessary to conclude, not merely related to the sale.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M11"
+   ],
+   "support": [
+    {
+     "quote": "where reasonably necessary for the conclusion of the contract between P and A:",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "topic": "company",
+ "title": "Company documents",
+ "blurb": "Resolutions, minutes, transfers, execution blocks and filings.",
+ "questions": [
+  {
+   "id": "eta-company-01",
+   "pre": "Members of a private company are asked to agree a written resolution. One member",
+   "a": "replies by email \"I agree\", signed with her name",
+   "b": "says \"I agree\" on a phone call",
+   "post": ". The constitution provides no other method.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Formal agreement needs a document in legible or permitted form showing agreement by signature or constitutional method.",
+     "right": true
+    },
+    {
+     "text": "Section 184A lets members agree informally by any clear communication, so the call counts if it is minuted.",
+     "right": false,
+     "why_not": "The formal route requires a document showing agreement; a minute of a call is not the member's document."
+    },
+    {
+     "text": "The email works only if it is signed with a secure signature, since a written resolution replaces a meeting.",
+     "right": false,
+     "why_not": "Signature or another constitutional method is enough; secure status is not required."
+    }
+   ],
+   "advice_a": "Count it, check the form is one agreed with her, and keep the email with the resolution text.",
+   "advice_b": "Do not count it. Ask her to send a signed agreement before the resolution lapses.",
+   "law": "Companies Act s 184A(5)-(6A): formal agreement needs a document received in legible or permitted alternative form showing agreement by signature or other constitutional method, identifying the resolution.",
+   "takeaway": "A spoken yes is not a written resolution.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 184A(5)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr184A-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S100",
+    "M41"
+   ],
+   "support": [
+    {
+     "quote": "(ii) indicates the member’s agreement (or agreement on the member’s behalf) to the resolution by way of the member’s signature",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-02",
+   "pre": "A private company circulated a members' written resolution by email. The constitution is silent on timing. The last needed e-signature arrives",
+   "a": "20 days after circulation",
+   "b": "35 days after circulation",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The period is 28 days from circulation, but a member may extend it by signing late with a secure signature.",
+     "right": false,
+     "why_not": "A signature method cannot extend the statutory period."
+    },
+    {
+     "text": "The period is 21 days, borrowed from meeting notice, so a signature on day 20 is in time.",
+     "right": false,
+     "why_not": "Section 184DA sets 28 days where the constitution is silent."
+    },
+    {
+     "text": "The constitution says nothing, so the statutory default applies and the resolution lapses if not passed within 28 days of circulation.",
+     "right": true
+    }
+   ],
+   "advice_a": "Count it, record the date received and notify members that it passed.",
+   "advice_b": "Do not count it. Recirculate the resolution and collect fresh agreement.",
+   "law": "Companies Act s 184DA: unless the constitution provides otherwise, a written resolution lapses if not passed within 28 days from circulation; later agreement is ineffective.",
+   "takeaway": "Electronic signing does not stop the clock.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 184DA",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr184DA-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S100",
+    "M41"
+   ],
+   "support": [
+    {
+     "quote": "lapses if it is not passed before the end of the period of 28 days beginning with the date on which the written resolution is circulated",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-03",
+   "pre": "A private company wants its members to approve, by e-signatures returned by email,",
+   "a": "an ordinary change to the share option plan.",
+   "b": "a resolution that requires special notice.",
+   "post": "",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A special notice resolution can pass by written means if every member signs and the notice period has run.",
+     "right": false,
+     "why_not": "Section 184A excludes a resolution requiring special notice from written means altogether."
+    },
+    {
+     "text": "Written means are confined to ordinary resolutions, so the option plan passes but a higher majority matter needs a meeting.",
+     "right": false,
+     "why_not": "Special resolutions can also pass in writing; the bar is for special notice matters."
+    },
+    {
+     "text": "A resolution requiring special notice cannot be passed by written means at all, however members sign or return their agreement.",
+     "right": true
+    }
+   ],
+   "advice_a": "Circulate the written resolution with the text and collect agreement in an agreed form.",
+   "advice_b": "Do not use a written resolution. Call a general meeting with the special notice.",
+   "law": "Companies Act s 184A(1)-(2): private and unlisted public companies may act by written means, but not for a s 175A(1)(a) resolution or one requiring special notice.",
+   "takeaway": "Check the type of resolution before choosing the signing tool.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 184A(1)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr184A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S100",
+    "M41"
+   ],
+   "support": [
+    {
+     "quote": "does not apply to a resolution mentioned in section 175A(1)(a) or a resolution for which special notice is required",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-04",
+   "pre": "A company keeps its minute book only as electronic files in a shared folder. The folder",
+   "a": "logs every change and verifies each file",
+   "b": "lets any staff member edit without trace",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only the verified folder is printable, so only it can qualify as a company record under section 395.",
+     "right": false,
+     "why_not": "Both can be printed; the difference is protection against falsification and authentication."
+    },
+    {
+     "text": "Electronic company records need reasonable precautions against falsification and a way to authenticate and verify them.",
+     "right": true
+    },
+    {
+     "text": "Records need a secure electronic signature on each entry, which the logs supply in one folder and not the other.",
+     "right": false,
+     "why_not": "Logs are not a secure signature, and none is required for each entry."
+    }
+   ],
+   "advice_a": "Keep the system, and document how records are authenticated and reproduced.",
+   "advice_b": "Lock down the folder now, add verification and change logs, and check past files for alteration.",
+   "law": "Companies Act ss 395-396: records may be electronic if reproducible in hard copy, with reasonable precautions against falsification and a manner of authentication and verification.",
+   "takeaway": "Electronic minute books need locks and logs.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 395",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr395-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S102",
+    "M41"
+   ],
+   "support": [
+    {
+     "quote": "reasonable precautions must be taken for",
+     "from": "companies_act_extract.txt"
+    },
+    {
+     "quote": "the company must provide for the manner by which the records are to be authenticated and verified",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-05",
+   "pre": "A company is about to file the minutes of last week's board meeting, which were signed on a platform by",
+   "a": "the chairperson of that meeting",
+   "b": "the chairperson of the next meeting",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Companies Act allows the minutes to be signed by the chairperson of the meeting or of the next succeeding meeting.",
+     "right": true
+    },
+    {
+     "text": "Neither signature works until the board approves the minutes, since section 188 makes approval the act that authenticates them.",
+     "right": false,
+     "why_not": "Section 188 looks to the chairperson's signature, of either meeting."
+    },
+    {
+     "text": "Section 188 predates electronic signing, so platform minutes are records only and the signed version must be on paper.",
+     "right": false,
+     "why_not": "Sections 7 and 8 support electronic writing and signature; the Companies Act records may be electronic."
+    }
+   ],
+   "advice_a": "Accept the signed minutes, and check they were entered within one month of the meeting.",
+   "advice_b": null,
+   "law": "Companies Act s 188(1): minutes are entered within one month and signed by the chairperson of the meeting or of the next succeeding meeting.",
+   "takeaway": "Either chair can sign the minutes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 188",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr188-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S102",
+    "M41"
+   ],
+   "support": [
+    {
+     "quote": "those minutes to be signed by the chairperson of the meeting at which the proceedings were had or by the chairperson of the next succeeding meeting",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-06",
+   "pre": "A share transfer in a private company is documented by an instrument",
+   "a": "signed in wet ink on paper",
+   "b": "signed on an e-signature platform",
+   "post": ". The client asks whether stamp duty is avoided.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Duty is avoided either way, because shares in a private company are not stock for stamp duty purposes at all.",
+     "right": false,
+     "why_not": "Shares are within the charge; the question is only whether there is an instrument."
+    },
+    {
+     "text": "Stamp duty law treats an electronic record effecting the transaction as an instrument.",
+     "right": true
+    },
+    {
+     "text": "Section 126 treats the electronic register entry as the instrument, so duty arises on neither document itself.",
+     "right": false,
+     "why_not": "The document effecting the transfer is the instrument, including an electronic record."
+    }
+   ],
+   "advice_a": "Assess and pay stamp duty on the instrument in either form.",
+   "advice_b": null,
+   "law": "Stamp Duties Act s 60A: an instrument that effects a transaction includes an electronic record that effects it. Companies Act s 126(1) requires a proper instrument of transfer for private companies.",
+   "takeaway": "Going paperless does not go duty free.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Stamp Duties Act ss 60A-60B",
+     "url": "https://sso.agc.gov.sg/Act/SDA1929?ProvIds=pr2-,pr6B-,pr6C-,pr6D-,pr60A-,pr60B-,pr60C-,pr60D-,pr60E-,pr60F-,pr60G-,pr60H-#pr60A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S103",
+    "M42"
+   ],
+   "support": [
+    {
+     "quote": "an electronic record that effects, or an electronic record and a physical document that together effect, the same transaction",
+     "from": "stamp_duties_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-07",
+   "pre": "A written supply contract is signed for Cobalt Foods on a platform by",
+   "a": "a director of the company",
+   "b": "a purchasing manager authorised by the board",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Neither binds without a board resolution naming the signatory, because section 41(3)(b) covers only express written authority.",
+     "right": false,
+     "why_not": "Authority may be express or implied, and no naming resolution is required."
+    },
+    {
+     "text": "The Companies Act rule is for paper, so on a platform both rest on whether the other side relied on apparent authority.",
+     "right": false,
+     "why_not": "Writing may be electronic under section 7; actual authority is enough."
+    },
+    {
+     "text": "Writing signed by any person acting under the company's express or implied authority can bind it; office is not the test.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat the company as bound, and keep the board authority on file.",
+   "advice_b": null,
+   "law": "Companies Act s 41(3)(b): a contract needing signed writing may be made by writing signed by any person acting under the company's authority, express or implied.",
+   "takeaway": "Check authority, not job title.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 41(3)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S010",
+    "S104",
+    "M35",
+    "M37"
+   ],
+   "support": [
+    {
+     "quote": "may be made on behalf of the corporation in writing signed by any person acting under its authority, express or implied",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-08",
+   "pre": "One person is a director of both Alder and Birch, two companies party to a wet-ink deed, and signs",
+   "a": "once, with both company names beneath",
+   "b": "twice, once for each company",
+   "post": ". The other formalities are met.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The single signature binds only the company named first, while two signatures bind both companies.",
+     "right": false,
+     "why_not": "The rule is that she is not treated as signing under section 41B unless she signs separately in each capacity."
+    },
+    {
+     "text": "A single signature works only with a witness, while two signatures remove the need for one.",
+     "right": false,
+     "why_not": "The separate capacity rule concerns signing for two companies, not witnessing."
+    },
+    {
+     "text": "A person signing for two companies is not treated as executing under the section unless signing separately for each.",
+     "right": true
+    }
+   ],
+   "advice_a": "Have her sign again, separately in each capacity, before relying on the deed.",
+   "advice_b": "Accept the execution, checking the other officer or witness requirement for each company.",
+   "law": "Companies Act s 41B(3): a person signing for more than one company is not treated as signing under s 41B unless she signs separately in each capacity.",
+   "takeaway": "Two hats, two signatures.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 41B",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35"
+   ],
+   "support": [
+    {
+     "quote": "the document is not considered to be signed by that person for the purposes of subsection (1) or (2) unless the person signs the document separately in each capacity",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-09",
+   "pre": "A logistics company's deed of indemnity is signed on paper, in wet ink, by one director",
+   "a": "and the company secretary.",
+   "b": "with no one else present.",
+   "post": "",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Two officers give the deed the effect of sealing, while a lone director may do the same only with board authority.",
+     "right": false,
+     "why_not": "Board authority is not the statutory alternative; the lone director needs an attesting witness."
+    },
+    {
+     "text": "A secretary's signature is needed because a director alone cannot bind a company to any indemnity.",
+     "right": false,
+     "why_not": "A director may bind the company to contracts; the point is how a deed is executed."
+    },
+    {
+     "text": "A director signing alone without the seal binds the company by deed only where a witness is present and attests the signature.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as executed under section 41B, and arrange delivery.",
+   "advice_b": "Do not release it. Have the director sign again before a witness who attests, or add the secretary's or a second director's signature.",
+   "law": "Companies Act s 41B(1): without the common seal, sign by director and secretary, two directors, or a director in the presence of an attesting witness.",
+   "takeaway": "A sole director needs company or a witness.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 41B",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35",
+    "S063"
+   ],
+   "support": [
+    {
+     "quote": "on behalf of the company by a director of the company in the presence of a witness who attests the signature.",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-10",
+   "pre": "A written law requires a company's deed to be under its common seal. The company executes in wet ink by",
+   "a": "two directors.",
+   "b": "one director before an attesting witness.",
+   "post": "",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Neither works, because section 41C covers rules of law but not a written law that names the common seal.",
+     "right": false,
+     "why_not": "Section 41C applies to written law and rules of law alike."
+    },
+    {
+     "text": "Both work only if the constitution has dispensed with the seal, which section 41B leaves each company to decide.",
+     "right": false,
+     "why_not": "The statute applies without a constitutional dispensation of that kind."
+    },
+    {
+     "text": "Signature in either statutory manner satisfies a rule requiring the company's common seal.",
+     "right": true
+    }
+   ],
+   "advice_a": "Accept either form of execution, subject to any contractual condition you have agreed.",
+   "advice_b": null,
+   "law": "Companies Act s 41C: where written law or rule of law requires a company's common seal, signature in the s 41B(1)(a), (b) or (c) and (3) manner satisfies it.",
+   "takeaway": "The seal is optional, however the rule is phrased.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act s 41C",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41C-",
+     "kind": "act"
+    },
+    {
+     "label": "Companies Act s 41B",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35"
+   ],
+   "support": [
+    {
+     "quote": "a document satisfies that written law or rule of law if the document is signed in the manner set out in section 41B(1)(a), (b) or (c)",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-11",
+   "pre": "An agency performs a filing function under written law. A client will file a PDF with an ordinary signature. The agency has",
+   "a": "specified no electronic signature type",
+   "b": "specified Sign with Singpass for that filing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A public agency may specify the type of electronic signature for its function, and filings must then comply with it.",
+     "right": true
+    },
+    {
+     "text": "With nothing specified, the agency must accept the PDF, but once it specifies, the PDF becomes void between all parties.",
+     "right": false,
+     "why_not": "Section 25 does not oblige acceptance, and specification does not void the document between parties."
+    },
+    {
+     "text": "Specification binds only filings above a prescribed value, so the first PDF passes and the second needs Singpass.",
+     "right": false,
+     "why_not": "No value threshold appears."
+    }
+   ],
+   "advice_a": "Confirm the agency will accept it before relying on the filing date.",
+   "advice_b": "Sign with Singpass and follow the specified format; do not send the ordinary PDF.",
+   "law": "ETA s 25(2)-(4): a public agency may specify format and signature type, including a secure signature; subject to ss 9 and 10, the Act does not compel it to accept electronic documents.",
+   "takeaway": "Read the agency's specification before the statute's general rules.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 25",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr25-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S120",
+    "S121",
+    "M43"
+   ],
+   "support": [
+    {
+     "quote": "the type of electronic signature required (including, if applicable, a requirement that the sender use a particular type of secure electronic signature)",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-company-12",
+   "pre": "A counterparty disputes a form defect in an electronically signed document that a public registry",
+   "a": "accepted and registered",
+   "b": "has not yet processed",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Acceptance by a public agency is about performing its own function and does not decide validity between private parties.",
+     "right": true
+    },
+    {
+     "text": "Neither can be challenged, because section 25 gives an agency's acceptance conclusive effect on form once a document is lodged.",
+     "right": false,
+     "why_not": "Section 25 governs how agencies act; it confers no conclusive effect between private parties."
+    },
+    {
+     "text": "Both are cured, since section 6 prevents a court denying effect to any document that was filed electronically.",
+     "right": false,
+     "why_not": "Section 6 removes only objections based on electronic form, not other form defects."
+    }
+   ],
+   "advice_a": "Analyse the form requirement itself, including the exclusions, and do not plead registration as a complete answer.",
+   "advice_b": null,
+   "law": "Section 25 governs how agencies perform functions electronically and does not compel acceptance. It does not say acceptance makes a document valid as between private parties.",
+   "takeaway": "A registry stamp is not a validity ruling.",
+   "position": "cautious",
+   "open_note": "That acceptance does not validate is an inference from the structure of section 25, not a decided point.",
+   "cites": [
+    {
+     "label": "ETA s 25",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr25-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S123",
+    "M43"
+   ],
+   "support": [
+    {
+     "quote": "nothing in this Act by itself compels any public agency to accept or issue any document or information in the form of electronic records",
+     "from": "eta_current.txt"
+    }
+   ]
+  }
+ ]
+}

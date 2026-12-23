@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Fact Apart</title>
+<meta name="description" content="Learn Singapore's PDPA and Electronic Transactions Act by telling apart client situations that differ by one fact.">
+<script>
+/* set before the page draws, so a dark page never flashes white */
+(function(){var v={};try{v=JSON.parse(localStorage.getItem("one-fact-apart:view")||"{}")||{};}catch(e){}
+var d=document.documentElement;d.dataset.theme=v.theme||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+if(v.width)d.style.setProperty("--width",v.width+"px");})();
+</script>
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<div id="page">
+  <div id="body">
+    <header class="top">
+      <button type="button" class="name" id="home">One Fact Apart</button>
+      <span class="where" id="where"></span>
+      <button type="button" class="link" id="notesLink" aria-label="Revision notes">Notes</button>
+      <button type="button" class="link" id="theme"></button>
+    </header>
+    <main id="main"></main>
+  </div>
+  <div id="drag" role="separator" aria-orientation="vertical" aria-label="Page width" tabindex="0" title="Drag to change the width. Double-click to reset."></div>
+</div>
+<p class="sr" id="live" role="status" aria-live="polite"></p>
+<script>
+/*DATA*/
+/*JS*/
+</script>
+</body>
+</html>

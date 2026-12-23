@@ -1,0 +1,765 @@
+{
+ "topic": "scope",
+ "title": "Who and what is covered",
+ "blurb": "Which data, records and actors the statute actually reaches.",
+ "questions": [
+  {
+   "id": "pdpa-scope-01",
+   "pre": "A fitness business wants to send a sister company the work email on a name card a woman handed over",
+   "a": "to network at its corporate wellness booth",
+   "b": "to sign up for her own gym membership",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Business contact information turns on why it was given, not on what is printed.",
+     "right": true
+    },
+    {
+     "text": "A work email identifies her employer, so it is business contact information in either use.",
+     "right": false,
+     "why_not": "The definition turns on whether details were provided solely for personal purposes, not on the domain."
+    },
+    {
+     "text": "Her name card is deemed consent by conduct to contact from companies in the recipient's group.",
+     "right": false,
+     "why_not": "Deemed consent by conduct reaches the purpose she handed it over for; here the exclusion is the first question."
+    }
+   ],
+   "advice_a": "Treat the card details as business contact information; the Data Protection Provisions do not restrict the sharing. Check marketing rules separately.",
+   "advice_b": "Treat the details as ordinary personal data; obtain consent or identify another lawful route before sharing them.",
+   "law": "Business contact information is outside the Data Protection Provisions, but the definition covers only details not provided solely for personal purposes.",
+   "takeaway": "The same name card can be in or out, depending on why it was handed over.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), business contact information",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, ch 4 on business contact information",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "S001",
+    "M02"
+   ],
+   "support": [
+    {
+     "quote": "any other similar information about the individual, not provided by the individual solely for his or her personal purposes",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "in this case, the information provided by",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-02",
+   "pre": "A supplier wants to pass a buyer's name, work phone and work email to a partner. The buyer is",
+   "a": "a purchasing manager at a company",
+   "b": "a sole proprietor buying for his business",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A sole proprietor's business details are business contact information, like an employee's.",
+     "right": true
+    },
+    {
+     "text": "The exclusion covers a sole proprietor only if his business is registered as a company.",
+     "right": false,
+     "why_not": "The definition is about the individual's contact details and why they were given, not incorporation."
+    },
+    {
+     "text": "A sole proprietor buys as a consumer, so his details are personal data needing consent.",
+     "right": false,
+     "why_not": "Buying for a business is not provision solely for personal purposes."
+    }
+   ],
+   "advice_a": "Treat the work details as business contact information; consent under the Data Protection Provisions is not needed to pass them on.",
+   "advice_b": null,
+   "law": "Business contact information is excluded from the Data Protection Provisions; contact details of sole proprietors and partners qualify where not provided solely for personal purposes.",
+   "takeaway": "Being the business does not strip a sole proprietor's work details of the exclusion.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), business contact information",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, sole proprietors",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M02",
+    "S001"
+   ],
+   "support": [
+    {
+     "quote": "Since sole proprietorships and partnerships are also businesses, the contact",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "Except where business contact information is expressly mentioned, Parts 3, 4, 5, 6 and 6A do not apply to business contact information.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-03",
+   "pre": "An insurer is asked to release a late policyholder's medical history to a marketing research firm. He died",
+   "a": "eight years ago",
+   "b": "twelve years ago",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act ceases to apply on death, save for data the organisation collected while he lived.",
+     "right": false,
+     "why_not": "Disclosure and protection provisions continue for ten years after death."
+    },
+    {
+     "text": "A deceased's data needs his next of kin's consent for twenty years, matching estate practice.",
+     "right": false,
+     "why_not": "The statutory period is ten years, and the Act borrows nothing from estate practice."
+    },
+    {
+     "text": "Disclosure and protection duties follow a deceased person's data for only ten years.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not release without a PDPA basis for disclosure, such as consent from the person entitled to act for him.",
+   "advice_b": "The PDPA no longer restricts releasing his data; check confidentiality, contract and other law before deciding.",
+   "law": "For an individual dead ten years or less, the provisions on disclosure and s 24 protection apply. Beyond ten years the Act does not apply to that data. Regulation 16 says who may consent.",
+   "takeaway": "Ten years after death is where PDPA disclosure control ends; confidentiality may not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDP Regulations reg 16",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr16-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, deceased individuals",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M03",
+    "S008"
+   ],
+   "support": [
+    {
+     "quote": "in respect of personal data about an individual who has been dead for 10 years or less",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "the right to give or withdraw any consent for the purposes of the Act",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-04",
+   "pre": "A daughter asks an insurer to correct an error in the file of her late father, who died",
+   "a": "three years ago",
+   "b": "fifteen years ago",
+   "post": ". Must the insurer treat it as a PDPA correction request?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Correction rights pass to the person nominated under the regulations for ten years after death.",
+     "right": false,
+     "why_not": "Regulation 16 concerns consent, actions and complaints on disclosure and protection, not correction."
+    },
+    {
+     "text": "Accuracy duties survive for ten years, so a correction request must be handled within that time.",
+     "right": false,
+     "why_not": "Only disclosure and protection provisions survive; neither accuracy nor correction does."
+    },
+    {
+     "text": "Only disclosure and protection provisions survive death, and correction is neither.",
+     "right": true
+    }
+   ],
+   "advice_a": "Answer that the PDPA gives no correction right here; handle it as a customer service or contractual matter.",
+   "advice_b": null,
+   "law": "The PDPA applies to a deceased individual's data only as to disclosure and s 24 protection, and only where death was ten years ago or less.",
+   "takeaway": "The ten-year tail does not carry access or correction rights with it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDP Regulations reg 16",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr16-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, deceased individuals",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M03",
+    "S008"
+   ],
+   "support": [
+    {
+     "quote": "except that the provisions relating to the disclosure of personal data and section 24",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "Other than the provisions noted above, organisations do not have additional",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-05",
+   "pre": "A private heritage company wants to use a living resident's childhood entry, from a register now",
+   "a": "103 years old",
+   "b": "97 years old",
+   "post": ", in a paid advertising campaign.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A record at least 100 years old falls wholly outside the Act.",
+     "right": true
+    },
+    {
+     "text": "The historical purposes exception covers the entry once the record is of real heritage value.",
+     "right": false,
+     "why_not": "The exception needs a solely archival or historical purpose, which advertising is not."
+    },
+    {
+     "text": "Data recorded before the appointed day may be used for new purposes without fresh consent.",
+     "right": false,
+     "why_not": "Section 19 continues only the purposes for which the data was originally collected."
+    }
+   ],
+   "advice_a": "The PDPA does not apply to data in that record; clear other legal and reputational risks.",
+   "advice_b": "Treat the entry as personal data; obtain the resident's consent before using it in advertising.",
+   "law": "The Act does not apply to personal data contained in a record that has existed for at least 100 years, whether or not the individual is alive.",
+   "takeaway": "The 100-year exclusion attaches to the record's age, not the person's.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(4)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 19",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, excluded personal data",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M03",
+    "M24",
+    "S009"
+   ],
+   "support": [
+    {
+     "quote": "personal data about an individual that is contained in a record that has been in existence for at least 100 years",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "Personal data that is contained in a record that has been in existence for at",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-06",
+   "pre": "A call-handling vendor takes hotel bookings on the hotel's instructions under",
+   "a": "a signed work order",
+   "b": "a purely verbal arrangement",
+   "post": ". The vendor asks which PDPA duties it carries for that data.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The partial exemption needs a contract evidenced or made in writing.",
+     "right": true
+    },
+    {
+     "text": "The exemption follows from processing on instructions, with writing needed only as evidence in disputes.",
+     "right": false,
+     "why_not": "Section 4(2) is expressly conditional on a contract evidenced or made in writing."
+    },
+    {
+     "text": "Without writing there is no data intermediary, so only the hotel owes duties for the data.",
+     "right": false,
+     "why_not": "The definition turns on processing on behalf; writing decides which duties the vendor escapes."
+    }
+   ],
+   "advice_a": "Meet the protection, retention and breach-to-principal duties; the other Data Protection Provisions do not apply to this processing.",
+   "advice_b": "Comply with all Data Protection Provisions for now, and put the arrangement in writing without delay.",
+   "law": "Section 4(2) relieves a data intermediary of most Data Protection Provisions only where it processes for another under a contract evidenced or made in writing; ss 24, 25 and specified breach duties remain.",
+   "takeaway": "No writing, no intermediary exemption.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 2(1), data intermediary",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, data intermediaries",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M04"
+   ],
+   "support": [
+    {
+     "quote": "in respect of its processing of personal data on behalf of and for the purposes of another organisation pursuant to a contract which is evidenced or made in writing",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-07",
+   "pre": "A retailer's mailing house prints and posts statements strictly on instruction. The written contract",
+   "a": "calls the mailing house a data intermediary",
+   "b": "calls it an independent contractor liable for itself",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Role follows what is actually done for whom, not the label chosen.",
+     "right": true
+    },
+    {
+     "text": "A clause accepting liability moves the retailer's PDPA responsibility to the mailing house.",
+     "right": false,
+     "why_not": "Section 4(3) keeps the principal's obligations as if it processed the data itself."
+    },
+    {
+     "text": "The statutory role arises only where the written contract identifies the supplier as intermediary.",
+     "right": false,
+     "why_not": "The guidelines say the role can exist though the contract does not identify it."
+    }
+   ],
+   "advice_a": "Treat the mailing house as your data intermediary: you answer for this processing, so keep protection and retention terms tight.",
+   "advice_b": null,
+   "law": "A data intermediary processes on behalf of another. The principal has the same obligations as if it processed the data itself. The PDPC's view is that the label in the contract is not decisive.",
+   "takeaway": "A contract cannot rename a data intermediary out of its role.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 2(1), data intermediary",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, determining the data intermediary",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M04",
+    "S005"
+   ],
+   "support": [
+    {
+     "quote": "of another even if the written contract between the organisations does not clearly",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "in respect of personal data processed on its behalf and for its purposes by a data intermediary as if the personal data were processed by the organisation itself",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-08",
+   "pre": "A private IT firm hosts citizen records under written contract for",
+   "a": "a government ministry",
+   "b": "a private insurer",
+   "post": ". The firm asks whether it owes PDPA security duties for them.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Public sector data is excluded from the Act, so only the contract's security terms apply.",
+     "right": false,
+     "why_not": "The exclusion concerns public agencies, not private firms processing for them."
+    },
+    {
+     "text": "A contractor keeps its own security duty whoever the client is.",
+     "right": true
+    },
+    {
+     "text": "A firm serving a public agency is its agent and shares the agency's exclusion from the Act.",
+     "right": false,
+     "why_not": "The statutory exclusion does not extend to private suppliers."
+    }
+   ],
+   "advice_a": "Yes: make reasonable security arrangements under s 24, and escalate any suspected breach to your client without undue delay.",
+   "advice_b": null,
+   "law": "Public agencies are excluded from the Data Protection Provisions; their contractors are not. A data intermediary remains subject to s 24 and must notify its principal of a suspected breach without undue delay (ss 26C(3), 26E).",
+   "takeaway": "The public agency exclusion does not travel down to the vendor.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(1)(c) and (2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26E",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, public agencies",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "S004",
+    "M03",
+    "M62"
+   ],
+   "support": [
+    {
+     "quote": "Organisations that provide services to public agencies may either have obligations",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "is a data intermediary processing personal data on behalf of and for the purposes of a public agency",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-09",
+   "pre": "A client running a visitor services centre asks whether the Data Protection Provisions bind it. It is",
+   "a": "a statutory board specified as a public agency",
+   "b": "a company wholly owned by the Government",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A company wholly owned by the Government discharges public functions and is a public agency.",
+     "right": false,
+     "why_not": "Public agency is a defined category and state ownership alone is not in it."
+    },
+    {
+     "text": "A statutory board is bound like any corporation unless it exercises regulatory powers.",
+     "right": false,
+     "why_not": "Specified statutory bodies fall within public agency whatever powers they are using."
+    },
+    {
+     "text": "Public agency is a defined category; state ownership alone does not put a company in it.",
+     "right": true
+    }
+   ],
+   "advice_a": "The Data Protection Provisions do not apply to you as a public agency; follow your own public sector rules.",
+   "advice_b": "Comply with the Data Protection Provisions in full, as any private organisation must.",
+   "law": "A public agency includes the Government, tribunals appointed under written law and statutory bodies specified by Gazette notification. Public agencies are excluded from the Data Protection Provisions.",
+   "takeaway": "Check the statutory definition, not who owns the shares.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1) and (2), public agency",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(1)(c)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M03",
+    "S004"
+   ],
+   "support": [
+    {
+     "quote": "The Minister may, by notification in the Gazette, specify any statutory body established under a public Act for a public function to be a public agency",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-10",
+   "pre": "A booking platform collects travellers' details from users in Singapore. It is incorporated",
+   "a": "in Singapore",
+   "b": "abroad, with no Singapore office or staff",
+   "post": ". What should it be told about consent duties?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A foreign company is bound only if it has a place of business or appointed agent in Singapore.",
+     "right": false,
+     "why_not": "The definition of organisation imposes no such condition."
+    },
+    {
+     "text": "The definition of organisation reaches bodies with no Singapore incorporation or office.",
+     "right": true
+    },
+    {
+     "text": "The duties attach because the travellers are Singapore residents, wherever the collection occurs.",
+     "right": false,
+     "why_not": "The guidelines look to activities in Singapore, not the individual's residence."
+    }
+   ],
+   "advice_a": "Comply with the Data Protection Provisions for the collection, use and disclosure you carry out in Singapore.",
+   "advice_b": null,
+   "law": "Organisation includes bodies whether or not formed in Singapore, or resident or having an office there. The PDPC's view is that all must comply for collection, use and disclosure in Singapore unless excluded.",
+   "takeaway": "No Singapore office is not a defence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), organisation",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, organisations",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M01",
+    "S011"
+   ],
+   "support": [
+    {
+     "quote": "resident, or having an office or a place of business, in Singapore",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "relating to the collection, use and disclosure of personal data in Singapore unless",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-11",
+   "pre": "A distributor holds only its trade buyers' names, titles, work phones and work emails. It will",
+   "a": "keep the list on Singapore servers",
+   "b": "send the list to its overseas head office",
+   "post": ". What PDPA transfer steps are needed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Contact details are low risk, so a transfer within the group needs only a data sharing policy.",
+     "right": false,
+     "why_not": "No risk-based relaxation is involved: the transfer provisions do not apply to this information."
+    },
+    {
+     "text": "Business contact information is carved out of the transfer provisions too.",
+     "right": true
+    },
+    {
+     "text": "The head office is bound by group rules, which supply the comparable protection required.",
+     "right": false,
+     "why_not": "No mechanism is needed here, so group rules are not what answers the question."
+    }
+   ],
+   "advice_a": "None: this is business contact information, so the transfer limitation provisions do not apply. Recheck if other fields are added.",
+   "advice_b": null,
+   "law": "Parts 3, 4, 5, 6 and 6A do not apply to business contact information unless expressly mentioned. Section 26, the transfer limitation, sits in Part 6.",
+   "takeaway": "Pure business contact information can leave Singapore without a transfer mechanism.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, business contact information",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M02",
+    "M45"
+   ],
+   "support": [
+    {
+     "quote": "Except where business contact information is expressly mentioned, Parts 3, 4, 5, 6 and 6A do not apply to business contact information.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-12",
+   "pre": "A car dealer wants to hand a marketing partner a director's",
+   "a": "name, title and work email",
+   "b": "work email and car purchase history",
+   "post": ", both collected for his company's fleet account.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Data collected for a fleet account is all business information and takes the exclusion.",
+     "right": false,
+     "why_not": "The definition covers contact-type details, not transaction history."
+    },
+    {
+     "text": "Purchase history is excluded where the director bought as his company's representative.",
+     "right": false,
+     "why_not": "Acting for a company does not turn history about him into business contact information."
+    },
+    {
+     "text": "The exclusion covers contact-type details, not everything recorded beside them.",
+     "right": true
+    }
+   ],
+   "advice_a": "The contact details are business contact information, so consent is not needed under the Data Protection Provisions.",
+   "advice_b": "Treat the purchase history as personal data outside the exclusion; identify consent or another route before disclosing it.",
+   "law": "Business contact information means name, title, business contact details and similar information not provided solely for personal purposes. Other data about the individual is not covered merely because it sits beside contact details.",
+   "takeaway": "A business contact label does not cover the whole CRM record.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), business contact information",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S001",
+    "M02"
+   ],
+   "support": [
+    {
+     "quote": "business telephone number, business address, business electronic mail address or business fax number and any other similar information about the individual",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-scope-13",
+   "pre": "A retailer's software tags named shoppers as likely expecting a child. It says the tags are not personal data because they are",
+   "a": "wrong more often than not",
+   "b": "accurate in most cases",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An inference is the retailer's own analysis, becoming personal data only once verified.",
+     "right": false,
+     "why_not": "The definition covers data about an individual whether true or not."
+    },
+    {
+     "text": "Personal data includes data about an identifiable person whether true or not.",
+     "right": true
+    },
+    {
+     "text": "The tag is personal data only where accurate enough to be used in a decision affecting her.",
+     "right": false,
+     "why_not": "Accuracy and use for decisions are not part of the definition."
+    }
+   ],
+   "advice_a": "Treat the tags as personal data: justify their use, and do not share or act on them without checking accuracy.",
+   "advice_b": null,
+   "law": "Personal data means data, whether true or not, about an identifiable individual. Derived personal data is a species of personal data.",
+   "takeaway": "A wrong inference about a named person is still personal data.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), personal data and derived personal data",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, truth and accuracy",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M01",
+    "S142"
+   ],
+   "support": [
+    {
+     "quote": "means data, whether true or not, about an individual who can be identified",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "inaccurate, or if the data collected has changed such that it is no longer true, such",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  }
+ ]
+}

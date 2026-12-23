@@ -1,0 +1,593 @@
+{
+ "topic": "poa",
+ "title": "Powers of attorney, trusts and wills",
+ "blurb": "The excluded matters that reach private clients and boardrooms.",
+ "questions": [
+  {
+   "id": "eta-poa-01",
+   "pre": "An individual is setting up authority for her brother to act for her. She will sign on screen",
+   "a": "a lasting power of attorney through OPG Online",
+   "b": "a general power of attorney on a commercial platform",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Mental Capacity Act treats any power signed through a government system as a deed, so only the platform one is excluded.",
+     "right": false,
+     "why_not": "Section 12A concerns lasting powers in the prescribed system, not general powers."
+    },
+    {
+     "text": "A general power is excluded only when it must be a deed, so a simple one can be platform signed.",
+     "right": false,
+     "why_not": "Item 2 excludes powers of attorney whether or not the particular one is a deed."
+    },
+    {
+     "text": "A lasting power of attorney is excepted from the exclusion; an ordinary power of attorney is not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed in OPG Online, with a certificate issuer present, the deed statement, secure signature and registration application.",
+   "advice_b": "Sign the general power on paper in wet ink. Do not use the platform.",
+   "law": "First Schedule item 2 excludes powers of attorney from Part 2, except lasting powers of attorney. MCA s 12A lets an LPA in the electronic transaction system be a deed if its conditions are met.",
+   "takeaway": "The LPA route is a special lane, not a general licence for powers of attorney.",
+   "position": "cautious",
+   "open_note": "No authority decides whether an electronic power of attorney can be effective on the general law once Part 2 is unavailable.",
+   "cites": [
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Mental Capacity Act ss 12A and 12B",
+     "url": "https://sso.agc.gov.sg/Act/MCA2008?ProvIds=pr2-,pr10A-,pr10B-,pr10C-,pr10D-,pr11-,pr12-,pr12A-,pr12B-,pr13-,pr14-,pr15-,pr15A-,pr16-,pr16A-,pr17-,Sc1-#pr12A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S045",
+    "S047",
+    "M10",
+    "M40"
+   ],
+   "support": [
+    {
+     "quote": "that requirement is met by an electronic record in the electronic transaction system if",
+     "from": "mca_extract.txt"
+    },
+    {
+     "quote": "performance or enforcement of an indenture, declaration of trust or power of attorney",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-02",
+   "pre": "A company director wants to sign an ordinary power of attorney electronically, using",
+   "a": "the platform's click signature",
+   "b": "a Sign with Singpass digital signature",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both are effective under section 8, because the exclusion covers only powers of attorney that must be executed as deeds.",
+     "right": false,
+     "why_not": "Item 2 excludes powers of attorney whether or not the particular one is a deed."
+    },
+    {
+     "text": "Both work because section 11 gives effect to an appointment made electronically, leaving only proof of who signed.",
+     "right": false,
+     "why_not": "Section 11 is in Part 2, which is disapplied for powers of attorney."
+    },
+    {
+     "text": "The exclusion turns on the kind of document, a power of attorney, so it applies whatever signature technology is used.",
+     "right": true
+    }
+   ],
+   "advice_a": "Sign it in wet ink, and expect banks and registries to ask for the original.",
+   "advice_b": null,
+   "law": "Part 2 cannot be relied on for rules requiring writing or signature for a power of attorney. Secure status gives proof presumptions only, and does not lift the exclusion.",
+   "takeaway": "Stronger authentication does not lift a subject-matter exclusion.",
+   "position": "cautious",
+   "open_note": "No authority decides whether an electronic power of attorney can be effective on the general law once Part 2 is unavailable.",
+   "cites": [
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 19",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S045",
+    "M10",
+    "M19"
+   ],
+   "support": [
+    {
+     "quote": "performance or enforcement of an indenture, declaration of trust or power of attorney",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-03",
+   "pre": "A shareholder signs on a platform a declaration that she holds, on trust for her son,",
+   "a": "her shares in a family company",
+   "b": "her apartment in Singapore",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A trust of shares needs a deed and so is excluded, while a trust of an apartment needs only signed writing.",
+     "right": false,
+     "why_not": "It is the apartment that carries a writing rule under CLA section 7(1)."
+    },
+    {
+     "text": "A declaration for a child is a resulting trust for shares, but an express one for an apartment.",
+     "right": false,
+     "why_not": "A declared trust is express, whatever the property."
+    },
+    {
+     "text": "Trusts of land need signed writing and are excluded; no writing rule was found for shares.",
+     "right": true
+    }
+   ],
+   "advice_a": "Accept the platform declaration, keeping the signed record; check certainty of intention, subject matter and objects.",
+   "advice_b": "Do not rely on the platform. Have her sign the land trust in wet ink.",
+   "law": "CLA s 7(1) requires trusts of immovable property to be proved by signed writing; First Schedule item 2 disapplies Part 2. No statutory writing rule was found for trusts of shares.",
+   "takeaway": "Ask what is held on trust before asking how it was signed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 7",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S024",
+    "S025",
+    "M09"
+   ],
+   "support": [
+    {
+     "quote": "A declaration of trust respecting any immovable property or any interest in such property must be manifested and proved by some writing signed",
+     "from": "cla_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-04",
+   "pre": "Messages between friends show money paid towards a flat registered in one name. The claim is that a trust",
+   "a": "was expressly declared by those messages",
+   "b": "arises because the payment was not a gift",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Resulting and constructive trusts arise without any signed writing, and they are expressly carved out of the trust exclusion.",
+     "right": true
+    },
+    {
+     "text": "Messages can prove an express trust of land, while a resulting trust cannot be proved by messages at all.",
+     "right": false,
+     "why_not": "A resulting trust needs no writing, so messages may be part of its evidence."
+    },
+    {
+     "text": "A trust from payment is a disposition under section 7(2), so it needs the registered owner's signed writing.",
+     "right": false,
+     "why_not": "Trusts arising by operation of law are excluded from the writing requirements."
+    }
+   ],
+   "advice_a": "Treat the writing requirement as live: assess CLA s 7(1) on its own terms, and plead a resulting trust in the alternative.",
+   "advice_b": "Plead the resulting trust, and preserve payment records and messages.",
+   "law": "CLA s 7(1) requires signed writing for an express trust of land; s 7(3) excludes resulting, implied and constructive trusts, which the item 2 exception also leaves in the Act.",
+   "takeaway": "Plead the trust that does not need a signature.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 7",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S026",
+    "S024",
+    "M09"
+   ],
+   "support": [
+    {
+     "quote": "This section does not affect the creation or operation of resulting, implied or constructive trusts",
+     "from": "cla_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-05",
+   "pre": "A platform-signed sale agreement between two companies, not concerning land, contains",
+   "a": "no trust provision",
+   "b": "a clause holding sale proceeds on trust pending completion",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The clause and the plain version both need wet ink, because any commercial sale agreement may give rise to an implied trust.",
+     "right": false,
+     "why_not": "Implied trusts are outside the writing rules, and no trust of land arises here."
+    },
+    {
+     "text": "No writing or signature rule was found for a trust of money, so the exclusion has nothing to bite on.",
+     "right": true
+    },
+    {
+     "text": "Both are fine because section 7(3) of the Civil Law Act takes every trust in a commercial contract outside the exclusion.",
+     "right": false,
+     "why_not": "Section 7(3) covers resulting, implied and constructive trusts, not express ones."
+    }
+   ],
+   "advice_a": "Sign on the platform, and check the clause shows certain intention, subject matter and objects.",
+   "advice_b": null,
+   "law": "First Schedule item 2 disapplies Part 2 for rules requiring writing or signature for declarations of trust. CLA s 7(1) covers land only; no rule was found for trusts of money.",
+   "takeaway": "An excluded label matters only where some rule requires writing or signature.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 7",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S050",
+    "M09"
+   ],
+   "support": [
+    {
+     "quote": "A declaration of trust respecting any immovable property",
+     "from": "cla_current.txt"
+    },
+    {
+     "quote": "performance or enforcement of an indenture, declaration of trust or power of attorney",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-06",
+   "pre": "A testator signs a will on a platform. Her two witnesses add electronic signatures after watching",
+   "a": "in the same room",
+   "b": "by video call",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Wills are excluded from Part 2, and neither platform version is a safe way to meet the Wills Act.",
+     "right": true
+    },
+    {
+     "text": "Video witnessing is valid because section 8 recognises electronic signatures made by any reliable method, wherever the signers are.",
+     "right": false,
+     "why_not": "Section 8 is in Part 2, which does not apply to wills."
+    },
+    {
+     "text": "Both wills are good if the testator's signature is secure, since the presumption under section 19(2) replaces the witnesses' presence.",
+     "right": false,
+     "why_not": "Part 2, including the presumptions, does not apply to wills."
+    }
+   ],
+   "advice_a": "Re-execute on paper in wet ink, with two witnesses physically present together.",
+   "advice_b": null,
+   "law": "First Schedule item 1 disapplies Part 2 for wills. Wills Act s 6 requires writing, signature at the end, and two witnesses present together who subscribe in the testator's presence.",
+   "takeaway": "No screen-signed will is worth testing.",
+   "position": "cautious",
+   "open_note": "No authority located decides whether an electronically made will can satisfy Wills Act s 6.",
+   "cites": [
+    {
+     "label": "Wills Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/WA1838?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S040",
+    "M07"
+   ],
+   "support": [
+    {
+     "quote": "signature shall be made or acknowledged by the testator as the signature to his will or codicil in the presence of 2 or more witnesses present at the same time",
+     "from": "wills_act_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-07",
+   "pre": "A client wants to leave her car to a niece. She sends her solicitor",
+   "a": "an email with her typed name",
+   "b": "a paper codicil signed before two witnesses together",
+   "post": ". She dies the next week.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An unwitnessed email cannot satisfy the Wills Act, and the Act gives no help with wills.",
+     "right": true
+    },
+    {
+     "text": "The email can take effect as a signed codicil under section 8, while the paper one fails without a secure signature.",
+     "right": false,
+     "why_not": "Wills are excluded from Part 2, and the Wills Act asks for two witnesses, not a secure signature."
+    },
+    {
+     "text": "An email can take effect as a gift on death if clearly worded, while a codicil is needed only to revoke a will.",
+     "right": false,
+     "why_not": "A gift to take effect on death must meet the Wills Act."
+    }
+   ],
+   "advice_a": "Treat the email as evidence of instructions only; do not administer the estate on it.",
+   "advice_b": "Treat the codicil as capable of taking effect, after checking the other Wills Act requirements.",
+   "law": "Wills Act s 6 requires writing, signature at the foot or end, and two witnesses present at the same time. First Schedule item 1 disapplies Part 2 for wills.",
+   "takeaway": "Instructions by email are not a codicil.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Wills Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/WA1838?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S041",
+    "S042",
+    "M07"
+   ],
+   "support": [
+    {
+     "quote": "signature shall be made or acknowledged by the testator as the signature to his will or codicil in the presence of 2 or more witnesses present at the same time",
+     "from": "wills_act_current.txt"
+    },
+    {
+     "quote": "No will shall be valid unless it is in writing and executed in the manner mentioned in subsection (2).",
+     "from": "wills_act_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-08",
+   "pre": "A lasting power of attorney is being made in OPG Online. The certificate issuer witnesses the donor",
+   "a": "in person",
+   "b": "by live video",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "In-person witnessing suffices for any signer, while video suffices only if both are using a Singapore certificate.",
+     "right": false,
+     "why_not": "No certificate condition makes video presence available for lasting powers."
+    },
+    {
+     "text": "Remote witnessing for lasting powers is not shown to be in force; current practice requires physical presence.",
+     "right": true
+    },
+    {
+     "text": "Video is barred only for donors over a certain age, so in-person witnessing is the safe choice for them.",
+     "right": false,
+     "why_not": "No age rule is involved; remote witnessing is not shown to be in force at all."
+    }
+   ],
+   "advice_a": "Proceed: deed statement, secure signature, witness and certificate, then apply to register.",
+   "advice_b": "Do not certify by video. Arrange physical attendance, and check the current OPG position.",
+   "law": "MCA First Schedule requires execution in the presence of a witness who is the certificate issuer. Remote witnessing provisions were enacted in 2025 but not in the current text located.",
+   "takeaway": "Electronic lasting power, physical witness.",
+   "position": "cautious",
+   "open_note": "Remote witnessing for lasting powers was legislated but no commencement was located.",
+   "cites": [
+    {
+     "label": "Mental Capacity Act First Schedule para 1",
+     "url": "https://sso.agc.gov.sg/Act/MCA2008?ProvIds=pr2-,pr10A-,pr10B-,pr10C-,pr10D-,pr11-,pr12-,pr12A-,pr12B-,pr13-,pr14-,pr15-,pr15A-,pr16-,pr16A-,pr17-,Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Mental Capacity Act ss 12A and 12B",
+     "url": "https://sso.agc.gov.sg/Act/MCA2008?ProvIds=pr2-,pr10A-,pr10B-,pr10C-,pr10D-,pr11-,pr12-,pr12A-,pr12B-,pr13-,pr14-,pr15-,pr15A-,pr16-,pr16A-,pr17-,Sc1-#pr12A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S047",
+    "S048",
+    "M40",
+    "M32"
+   ],
+   "support": [
+    {
+     "quote": "P’s signature is attested by a witness who witnesses P’s execution of the electronic record",
+     "from": "mca_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-09",
+   "pre": "An electronic lasting power of attorney without the statement that it is intended as a deed was made in OPG Online",
+   "a": "on 10 December 2023",
+   "b": "on 10 February 2024",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The later instrument is saved because section 12A applied by then, while the earlier one predates it and needs validation.",
+     "right": false,
+     "why_not": "Section 12B saves only the window ending 4 January 2024; the later one falls outside it."
+    },
+    {
+     "text": "The earlier instrument is valid because electronic ones needed no deed statement until January 2024.",
+     "right": false,
+     "why_not": "The requirement applied; the earlier one is saved by validation, not by its absence."
+    },
+    {
+     "text": "The statutory validation covers only instruments made within a fixed window ending 4 January 2024.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell the client it is not invalid for that omission alone; confirm the other requirements.",
+   "advice_b": "Do not rely on section 12B. Advise a fresh lasting power with the statement, while the donor has capacity.",
+   "law": "MCA s 12B saves instruments made 14 November 2022 to 4 January 2024, otherwise compliant with s 12A, from invalidity for lack of the deed statement.",
+   "takeaway": "Check the making date to the day.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Mental Capacity Act ss 12A and 12B",
+     "url": "https://sso.agc.gov.sg/Act/MCA2008?ProvIds=pr2-,pr10A-,pr10B-,pr10C-,pr10D-,pr11-,pr12-,pr12A-,pr12B-,pr13-,pr14-,pr15-,pr15A-,pr16-,pr16A-,pr17-,Sc1-#pr12A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S049",
+    "M40"
+   ],
+   "support": [
+    {
+     "quote": "the instrument was made between 14 November 2022 and 4 January 2024 (both dates inclusive)",
+     "from": "mca_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-10",
+   "pre": "A lasting power of attorney was made in OPG Online in June 2023, otherwise properly. It",
+   "a": "states on its face it is a deed",
+   "b": "omits the statement that it is a deed",
+   "post": ". The family asks whether it stands.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Either way it stands, because OPG Online deems every instrument made through it to be a deed.",
+     "right": false,
+     "why_not": "Section 12A sets conditions including the face statement; the answer for the omission is section 12B."
+    },
+    {
+     "text": "Either way it stands only as a power of attorney, so it must be re-executed before any deed is signed.",
+     "right": false,
+     "why_not": "An instrument in order under section 12A, or saved by section 12B, is not invalid as a deed."
+    },
+    {
+     "text": "Parliament has validated instruments made in that period that lack only the statement on their face that they are deeds.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell the family it does not fail for want of that statement, subject to the other requirements.",
+   "advice_b": null,
+   "law": "MCA s 12B: an instrument made between 14 November 2022 and 4 January 2024 in compliance with s 12A, except the face statement, is not invalid as a deed for that reason.",
+   "takeaway": "A missing deed statement from that window has been cured.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Mental Capacity Act ss 12A and 12B",
+     "url": "https://sso.agc.gov.sg/Act/MCA2008?ProvIds=pr2-,pr10A-,pr10B-,pr10C-,pr10D-,pr11-,pr12-,pr12A-,pr12B-,pr13-,pr14-,pr15-,pr15A-,pr16-,pr16A-,pr17-,Sc1-#pr12A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S049",
+    "M40"
+   ],
+   "support": [
+    {
+     "quote": "is not invalid as a deed by reason only that the electronic record does not state on its face that it is intended to be a deed",
+     "from": "mca_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-poa-11",
+   "pre": "A buyer's money went towards property registered in a relative's name, and the facts support a resulting trust. Their exchange of messages",
+   "a": "is signed with typed names",
+   "b": "is unsigned",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A resulting trust arises by operation of law, so its proof does not depend on any writing or signature at all.",
+     "right": true
+    },
+    {
+     "text": "Both depend on a memorandum, so the messages help only if section 8 shows the sender intended to sign them.",
+     "right": false,
+     "why_not": "Section 7(3) takes resulting trusts outside the writing requirement altogether."
+    },
+    {
+     "text": "Both are barred by item 2, so neither exchange can be relied on to prove any trust over property.",
+     "right": false,
+     "why_not": "Item 2 expressly excepts resulting, implied and constructive trusts."
+    }
+   ],
+   "advice_a": "Pursue the resulting trust, preserving the messages and the payment trail.",
+   "advice_b": null,
+   "law": "CLA s 7(3): the writing requirements do not affect resulting, implied or constructive trusts. First Schedule item 2 excepts them.",
+   "takeaway": "For resulting trusts, the money trail matters more than the signature.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 7",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S026",
+    "M09"
+   ],
+   "support": [
+    {
+     "quote": "This section does not affect the creation or operation of resulting, implied or constructive trusts",
+     "from": "cla_current.txt"
+    },
+    {
+     "quote": "an implied, constructive or resulting trust",
+     "from": "eta_current.txt"
+    }
+   ]
+  }
+ ]
+}

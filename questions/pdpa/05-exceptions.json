@@ -1,0 +1,1194 @@
+{
+ "topic": "exceptions",
+ "title": "Exceptions to consent",
+ "blurb": "Which exception fits, what it demands, and how far it reaches.",
+ "questions": [
+  {
+   "id": "pdpa-exceptions-01",
+   "pre": "A bank cannot reach a customer and discloses his details without consent",
+   "a": "so paramedics can respond to his collapse",
+   "b": "so a partner bank can freeze a suspected scam",
+   "post": ". Assume an exception applies.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Neither carries a follow-up duty, as an exception from consent also removes notification.",
+     "right": false,
+     "why_not": "The clearly-in-interest paragraph requires notification."
+    },
+    {
+     "text": "Acting clearly in his interests outside an emergency carries a duty to tell him afterwards.",
+     "right": true
+    },
+    {
+     "text": "Every disclosure without consent must be notified to the individual as soon as practicable.",
+     "right": false,
+     "why_not": "Later notification is a condition of particular paragraphs only."
+    }
+   ],
+   "advice_a": "Disclose what the response needs and record why; the emergency paragraph sets no later notice step.",
+   "advice_b": "Disclose only what is needed, and notify him of the disclosure and its purpose as soon as practicable.",
+   "law": "Para 1 (clearly in the individual's interests) requires notifying the individual and the purpose as soon as practicable. Para 2 (emergency threatening life, health or safety) has no such express condition.",
+   "takeaway": "The vital interests paragraphs are not interchangeable.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 1 paras 1–2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M20",
+    "S055"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must, as soon as is practicable, notify the individual of the collection, use or disclosure",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "is necessary to respond to an emergency that threatens the life, health or safety of the individual or another individual.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-02",
+   "pre": "A hotel discloses a guest's room number and movements to emergency responders because someone's life is in danger. The person at risk is",
+   "a": "the guest himself",
+   "b": "a stranger he has threatened",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The ground protects the individual's own vital interests, so another's danger needs his consent.",
+     "right": false,
+     "why_not": "The paragraph refers expressly to another individual."
+    },
+    {
+     "text": "A threat to a third party permits disclosure to the police but not to other responders.",
+     "right": false,
+     "why_not": "The paragraph does not confine recipients to police."
+    },
+    {
+     "text": "The emergency ground covers a threat to the individual or to another individual.",
+     "right": true
+    }
+   ],
+   "advice_a": "Disclose what responding to the emergency needs; you do not need the guest's consent.",
+   "advice_b": null,
+   "law": "No consent is needed where necessary to respond to an emergency that threatens the life, health or safety of the individual or another individual.",
+   "takeaway": "The person in danger need not be the person whose data it is.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 1 para 2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M20",
+    "S056"
+   ],
+   "support": [
+    {
+     "quote": "is necessary to respond to an emergency that threatens the life, health or safety of the individual or another individual.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-03",
+   "pre": "A warehouse worker is badly injured. The employer wants to use his records to send his sister",
+   "a": "news that he is in hospital",
+   "b": "news of his injury and his appraisal history",
+   "post": ". He cannot be asked.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Once next of kin may be contacted, relevant employment records may be shared with her.",
+     "right": false,
+     "why_not": "The paragraph is limited to the purpose of contacting."
+    },
+    {
+     "text": "The next-of-kin ground covers contacting them, not handing over the file.",
+     "right": true
+    },
+    {
+     "text": "His incapacity lets his sister consent to any disclosure made for his benefit.",
+     "right": false,
+     "why_not": "Kinship does not itself confer authority to consent."
+    }
+   ],
+   "advice_a": "Contact her, sharing only what the contact requires.",
+   "advice_b": "Send the contact message only; do not include appraisal history.",
+   "law": "Collection, use or disclosure without consent is allowed for contacting the next-of-kin or a friend of an injured, ill or deceased individual.",
+   "takeaway": "Permission to contact is not permission to share the file.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 1 para 4",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M20",
+    "S058"
+   ],
+   "support": [
+    {
+     "quote": "is for the purpose of contacting the next‑of‑kin or a friend of any injured, ill or deceased individual.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-04",
+   "pre": "A restaurant wants to post photos its staff took of a family celebrating",
+   "a": "in the open main dining area",
+   "b": "in a private room they booked",
+   "post": ", without asking them.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A booked private room is not open to the public, even inside a public restaurant.",
+     "right": true
+    },
+    {
+     "text": "A room visible from the dining area is observed in public, so photos there are public too.",
+     "right": false,
+     "why_not": "Visibility does not make a booked private room open to the public."
+    },
+    {
+     "text": "Neither is public, because a restaurant is private property with paying guests.",
+     "right": false,
+     "why_not": "Private ownership or payment does not by itself close a place to the public."
+    }
+   ],
+   "advice_a": "The publicly available data exception can apply; keep the use reasonable and consider a notice.",
+   "advice_b": "Do not rely on public availability; notify the family and obtain consent before posting.",
+   "law": "Publicly available data includes what can be observed by reasonably expected means at a location open to the public. The PDPC's view is that a private event in a booked room is not open to the public.",
+   "takeaway": "Private spaces exist inside public places.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), publicly available",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA First Schedule Pt 2 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, publicly available data",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M21",
+    "M67",
+    "S131"
+   ],
+   "support": [
+    {
+     "quote": "The Commission recognises that there can be private spaces within public spaces.",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "can be observed by reasonably expected means at a location or an event",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-05",
+   "pre": "A recruiter copied a candidate's details from a profile open to anyone. When the recruiter uses them, the profile is",
+   "a": "still open to anyone",
+   "b": "now restricted to friends",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Restricting a profile operates as withdrawal for data earlier taken from it.",
+     "right": false,
+     "why_not": "Nothing was collected on consent, and availability is judged at collection."
+    },
+    {
+     "text": "The recruiter must confirm the profile is still open before each new use.",
+     "right": false,
+     "why_not": "The PDPC does not require repeated re-checking."
+    },
+    {
+     "text": "Availability is judged when the data was collected, in the PDPC's view.",
+     "right": true
+    }
+   ],
+   "advice_a": "The public data exception still supports use, provided you can show it was public at collection and the purpose is reasonable.",
+   "advice_b": null,
+   "law": "The PDPC's position is that data publicly available at the point of collection may be used and disclosed under the corresponding exceptions even if no longer public when used.",
+   "takeaway": "Keep evidence of what was public on the day you took it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 2 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, publicly available data",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M21",
+    "S061"
+   ],
+   "support": [
+    {
+     "quote": "data in question was publicly available at the point of collection, organisations will",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-06",
+   "pre": "A mall operator photographs shoppers at a festive event in its atrium for publicity. Entry to the event is",
+   "a": "free to anyone walking by",
+   "b": "by paid ticket sold to anyone",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A ticketed event is private, so attendees must consent or be deemed to consent.",
+     "right": false,
+     "why_not": "A paid event may still be open to the public."
+    },
+    {
+     "text": "Photographs of identifiable people are never publicly available without their consent.",
+     "right": false,
+     "why_not": "Data reasonably observed at a public event falls within the definition."
+    },
+    {
+     "text": "A fee does not by itself stop an event being open to the public.",
+     "right": true
+    }
+   ],
+   "advice_a": "The publicly available data exception can apply; post notices and keep the use reasonable.",
+   "advice_b": null,
+   "law": "Data observed by reasonably expected means at an event open to the public is publicly available. The PDPC's view is that a fee does not by itself stop an event being open to the public.",
+   "takeaway": "Ask who can get in, not whether they pay.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), publicly available",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, open to the public",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M21",
+    "M67"
+   ],
+   "support": [
+    {
+     "quote": "entered only upon payment of a fee by a member of the public may be considered",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-07",
+   "pre": "A foundation gathers information about an applicant without consent in order to",
+   "a": "decide whether she gets a bursary",
+   "b": "build a screening list against application fraud",
+   "post": ". No assessment has been done.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Both are evaluative purposes, since each assesses whether the applicant should be trusted.",
+     "right": false,
+     "why_not": "Evaluative purpose is a defined list that does not include fraud screening."
+    },
+    {
+     "text": "Each needs a legitimate interests assessment before any information is collected.",
+     "right": false,
+     "why_not": "The assessment attaches to the general paragraph, not the evaluative one."
+    },
+    {
+     "text": "Evaluative purposes stand alone; general legitimate interests carries preconditions.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed with what is necessary for the decision; this exception does not require a legitimate interests assessment.",
+   "advice_b": "Stop until you have done the legitimate interests assessment, applied mitigation and made reliance known.",
+   "law": "Evaluative purposes (Part 3 para 2) include suitability for awards and need only necessity. General legitimate interests (para 1) needs a prior assessment, mitigation, balancing and reasonable access to information about reliance.",
+   "takeaway": "Specific exceptions do not import the legitimate interests paperwork.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 paras 1–2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 2(1), evaluative purpose",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, legitimate interests",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M27",
+    "M26",
+    "S067"
+   ],
+   "support": [
+    {
+     "quote": "for the awarding of contracts, awards, bursaries, scholarships, honours or other similar benefits",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "conduct an assessment, before collecting, using or disclosing the personal data",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-08",
+   "pre": "A platform screens accounts for fraud, relying on a properly assessed legitimate interests exception. A user",
+   "a": "says nothing about it",
+   "b": "writes that she refuses consent",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Processing that does not rest on consent is not ended by refusing it.",
+     "right": true
+    },
+    {
+     "text": "A refusal is a withdrawal, so processing must stop once reasonable notice has run.",
+     "right": false,
+     "why_not": "Withdrawal does not affect processing authorised without consent."
+    },
+    {
+     "text": "Her objection tips the balancing test, so reliance ends for her account.",
+     "right": false,
+     "why_not": "No rule makes an objection decisive."
+    }
+   ],
+   "advice_a": "Continue the screening as assessed; answer her and explain the reliance.",
+   "advice_b": null,
+   "law": "Withdrawal requires cessation unless collection, use or disclosure without consent is required or authorised under the Act or other written law (s 16(4)).",
+   "takeaway": "You cannot withdraw a consent that was never the basis.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 16(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA First Schedule Pt 3 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M26",
+    "M18"
+   ],
+   "support": [
+    {
+     "quote": "unless such collection, use or disclosure (as the case may be) without the individual’s consent is required or authorised under this Act or other written law.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-09",
+   "pre": "An employer collects records without consent to investigate a suspected false expense claim. It",
+   "a": "has reported the matter to police",
+   "b": "has made no police report",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The exception applies once a report is made, as only then are there proceedings.",
+     "right": false,
+     "why_not": "Investigation and proceedings are separate limbs."
+    },
+    {
+     "text": "An internal inquiry into a breach of agreement or law already qualifies.",
+     "right": true
+    },
+    {
+     "text": "Without a police report the employer must fall back on consent in the employment contract.",
+     "right": false,
+     "why_not": "An investigation of a suspected breach qualifies on its own."
+    }
+   ],
+   "advice_a": "Proceed: collect what the investigation reasonably needs and keep it to that purpose.",
+   "advice_b": null,
+   "law": "Investigation means an investigation relating to a breach of an agreement, a contravention of written law or professional rules, or conduct that may result in a legal remedy. Necessary processing needs no consent.",
+   "takeaway": "No police report is needed to investigate.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), investigation",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA First Schedule Pt 3 para 3",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M28",
+    "S068"
+   ],
+   "support": [
+    {
+     "quote": "a circumstance or conduct that may result in a remedy or relief being available under any law",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "is necessary for any investigation or proceedings.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-10",
+   "pre": "A clinic is owed money by a patient. Without consent, it sends the debt details to",
+   "a": "a collection agency acting for it",
+   "b": "the patient's employer",
+   "post": "to get paid.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exception covers any disclosure reasonably likely to secure payment of a genuine debt.",
+     "right": false,
+     "why_not": "The test is necessity, not usefulness as pressure."
+    },
+    {
+     "text": "The exception reaches only what is necessary to recover the debt.",
+     "right": true
+    },
+    {
+     "text": "Disclosure to the employer is permitted if the debt is admitted and long overdue.",
+     "right": false,
+     "why_not": "Age and admission do not make it necessary."
+    }
+   ],
+   "advice_a": "Send what the agency needs to recover the debt, and bind it to that purpose.",
+   "advice_b": "Do not send it; pursue the patient directly or through lawful recovery steps.",
+   "law": "No consent is needed where collection, use or disclosure is necessary for the organisation to recover a debt the individual owes it.",
+   "takeaway": "Recovery, yes; leverage, no.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 4",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M29",
+    "S069"
+   ],
+   "support": [
+    {
+     "quote": "to recover a debt owed by the individual to the organisation",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-11",
+   "pre": "A company gives its external lawyers staff records, without consent, to get legal advice. The advice concerns",
+   "a": "a claim already filed against it",
+   "b": "a restructuring with no dispute yet",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Without proceedings there is no legal basis, so the restructuring advice needs consent.",
+     "right": false,
+     "why_not": "The legal services ground does not require a dispute."
+    },
+    {
+     "text": "Legal privilege takes the files outside the Act once the lawyers receive them.",
+     "right": false,
+     "why_not": "Privilege is not an exclusion from the Act; an exception authorises the disclosure."
+    },
+    {
+     "text": "Obtaining legal services is its own ground, dispute or no dispute.",
+     "right": true
+    }
+   ],
+   "advice_a": "Send the records the advice actually requires; no consent is needed for that disclosure.",
+   "advice_b": null,
+   "law": "No consent is needed where necessary for the organisation to obtain legal services. The paragraph is not tied to any investigation or proceedings.",
+   "takeaway": "Legal services stands apart from investigations.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 5",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M30",
+    "S070"
+   ],
+   "support": [
+    {
+     "quote": "or for the organisation to obtain legal services.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-12",
+   "pre": "A finance company member receives a report on a loan applicant from a credit bureau that",
+   "a": "holds the licence the law requires",
+   "b": "lacks a licence the law requires",
+   "post": ". No consent was taken.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The member may rely on any credit report obtained in good faith for a real loan application.",
+     "right": false,
+     "why_not": "The paragraph is disapplied for an unlicensed bureau."
+    },
+    {
+     "text": "A bureau that needs a licence and has none cannot support the exception.",
+     "right": true
+    },
+    {
+     "text": "The licence goes to the bureau's own compliance and does not affect the member's use.",
+     "right": false,
+     "why_not": "The statute expressly removes the exception."
+    }
+   ],
+   "advice_a": "You may rely on the credit report exception for that transaction.",
+   "advice_b": "Do not rely on that exception; obtain consent or find another lawful basis before using the report.",
+   "law": "The credit report paragraph does not apply to a credit bureau that is required by other written law to be licensed and does not hold the licence.",
+   "takeaway": "Check the bureau's licence before relying on its report.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 6",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M31",
+    "S071"
+   ],
+   "support": [
+    {
+     "quote": "Sub‑paragraph (1) does not apply to a credit bureau that, being required to obtain a licence under any other written law, does not hold such a licence.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-13",
+   "pre": "Without consent, a story naming an ex-director's family details is published for readers by",
+   "a": "a licensed newspaper company's newsroom",
+   "b": "a property developer's communications team",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exception belongs to defined news organisations, not to anyone who publishes.",
+     "right": true
+    },
+    {
+     "text": "Publishing matters of public interest is news activity, so either publisher qualifies.",
+     "right": false,
+     "why_not": "Both the organisation and the activity must meet the definitions."
+    },
+    {
+     "text": "Family details fall outside the news exception even for a newspaper, as private matters.",
+     "right": false,
+     "why_not": "The paragraph contains no private matter carve-out."
+    }
+   ],
+   "advice_a": "The news organisation exception covers publication solely for news activity; other legal duties still apply.",
+   "advice_b": "Do not rely on the news exception; find consent or another exception before publishing.",
+   "law": "The exception applies to a news organisation solely for its news activity. News organisation is defined by reference to broadcasting, newswire and newspaper publication and licensing.",
+   "takeaway": "A corporate newsroom is not a news organisation.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 2 paras 5–6",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M25",
+    "S065"
+   ],
+   "support": [
+    {
+     "quote": "is collected, used or disclosed (as the case may be) by a news organisation solely for its news activity.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-14",
+   "pre": "A firm's heritage project wants to publish, without consent, a named former employee's",
+   "a": "long-service award",
+   "b": "dismissal for dishonesty",
+   "post": ", from forty-year-old files.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The historical ground fails where a reasonable person would find the data too sensitive.",
+     "right": true
+    },
+    {
+     "text": "Forty-year-old employment files are historical, so both may be published for heritage.",
+     "right": false,
+     "why_not": "Sensitivity at the proposed time remains a condition."
+    },
+    {
+     "text": "Neither may be published until the data is a hundred years old or ten years after death.",
+     "right": false,
+     "why_not": "The historical exception can apply earlier."
+    }
+   ],
+   "advice_a": "Publish for the historical project if that is its sole purpose.",
+   "advice_b": "Do not publish it identifiably without consent; anonymise or leave it out.",
+   "law": "Data may be handled solely for archival or historical purposes without consent if a reasonable person would not consider it too sensitive to the individual at the proposed time.",
+   "takeaway": "History does not neutralise sensitivity.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 2 para 4",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M24",
+    "S064"
+   ],
+   "support": [
+    {
+     "quote": "if a reasonable person would not consider the personal data to be too sensitive to the individual to be collected, used or disclosed",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-15",
+   "pre": "A police officer asks a gym for a member's visit log, citing no compulsory power. He produces",
+   "a": "a letter signed by himself",
+   "b": "certification signed by his agency's head",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Police may receive records only under a written law or court order that compels it.",
+     "right": false,
+     "why_not": "The Second Schedule provides a voluntary route on written authorisation."
+    },
+    {
+     "text": "That paragraph needs written authorisation from the head, director or similar rank.",
+     "right": true
+    },
+    {
+     "text": "A written request from the investigating officer is enough for a law enforcement purpose.",
+     "right": false,
+     "why_not": "The paragraph specifies who must sign and what is certified."
+    }
+   ],
+   "advice_a": "Do not rely on the law enforcement paragraph; ask for the required authorisation or establish another route first.",
+   "advice_b": "Verify the agency is prescribed and the document genuine, then disclose what it certifies as necessary.",
+   "law": "Disclosure without consent to a prescribed law enforcement agency officer needs production of written authorisation signed by its head, director or similar rank, certifying necessity. Other routes have their own conditions.",
+   "takeaway": "Check the signatory before you hand over.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Second Schedule Pt 3 Div 1 para 4",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M44",
+    "S072"
+   ],
+   "support": [
+    {
+     "quote": "upon production of written authorisation signed by the head or director of that prescribed law enforcement agency or a person of a similar rank",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-16",
+   "pre": "A utility contractor gives an authority details of staff and site residents, without consent, to help",
+   "a": "restore a disrupted water supply",
+   "b": "win an overseas supply tender",
+   "post": ". The details are needed for the task.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "National interest needs a Minister's certificate before an organisation may rely on it.",
+     "right": false,
+     "why_not": "A certificate is conclusive evidence in case of doubt, not a precondition."
+    },
+    {
+     "text": "National interest includes keeping essential services running, not a firm's sales.",
+     "right": true
+    },
+    {
+     "text": "National interest includes winning strategic overseas business for Singapore.",
+     "right": false,
+     "why_not": "The statutory words do not extend to ordinary commercial gain."
+    }
+   ],
+   "advice_a": "The national interest exception can apply; disclose only what the restoration needs.",
+   "advice_b": "Obtain consent or find another basis; a commercial win is not shown to be national interest.",
+   "law": "No consent is needed where disclosure is in the national interest, which includes national defence, national and public security, essential services and international affairs.",
+   "takeaway": "Commercial value and national interest are different things.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 2 para 2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 2(1), national interest",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M22"
+   ],
+   "support": [
+    {
+     "quote": "“national interest” includes national defence, national security, public security, the maintenance of essential services and the conduct of international affairs;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-17",
+   "pre": "A photographer takes candid portraits of identifiable people at work and play, without their consent, intending them for",
+   "a": "a solely artistic exhibition",
+   "b": "the exhibition and a client's adverts",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A work of real artistic merit keeps the exception even when also used commercially.",
+     "right": false,
+     "why_not": "The test is sole purpose, not artistic quality."
+    },
+    {
+     "text": "Portraits taken in public are publicly available, so either use needs no consent.",
+     "right": false,
+     "why_not": "The facts do not say they were taken in public; this turns on the artistic purpose."
+    },
+    {
+     "text": "The artistic exception applies only where the purpose is solely artistic or literary.",
+     "right": true
+    }
+   ],
+   "advice_a": "The artistic purposes exception can apply to the exhibition; keep use within it.",
+   "advice_b": "Get consent for the portraits; the exception needs a solely artistic or literary purpose.",
+   "law": "Collection, use or disclosure solely for artistic or literary purposes needs no consent (First Schedule Part 2 para 3).",
+   "takeaway": "One commercial purpose spoils 'solely'.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 2 para 3",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M23"
+   ],
+   "support": [
+    {
+     "quote": "The collection, use or disclosure (as the case may be) of personal data about an individual is solely for artistic or literary purposes.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-18",
+   "pre": "A benefit plan administrator, acting at the settlor's request, uses a beneficiary's contact details without consent to",
+   "a": "pay her entitlement",
+   "b": "offer her its own insurance",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exception covers conferring and administering the benefit, not selling to beneficiaries.",
+     "right": true
+    },
+    {
+     "text": "Legitimate interests covers the offer, as an administrator may develop its business.",
+     "right": false,
+     "why_not": "Direct marketing is not saved by that route."
+    },
+    {
+     "text": "Administering the plan makes her a customer, so related offers follow by deemed consent.",
+     "right": false,
+     "why_not": "A beneficiary has not volunteered data for offers."
+    }
+   ],
+   "advice_a": "Proceed: the exception covers conferring the benefit and administering the plan.",
+   "advice_b": "Do not; obtain consent for the sales approach.",
+   "law": "No consent is needed to confer a benefit under a private trust or benefit plan and administer it at the request of the settlor or plan founder.",
+   "takeaway": "Administer the benefit; do not market to it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 7",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M32"
+   ],
+   "support": [
+    {
+     "quote": "confer an interest or a benefit on the individual under a private trust or benefit plan; and",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-19",
+   "pre": "A consultancy holds an engineer's signed design report, which names him. Without consent, it uses his details in the report to",
+   "a": "query the design with him",
+   "b": "recruit him to another firm",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Use of a work document must be consistent with the purpose it was produced for.",
+     "right": true
+    },
+    {
+     "text": "A signed professional report is publicly available, so the details may be reused.",
+     "right": false,
+     "why_not": "A report held by a client is not thereby publicly available."
+    },
+    {
+     "text": "The work document ground covers any use connected with the engineer's profession.",
+     "right": false,
+     "why_not": "The yardstick is the document's purpose."
+    }
+   ],
+   "advice_a": "The work document exception can apply; stay within the report's purpose.",
+   "advice_b": "Do not rely on it; that use is inconsistent with why the report was produced.",
+   "law": "No consent is needed for data about a person in a document produced for their work or profession, used for purposes consistent with the document's purpose.",
+   "takeaway": "The document's purpose travels with the name.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 9",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M34"
+   ],
+   "support": [
+    {
+     "quote": "is included in a document produced in the course, and for the purposes, of the individual’s employment, business or profession; and",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-20",
+   "pre": "A charity received households' details from a public agency for a relief scheme. Without consent, it uses them to",
+   "a": "deliver the relief scheme",
+   "b": "ask those households for donations",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The agency exception covers any use furthering the recipient's charitable objects.",
+     "right": false,
+     "why_not": "The yardstick is the agency's purpose."
+    },
+    {
+     "text": "Agency data may be used consistently with the purpose for which it was disclosed.",
+     "right": true
+    },
+    {
+     "text": "Data disclosed by a public agency is publicly available in the recipient's hands.",
+     "right": false,
+     "why_not": "Disclosure to one body does not make data public."
+    }
+   ],
+   "advice_a": "Use is permitted where consistent with the agency's disclosure purpose; record that purpose.",
+   "advice_b": "Do not; obtain consent before soliciting them.",
+   "law": "An organisation may collect and use data disclosed by a public agency where consistent with the purpose of the agency's disclosure.",
+   "takeaway": "The agency's purpose is the fence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Second Schedule Pt 1 para 1 and Pt 2 Div 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M42"
+   ],
+   "support": [
+    {
+     "quote": "the use of the personal data by the organisation is consistent with the purpose of the disclosure by the public agency.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-21",
+   "pre": "A school discloses former students' records, without consent, for a policy review of student outcomes. The recipient is",
+   "a": "a public agency",
+   "b": "a private think tank",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The route follows the purpose, so any body doing policy review may receive the records.",
+     "right": false,
+     "why_not": "The paragraph names a public agency."
+    },
+    {
+     "text": "A public interest ground lets the think tank receive them if the review matters.",
+     "right": false,
+     "why_not": "That ground also runs only to public agencies."
+    },
+    {
+     "text": "The policy review route for student data runs to public agencies only.",
+     "right": true
+    }
+   ],
+   "advice_a": "Rely on the policy review route; send what the review needs.",
+   "advice_b": "Find another basis, such as consent or the research conditions, before disclosing.",
+   "law": "Data about current or former students may be disclosed without consent to a public agency for policy formulation or review.",
+   "takeaway": "Check who is asking, not just why.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Second Schedule Pt 3 Div 1 para 2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M43"
+   ],
+   "support": [
+    {
+     "quote": "to a public agency for the purposes of policy formulation or review.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-22",
+   "pre": "A benefit plan administrator, at the request of whoever established the plan, uses a member's details without consent to pay her. The arrangement is",
+   "a": "a private family trust",
+   "b": "a staff benefit plan",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The ground is for private trusts, so a staff plan needs the members' consent.",
+     "right": false,
+     "why_not": "The paragraph includes a benefit plan."
+    },
+    {
+     "text": "The ground names private trusts and benefit plans alike.",
+     "right": true
+    },
+    {
+     "text": "A staff plan is an employment matter, so only the employment ground could cover it.",
+     "right": false,
+     "why_not": "The trust or benefit plan paragraph applies to it in terms."
+    }
+   ],
+   "advice_a": "Proceed with what conferring and administering the benefit requires.",
+   "advice_b": null,
+   "law": "No consent is needed to confer an interest or benefit under a private trust or benefit plan and to administer it at the request of the settlor or person establishing the plan.",
+   "takeaway": "Trust or plan, administration is covered.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 7",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M32"
+   ],
+   "support": [
+    {
+     "quote": "confer an interest or a benefit on the individual under a private trust or benefit plan; and",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-23",
+   "pre": "A consultancy sends a client, without consent, a signed report that names its author, for the very purpose the report was produced. The author wrote it as",
+   "a": "the consultancy's employee",
+   "b": "an independent professional",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only the employee's case is covered, because the consultancy owns that document.",
+     "right": false,
+     "why_not": "Ownership is not the test; the circumstances of production are."
+    },
+    {
+     "text": "The ground covers documents produced for employment, business or profession.",
+     "right": true
+    },
+    {
+     "text": "The ground is for employees' work product, so a freelancer must consent.",
+     "right": false,
+     "why_not": "It names business and profession as well as employment."
+    }
+   ],
+   "advice_a": "Send it for the purpose the report was produced for.",
+   "advice_b": null,
+   "law": "No consent is needed for data in a document produced in the course and for the purposes of the individual's employment, business or profession, used consistently with the document's purpose.",
+   "takeaway": "Employee or freelancer, the work document rule travels.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 9",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M34"
+   ],
+   "support": [
+    {
+     "quote": "is included in a document produced in the course, and for the purposes, of the individual’s employment, business or profession; and",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-exceptions-24",
+   "pre": "A foundation collects information about a candidate from others, without consent, to decide on her. The decision concerns",
+   "a": "the award of a study bursary",
+   "b": "selection for its youth orchestra",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both decisions fall within the Act's listed evaluative purposes.",
+     "right": true
+    },
+    {
+     "text": "The evaluative ground is for employment decisions, so both need her consent.",
+     "right": false,
+     "why_not": "The definition reaches well beyond employment."
+    },
+    {
+     "text": "A bursary is evaluative, but orchestra selection is a talent exercise needing consent.",
+     "right": false,
+     "why_not": "Selection for an artistic purpose is expressly listed."
+    }
+   ],
+   "advice_a": "Collect what the evaluation reasonably needs; no consent is required.",
+   "advice_b": null,
+   "law": "Evaluative purpose includes determining suitability or eligibility for awards, bursaries and similar benefits, and selection for an athletic or artistic purpose.",
+   "takeaway": "Check the definition; more kinds of selection are in it than hiring.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), evaluative purpose",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA First Schedule Pt 3",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M26"
+   ],
+   "support": [
+    {
+     "quote": "for the awarding of contracts, awards, bursaries, scholarships, honours or other similar benefits;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  }
+ ]
+}

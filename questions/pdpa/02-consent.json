@@ -1,0 +1,767 @@
+{
+ "topic": "consent",
+ "title": "Consent and notice",
+ "blurb": "When a yes counts, what it covers, and what happens when it is taken back.",
+ "questions": [
+  {
+   "id": "pdpa-consent-01",
+   "pre": "A gym's sign-up form lets the gym pass members' details to unrelated retailers for their promotions. Agreeing is",
+   "a": "a separate optional box",
+   "b": "a condition of joining",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A service cannot be conditional on consent beyond what providing it reasonably requires.",
+     "right": true
+    },
+    {
+     "text": "Clear notice of the sharing before signing makes a condition of joining acceptable.",
+     "right": false,
+     "why_not": "Notice does not cure a condition beyond what is reasonable to provide the service."
+    },
+    {
+     "text": "The condition fails only if the gym takes payment for members' details from the retailers.",
+     "right": false,
+     "why_not": "Section 14(2)(a) does not turn on payment."
+    }
+   ],
+   "advice_a": "Keep the optional box, unticked, with a clear description; rely on it only for members who tick it.",
+   "advice_b": "Remove the condition: unbundle retailer sharing from membership. Do not rely on consents collected this way.",
+   "law": "An organisation must not require, as a condition of providing a product or service, consent beyond what is reasonable to provide it. Consent so given is not validly given (s 14(2)(a), (3)).",
+   "takeaway": "Compulsory extras produce consents you cannot use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 14(2)–(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, when consent is not validly given",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M07",
+    "S015"
+   ],
+   "support": [
+    {
+     "quote": "as a condition of providing a product or service, require an individual to consent to the collection, use or disclosure of personal data about the individual beyond what is reasonable to provide the product or service to that individual",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-02",
+   "pre": "A supermarket will share shoppers' email addresses with a named brand for its offers. Shoppers must agree in order to",
+   "a": "buy their groceries",
+   "b": "enter a free prize draw",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Email addresses are low sensitivity, so requiring them is reasonable in both settings.",
+     "right": false,
+     "why_not": "The bar on excessive conditions has no low-sensitivity allowance."
+    },
+    {
+     "text": "A condition on an optional incentive is treated differently from one on the service itself.",
+     "right": true
+    },
+    {
+     "text": "A free draw is not a product or service, so the PDPA limits on conditions do not reach it.",
+     "right": false,
+     "why_not": "The PDPC's view turns on the optional nature of the incentive, and other obligations still apply."
+    }
+   ],
+   "advice_a": "Remove the condition; ask for the sharing separately so shoppers can buy without agreeing.",
+   "advice_b": "The draw entry may carry that condition; state the purpose clearly and keep the sharing reasonable.",
+   "law": "Consent cannot be required beyond what is reasonable to provide a product or service. The PDPC's view is that offers, discounts or lucky draws may be conditional on specified data uses, subject to the other obligations.",
+   "takeaway": "A draw can carry conditions that a sale cannot.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 14(2)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, offers and lucky draws",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M07",
+    "S015"
+   ],
+   "support": [
+    {
+     "quote": "lucky draw opportunities to individuals that are conditional on the collection, use or",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-03",
+   "pre": "A lender's application form says applicants' data will be used",
+   "a": "to assess and administer this loan",
+   "b": "for any valid business purpose",
+   "post": ". The lender asks whether it may rely on the form.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Consent needs purposes stated specifically enough for the individual to understand them.",
+     "right": true
+    },
+    {
+     "text": "A broad purpose clause is acceptable if every likely use is in the privacy policy online.",
+     "right": false,
+     "why_not": "The individual must be told the purposes; a valid business purposes formula is not specific enough."
+    },
+    {
+     "text": "Signature shows informed consent, provided the form was not presented as a condition of the loan.",
+     "right": false,
+     "why_not": "Signature does not supply information about purposes the form never stated."
+    }
+   ],
+   "advice_a": "Rely on it for assessing and administering the loan; get fresh consent for anything outside that.",
+   "advice_b": "Rewrite the form to state the actual purposes before collecting; do not rely on the catch-all.",
+   "law": "Consent requires the s 20 information, including purposes. The PDPC's view is that a statement that data may be used for valid business purposes is not sufficiently specific.",
+   "takeaway": "A catch-all purpose clause is not notification.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 14(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 20(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, stating purposes",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M07"
+   ],
+   "support": [
+    {
+     "quote": "would not be considered to have stated a sufficiently specific purpose.",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-04",
+   "pre": "A removals firm's notice states that data is used to carry out the customer's move. The firm's auditors will also see it, which the notice",
+   "a": "mentions",
+   "b": "does not mention",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An unnotified audit use needs deemed consent by notification before the auditors see files.",
+     "right": false,
+     "why_not": "Integral internal governance purposes need not be separately consented to."
+    },
+    {
+     "text": "Internal governance processes integral to the service need not be separately consented to.",
+     "right": true
+    },
+    {
+     "text": "Audit disclosure rests on the legal obligation exception, so the notice must say so.",
+     "right": false,
+     "why_not": "The PDPC treats integral governance as within the service; no exception or wording is required."
+    }
+   ],
+   "advice_a": "No change to the form is needed for audit access; keep the stated service purpose clear and limit auditors to what they need.",
+   "advice_b": null,
+   "law": "The PDPC's view is that an organisation need not specify every activity undertaken to provide a service, or internal corporate governance processes such as allowing auditors access for an audit.",
+   "takeaway": "Notices state purposes, not every internal step.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 20(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, stating purposes",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M07",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "organisation wishes to obtain consent to collect or use personal data for the purpose",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-05",
+   "pre": "An insurance agent needs a client's consent to send her health details to a specialist for a quotation. She gives it",
+   "a": "on a signed form",
+   "b": "over a recorded telephone call",
+   "post": ", after the purpose is explained.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A recorded call gives only deemed consent, which will not stretch to health data.",
+     "right": false,
+     "why_not": "Spoken agreement after explanation is actual consent."
+    },
+    {
+     "text": "The Act does not require writing for consent; what matters is notification and proof.",
+     "right": true
+    },
+    {
+     "text": "Health data is sensitive, so consent must be in writing though ordinary data need not be.",
+     "right": false,
+     "why_not": "The Act sets no separate writing requirement, though proof matters."
+    }
+   ],
+   "advice_a": "Proceed with the disclosure for the quotation and keep the evidence of what she was told and agreed.",
+   "advice_b": null,
+   "law": "Consent requires notification of the purpose and consent for it. The PDPC's view is that verbal consent may be obtained, and recommends confirming or recording it.",
+   "takeaway": "For data consent, spoken can be enough; unproven is the risk.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 14(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, verbal consent",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M07",
+    "S014"
+   ],
+   "support": [
+    {
+     "quote": "consent in writing, it may choose to obtain verbal consent. As good practice,",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-06",
+   "pre": "A country club wants to use members' postal addresses, given on joining, to mail them",
+   "a": "the club's own annual newsletter",
+   "b": "a partner insurer's product brochure",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Joining a club carries deemed consent to mail about benefits the club arranges for members.",
+     "right": false,
+     "why_not": "A partner's product is not an obvious purpose of giving an address on joining."
+    },
+    {
+     "text": "Both are fine provided the insurer never receives the addresses and the club does the mailing.",
+     "right": false,
+     "why_not": "A new purpose needs a basis even without disclosure."
+    },
+    {
+     "text": "A use outside the notified scope and the existing relationship needs its own basis.",
+     "right": true
+    }
+   ],
+   "advice_a": "Send it: it falls within servicing the existing membership, so fresh consent is not needed.",
+   "advice_b": "Obtain members' consent before using their addresses for the insurer's brochure.",
+   "law": "Before a new use, ask whether it falls within the notified purposes, deemed consent or an exception; otherwise obtain fresh consent. The PDPC treats promoting an unsubscribed affiliate service as needing consent.",
+   "takeaway": "Servicing the relationship is not the same as selling into it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 18",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 20(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, use for a different purpose",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M07",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "If the purpose does not fall within sub-paragraphs (a) to (c) above, then the",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-07",
+   "pre": "A customer withdraws consent to profiling. The retailer's systems need",
+   "a": "five business days to give effect",
+   "b": "twenty business days to give effect",
+   "post": ". What should the retailer do?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Withdrawal takes effect on receipt, so processing must stop at once in either case.",
+     "right": false,
+     "why_not": "The individual gives reasonable notice, which allows time to act."
+    },
+    {
+     "text": "Ten business days is the guideline yardstick; needing longer calls for telling the individual.",
+     "right": true
+    },
+    {
+     "text": "The organisation has thirty days, as for access requests, so both periods are compliant.",
+     "right": false,
+     "why_not": "The access timing rule is not borrowed; ten business days is the guideline yardstick."
+    }
+   ],
+   "advice_a": "Explain the consequences, then stop the profiling and have intermediaries and agents stop, within that time.",
+   "advice_b": "Explain the consequences, tell the customer when withdrawal will take effect, and shorten the process if you can.",
+   "law": "Withdrawal takes reasonable notice. The PDPC generally treats at least ten business days as reasonable, and as good practice expects an organisation needing longer to tell the individual when withdrawal takes effect.",
+   "takeaway": "Ten business days is a rule of thumb, not a statutory deadline.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 16",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, withdrawal of consent",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M18"
+   ],
+   "support": [
+    {
+     "quote": "notice of at least ten (10) business days from the day the organisation receives the",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-08",
+   "pre": "A travel club member withdraws consent to marketing. The club had earlier given her details to",
+   "a": "a mailing agent sending its campaigns",
+   "b": "an independent hotel chain for its own offers",
+   "post": ". Must the club notify that recipient?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The duty to pass withdrawal on covers intermediaries and agents, not independent recipients.",
+     "right": true
+    },
+    {
+     "text": "Every organisation that received her data from the club must be told of the withdrawal.",
+     "right": false,
+     "why_not": "Independent recipients need not be informed by the discloser."
+    },
+    {
+     "text": "The club need only stop its own use; agents act on the consent as it stood when engaged.",
+     "right": false,
+     "why_not": "Section 16(4) requires the club to cause its intermediaries and agents to cease."
+    }
+   ],
+   "advice_a": "Yes: tell the agent and make sure it stops using her details for that marketing.",
+   "advice_b": "No PDPA duty to notify the hotel chain; stop further disclosure and answer her if she asks who received data.",
+   "law": "On withdrawal the organisation must cease, and cause its data intermediaries and agents to cease. The PDPC's view is that it need not inform other organisations to which it disclosed the data.",
+   "takeaway": "Withdrawal flows to your agents, not to every past recipient.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 16(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, actions on withdrawal",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M18",
+    "S136"
+   ],
+   "support": [
+    {
+     "quote": "Apart from its data intermediaries and agents, an organisation is not required to",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "the organisation must cease (and cause its data intermediaries and agents to cease) collecting, using or disclosing the personal data",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-09",
+   "pre": "A customer of an electronics retailer withdraws consent to marketing",
+   "a": "and says nothing more",
+   "b": "and demands that all her records be erased",
+   "post": ". The retailer holds her warranty records.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Once consent ends there is no purpose left, so the records must be deleted within thirty days.",
+     "right": false,
+     "why_not": "Retention is governed by s 25, and legal or business needs may remain."
+    },
+    {
+     "text": "Withdrawal stops consent-based use; it does not itself compel deletion.",
+     "right": true
+    },
+    {
+     "text": "A clear erasure demand must be met unless a written law requires the records to be kept.",
+     "right": false,
+     "why_not": "The PDPA gives no erasure right; business needs can also justify retention."
+    }
+   ],
+   "advice_a": "Stop the marketing and tell her the consequences; keep records still needed for the warranty, legal or business purposes.",
+   "advice_b": null,
+   "law": "Withdrawal requires cessation of collection, use or disclosure, subject to s 25. The PDPC's view is that the PDPA does not require deletion on request; retention turns on the purpose and legal or business needs.",
+   "takeaway": "There is no erasure right hiding inside withdrawal.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 16(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 25",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr25-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, effect of withdrawal",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M18",
+    "M59",
+    "S137"
+   ],
+   "support": [
+    {
+     "quote": "his personal data, the PDPA does not require an organisation to delete or destroy",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-10",
+   "pre": "A member asks to withdraw consent to optional data sharing. The membership terms",
+   "a": "are silent on withdrawal",
+   "b": "say the consent is irrevocable",
+   "post": ". What should the operator do?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Consent given as a contract term can be withdrawn only by ending the whole membership.",
+     "right": false,
+     "why_not": "Optional purposes remain withdrawable without ending the contract."
+    },
+    {
+     "text": "An individual cannot be prohibited from withdrawing consent, whatever the terms say.",
+     "right": true
+    },
+    {
+     "text": "An irrevocability clause binds the member for the membership term if it was clearly disclosed.",
+     "right": false,
+     "why_not": "An individual cannot be prohibited from withdrawing, though consequences may follow."
+    }
+   ],
+   "advice_a": "Give effect to the withdrawal on reasonable notice, explain the consequences, and fix any term suggesting otherwise.",
+   "advice_b": null,
+   "law": "An organisation must not prohibit withdrawal (s 16(3)), though legal consequences of withdrawal are unaffected. Contractual performance is no excuse for contravening the Act.",
+   "takeaway": "Irrevocable consent does not exist under the PDPA.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 16(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(6)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, facilitating withdrawal",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M18",
+    "M06",
+    "S012"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must not prohibit an individual from withdrawing his or her consent",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-11",
+   "pre": "A retailer markets by email and post. A customer replies to a marketing email by",
+   "a": "clicking a link saying \"stop these messages\"",
+   "b": "writing \"stop all marketing by any channel\"",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The scope of a withdrawal follows what was clearly expressed and offered.",
+     "right": true
+    },
+    {
+     "text": "An unsubscribe ends consent for all marketing, since the purpose withdrawn is marketing.",
+     "right": false,
+     "why_not": "The PDPC reads a channel-specific unsubscribe as covering that channel."
+    },
+    {
+     "text": "Withdrawal operates only on the channel used to send it, whatever the words say.",
+     "right": false,
+     "why_not": "A notice that clearly covers all channels is effective for all."
+    }
+   ],
+   "advice_a": "Stop the email marketing and tell her how to withdraw for other channels.",
+   "advice_b": "Stop both email and postal marketing, and pass the instruction to any agents sending for you.",
+   "law": "The PDPC considers the notice's content, clarity and channel. A general marketing unsubscribe through one channel applies to that channel only; a clearly wider notice has wider effect.",
+   "takeaway": "Read the withdrawal for what it says, and how it arrived.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 16",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, effect of a withdrawal notice",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M18"
+   ],
+   "support": [
+    {
+     "quote": "for marketing sent via a particular channel to only apply to all messages relating to",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-12",
+   "pre": "A furniture seller wants consent to email buyers its promotions. Its checkout has a marketing box that is",
+   "a": "empty until the buyer ticks it",
+   "b": "ticked unless the buyer clears it",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A pre-ticked box suffices where the buyer is told and can clear it before paying.",
+     "right": false,
+     "why_not": "The PDPC does not treat opt-out as appropriate for direct marketing consent."
+    },
+    {
+     "text": "The PDPC does not treat opt-out as an appropriate way to get direct marketing consent.",
+     "right": true
+    },
+    {
+     "text": "Either works, since buyers who give an email are deemed to accept offers from the seller.",
+     "right": false,
+     "why_not": "Deemed consent by conduct does not reach marketing they did not volunteer the address for."
+    }
+   ],
+   "advice_a": "Use it as designed, with a clear statement of purpose, and record each tick.",
+   "advice_b": "Change to an unticked opt-in box before relying on it for marketing.",
+   "law": "The PDPC expects express consent for direct marketing, generally by opt-in; it does not consider a pre-checked box appropriate. Deemed consent by notification is unavailable for marketing messages.",
+   "takeaway": "For marketing, silence in a ticked box is not a yes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Key Concepts Guidelines, consent for direct marketing",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDP Regulations reg 13",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr13-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M07",
+    "M13"
+   ],
+   "support": [
+    {
+     "quote": "does not consider the opt-out method (e.g. providing a",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-13",
+   "pre": "A landlord wants to display tenants' names, photos and unpaid rent in the lobby. The leases",
+   "a": "contain the tenants' signed consent to this",
+   "b": "say nothing about any such display",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A signed lease clause makes the display lawful, since consent covers the stated purpose.",
+     "right": false,
+     "why_not": "The purpose must still be one a reasonable person would consider appropriate."
+    },
+    {
+     "text": "Consent does not make an inappropriate purpose reasonable.",
+     "right": true
+    },
+    {
+     "text": "The debt recovery exception permits it once rent is overdue, with or without the clause.",
+     "right": false,
+     "why_not": "The exception covers what is necessary to recover a debt, not public shaming."
+    }
+   ],
+   "advice_a": "Do not post the display. Pursue arrears through private demand and lawful recovery steps.",
+   "advice_b": null,
+   "law": "Data may be handled only for purposes a reasonable person would consider appropriate (s 18). The PDPC's view is that a purpose harmful to the individual is unlikely to qualify. Debt-recovery processing must be necessary.",
+   "takeaway": "Signed consent does not rescue public shaming.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 18",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA First Schedule Pt 3 para 4",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, purpose limitation",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M07",
+    "M29",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "harmful to the individual concerned is unlikely to be considered appropriate by a",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "for purposes that a reasonable person would consider appropriate in the circumstances",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-consent-14",
+   "pre": "A small firm publishes its data protection officer's work email only",
+   "a": "on its own public website",
+   "b": "in its record on the Commission's website",
+   "post": ". Is anything more needed to make that contact available?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The contact must appear on the official website, the Commission record being supplementary.",
+     "right": false,
+     "why_not": "The regulations list either manner."
+    },
+    {
+     "text": "The regulations accept either the Commission's website record or the official website.",
+     "right": true
+    },
+    {
+     "text": "The contact must be in both places, as each reaches a different class of enquirer.",
+     "right": false,
+     "why_not": "The two manners are alternatives."
+    }
+   ],
+   "advice_a": "No: either route satisfies the publication duty. Keep the entry accurate and easy to find.",
+   "advice_b": null,
+   "law": "An organisation is taken to have made its designated individual's business contact information available if it does so in a record on the Commission's website or a readily accessible part of its official website (reg 1A).",
+   "takeaway": "One of the two listed places is enough.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 1A",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr1A-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 11(5) and (5A)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr11-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M06"
+   ],
+   "support": [
+    {
+     "quote": "in a readily accessible part of the organisation’s official website.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  }
+ ]
+}

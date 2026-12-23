@@ -1,0 +1,542 @@
+{
+ "topic": "signing",
+ "title": "What counts as a signature",
+ "blurb": "Names, clicks, headers and who did the typing.",
+ "questions": [
+  {
+   "id": "eta-signing-01",
+   "pre": "A tenant's director emails his agreement to warehouse lease terms. Each message shows his full name",
+   "a": "typed below the text",
+   "b": "only in the \"From\" line",
+   "post": ". He admits sending them.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act's signature rule cannot help, because a lease promise is excluded, so the question fails in both versions.",
+     "right": false,
+     "why_not": "Exclusion only removes Part 2; section 6(d), construed on its own terms, can still be met by either email."
+    },
+    {
+     "text": "The admission of sending is what signs each message, so the placing of the name is irrelevant in law.",
+     "right": false,
+     "why_not": "Admission helps prove authorship; the signature is found in the name by which the sender is identified."
+    },
+    {
+     "text": "A name by which the sender identifies himself, even one in the header, can count as his signature where authorship is admitted.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat the signature requirement as met, and keep the full headers in case authorship is later challenged.",
+   "advice_b": null,
+   "law": "Land contracts are excluded from Part 2, so SM Integrated construed Civil Law Act s 6(d) on its own terms: a sender's name in the \"From\" line could sign.",
+   "takeaway": "A header name can sign, where the sender plainly meant to be identified.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SM Integrated v Schenker at [91]-[93]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2005_SGHC_58/pdf#page=23",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S012",
+    "S011",
+    "M48"
+   ],
+   "support": [
+    {
+     "quote": "I hold that the signature requirement of s 6(d) is satisfied by the",
+     "from": "cases/2005_SGHC_58.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-02",
+   "pre": "A lender wants to assign a debt to Bayfront Capital under section 4(8) of the Civil Law Act. It emails the assignment signed with",
+   "a": "the assignor's full name",
+   "b": "a nickname used as his email label",
+   "post": ", with written notice to the debtor.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A legal assignment must be under the assignor's hand, so the signature needs to show objectively that he meant to sign it.",
+     "right": true
+    },
+    {
+     "text": "Section 4(8) requires the assignor's full legal name by its wording, so a nickname fails whatever he intended.",
+     "right": false,
+     "why_not": "The section says under the assignor's hand; it does not prescribe the form of name."
+    },
+    {
+     "text": "SM Integrated accepts only a full name shown in the header, so a nickname label falls outside it.",
+     "right": false,
+     "why_not": "The point is objective intention to sign, not a rule that only full names count."
+    }
+   ],
+   "advice_a": "Proceed, and keep the email and the express written notice to the debtor.",
+   "advice_b": "Do not rely on it. Have the assignor execute a fresh written assignment with his full name, and give notice again.",
+   "law": "Section 4(8) needs writing under the assignor's hand and express notice. It can be typed, but a generic label gave no sufficiently objective indication of intention in Metupalle.",
+   "takeaway": "What signs a contract may not sign an assignment.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 4(8)",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Metupalle v Loganathan at [64]-[65]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2021_SGHC_238/pdf#page=26",
+     "kind": "case"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S013",
+    "S021",
+    "M39"
+   ],
+   "support": [
+    {
+     "quote": "that generic label did not of itself provide a sufficiently",
+     "from": "cases/2021_SGHC_238.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-03",
+   "pre": "Meridian Apps wants its website terms to bind users. A new user",
+   "a": "must tick \"I agree\" beside a link",
+   "b": "simply browses, with a link in the footer",
+   "post": ". The terms contain an arbitration clause.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 14 makes website terms an invitation to treat, so only a ticked box can turn them into an agreement.",
+     "right": false,
+     "why_not": "Section 14 does not prescribe how users accept; assent and notice are judged on the facts."
+    },
+    {
+     "text": "Browse-wrap terms are never incorporated in Singapore, because Beltran recognised only clickwrap and sign-in wrap as contracts.",
+     "right": false,
+     "why_not": "Beltran listed browse-wrap as a category and took a fact-centric approach to notice."
+    },
+    {
+     "text": "An affirmative act of assent is far stronger ground for notice and agreement than passive use of a site with a buried link.",
+     "right": true
+    }
+   ],
+   "advice_a": "Keep the tick box, record the version accepted and the click, and make the link prominent.",
+   "advice_b": "Do not count on the terms. Add a tick box or equivalent assent before the user proceeds.",
+   "law": "The Act permits electronic offer and acceptance. Whether online terms are incorporated turns on actual or constructive notice on the facts; Beltran distinguishes clickwrap, sign-in wrap and browse-wrap.",
+   "takeaway": "Design for an affirmative click if you want to enforce the terms.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 11",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Beltran v Terraform Labs at [131] and [137]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2023_SGHC_340/pdf#page=59",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S015",
+    "S016",
+    "M49"
+   ],
+   "support": [
+    {
+     "quote": "The user is not required to click any button, nor take",
+     "from": "cases/2023_SGHC_340.txt"
+    },
+    {
+     "quote": "taking a fact-centric approach to the questions of whether a user had actual",
+     "from": "cases/2023_SGHC_340.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-04",
+   "pre": "A contractor and Temasya Fitout agree price and scope",
+   "a": "by ordinary email",
+   "b": "by messages on a phone chat app",
+   "post": ", and work starts. The other side now denies any contract. No statute requires writing or signature.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Chat threads count only if the parties agreed under section 5(1) to use them, which starting work shows for email too.",
+     "right": false,
+     "why_not": "Section 5(1) preserves consent requirements; formation is proved from the exchanges and conduct."
+    },
+    {
+     "text": "With no form requirement to satisfy, messages on either channel are simply evidence of offer, acceptance and intention to be bound.",
+     "right": true
+    },
+    {
+     "text": "Commencing work is what makes the contract, so the written exchange has no legal weight on either channel.",
+     "right": false,
+     "why_not": "The exchanges are evidence of offer, acceptance and terms, read with the conduct."
+    }
+   ],
+   "advice_a": "Assert the contract, export and preserve the whole thread with metadata, and gather the conduct showing performance.",
+   "advice_b": null,
+   "law": "Where no form requirement applies, a contract may be found from emails or messaging exchanges read with conduct; section 11 allows offer and acceptance by electronic communications.",
+   "takeaway": "The app does not matter; the content and conduct do.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 11",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Oan Chim Seng at [26]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2024_SGHC_268/pdf#page=13",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S017",
+    "M51"
+   ],
+   "support": [
+    {
+     "quote": "“electronic communication” means any communication that the parties make by means of electronic records",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-05",
+   "pre": "A director of a supplier emails Lumen Finance a PDF guarantee for his company's customer, with",
+   "a": "his full name typed under it",
+   "b": "a scanned image of his signature pasted in",
+   "post": ". He accepts that he did this.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Section 8 is satisfied only if the method is reliable in itself, which covering email from his account supplies in both.",
+     "right": false,
+     "why_not": "Section 8 also allows proof in fact; reliability is judged with all the circumstances."
+    },
+    {
+     "text": "Civil Law Act guarantees fall outside sections 7 and 8, but the common law accepts either form for a guarantor.",
+     "right": false,
+     "why_not": "Guarantees are not on the excluded list, so sections 7 and 8 are available."
+    },
+    {
+     "text": "Either method can identify him and show his intention to sign; neither has to look like a handwritten signature to do that.",
+     "right": true
+    }
+   ],
+   "advice_a": "Accept it as signed, and keep the covering email showing that he sent it.",
+   "advice_b": null,
+   "law": "Civil Law Act s 6(b) needs writing signed by the person to be charged or an authorised agent. A typed name can suffice; section 8 asks whether the method identifies and shows intention reliably or provably.",
+   "takeaway": "Signature is about identity and intention, not about penmanship.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "SM Integrated v Schenker at [91]-[93]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2005_SGHC_58/pdf#page=23",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S014",
+    "S022",
+    "M38",
+    "M48"
+   ],
+   "support": [
+    {
+     "quote": "the common law does not require handwritten signatures for the purpose",
+     "from": "cases/2005_SGHC_58.txt"
+    },
+    {
+     "quote": "Where a rule of law requires a signature, or provides for certain consequences if a document or a record is not signed, that requirement is satisfied in relation to an electronic record if —",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-06",
+   "pre": "An office manager at Pinnacle Freight, with no authority to do so, commits the company to a lease guarantee by",
+   "a": "signing his own name on its behalf",
+   "b": "inserting the managing director's signature image",
+   "post": ". The board now wants to adopt it.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The manager's own name identifies no authorised person, so only the director's image can be adopted by ratification.",
+     "right": false,
+     "why_not": "It is the other way round: signing on behalf can be ratified, while a forgery cannot."
+    },
+    {
+     "text": "The indoor management rule binds the company to his own-name signature at once, so only the image needs ratifying.",
+     "right": false,
+     "why_not": "He had no authority, so the company is not bound without more; and a forgery cannot be ratified."
+    },
+    {
+     "text": "Signing on someone's behalf without authority can be ratified later, but a forged signature is a nullity that cannot.",
+     "right": true
+    }
+   ],
+   "advice_a": "Pass a board resolution ratifying the signature, and confirm the adoption to the counterparty in writing.",
+   "advice_b": "Do not ratify. Sign a fresh document with a properly authorised signatory, and investigate the misuse.",
+   "law": "Ratification can cure a signature given on another's behalf without authority. It cannot cure a forged signature, which is a nullity (DZD v DZE at [67]-[68]).",
+   "takeaway": "Ask whether the signer claimed to act for someone, or to be them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DZD v DZE at [67]-[68]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2026_SGHC_199/pdf#page=28",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S152",
+    "S039",
+    "M37",
+    "M47"
+   ],
+   "support": [
+    {
+     "quote": "Where a person has purported to sign on another’s",
+     "from": "cases/2026_SGHC_199.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-07",
+   "pre": "A statute requires a signed notice. The sender admits sending it from his own phone, having signed with",
+   "a": "his typed name",
+   "b": "a one-time-code platform signature",
+   "post": ", and there is no dispute that he meant to sign.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A one-time code makes the signature secure under section 18, but secure status is only needed where the signature is disputed.",
+     "right": false,
+     "why_not": "A code does not by itself make a secure signature: an agreed or specified procedure is needed."
+    },
+    {
+     "text": "A method proven in fact to have identified the sender and shown his intention satisfies the requirement, however simple the method was.",
+     "right": true
+    },
+    {
+     "text": "Section 8 reliability is judged by the purpose of the record, and a notice is routine enough for any method without more.",
+     "right": false,
+     "why_not": "Low-stakes purpose may matter, but here admission proves identification and intention in fact."
+    }
+   ],
+   "advice_a": "Treat the notice as signed, and record the admission in writing.",
+   "advice_b": null,
+   "law": "Section 8 needs identification and intention, by a method either as reliable as appropriate or proven in fact to have performed those functions, alone or with further evidence.",
+   "takeaway": "A humble method that did the job is good enough, if you can prove it did.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S011",
+    "S014",
+    "M04"
+   ],
+   "support": [
+    {
+     "quote": "proven in fact to have fulfilled the functions described in paragraph (a), by itself or together with further evidence.",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-08",
+   "pre": "A sales lead at Orchid Components emails a price schedule, ending",
+   "a": "\"Agreed. Wei Ling Tan\"",
+   "b": "\"Draft only, not yet approved. Wei Ling Tan\"",
+   "post": ". The agreement must be signed to take effect under the applicable rule.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A signature must indicate the signer's intention in respect of the information in the record.",
+     "right": true
+    },
+    {
+     "text": "Section 8(b)(i) asks whether the method is as reliable as appropriate, and a draft label lowers that reliability.",
+     "right": false,
+     "why_not": "Reliability goes to the method; the missing element here is intention under section 8(a)."
+    },
+    {
+     "text": "Draft wording makes the message subject to contract, so it is signed but the price terms are not yet accepted.",
+     "right": false,
+     "why_not": "A name under a disclaimed draft does not indicate intention to sign the information at all."
+    }
+   ],
+   "advice_a": "Treat the schedule as signed for this purpose, and confirm the signer's authority.",
+   "advice_b": "Do not treat it as signed. Ask for an express, approved sign-off before relying on it.",
+   "law": "Signed means a method used to identify a person and to indicate that person's intention in respect of the information. A name attached to a disclaimed draft shows no such intention.",
+   "takeaway": "A name identifies; only intention makes it a signature.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 2",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S011",
+    "M04",
+    "M48"
+   ],
+   "support": [
+    {
+     "quote": "a method (electronic or otherwise) used to identify a person and to indicate the intention of that person in respect of the information contained in a record",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-09",
+   "pre": "A guarantee must be signed under the Civil Law Act. The guarantor's name is typed onto the email accepting it by",
+   "a": "the guarantor himself.",
+   "b": "his assistant, on his express instruction.",
+   "post": "",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The statute accepts signature not only by the person to be charged but also by another person he has lawfully authorised.",
+     "right": true
+    },
+    {
+     "text": "Section 8 attributes a typed name to whoever controls the account, so authority need not be considered in either case.",
+     "right": false,
+     "why_not": "Section 8 does not attribute authorship or authority; the statute requires the assistant to be lawfully authorised."
+    },
+    {
+     "text": "The Civil Law Act allows an agent to sign only if authorised in writing, which the email instruction supplies.",
+     "right": false,
+     "why_not": "Written authority is required by section 7(2) for some dispositions, not by section 6."
+    }
+   ],
+   "advice_a": "Accept it, but record the instruction in writing so authority can be proved.",
+   "advice_b": null,
+   "law": "Civil Law Act s 6 requires signature by the party to be charged or some other person lawfully authorised by him. Whether authority existed is a question of fact and agency law.",
+   "takeaway": "Authorised hands can sign; just keep proof of the authority.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S022",
+    "S039",
+    "M37",
+    "M38"
+   ],
+   "support": [
+    {
+     "quote": "or some other person lawfully authorised by him",
+     "from": "cla_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-signing-10",
+   "pre": "H and J's supply agreement says amendments must carry",
+   "a": "an authorised signatory's signature, in any electronic form",
+   "b": "a certificate-based digital signature",
+   "post": ". J sends an amendment signed only with its director's typed name.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 8 sets a reliability standard the parties can inform but not raise, so the clause affects only weight of evidence.",
+     "right": false,
+     "why_not": "Section 5(2)(b) lets the parties impose additional requirements, not merely influence reliability."
+    },
+    {
+     "text": "Parties may add their own authentication requirements, and Part 2 does not override them.",
+     "right": true
+    },
+    {
+     "text": "The clause excludes electronic records under section 5(2)(a), so the typed amendment falls back on general variation rules.",
+     "right": false,
+     "why_not": "A certificate requirement adds an authentication condition; it does not exclude electronic records."
+    }
+   ],
+   "advice_a": "Treat it as signed if the director is authorised, and file the email with the contract.",
+   "advice_b": "Do not treat the amendment as made. Ask J to re-send it with the agreed digital signature.",
+   "law": "Section 5(2)(b): nothing in Part 2 prevents parties from imposing additional requirements as to form or authentication by agreement.",
+   "takeaway": "An agreed higher standard beats the statute's baseline.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 5",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S005",
+    "S010",
+    "M05"
+   ],
+   "support": [
+    {
+     "quote": "imposing additional requirements as to the form or authentication of the contract or transaction by agreement",
+     "from": "eta_current.txt"
+    }
+   ]
+  }
+ ]
+}

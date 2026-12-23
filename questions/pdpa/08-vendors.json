@@ -1,0 +1,530 @@
+{
+ "topic": "vendors",
+ "title": "Vendors and data intermediaries",
+ "blurb": "Who is processing for whom, and what stays with the client.",
+ "questions": [
+  {
+   "id": "pdpa-vendors-01",
+   "pre": "A survey vendor, under written contract, collects responses for a retailer. It uses them",
+   "a": "only for the retailer's report",
+   "b": "also to enlarge its own paid panel",
+   "post": ". What are the vendor's duties?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Use beyond the client's instructions is not intermediary processing.",
+     "right": true
+    },
+    {
+     "text": "A written services contract makes the vendor an intermediary for all it does with the data.",
+     "right": false,
+     "why_not": "Status is limited to processing on behalf of and for the client."
+    },
+    {
+     "text": "The retailer answers for the panel use because it commissioned the collection.",
+     "right": false,
+     "why_not": "The vendor's own purpose makes it answerable."
+    }
+   ],
+   "advice_a": "Meet the protection, retention and breach-to-client duties; the retailer answers for the rest.",
+   "advice_b": "Treat the panel use as your own: comply with all Data Protection Provisions for it, including a lawful basis.",
+   "law": "The partial exemption covers processing on behalf of and for the purposes of another. The PDPC's view is that a vendor using data beyond that processing is not an intermediary for that use.",
+   "takeaway": "The exemption stops where the vendor's own purpose starts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, determining the data intermediary",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M04",
+    "S092"
+   ],
+   "support": [
+    {
+     "quote": "which goes beyond the processing required by A under the contract, then B will not",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-02",
+   "pre": "A payroll bureau receives an access request from a person whose records it holds. She is",
+   "a": "an employee of a client company",
+   "b": "one of the bureau's own employees",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "One firm can be an intermediary for some data and fully bound for other data.",
+     "right": true
+    },
+    {
+     "text": "A payroll bureau is an intermediary across its business and need answer no access request.",
+     "right": false,
+     "why_not": "It is an intermediary only for data processed for others."
+    },
+    {
+     "text": "Whoever holds the records must answer the request, then tell the client.",
+     "right": false,
+     "why_not": "Access obligations do not apply to an intermediary for client processing."
+    }
+   ],
+   "advice_a": "Refer it to the client and help under the contract; the access duty is the client's.",
+   "advice_b": "Respond to it yourself under the access provisions.",
+   "law": "A data intermediary is not bound by the access provisions for processing on behalf of another under a written contract. The PDPC says it is fully bound for its own employees' data.",
+   "takeaway": "Classify dataset by dataset, not firm by firm.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 21",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, data intermediaries",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M04",
+    "M60"
+   ],
+   "support": [
+    {
+     "quote": "employees, XYZ is not a data intermediary, and it is required to comply",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-03",
+   "pre": "A market researcher gathers prospect data on a company's instruction and for its purposes. The company",
+   "a": "receives all the raw records",
+   "b": "receives only a summary report",
+   "post": ". Who answers for the collection?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Delivering only a report makes the researcher the controller of the underlying data.",
+     "right": false,
+     "why_not": "Role depends on whose purposes the processing serves."
+    },
+    {
+     "text": "Responsibility follows processing on your behalf, whether or not the data reaches you.",
+     "right": true
+    },
+    {
+     "text": "The company has no control over unseen records and so owes nothing for them.",
+     "right": false,
+     "why_not": "Transmission to the principal is not required."
+    }
+   ],
+   "advice_a": "You do: ensure there is a lawful basis, proper instructions and arrangements for rights, security and retention.",
+   "advice_b": null,
+   "law": "An organisation has the same obligations for data processed on its behalf by an intermediary. The PDPC's view is that this applies whether or not the data is actually transmitted to it.",
+   "takeaway": "Not receiving the data does not mean not answering for it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, data intermediaries",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M74",
+    "S165"
+   ],
+   "support": [
+    {
+     "quote": "regardless of whether such personal data was actually transmitted to A",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-04",
+   "pre": "A company's cloud vendor holds its customer files under written contract. The vendor",
+   "a": "holds current security certification",
+   "b": "holds no security certification",
+   "post": ". Does the company remain answerable under the PDPA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Appointing a certified vendor discharges the company's protection duty for those files.",
+     "right": false,
+     "why_not": "No certification transfers the obligation."
+    },
+    {
+     "text": "Without certification the vendor is a recipient, not an intermediary.",
+     "right": false,
+     "why_not": "Certification is not part of the definition."
+    },
+    {
+     "text": "Outsourcing does not move the principal's obligations, however well certified the vendor.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes: you remain answerable for the processing, so check safeguards and contract terms whatever certificates exist.",
+   "advice_b": null,
+   "law": "An organisation has the same obligation for data processed on its behalf as if it processed it itself (s 4(3)). The PDPC regards vendor certification as part of due diligence.",
+   "takeaway": "A certificate is evidence, not a transfer of liability.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, considerations for using data intermediaries",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M04",
+    "S127"
+   ],
+   "support": [
+    {
+     "quote": "in respect of personal data processed on its behalf by a data intermediary as if the",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-05",
+   "pre": "A data intermediary's written contract with its client",
+   "a": "sets detailed security measures",
+   "b": "says nothing about security",
+   "post": ". Must the intermediary still secure the data?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The intermediary's security duty is defined by contract, so silence leaves it to the client.",
+     "right": false,
+     "why_not": "Section 24 applies to the intermediary by statute."
+    },
+    {
+     "text": "Meeting the contract's listed measures discharges the statutory duty.",
+     "right": false,
+     "why_not": "The standard is reasonableness, not the list."
+    },
+    {
+     "text": "The protection duty is statutory and applies to the intermediary directly.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes: make reasonable security arrangements in your own right, and ask for the contract to set them out.",
+   "advice_b": null,
+   "law": "A data intermediary remains subject to s 24, which requires reasonable security arrangements, despite the partial exemption.",
+   "takeaway": "Silence in the contract does not silence s 24.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M58",
+    "M04"
+   ],
+   "support": [
+    {
+     "quote": "do not impose any obligation on a data intermediary in respect of its processing",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-06",
+   "pre": "A vendor's engagement has ended. It wants to keep a copy of the client's customer files",
+   "a": "because a law requires it to",
+   "b": "in case the client returns",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The intermediary's retention duty ends with the engagement, leaving its own policy to govern.",
+     "right": false,
+     "why_not": "Section 25 applies for as long as it holds the data."
+    },
+    {
+     "text": "Every copy must be destroyed at contract end, whatever a law requires.",
+     "right": false,
+     "why_not": "Retention needed for legal purposes is permitted."
+    },
+    {
+     "text": "Retention must serve the original purpose or a genuine legal or business need.",
+     "right": true
+    }
+   ],
+   "advice_a": "Keep only what that law requires, securely and for no longer than it requires.",
+   "advice_b": "Do not keep it on that ground; delete or anonymise unless a real legal or business need is shown.",
+   "law": "A data intermediary remains subject to s 25: it must cease retention or remove identifiers once retention no longer serves the purpose and is not necessary for legal or business purposes.",
+   "takeaway": "A speculative return of the client is not a business need to hoard.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 25",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr25-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M59",
+    "S144"
+   ],
+   "support": [
+    {
+     "quote": "retention is no longer necessary for legal or business purposes.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-07",
+   "pre": "A company gives a data entry task involving its customer records to a person who is engaged as",
+   "a": "its own employee",
+   "b": "a freelance contractor",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A freelancer working on company systems is treated as staff for these provisions.",
+     "right": false,
+     "why_not": "A contractor is not an employee."
+    },
+    {
+     "text": "An employee is excluded and is never a data intermediary of the employer.",
+     "right": true
+    },
+    {
+     "text": "An individual cannot be a data intermediary, so neither has duties of their own.",
+     "right": false,
+     "why_not": "Organisation includes an individual."
+    }
+   ],
+   "advice_a": "Manage her as staff: the company answers, and she is excluded from the Data Protection Provisions.",
+   "advice_b": "Put a written processing contract in place; she is a data intermediary with her own protection and retention duties.",
+   "law": "Data intermediary excludes an employee of the organisation. Organisation includes an individual. Employees acting in the course of employment are excluded from the Data Protection Provisions.",
+   "takeaway": "A contractor is an organisation; an employee is not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), data intermediary and organisation",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(1)(b), (2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M04",
+    "M03"
+   ],
+   "support": [
+    {
+     "quote": "which processes personal data on behalf of another organisation but does not include an employee of that other organisation",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-08",
+   "pre": "A company uses an online booking tool under written terms, the provider acting only on its behalf. The tool is",
+   "a": "a paid subscription",
+   "b": "a free tier",
+   "post": ". Who answers for customers' data in it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Accepting a provider's standard terms moves responsibility for the data to the provider.",
+     "right": false,
+     "why_not": "The principal keeps the same obligations."
+    },
+    {
+     "text": "Intermediary status turns on processing on your behalf under writing, not payment.",
+     "right": true
+    },
+    {
+     "text": "A free tier involves no consideration, so there is no written contract to rely on.",
+     "right": false,
+     "why_not": "Payment does not decide the role; the answer to who is responsible is the same."
+    }
+   ],
+   "advice_a": "You do: treat the provider as your intermediary and check its safeguards and terms.",
+   "advice_b": null,
+   "law": "A data intermediary processes on behalf of another; the principal has the same obligations as if it processed the data itself. The exemption for the intermediary needs a written or evidenced contract.",
+   "takeaway": "Free does not mean someone else's problem.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)–(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M04"
+   ],
+   "support": [
+    {
+     "quote": "pursuant to a contract which is evidenced or made in writing",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-09",
+   "pre": "A platform processes two clients' customer data separately. It now wants to",
+   "a": "run each client's reports from its own data",
+   "b": "merge both sets into shared profiles",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A shared intermediary does not open a route for data between its clients.",
+     "right": true
+    },
+    {
+     "text": "Both clients use the platform, so merging inside it involves no disclosure.",
+     "right": false,
+     "why_not": "Cross-client use goes beyond each client's purposes."
+    },
+    {
+     "text": "As an intermediary it is excluded from consent duties and may combine the data.",
+     "right": false,
+     "why_not": "The exclusion covers processing for each principal only."
+    }
+   ],
+   "advice_a": "Proceed within each client's instructions.",
+   "advice_b": "Do not merge without establishing both clients' authority and a lawful basis for the sharing.",
+   "law": "The exemption covers processing for the principal's purposes. A vendor acting beyond that is bound by all Data Protection Provisions, and each client's disclosure needs its own basis.",
+   "takeaway": "One vendor, two clients, two walls.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)–(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, common data intermediaries",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M04",
+    "S007"
+   ],
+   "support": [
+    {
+     "quote": "which goes beyond the processing required by A under the contract, then B will not",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-vendors-10",
+   "pre": "A sales representative handles client leads for an insurer under a written contract, for the insurer only. Her job title is",
+   "a": "\"insurance agent\"",
+   "b": "\"data processing associate\"",
+   "post": ". Does the title change her PDPA role for this work?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A title containing agent makes her the insurer's agent in law and not an intermediary.",
+     "right": false,
+     "why_not": "What she does decides the role."
+    },
+    {
+     "text": "Titles such as agent do not decide the role; what she does does.",
+     "right": true
+    },
+    {
+     "text": "A processing title is what brings the partial exemption into play.",
+     "right": false,
+     "why_not": "The title has no effect either way."
+    }
+   ],
+   "advice_a": "No: treat her as a data intermediary for that processing and hold her to it; other uses are her own.",
+   "advice_b": null,
+   "law": "The PDPC's view is that an agent is treated like any other organisation: excluded from most provisions only when processing for another under a written contract.",
+   "takeaway": "Ignore the title; look at the processing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Key Concepts Guidelines, agents",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 4(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M05",
+    "M04"
+   ],
+   "support": [
+    {
+     "quote": "how an agent or any other organisation is treated under the PDPA in relation to",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  }
+ ]
+}

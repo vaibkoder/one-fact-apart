@@ -1,0 +1,647 @@
+{
+ "topic": "engine",
+ "title": "When the Act helps",
+ "blurb": "Whether the Act is even doing any work, and what it leaves to the general law.",
+ "questions": [
+  {
+   "id": "eta-engine-01",
+   "pre": "A licensing rule requires Ferngate Logistics to give a counterparty notice",
+   "a": "in writing",
+   "b": "handwritten in ink",
+   "post": ". Ferngate wants to send it by email.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 7 covers written law only where it is silent on medium, so any reference to ink removes the matter from the Act.",
+     "right": false,
+     "why_not": "Section 7 is not switched off by a reference to ink; the question is what the particular provision means."
+    },
+    {
+     "text": "Ink wording is really a signature requirement, so it turns on section 8 reliability rather than section 7 accessibility.",
+     "right": false,
+     "why_not": "A requirement to handwrite prescribes the manner of writing; proving a reliable signature method does not answer it."
+    },
+    {
+     "text": "Section 7 answers a general requirement of writing; where a rule names a physical manner, that provision must be construed and followed.",
+     "right": true
+    }
+   ],
+   "advice_a": "Send the notice by email, keep proof of sending and receipt, and meet any separate service rule in the licensing provision.",
+   "advice_b": "Write it out in ink and serve it physically unless the provision can clearly be read to admit electronic means.",
+   "law": "Section 7: an electronic record satisfies a writing requirement if accessible for subsequent reference. Where a provision specifies a physical manner of execution, the reach of the ETA is a question of construing that provision.",
+   "takeaway": "A rule that names the manner, not just writing, needs construing before you rely on the Act.",
+   "position": "cautious",
+   "open_note": "Whether ss 7 and 8 displace a specifically prescribed manner of execution has not been decided for this kind of provision; the safe course is to follow the stated manner.",
+   "cites": [
+    {
+     "label": "ETA s 7",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "SM Integrated v Schenker at [76]-[77]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2005_SGHC_58/pdf#page=18",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S002",
+    "S003",
+    "M01",
+    "M03"
+   ],
+   "support": [
+    {
+     "quote": "Where a rule of law requires information to be written, in writing, to be presented in writing or provides for certain consequences if it is not, an electronic record satisfies that rule of law if the information contained in the electronic record is accessible so as to be usable for subsequent reference.",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-02",
+   "pre": "Two distributors have a supply contract which",
+   "a": "says nothing about how amendments are signed",
+   "b": "requires amendments to be signed in wet ink",
+   "post": ". Tanglin Foods wants to sign an amendment on an e-signature platform.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Silence means section 5(1) consent must be proved by a course of dealing, whereas a wet ink clause settles it.",
+     "right": false,
+     "why_not": "Section 5(1) preserves consent requirements that exist; it does not create one for every silent contract."
+    },
+    {
+     "text": "Parties may agree between themselves to exclude electronic signatures, and nothing in Part 2 overrides an agreement of that kind.",
+     "right": true
+    },
+    {
+     "text": "Electronic signing can be excluded only under section 5(3), so the clause works as a variation of sections 11 and 12.",
+     "right": false,
+     "why_not": "The power to exclude electronic signatures is in section 5(2); section 5(3) deals with sections 6 and 11 to 16."
+    }
+   ],
+   "advice_a": "Sign on the platform, and keep the audit certificate with the contract.",
+   "advice_b": "Sign the amendment in wet ink. Do not rely on the platform or assume the other side has waived the clause.",
+   "law": "Section 5(2): nothing in Part 2 prevents parties from excluding electronic records or signatures, or adding form or authentication requirements, by agreement.",
+   "takeaway": "Read the contract's own execution clause before reaching for the Act.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 5",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr5-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S004",
+    "S010",
+    "M05"
+   ],
+   "support": [
+    {
+     "quote": "Nothing in Part 2 prevents the parties to a contract or transaction from — (a) excluding the use of electronic records, electronic communications or electronic signatures in the contract or transaction by agreement",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-03",
+   "pre": "Nadir Marine emails a quotation and the customer replies \"accepted, please proceed\". The two companies",
+   "a": "have traded by email for years",
+   "b": "have never dealt with each other before",
+   "post": ". No statute requires writing or signature.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Section 5(1) lets consent be inferred from conduct, and one acceptance by reply is conduct enough in both cases.",
+     "right": false,
+     "why_not": "Section 5(1) concerns consent requirements about form; acceptance by email rests on section 11."
+    },
+    {
+     "text": "The Act lets offer and acceptance be expressed electronically, and asks for no earlier course of dealing between the parties before that works.",
+     "right": true
+    },
+    {
+     "text": "Section 12 covers declarations of intent between originator and addressee, so history matters only where a third party relies.",
+     "right": false,
+     "why_not": "Section 12 supports the parties here, but section 11 already deals with offer and acceptance, with no third party distinction."
+    }
+   ],
+   "advice_a": "Treat the reply as a concluded contract if the terms are complete and intended to bind, and keep the email chain in native form.",
+   "advice_b": null,
+   "law": "Section 11: offer and acceptance may be expressed by electronic communications, and a contract is not invalid solely for that. Formation itself remains a question for the general law.",
+   "takeaway": "No form requirement means no signature hunt: ask only whether a contract was formed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 11",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 6",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr6-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S001",
+    "S006",
+    "M02"
+   ],
+   "support": [
+    {
+     "quote": "an offer and the acceptance of an offer may be expressed by means of electronic communications",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-04",
+   "pre": "Buyer and seller exchange draft terms by email headed",
+   "a": "\"for your confirmation\"",
+   "b": "\"subject to contract\"",
+   "post": ". The buyer replies \"agreed\". No formal document follows. No statute requires writing.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 12 protects declarations of intent sent electronically, so \"agreed\" binds unless the reservation is in a signed document.",
+     "right": false,
+     "why_not": "Section 12 removes the electronic form objection only; a reservation in an email still counts towards intention."
+    },
+    {
+     "text": "The heading excludes sections 11 and 12 under section 5(3), leaving no statutory basis for an email contract.",
+     "right": false,
+     "why_not": "The words reserve intention to be bound; they are not an agreement to exclude provisions of the Act."
+    },
+    {
+     "text": "Electronic form is no bar, but an express reservation goes to whether the parties intended to be bound.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as binding if the terms are complete, and hold the other side to it.",
+   "advice_b": "Do not treat it as concluded. Get a formal document signed before your client performs or relies on it.",
+   "law": "The Act allows electronic offer and acceptance but does not decide intention to be bound. Parties not wishing to be bound before formal signature can mark their emails \"subject to contract\".",
+   "takeaway": "Section 11 removes the medium objection, never the question of intention.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 11",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Joseph Mathew v Singh Chiranjeev at [38]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2009_SGCA_51/pdf#page=14",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S018",
+    "S001",
+    "M02"
+   ],
+   "support": [
+    {
+     "quote": "If parties who negotiate electronically do not wish to be bound",
+     "from": "cases/2009_SGCA_51.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-05",
+   "pre": "A customer orders stock from Oakridge Supplies' website. The order is accepted",
+   "a": "by a sales officer who checks it",
+   "b": "automatically, with no one at Oakridge seeing it",
+   "post": ". Oakridge later asks whether the contract binds.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Section 14 makes a website only an invitation to offer, so neither order binds until a person at Oakridge approves it.",
+     "right": false,
+     "why_not": "Section 14 classifies the website proposal; section 15 allows acceptance to be automated."
+    },
+    {
+     "text": "A contract is not denied validity merely because no natural person reviewed or stepped into the automated actions that formed it.",
+     "right": true
+    },
+    {
+     "text": "Section 16 lets the customer withdraw either order until goods are despatched, so neither contract is yet final.",
+     "right": false,
+     "why_not": "Section 16 concerns a natural person's input error; no error is alleged here."
+    }
+   ],
+   "advice_a": "Treat the accepted order as a contract on the site's terms, and keep the order and system logs.",
+   "advice_b": null,
+   "law": "Section 15: a contract formed with an automated message system is not denied validity or enforceability solely because no natural person reviewed or intervened in the system's individual actions.",
+   "takeaway": "No human in the loop is not, by itself, a defence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 15",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S019",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "is not to be denied validity or enforceability solely on the ground that no natural person reviewed or intervened",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-06",
+   "pre": "A purchasing officer keys 500 units instead of 50 into a supplier's automated ordering system, which",
+   "a": "has no review or correction step",
+   "b": "shows a confirmation screen for checking the order",
+   "post": ". She tells the supplier within minutes.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The statutory right to withdraw a mistaken input arises only where the automated system gave no opportunity to correct the error.",
+     "right": true
+    },
+    {
+     "text": "Section 16 applies only where there was no confirmation screen, because the screen makes the seller's system no longer automated.",
+     "right": false,
+     "why_not": "A system with a confirmation screen is still automated; the screen matters because it is an opportunity to correct."
+    },
+    {
+     "text": "Section 15 upholds automated contracts only where the user could check the order, so the screen decides whether there is a contract.",
+     "right": false,
+     "why_not": "Section 15 sets no review condition; the screen affects the withdrawal right, not validity."
+    }
+   ],
+   "advice_a": "Withdraw the erroneous portion in writing now, say it was an input error, and do not use any benefit from it.",
+   "advice_b": "Do not rely on section 16. Assess general law mistake and negotiate; the Act gives no withdrawal right here.",
+   "law": "Section 16: a natural person's input error with another party's automated system giving no opportunity to correct may be withdrawn, if notified promptly and no material benefit received. Other rules on mistake are unaffected.",
+   "takeaway": "Check for the review screen before promising the client a way out.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S019",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "and the automated message system does not provide the person with an opportunity to correct the error",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-07",
+   "pre": "An employee ordering for",
+   "a": "herself as a sole consumer",
+   "b": "her employer, a large company,",
+   "post": "mistypes a quantity on an automated site with no correction step. She notifies at once and nothing has been delivered.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The right belongs to the natural person who typed, so it is exercised in her name whoever bears the order.",
+     "right": false,
+     "why_not": "Section 16(1) also gives the right to the party on whose behalf she was acting."
+    },
+    {
+     "text": "Section 16 protects consumers, but a company gets the same result under the general law of mistake instead.",
+     "right": false,
+     "why_not": "Section 16 itself reaches a company through its employee; there is no consumer limit."
+    },
+    {
+     "text": "The withdrawal right extends to the party on whose behalf the person making the error acted.",
+     "right": true
+    }
+   ],
+   "advice_a": "Withdraw the mistaken portion promptly, stating that it was an input error.",
+   "advice_b": null,
+   "law": "Section 16(1): where a natural person makes the input error, that person, or the party on whose behalf that person was acting, may withdraw the portion, subject to prompt notice and no material benefit.",
+   "takeaway": "A company can use the input error right when its staff make the slip.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S019",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "that person, or the party on whose behalf that person was acting, has the right to withdraw the portion of the electronic communication in which the input error was made",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-08",
+   "pre": "Ravi's company ordered too many licences through an automated portal with no correction step, and notified the seller the same day. The company",
+   "a": "has not yet been sent any licence keys.",
+   "b": "has already put the extra licences into use.",
+   "post": "",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Using the licences affects only the price adjustment, so the company can still withdraw if it pays for that use.",
+     "right": false,
+     "why_not": "There is no pay-for-use route in section 16; use of the benefit defeats the right."
+    },
+    {
+     "text": "Once the company has used or received material benefit from what was supplied, the statutory right to withdraw the mistake is gone.",
+     "right": true
+    },
+    {
+     "text": "The benefit condition looks only at the mistaken portion, and using licences converts that portion into an accepted variation.",
+     "right": false,
+     "why_not": "The section does not speak of acceptance or variation; use of material benefit simply bars the statutory right."
+    }
+   ],
+   "advice_a": "Withdraw the excess now, in writing, and do not accept or activate the extra keys.",
+   "advice_b": "Do not promise a section 16 withdrawal. Negotiate, and check other rules on mistake.",
+   "law": "Section 16(2): the right applies only if the error is notified as soon as possible and the person or principal has not used or received any material benefit or value from the goods or services.",
+   "takeaway": "Tell the client to stop using the goods the moment the error surfaces.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S019",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "has not used or received any material benefit or value from the goods or services (if any) received from the other party",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-09",
+   "pre": "Kestrel Retail lists equipment on its public website with an order button. The page",
+   "a": "shows live stock and a shopping basket",
+   "b": "states that any order placed will bind Kestrel",
+   "post": ". Stock then runs out.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 14 applies to static listings, whereas an interactive basket is an offer unless the seller reserves the right to decline.",
+     "right": false,
+     "why_not": "Section 14 expressly includes interactive ordering applications."
+    },
+    {
+     "text": "A generally accessible proposal is an invitation to make offers unless it clearly indicates an intention to be bound on acceptance.",
+     "right": true
+    },
+    {
+     "text": "Binding words make an offer only up to available stock by law, while a basket page binds for every order placed.",
+     "right": false,
+     "why_not": "No such statutory stock limit appears, and a basket page does not by itself show intention to be bound."
+    }
+   ],
+   "advice_a": "Advise that Kestrel may decline orders it has not accepted, because the page invites offers. Make that clear in the terms.",
+   "advice_b": "Treat orders as acceptances of a standing offer. Honour them or negotiate, and change the wording and stock limits now.",
+   "law": "Section 14: a proposal to contract made electronically and generally accessible, including through interactive ordering applications, is an invitation to make offers unless it clearly indicates an intention to be bound.",
+   "takeaway": "Words of commitment, not clever functionality, turn a web listing into an offer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 14",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M17",
+    "M49"
+   ],
+   "support": [
+    {
+     "quote": "is to be considered as an invitation to make offers, unless it clearly indicates the intention of the party making the proposal to be bound in case of acceptance",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-10",
+   "pre": "A contract requires a termination notice by 30 June and is silent on timing rules. Sunda Freight emails it on 30 June to",
+   "a": "the address the recipient designated for notices",
+   "b": "a director's address never designated for notices",
+   "post": ". It is first noticed on 2 July.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 13(4) presumes retrieval once an email reaches any of the addressee's addresses, but the presumption is weaker off the designated one.",
+     "right": false,
+     "why_not": "Arrival is not enough at an undesignated address; section 13(3) also requires awareness."
+    },
+    {
+     "text": "The director's address is not the addressee's information system, so the notice is not despatched until he forwards it.",
+     "right": false,
+     "why_not": "Despatch happens when it leaves the sender's system; the issue here is receipt."
+    },
+    {
+     "text": "At an address that was not designated, receipt also needs the addressee to become aware that the communication was sent there.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as received on 30 June if it could be retrieved there, and keep the delivery record.",
+   "advice_b": "Treat service as late: send further notices to the designated address, and do not assume this one met the deadline.",
+   "law": "Section 13(2)-(4): receipt at a designated address is when capable of retrieval; at another address, also when the addressee becomes aware it was sent there. Parties may vary this.",
+   "takeaway": "Deadline notices go to the designated address, every time.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 13",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 5",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr5-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "is the time when the electronic communication becomes capable of being retrieved by the addressee at that address and the addressee becomes aware that the electronic communication has been sent to that address",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-11",
+   "pre": "A statute requires Halim Clinics to give patients certain information in writing. Halim emails",
+   "a": "a PDF of the information as an attachment.",
+   "b": "a link to a page that vanishes after 24 hours.",
+   "post": "",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A link satisfies section 6 but never section 7, because writing requires the text to be inside the message itself.",
+     "right": false,
+     "why_not": "No rule requires the text inside the message; the test is accessibility for subsequent reference."
+    },
+    {
+     "text": "Under section 13 a link is not despatched until the patient opens it, while an attachment leaves Halim on sending.",
+     "right": false,
+     "why_not": "Despatch does not depend on opening; the difference is whether the information stays accessible."
+    },
+    {
+     "text": "The writing test requires information that stays accessible so it can be used for later reference.",
+     "right": true
+    }
+   ],
+   "advice_a": "Email the PDF, keep proof of sending, and meet any other service requirement.",
+   "advice_b": "Change the method: attach or otherwise give a copy the patient can keep and return to.",
+   "law": "Section 7: where a rule requires writing, an electronic record satisfies it if the information is accessible so as to be usable for subsequent reference.",
+   "takeaway": "A record the reader cannot return to is a poor candidate for writing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 7",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S002",
+    "M03"
+   ],
+   "support": [
+    {
+     "quote": "Where a rule of law requires information to be written, in writing, to be presented in writing or provides for certain consequences if it is not, an electronic record satisfies that rule of law if the information contained in the electronic record is accessible so as to be usable for subsequent reference.",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-12",
+   "pre": "A contract is silent on when notices take effect. An email reaches the recipient's designated notices address on Friday. The recipient",
+   "a": "opens it that afternoon.",
+   "b": "does not open it until the following week.",
+   "post": "",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Receipt at a designated address turns on the message being capable of being retrieved there, not on anyone having opened or read it.",
+     "right": true
+    },
+    {
+     "text": "Section 13(3) also requires awareness, and a recipient is taken to be aware of anything reaching a designated address.",
+     "right": false,
+     "why_not": "Awareness is not an added condition at a designated address, so there is nothing to deem."
+    },
+    {
+     "text": "Arrival at the address raises a presumption of receipt that nothing can rebut, so Friday is conclusive in both cases.",
+     "right": false,
+     "why_not": "The date turns on capability of retrieval, and a presumption to that effect can be rebutted on evidence."
+    }
+   ],
+   "advice_a": "Date the notice from when it could be retrieved on Friday, and keep the delivery log.",
+   "advice_b": null,
+   "law": "Section 13(2) and (4): receipt at a designated address is when the communication is capable of being retrieved there, presumed when it reaches the address. Parties may vary this.",
+   "takeaway": "At the designated address, an unopened email has still arrived.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 13",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr13-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "is the time when the electronic communication becomes capable of being retrieved by the addressee at an electronic address designated by the addressee",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-engine-13",
+   "pre": "No statute requires signature for this services contract. The customer accepts the quotation by reply email that",
+   "a": "ends with her full name",
+   "b": "has no name or sign-off at all",
+   "post": ", sent from her usual work account.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Without a signature requirement, the question is whether acceptance was expressed, which email can do.",
+     "right": true
+    },
+    {
+     "text": "The name in the sender's account header identifies her, so section 8 is satisfied in both versions.",
+     "right": false,
+     "why_not": "No signature is required here, so section 8 is not engaged."
+    },
+    {
+     "text": "Section 12 gives effect to declarations of intent only between parties who already deal electronically, as this work account shows.",
+     "right": false,
+     "why_not": "Section 12 contains no prior dealing condition."
+    }
+   ],
+   "advice_a": "Treat it as acceptance if the terms are complete, and keep the email with its headers in case authorship is disputed.",
+   "advice_b": null,
+   "law": "Sections 11 and 12: offer, acceptance and declarations of intent are not denied effect solely because they are electronic. A signature question arises only where a rule of law or agreement requires one.",
+   "takeaway": "Ask first whether any rule needs a signature before arguing about what counts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 11",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 12",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr12-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S001",
+    "M01",
+    "M02"
+   ],
+   "support": [
+    {
+     "quote": "a declaration of intent or other statement is not to be denied legal effect, validity or enforceability solely on the ground that it is in the form of an electronic communication",
+     "from": "eta_current.txt"
+    }
+   ]
+  }
+ ]
+}

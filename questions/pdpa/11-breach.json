@@ -1,0 +1,827 @@
+{
+ "topic": "breach",
+ "title": "Protection and data breaches",
+ "blurb": "Who must be told, how fast, and when size or sensitivity does not matter.",
+ "questions": [
+  {
+   "id": "pdpa-breach-01",
+   "pre": "An outsider obtains a retailer's list of customer names and email addresses, nothing more. It covers",
+   "a": "300 customers",
+   "b": "700 customers",
+   "post": ". No other harm is likely.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Names with email addresses are prescribed data, so both lists are notifiable.",
+     "right": false,
+     "why_not": "They are not in the prescribed list."
+    },
+    {
+     "text": "Scale is tested at 500 only where significant harm is also likely.",
+     "right": false,
+     "why_not": "Significant scale is a separate limb."
+    },
+    {
+     "text": "Five hundred or more affected individuals makes a breach notifiable to the Commission.",
+     "right": true
+    }
+   ],
+   "advice_a": "Document the assessment; no notification is required on these facts. Fix the weakness.",
+   "advice_b": "Notify the Commission within three calendar days of assessing it; individual notification is not triggered by scale alone.",
+   "law": "A breach is notifiable if it causes or is likely to cause significant harm, or is of significant scale: not fewer than 500 affected individuals. Individual notification attaches to the harm limb.",
+   "takeaway": "Scale reaches the Commission; harm reaches the individuals.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 26B, 26D",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Notification of Data Breaches Regulations reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M62",
+    "S146"
+   ],
+   "support": [
+    {
+     "quote": "the prescribed number of affected individuals is 500.",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-02",
+   "pre": "A retailer accidentally sends a stranger a file that lists forty customers' full names together with their",
+   "a": "loyalty point balances",
+   "b": "credit card numbers",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Forty is below the scale threshold, so neither file need be reported.",
+     "right": false,
+     "why_not": "The harm limb has no minimum number."
+    },
+    {
+     "text": "A name with any financial detail is prescribed, so both are notifiable.",
+     "right": false,
+     "why_not": "Loyalty balances are not listed."
+    },
+    {
+     "text": "A name with a card number is deemed to cause significant harm, however few are affected.",
+     "right": true
+    }
+   ],
+   "advice_a": "Assess likely harm and record it; this is not deemed notifiable on these facts.",
+   "advice_b": "Notify the Commission and the affected customers, unless an exception applies.",
+   "law": "Significant harm is deemed where the breach relates to a full name, alias or identification number with prescribed data, which includes credit card numbers.",
+   "takeaway": "Small numbers do not help with prescribed data.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Notification of Data Breaches Regulations reg 3 and Schedule",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26B(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M62",
+    "S147"
+   ],
+   "support": [
+    {
+     "quote": "The number of any credit card, charge card or debit card issued to or in the name of the individual.",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-03",
+   "pre": "A travel firm's spreadsheet of full names and credit card numbers goes to the wrong outsider. It covers",
+   "a": "fifteen customers",
+   "b": "four hundred customers",
+   "post": ". No exception applies.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only the larger file is notifiable, as it approaches the scale threshold.",
+     "right": false,
+     "why_not": "The 500 figure is a separate limb and is not met by either."
+    },
+    {
+     "text": "The smaller file goes to the Commission only, since individual notice turns on scale.",
+     "right": false,
+     "why_not": "Individual notice follows significant harm."
+    },
+    {
+     "text": "Prescribed data triggers notification at any number.",
+     "right": true
+    }
+   ],
+   "advice_a": "Notify the Commission within three calendar days of assessment, and the customers at the same time or after.",
+   "advice_b": null,
+   "law": "Deemed significant harm requires notifying the Commission and affected individuals, whatever the number, subject to the statutory exceptions.",
+   "takeaway": "Where harm is deemed, count is beside the point.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 26B, 26D",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Notification of Data Breaches Regulations reg 3",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M62",
+    "S147"
+   ],
+   "support": [
+    {
+     "quote": "a data breach is deemed to result in significant harm to an individual if the data breach relates to —",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "the organisation must also notify each affected individual affected by a notifiable data breach",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-04",
+   "pre": "An HR officer at a large engineering company mistakenly emails a set of staff appraisal files to",
+   "a": "another department of the company",
+   "b": "a sister company's manager",
+   "post": ". 600 employees are covered.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A breach confined within one organisation is deemed not notifiable.",
+     "right": true
+    },
+    {
+     "text": "Group companies are one organisation for this rule, so neither email leaves it.",
+     "right": false,
+     "why_not": "A sister company is a separate organisation."
+    },
+    {
+     "text": "With 600 affected, the scale limb makes both emails notifiable.",
+     "right": false,
+     "why_not": "The internal rule overrides the scale limb."
+    }
+   ],
+   "advice_a": "Do not notify under the PDPA; contain it, review access and record the incident.",
+   "advice_b": "Assess it promptly; it goes outside the organisation, and 600 affected people make it notifiable.",
+   "law": "A breach involving unauthorised access, use or disclosure only within an organisation is deemed not notifiable, despite the harm and scale limbs (s 26B(4)).",
+   "takeaway": "Inside the company stays unnotifiable; next door in the group does not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26B(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, breaches within an organisation",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M62",
+    "S148"
+   ],
+   "support": [
+    {
+     "quote": "only within an organisation is deemed not to be a notifiable data breach.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-05",
+   "pre": "A clerk opens patient billing files without authority, and nothing leaves the clinic. The files cover",
+   "a": "eight patients",
+   "b": "eight thousand patients",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The within-organisation rule applies whatever the number or sensitivity.",
+     "right": true
+    },
+    {
+     "text": "Above 500 affected the Commission must be told, though individuals need not.",
+     "right": false,
+     "why_not": "Section 26B(4) overrides the scale limb."
+    },
+    {
+     "text": "Access without removal is not a data breach under the Act.",
+     "right": false,
+     "why_not": "Unauthorised access is a breach; it is just not notifiable here."
+    }
+   ],
+   "advice_a": "No PDPA breach notification; investigate, tighten access and review your protection duty.",
+   "advice_b": null,
+   "law": "Notwithstanding the harm and scale limbs, a breach relating to unauthorised access only within an organisation is deemed not notifiable (s 26B(4)). Protection duties continue.",
+   "takeaway": "Not notifiable is not the same as not a problem.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26B(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M62",
+    "M58",
+    "S148"
+   ],
+   "support": [
+    {
+     "quote": "Despite subsections (1), (2) and (3), a data breach that relates to the unauthorised access",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-06",
+   "pre": "A payroll vendor, processing for a client under written contract, has reason to think an outsider accessed",
+   "a": "five employee records",
+   "b": "five thousand employee records",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The intermediary's notice duty does not wait for any harm or scale finding.",
+     "right": true
+    },
+    {
+     "text": "The vendor reports only once it concludes the breach is notifiable.",
+     "right": false,
+     "why_not": "That assessment is the client's."
+    },
+    {
+     "text": "The vendor has three calendar days from discovery to inform the client.",
+     "right": false,
+     "why_not": "The standard is without undue delay."
+    }
+   ],
+   "advice_a": "Tell the client without undue delay; do not wait to finish an assessment.",
+   "advice_b": null,
+   "law": "A data intermediary with reason to believe a breach occurred must notify the organisation without undue delay; that organisation assesses notifiability (s 26C(3)).",
+   "takeaway": "The vendor reports; the client assesses.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, data intermediaries",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M62",
+    "S145"
+   ],
+   "support": [
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-07",
+   "pre": "A firm loses a laptop holding 900 customers' names and card numbers. The files were",
+   "a": "protected by strong encryption",
+   "b": "readable by anyone",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Prior technology that makes harm unlikely removes individual notice, not regulator notice.",
+     "right": true
+    },
+    {
+     "text": "Encrypted data is not personal data, so no breach has occurred.",
+     "right": false,
+     "why_not": "The exception concerns individual notification only."
+    },
+    {
+     "text": "Card data is deemed harmful, so individuals must be told either way.",
+     "right": false,
+     "why_not": "A prior technological measure can remove that duty."
+    }
+   ],
+   "advice_a": "Notify the Commission; individual notices are not required if encryption makes significant harm unlikely.",
+   "advice_b": "Notify the Commission and the affected customers.",
+   "law": "Individual notification is not required where a pre-existing technological measure makes significant harm unlikely (s 26D(5)(b)). The Commission must still be notified of a notifiable breach.",
+   "takeaway": "Encryption can spare the letters, not the report.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(1), (5)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, technological protection",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M62",
+    "S149"
+   ],
+   "support": [
+    {
+     "quote": "had implemented, prior to the occurrence of the notifiable data breach, any technological measure that renders it unlikely",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "is still required to notify the Commission of the data breach. In the event that",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-08",
+   "pre": "A file with 1,000 customers' names and card numbers goes to a wrong vendor. The vendor",
+   "a": "confirms it was deleted unopened",
+   "b": "does not answer any messages",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A deletion confirmation means there is no notifiable breach to report.",
+     "right": false,
+     "why_not": "The Commission is still notified."
+    },
+    {
+     "text": "Effective remedial action can remove the need to tell individuals.",
+     "right": true
+    },
+    {
+     "text": "Once data leaves the firm, later remedy cannot affect who must be told.",
+     "right": false,
+     "why_not": "Section 26D(5)(a) allows it."
+    }
+   ],
+   "advice_a": "Notify the Commission; individuals need not be told if the remedy makes significant harm unlikely.",
+   "advice_b": "Notify the Commission and affected customers.",
+   "law": "Individual notification is not required if action taken after assessment makes significant harm unlikely (s 26D(5)(a)); the Commission is still notified.",
+   "takeaway": "Contain it well and the letters may not be needed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(5)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, remedial action",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M62",
+    "S149"
+   ],
+   "support": [
+    {
+     "quote": "takes any action, in accordance with any prescribed requirements, that renders it unlikely that the notifiable data breach will result in significant harm",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-09",
+   "pre": "An outsider copies full names and salary figures of sixty people. The salary figures were already",
+   "a": "lawfully published before the incident",
+   "b": "kept private until this incident",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Publicly available data is carved out of the prescribed list, unless public only because of a breach.",
+     "right": true
+    },
+    {
+     "text": "Salary with a name is prescribed however widely it was already known.",
+     "right": false,
+     "why_not": "Part 2 of the Schedule excludes publicly available data."
+    },
+    {
+     "text": "Sixty is under the threshold, so neither case is notifiable.",
+     "right": false,
+     "why_not": "The harm limb applies to small numbers."
+    }
+   ],
+   "advice_a": "The deemed harm rule does not apply to that public data; still assess actual harm.",
+   "advice_b": "Treat it as notifiable to the Commission and the individuals, subject to exceptions.",
+   "law": "The prescribed classes exclude publicly available data and data disclosed as required or permitted by law, but not data publicly available solely because of a breach.",
+   "takeaway": "Already public matters; public because of the leak does not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Notification of Data Breaches Regulations Schedule Pt 2",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26B",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M62"
+   ],
+   "support": [
+    {
+     "quote": "must not be publicly available solely because of any data breach.",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-10",
+   "pre": "Hackers break into a mobile app and take thirty users' account names together with those users'",
+   "a": "account passwords",
+   "b": "chosen app language",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An account identifier with data that gives access to it is deemed significant harm.",
+     "right": true
+    },
+    {
+     "text": "Without real names the data identifies no one, so neither set is notifiable.",
+     "right": false,
+     "why_not": "Account identifiers with access data are listed."
+    },
+    {
+     "text": "Any compromise of account identifiers is deemed to cause significant harm.",
+     "right": false,
+     "why_not": "The deeming requires access data too."
+    }
+   ],
+   "advice_a": "Notify the Commission and the users, unless an exception applies.",
+   "advice_b": "Assess actual harm and record the result; it is not deemed notifiable.",
+   "law": "Significant harm is deemed where the breach relates to an account identifier and any password, code or other data used to access the account (reg 3(1)(b)).",
+   "takeaway": "Identifier plus key is enough, with or without a name.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Notification of Data Breaches Regulations reg 3(1)(b)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M62",
+    "S147"
+   ],
+   "support": [
+    {
+     "quote": "any password, security code, access code, response to a security question, biometric data or other data that is used or required to allow access",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-11",
+   "pre": "A private clinic wrongly posts a list of twenty-five patients' full names and diagnoses to an unrelated firm. The diagnosis shown is",
+   "a": "seasonal influenza",
+   "b": "HIV infection",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Health information is prescribed data, so both lists are notifiable.",
+     "right": false,
+     "why_not": "The Schedule lists particular conditions and contexts."
+    },
+    {
+     "text": "HIV treatment is prescribed data; not every medical fact is.",
+     "right": true
+    },
+    {
+     "text": "With only twenty-five affected, neither list reaches the threshold for notice.",
+     "right": false,
+     "why_not": "Deemed harm applies regardless of number."
+    }
+   ],
+   "advice_a": "Assess actual harm; this diagnosis is not on the deemed list.",
+   "advice_b": "Notify the Commission and the patients, subject to the exceptions.",
+   "law": "Prescribed data includes assessment or treatment by a health professional of HIV infection and certain other listed conditions; with a full name it is deemed significant harm.",
+   "takeaway": "Check the list; sensitivity alone does not deem harm.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Notification of Data Breaches Regulations Schedule para 18",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26B(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M62"
+   ],
+   "support": [
+    {
+     "quote": "Human Immunodeficiency Virus Infection;",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-12",
+   "pre": "A notifiable breach is assessed and the police are contacted. A prescribed law enforcement agency",
+   "a": "instructs the firm not to tell individuals",
+   "b": "simply acknowledges the report",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An instruction from a prescribed agency prohibits individual notification.",
+     "right": true
+    },
+    {
+     "text": "A police report suspends all notification until the investigation ends.",
+     "right": false,
+     "why_not": "Only an instruction or direction stops individual notices."
+    },
+    {
+     "text": "An agency instruction stops notice to the Commission as well.",
+     "right": false,
+     "why_not": "It concerns affected individuals."
+    }
+   ],
+   "advice_a": "Notify the Commission but do not notify the individuals.",
+   "advice_b": "Notify the Commission and, where required, the individuals.",
+   "law": "An organisation must not notify affected individuals if a prescribed law enforcement agency so instructs or the Commission so directs (s 26D(6)). The Commission notification duty continues.",
+   "takeaway": "Police can stop the letters, not the report.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M62"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must not notify any affected individual in accordance with subsection (2) if",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-13",
+   "pre": "Two retailers share a loyalty database that is breached, and it is notifiable. One retailer",
+   "a": "agrees to lead the assessment",
+   "b": "takes no lead role",
+   "post": ". What must the other do?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A lead organisation's notification discharges the other participant's duty.",
+     "right": false,
+     "why_not": "Each must notify."
+    },
+    {
+     "text": "The duty falls on whichever organisation's system was compromised.",
+     "right": false,
+     "why_not": "Possession or control is enough."
+    },
+    {
+     "text": "Each organisation with possession or control carries its own duty.",
+     "right": true
+    }
+   ],
+   "advice_a": "Notify the Commission itself and record its own conclusion on the assessment.",
+   "advice_b": null,
+   "law": "The PDPC's view is that organisations sharing possession or control are individually responsible; one may lead the assessment, but each must conclude and notify.",
+   "takeaway": "A lead organisation coordinates; it does not absolve.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Key Concepts Guidelines, breaches involving more than one organisation",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA ss 26C–26D",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M62"
+   ],
+   "support": [
+    {
+     "quote": "the Commission. As a matter of administrative convenience, organisations may use",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-14",
+   "pre": "A financial advisory firm assesses that a leak of client records is a notifiable breach. By that time it has already",
+   "a": "reported it to its sector regulator",
+   "b": "reported it to nobody",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The three day period runs from when the sector regulator responds.",
+     "right": false,
+     "why_not": "No such suspension exists."
+    },
+    {
+     "text": "The PDPA notification runs alongside other reporting duties.",
+     "right": true
+    },
+    {
+     "text": "A fuller report to a sector regulator satisfies the PDPA notification.",
+     "right": false,
+     "why_not": "The duties are concurrent."
+    }
+   ],
+   "advice_a": "Notify the Commission within three calendar days of assessment, as well as meeting other duties.",
+   "advice_b": null,
+   "law": "Notification to the Commission and individuals applies concurrently with any obligation under other written law to notify others (s 26D(9)).",
+   "takeaway": "One regulator told does not mean all told.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(1), (9)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M62"
+   ],
+   "support": [
+    {
+     "quote": "apply concurrently with any obligation of the organisation under any other written law to notify any other person",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-15",
+   "pre": "An outsider takes a wholesaler's list of trade contacts, holding only their names, job titles, work emails and work phone numbers. It covers",
+   "a": "200 people",
+   "b": "2,000 people",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any unauthorised access to names and numbers is a notifiable breach at scale.",
+     "right": false,
+     "why_not": "Part 6A does not apply to this information."
+    },
+    {
+     "text": "Breach notification provisions do not apply to business contact information.",
+     "right": true
+    },
+    {
+     "text": "The larger list is notifiable as it passes 500, though the smaller is not.",
+     "right": false,
+     "why_not": "Scale does not matter where Part 6A does not apply."
+    }
+   ],
+   "advice_a": "No PDPA breach notification; still secure the system and check for other data.",
+   "advice_b": null,
+   "law": "Parts 3, 4, 5, 6 and 6A do not apply to business contact information except where expressly mentioned (s 4(5)).",
+   "takeaway": "Pure business contact details do not trigger Part 6A.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26B",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M02",
+    "M62"
+   ],
+   "support": [
+    {
+     "quote": "Except where business contact information is expressly mentioned, Parts 3, 4, 5, 6 and 6A do not apply to business contact information.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-breach-16",
+   "pre": "An online grocer finds that the full names and card numbers of eighty customers reached a stranger through",
+   "a": "a criminal hack",
+   "b": "a staff member's addressing mistake",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Intentional attacks are presumed harmful, unlike addressing errors.",
+     "right": false,
+     "why_not": "Intent is not part of the test."
+    },
+    {
+     "text": "Notifiability depends on harm or scale, not on how it happened.",
+     "right": true
+    },
+    {
+     "text": "An innocent mistake by staff is an internal matter below the threshold.",
+     "right": false,
+     "why_not": "A disclosure outside the organisation is a breach however caused."
+    }
+   ],
+   "advice_a": "Assess promptly and notify the Commission and customers, unless an exception applies.",
+   "advice_b": null,
+   "law": "Data breach includes unauthorised access, disclosure and other listed events; notifiability turns on significant harm or scale.",
+   "takeaway": "Accident or attack, the test is the same.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 26A–26B",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Notification of Data Breaches Regulations reg 3",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M62"
+   ],
+   "support": [
+    {
+     "quote": "the unauthorised access, collection, use, disclosure, copying, modification or disposal of personal data; or",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  }
+ ]
+}

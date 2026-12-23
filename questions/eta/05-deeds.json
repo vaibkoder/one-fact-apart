@@ -1,0 +1,214 @@
+{
+ "topic": "deeds",
+ "title": "Deeds",
+ "blurb": "Sealing, attestation, delivery and signature pages.",
+ "questions": [
+  {
+   "id": "eta-deeds-07",
+   "pre": "An individual guarantor signs in wet ink a \"deed\" stating it is signed, sealed and delivered, with",
+   "a": "no seal or seal mark",
+   "b": "a printed circle marked \"L.S.\" under her signature",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Sealing is still required; a mark showing intention to seal can meet it, bare words may not.",
+     "right": true
+    },
+    {
+     "text": "A printed circle is a seal by statute, while without it the signature itself fails under section 8.",
+     "right": false,
+     "why_not": "No statute relied on makes a circle a seal; the question is common law sealing."
+    },
+    {
+     "text": "The Companies Act removed sealing for deeds, so the mark is relevant only to whether she intended to deliver.",
+     "right": false,
+     "why_not": "Section 41B concerns companies; an individual's deed still needs sealing at common law."
+    }
+   ],
+   "advice_a": "Have her re-execute with a seal or \"L.S.\" mark; if relying on the signed version, record consideration and reliance for estoppel.",
+   "advice_b": "Treat it as executed as a deed, keeping evidence that it was delivered.",
+   "law": "Sealing remains necessary at common law unless statute removes it. No physical seal is essential: a printed \"L.S.\" circle may suffice. Estoppel may bar denial of sealing if relied upon.",
+   "takeaway": "Put a seal mark in the execution block for individuals.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lim Zhipeng v Seow Suat Thin at [27]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2020_SGCA_89/pdf#page=11",
+     "kind": "case"
+    },
+    {
+     "label": "Lim Zhipeng at [41]-[46]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2020_SGCA_89/pdf#page=18",
+     "kind": "case"
+    },
+    {
+     "label": "Lim Zhipeng at [36]-[38]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2020_SGCA_89/pdf#page=16",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S067",
+    "M33"
+   ],
+   "support": [
+    {
+     "quote": "‘L.S.’ was “intended to serve the purpose of a seal if the document [was] delivered as the deed of the party",
+     "from": "cases/2020_SGCA_89.txt"
+    },
+    {
+     "quote": "would appear to be fairly settled law, therefore, that a person who has",
+     "from": "cases/2020_SGCA_89.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-deeds-08",
+   "pre": "An individual's wet-ink guarantee deed, properly sealed and delivered, has a witness box that",
+   "a": "was signed by a witness",
+   "b": "was left blank",
+   "post": ". The guarantor now says it is invalid.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Attestation is required for any guarantee by deed, but a court will excuse its absence once signature is admitted, in both.",
+     "right": false,
+     "why_not": "No such general requirement exists, so there is nothing to excuse."
+    },
+    {
+     "text": "A guarantee falls within Civil Law Act section 6(b), which makes the witness box immaterial because no deed formalities then apply.",
+     "right": false,
+     "why_not": "The document was executed as a deed; section 6(b) does not displace deed formalities."
+    },
+    {
+     "text": "No general rule of law requires a deed to be attested, and an empty witness box does not show the parties required it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Enforce it, unless the deed's own wording makes witnessing a condition or a statute requires it.",
+   "advice_b": null,
+   "law": "There is no requirement at law for attesting witnesses unless statute requires it; Lee Yih Kang held empty witness boxes did not show attestation was a condition.",
+   "takeaway": "Read the deed's wording, not its blank boxes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lee Yih Kang at [51]-[54]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2026_SGHCA_9/pdf#page=16",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "M33",
+    "S060"
+   ],
+   "support": [
+    {
+     "quote": "signature boxes meant for the witnesses, which was insufficient to show that",
+     "from": "cases/2026_SGHCA_9.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-deeds-09",
+   "pre": "A wet-ink deed is couriered to the buyer with a covering letter saying it",
+   "a": "takes effect immediately",
+   "b": "is held in escrow until the price is paid",
+   "post": ". The price is not yet paid.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Delivery occurs when the courier hands over the deed, so the letter only gives a contractual right to unwind if unpaid.",
+     "right": false,
+     "why_not": "Delivery is about intention to be bound, not physical handover."
+    },
+    {
+     "text": "Delivery turns on intention to be bound, so a stated condition can hold back the deed's effect until it is met.",
+     "right": true
+    },
+    {
+     "text": "An escrow leaves the maker free to withdraw at will until payment, so the deed has no effect of any kind meanwhile.",
+     "right": false,
+     "why_not": "Escrow postpones effect until the condition is met; it is not a free right to recall."
+    }
+   ],
+   "advice_a": "Treat it as binding now, and act accordingly.",
+   "advice_b": "Treat it as not yet effective as a deed. Record the condition and confirm when the price arrives.",
+   "law": "A deed must be delivered; delivery concerns intention to be bound. An instrument delivered in escrow takes effect as a deed only when its conditions are fulfilled.",
+   "takeaway": "Spell out the escrow condition in writing when you send it.",
+   "position": "cautious",
+   "open_note": "No Singapore case on escrow delivery was located; the description comes from official law reform papers.",
+   "cites": [
+    {
+     "label": "AGC 2001 report, glossary: escrow",
+     "url": "https://isomer-user-content.by.gov.sg/109/459c0f3d-1b3a-414a-a4f0-ca93f266906f/report-on-the-proposed-instruments--formalities--bill-2001-.pdf#page=10",
+     "kind": "other"
+    },
+    {
+     "label": "Lim Zhipeng v Seow Suat Thin at [27]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2020_SGCA_89/pdf#page=11",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S068",
+    "M34"
+   ],
+   "support": [
+    {
+     "quote": "an instrument which has been delivered so that it will only take effect as",
+     "from": "official/agc_lrrd_instruments_formalities_bill_2001.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-deeds-10",
+   "pre": "A guarantor signed a wet-ink signature page for a deed, to be attached",
+   "a": "to the final agreed text already shown to him",
+   "b": "to a version amended after he signed",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Signing the page is delivery of whatever text the parties later settle, so only a material change needs the signer's assent.",
+     "right": false,
+     "why_not": "No located authority says a signature page delivers later text; the precaution is final text with authority."
+    },
+    {
+     "text": "Attaching to amended text works if the amendment is minor, while attaching to the final text needs no authority at all.",
+     "right": false,
+     "why_not": "No located authority draws that line; attach only final text, with authority."
+    },
+    {
+     "text": "Attaching a signed page to text changed afterwards risks the signature not being on the deed that was actually agreed and delivered.",
+     "right": true
+    }
+   ],
+   "advice_a": "Attach it to that final text only, with his express authority, and keep the version history.",
+   "advice_b": "Do not attach it. Send the final deed for him to sign afresh.",
+   "law": "No Singapore statute or decision located addresses separate signature pages for deeds. Practice follows the precaution of attaching pages only to the final version, with authority.",
+   "takeaway": "Never let a signature page outlive the draft it was signed for.",
+   "position": "cautious",
+   "open_note": "Virtual signing and pre-signed pages have not been decided in Singapore.",
+   "cites": [
+    {
+     "label": "Lim Zhipeng v Seow Suat Thin at [27]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2020_SGCA_89/pdf#page=11",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S069",
+    "M34"
+   ],
+   "support": [
+    {
+     "quote": "No Singapore statute or reported decision located addresses virtual signings, signing of separate signature pages, or execution in counterparts of deeds",
+     "from": "kb"
+    }
+   ]
+  }
+ ]
+}

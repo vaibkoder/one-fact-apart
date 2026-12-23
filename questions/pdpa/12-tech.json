@@ -1,0 +1,689 @@
+{
+ "topic": "tech",
+ "title": "AI, images, children and anonymisation",
+ "blurb": "New technology, old tests: identifiability, capacity and purpose.",
+ "questions": [
+  {
+   "id": "pdpa-tech-01",
+   "pre": "A language app's notices are plain and child friendly. It seeks consent directly from a user who is",
+   "a": "fourteen years old",
+   "b": "twelve years old",
+   "post": ". Nothing suggests limited understanding.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The age of consent is eighteen, so both children need a parent's consent.",
+     "right": false,
+     "why_not": "The PDPC accepts consent from understanding minors at least 13."
+    },
+    {
+     "text": "Child friendly notices let either child consent for themselves.",
+     "right": false,
+     "why_not": "Below 13 parental consent is required."
+    },
+    {
+     "text": "The PDPC draws the line at thirteen: below it, a parent or guardian consents.",
+     "right": true
+    }
+   ],
+   "advice_a": "You may rely on the child's own consent, keeping notices clear and withdrawal easy.",
+   "advice_b": "Obtain consent from a parent or guardian, after telling them the purposes.",
+   "law": "The PDPC considers a minor at least 13 may consent where policies are readily understandable; below 13 the organisation must obtain a parent's or guardian's consent.",
+   "takeaway": "Thirteen is the PDPC's working line, subject to understanding.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, paras 8.3 and 8.9",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M65",
+    "S021",
+    "S022"
+   ],
+   "support": [
+    {
+     "quote": "Where a minor is below 13 years of age, the organisation must obtain consent from",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-02",
+   "pre": "A tuition platform obtained a parent's consent for her child years ago. The child is now",
+   "a": "sixteen",
+   "b": "twenty-one",
+   "post": ", and the purposes are unchanged.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Parental consent lapses at adulthood, so it must be collected afresh.",
+     "right": false,
+     "why_not": "Earlier consent remains valid."
+    },
+    {
+     "text": "It remains valid until 18, when the user must confirm it personally.",
+     "right": false,
+     "why_not": "No such confirmation is required."
+    },
+    {
+     "text": "Consent validly given during minority stays valid when the individual turns 21.",
+     "right": true
+    }
+   ],
+   "advice_a": "Continue relying on the consent for those purposes; honour any withdrawal and re-consent for new ones.",
+   "advice_b": null,
+   "law": "The PDPC considers that consent obtained from an individual, or parent or guardian, during minority remains valid when the individual reaches 21.",
+   "takeaway": "A birthday does not expire a consent.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, para 8.7",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M65"
+   ],
+   "support": [
+    {
+     "quote": "individual reaches 21 years of age.",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-03",
+   "pre": "An app for children asks a ten-year-old to register. The child's parent consents after proper notice, and the child",
+   "a": "also ticks to agree",
+   "b": "does not tick anything",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The child's own tick is needed as well as the parent's consent.",
+     "right": false,
+     "why_not": "Below 13 the parent's consent is what is required."
+    },
+    {
+     "text": "Below thirteen the parent or guardian supplies the consent.",
+     "right": true
+    },
+    {
+     "text": "A child's agreement may stand in where the parent has been notified.",
+     "right": false,
+     "why_not": "The organisation must obtain consent from the parent."
+    }
+   ],
+   "advice_a": "Rely on the parent's consent; the child's tick adds nothing to the legal basis.",
+   "advice_b": null,
+   "law": "For a minor below 13, the organisation must obtain consent from the parent or guardian, notifying the parent of the purposes.",
+   "takeaway": "The parent's yes carries the basis.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, para 8.9",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 14(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M65",
+    "M08"
+   ],
+   "support": [
+    {
+     "quote": "the minor’s parent or guardian. The parent or guardian should be notified of the",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-04",
+   "pre": "A retailer replaces customer names with codes and keeps the lookup table itself. The codes are",
+   "a": "random numbers",
+   "b": "hashes of email addresses",
+   "post": ". Is the retailer's dataset still personal data?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Hashing is one way, so hashed records are anonymised for the retailer too.",
+     "right": false,
+     "why_not": "It can still link records to people."
+    },
+    {
+     "text": "Random codes are not derived from the person, so that set is anonymised.",
+     "right": false,
+     "why_not": "The retained table identifies them."
+    },
+    {
+     "text": "Identifiability counts other information the organisation has or is likely to access.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes for you: you can reverse or match it, so keep applying the PDPA to it.",
+   "advice_b": null,
+   "law": "Personal data includes data identifying an individual together with other information the organisation has or is likely to access.",
+   "takeaway": "A code with a key is not anonymity for the key holder.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), personal data",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Selected Topics Guidelines, anonymisation",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M66",
+    "S010"
+   ],
+   "support": [
+    {
+     "quote": "from that data and other information to which the organisation has or is likely to have access;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-05",
+   "pre": "Department B analyses data stripped of identifiers. The original records sit with department A, and B",
+   "a": "is effectively barred from them",
+   "b": "can open them on request",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Effective internal barriers to the key can make data anonymous for the users.",
+     "right": true
+    },
+    {
+     "text": "While the company holds the originals, nothing inside it can be anonymised.",
+     "right": false,
+     "why_not": "Effective internal barriers can suffice."
+    },
+    {
+     "text": "Stripping identifiers is enough, whatever department B can reach.",
+     "right": false,
+     "why_not": "Linkable information must be controlled."
+    }
+   ],
+   "advice_a": "B may be treated as using anonymised data; keep the barriers and review them.",
+   "advice_b": "Treat B's data as personal data and justify the use.",
+   "law": "The PDPC's example treats a department as using anonymised data where effective controls prevent its users from re-identifying, including access restrictions on the source data.",
+   "takeaway": "Barriers must be real, not organisational chart.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, paras 3.16–3.17",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M75",
+    "M66",
+    "S168"
+   ],
+   "support": [
+    {
+     "quote": "Department B could be considered to be using anonymised data given that effective",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-06",
+   "pre": "A company sends a dataset, names removed, to an analytics firm under a no re-identification clause. The firm",
+   "a": "has no means to re-identify anyone",
+   "b": "holds records that readily match it",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A contractual bar on re-identification makes the dataset anonymous to the firm.",
+     "right": false,
+     "why_not": "A serious possibility of identification defeats anonymity."
+    },
+    {
+     "text": "Removing names anonymises the data for every recipient.",
+     "right": false,
+     "why_not": "Indirect identifiers can identify."
+    },
+    {
+     "text": "Anonymity is judged against what the recipient has or can access.",
+     "right": true
+    }
+   ],
+   "advice_a": "The firm's use is outside the Data Protection Provisions; keep the contract controls.",
+   "advice_b": "Treat it as a disclosure of personal data: establish a basis or anonymise further.",
+   "law": "Data is not anonymised if there is a serious possibility of identification, considering the data, other information the recipient has or is likely to have, and safeguards.",
+   "takeaway": "Ask what the recipient already knows.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, paras 3.4–3.7 and 3.18",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M66",
+    "S128",
+    "S129"
+   ],
+   "support": [
+    {
+     "quote": "possibility that an individual can be",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-07",
+   "pre": "A company sends anonymised data to a researcher with no way to re-identify anyone. The sender",
+   "a": "keeps the lookup table",
+   "b": "destroys the lookup table",
+   "post": ". Does the PDPA bind the researcher's use?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The recipient's position turns on its own means of identifying people.",
+     "right": true
+    },
+    {
+     "text": "While the sender can re-identify, the data is personal data for the recipient too.",
+     "right": false,
+     "why_not": "The recipient's means are assessed separately."
+    },
+    {
+     "text": "Only destroying the table takes the recipient outside the provisions.",
+     "right": false,
+     "why_not": "A recipient without means is already outside."
+    }
+   ],
+   "advice_a": "No: the researcher is outside the Data Protection Provisions for it; still contract against re-identification.",
+   "advice_b": null,
+   "law": "The PDPC's view is that where only anonymised data is shared and the recipient cannot re-identify, the Data Protection Provisions do not apply to the recipient.",
+   "takeaway": "One dataset can be personal for the sender and not for the recipient.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, para 3.18",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M66",
+    "S166"
+   ],
+   "support": [
+    {
+     "quote": "party recipient has no means of re-identification, the Data Protection Provisions in",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-08",
+   "pre": "A dataset achieves only a k-anonymity value of three, with sound controls. The company wants to share it",
+   "a": "between its own departments",
+   "b": "with an outside organisation",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A k-value of three is enough for any recipient where controls are sound.",
+     "right": false,
+     "why_not": "The external figure suggested is five."
+    },
+    {
+     "text": "A k-value figure is the legal test, so either use needs at least five.",
+     "right": false,
+     "why_not": "The guidance differs for internal use."
+    },
+    {
+     "text": "The guidance suggests a higher value for external sharing than for internal use.",
+     "right": true
+    }
+   ],
+   "advice_a": "It may be considered reasonably anonymised internally; keep the controls.",
+   "advice_b": "Do not treat it as anonymised for external sharing; generalise further or show equivalent low risk.",
+   "law": "Selected Topics suggests a minimum k-anonymity of 5 with safeguards for external sharing, and 3 with internal controls for use within an organisation, or equivalent demonstrated risk.",
+   "takeaway": "Internal and external sharing have different yardsticks.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, para 3.9",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M66"
+   ],
+   "support": [
+    {
+     "quote": "organisation, (i.e., internal data sharing, data achieving a lower minimum k-",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-09",
+   "pre": "An analyst unintentionally recognises a person in an anonymised dataset. The company then",
+   "a": "deletes the identifying information at once",
+   "b": "uses it to make an offer",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Accidental re-identification is not collection, so the result may then be used.",
+     "right": false,
+     "why_not": "Using it engages the obligations."
+    },
+    {
+     "text": "Accidental recognition is tolerated; acting on it is not.",
+     "right": true
+    },
+    {
+     "text": "Once one person is recognised the whole dataset must be destroyed.",
+     "right": false,
+     "why_not": "The PDPC says delete the identifying information."
+    }
+   ],
+   "advice_a": "Record it and tighten the anonymisation; unintentional re-identification is not generally collection.",
+   "advice_b": "Stop: that is use of personal data and needs a lawful basis under the Act.",
+   "law": "The PDPC generally does not treat unintentional re-identification as collection, but the data should be deleted; using or disclosing it engages the PDPA.",
+   "takeaway": "Find it by accident, delete it on purpose.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, para 3.39",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M66"
+   ],
+   "support": [
+    {
+     "quote": "If the organisation uses or discloses such unintentionally re-",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-10",
+   "pre": "A data scientist links an anonymised release back to named customers. Her employer",
+   "a": "had authorised the test",
+   "b": "had not authorised it",
+   "post": ". She knew the position.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The offence turns on re-identification that the organisation did not authorise.",
+     "right": true
+    },
+    {
+     "text": "Re-identification is an offence whether or not the organisation authorised it.",
+     "right": false,
+     "why_not": "Lack of authorisation is an element."
+    },
+    {
+     "text": "Staff misuse is the employer's liability, not an offence by the employee.",
+     "right": false,
+     "why_not": "Part 9B creates an individual offence."
+    }
+   ],
+   "advice_a": "No offence of unauthorised re-identification; treat the output as personal data and secure it.",
+   "advice_b": "Escalate: she may have committed an offence; contain the data and assess your own duties.",
+   "law": "An individual commits an offence by re-identifying anonymised information without the organisation's authority, knowing or reckless as to that (s 48F), subject to defences.",
+   "takeaway": "Permission is the line between testing and offending.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48F",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr48F-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M69",
+    "S150"
+   ],
+   "support": [
+    {
+     "quote": "the re‑identification is not authorised by the organisation or public agency, as the case may be; and",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-11",
+   "pre": "Children's accounts are accessed by an intruder, and the breach is notifiable. Their consent at sign up was given",
+   "a": "by their parents",
+   "b": "not properly at all",
+   "post": ". Does the notification duty differ?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Breach duties turn on harm and scale, not on how consent was obtained.",
+     "right": true
+    },
+    {
+     "text": "Parental consent reduces likely harm, so fewer notifications are required.",
+     "right": false,
+     "why_not": "Consent is not part of the breach test."
+    },
+    {
+     "text": "Without valid consent the data was never lawfully held, so Part 6A falls away.",
+     "right": false,
+     "why_not": "The duty applies to data in possession or control."
+    }
+   ],
+   "advice_a": "No: assess and notify as required, and consider telling parents; fix any consent defect separately.",
+   "advice_b": null,
+   "law": "Part 6A applies to breaches affecting personal data in the organisation's possession or control; the PDPC says the duty to inform remains for minors, and parents may also be told.",
+   "takeaway": "A consent problem does not shrink a breach problem.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 26C–26D",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Selected Topics Guidelines, para 8.16",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M65",
+    "S134"
+   ],
+   "support": [
+    {
+     "quote": "minors, the organisation’s obligation to inform the affected data subject remains,",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-12",
+   "pre": "A streaming firm wants to use viewing histories to improve its recommendations. The engine is",
+   "a": "a simple rules table",
+   "b": "a machine learning model",
+   "post": ". Identifiable data is needed.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The technology does not change the legal route or its conditions.",
+     "right": true
+    },
+    {
+     "text": "Model training is a new AI purpose needing fresh consent from viewers.",
+     "right": false,
+     "why_not": "There is no separate AI consent rule."
+    },
+    {
+     "text": "The AI guidelines supply a basis for developing models, though not for rules.",
+     "right": false,
+     "why_not": "The guidelines explain existing routes and create none."
+    }
+   ],
+   "advice_a": "Test the business improvement conditions, minimise the data and treat any marketing sends separately.",
+   "advice_b": null,
+   "law": "Business improvement use requires that identifiable form be reasonably necessary and the use appropriate. The PDPC's AI guidelines explain how existing routes apply; they create none.",
+   "takeaway": "AI is a method, not a lawful basis.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "AI Recommendation and Decision Systems Guidelines, paras 4–6",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-on-the-use-of-personal-data-in-ai-recommendation-and-decision-systems.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M64",
+    "M38",
+    "S090"
+   ],
+   "support": [
+    {
+     "quote": "improving or enhancing any goods or services provided, or developing new goods or services to be provided",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "The AI guidelines are not a freestanding lawful basis.",
+     "from": "Singapore_PDPA_Knowledge_Base.json"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-13",
+   "pre": "An online homeware shop's website places cookies which collect identifiable shopper data. It uses them to",
+   "a": "keep a shopper's basket",
+   "b": "build third-party advertising profiles",
+   "post": ". No cookie notice or consent exists.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Cookies needed by the site's operator, advertising included, need no consent.",
+     "right": false,
+     "why_not": "Targeted advertising requires consent."
+    },
+    {
+     "text": "Every cookie collecting personal data needs express consent.",
+     "right": false,
+     "why_not": "Requested activities may not need it."
+    },
+    {
+     "text": "Requested functions differ from targeted advertising, which requires consent.",
+     "right": true
+    }
+   ],
+   "advice_a": "Consent may not be needed for the requested basket function; explain it clearly anyway.",
+   "advice_b": "Obtain consent for the advertising cookies before using them.",
+   "law": "The PDPC says consent may not be needed for activities the user clearly requested; targeted advertising using cookies that collect personal data requires consent.",
+   "takeaway": "Basket yes, behavioural advertising no.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, paras 7.10 and 7.14",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M68",
+    "S130"
+   ],
+   "support": [
+    {
+     "quote": "through cookies, the individual’s consent is required.",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-tech-14",
+   "pre": "An advertiser relies on browser settings as consent to tracking. The user",
+   "a": "set the browser to accept its cookies",
+   "b": "never touched the default settings",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Default acceptance shows consent where the user could have changed the settings.",
+     "right": false,
+     "why_not": "Failure to manage settings does not imply consent."
+    },
+    {
+     "text": "Browser settings cannot express consent, which must be given to the site.",
+     "right": false,
+     "why_not": "An active configuration may reflect it."
+    },
+    {
+     "text": "An active configuration may show consent; mere failure to manage settings does not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Consent may be reflected in that choice; keep evidence and offer an in-site control.",
+   "advice_b": "Do not rely on the settings; obtain consent directly.",
+   "law": "The PDPC says consent may be reflected in how a user configures the browser, but mere failure to manage settings does not imply consent to all websites.",
+   "takeaway": "A default is not a decision.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Selected Topics Guidelines, para 7.12",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M68"
+   ],
+   "support": [
+    {
+     "quote": "failure of an individual to actively manage his browser settings does not imply that",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  }
+ ]
+}

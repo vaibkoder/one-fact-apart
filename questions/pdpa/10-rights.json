@@ -1,0 +1,972 @@
+{
+ "topic": "rights",
+ "title": "Access, correction and retention",
+ "blurb": "What must be handed over, what must be changed, and what must go.",
+ "questions": [
+  {
+   "id": "pdpa-rights-01",
+   "pre": "A shopper asks for CCTV footage of herself which also shows other shoppers. It was recorded in",
+   "a": "the mall's open walkway",
+   "b": "a hired private dining room",
+   "post": ". Assume access is otherwise reasonable.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Footage showing other people must be refused unless each of them consents.",
+     "right": false,
+     "why_not": "Access must be given to what remains after protected data is excluded, and some needs no masking."
+    },
+    {
+     "text": "Her access right prevails over others' interests in footage taken openly or privately.",
+     "right": false,
+     "why_not": "Section 21(3)(c) protects others, subject to the guideline exception."
+    },
+    {
+     "text": "The bar on revealing others does not bite where their data could be disclosed without consent.",
+     "right": true
+    }
+   ],
+   "advice_a": "Provide it; images of others in a public area are publicly available, so masking is not required for them.",
+   "advice_b": "Mask the others, or obtain their consent, before giving her access to her own image.",
+   "law": "Access must not reveal another individual's data (s 21(3)(c)). The PDPC's view is this does not apply where an exception would allow disclosure, such as publicly available data; otherwise sever (s 21(5)).",
+   "takeaway": "Where it was filmed decides whether to blur.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 21(3), (5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, access and other individuals",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60",
+    "M67",
+    "S133"
+   ],
+   "support": [
+    {
+     "quote": "the images of the other shoppers are recorded in a public area, the data",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "reveal personal data about another individual;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-02",
+   "pre": "A customer's access request covers a record naming a third person. That name was entered",
+   "a": "by the customer herself",
+   "b": "by a neighbour who complained about her",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A complaint about her is her data, so the complainant's name comes with it.",
+     "right": false,
+     "why_not": "A non-consenting source's identity is protected."
+    },
+    {
+     "text": "Her own provided data is not withheld merely because it names another person.",
+     "right": true
+    },
+    {
+     "text": "Third party names are redacted from every access response, whoever entered them.",
+     "right": false,
+     "why_not": "Data the applicant provided is carved out of that bar."
+    }
+   ],
+   "advice_a": "Include it as user-provided data, unless another harm in s 21(3) arises.",
+   "advice_b": "Remove the neighbour's identifying details unless the neighbour consents or an exception applies, and give her the rest.",
+   "law": "Sections 21(3)(c) and (d), protecting others' data and sources, do not apply to the requester's own user-provided or activity data (s 21(3A)). Otherwise they apply, with severance.",
+   "takeaway": "Ask who typed it in.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 21(3), (3A), (5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, access prohibitions",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60",
+    "S139"
+   ],
+   "support": [
+    {
+     "quote": "does not apply to any user activity data about, or any user‑provided data from, the individual who made the request",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-03",
+   "pre": "A company wants to charge for an access request. Before the work starts, it gives the applicant the estimated fee",
+   "a": "in writing",
+   "b": "only by telephone",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A fee may be charged if it is reasonable and the applicant is told before work starts.",
+     "right": false,
+     "why_not": "The estimate must be in writing."
+    },
+    {
+     "text": "A fee may be charged only after a written estimate.",
+     "right": true
+    },
+    {
+     "text": "No fee is permitted for access, though correction may be charged at cost.",
+     "right": false,
+     "why_not": "It is the other way round."
+    }
+   ],
+   "advice_a": "You may charge a reasonable fee and wait for agreement before responding.",
+   "advice_b": "Send a written estimate first; you may not charge on the telephone figure.",
+   "law": "An organisation must not charge an access fee unless it has given a written estimate, and must notify any higher fee in writing (reg 7(2)).",
+   "takeaway": "No written estimate, no fee.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 7",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr7-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M60"
+   ],
+   "support": [
+    {
+     "quote": "provided the applicant with a written estimate of the fee",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-04",
+   "pre": "An individual asks a company to",
+   "a": "give her a copy of her file",
+   "b": "correct a wrong date of birth",
+   "post": ". The company wants to charge its costs.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Both rights are statutory, so neither may carry a charge.",
+     "right": false,
+     "why_not": "A reasonable access fee is allowed."
+    },
+    {
+     "text": "Access can carry a reasonable fee; correction cannot.",
+     "right": true
+    },
+    {
+     "text": "Both may be charged at cost if a written estimate is given first.",
+     "right": false,
+     "why_not": "A correction fee is not permitted."
+    }
+   ],
+   "advice_a": "Give a written estimate of a reasonable fee before charging.",
+   "advice_b": "Make the correction without any fee.",
+   "law": "A reasonable fee may be charged for access (reg 7(1)); no fee may be charged for complying with the correction obligation (reg 7(4)).",
+   "takeaway": "Charge to show, never to fix.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 7(1), (4)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, fees",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60",
+    "M61"
+   ],
+   "support": [
+    {
+     "quote": "an organisation must not charge the applicant any fee to comply with its obligations under section 22(2) of the Act.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-05",
+   "pre": "A loan applicant asks a lender about a risk score it computed from her data. She asks to",
+   "a": "see the score it holds",
+   "b": "have the score changed",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Derived personal data is excepted from correction, not from access.",
+     "right": true
+    },
+    {
+     "text": "A score is the lender's opinion, so it is excepted from access and correction alike.",
+     "right": false,
+     "why_not": "Derived data is excepted from correction, not from access."
+    },
+    {
+     "text": "Whatever must be disclosed on access must also be corrected if disputed.",
+     "right": false,
+     "why_not": "The Sixth Schedule excepts derived data from correction."
+    }
+   ],
+   "advice_a": "Provide it, subject to any access exception or prohibition that applies.",
+   "advice_b": "Decline to alter the derived score; still check and correct any wrong underlying facts.",
+   "law": "Derived personal data is excluded from the correction requirement (Sixth Schedule para 1(f)). The access exceptions in the Fifth Schedule do not list derived data as such.",
+   "takeaway": "She may see it without being able to rewrite it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Sixth Schedule para 1(f)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc5-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 21",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 22(7)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr22-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M61",
+    "S142"
+   ],
+   "support": [
+    {
+     "quote": "related to the prosecution have not been completed; or (f) derived personal data.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-06",
+   "pre": "A clinic is asked to change a doctor's recorded",
+   "a": "date of the patient's visit",
+   "b": "professional opinion on the patient's fitness",
+   "post": ". The patient says it is wrong.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A disputed entry must be corrected unless the clinic can prove it was right.",
+     "right": false,
+     "why_not": "The clinic may decline on reasonable grounds."
+    },
+    {
+     "text": "The Act does not require an opinion, including an expert one, to be altered.",
+     "right": true
+    },
+    {
+     "text": "Both are clinical judgments recorded by a doctor, so neither need change.",
+     "right": false,
+     "why_not": "A visit date is fact, not professional opinion."
+    }
+   ],
+   "advice_a": "Check it, correct it if wrong, and send the correction to recipients that need it.",
+   "advice_b": "You need not alter the opinion; annotate the request and any factual errors beneath it separately.",
+   "law": "An organisation must correct errors unless satisfied on reasonable grounds otherwise; it need not alter a professional or expert opinion (s 22(6)). Unmade corrections are annotated (s 22(5)).",
+   "takeaway": "Facts are corrected; opinions are annotated.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 22(2), (5)–(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr22-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M61",
+    "S142"
+   ],
+   "support": [
+    {
+     "quote": "Nothing in this section requires an organisation to correct or otherwise alter an opinion, including a professional or an expert opinion.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-07",
+   "pre": "A company corrects a customer's address. It had disclosed the old one to a partner that still needs it,",
+   "a": "eight months earlier",
+   "b": "fourteen months earlier",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Recipients need the correction only if the customer asks for them to be told.",
+     "right": false,
+     "why_not": "The duty applies unless the recipient does not need it."
+    },
+    {
+     "text": "The onward notification duty looks back only one year.",
+     "right": true
+    },
+    {
+     "text": "Every past recipient that still holds the old address must be told.",
+     "right": false,
+     "why_not": "The duty reaches back one year."
+    }
+   ],
+   "advice_a": "Send the corrected address to that partner.",
+   "advice_b": "No statutory duty to send it; consider accuracy and service reasons for doing so anyway.",
+   "law": "Corrected data goes to every organisation it was disclosed to within a year before the correction, unless that organisation does not need it (s 22(2)(b)).",
+   "takeaway": "Count back one year from the correction.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 22(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr22-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M61",
+    "S141"
+   ],
+   "support": [
+    {
+     "quote": "to which the personal data was disclosed by the organisation within a year before the date the correction was made",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-08",
+   "pre": "A customer asks who has received her data this past year. The company had disclosed it without consent to",
+   "a": "its external auditors",
+   "b": "a prescribed law enforcement agency",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Both must be listed, as the right to know of disclosures has no exception.",
+     "right": false,
+     "why_not": "Disclosure to a prescribed agency without consent must not be revealed."
+    },
+    {
+     "text": "Disclosure to a prescribed agency without consent must not be revealed.",
+     "right": true
+    },
+    {
+     "text": "Disclosures made without consent may be left out of the response.",
+     "right": false,
+     "why_not": "Silence is required for prescribed agencies, not for every exception."
+    }
+   ],
+   "advice_a": "Include the disclosure in your answer, naming the recipient or purpose as appropriate.",
+   "advice_b": "Do not tell her of that disclosure.",
+   "law": "An organisation must not inform an individual that it disclosed data to a prescribed law enforcement agency without consent under the Act or other written law (s 21(4)).",
+   "takeaway": "Police disclosures stay out of the access answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 21(1)(b), (4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, law enforcement",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60",
+    "M44"
+   ],
+   "support": [
+    {
+     "quote": "must not inform any individual under subsection (1)(b) that the organisation has disclosed personal data about the individual to a prescribed law enforcement agency",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-09",
+   "pre": "A man asks a mall to provide CCTV footage of him from",
+   "a": "a named hour last Tuesday",
+   "b": "every visit in the past year",
+   "post": ". Assume the footage still exists.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Both must be met, with a reasonable fee recovering the cost of the larger search.",
+     "right": false,
+     "why_not": "A fee does not remove the disproportionate burden exception."
+    },
+    {
+     "text": "Footage is personal data only when he is named, so neither need be searched.",
+     "right": false,
+     "why_not": "Identifiable images are personal data."
+    },
+    {
+     "text": "Access need not be given where the burden would be unreasonable or disproportionate.",
+     "right": true
+    }
+   ],
+   "advice_a": "Search and provide the footage, applying the prohibitions and severance.",
+   "advice_b": "You may decline as unreasonably burdensome; invite him to narrow it, and preserve what you refuse.",
+   "law": "Access need not be provided for a request whose burden or expense would be unreasonable or disproportionate to the individual's interests (Fifth Schedule para 1(j)(ii)).",
+   "takeaway": "Proportionality limits the search, not the right to ask.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Fifth Schedule para 1(j)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc5-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, access exceptions",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60",
+    "S133"
+   ],
+   "support": [
+    {
+     "quote": "if the burden or expense of providing access would be unreasonable to the organisation or disproportionate to the individual’s interests;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-10",
+   "pre": "A firm receives an access request and will not be able to answer for",
+   "a": "three weeks",
+   "b": "seven weeks",
+   "post": ". What must it do about timing?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The company has thirty days, extendable without notice where the search is large.",
+     "right": false,
+     "why_not": "A written timing notice is required if it cannot respond within 30 days."
+    },
+    {
+     "text": "A written timing notice is required only if the organisation cannot respond within 30 days.",
+     "right": true
+    },
+    {
+     "text": "Thirty days is a hard limit, so seven weeks cannot be lawful.",
+     "right": false,
+     "why_not": "A later response is allowed with timely notice."
+    }
+   ],
+   "advice_a": "Respond as soon as reasonably possible; no separate timing notice is required.",
+   "advice_b": "Within 30 days, tell the applicant in writing when you will respond, and still move as fast as reasonably possible.",
+   "law": "If unable to respond within 30 days, the organisation must within that time inform the applicant in writing when it will respond, without relaxing the duty to act as soon as reasonably possible (reg 5).",
+   "takeaway": "Miss day 30 only with a written date given before it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 5",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M60"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must within that time inform the applicant in writing of the time by which it will respond to the request.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-11",
+   "pre": "A customer asks which outsiders received her data this year. The company answers with a list that",
+   "a": "names the recipients of her data",
+   "b": "names all possible recipients",
+   "post": ", kept accurate and current.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A maintained standard list of named possible recipients is an acceptable alternative in many cases.",
+     "right": true
+    },
+    {
+     "text": "The list must be confined to recipients of this customer's own data.",
+     "right": false,
+     "why_not": "A standard list is accepted in many cases."
+    },
+    {
+     "text": "Categories such as insurers are enough, since she can ask for more.",
+     "right": false,
+     "why_not": "The PDPC expects each organisation to be identified."
+    }
+   ],
+   "advice_a": "The answer is acceptable; keep the list updated and identify organisations by name, not by category.",
+   "advice_b": null,
+   "law": "The organisation must give information on how data has been or may have been disclosed within a year. The PDPC accepts an accurate standard list of possible third parties, individually named.",
+   "takeaway": "May have been is wide enough for a named standard list.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 21(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, use and disclosure information",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60"
+   ],
+   "support": [
+    {
+     "quote": "organisation may provide this standard list as an alternative to providing the specific",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-12",
+   "pre": "A customer's written request for access to her account records reaches the company's data protection officer. The request",
+   "a": "explains why she wants the data",
+   "b": "gives no reason at all",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Without a reason the company may defer the request until one is supplied.",
+     "right": false,
+     "why_not": "No reason is required."
+    },
+    {
+     "text": "A stated reason limits the response to data relevant to that reason.",
+     "right": false,
+     "why_not": "The request defines what is sought, not the reason."
+    },
+    {
+     "text": "The Act does not require a reason for an access request.",
+     "right": true
+    }
+   ],
+   "advice_a": "Process it: verify identity, clarify scope if needed and respond.",
+   "advice_b": null,
+   "law": "The PDPC notes that the Act does not expressly require a reason for access; organisations may ask for particulars and consider purpose when choosing the form of access.",
+   "takeaway": "No reason is not a ground to refuse.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 21(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "PDP Regulations reg 3",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, reasons for access",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60"
+   ],
+   "support": [
+    {
+     "quote": "The PDPA does not expressly state that an access request be accompanied by a",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-13",
+   "pre": "A company refuses access to certain records due for routine deletion next week. It refuses because they are",
+   "a": "subject to legal privilege",
+   "b": "commercially confidential and harmful to reveal",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Privileged material cannot be required, so ordinary deletion may continue.",
+     "right": false,
+     "why_not": "Preservation follows any refusal."
+    },
+    {
+     "text": "Preservation starts only once she applies for review of the refusal.",
+     "right": false,
+     "why_not": "The duty starts on refusal."
+    },
+    {
+     "text": "Preservation follows every refusal to provide personal data, whatever its ground.",
+     "right": true
+    }
+   ],
+   "advice_a": "Suspend deletion and preserve a complete, accurate copy for the prescribed period and any review.",
+   "advice_b": null,
+   "law": "Where access to personal data is refused, a complete and accurate copy must be preserved for not less than the prescribed period, at least 30 days, longer if review is sought (s 22A, reg 8).",
+   "takeaway": "Refuse, then preserve.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 21(2), 22A",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "PDP Regulations reg 8",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M60",
+    "M59",
+    "S140"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must preserve, for not less than the prescribed period, a copy of the personal data concerned.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-14",
+   "pre": "A former customer asks for access to her own personal data, which the company holds only in its",
+   "a": "customer database",
+   "b": "old staff emails",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The access obligation applies equally to unstructured data.",
+     "right": true
+    },
+    {
+     "text": "Access reaches records organised for retrieval, not passing mentions in staff emails.",
+     "right": false,
+     "why_not": "Unstructured data is covered."
+    },
+    {
+     "text": "Emails belong to the staff who wrote them and fall outside her request.",
+     "right": false,
+     "why_not": "The data is under the company's control."
+    }
+   ],
+   "advice_a": "Search and provide it, subject to the exceptions, including proportionality.",
+   "advice_b": null,
+   "law": "The PDPC's view is that access applies equally to personal data in unstructured forms such as emails, subject to the statutory exceptions, including unreasonable burden.",
+   "takeaway": "Inbox data is still data.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 21(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, unstructured data",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60",
+    "S138"
+   ],
+   "support": [
+    {
+     "quote": "personal data captured in unstructured forms, such as personal data embedded in",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-15",
+   "pre": "A recruitment firm no longer has any purpose or need for some old applicant files. It has now moved them into",
+   "a": "a restricted electronic archive",
+   "b": "the live HR system's inactive folder",
+   "post": ". Is that enough?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Restricted archiving ceases retention, because the files are out of everyday use.",
+     "right": false,
+     "why_not": "Archived data is still retained."
+    },
+    {
+     "text": "Secure storage justifies keeping the files indefinitely in case of later need.",
+     "right": false,
+     "why_not": "Security does not satisfy the retention obligation."
+    },
+    {
+     "text": "Archived or access-limited data is still retained.",
+     "right": true
+    }
+   ],
+   "advice_a": "No: destroy the files or anonymise the data; restricted storage is still retention.",
+   "advice_b": null,
+   "law": "Retention must cease, or identifiers be removed, once no purpose or legal or business need remains. The PDPC says data archived or with limited access is still retained.",
+   "takeaway": "Archiving is not deleting.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 25",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr25-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, ceasing to retain",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M59"
+   ],
+   "support": [
+    {
+     "quote": "in electronic form(s) which are archived or to which access is limited will still be",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-16",
+   "pre": "A written access request arrives, with enough detail to act on. The applicant sent it",
+   "a": "to the data protection officer's published email",
+   "b": "by post to the registered office",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both are recognised ways of sending a request to a company.",
+     "right": true
+    },
+    {
+     "text": "Only a request to the data protection officer starts the statutory clock.",
+     "right": false,
+     "why_not": "That is one permitted channel among several."
+    },
+    {
+     "text": "A request binds only if made on the company's designated form.",
+     "right": false,
+     "why_not": "Sufficient written requests should be accepted."
+    }
+   ],
+   "advice_a": "Treat it as received and start on it; log the date for the response timeline.",
+   "advice_b": null,
+   "law": "A request must be in writing with sufficient detail and may be sent to the data protection officer's published contact, under the Interpretation Act, or in another acceptable way. The PDPC includes the registered office.",
+   "takeaway": "Do not reject a request for arriving by the wrong door.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 3",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, form of requests",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M60"
+   ],
+   "support": [
+    {
+     "quote": "by sending the request to the organisation’s data protection officer in accordance with the business contact information provided",
+     "from": "regulations_current.txt"
+    },
+    {
+     "quote": "requests made in writing and sent to the business contact information of its DPO or in the case",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-17",
+   "pre": "An access request for account records that the company still holds is made by",
+   "a": "a current customer",
+   "b": "a customer who left two years ago",
+   "post": ". Must it be answered?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A former customer's access right lapses one year after the relationship ends.",
+     "right": false,
+     "why_not": "The one year window concerns disclosure information."
+    },
+    {
+     "text": "Access attaches to data held, not to a continuing relationship.",
+     "right": true
+    },
+    {
+     "text": "Former customers must show a continuing interest before access is given.",
+     "right": false,
+     "why_not": "No current relationship is required."
+    }
+   ],
+   "advice_a": "Yes: provide the data still in your possession or control, subject to the exceptions.",
+   "advice_b": null,
+   "law": "An individual may request personal data in the organisation's possession or control; the one-year limit applies to information about use and disclosure.",
+   "takeaway": "If you still hold it, he can still ask for it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 21(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M60"
+   ],
+   "support": [
+    {
+     "quote": "personal data about the individual that is in the possession or under the control of the organisation; and",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-18",
+   "pre": "A lender holds customer income records that may be out of date. It is about to use them",
+   "a": "to set customers' credit limits",
+   "b": "only as an untouched archive",
+   "post": ". No disclosure is planned.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Accuracy is discharged by correcting on request, so it arises when a customer complains.",
+     "right": false,
+     "why_not": "Section 23 is separate from correction."
+    },
+    {
+     "text": "The accuracy duty attaches where data is likely to drive a decision or be disclosed.",
+     "right": true
+    },
+    {
+     "text": "Accuracy applies to all data held, with the effort scaled to sensitivity.",
+     "right": false,
+     "why_not": "Section 23 is triggered by likely decisions or disclosure."
+    }
+   ],
+   "advice_a": "Make reasonable efforts to confirm accuracy and completeness before deciding.",
+   "advice_b": "The accuracy duty is not engaged by that; review whether retention is still justified.",
+   "law": "An organisation must make a reasonable effort to ensure data is accurate and complete if likely to be used for a decision affecting the individual or disclosed to another organisation.",
+   "takeaway": "Check before you decide or pass on.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 23",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M57"
+   ],
+   "support": [
+    {
+     "quote": "is likely to be used by the organisation to make a decision that affects the individual to whom the personal data relates; or",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-rights-19",
+   "pre": "A property company is about to pass a tenant's payment history to another landlord. The history was compiled by",
+   "a": "its own staff",
+   "b": "its managing agent",
+   "post": ". The disclosure is otherwise lawful.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The accuracy duty covers data collected by or on behalf of the organisation.",
+     "right": true
+    },
+    {
+     "text": "The agent is a data intermediary, so the accuracy duty sits with the agent.",
+     "right": false,
+     "why_not": "The principal keeps that duty."
+    },
+    {
+     "text": "The duty concerns decisions, and this company is making none.",
+     "right": false,
+     "why_not": "Likely disclosure to another organisation is enough."
+    }
+   ],
+   "advice_a": "Make reasonable efforts to check it is accurate and complete before sending.",
+   "advice_b": null,
+   "law": "Section 23 covers data collected by or on behalf of an organisation that is likely to be disclosed to another organisation.",
+   "takeaway": "An agent's figures are your responsibility before you pass them on.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 23",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M57",
+    "M15"
+   ],
+   "support": [
+    {
+     "quote": "is likely to be disclosed by the organisation to another organisation.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  }
+ ]
+}

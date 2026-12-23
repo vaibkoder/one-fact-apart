@@ -1,0 +1,1176 @@
+{
+ "topic": "transfers",
+ "title": "Overseas transfers",
+ "blurb": "Which mechanism carries data abroad, and which only looks as if it does.",
+ "questions": [
+  {
+   "id": "pdpa-transfers-01",
+   "pre": "A retailer relies on customers' consent to send data to a named overseas vendor. Before agreeing, customers saw",
+   "a": "a written summary of protection abroad",
+   "b": "a clause saying data may go worldwide",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A summary is good practice, but informed agreement to worldwide transfer is enough.",
+     "right": false,
+     "why_not": "Without a written summary the individual is not taken to have consented."
+    },
+    {
+     "text": "Transfer consent needs a reasonable written summary of the comparable protection first.",
+     "right": true
+    },
+    {
+     "text": "A named vendor is enough, because the customer can check its privacy policy.",
+     "right": false,
+     "why_not": "The organisation must give the summary itself."
+    }
+   ],
+   "advice_a": "Rely on the consent for that recipient and country, provided it was not forced or misled.",
+   "advice_b": "Do not rely on it; give the written protection summary and obtain consent again, or use another mechanism.",
+   "law": "An individual is not taken to consent to a transfer unless first given a reasonable written summary of the extent of protection comparable to the Act in that country (reg 10(3)(a)).",
+   "takeaway": "Worldwide wording is not transfer consent.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 10(2)(a), (3)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, conditions for transfer",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M49",
+    "S107",
+    "S108"
+   ],
+   "support": [
+    {
+     "quote": "the individual was not, before giving his or her consent, given a reasonable summary in writing",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-02",
+   "pre": "An app makes agreement to an overseas transfer compulsory, after a written protection summary. The transfer is",
+   "a": "reasonably necessary to deliver the service",
+   "b": "only to support an optional partner programme",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Transfer consent can never be a condition of service, so neither is effective.",
+     "right": false,
+     "why_not": "A condition is allowed where the transfer is reasonably necessary."
+    },
+    {
+     "text": "A compulsory transfer consent counts only where the transfer is reasonably necessary.",
+     "right": true
+    },
+    {
+     "text": "A written protection summary makes a compulsory consent effective in either case.",
+     "right": false,
+     "why_not": "Information does not cure an unnecessary condition."
+    }
+   ],
+   "advice_a": "The condition is permissible; keep evidence of why the transfer is necessary.",
+   "advice_b": "Make the transfer consent optional; consent forced for it will not count.",
+   "law": "Consent to transfer is not effective if required as a condition of providing a product or service unless the transfer is reasonably necessary to provide it (reg 10(3)(b)).",
+   "takeaway": "Compel only what the service needs.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 10(3)(b)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M49"
+   ],
+   "support": [
+    {
+     "quote": "unless the transfer is reasonably necessary to provide the product or service to the individual",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-03",
+   "pre": "A firm relies on deemed consent to send a customer's data to an overseas supplier. The consent arises",
+   "a": "because the supplier performs her contract",
+   "b": "only because she volunteered it for that purpose",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The regulation accepts contractual deemed consent for transfers but not deemed consent by conduct.",
+     "right": true
+    },
+    {
+     "text": "Deemed consent to disclosure in any form also satisfies the transfer requirement.",
+     "right": false,
+     "why_not": "Only s 15(3) to (8) are listed."
+    },
+    {
+     "text": "Deemed consent is never enough for transfers, so a contract is needed in both.",
+     "right": false,
+     "why_not": "The contractual forms are accepted."
+    }
+   ],
+   "advice_a": "You may transfer on that basis, limited to what performance reasonably requires.",
+   "advice_b": "Do not transfer on that basis; put a contract, certification or transfer consent in place.",
+   "law": "A transferring organisation satisfies the requirement where consent to the disclosure is deemed under s 15(3) to (8) (reg 10(2)(b)). Section 15(1) is not listed.",
+   "takeaway": "Only the contractual kind of deemed consent crosses the border.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 10(2)(b)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 15",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M50",
+    "S109",
+    "S110"
+   ],
+   "support": [
+    {
+     "quote": "is deemed to have consented to the disclosure by the transferring organisation of the individual’s personal data to that recipient under section 15(3), (4), (5), (6), (7) or (8)",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-04",
+   "pre": "A company will send customer data to an overseas analytics firm for its own purposes. It has completed",
+   "a": "a valid notification and opt-out process",
+   "b": "consent to disclosure without any transfer summary",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A completed opt-out is consent deemed by law, which serves for transfers too.",
+     "right": false,
+     "why_not": "Section 15A is not listed."
+    },
+    {
+     "text": "Consent to the disclosure includes consent to send it where the recipient is.",
+     "right": false,
+     "why_not": "Transfer consent has its own prior information condition."
+    },
+    {
+     "text": "Neither route is one the regulation accepts for moving data abroad.",
+     "right": true
+    }
+   ],
+   "advice_a": "Still put a transfer mechanism in place, such as a compliant contract or certification, before sending.",
+   "advice_b": null,
+   "law": "Regulation 10(2)(b) lists only s 15(3) to (8). Consent for transfer requires a prior written summary of protection. Otherwise the recipient must be bound by comparable obligations.",
+   "takeaway": "A lawful disclosure is not yet a lawful export.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 10",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 15A",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M45",
+    "M50",
+    "S111"
+   ],
+   "support": [
+    {
+     "quote": "is bound by legally enforceable obligations (in accordance with regulation 11) to provide to the transferred personal data a standard of protection",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-05",
+   "pre": "An overseas recipient holds a current APEC PRP certification, recognised locally, and no CBPR. It receives the data",
+   "a": "as the company's data intermediary",
+   "b": "to use for its own purposes",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Processor certifications count only where the recipient is a data intermediary.",
+     "right": true
+    },
+    {
+     "text": "A recognised privacy certification is enough, whatever role the recipient plays.",
+     "right": false,
+     "why_not": "The list differs by role."
+    },
+    {
+     "text": "Certification supports a transfer contract but cannot replace one.",
+     "right": false,
+     "why_not": "A specified certification suffices under reg 12."
+    }
+   ],
+   "advice_a": "The certification can support the transfer; confirm its validity and scope.",
+   "advice_b": "Do not rely on the PRP certificate; use a contract or another mechanism.",
+   "law": "For a data intermediary, reg 12 lists APEC or Global PRP and CBPR. For any other recipient it lists only APEC or Global CBPR.",
+   "takeaway": "PRP is for processors only.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 12(2)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, specified certifications",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M48",
+    "S104",
+    "S105"
+   ],
+   "support": [
+    {
+     "quote": "in any other case — the Asia‑Pacific Economic Cooperation Cross-Border Privacy Rules System or the Global Cross-Border Privacy Rules System.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-06",
+   "pre": "A company is about to email an overseas vendor, under no transfer terms, a file of",
+   "a": "one customer's details",
+   "b": "ten thousand customers' details",
+   "post": "for processing.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A one-off transfer of a single record is within an ordinary business allowance.",
+     "right": false,
+     "why_not": "The Act sets no minimum number."
+    },
+    {
+     "text": "A transfer mechanism is needed once the file reaches 500 individuals.",
+     "right": false,
+     "why_not": "That figure concerns breach notification."
+    },
+    {
+     "text": "The restriction covers any personal data; there is no small volume allowance.",
+     "right": true
+    }
+   ],
+   "advice_a": "Put a recognised transfer mechanism in place before sending, whatever the file size.",
+   "advice_b": null,
+   "law": "An organisation must not transfer any personal data outside Singapore except in accordance with the prescribed requirements (s 26(1)).",
+   "takeaway": "One record abroad is still a transfer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M45"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must not transfer any personal data to a country or territory outside Singapore except in accordance with requirements",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-07",
+   "pre": "A company will store customer files with an overseas processor, without transfer terms. The files it sends are",
+   "a": "encrypted, with the processor holding the key",
+   "b": "unencrypted",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Encryption in transit and at rest gives comparable protection for the regulations.",
+     "right": false,
+     "why_not": "The recipient must be bound by legally enforceable obligations."
+    },
+    {
+     "text": "Where the recipient can read the data, encryption does not remove the transfer requirement.",
+     "right": true
+    },
+    {
+     "text": "Encrypted data is not personal data, so sending it is not a transfer.",
+     "right": false,
+     "why_not": "A key holder can identify the individuals."
+    }
+   ],
+   "advice_a": "Put a recognised transfer mechanism in place first; encryption is a safeguard, not a substitute.",
+   "advice_b": null,
+   "law": "The recipient must be bound by legally enforceable obligations to give comparable protection, or another prescribed condition must apply (reg 10).",
+   "takeaway": "Security measures do not replace legal obligations on the recipient.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 10(1)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 2(1), personal data",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M45",
+    "M66"
+   ],
+   "support": [
+    {
+     "quote": "is bound by legally enforceable obligations (in accordance with regulation 11) to provide to the transferred personal data a standard of protection",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-08",
+   "pre": "A Singapore gym sends its member records abroad for processing, with no transfer terms. The members are mostly",
+   "a": "Singapore residents",
+   "b": "foreigners visiting Singapore",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The transfer rule protects the personal data sent from Singapore, whoever it concerns.",
+     "right": true
+    },
+    {
+     "text": "The rule protects residents, so visitors' data may move on their consent to the gym.",
+     "right": false,
+     "why_not": "No residence test appears."
+    },
+    {
+     "text": "Visitors' data is governed by their home law rather than the transfer rule.",
+     "right": false,
+     "why_not": "Other law may apply too, without displacing this duty."
+    }
+   ],
+   "advice_a": "Put a transfer mechanism in place for all of the records before sending them.",
+   "advice_b": null,
+   "law": "Section 26(1) applies to any personal data transferred from Singapore; individual means a natural person, with no nationality or residence limit.",
+   "takeaway": "Nationality is not a transfer exemption.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 2(1), individual",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M45",
+    "M01"
+   ],
+   "support": [
+    {
+     "quote": "“individual” means a natural person, whether living or deceased;",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "An organisation must not transfer any personal data to a country or territory outside Singapore",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-09",
+   "pre": "A company will move payroll data to an overseas processor, with no transfer terms agreed. The processor",
+   "a": "holds ISO 27001 certification",
+   "b": "holds no security certification",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A security standard is not one of the certifications that satisfies the transfer rule.",
+     "right": true
+    },
+    {
+     "text": "ISO 27001 is a recognised certification that satisfies the rule for processors.",
+     "right": false,
+     "why_not": "It is not a specified certification under reg 12."
+    },
+    {
+     "text": "A processor acting on instructions is not a recipient, so no mechanism is needed.",
+     "right": false,
+     "why_not": "An overseas intermediary is a recipient."
+    }
+   ],
+   "advice_a": "Sign a compliant transfer contract, or rely on another listed mechanism, before moving the data.",
+   "advice_b": null,
+   "law": "A recipient is taken to be bound only on holding a specified certification, namely the APEC or Global CBPR or PRP schemes. ISO certifications are not listed.",
+   "takeaway": "ISO 27001 is security evidence, not a transfer route.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 12",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDP Regulations reg 11",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr11-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M48",
+    "S102"
+   ],
+   "support": [
+    {
+     "quote": "a recipient of an individual’s personal data in a country or territory outside Singapore is taken to be bound by legally enforceable obligations",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-10",
+   "pre": "A Singapore company sends customer records to an overseas firm that processes them for it. That firm is",
+   "a": "its own subsidiary",
+   "b": "an unrelated outsourcer",
+   "post": ". No transfer terms exist.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A subsidiary under group policies is within the company's control and is no recipient.",
+     "right": false,
+     "why_not": "A subsidiary is a separate organisation."
+    },
+    {
+     "text": "An overseas data intermediary is already bound by the PDPA, so no terms are needed.",
+     "right": false,
+     "why_not": "The requirement to bind the recipient applies."
+    },
+    {
+     "text": "A subsidiary abroad is a separate recipient, so the same requirement applies.",
+     "right": true
+    }
+   ],
+   "advice_a": "Put binding transfer obligations in place first, by contract, binding corporate rules where eligible, or another route.",
+   "advice_b": null,
+   "law": "Before transfer, the recipient must be bound by legally enforceable obligations giving comparable protection, or another prescribed condition met. Relatedness alone is not a condition.",
+   "takeaway": "Group membership is not a transfer mechanism.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 10(1)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, transfer limitation",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M45",
+    "M54"
+   ],
+   "support": [
+    {
+     "quote": "outside Singapore (for example, a data intermediary or another",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-11",
+   "pre": "A company has no transfer terms with anyone. Its customer database is sent to an overseas server which it",
+   "a": "owns and maintains directly",
+   "b": "rents as a service from a provider",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Data that stays in the organisation's own direct control is not handed to a recipient.",
+     "right": true
+    },
+    {
+     "text": "Any data leaving Singapore needs a mechanism, even to the company's own server.",
+     "right": false,
+     "why_not": "The transferring organisation is not a recipient of its own transfer."
+    },
+    {
+     "text": "Both are fine because the company remains the controller of the data abroad.",
+     "right": false,
+     "why_not": "A provider handling it is a separate recipient."
+    }
+   ],
+   "advice_a": "No transfer mechanism is needed; keep meeting protection, access, correction and retention duties there.",
+   "advice_b": "Put a transfer mechanism in place with the provider before the data moves.",
+   "law": "Recipient excludes the transferring organisation and its employees (reg 9). The PDPC treats self-maintained overseas servers as remaining within the organisation's direct obligations.",
+   "takeaway": "Your own server abroad is still you; a provider's is not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 9",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr9-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, transfer limitation",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M54",
+    "S116"
+   ],
+   "support": [
+    {
+     "quote": "overseas data centre on servers that it owns and directly",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-12",
+   "pre": "Customer records held in Singapore are viewed from abroad for support by",
+   "a": "the company's own employee on a business trip",
+   "b": "an employee of its overseas sister company",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Data hosted in Singapore does not leave, so viewing it from abroad is no transfer.",
+     "right": false,
+     "why_not": "Access by a foreign organisation engages the rules."
+    },
+    {
+     "text": "Only the organisation's own employees fall outside the definition of recipient.",
+     "right": true
+    },
+    {
+     "text": "Both belong to the group's support team, so neither is a separate recipient.",
+     "right": false,
+     "why_not": "A sister company is another organisation."
+    }
+   ],
+   "advice_a": "No transfer arrangement with the employee is needed; secure the access and control it.",
+   "advice_b": "Treat this as a transfer to another organisation and put a compliant mechanism in place.",
+   "law": "Recipient excludes the transferring organisation and its employees acting in employment. A sister company is a different organisation.",
+   "takeaway": "Check who employs the person looking.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 9",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr9-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, transfer limitation",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M54",
+    "S124",
+    "S123"
+   ],
+   "support": [
+    {
+     "quote": "any employee of the transferring organisation acting in the course of the employee’s employment with that organisation;",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-13",
+   "pre": "A company with no transfer contract must send data abroad. It may disclose it without consent because",
+   "a": "a life-threatening emergency requires it",
+   "b": "an assessed legitimate interest supports it",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An exception from consent also excuses the transfer requirement.",
+     "right": false,
+     "why_not": "The regulation lists particular paragraphs only."
+    },
+    {
+     "text": "Legitimate interests works abroad if the assessment considers the overseas risk.",
+     "right": false,
+     "why_not": "It is not a listed route, however thorough the assessment."
+    },
+    {
+     "text": "Only vital interests and national interest exceptions open this overseas route.",
+     "right": true
+    }
+   ],
+   "advice_a": "Transfer what the emergency requires and take reasonable steps to stop any other use.",
+   "advice_b": "Do not transfer yet; add a contract or other mechanism, as that exception does not carry data abroad.",
+   "law": "Regulation 10(2)(c) covers transfers necessary for use or disclosure under First Schedule Part 1 or Part 2 para 2, with reasonable steps against other use. Legitimate interests is in Part 3.",
+   "takeaway": "Consent exceptions and transfer exceptions are different lists.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 10(2)(c)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M51",
+    "S112",
+    "S113"
+   ],
+   "support": [
+    {
+     "quote": "is necessary for the personal data to be used or disclosed under Part 1 or paragraph 2 of Part 2 of the First Schedule to the Act",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-14",
+   "pre": "Data passes from one foreign country to another through a Singapore firm's servers. While here, it is",
+   "a": "only routed onwards",
+   "b": "also analysed for that firm's insights",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Transit status is lost once the data is used for more than transportation.",
+     "right": true
+    },
+    {
+     "text": "Data originating abroad stays outside the Act while it is processed for others here.",
+     "right": false,
+     "why_not": "Foreign origin alone does not make it transit."
+    },
+    {
+     "text": "Analysis is compatible with transit if the data leaves the same day.",
+     "right": false,
+     "why_not": "Transit bars access or use beyond transportation."
+    }
+   ],
+   "advice_a": "Treat it as data in transit; the transfer requirement is met.",
+   "advice_b": "Do not treat it as in transit; analyse the Singapore use and any onward transfer in full.",
+   "law": "Data in transit is transferred through Singapore without being accessed, used or disclosed here by another organisation except for transportation (reg 9); it is deemed compliant (reg 10(2)(d)).",
+   "takeaway": "Look at what happens in Singapore, not where the data began.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 9",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr9-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDP Regulations reg 10(2)(d)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M52",
+    "S121",
+    "S122"
+   ],
+   "support": [
+    {
+     "quote": "in the course of onward transportation to a country or territory outside Singapore, without the personal data being accessed or used by, or disclosed to, any organisation",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-15",
+   "pre": "A company exports professional profiles with no contract. The details exported are publicly available",
+   "a": "in Singapore",
+   "b": "only in the destination country",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The transfer route refers specifically to data publicly available in Singapore.",
+     "right": true
+    },
+    {
+     "text": "Data public in either country carries no added risk, so either supports export.",
+     "right": false,
+     "why_not": "The regulation refers to Singapore."
+    },
+    {
+     "text": "Publicly available data is outside the Act, so no transfer question arises.",
+     "right": false,
+     "why_not": "It is within the Act; a specific route applies."
+    }
+   ],
+   "advice_a": "You may rely on the public availability route for those details only.",
+   "advice_b": "Do not rely on it; use a contract, certification or another mechanism.",
+   "law": "A transferring organisation is taken to satisfy the requirement where the personal data is publicly available in Singapore (reg 10(2)(e)).",
+   "takeaway": "Public where matters: the answer must be Singapore.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations reg 10(2)(e)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M53",
+    "S114"
+   ],
+   "support": [
+    {
+     "quote": "the personal data is publicly available in Singapore.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-16",
+   "pre": "A retailer's customer data will sit in a London data centre. The move is made by",
+   "a": "the retailer itself",
+   "b": "its Singapore cloud provider",
+   "post": ". Who must satisfy the transfer requirement?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The client is responsible for transfers made through its intermediary as well.",
+     "right": true
+    },
+    {
+     "text": "A Singapore cloud provider that moves the data takes on the transfer duty as principal.",
+     "right": false,
+     "why_not": "The engaging organisation remains responsible."
+    },
+    {
+     "text": "Contracting with a Singapore provider means the client makes no overseas transfer.",
+     "right": false,
+     "why_not": "A local counterparty does not keep the data local."
+    }
+   ],
+   "advice_a": "You must: secure comparable protection and permitted locations in your contract with whoever holds the data.",
+   "advice_b": null,
+   "law": "The PDPC's view is that an organisation engaging an intermediary is responsible for complying with the transfer limitation, whether the intermediary is in Singapore or abroad.",
+   "takeaway": "A local supplier does not localise your data.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, transfers through intermediaries",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Selected Topics Guidelines, cloud services",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M55",
+    "S117"
+   ],
+   "support": [
+    {
+     "quote": "is responsible for complying with the Transfer Limitation Obligation in respect of any",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-17",
+   "pre": "A company's contract with a Singapore cloud provider, certified to ISO 27001 with assurances covering its data centres,",
+   "a": "names the countries data may go to",
+   "b": "leaves locations to the provider",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The provider's ISO 27001 certification satisfies the rule, so locations are immaterial.",
+     "right": false,
+     "why_not": "ISO 27001 is not a specified certification."
+    },
+    {
+     "text": "The guidelines forbid cloud contracts that leave locations to the provider.",
+     "right": false,
+     "why_not": "They describe circumstances where such a contract may be acceptable."
+    },
+    {
+     "text": "A transfer contract under the regulations must specify the destination countries.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed if it also requires comparable protection, and keep the certification and assurances on file.",
+   "advice_b": "Ask for named countries in the contract before relying on it; do not treat certification alone as enough.",
+   "law": "Regulation 11(2)(b) requires a transfer contract to specify countries. Selected Topics 9.9–9.10 says open-location contracts with certified, assured Singapore providers may satisfy the obligation.",
+   "takeaway": "Name the countries; do not rest on the guidance example.",
+   "position": "cautious",
+   "open_note": "The guidelines suggest certification and assurances may suffice where locations are unspecified, which sits uneasily with reg 11(2)(b). The safer course is to name the locations.",
+   "cites": [
+    {
+     "label": "PDP Regulations reg 11(2)(b)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr11-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Selected Topics Guidelines, paras 9.8–9.10",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-%28revised-may-2024%29.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M55",
+    "S125"
+   ],
+   "support": [
+    {
+     "quote": "specify the countries and territories to which the personal data may be transferred under the contract.",
+     "from": "regulations_current.txt"
+    },
+    {
+     "quote": "locations to which a CSP may transfer the personal data processed and leaves it to",
+     "from": "selected_topics_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-18",
+   "pre": "A company says it is excused from a transfer requirement. It holds",
+   "a": "the Commission's written exemption covering this",
+   "b": "a pending application for that exemption",
+   "post": ". May it send the data?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A private written exemption has no effect until published in the Gazette.",
+     "right": false,
+     "why_not": "The Act says it need not be published."
+    },
+    {
+     "text": "Only a granted written notice, on its conditions, exempts.",
+     "right": true
+    },
+    {
+     "text": "A pending application suspends the requirement if the company acts in good faith.",
+     "right": false,
+     "why_not": "No interim effect is given."
+    }
+   ],
+   "advice_a": "Send within the notice's terms and conditions, keeping other PDPA duties.",
+   "advice_b": "Do not send on that footing; use an existing mechanism until an exemption is granted.",
+   "law": "The Commission may on application exempt an organisation by written notice, subject to conditions; it need not be gazetted (s 26(2)–(4)).",
+   "takeaway": "An application is not an exemption.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26(2)–(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M72",
+    "S162"
+   ],
+   "support": [
+    {
+     "quote": "The Commission may, on the application of any organisation, by written notice exempt the organisation from any requirement",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-19",
+   "pre": "A company's contract with its overseas processor names the destination countries and requires the processor to give",
+   "a": "protection comparable to the PDPA",
+   "b": "confidentiality only",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A strong confidentiality clause is comparable protection for a pure processor.",
+     "right": false,
+     "why_not": "A processor's duties go beyond secrecy."
+    },
+    {
+     "text": "Naming destination countries is the operative requirement for processor contracts.",
+     "right": false,
+     "why_not": "It is one of two requirements."
+    },
+    {
+     "text": "A transfer contract must require protection at least comparable to the Act's.",
+     "right": true
+    }
+   ],
+   "advice_a": "It can satisfy the contract route; check the obligations suit the recipient's role.",
+   "advice_b": "Amend it to require comparable protection before sending data.",
+   "law": "A transfer contract must require a standard of protection at least comparable to the Act and specify the destination countries and territories (reg 11(2)).",
+   "takeaway": "Secrecy is one duty; the Act has several.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Personal Data Protection Regulations regs 10–11",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "require the recipient to provide a standard of protection for the personal data transferred to the recipient that is at least comparable to the protection under the Act; and",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-20",
+   "pre": "A group has binding corporate rules meeting the regulations. A Singapore member sends data under them to",
+   "a": "a sister company abroad",
+   "b": "an outside joint venture partner",
+   "post": ". The recipient has signed up to the rules.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Binding corporate rules may be used only for recipients related by control.",
+     "right": true
+    },
+    {
+     "text": "A partner that accedes to the rules becomes related for transfer purposes.",
+     "right": false,
+     "why_not": "Relatedness turns on control, not signature."
+    },
+    {
+     "text": "A jointly run venture is close enough to be related to the transferor.",
+     "right": false,
+     "why_not": "The test is control or common control."
+    }
+   ],
+   "advice_a": "You may rely on the rules if they specify the recipient, countries, rights and obligations.",
+   "advice_b": "Use a contract or another route; the rules cannot cover unrelated recipients.",
+   "law": "Binding corporate rules may only be used for recipients related by control to the transferring organisation (reg 11(3)(c), (4)).",
+   "takeaway": "Rules bind the family, not the guests.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Personal Data Protection Regulations reg 11(3)–(4)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M47"
+   ],
+   "support": [
+    {
+     "quote": "may only be used for recipients that are related to the transferring organisation.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-21",
+   "pre": "A Singapore firm's customer data is to reach a second overseas processor. That processor gets it from",
+   "a": "the Singapore firm itself",
+   "b": "the first overseas processor",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Each onward leg is a fresh Singapore export needing the firm's own direct checks.",
+     "right": false,
+     "why_not": "The definition excludes recipients of a recipient."
+    },
+    {
+     "text": "Once lawfully exported, onward sharing is a matter for foreign law alone.",
+     "right": false,
+     "why_not": "The first contract should still secure comparable protection."
+    },
+    {
+     "text": "The regulations' recipient excludes one who receives from another recipient.",
+     "right": true
+    }
+   ],
+   "advice_a": "Ensure the second processor is bound to comparable protection before sending.",
+   "advice_b": "Control the onward step through the first processor's contract and your continuing duties.",
+   "law": "A transfer recipient does not include an organisation receiving data from a recipient (reg 9). Terms with the first recipient should govern onward sharing.",
+   "takeaway": "Flow down the terms; do not assume they flow.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Personal Data Protection Regulations regs 9–11",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Key Concepts Guidelines, transfer contract terms",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M56"
+   ],
+   "support": [
+    {
+     "quote": "any organisation that receives the personal data from a recipient of that personal data;",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-22",
+   "pre": "A group's binding corporate rules meet the regulations and name the recipient and country. A Singapore subsidiary sends data under them to",
+   "a": "its overseas parent",
+   "b": "an overseas sister company",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A sister has no control relationship with the sender, so it needs a contract.",
+     "right": false,
+     "why_not": "Common control is enough."
+    },
+    {
+     "text": "A parent and a commonly controlled company are both related recipients.",
+     "right": true
+    },
+    {
+     "text": "Rules may flow data down or across a group, but not upwards to a parent.",
+     "right": false,
+     "why_not": "A recipient that controls the transferor is related."
+    }
+   ],
+   "advice_a": "Rely on the rules, keeping within the recipients, countries and rights they specify.",
+   "advice_b": null,
+   "law": "A recipient is related if it controls the transferring organisation, is controlled by it, or is under common control with it, directly or indirectly.",
+   "takeaway": "Up, down and sideways all count.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Personal Data Protection Regulations reg 11(3)–(4)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M47"
+   ],
+   "support": [
+    {
+     "quote": "the recipient and the transferring organisation are, directly or indirectly, under the control of a common person.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-transfers-23",
+   "pre": "A company's overseas processor contract requires comparable protection and names the destination countries. The processor is",
+   "a": "a well-known global provider",
+   "b": "a two-person start-up",
+   "post": ". Both accept the same terms.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A very small processor cannot be bound to comparable protection, so consent is needed.",
+     "right": false,
+     "why_not": "Size does not stop it being bound."
+    },
+    {
+     "text": "The regulation asks for enforceable obligations, whatever the recipient's size.",
+     "right": true
+    },
+    {
+     "text": "A large provider's reputation reduces what the contract has to say.",
+     "right": false,
+     "why_not": "Reg 11(2) requirements are the same."
+    }
+   ],
+   "advice_a": "The contract route is met; still do diligence and monitor performance.",
+   "advice_b": null,
+   "law": "A transferring organisation must ensure the recipient is bound by legally enforceable obligations; a contract must require comparable protection and specify countries.",
+   "takeaway": "The terms satisfy the route; size informs diligence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Personal Data Protection Regulations regs 10–11",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr10-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "specify the countries and territories to which the personal data may be transferred under the contract.",
+     "from": "regulations_current.txt"
+    }
+   ]
+  }
+ ]
+}

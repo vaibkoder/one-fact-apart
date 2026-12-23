@@ -1,0 +1,806 @@
+{
+ "topic": "corporate",
+ "title": "Business improvement, research and deals",
+ "blurb": "Three families of exception, each with conditions that are easy to drop.",
+ "questions": [
+  {
+   "id": "pdpa-corporate-01",
+   "pre": "An organisation wants to analyse its own members' usage data, without consent, to improve its service. It is",
+   "a": "a private limited company",
+   "b": "an unincorporated association",
+   "post": ". Identifiable data is needed and the use is reasonable.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The exception is for corporations, so an association must rely on members' consent.",
+     "right": false,
+     "why_not": "There is an internal-use route for organisations other than corporations."
+    },
+    {
+     "text": "An association may rely on it only if its members have been notified and not objected.",
+     "right": false,
+     "why_not": "No notify and opt-out condition applies."
+    },
+    {
+     "text": "Both have a business improvement route for internal use on matching conditions.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed with the internal use, limiting it to what the improvement needs.",
+   "advice_b": null,
+   "law": "Corporations use First Schedule Part 5; other organisations use Second Schedule Part 2 Division 2. Both require that identifiable form be reasonably necessary and the use appropriate.",
+   "takeaway": "Different schedule, same answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA Second Schedule Pt 2 Div 2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M38",
+    "M39",
+    "S081",
+    "S082"
+   ],
+   "support": [
+    {
+     "quote": "“organisation” excludes a corporation within the meaning given by section 4(1) of the Companies Act 1967.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-02",
+   "pre": "A retailer wants to share identifiable purchase data, without consent, to improve both businesses' products. The recipient is",
+   "a": "its related subsidiary",
+   "b": "its joint marketing partner",
+   "post": ". Safeguards are agreed in writing.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Business improvement is an internal use ground, so neither sharing is allowed.",
+     "right": false,
+     "why_not": "It covers sharing between related corporations."
+    },
+    {
+     "text": "The sharing limb is confined to related corporations.",
+     "right": true
+    },
+    {
+     "text": "A written data sharing agreement with safeguards opens the exception to a partner.",
+     "right": false,
+     "why_not": "Safeguards are a condition, not a substitute for relatedness."
+    }
+   ],
+   "advice_a": "Share under the business improvement exception if identifiable data is truly needed and the sharing is appropriate.",
+   "advice_b": "Do not use that exception; obtain consent or test another route for each side.",
+   "law": "First Schedule Part 5 permits collection and disclosure between a corporation and a related corporation (Companies Act meaning) for listed improvement purposes, subject to conditions.",
+   "takeaway": "A commercial partner is not a related corporation.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5 paras 1–2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M38",
+    "S085"
+   ],
+   "support": [
+    {
+     "quote": "is collected by an organisation (X) that is a corporation from a related corporation (Y) for a purpose specified in sub‑paragraph (2)",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-03",
+   "pre": "A group company wants identifiable data from a sister company to improve its services. The two companies",
+   "a": "are bound by safeguard terms",
+   "b": "have no agreement on safeguards",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Sharing needs a contract, agreement or binding corporate rules requiring safeguards.",
+     "right": true
+    },
+    {
+     "text": "Companies under common ownership are presumed to have comparable safeguards.",
+     "right": false,
+     "why_not": "The parties must be bound by terms requiring safeguards."
+    },
+    {
+     "text": "The agreement condition is for overseas group members, as local ones are bound by the Act.",
+     "right": false,
+     "why_not": "The condition applies wherever the sister is."
+    }
+   ],
+   "advice_a": "Proceed if identifiable data is necessary and sharing is appropriate.",
+   "advice_b": "Put binding safeguard terms or corporate rules in place before any data moves.",
+   "law": "Collection or disclosure between related corporations requires, among other things, that they be bound by a contract, agreement or binding corporate rules requiring appropriate safeguards (Part 5 para 1(3)(c)).",
+   "takeaway": "Paper the safeguards first, then share.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5 para 1(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M38",
+    "S083"
+   ],
+   "support": [
+    {
+     "quote": "X and Y are bound by any contract or other agreement or binding corporate rules requiring the recipient of personal data about P to implement and maintain appropriate safeguards",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-04",
+   "pre": "A supermarket wants to give its restaurant affiliate a customer's profile to tailor dining offers. She shops there and",
+   "a": "has enquired about the restaurant",
+   "b": "has never dealt with the restaurant",
+   "post": ". Other conditions are met.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Personalisation sharing needs her to be an existing or prospective customer of the recipient.",
+     "right": true
+    },
+    {
+     "text": "A customer of any group company counts as a prospective customer of the others.",
+     "right": false,
+     "why_not": "Prospective customer has a specific definition."
+    },
+    {
+     "text": "Safeguard terms are enough for any improvement purpose, including personalised offers.",
+     "right": false,
+     "why_not": "Personalisation adds a customer status condition."
+    }
+   ],
+   "advice_a": "You may share for personalisation; sending any offer needs separate consent and Do Not Call checks.",
+   "advice_b": "Do not share her profile for this purpose without consent.",
+   "law": "For behaviour or personalisation purposes, P must be an existing customer of the discloser and an existing or prospective customer of the recipient; prospective means having informed it of interest or negotiating.",
+   "takeaway": "Check the overlap before sharing profiles.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5 paras 1(5), 2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, group sharing",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M38",
+    "S084"
+   ],
+   "support": [
+    {
+     "quote": "an existing customer or a prospective customer of X.",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "has informed X of the individual’s interest in purchasing, hiring or using any goods or services provided by X",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-05",
+   "pre": "A supermarket shares identifiable data with a sister company to streamline their joint returns process. The customer",
+   "a": "also buys from the sister",
+   "b": "has never dealt with the sister",
+   "post": ". Other conditions are met.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The customer status condition is tied to behaviour and personalisation purposes only.",
+     "right": true
+    },
+    {
+     "text": "Sharing needs her to be an existing or prospective customer of the recipient.",
+     "right": false,
+     "why_not": "That condition applies only to behaviour and personalisation purposes."
+    },
+    {
+     "text": "Process improvement may be done internally, so sharing it needs her consent.",
+     "right": false,
+     "why_not": "The sharing limb covers process improvement."
+    }
+   ],
+   "advice_a": "Proceed: share what the process improvement requires, under the safeguard terms.",
+   "advice_b": null,
+   "law": "The customer condition in para 1(5) applies to purposes (c) and (d). Improving methods or processes is purpose (b); the necessity, appropriateness and safeguard conditions still apply.",
+   "takeaway": "Do not import the customer test into process improvement.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5 para 1(2), (5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M38",
+    "S083"
+   ],
+   "support": [
+    {
+     "quote": "for a purpose mentioned in sub‑paragraph (2)(c) or (d), P must be, at the time of the collection or disclosure",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-06",
+   "pre": "A firm wants to use identifiable customer records, without consent, to improve a routing process. Aggregated figures would",
+   "a": "not reasonably do the job",
+   "b": "do the job just as well",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Use inside the company needs no identifiability test, as nothing is disclosed.",
+     "right": false,
+     "why_not": "The necessity condition applies to internal use too."
+    },
+    {
+     "text": "The exception applies only where identifiable data is reasonably needed.",
+     "right": true
+    },
+    {
+     "text": "Legitimate business convenience makes identifiable data reasonably necessary.",
+     "right": false,
+     "why_not": "Where aggregates serve just as well, identifiable form is not reasonably needed."
+    }
+   ],
+   "advice_a": "Use identifiable records if a reasonable person would find that appropriate.",
+   "advice_b": "Use aggregated or anonymised figures; the exception does not cover identifiable use here.",
+   "law": "Business improvement use requires that the purpose cannot reasonably be achieved without identifiable data and that a reasonable person would consider the use appropriate.",
+   "takeaway": "If anonymised data will do, use it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5 para 1(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, business improvement",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M38",
+    "S081"
+   ],
+   "support": [
+    {
+     "quote": "cannot reasonably be achieved without the use of the personal data in an individually identifiable form",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-07",
+   "pre": "A retailer analyses purchase histories under business improvement to find suitable products for each customer. It then plans to",
+   "a": "adjust its own stock planning",
+   "b": "email each customer a matching offer",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Analysis lawfully done may carry through to offers based on its results.",
+     "right": false,
+     "why_not": "The exception excludes sending marketing messages."
+    },
+    {
+     "text": "Profiling for offers is itself direct marketing, so neither step is permitted without consent.",
+     "right": false,
+     "why_not": "Analysis is distinct from sending."
+    },
+    {
+     "text": "Business improvement excludes sending marketing messages.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed with the internal analysis and planning.",
+   "advice_b": "Get marketing consent before sending; the exception stops short of the message.",
+   "law": "The business improvement exception does not apply to processing for the purpose of sending a marketing message. The PDPC treats prior analytics on existing customers as preparatory activity it may cover.",
+   "takeaway": "You may study customers; you may not message them on that basis.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5 para 1(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, direct marketing and preparatory activities",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M38",
+    "S152"
+   ],
+   "support": [
+    {
+     "quote": "research to derive insights and understand their existing customers prior to their",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "for the purpose of sending to P or another individual a message for an applicable purpose within the meaning given by section 37(6).",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-08",
+   "pre": "A hospital group could easily ask patients for consent but does not. It wants identifiable records studied for public benefit by",
+   "a": "its own research team",
+   "b": "an outside university",
+   "post": ". All other research conditions are met.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Research without consent is allowed only where seeking consent is impracticable.",
+     "right": false,
+     "why_not": "That condition attaches to disclosure, not internal use."
+    },
+    {
+     "text": "Disclosure for research carries one condition that internal use does not.",
+     "right": true
+    },
+    {
+     "text": "A university bound by research ethics stands as the hospital's intermediary.",
+     "right": false,
+     "why_not": "A university studying for itself receives a disclosure."
+    }
+   ],
+   "advice_a": "The internal research use may proceed; impracticability of consent is not a condition of use.",
+   "advice_b": "Do not disclose without consent; the disclosure exception needs consent to be impracticable.",
+   "law": "Research use requires identifiable necessity, clear public benefit, no decisions affecting individuals and non-identifying publication. Disclosure adds that seeking consent be impracticable.",
+   "takeaway": "Impracticability belongs to disclosure, not to use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Second Schedule Pt 2 Div 3 and Pt 3 Div 2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc2-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, research exception",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M40",
+    "M41",
+    "S086",
+    "S087"
+   ],
+   "support": [
+    {
+     "quote": "it is impracticable for the organisation to seek the individual’s consent for the disclosure;",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "of personal data for a research purpose are applicable together with the",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-09",
+   "pre": "A company wants to study identifiable records it already holds, without consent, for public benefit. Asking the individuals would be",
+   "a": "easy",
+   "b": "practically impossible",
+   "post": ". No decisions about them will follow and publication is anonymous.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The research exception falls away whenever consent can readily be obtained.",
+     "right": false,
+     "why_not": "That condition appears only in the disclosure paragraph."
+    },
+    {
+     "text": "Business improvement is the only internal route when consent would be easy.",
+     "right": false,
+     "why_not": "Research use is a separate ground with no such condition."
+    },
+    {
+     "text": "Research use has no impracticability condition; disclosure does.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed with the internal study, keeping identifiable use only as far as it is needed.",
+   "advice_b": null,
+   "law": "The research use paragraph requires identifiable necessity, clear public benefit, no decisions affecting individuals and non-identifying publication. Impracticability of consent is not listed.",
+   "takeaway": "For your own research, ease of asking does not decide it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Second Schedule Pt 2 Div 3",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc2-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, research exception",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M40",
+    "S086"
+   ],
+   "support": [
+    {
+     "quote": "the results of the research will not be used to make any decision that affects the individual; and",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-10",
+   "pre": "An insurer wants to study identifiable policyholder records, without consent, under the research exception for public benefit. The results will",
+   "a": "inform general product design",
+   "b": "set each participant's next premium",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Research results cannot be used to make decisions affecting the individual.",
+     "right": true
+    },
+    {
+     "text": "The bar on decisions applies to disclosed research, not an insurer's own study.",
+     "right": false,
+     "why_not": "Use and disclosure both carry it."
+    },
+    {
+     "text": "Pricing is a later operation, so the research stage remains covered.",
+     "right": false,
+     "why_not": "The condition is that results will not be so used."
+    }
+   ],
+   "advice_a": "Proceed if the other research conditions are met.",
+   "advice_b": "Do not rely on the research exception; find a basis that fits decisions about individuals.",
+   "law": "The research exceptions require that the results not be used to make any decision that affects the individual.",
+   "takeaway": "Research stops where individual decisions begin.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Second Schedule Pt 2 Div 3",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M40",
+    "S088"
+   ],
+   "support": [
+    {
+     "quote": "the results of the research will not be used to make any decision that affects the individual; and",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-11",
+   "pre": "A buyer assessing an acquisition is to receive identifiable employee records needed for its decision. The buyer and seller",
+   "a": "agreed a deal-only use clause",
+   "b": "agreed nothing on permitted use",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The diligence exception requires an agreement restricting the prospective buyer's use.",
+     "right": true
+    },
+    {
+     "text": "Diligence is necessary to any acquisition, so no agreement on use is needed.",
+     "right": false,
+     "why_not": "The agreement is an express condition."
+    },
+    {
+     "text": "Without a use clause the buyer may receive the data once it is pseudonymised lightly.",
+     "right": false,
+     "why_not": "Re-linkable data is still personal data and needs the condition met."
+    }
+   ],
+   "advice_a": "Disclose what is necessary for the buyer to decide, under that clause.",
+   "advice_b": "Get an agreement limiting use and disclosure to the transaction before releasing anything.",
+   "law": "A prospective party may collect only necessary data, and the parties must have agreed that it be used or disclosed solely for transaction purposes (Part 4 para 1(3)).",
+   "takeaway": "No use restriction, no data room.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 4 para 1(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M36",
+    "S093"
+   ],
+   "support": [
+    {
+     "quote": "X and Y must have entered into an agreement that requires X to use or disclose the personal data solely for purposes related to the business asset transaction.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-12",
+   "pre": "A buyer holds the target's staff data from diligence. The acquisition fails",
+   "a": "before the sale agreement is signed",
+   "b": "after the sale agreement is signed but before completion",
+   "post": ". The buyer would like to keep it.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The buyer may keep the data for a revived deal if it remains confidential.",
+     "right": false,
+     "why_not": "The data was collected for this transaction."
+    },
+    {
+     "text": "Any deal that does not proceed or complete triggers destruction or return.",
+     "right": true
+    },
+    {
+     "text": "Once signed, the agreement's terms govern retention and displace the statutory duty.",
+     "right": false,
+     "why_not": "The duty covers a transaction that does not complete."
+    }
+   ],
+   "advice_a": "Destroy or return all the collected personal data, including copies held by advisers and vendors.",
+   "advice_b": null,
+   "law": "If the business asset transaction does not proceed or is not completed, X must destroy, or return to Y, all personal data collected.",
+   "takeaway": "No completion, no retention.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 4 para 1(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M36",
+    "S095"
+   ],
+   "support": [
+    {
+     "quote": "If the business asset transaction does not proceed or is not completed, X must destroy, or return to Y, all personal data collected.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-13",
+   "pre": "An asset sale has completed and the employees must be told their data passed over. The notice is sent by",
+   "a": "the buyer",
+   "b": "the seller",
+   "post": ". Is that acceptable?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Schedule lets either party give the notice.",
+     "right": true
+    },
+    {
+     "text": "The seller must give notice, as it holds the employment relationship.",
+     "right": false,
+     "why_not": "The provision allows either party."
+    },
+    {
+     "text": "The buyer must give notice, as the new holder of the data.",
+     "right": false,
+     "why_not": "Either party may do so."
+    }
+   ],
+   "advice_a": "Yes: either may send it, saying the transaction took place and their data was disclosed to the buyer.",
+   "advice_b": null,
+   "law": "On completion, X or Y must notify the applicable individuals that the transaction has taken place and that their data has been disclosed to X (Part 4 para 1(4)(c)).",
+   "takeaway": "Someone must notify; either side will do.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 4 para 1(4)(c)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M36",
+    "S094"
+   ],
+   "support": [
+    {
+     "quote": "X or Y must notify the applicable individuals of Y whose personal data is disclosed that",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-14",
+   "pre": "A company wants to buy a list of another firm's customers, without their consent. The deal covers",
+   "a": "the business and its customers",
+   "b": "the customer list and nothing else",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Personal data sold on its own is not a business asset transaction.",
+     "right": true
+    },
+    {
+     "text": "A customer list is a business asset, so buying it is an asset transaction.",
+     "right": false,
+     "why_not": "The definition excludes a sale of personal data on its own."
+    },
+    {
+     "text": "A seller's warranty of consent lets the list pass under the transaction exception.",
+     "right": false,
+     "why_not": "A warranty is not a basis, and the exception does not fit."
+    }
+   ],
+   "advice_a": "Use the business asset transaction route, meeting its necessity, agreement and notice conditions.",
+   "advice_b": "Do not rely on that route; obtain consent or another lawful basis for the sale.",
+   "law": "Business asset transaction covers acquisitions of organisations, interests, businesses or assets, other than any personal data to be disclosed under the transaction provisions.",
+   "takeaway": "You cannot buy a bare list through the M&A exception.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 4 para 3",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M36",
+    "S098"
+   ],
+   "support": [
+    {
+     "quote": "other than any personal data to be disclosed under paragraph 1(1) or 2(1), as the case may be",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-15",
+   "pre": "A bidder for a target's shares receives the target's staff data needed to decide. The data travels",
+   "a": "straight from the target",
+   "b": "through the selling shareholder",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A confidentiality undertaking from the bidder covers the data by either route.",
+     "right": false,
+     "why_not": "Each disclosure step carries its own agreement condition."
+    },
+    {
+     "text": "The exception covers disclosure by the parties, so the target's data cannot pass via a shareholder.",
+     "right": false,
+     "why_not": "The provision allows these routes on conditions."
+    },
+    {
+     "text": "Each recipient on the route must be bound to use the data only for the deal.",
+     "right": true
+    }
+   ],
+   "advice_a": "Have the bidder and target agree deal-only use before disclosure.",
+   "advice_b": "Put deal-only use terms on both legs: target with seller, and seller with bidder.",
+   "law": "For share deals, Part 4 para 2 requires an agreement restricting use with whichever discloses to X, and, where Y collects from Z, an agreement between Y and Z too.",
+   "takeaway": "Map the route; each collector needs its own restriction.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 4 para 2(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M37",
+    "S096",
+    "S097"
+   ],
+   "support": [
+    {
+     "quote": "Y and Z must have entered into an agreement that requires Y to use or disclose the personal data solely for purposes related to the relevant transaction.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-corporate-16",
+   "pre": "A company is folding a business, with its customer files, into another company, which is",
+   "a": "an unrelated buyer",
+   "b": "its own subsidiary",
+   "post": ". It wants to rely on the transaction exception.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Intragroup moves are internal reorganisations outside the transaction conditions.",
+     "right": false,
+     "why_not": "The definition includes them, with the same conditions."
+    },
+    {
+     "text": "The transaction exception is for arm's length deals, so a subsidiary needs consent.",
+     "right": false,
+     "why_not": "Related corporation transfers are expressly within it."
+    },
+    {
+     "text": "Transfers to a related corporation are still business asset transactions with the same conditions.",
+     "right": true
+    }
+   ],
+   "advice_a": "Meet the transaction conditions: necessary data, use restrictions and the required notices.",
+   "advice_b": null,
+   "law": "Business asset transaction includes a transfer or disposal of a corporation's business or assets to a related corporation; the Part 4 conditions apply.",
+   "takeaway": "Staying in the group does not waive the conditions.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 4 para 3",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M36",
+    "S099"
+   ],
+   "support": [
+    {
+     "quote": "the transfer or disposal of any of the business or assets of a corporation to a related corporation;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  }
+ ]
+}

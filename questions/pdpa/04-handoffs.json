@@ -1,0 +1,647 @@
+{
+ "topic": "handoffs",
+ "title": "Other people's data and handoffs",
+ "blurb": "Representatives, third-party sources and data passed from A to B.",
+ "questions": [
+  {
+   "id": "pdpa-handoffs-01",
+   "pre": "A broker sells a training provider a contact list and warrants that everyone consented. A spot check finds the people called",
+   "a": "confirm they agreed to this",
+   "b": "deny ever agreeing to this",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A warranty is only one diligence step; a red flag must be resolved.",
+     "right": true
+    },
+    {
+     "text": "The broker's warranty lets the buyer rely on consent unless it has actual knowledge otherwise.",
+     "right": false,
+     "why_not": "The buyer must take appropriate diligence, and a red flag cannot be ignored."
+    },
+    {
+     "text": "The buyer may call those not yet checked and drop only the ones who complain.",
+     "right": false,
+     "why_not": "The denials put the whole source in doubt; the buyer remains responsible."
+    }
+   ],
+   "advice_a": "Keep the check on file and use the list within the consented purpose, meeting marketing rules separately.",
+   "advice_b": "Stop: do not use the list until the broker can show consent for these people and this purpose.",
+   "law": "A recipient relying on a source's consent should exercise appropriate due diligence that the source could consent or had consent to disclose. A contractual undertaking is one possible measure the PDPC lists.",
+   "takeaway": "A warranty cannot outrank evidence that consent is missing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Key Concepts Guidelines, third party sources",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 15(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M14",
+    "S037"
+   ],
+   "support": [
+    {
+     "quote": "organisations obtaining personal data from third party sources should exercise the",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "Seek an undertaking from B through a term of contract between A and B",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-02",
+   "pre": "A broker's list comes with no record of what individuals were told. The broker offers the buyer",
+   "a": "a written consent warranty",
+   "b": "a warranty plus uncapped indemnity",
+   "post": ". Can the buyer now simply use the list?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Money cover shifts financial loss; it does not supply anyone's consent.",
+     "right": true
+    },
+    {
+     "text": "A full indemnity allocates the risk, which is what reasonable diligence is meant to do.",
+     "right": false,
+     "why_not": "Diligence concerns whether consent exists, not who pays if it does not."
+    },
+    {
+     "text": "A written warranty completes diligence by itself, so the list may be used on either offer.",
+     "right": false,
+     "why_not": "The PDPC treats a warranty as one measure, appropriate to the circumstances."
+    }
+   ],
+   "advice_a": "No: verify what people consented to, from whom and for what purpose, before using it.",
+   "advice_b": null,
+   "law": "A collecting organisation relying on s 15(2) or s 14(4) needs an actual consent basis. The PDPC lists contractual undertakings among diligence measures to be chosen as appropriate to the circumstances.",
+   "takeaway": "An indemnity is a risk allocation, not a legal basis.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Key Concepts Guidelines, third party sources",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 14(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M14",
+    "S037"
+   ],
+   "support": [
+    {
+     "quote": "adopt one or more of the following measures appropriate",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-03",
+   "pre": "A clinic passes a patient's details to a laboratory, which wants to collect them. The clinic disclosed because",
+   "a": "the patient consented to this",
+   "b": "a legitimate interests exception applied",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The clinic's exception travels with the data, so the laboratory may collect on the same footing.",
+     "right": false,
+     "why_not": "The recipient needs its own route."
+    },
+    {
+     "text": "Deemed consent follows a consented disclosure, not one made under an exception.",
+     "right": true
+    },
+    {
+     "text": "Any lawful disclosure carries deemed consent to collect by the organisation receiving it.",
+     "right": false,
+     "why_not": "Section 15(2) requires consent to the disclosure, not merely lawfulness."
+    }
+   ],
+   "advice_a": "Rely on the patient's deemed consent for that purpose and check the clinic did obtain consent.",
+   "advice_b": "Collect only for consistent or permitted purposes, and give the clinic enough information about your purpose first.",
+   "law": "Section 15(2) applies where the individual consents to A's disclosure. A recipient of an exception-based disclosure relies on s 17(2)(a), for consistent or permitted purposes, and must give A sufficient purpose information (s 20(2)).",
+   "takeaway": "Ask how it left the sender before deciding how you may take it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 17(2)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 20(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M10",
+    "M15",
+    "S039"
+   ],
+   "support": [
+    {
+     "quote": "the individual is deemed to consent to the collection, use or disclosure of the personal data for that particular purpose by that other organisation.",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "must provide the other organisation with sufficient information regarding the purpose of the collection",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-04",
+   "pre": "A member agrees that her gym may give her details to a physiotherapy clinic to arrange sessions. The clinic then uses them to",
+   "a": "book and run her sessions",
+   "b": "pitch its own insurance product",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Deemed consent gives the clinic any use compatible with a health and fitness relationship.",
+     "right": false,
+     "why_not": "Section 15(2) is confined to the particular purpose."
+    },
+    {
+     "text": "The recipient's deemed consent is limited to the particular purpose of the disclosure.",
+     "right": true
+    },
+    {
+     "text": "The clinic may pitch products if the gym's form mentioned partner offers in general terms.",
+     "right": false,
+     "why_not": "The member agreed to disclosure to arrange sessions; that is the purpose that carries across."
+    }
+   ],
+   "advice_a": "Proceed on her deemed consent, within that purpose.",
+   "advice_b": "Do not use her details for the pitch without a fresh basis; obtain her consent.",
+   "law": "Where an individual consents to A's disclosure to B for a particular purpose, the individual is deemed to consent to B's collection, use or disclosure for that particular purpose only.",
+   "takeaway": "The purpose travels with the data.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, deemed consent",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M10",
+    "S038"
+   ],
+   "support": [
+    {
+     "quote": "If an individual gives, or is deemed to have given, consent to the disclosure of personal data about the individual by one organisation to another organisation for a particular purpose",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-05",
+   "pre": "A woman asks a telco to send her husband's call records to her. The account file shows",
+   "a": "he authorised her to get them",
+   "b": "only that they are married",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Consent can come from someone validly acting for him, which marriage alone does not show.",
+     "right": true
+    },
+    {
+     "text": "A spouse is next of kin and may request records unless the husband has objected.",
+     "right": false,
+     "why_not": "Kinship is not authority to act."
+    },
+    {
+     "text": "The wife's request is domestic use, which takes the disclosure outside the Act.",
+     "right": false,
+     "why_not": "The domestic exclusion concerns her own acts, not the telco's disclosure."
+    }
+   ],
+   "advice_a": "Disclose within the scope of his authorisation and record it.",
+   "advice_b": "Do not disclose on her word; obtain his consent or proof that she may act for him.",
+   "law": "References to an individual's consent include consent by any person validly acting on that individual's behalf (s 14(4)). Authority and its scope have to be established.",
+   "takeaway": "A relationship is not a mandate.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 14(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, persons acting on behalf",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M08",
+    "S023"
+   ],
+   "support": [
+    {
+     "quote": "include consent given, or deemed to have been given, by any person validly acting on that individual’s behalf",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-06",
+   "pre": "A man authorises his assistant to arrange an air-conditioner repair. The assistant agrees, on his behalf, to the company using his details to",
+   "a": "schedule and carry out the repair",
+   "b": "send him partner insurance offers",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A representative's consent reaches only as far as the authority given.",
+     "right": true
+    },
+    {
+     "text": "An authorised representative may consent for the individual to related uses by the same company.",
+     "right": false,
+     "why_not": "The authority covers the matter given, not related sales."
+    },
+    {
+     "text": "Consent through a representative is only deemed, so it stops at the repair itself.",
+     "right": false,
+     "why_not": "Representative consent is recognised as actual consent; its limit is the authority."
+    }
+   ],
+   "advice_a": "Rely on the assistant's consent for the repair.",
+   "advice_b": "Do not rely on the assistant; obtain the man's own consent for the offers.",
+   "law": "Consent by a person validly acting on the individual's behalf counts as the individual's consent; the authority's scope must cover the purpose.",
+   "takeaway": "Authority to book a repair is not authority to subscribe him to offers.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 14(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M08",
+    "S020"
+   ],
+   "support": [
+    {
+     "quote": "by any person validly acting on that individual’s behalf for the collection, use or disclosure of such personal data.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-07",
+   "pre": "A hamper shop is given recipients' names and addresses for delivery. The order comes from",
+   "a": "a man sending gifts to friends",
+   "b": "a company sending gifts to clients",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Gift delivery serves the recipient's interest, so no consent is needed whoever orders.",
+     "right": false,
+     "why_not": "No such interest-based exception applies here."
+    },
+    {
+     "text": "Either sender represents the recipients and consents for them by placing the order.",
+     "right": false,
+     "why_not": "Ordering a gift does not confer authority to consent."
+    },
+    {
+     "text": "The third-party exception needs another individual seeking a personal or domestic service.",
+     "right": true
+    }
+   ],
+   "advice_a": "Use the details solely to deliver the gifts; no consent from recipients is needed.",
+   "advice_b": "Check the company's basis for disclosing, typically as its data intermediary, before using the details.",
+   "law": "No consent is needed where another individual provides the data so the organisation can provide a service for that individual's personal or domestic purposes, and it is used solely for that (First Schedule Part 3 para 8).",
+   "takeaway": "The domestic-service exception has no corporate version.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 8",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M33",
+    "S025"
+   ],
+   "support": [
+    {
+     "quote": "is provided to the organisation by another individual to enable the organisation to provide a service for the personal or domestic purposes of that other individual",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-08",
+   "pre": "A man asks a florist to deliver flowers to a friend, giving her address. The friend",
+   "a": "expects the delivery",
+   "b": "knows nothing of it",
+   "post": ". May the florist use the address to deliver?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The exception for another's personal service needs no consent or knowledge from the recipient.",
+     "right": true
+    },
+    {
+     "text": "A surprise delivery needs the recipient's consent before the florist uses the address.",
+     "right": false,
+     "why_not": "No consent is required under the exception."
+    },
+    {
+     "text": "She is deemed to consent, because her friend volunteered her address for her benefit.",
+     "right": false,
+     "why_not": "Deemed consent comes from the individual's own conduct, not a friend's."
+    }
+   ],
+   "advice_a": "Yes: deliver, and use the address for nothing else.",
+   "advice_b": null,
+   "law": "First Schedule Part 3 para 8: data provided by another individual to obtain a service for personal or domestic purposes may be handled solely for that purpose without consent.",
+   "takeaway": "A surprise bouquet is still within the exception.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 8",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, excluded individuals",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M33"
+   ],
+   "support": [
+    {
+     "quote": "is collected, used or disclosed (as the case may be) by the organisation solely for the purpose in sub‑paragraph (a).",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-09",
+   "pre": "A spa member refers someone for a marketing programme and supplies her number. The person referred is",
+   "a": "the member's sister",
+   "b": "the member's colleague",
+   "post": ". No check of her agreement has been made.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A referral serves the member's personal purposes, so the spa needs no consent to contact her.",
+     "right": false,
+     "why_not": "The exception covers services to the referrer, not the spa's marketing to others."
+    },
+    {
+     "text": "Neither relationship gives the member authority to consent for her.",
+     "right": true
+    },
+    {
+     "text": "A close family member may give consent for her, though a colleague may not.",
+     "right": false,
+     "why_not": "Kinship does not itself establish authority."
+    }
+   ],
+   "advice_a": "Do not add or call her until you have verified she agreed, and check Do Not Call requirements.",
+   "advice_b": null,
+   "law": "A third party source can support collection only if it can validly consent for the individual or the individual consented to the disclosure. Appropriate diligence should verify which.",
+   "takeaway": "Who referred her matters less than whether she agreed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Key Concepts Guidelines, third party sources",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 14(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M14",
+    "M08",
+    "S028"
+   ],
+   "support": [
+    {
+     "quote": "organisations obtaining personal data from third party sources should exercise the",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-10",
+   "pre": "A landlord collects a reference about an applicant from her former landlord. It does so",
+   "a": "with the applicant's consent",
+   "b": "without consent, under an exception",
+   "post": ". What should the former landlord be told?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Without consent the landlord owes no purpose statement, as the exception removes notification.",
+     "right": false,
+     "why_not": "Section 20(2) preserves the duty to the source."
+    },
+    {
+     "text": "In both cases the source needs to know why the data is wanted.",
+     "right": true
+    },
+    {
+     "text": "With her consent the source needs nothing, since the applicant has already been notified.",
+     "right": false,
+     "why_not": "The source must still be told the purpose so it can decide whether to disclose."
+    }
+   ],
+   "advice_a": "Tell the former landlord the purpose of collection, in enough detail for it to decide whether to disclose.",
+   "advice_b": null,
+   "law": "Collecting without consent from another organisation requires giving it sufficient purpose information (s 20(2)). The PDPC's view is that a consented third-party collection also requires notifying the source of the purposes.",
+   "takeaway": "Whatever your route, tell the source your purpose.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 20(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, third party sources",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M15",
+    "M17",
+    "S073"
+   ],
+   "support": [
+    {
+     "quote": "an organisation collecting personal data from a third-party source is required to",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "must provide the other organisation with sufficient information regarding the purpose of the collection",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-11",
+   "pre": "A referral partner sends a client's details to an adviser with the client's consent for that advice. The adviser",
+   "a": "obtains a fresh signature too",
+   "b": "obtains no new signature",
+   "post": ". May it use the details for the advice?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Each organisation collecting the data must obtain its own express consent for its use.",
+     "right": false,
+     "why_not": "Section 15(2) deems the consent."
+    },
+    {
+     "text": "The partner's consent is for disclosure only, so the adviser's use needs a signature.",
+     "right": false,
+     "why_not": "Deemed consent covers collection, use and disclosure for that purpose."
+    },
+    {
+     "text": "Consent to the disclosure for a purpose carries deemed consent for the recipient's same purpose.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes: use them for that advice, having checked the partner's consent; a new signature is optional.",
+   "advice_b": null,
+   "law": "Section 15(2) deems consent to the recipient's collection, use or disclosure for the particular purpose for which disclosure was consented. Diligence about the source remains appropriate.",
+   "takeaway": "A consented handoff needs checking, not re-signing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, third party sources",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M10",
+    "M14",
+    "S035",
+    "S043"
+   ],
+   "support": [
+    {
+     "quote": "the individual is deemed to consent to the collection, use or disclosure of the personal data for that particular purpose by that other organisation.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-handoffs-12",
+   "pre": "A screening firm wants to pass a person's details to a client for the same purpose it got them. It got them",
+   "a": "from a publicly available register",
+   "b": "through a lender's legitimate interests disclosure",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Receiving data through another's exception does not clearly give you a disclosure route.",
+     "right": true
+    },
+    {
+     "text": "Data lawfully collected may be passed on for a consistent purpose, however it was received.",
+     "right": false,
+     "why_not": "Section 17(2)(b) refers to data collected under s 17(1)(a)."
+    },
+    {
+     "text": "Data received under a legitimate interests disclosure can never leave the recipient.",
+     "right": false,
+     "why_not": "The recipient may disclose if a route of its own applies."
+    }
+   ],
+   "advice_a": "You may pass them on under the public data exception, for an appropriate purpose.",
+   "advice_b": "Do not assume you may disclose onward; identify an exception that itself covers your disclosure, or get consent.",
+   "law": "Publicly available data may be disclosed without consent. Section 17(2)(b) refers to collection under s 17(1)(a) and does not expressly mention data received under s 17(2)(a).",
+   "takeaway": "Do not assume a lender's exception travels onward with the data.",
+   "position": "cautious",
+   "open_note": "Whether consistent-purpose use and disclosure under s 17(2)(b) reaches data collected only under s 17(2)(a) is not expressly stated. The prudent course is not to assume it.",
+   "cites": [
+    {
+     "label": "PDPA s 17(1)–(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA First Schedule Pt 2 para 1 and Pt 3 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M16",
+    "M15",
+    "M21"
+   ],
+   "support": [
+    {
+     "quote": "is collected by the organisation on or after 1 February 2021 in accordance with subsection (1)(a); or",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "of personal data about an individual that is publicly available.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  }
+ ]
+}

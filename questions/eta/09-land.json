@@ -1,0 +1,547 @@
+{
+ "topic": "land",
+ "title": "Property and prescribed systems",
+ "blurb": "What the Digital Conveyancing Portal route covers, and where it stops.",
+ "questions": [
+  {
+   "id": "eta-land-01",
+   "pre": "The vendor and purchaser of a private condominium sign the option to purchase with Sign with Singpass",
+   "a": "inside the Digital Conveyancing Portal",
+   "b": "on a commercial e-signature platform",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The statutory route requires the record and prescribed signature to be in a prescribed system.",
+     "right": true
+    },
+    {
+     "text": "The commercial platform option is effective if Sign with Singpass is used, while the portal option also needs a witness.",
+     "right": false,
+     "why_not": "The prescribed signature alone outside a prescribed system is not enough."
+    },
+    {
+     "text": "The portal converts the option into a deed, while the commercial version remains an ordinary unenforceable offer.",
+     "right": false,
+     "why_not": "The portal route meets writing and signature; it does not turn an option into a deed."
+    }
+   ],
+   "advice_a": "Rely on section 16U, keeping the transaction reference and a copy.",
+   "advice_b": "Do not rely on the platform. Redo it in the portal or on signed paper.",
+   "law": "ETA s 16U: writing and signature are met by a secure electronic record in a prescribed system with the prescribed secure signature applied there. The Sign with Singpass signature is prescribed.",
+   "takeaway": "The right signature in the wrong system does not count.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16U",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16U-",
+     "kind": "act"
+    },
+    {
+     "label": "ET (Prescribed Secure Electronic Signature) Regulations 2026 reg 2",
+     "url": "https://sso.agc.gov.sg/SL/ETA2010-S845-2026?WholeDoc=1",
+     "kind": "regulations"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S080",
+    "S023",
+    "M28",
+    "M29"
+   ],
+   "support": [
+    {
+     "quote": "that requirement for the contract for the sale or other disposition to be signed is met with respect to an electronic record if a prescribed secure electronic signature is applied to the electronic record in a prescribed electronic transaction system.",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-02",
+   "pre": "An option was concluded in the Digital Conveyancing Portal with prescribed signatures. Afterwards the signed record is",
+   "a": "kept in the portal only",
+   "b": "also saved to the law firm's file server",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both lose compliance once the matter completes, so the parties should keep a wet-ink original whatever is stored.",
+     "right": false,
+     "why_not": "No wet-ink original is required for a compliant portal record."
+    },
+    {
+     "text": "Storage in the prescribed system is still satisfied although the record is later retained elsewhere as well.",
+     "right": true
+    },
+    {
+     "text": "Both rest on section 9 retention alone, so the portal storage condition is spent once the option is signed.",
+     "right": false,
+     "why_not": "Storage in the system is part of section 16U compliance, which section 16T preserves."
+    }
+   ],
+   "advice_a": "Keep working copies on file, with the portal record and its reference.",
+   "advice_b": null,
+   "law": "ETA s 16T(2): where a record meets the requirement of being stored in a prescribed system, that requirement does not cease merely because it is later retained in another system.",
+   "takeaway": "Saving a copy elsewhere is safe.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16T",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16T-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S080",
+    "M28"
+   ],
+   "support": [
+    {
+     "quote": "the requirement does not cease to be met by reason only that the electronic record is subsequently retained in another information system",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-03",
+   "pre": "An individual's transfer of land is executed in a prescribed system with prescribed signatures and a witness. The record",
+   "a": "states it is intended to be her deed",
+   "b": "says nothing about being a deed",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Without the statement the record can still be delivered, but a witness cannot attest it in the system.",
+     "right": false,
+     "why_not": "The problem is that the statement is a condition of the electronic deed itself."
+    },
+    {
+     "text": "With the statement, no witness is needed, while without it a witness can supply the intention.",
+     "right": false,
+     "why_not": "The witness and the face statement are separate conditions."
+    },
+    {
+     "text": "One statutory condition is that the record states on its face the intention to be a deed.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed to deliver it in the system.",
+   "advice_b": "Do not rely on it. Add the face statement and have it re-signed and witnessed in the system.",
+   "law": "ETA s 16W(3)(b): an electronic deed in a prescribed system must clearly state on its face that it is intended to be a deed by each person executing it as a deed.",
+   "takeaway": "Check the face of the record says deed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16W",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16W-",
+     "kind": "act"
+    },
+    {
+     "label": "Conveyancing and Law of Property Act s 53",
+     "url": "https://sso.agc.gov.sg/Act/CLPA1886?WholeDoc=1#pr53-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S081",
+    "M31"
+   ],
+   "support": [
+    {
+     "quote": "the electronic record clearly states on its face that it is intended to be a deed by each person executing it as a deed",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-04",
+   "pre": "In a portal conveyance, an individual seller signs in Singapore. Her witness, also in Singapore, is",
+   "a": "sitting beside her",
+   "b": "watching on a live two-way video link",
+   "post": ". The link lets the witness verify everything required.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Virtual presence over a live two-way link satisfies the witness requirement when the statutory conditions for it are met.",
+     "right": true
+    },
+    {
+     "text": "No witness is needed in either case, since the prescribed signature identifies the seller and shows intention to sign.",
+     "right": false,
+     "why_not": "A secure signature does not replace the statutory witness condition."
+    },
+    {
+     "text": "Video presence is open for paper and portal deeds alike, so the statutory conditions merely record good practice.",
+     "right": false,
+     "why_not": "Section 16X is confined to prescribed-system conveyancing and its conditions are mandatory."
+    }
+   ],
+   "advice_a": "Proceed, with attestation by prescribed signature in the system, and keep records of the session.",
+   "advice_b": null,
+   "law": "ETA s 16X: in prescribed-system conveyancing, with signatory and witness in Singapore, a live two-way audiovisual method meeting s 16X(3) satisfies presence.",
+   "takeaway": "In the portal, a proper video link is presence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16X",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16X-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S083",
+    "M32"
+   ],
+   "support": [
+    {
+     "quote": "that requirement is met by the virtual presence of a witness through an electronic means if",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-05",
+   "pre": "In a portal transfer the witness is in Singapore on a live video link. The individual seller signing is",
+   "a": "at home in Singapore",
+   "b": "at a hotel in Tokyo",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A signer in Tokyo may use video if the witness is in Singapore, while a signer at home needs physical presence.",
+     "right": false,
+     "why_not": "Video is available where both are in Singapore, and not otherwise under this provision."
+    },
+    {
+     "text": "Remote witnessing by this route applies only where both the signatory and the witness are in Singapore at the time.",
+     "right": true
+    },
+    {
+     "text": "The Tokyo signer's signature is not prescribed abroad, so only the home signer can use Sign with Singpass.",
+     "right": false,
+     "why_not": "The issue is remote witnessing, not where Singpass can be used."
+    }
+   ],
+   "advice_a": "Proceed under section 16X and keep the session record.",
+   "advice_b": "Do not witness by video. Arrange signing in Singapore, or take advice on physical witnessing.",
+   "law": "ETA s 16X(4): witnessing takes place in Singapore only if signatory and witness, among those specified, are in Singapore at the time.",
+   "takeaway": "Ask where the signatory is before booking the video call.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16X",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16X-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S086",
+    "S083",
+    "M32",
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "takes place in Singapore only if all the following persons are in Singapore when the witnessing of the execution takes place",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-06",
+   "pre": "A company transfers land in the Digital Conveyancing Portal by",
+   "a": "applying its electronic seal there",
+   "b": "two directors applying Sign with Singpass there",
+   "post": ". The other statutory conditions are met.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Neither is complete until a witness in the system attests, because section 16W requires attestation of every electronic deed.",
+     "right": false,
+     "why_not": "The witness condition applies to individuals."
+    },
+    {
+     "text": "Applying its electronic seal and execution by two directors without a seal are both statutory ways for a company to execute.",
+     "right": true
+    },
+    {
+     "text": "Both satisfy the statute only if the company's constitution authorises execution by electronic means in the portal.",
+     "right": false,
+     "why_not": "No constitutional authorisation condition appears in section 16W."
+    }
+   ],
+   "advice_a": "Proceed by either route, then deliver it as a deed in the system.",
+   "advice_b": null,
+   "law": "ETA s 16W(3)(e): a body corporate applies its electronic seal in the system, or executes there without a common seal under the relevant statute, such as Companies Act ss 41B and 41C.",
+   "takeaway": "In the portal, companies have two routes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16W",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16W-",
+     "kind": "act"
+    },
+    {
+     "label": "Companies Act s 41B",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S084",
+    "M31",
+    "M35"
+   ],
+   "support": [
+    {
+     "quote": "the electronic record is sealed by the application of that person’s electronic seal to the electronic record in the prescribed electronic transaction system",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-07",
+   "pre": "In a portal transfer, no witness is used. The transferor executing as a deed is",
+   "a": "a company acting by two directors.",
+   "b": "an individual.",
+   "post": "",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The statutory witness condition is aimed at individuals, while a company acting by two directors needs no witness.",
+     "right": true
+    },
+    {
+     "text": "Two directors count as witnessing each other under section 41B, which an individual cannot do for himself.",
+     "right": false,
+     "why_not": "Two directors execute as signatories; neither is a witness."
+    },
+    {
+     "text": "Only the individual needs a witness, because section 41B exempts every company signature, even one director signing alone.",
+     "right": false,
+     "why_not": "A lone director needs an attesting witness under section 41B(1)(c)."
+    }
+   ],
+   "advice_a": "Proceed with prescribed signatures and delivery in the system.",
+   "advice_b": "Do not complete. Add an eligible witness who attests with a prescribed signature.",
+   "law": "ETA s 16W(3)(d): an individual executing as a deed signs in a witness's presence, who attests. A company may execute under ss 41B and 41C, with two directors.",
+   "takeaway": "Individuals need witnesses even in the portal.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16W",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16W-",
+     "kind": "act"
+    },
+    {
+     "label": "Companies Act s 41B",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S081",
+    "S084",
+    "M31"
+   ],
+   "support": [
+    {
+     "quote": "the signature of the individual executing the electronic record in the prescribed electronic transaction system is applied in the presence of a witness",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-08",
+   "pre": "A landlord and tenant agree a tenancy at market rent by exchanging signed emails, with no deed. The term is",
+   "a": "two years",
+   "b": "ten years",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A lease above seven years must be by deed, which signed emails are not; a shorter one at market rent need not be.",
+     "right": true
+    },
+    {
+     "text": "A two-year tenancy is a licence needing no writing, while a ten-year one needs signed writing but no deed.",
+     "right": false,
+     "why_not": "Above seven years signed writing is not enough; a deed is required."
+    },
+    {
+     "text": "The Act excludes only leases above seven years, so the two-year tenancy can safely rely on section 8.",
+     "right": false,
+     "why_not": "The land exclusion covers dispositions of interests in immovable property whatever the term."
+    }
+   ],
+   "advice_a": "Treat it as a contract the courts may find sufficiently signed, but do not rely on the Act.",
+   "advice_b": "Do not treat the emails as the lease. Have a deed executed before the tenant takes the full term.",
+   "law": "CLPA s 53: a lease up to seven years at a rack rent needs no deed; a longer one does, or is void at law. Item 3 excludes land contracts from Part 2.",
+   "takeaway": "Count the years before choosing how a lease is signed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Conveyancing and Law of Property Act s 53",
+     "url": "https://sso.agc.gov.sg/Act/CLPA1886?WholeDoc=1#pr53-",
+     "kind": "act"
+    },
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S088",
+    "M12",
+    "M11"
+   ],
+   "support": [
+    {
+     "quote": "other than a lease for a period not exceeding 7 years at a rack rent shall be void at law unless it is by deed",
+     "from": "clpa_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-09",
+   "pre": "An HDB resale seller, using the HDB Flat Portal by Singpass, is asked about signing",
+   "a": "resale documents already endorsed there",
+   "b": "an Option to Purchase she wants to grant",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Endorsed documents need a second signature, while an Option to Purchase can be granted by endorsement alone.",
+     "right": false,
+     "why_not": "It is the reverse: endorsed documents need no further signature; an option is not granted that way."
+    },
+    {
+     "text": "The portal is a prescribed system for options only, so endorsed documents must still be signed on paper.",
+     "right": false,
+     "why_not": "HDB states endorsed documents need no further signature."
+    },
+    {
+     "text": "HDB treats portal endorsement as enough for those documents, not as a route for granting options.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell her no further signature is needed for the documents she endorsed.",
+   "advice_b": "Grant it on HDB's own OTP form following HDB's signing steps. Do not substitute a commercial platform.",
+   "law": "HDB states endorsed documents need no further signature. The HDB OTP requires all sellers to sign. Part 2 cannot be relied on for land contracts outside an operating prescribed system.",
+   "takeaway": "Endorsement on the portal is not a general e-signing licence.",
+   "position": "cautious",
+   "open_note": "The HDB electronic system named in the Act is not shown as in operation on the sources located.",
+   "cites": [
+    {
+     "label": "HDB FAQ: endorse resale documents",
+     "url": "https://www.hdb.gov.sg/hdb-flat-portal/buying-and-selling-an-hdb-resale-flat/get-help/selling-a-flat/endorse-resale-documents",
+     "kind": "other"
+    },
+    {
+     "label": "HDB: option to purchase (resale)",
+     "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/option-to-purchase",
+     "kind": "other"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S089",
+    "S090",
+    "M11",
+    "M43"
+   ],
+   "support": [
+    {
+     "quote": "All flat sellers must sign on the OTP",
+     "from": "official/hdb_otp_buying_resale.browser.txt"
+    },
+    {
+     "quote": "Do I have to sign on the documents which I have endorsed them online at the HDB Flat Portal?",
+     "from": "official/hdb_endorse_resale_documents_selling.browser.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-land-10",
+   "pre": "A beneficiary under a trust of a condominium uses the Digital Conveyancing Portal, with prescribed signatures, for",
+   "a": "an assignment of her beneficial interest.",
+   "b": "a fresh declaration of trust over her land.",
+   "post": "",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The declaration of trust can use the portal, while the assignment must be signed on paper because it disposes of land.",
+     "right": false,
+     "why_not": "The reverse: section 16V covers dispositions, not declarations."
+    },
+    {
+     "text": "The system route for trust interests covers dispositions of an existing interest, not a fresh declaration of trust over land.",
+     "right": true
+    },
+    {
+     "text": "The assignment works only if the trustee also signs, while a declaration needs only the beneficiary.",
+     "right": false,
+     "why_not": "The distinction is the statutory route's scope, not the number of signers."
+    }
+   ],
+   "advice_a": "Rely on section 16V, provided the record is secure and the prescribed signature applied there.",
+   "advice_b": "Do not rely on the portal. Declare the trust in signed wet ink.",
+   "law": "ETA s 16V covers dispositions of equitable interests in land in a prescribed system. The First Schedule has no system exception for declarations of trust.",
+   "takeaway": "A portal exception reaches only what it names.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16V",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16V-",
+     "kind": "act"
+    },
+    {
+     "label": "Civil Law Act s 7",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S082",
+    "S024",
+    "M30",
+    "M09"
+   ],
+   "support": [
+    {
+     "quote": "requires a disposition of an equitable interest respecting any immovable property or interest in such property, to be in writing and signed",
+     "from": "eta_current.txt"
+    }
+   ]
+  }
+ ]
+}

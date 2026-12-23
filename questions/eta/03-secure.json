@@ -1,0 +1,684 @@
+{
+ "topic": "secure",
+ "title": "Secure signatures and proof",
+ "blurb": "Which signatures earn a presumption, and what you must otherwise prove.",
+ "questions": [
+  {
+   "id": "eta-secure-01",
+   "pre": "Two firms use a platform with identity checks, one-time codes and tamper sealing. Their contract",
+   "a": "names that method as the agreed one",
+   "b": "says nothing about how to sign",
+   "post": ". One side now denies signing.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 18 is satisfied by any procedure the platform applies properly, but the contract clause shifts the burden of proving proper application.",
+     "right": false,
+     "why_not": "The procedure must be specified or agreed by the parties; proper application alone is not enough."
+    },
+    {
+     "text": "The statutory presumption for a commercially reasonable procedure requires that the parties agreed it.",
+     "right": true
+    },
+    {
+     "text": "Without a named method, section 8 is not met, because reliability is judged by reference to the parties' agreement.",
+     "right": false,
+     "why_not": "Any relevant agreement is one circumstance under section 8; its absence does not defeat the signature."
+    }
+   ],
+   "advice_a": "Plead the section 19 presumption, and produce the agreement and verification output.",
+   "advice_b": "Do not plan on any presumption. Gather audit trail, account and conduct evidence to prove the signature.",
+   "law": "A signature verified through an agreed commercially reasonable procedure, meeting section 18's four attributes, is secure; section 19(2) then presumes it is the signer's, with intention, unless rebutted.",
+   "takeaway": "Write the signing method into the contract before the dispute.",
+   "position": "cautious",
+   "open_note": "Whether each side's acceptance of a platform's own terms, or one side's choice of platform, amounts to agreement by the parties has not been decided.",
+   "cites": [
+    {
+     "label": "ETA s 18",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 19",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S030",
+    "S031",
+    "M19",
+    "M20"
+   ],
+   "support": [
+    {
+     "quote": "commercially reasonable security procedure agreed to by the parties involved, it can be verified that an electronic signature was, at the time it was made",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-02",
+   "pre": "A supplier and buyer each sign with",
+   "a": "Sign with Singpass digital signatures",
+   "b": "the platform's ordinary click signature",
+   "post": ". The buyer later says it was not him. Nothing was agreed about signing methods.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a Singpass signature satisfies section 8, so the click version cannot be shown to be his at all.",
+     "right": false,
+     "why_not": "The click signature can still be proved in fact; it simply carries no presumption."
+    },
+    {
+     "text": "A qualifying Singpass digital signature is presumed to be the signer's unless the contrary is shown.",
+     "right": true
+    },
+    {
+     "text": "The Singpass signature is secure only if the parties agreed to digital signatures, which using it without objection shows.",
+     "right": false,
+     "why_not": "A GovTech certificate is a route of its own; express agreement is a different route."
+    }
+   ],
+   "advice_a": "Rely on the presumption, and keep the validation report showing the certificate was valid at signing.",
+   "advice_b": "Expect to prove he signed. Collect access logs, IP and account data, and conduct after signing.",
+   "law": "Digital signatures with certificates from GovTech as public certification authority, made in the certificate's operational period and verified, are secure; section 19(2) presumptions apply. Otherwise section 19(3): no presumption.",
+   "takeaway": "Certificate route means a presumption; a plain click means proof.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Third Schedule para 3",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 19",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "IMDA: accredited and public certification authorities",
+     "url": "https://www.imda.gov.sg/regulations-and-licensing-listing/electronic-transactions-act-and-regulations/controller-of-certification-authorities/accredited-cas-in-singapore",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "S032",
+    "S030",
+    "M24",
+    "M20"
+   ],
+   "support": [
+    {
+     "quote": "In the absence of a secure electronic record or a secure electronic signature, nothing in this Part creates any presumption",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-03",
+   "pre": "A Singapore company and a foreign partner signed using digital certificates from an overseas provider not accredited here. Their contract",
+   "a": "expressly agrees digital signatures as the security procedure",
+   "b": "is silent on signature methods",
+   "post": ". A signature is disputed.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 19 applies to any properly verified digital signature, and the clause only settles which public key is used.",
+     "right": false,
+     "why_not": "A verified signature also needs a trustworthy certificate under one of the Third Schedule routes."
+    },
+    {
+     "text": "A certificate from an unaccredited overseas provider can be trustworthy here through express agreement between sender and recipient.",
+     "right": true
+    },
+    {
+     "text": "The clause is an agreed procedure under section 8, so without it the signature cannot be relied on as signed.",
+     "right": false,
+     "why_not": "Section 8 needs no agreed procedure; the clause matters for secure status."
+    }
+   ],
+   "advice_a": "Rely on secure status, once you verify the signature against the sender's public key.",
+   "advice_b": "Do not rely on a presumption. Prove the signature through identity, validation and conduct evidence.",
+   "law": "Third Schedule para 3 needs a signature within a valid certificate's operational period, verified, and a trustworthy certificate: accredited, recognised or public authority, or express agreement between sender and recipient.",
+   "takeaway": "For foreign certificates, put the digital signature clause in the contract.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Third Schedule para 3(b)(iv)",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 19",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S034",
+    "S035",
+    "M25",
+    "M23"
+   ],
+   "support": [
+    {
+     "quote": "the parties have expressly agreed between themselves (sender and recipient) to use digital signatures as a security procedure",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-04",
+   "pre": "Harbour Analytics is relying on a disputed digital signature. The certificate was issued by",
+   "a": "an accredited certification authority",
+   "b": "GovTech, the public certification authority",
+   "post": ". It was valid at signing and verifies. Nothing was agreed about signatures.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both depend on section 18, so each is secure only if the parties also agreed to that certificate provider.",
+     "right": false,
+     "why_not": "Qualifying issuers are trustworthy routes under the Third Schedule without any agreement."
+    },
+    {
+     "text": "Accredited and public certification authorities are each listed routes that make a certificate trustworthy without any agreement by the parties.",
+     "right": true
+    },
+    {
+     "text": "Both need the recipient to verify against a recommended reliance limit before any presumption can arise.",
+     "right": false,
+     "why_not": "The reliance limit concerns the authority's liability, not whether the signature is secure."
+    }
+   ],
+   "advice_a": "Plead the section 19 presumption, and produce the validation report and certificate details.",
+   "advice_b": null,
+   "law": "A verified digital signature made within a valid certificate's operational period is secure if the issuer is an accredited, recognised or approved public certification authority. Section 19(2) then applies.",
+   "takeaway": "Either accredited or public certificate will do without a clause.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Third Schedule para 3",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    },
+    {
+     "label": "IMDA: accredited and public certification authorities",
+     "url": "https://www.imda.gov.sg/regulations-and-licensing-listing/electronic-transactions-act-and-regulations/controller-of-certification-authorities/accredited-cas-in-singapore",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "S033",
+    "S032",
+    "M22",
+    "M24"
+   ],
+   "support": [
+    {
+     "quote": "the certificate was issued by a public agency approved by the Minister to act as a certification authority",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-05",
+   "pre": "A contract was signed digitally while the certificate was valid. By the time the dispute arrives, the certificate",
+   "a": "has since expired",
+   "b": "is still within its stated life",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Secure status is assessed when the signature is relied on, but verification software preserves that status for both.",
+     "right": false,
+     "why_not": "Para 3(a) looks to creation within the operational period."
+    },
+    {
+     "text": "What matters is whether the signature was created during the certificate's operational period and verifies, not the position when disputed.",
+     "right": true
+    },
+    {
+     "text": "An expired certificate still supports the section 19 presumption, because only revocation or suspension ends an operational period.",
+     "right": false,
+     "why_not": "Expiry also ends the period; what matters is that signing came before it in both cases."
+    }
+   ],
+   "advice_a": "Rely on the signature as secure, and preserve proof of the certificate's status at the time of signing.",
+   "advice_b": null,
+   "law": "A digital signature is secure if created during the operational period of a valid certificate and verified against its public key, with a trustworthy certificate (Third Schedule para 3).",
+   "takeaway": "Look at the certificate on the signing date, not today.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Third Schedule para 3(a)",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S033",
+    "S036",
+    "M21"
+   ],
+   "support": [
+    {
+     "quote": "(a) the digital signature was created during the operational period of a valid certificate and is verified by reference to the public key listed in such certificate",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-06",
+   "pre": "A signer's certificate was revoked after a phone was stolen. A disputed digital signature was created",
+   "a": "the day before the revocation",
+   "b": "two days after the revocation",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Revocation ends the certificate's operational period, so only a signature created before it can use the secure route.",
+     "right": true
+    },
+    {
+     "text": "The earlier signature is presumed genuine, while the later one is void because revocation cancels the underlying contract.",
+     "right": false,
+     "why_not": "Revocation affects the signature's secure status; it does not cancel a contract."
+    },
+    {
+     "text": "Revocation ends the certificate presumption, so both signatures lose it, but only the later one can also be attacked for fraud.",
+     "right": false,
+     "why_not": "The earlier signature was created within the period and keeps its secure status."
+    }
+   ],
+   "advice_a": "Rely on the presumption, but expect the other side to adduce theft evidence to rebut it.",
+   "advice_b": "Do not claim secure status. Prove authorship by other evidence, and check the revocation timing.",
+   "law": "The operational period ends when a certificate expires or is earlier revoked or suspended; a signature made outside it is not secure under para 3(a).",
+   "takeaway": "Check the revocation timestamp against the signing timestamp.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Third Schedule para 1(1) and 3(a)",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S036",
+    "M21",
+    "M27"
+   ],
+   "support": [
+    {
+     "quote": "ending on the date and time the certificate expires (as stated in the certificate) or is earlier revoked or suspended",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-07",
+   "pre": "A digitally signed payment instruction from a long-standing client arrives. It asks for payment to",
+   "a": "the client's usual account",
+   "b": "a new overseas account, breaking their usual practice",
+   "post": ". The signature verifies.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A relying party bears the risk of an invalid signature if reliance was unreasonable, given everything it knew at the time.",
+     "right": true
+    },
+    {
+     "text": "A new overseas account falls outside the certificate's recommended reliance limit, so only the usual account is covered.",
+     "right": false,
+     "why_not": "The reliance limit is about value and the authority's liability, not which account is paid."
+    },
+    {
+     "text": "A secure signature protects reliance only for the usual account, because the certificate records approved payees.",
+     "right": false,
+     "why_not": "A certificate is not a record of approved payees."
+    }
+   ],
+   "advice_a": "Pay in the ordinary course, keeping the validation record.",
+   "advice_b": "Do not pay yet. Confirm the account by a separate known channel and record the checks.",
+   "law": "Unless law or contract provides otherwise, a relying party assumes the risk of an invalid signature if reliance was unreasonable, given what it knew, the value, course of dealing and trade usage.",
+   "takeaway": "A valid signature does not excuse ignoring a red flag.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Third Schedule para 5",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S037",
+    "M26"
+   ],
+   "support": [
+    {
+     "quote": "assumes the risk that the digital signature is invalid as a signature or an authentication of the signed electronic record, if reliance on the digital signature is not reasonable",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-08",
+   "pre": "A director's Sign with Singpass signature on a loan is disputed. The signing was done",
+   "a": "by the director on her own phone",
+   "b": "by her assistant, using the director's login",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The presumption follows the certificate subscriber, so the assistant's use shifts to the director the burden of disproving authority.",
+     "right": false,
+     "why_not": "Secure status depends on sole control by the person using the means; the premise of the presumption is in doubt."
+    },
+    {
+     "text": "Secure status assumes the means of signing stayed under the sole control of the person it is meant to identify.",
+     "right": true
+    },
+    {
+     "text": "An authorised assistant signs as agent, so the signature is secure as the assistant's and the presumption binds the company.",
+     "right": false,
+     "why_not": "The certificate identifies the director, not the assistant, so it cannot correlate to the assistant."
+    }
+   ],
+   "advice_a": "Rely on the section 19 presumption, with the validation report.",
+   "advice_b": "Do not lean on the presumption. Prove the director's authority and intention, and stop credential sharing now.",
+   "law": "A secure signature must be under the sole control of the person using it; a subscriber must take reasonable care to retain control of the private key (Third Schedule para 24).",
+   "takeaway": "A shared Singpass turns a presumption into an argument.",
+   "position": "cautious",
+   "open_note": "No decision addresses how credential sharing affects secure status where the holder authorised it.",
+   "cites": [
+    {
+     "label": "ETA s 18",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA Third Schedule para 24",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S039",
+    "M19",
+    "M27"
+   ],
+   "support": [
+    {
+     "quote": "created in a manner or using a means under the sole control of the person using it",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-09",
+   "pre": "A purchaser admits a supply agreement and that his typed platform signature is his. The platform's record is",
+   "a": "a detailed audit certificate with identity checks",
+   "b": "a bare email verification",
+   "post": ". No method was agreed.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Either record is enough to make the signature secure under section 18, because the platform applied it consistently for every signer.",
+     "right": false,
+     "why_not": "Section 18 needs a specified or agreed procedure; consistent use by a platform is not agreement."
+    },
+    {
+     "text": "Under section 8(b)(i) the purchaser can still dispute either one by showing the platform method was less reliable than appropriate.",
+     "right": false,
+     "why_not": "Proof in fact is an alternative to reliability; his admission meets it."
+    },
+    {
+     "text": "The purchaser admits signing and no rule imposes a form, so whether the signature is secure has nothing left to decide.",
+     "right": true
+    }
+   ],
+   "advice_a": "Enforce the agreement, and keep whatever audit record you have.",
+   "advice_b": null,
+   "law": "Secure status needs a specified or agreed procedure meeting section 18; it matters for presumptions. Ordinary signatures can be proved in fact under section 8(b)(ii).",
+   "takeaway": "Do not pay for proof you no longer need to give.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 18",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr18-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S030",
+    "M19",
+    "M04"
+   ],
+   "support": [
+    {
+     "quote": "proven in fact to have fulfilled the functions described in paragraph (a), by itself or together with further evidence.",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-10",
+   "pre": "A guarantor's handwritten signature image appears on a PDF guarantee. Challenged, the guarantor",
+   "a": "admits he pasted it himself",
+   "b": "says someone copied it from an old letter",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The pasted image is an electronic signature, so section 19(2) presumes it his unless he adduces evidence of copying.",
+     "right": false,
+     "why_not": "Section 19(2) applies only to secure signatures; a pasted image is not shown to be one."
+    },
+    {
+     "text": "The signature is not a secure one, so no presumption helps and an alleged forgery must be met by proving authenticity.",
+     "right": true
+    },
+    {
+     "text": "If he admits pasting it, section 19(2) presumes intention, but a copying allegation rebuts that presumption.",
+     "right": false,
+     "why_not": "A pasted image is not shown to be a secure signature, so no presumption arises to rebut."
+    }
+   ],
+   "advice_a": "Enforce, keeping the email that shows he sent the PDF.",
+   "advice_b": "Preserve the native files and instruct a forensic expert before suing. Prove the guarantee's authenticity.",
+   "law": "Without secure status there is no statutory presumption; the party relying on a document must prove authenticity and the party alleging forgery must prove forgery, often overlapping questions.",
+   "takeaway": "Once forgery is pleaded, secure the native file.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 19",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Baizanis v Snap Innovations at [76]-[77]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2024_SGHC_200/pdf#page=47",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S014",
+    "S152",
+    "M47"
+   ],
+   "support": [
+    {
+     "quote": "In the absence of a secure electronic record or a secure electronic signature, nothing in this Part creates any presumption relating to the authenticity and integrity",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-11",
+   "pre": "A certificate misstated a fact the certification authority had to check, and Northstar relied on it. The loss is",
+   "a": "below the certificate's recommended reliance limit",
+   "b": "ten times the certificate's recommended reliance limit",
+   "post": ". The authority has not waived limits.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An accredited or public authority that has not waived the protection is not liable beyond the recommended reliance limit.",
+     "right": true
+    },
+    {
+     "text": "Below the limit the authority is strictly liable, while above it Northstar must prove the authority acted dishonestly.",
+     "right": false,
+     "why_not": "The paragraph caps liability; it does not create strict liability or a dishonesty threshold."
+    },
+    {
+     "text": "Above the limit the relying party bears the whole loss under para 5, because the reliance was unreasonable.",
+     "right": false,
+     "why_not": "Para 5 asks about reasonableness generally; exceeding the limit does not itself decide it, and the cap is on the excess."
+    }
+   ],
+   "advice_a": "Claim from the authority on the misstatement, and check whether the other conditions of liability are met.",
+   "advice_b": "Do not count on the authority beyond the limit. Look to other parties and check insurance.",
+   "law": "Para 11(b): an accredited, public or recognised authority that has not waived the paragraph is not liable beyond the recommended reliance limit for loss from misrepresented facts it had to confirm.",
+   "takeaway": "Read the reliance limit before relying on a high-value signature.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Third Schedule para 10-11",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S033",
+    "S037",
+    "M26"
+   ],
+   "support": [
+    {
+     "quote": "in excess of the amount specified in the certificate as its recommended reliance limit",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-12",
+   "pre": "Two companies expressly agreed to use digital signatures between themselves. The sender's certificate was issued by",
+   "a": "an accredited certification authority",
+   "b": "an overseas provider with no accreditation here",
+   "post": ". The signature verifies and was made within the certificate's life.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Their express agreement is itself a route that makes the certificate trustworthy for this signature.",
+     "right": true
+    },
+    {
+     "text": "Express agreement makes each signature secure under section 18 itself, which works whatever certificate, or none, supports it.",
+     "right": false,
+     "why_not": "The route here is the digital signature one: agreement makes the certificate trustworthy, and verification is still needed."
+    },
+    {
+     "text": "Both rest on recognition, because a foreign certificate becomes recognised here once both parties accept it.",
+     "right": false,
+     "why_not": "Recognition is not conferred by the parties; the agreement route is separate."
+    }
+   ],
+   "advice_a": "Treat the signature as secure, keeping the agreement clause and the verification against the sender's public key.",
+   "advice_b": null,
+   "law": "Third Schedule para 3(b)(iv): a certificate is trustworthy where sender and recipient expressly agreed to use digital signatures and the signature was properly verified against the sender's public key.",
+   "takeaway": "Express agreement can stand in for accreditation between the two parties.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Third Schedule para 3(b)(iv)",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc3-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 19",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S034",
+    "S033",
+    "M25"
+   ],
+   "support": [
+    {
+     "quote": "the parties have expressly agreed between themselves (sender and recipient) to use digital signatures as a security procedure",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-secure-13",
+   "pre": "A borrower denies signing a loan acknowledgment. No method was agreed. The lender's platform shows the signature was",
+   "a": "clicked into place with a \"Sign\" button",
+   "b": "drawn by finger on a touchscreen",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both are presumed genuine under section 19(2) once the lender produces the platform's timestamped record for the signature.",
+     "right": false,
+     "why_not": "The presumption attaches only to secure signatures, not to platform records."
+    },
+    {
+     "text": "Both are commercially reasonable procedures under section 17(2), because the lender's platform is in general use for such loans.",
+     "right": false,
+     "why_not": "Reasonableness matters only for a procedure the parties agreed."
+    },
+    {
+     "text": "Neither was made through an agreed or specified security procedure, so neither is secure and no statutory presumption arises.",
+     "right": true
+    }
+   ],
+   "advice_a": "Plan to prove authorship with account access, IP, timing and conduct evidence, not a statutory presumption.",
+   "advice_b": null,
+   "law": "Section 19(2) presumptions attach only to secure electronic signatures. Without one, section 19(3) creates no presumption; authorship is proved in the ordinary way, including section 8(b)(ii).",
+   "takeaway": "A squiggle on glass proves no more than a click.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 19",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S030",
+    "M20",
+    "M47"
+   ],
+   "support": [
+    {
+     "quote": "In the absence of a secure electronic record or a secure electronic signature, nothing in this Part creates any presumption relating to the authenticity and integrity",
+     "from": "eta_current.txt"
+    }
+   ]
+  }
+ ]
+}

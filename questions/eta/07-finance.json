@@ -1,0 +1,385 @@
+{
+ "topic": "finance",
+ "title": "Guarantees, assignments and security",
+ "blurb": "Where lenders' documents cross from agreements into deeds and excluded matters.",
+ "questions": [
+  {
+   "id": "eta-finance-02",
+   "pre": "A director promises a supplier to pay a customer's debt. Afterwards the promise is",
+   "a": "confirmed only in a phone call",
+   "b": "confirmed by email signed with his full name",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The phone promise is enforceable if the supplier acts on it, while the email merely removes the need to prove reliance.",
+     "right": false,
+     "why_not": "Section 6(b) requires writing for the action; reliance on the call does not supply it."
+    },
+    {
+     "text": "A guarantee action needs signed writing: a phone call supplies none, while an email bearing his name can supply both.",
+     "right": true
+    },
+    {
+     "text": "The phone promise is enforceable once noted in the supplier's file, while the email needs a secure signature to count.",
+     "right": false,
+     "why_not": "A file note is not signed by the party to be charged, and no secure signature is required."
+    }
+   ],
+   "advice_a": "Tell the supplier it cannot sue on the oral promise; get it in signed writing.",
+   "advice_b": "Treat the email as capable of satisfying the statute; check the terms are sufficiently recorded.",
+   "law": "CLA s 6(b) bars an action on a promise to answer for another's debt unless it, or a memorandum of it, is signed writing. ETA ss 7 and 8 apply, as guarantees are not excluded.",
+   "takeaway": "An email can turn a phone promise into an enforceable guarantee.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 7",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S022",
+    "M38"
+   ],
+   "support": [
+    {
+     "quote": "unless the promise or agreement upon which such action is brought, or some memorandum or note thereof, is in writing and signed by the party to be charged",
+     "from": "cla_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-finance-03",
+   "pre": "A bank asks whether a company's platform guarantee, not a deed, binds it. The director signed with",
+   "a": "an ordinary platform signature",
+   "b": "a Sign with Singpass digital signature",
+   "post": ", and authority is admitted.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The guarantee needs signed writing, which an ordinary signature gives; secure status would only add presumptions about proof.",
+     "right": true
+    },
+    {
+     "text": "Both bind only if the company also proves a secure signature, since section 19(2) is what attributes a signature to it.",
+     "right": false,
+     "why_not": "Admitted authority and signing make the presumption unnecessary."
+    },
+    {
+     "text": "Under section 41B a company's guarantee needs two officers, so neither single signature binds without a second.",
+     "right": false,
+     "why_not": "Section 41B concerns deeds; this guarantee is not one."
+    }
+   ],
+   "advice_a": "Treat the guarantee as signed, and keep the authority records.",
+   "advice_b": null,
+   "law": "CLA s 6(b) requires signed writing; ETA s 8 accepts a reliable or proven method. Secure status matters for s 19 presumptions, not validity.",
+   "takeaway": "Secure signatures buy presumptions, not validity.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 19",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S020",
+    "M38",
+    "M20"
+   ],
+   "support": [
+    {
+     "quote": "proven in fact to have fulfilled the functions described in paragraph (a), by itself or together with further evidence.",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-finance-04",
+   "pre": "A guarantee of a tenant's debts is signed on a platform, not as a deed. The liability cap is",
+   "a": "S$5,000",
+   "b": "S$5 million",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both are within section 8 only if the signature is secure, since a guarantee is a high-risk record at any value.",
+     "right": false,
+     "why_not": "No rule requires a secure signature for guarantees."
+    },
+    {
+     "text": "The statute's writing and signature rule applies to every promise to answer for another's debt, whatever the sum involved.",
+     "right": true
+    },
+    {
+     "text": "Both fall outside Part 2, because a guarantee of a tenant's debts concerns an interest in immovable property.",
+     "right": false,
+     "why_not": "A money guarantee is not a contract or conveyance of an interest in land."
+    }
+   ],
+   "advice_a": "Sign on the platform, retaining identity and audit evidence; consider a stronger method for proof on large sums.",
+   "advice_b": null,
+   "law": "CLA s 6(b) applies to any promise to answer for another's debt; ETA ss 7 and 8 satisfy writing and signature. Value is relevant to reliability, not to validity.",
+   "takeaway": "There is no dollar limit on an electronic guarantee.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S020",
+    "M38"
+   ],
+   "support": [
+    {
+     "quote": "upon any special promise to answer for the debt, default or miscarriage of another person",
+     "from": "cla_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-finance-05",
+   "pre": "A company assigns its receivables absolutely, signing the assignment with a director's full name. Notice goes to the debtor",
+   "a": "by email",
+   "b": "by telephone",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Telephone notice passes the legal title if the debtor acknowledges it, while email needs no acknowledgment.",
+     "right": false,
+     "why_not": "Section 4(8) requires express notice in writing."
+    },
+    {
+     "text": "Email works only because section 13 deems it received on sending, which has no counterpart for a telephone call.",
+     "right": false,
+     "why_not": "Section 13 does not deem receipt on sending; the difference is that a call is not writing."
+    },
+    {
+     "text": "A legal assignment needs express notice to the debtor in writing, which an email can give and a telephone call cannot.",
+     "right": true
+    }
+   ],
+   "advice_a": "Keep proof of sending and receipt; the legal right passes from notice.",
+   "advice_b": "Send written notice by email or letter; until then treat the assignment as not a legal assignment.",
+   "law": "CLA s 4(8) needs an absolute assignment under the assignor's hand and express notice in writing to the debtor; s 7 lets an accessible electronic record be writing.",
+   "takeaway": "Sign it, then tell the debtor in writing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 4(8)",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 7",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S021",
+    "M39"
+   ],
+   "support": [
+    {
+     "quote": "of which express notice in writing has been given to the debtor",
+     "from": "cla_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-finance-08",
+   "pre": "A facility agreement, not a deed, is to be platform signed. It",
+   "a": "contains no agency or attorney appointment",
+   "b": "appoints the lender as attorney on default",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An attorney clause makes the document a deed, so it must be sealed, while the plain agreement need not be.",
+     "right": false,
+     "why_not": "A power of attorney clause does not by itself turn an agreement into a deed."
+    },
+    {
+     "text": "The clause excludes the whole agreement under item 2 with certainty, so only the plain version may be signed electronically.",
+     "right": false,
+     "why_not": "The Act does not say whether a clause takes the whole instrument with it."
+    },
+    {
+     "text": "A power of attorney clause raises the question whether the exclusion reaches the whole document.",
+     "right": true
+    }
+   ],
+   "advice_a": "Sign on the platform, keeping the audit trail.",
+   "advice_b": "Sign the agreement in wet ink, or move the power into a separate wet-ink instrument.",
+   "law": "Item 2 excludes Part 2 for creating, performing or enforcing a power of attorney. The Act does not say whether a clause takes the whole instrument with it.",
+   "takeaway": "Search the boilerplate for an attorney clause before sending the envelope.",
+   "position": "cautious",
+   "open_note": "Whether an attorney clause brings the rest of the agreement within the power of attorney exclusion has not been decided.",
+   "cites": [
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S046",
+    "M10",
+    "M06"
+   ],
+   "support": [
+    {
+     "quote": "performance or enforcement of an indenture, declaration of trust or power of attorney",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-finance-09",
+   "pre": "A borrower grants security for a land mortgage by deed, with the signatures and witness the bank asked for. It is executed",
+   "a": "in the Digital Conveyancing Portal",
+   "b": "on a commercial e-signature platform",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The platform version works if each signature is secure, while the portal version also needs a paper original.",
+     "right": false,
+     "why_not": "Section 16W(2) applies only in a prescribed system, and the portal route needs no paper original."
+    },
+    {
+     "text": "Electronic records can meet this mortgage deed requirement only through a prescribed system that satisfies the statutory conditions.",
+     "right": true
+    },
+    {
+     "text": "The portal and the platform both rest on section 8, so the difference is only the evidential weight of the portal log.",
+     "right": false,
+     "why_not": "Section 16W is a specific route that section 8 does not replace."
+    }
+   ],
+   "advice_a": "Proceed in the portal: secure record, face statement, prescribed signatures, witnessing and delivery.",
+   "advice_b": "Do not sign on the platform. Use the portal or wet ink.",
+   "law": "ETA s 16W(2) lets a document securing payment under a mortgage be a deed electronically only if all s 16W(3) conditions are met in a prescribed system.",
+   "takeaway": "The portal is a statutory route, not just another platform.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16W",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16W-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S085",
+    "M31",
+    "M28"
+   ],
+   "support": [
+    {
+     "quote": "requires a document or instrument to secure, guarantee or indemnify the payment of moneys or liabilities owing or payable under a mortgage",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-finance-10",
+   "pre": "A bank is offered a platform guarantee of a borrower's loan, not a deed, given for consideration by",
+   "a": "the borrower company's director personally.",
+   "b": "the borrower company's parent company.",
+   "post": "",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Each is a promise to answer for another's debt, and each is met by writing and signature in electronic form.",
+     "right": true
+    },
+    {
+     "text": "Both may be proved by an oral agreement followed by performance, so the platform signature is helpful but unnecessary.",
+     "right": false,
+     "why_not": "Section 6(b) requires signed writing for an action on either guarantee."
+    },
+    {
+     "text": "Both need execution under section 41B, because a guarantee of a company's loan must be given as a deed.",
+     "right": false,
+     "why_not": "A guarantee need not be a deed where consideration is given."
+    }
+   ],
+   "advice_a": "Sign on the platform; verify identity for the individual and authority for the company.",
+   "advice_b": null,
+   "law": "CLA s 6(b) requires signed writing; ETA ss 7 and 8 can satisfy it. CA s 41(3)(b) lets a person acting under the company's authority sign for a company.",
+   "takeaway": "Guarantor's identity changes the checks, not the route.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "Companies Act s 41(3)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S020",
+    "M38",
+    "M35"
+   ],
+   "support": [
+    {
+     "quote": "may be made on behalf of the corporation in writing signed by any person acting under its authority, express or implied",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  }
+ ]
+}

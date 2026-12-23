@@ -1,0 +1,554 @@
+{
+ "topic": "employees",
+ "title": "Employees and applicants",
+ "blurb": "What the employment exception covers, whom it covers, and what it still requires.",
+ "questions": [
+  {
+   "id": "pdpa-employees-01",
+   "pre": "A charity wants to use performance and attendance records, without consent, to manage a team member. She is",
+   "a": "a salaried employee",
+   "b": "an unpaid volunteer",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Employment includes unpaid volunteer work, so the same ground and notice duty apply.",
+     "right": true
+    },
+    {
+     "text": "A volunteer has no employment relationship, so records need consent or legitimate interests.",
+     "right": false,
+     "why_not": "The Act defines employment to include unpaid volunteer work."
+    },
+    {
+     "text": "Employment records may be used without consent and, for volunteers, without notice.",
+     "right": false,
+     "why_not": "The notice duty applies to this ground."
+    }
+   ],
+   "advice_a": "Proceed where reasonable for managing the relationship, and tell her the purpose first.",
+   "advice_b": null,
+   "law": "Employee includes a volunteer. Reasonable processing to manage or terminate the relationship needs no consent (First Schedule Part 3 para 10), but purpose notification is required (s 20(4)–(5)).",
+   "takeaway": "Unpaid does not mean outside the employment provisions.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 2(1), employee and employment",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA First Schedule Pt 3 para 10",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 20(4)–(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35",
+    "S079"
+   ],
+   "support": [
+    {
+     "quote": "“employment” includes working under an unpaid volunteer work relationship",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-02",
+   "pre": "An employer wants to start reviewing work system logs to manage performance. Staff contracts",
+   "a": "include consent to such monitoring",
+   "b": "say nothing about monitoring",
+   "post": ". May it proceed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The employment ground does not depend on consent, but notice is required either way.",
+     "right": true
+    },
+    {
+     "text": "A contractual monitoring clause is the only dependable basis, so silent contracts bar it.",
+     "right": false,
+     "why_not": "The Schedule permits reasonable employment processing without consent."
+    },
+    {
+     "text": "Where an exception removes consent it also removes any duty to tell staff.",
+     "right": false,
+     "why_not": "Section 20(4) keeps a notice duty for employment purposes."
+    }
+   ],
+   "advice_a": "Yes, if reasonable for managing employment: tell staff the purpose before starting and name a contact on request.",
+   "advice_b": null,
+   "law": "No consent is needed for processing reasonable for managing the employment relationship, but the employer must inform the individual of the purpose on or before doing it (s 20(4)–(5)).",
+   "takeaway": "Exempt from consent is not exempt from telling.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 10",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 20(4)–(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35",
+    "S075"
+   ],
+   "support": [
+    {
+     "quote": "is reasonable for the purpose of or in relation to the organisation",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "the organisation is collecting, using or disclosing (as the case may be) the personal data about the individual",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-03",
+   "pre": "A company collects details of past jobs to decide whether to hire. The person whose details it collects is",
+   "a": "already an employee seeking transfer",
+   "b": "an outside job applicant",
+   "post": ". No consent is sought.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The notice duty runs to employees, so an outside applicant need be told nothing.",
+     "right": false,
+     "why_not": "Section 20(4) applies to entering into the relationship too."
+    },
+    {
+     "text": "The ground covers entering into employment as well as managing it, with notice.",
+     "right": true
+    },
+    {
+     "text": "The ground covers managing staff, so an outside applicant's data needs consent.",
+     "right": false,
+     "why_not": "The paragraph expressly covers entering into employment."
+    }
+   ],
+   "advice_a": "Collect what is reasonable for the appointment decision and tell the person the purpose first.",
+   "advice_b": null,
+   "law": "Reasonable processing for entering into an employment relationship or appointment needs no consent; the organisation must still inform the individual of the purpose.",
+   "takeaway": "The employment ground starts before the job does.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 10",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 20(4)–(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr20-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35",
+    "M27",
+    "S073"
+   ],
+   "support": [
+    {
+     "quote": "entering into an employment relationship with the individual or appointing the individual to any office; or",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-04",
+   "pre": "A security firm runs a background check, without consent, as part of hiring. It searches the employment history of",
+   "a": "the applicant herself",
+   "b": "the applicant's husband",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Family details bearing on the applicant's suitability fall within the hiring ground.",
+     "right": false,
+     "why_not": "The paragraph concerns the individual whose relationship it is."
+    },
+    {
+     "text": "His history is publicly relevant to her integrity, so an evaluative purpose covers it.",
+     "right": false,
+     "why_not": "Evaluating her does not license collecting his data."
+    },
+    {
+     "text": "The employment exception concerns the organisation's own relationship with that individual.",
+     "right": true
+    }
+   ],
+   "advice_a": "Check what is reasonable for the hiring decision and tell her the purpose.",
+   "advice_b": "Stop: the employment ground does not reach him; obtain his consent or identify another basis.",
+   "law": "Part 3 para 10 covers personal data about an individual processed for the organisation's employment relationship with that individual.",
+   "takeaway": "Her job application does not open his file.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 10",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, data about more than one individual",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M35",
+    "S031"
+   ],
+   "support": [
+    {
+     "quote": "entering into an employment relationship with the individual or appointing the individual to any office; or",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "that circumstance, the same information could be personal data of both",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-05",
+   "pre": "A subsidiary's staff records, held for employment, are wanted for recruitment by",
+   "a": "the subsidiary itself",
+   "b": "a sister company",
+   "post": ", without asking the staff.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The employment ground follows the records within the group where the sister is hiring.",
+     "right": false,
+     "why_not": "The ground is tied to the organisation's own relationship."
+    },
+    {
+     "text": "A group company does not share the employer's relationship with the employee.",
+     "right": true
+    },
+    {
+     "text": "Group companies may share staff data as one employer for recruitment.",
+     "right": false,
+     "why_not": "Each company is a separate organisation."
+    }
+   ],
+   "advice_a": "Use them where reasonable for managing or appointing its own staff, with notice.",
+   "advice_b": "Do not hand them over on the employment ground; obtain consent or establish another basis for both sides.",
+   "law": "The employment ground covers the organisation's own employment relationship or appointment. Another group company needs its own basis, and the employer needs one to disclose.",
+   "takeaway": "Group membership is not employment.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 10",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35",
+    "S077"
+   ],
+   "support": [
+    {
+     "quote": "is reasonable for the purpose of or in relation to the organisation",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-06",
+   "pre": "A logistics firm wants to use portraits of its warehouse staff, taken for work passes, without consent, on",
+   "a": "its internal staff directory",
+   "b": "billboards advertising its products",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only uses reasonable for the employment relationship fall within the ground.",
+     "right": true
+    },
+    {
+     "text": "Staff data used by their own employer falls within the employment ground.",
+     "right": false,
+     "why_not": "The use must be reasonable for the employment relationship."
+    },
+    {
+     "text": "Faces shown daily at work are publicly available, so either use needs no consent.",
+     "right": false,
+     "why_not": "Being seen at work does not make a portrait publicly available."
+    }
+   ],
+   "advice_a": "Use them where reasonable for managing the staff relationship, after telling staff the purpose.",
+   "advice_b": "Do not assume the employment ground covers it; obtain consent for the campaign.",
+   "law": "Processing without consent must be reasonable for entering into, managing or terminating the employment relationship. Product advertising should not be assumed to qualify.",
+   "takeaway": "Running the workforce is one thing; fronting the campaign is another.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 10",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 14",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35",
+    "M67",
+    "S076"
+   ],
+   "support": [
+    {
+     "quote": "is reasonable for the purpose of or in relation to the organisation",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-07",
+   "pre": "A former employer is asked for a reference about a job candidate. It gives a factual, relevant one. The candidate",
+   "a": "consented to the reference",
+   "b": "did not consent to it",
+   "post": ". May it be given?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The hirer's employment exception also authorises the former employer to disclose.",
+     "right": false,
+     "why_not": "The source needs its own ground; here it is the evaluative one."
+    },
+    {
+     "text": "Disclosure necessary for an evaluative purpose does not require consent.",
+     "right": true
+    },
+    {
+     "text": "With the relationship over, the former employer can speak only with consent.",
+     "right": false,
+     "why_not": "The evaluative ground does not depend on a current relationship."
+    }
+   ],
+   "advice_a": "Yes: give what is necessary for the hiring assessment and keep it accurate.",
+   "advice_b": null,
+   "law": "No consent is needed where disclosure is necessary for an evaluative purpose, which includes determining suitability for employment (First Schedule Part 3 para 2).",
+   "takeaway": "References stand on the evaluative ground, consent or not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 2",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 2(1), evaluative purpose",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M27",
+    "S073"
+   ],
+   "support": [
+    {
+     "quote": "is necessary for evaluative purposes.",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "the purpose of determining the suitability, eligibility or qualifications of the individual to whom the data relates",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-08",
+   "pre": "An employee writes to her employer asking for copies of records about herself. Her request covers",
+   "a": "her salary payment records",
+   "b": "referee opinions held solely for promotion decisions",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Employment records are excepted from access while held for HR decisions.",
+     "right": false,
+     "why_not": "There is no general HR exception from access."
+    },
+    {
+     "text": "Referee opinions are her personal data, so access overrides the referee's confidence.",
+     "right": false,
+     "why_not": "The Fifth Schedule excepts evaluative opinion data."
+    },
+    {
+     "text": "Opinion data kept solely for an evaluative purpose is excepted from access.",
+     "right": true
+    }
+   ],
+   "advice_a": "Provide them, subject to any specific exception, as soon as reasonably possible.",
+   "advice_b": "You may withhold them under the evaluative opinion exception; tell her of the exclusion and preserve a copy.",
+   "law": "An organisation need not provide opinion data kept solely for an evaluative purpose (Fifth Schedule para 1(a)). It must notify the exclusion and preserve copies of refused personal data.",
+   "takeaway": "Her pay records are hers to see; the referees' opinions need not be.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Fifth Schedule para 1(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc5-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 21(2), (7)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "PDP Regulations reg 8",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M60",
+    "M27"
+   ],
+   "support": [
+    {
+     "quote": "opinion data kept solely for an evaluative purpose;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-09",
+   "pre": "An engineering company wants to disclose its staff names and salary figures, without asking them, to",
+   "a": "a bureau running its payroll",
+   "b": "an insurer to sell them policies",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Salary data is sensitive, so even a payroll bureau needs the staff's consent.",
+     "right": false,
+     "why_not": "The bureau processes for the employer's own employment purpose."
+    },
+    {
+     "text": "Running payroll serves the employment relationship; selling to staff does not.",
+     "right": true
+    },
+    {
+     "text": "Insurance offers are a staff benefit and so part of managing employment.",
+     "right": false,
+     "why_not": "Selling policies is not reasonable for managing the relationship."
+    }
+   ],
+   "advice_a": "Disclose under a written contract as your intermediary, with notice of the purpose to staff.",
+   "advice_b": "Do not disclose for that sales purpose without consent.",
+   "law": "Reasonable processing for managing the employment relationship needs no consent. The exception does not cover another organisation's marketing to employees.",
+   "takeaway": "Payroll is administration; a sales list is not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 3 para 10",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(2)–(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M35",
+    "M04",
+    "S074"
+   ],
+   "support": [
+    {
+     "quote": "is reasonable for the purpose of or in relation to the organisation",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "An organisation has the same obligation under this Act in respect of personal data processed on its behalf and for its purposes by a data intermediary",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-employees-10",
+   "pre": "A company asks whether its HR executive is personally bound by the consent provisions for staff files handled at work. She",
+   "a": "signed a data protection undertaking",
+   "b": "signed no such undertaking",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Signing the undertaking makes her personally accountable as if she were the organisation.",
+     "right": false,
+     "why_not": "A private promise does not change the statutory exclusion."
+    },
+    {
+     "text": "She is bound as a data intermediary of her employer while handling the files.",
+     "right": false,
+     "why_not": "An employee acting in the course of employment is not a data intermediary."
+    },
+    {
+     "text": "Employees acting in the course of employment are excluded, whatever they sign.",
+     "right": true
+    }
+   ],
+   "advice_a": "She is not personally bound; the company is answerable, so train and supervise her.",
+   "advice_b": null,
+   "law": "The Data Protection Provisions impose no obligation on an employee acting in the course of employment (s 4(1)(b)). Acts in that course are treated as the employer's too (s 53(1)).",
+   "takeaway": "The employee is excluded; the employer is not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Key Concepts Guidelines, employees",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M03"
+   ],
+   "support": [
+    {
+     "quote": "any employee acting in the course of his or her employment with an organisation",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "responsible for the actions of the employees (including volunteers) which result in a",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  }
+ ]
+}

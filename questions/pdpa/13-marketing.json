@@ -1,0 +1,1012 @@
+{
+ "topic": "marketing",
+ "title": "Marketing and Do Not Call",
+ "blurb": "When a message is a specified message, and what the sender must do before it goes.",
+ "questions": [
+  {
+   "id": "pdpa-marketing-01",
+   "pre": "A broadband provider plans to text households whose numbers are on no existing consent list. The text",
+   "a": "asks only for survey answers",
+   "b": "also pitches an upgrade",
+   "post": ". No register check has been made.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The research exclusion covers only messages whose sole purpose is research.",
+     "right": true
+    },
+    {
+     "text": "A survey that mentions the sender's products remains research in substance.",
+     "right": false,
+     "why_not": "A promotion as one purpose is enough."
+    },
+    {
+     "text": "Both are specified messages, as a commercial firm is sending them.",
+     "right": false,
+     "why_not": "Sole market research is excluded."
+    }
+   ],
+   "advice_a": "The survey exclusion can apply; keep it pure and keep your personal data basis separate.",
+   "advice_b": "Treat it as a specified message: check the register first or obtain clear consent.",
+   "law": "A message is specified if one of its purposes is promotional. A message whose sole purpose is market research or a survey is excluded.",
+   "takeaway": "One pitch turns a survey into marketing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 37 and Eighth Schedule",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M70",
+    "S157"
+   ],
+   "support": [
+    {
+     "quote": "any message the sole purpose of which is to conduct market research or market survey;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-02",
+   "pre": "An airline texts a passenger about a flight she has booked. The message",
+   "a": "confirms the booking details",
+   "b": "adds a hotel discount offer",
+   "post": ". Her number is on the register.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The transactional exclusion applies only where confirming or completing is the sole purpose.",
+     "right": true
+    },
+    {
+     "text": "Messages to existing customers about their bookings are excluded, offers included.",
+     "right": false,
+     "why_not": "The exclusion turns on sole purpose."
+    },
+    {
+     "text": "Registration blocks both until she consents to receive texts.",
+     "right": false,
+     "why_not": "An excluded message is not a specified message."
+    }
+   ],
+   "advice_a": "Send it: a sole confirmation of an agreed transaction is excluded.",
+   "advice_b": "Remove the offer, unless you have her clear, evidenced consent.",
+   "law": "A message solely to facilitate, complete or confirm a transaction previously agreed is excluded. An added promotion can make it a specified message.",
+   "takeaway": "Keep service texts clean.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 37 and Eighth Schedule para 1(1)(d)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M70",
+    "S155"
+   ],
+   "support": [
+    {
+     "quote": "to facilitate, complete or confirm a transaction that the recipient of the message has previously agreed to enter into with the sender;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-03",
+   "pre": "A supplier cold calls a firm's purchasing manager on a Singapore number, without checking the register, to sell",
+   "a": "printer toner for the office",
+   "b": "a personal holiday club",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exclusion turns on whether the message is for the organisation's own purposes.",
+     "right": true
+    },
+    {
+     "text": "A work number is business contact information, so either pitch is outside Part 9.",
+     "right": false,
+     "why_not": "A personal offer is not for the organisation's purpose."
+    },
+    {
+     "text": "Sales calls to an individual at work need a register check in both cases.",
+     "right": false,
+     "why_not": "Messages for the organisation's purposes are excluded."
+    }
+   ],
+   "advice_a": "This can fall within the business recipient exclusion; confine the call to the firm's purposes.",
+   "advice_b": "Do not call without a register check or clear consent.",
+   "law": "Messages sent to an organisation, other than an individual acting personally or domestically, for any purpose of the receiving organisation are excluded.",
+   "takeaway": "Ask whose purpose the pitch serves.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 37 and Eighth Schedule para 1(1)(g)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M70",
+    "S158"
+   ],
+   "support": [
+    {
+     "quote": "any message sent to an organisation other than an individual acting in a personal or domestic capacity, for any purpose of the receiving organisation.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-04",
+   "pre": "A salesman texts a home loan offer to a finance manager, aimed at her own flat. He uses the number of her",
+   "a": "company-issued phone",
+   "b": "private phone",
+   "post": ". He has no consent.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A company phone makes her a business recipient of what is sent to it.",
+     "right": false,
+     "why_not": "The offer is for her personal purpose."
+    },
+    {
+     "text": "A message to her in a personal capacity is not excluded by the phone's ownership.",
+     "right": true
+    },
+    {
+     "text": "A private number may not receive sales texts without prior consent, checked or not.",
+     "right": false,
+     "why_not": "A valid register check also permits sending to unlisted numbers."
+    }
+   ],
+   "advice_a": "Check the register before sending, or obtain clear and evidenced consent first.",
+   "advice_b": null,
+   "law": "The business recipient exclusion covers messages for the receiving organisation's purposes, not offers to an individual acting in a personal capacity.",
+   "takeaway": "Whose phone is not the test.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Eighth Schedule para 1(1)(g)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 43",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M70",
+    "S158"
+   ],
+   "support": [
+    {
+     "quote": "any message sent to an organisation other than an individual acting in a personal or domestic capacity, for any purpose of the receiving organisation.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-05",
+   "pre": "A gym texts a current monthly member without a register check. The message concerns",
+   "a": "changes to her class timetable",
+   "b": "a partner's insurance plan",
+   "post": ". She has not consented to promotions.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only messages solely about the relationship's subject matter are excluded.",
+     "right": true
+    },
+    {
+     "text": "An ongoing membership permits any offer the gym thinks members would value.",
+     "right": false,
+     "why_not": "The sole purpose must relate to the subject matter."
+    },
+    {
+     "text": "The exclusion covers transactional notices, so timetable changes need consent.",
+     "right": false,
+     "why_not": "The ongoing relationship limb covers them."
+    }
+   ],
+   "advice_a": "The ongoing relationship exclusion can apply; keep it on that subject only.",
+   "advice_b": "Do not send without a register check or clear consent.",
+   "law": "A message sent during an ongoing relationship whose sole purpose relates to the subject matter of that relationship is excluded.",
+   "takeaway": "The relationship covers its own subject, not its partners' wares.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA Eighth Schedule para 1(1)(e), (2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M70",
+    "S156"
+   ],
+   "support": [
+    {
+     "quote": "the sole purpose of which relates to the subject matter of the ongoing relationship;",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-06",
+   "pre": "A retailer wants to send a sale offer to a lead who has given no consent, at her",
+   "a": "email address",
+   "b": "Singapore mobile number",
+   "post": ". It has not checked any register.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Do Not Call duties attach to messages addressed to Singapore telephone numbers.",
+     "right": true
+    },
+    {
+     "text": "The register covers electronic marketing to persons in Singapore on either channel.",
+     "right": false,
+     "why_not": "It is a register of telephone numbers."
+    },
+    {
+     "text": "A lead who has not objected may be approached once on either channel.",
+     "right": false,
+     "why_not": "There is no one-approach allowance."
+    }
+   ],
+   "advice_a": "Part 9 does not apply to email, but settle your PDPA consent basis and any other rules.",
+   "advice_b": "Check the register or obtain clear consent before sending.",
+   "law": "Part 9 applies to a specified message addressed to a Singapore telephone number. Personal data rules apply separately to email.",
+   "takeaway": "The register is about numbers, not inboxes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 38",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "This Part applies to a specified message addressed to a Singapore telephone number where",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-07",
+   "pre": "A customer gave a spa clear written consent to promotional texts. Later she",
+   "a": "adds her number to the register",
+   "b": "tells the spa to stop texting",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Later registration overrides earlier consent, so texting must stop.",
+     "right": false,
+     "why_not": "Section 47(5) says otherwise."
+    },
+    {
+     "text": "Written consent lasts for the campaign it was given for and cannot be withdrawn.",
+     "right": false,
+     "why_not": "She may withdraw at any time."
+    },
+    {
+     "text": "Registering is not withdrawal; a notice to the sender is.",
+     "right": true
+    }
+   ],
+   "advice_a": "You may keep texting on her consent; registration alone does not withdraw it.",
+   "advice_b": "Stop within the prescribed period and suppress her number.",
+   "law": "Adding a number to the register is not a withdrawal of consent already given. The subscriber may withdraw consent by notice at any time.",
+   "takeaway": "The register does not speak to you; the customer does.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 47",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63",
+    "S159"
+   ],
+   "support": [
+    {
+     "quote": "the application to add or the addition of that Singapore telephone number is not to be regarded as a withdrawal of the consent.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-08",
+   "pre": "A car dealer relies on a registered number's consent to promotional calls. It was given",
+   "a": "on a signed enquiry form",
+   "b": "orally, with no record",
+   "post": ". The call is planned for next week.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Registration can be overridden only by consent given after it was made.",
+     "right": false,
+     "why_not": "No such timing rule applies to s 43(4)."
+    },
+    {
+     "text": "Consent must be clear, unambiguous and evidenced in accessible form.",
+     "right": true
+    },
+    {
+     "text": "A clear oral yes is consent, so the dealer may call and record it then.",
+     "right": false,
+     "why_not": "Evidence must be accessible before reliance."
+    }
+   ],
+   "advice_a": "Call within the consent's terms and keep the form retrievable.",
+   "advice_b": "Do not rely on it; get evidenced consent before calling.",
+   "law": "A sender does not breach the register duty if the subscriber or user gave clear and unambiguous consent evidenced in written or other accessible form.",
+   "takeaway": "If you cannot show it, do not rely on it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 43(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "the consent is evidenced in written or other form so as to be accessible for subsequent reference.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-09",
+   "pre": "A furniture shop asks buyers to agree to promotional calls. Agreement is",
+   "a": "a separate optional box",
+   "b": "required to complete the purchase",
+   "post": ". Calls are not needed to deliver.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A seller may not require marketing consent beyond what supply reasonably needs.",
+     "right": true
+    },
+    {
+     "text": "A buyer who completes the purchase has accepted the calls by choosing to proceed.",
+     "right": false,
+     "why_not": "Section 46(1) invalidates that consent."
+    },
+    {
+     "text": "Marketing consent sought at checkout is invalid even when optional.",
+     "right": false,
+     "why_not": "An optional box can be valid."
+    }
+   ],
+   "advice_a": "Rely on ticked boxes, keeping evidence and honouring withdrawal.",
+   "advice_b": "Unbundle it; consent forced this way is not validly given.",
+   "law": "A person must not require consent to specified messages beyond what is reasonable as a condition of supply; such consent is not validly given.",
+   "takeaway": "No sale should be hostage to a marketing tick.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 46(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "any consent given in such circumstance is not validly given.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-10",
+   "pre": "A roadshow form collects numbers for a draw. It states the numbers are used",
+   "a": "for promotional calls and the draw",
+   "b": "only to tell winners",
+   "post": ". Staff plan sales calls.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Handing numbers to a promoter is consent to follow-up about its products.",
+     "right": false,
+     "why_not": "Consent must be clear and unambiguous."
+    },
+    {
+     "text": "Consent obtained on misleading information is not validly given.",
+     "right": true
+    },
+    {
+     "text": "Numbers collected for a draw can never support sales calls.",
+     "right": false,
+     "why_not": "Clear informed consent can be taken on a draw form."
+    }
+   ],
+   "advice_a": "Call those who clearly consented, within the stated terms, and keep evidence.",
+   "advice_b": "Do not call those listed on that basis; the statement rules out consent.",
+   "law": "Consent obtained by false or misleading information about the sending of the message, or deceptive practices, is not validly given.",
+   "takeaway": "The stated use is the consented use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 43(4), 46(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "by providing false or misleading information with respect to the sending of the specified message; or",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-11",
+   "pre": "A property firm will text a number whose owner has not consented. The firm's register check found the number unlisted",
+   "a": "ten days before sending",
+   "b": "thirty days before sending",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A clear result holds until the firm learns that the number has been listed.",
+     "right": false,
+     "why_not": "Validity is time limited."
+    },
+    {
+     "text": "A register confirmation is valid for only 21 days under the regulations.",
+     "right": true
+    },
+    {
+     "text": "The check must be run on the day of sending.",
+     "right": false,
+     "why_not": "The window is 21 days."
+    }
+   ],
+   "advice_a": "The confirmation is within 21 days; send, identifying the firm and a contact.",
+   "advice_b": "Check again before sending; that confirmation is stale.",
+   "law": "A sender needs valid confirmation when sending. The DNC regulations set a 21-day validity period for checks.",
+   "takeaway": "Diarise the check date, not the campaign date.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 43(1)–(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    },
+    {
+     "label": "Advisory Guidelines on the DNC Provisions, pp 22–24",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-on-the-dnc-provisions-1-feb-2021.pdf",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Do Not Call Registry Regulations regs 15–17A",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S709-2013",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M71",
+    "S160"
+   ],
+   "support": [
+    {
+     "quote": "valid confirmation that the Singapore telephone number is not listed in the relevant register.",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "DNC regulations prescribe a 21-day check-validity framework",
+     "from": "Singapore_PDPA_Knowledge_Base.json"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-12",
+   "pre": "A customer texts a tuition centre to withdraw consent to promotions. A promotion reaches her number",
+   "a": "five days later",
+   "b": "sixty days later",
+   "post": ". Her number is on the register.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Withdrawal takes effect on receipt, so either message is unlawful.",
+     "right": false,
+     "why_not": "A prescribed period is allowed."
+    },
+    {
+     "text": "The centre may finish a campaign already scheduled when she withdrew.",
+     "right": false,
+     "why_not": "No campaign based allowance exists."
+    },
+    {
+     "text": "The sender must cease after the prescribed 21 days.",
+     "right": true
+    }
+   ],
+   "advice_a": "It may be within the prescribed period; confirm suppression is in train.",
+   "advice_b": "Treat it as a likely breach: stop, investigate and fix suppression.",
+   "law": "After a withdrawal notice, the sender and its agents must cease sending after the prescribed period, which the regulations set at 21 days.",
+   "takeaway": "Twenty-one days is the outer edge, not a target.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 47(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    },
+    {
+     "label": "Do Not Call Registry Regulations",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S709-2013",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M71",
+    "S159"
+   ],
+   "support": [
+    {
+     "quote": "cease (and cause its agent to cease) sending any specified message",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "and 21 days after receipt of withdrawal notice for s 47(3).",
+     "from": "Singapore_PDPA_Knowledge_Base.json"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-13",
+   "pre": "A developer wants unchecked promotional texts sent to Singapore numbers. It",
+   "a": "sends them itself",
+   "b": "hires an agency to send them",
+   "post": ". Neither has consent.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The register duty passes to the agency that physically sends the texts.",
+     "right": false,
+     "why_not": "Authorising makes the developer a sender too."
+    },
+    {
+     "text": "A person who causes or authorises sending is also a sender.",
+     "right": true
+    },
+    {
+     "text": "The developer answers only for messages whose wording it approved.",
+     "right": false,
+     "why_not": "Causing or authorising the sending is enough."
+    }
+   ],
+   "advice_a": "Do not send: check the register or obtain consent, and control the agency by contract.",
+   "advice_b": null,
+   "law": "\"Send\" includes causing or authorising the sending of a message; a sender is a person who does any of these.",
+   "takeaway": "Outsourcing the send does not outsource the duty.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 36, 43",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63",
+    "S159"
+   ],
+   "support": [
+    {
+     "quote": "to send the message, cause the message to be sent, or authorise the sending of the message; or",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-14",
+   "pre": "A reseller keeps texting unlawful promotions of a manufacturer's goods, under its general authority to promote them. The manufacturer",
+   "a": "takes reasonable steps to stop it",
+   "b": "ignores the complaints",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A manufacturer is not responsible for messages a reseller chooses to send.",
+     "right": false,
+     "why_not": "Section 37(3) deems authorisation."
+    },
+    {
+     "text": "Having authorised the promotion, it remains deemed to authorise despite its steps.",
+     "right": false,
+     "why_not": "Reasonable steps displace the deeming."
+    },
+    {
+     "text": "Authority to promote carries deemed authorisation unless reasonable steps stop the sending.",
+     "right": true
+    }
+   ],
+   "advice_a": "It is deemed not to have authorised those messages; document the steps.",
+   "advice_b": "Act now: it risks being deemed to have authorised them.",
+   "law": "One who authorises another to promote its goods is deemed to authorise resulting messages, unless it takes reasonable steps to stop them.",
+   "takeaway": "Act on complaints, and keep proof.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 37(3)–(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "a person who takes reasonable steps to stop the sending of a message mentioned in that subsection is deemed not to have authorised the sending of the message.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-15",
+   "pre": "A company markets by text to Singapore numbers without consent or a register check. The sender is",
+   "a": "in Singapore, the recipient abroad",
+   "b": "abroad, the recipient in Singapore",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Either party's presence in Singapore at the relevant time is enough.",
+     "right": true
+    },
+    {
+     "text": "Part 9 applies only where the sender is in Singapore when sending.",
+     "right": false,
+     "why_not": "A recipient's presence is also enough."
+    },
+    {
+     "text": "Part 9 protects Singapore subscribers, so it applies where the recipient is here.",
+     "right": false,
+     "why_not": "The sender's presence is enough too."
+    }
+   ],
+   "advice_a": "Apply Part 9 in either case: check the register or obtain consent before sending.",
+   "advice_b": null,
+   "law": "Part 9 applies to a specified message to a Singapore number where the sender is in Singapore when it is sent, or the recipient is when it is accessed.",
+   "takeaway": "One end in Singapore will do.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 38",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "the recipient of the specified message is present in Singapore when the specified message is accessed.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-16",
+   "pre": "An education company will text registered numbers, without consent, to invite people to its",
+   "a": "paid investment course",
+   "b": "free investment seminar",
+   "post": ". The seminar showcases its services.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A free event offers nothing for sale, so the invitation is not specified.",
+     "right": false,
+     "why_not": "Promoting the supplier is enough."
+    },
+    {
+     "text": "An educational seminar invitation is akin to research and excluded.",
+     "right": false,
+     "why_not": "The sole research exclusion does not apply."
+    },
+    {
+     "text": "Advertising a supplier or its services is enough, whether or not a fee is charged.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not send without consent; treat the invitation as a specified message.",
+   "advice_b": null,
+   "law": "Applicable purposes include offering to supply services and advertising or promoting services or a supplier.",
+   "takeaway": "Free is still promotion.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 37 and Tenth Schedule",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "Advertising or promoting a supplier, or prospective supplier, of goods or services.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-17",
+   "pre": "A telemarketer's software builds mobile numbers by combining digits and then texts them offers. It",
+   "a": "screens them against the register first",
+   "b": "does no screening at all",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A register check cures the problem because listed numbers are removed.",
+     "right": false,
+     "why_not": "Part 9A has no register exception."
+    },
+    {
+     "text": "The dictionary attack ban is separate from the register duty.",
+     "right": true
+    },
+    {
+     "text": "The ban bites only if the generated numbers turn out to be real.",
+     "right": false,
+     "why_not": "It does not matter whether numbers exist."
+    }
+   ],
+   "advice_a": "Stop: sending to numbers generated this way is prohibited, screened or not.",
+   "advice_b": null,
+   "law": "A person must not send, cause or authorise applicable messages to numbers obtained by dictionary attack or address-harvesting software, where there is a Singapore link.",
+   "takeaway": "Generated lists are out, clean or not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 48A–48B",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M73",
+    "S161"
+   ],
+   "support": [
+    {
+     "quote": "a person must not send, cause to be sent or authorise the sending of an applicable message.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-18",
+   "pre": "An employee sends promotional texts to registered numbers on her employer's instruction, in good faith. She is",
+   "a": "a junior marketing assistant",
+   "b": "a director who knew of the listing",
+   "post": ". She approved or sent them herself.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Staff acting on instructions are protected, whatever their rank or knowledge.",
+     "right": false,
+     "why_not": "Officers can lose the protection."
+    },
+    {
+     "text": "Whoever presses send is liable, the employer's instruction being mitigation only.",
+     "right": false,
+     "why_not": "Section 48(2) protects good faith staff."
+    },
+    {
+     "text": "The employee protection is lost by an officer who knew and consented.",
+     "right": true
+    }
+   ],
+   "advice_a": "The employee defence is available to her; the company remains exposed.",
+   "advice_b": "Advise her of personal exposure: the officer carve-out applies.",
+   "law": "Section 43(1) does not apply to an employee acting in good faith under instructions, save an officer who knew of the listing and consented, connived or was neglectful.",
+   "takeaway": "Rank plus knowledge removes the shield.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "Subsection (1), (2) or (3) does not apply to an employee (Z) who, at the time the act was done",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-19",
+   "pre": "A tutor wants to send a promotional text to Singapore numbers, with no consent and no register check. The list holds",
+   "a": "a single parent's number",
+   "b": "five thousand parents' numbers",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The register duty applies to each specified message, with no minimum volume.",
+     "right": true
+    },
+    {
+     "text": "The register duty is aimed at campaigns, not a single individual message.",
+     "right": false,
+     "why_not": "There is no volume threshold."
+    },
+    {
+     "text": "A small sender may text first and honour any request to stop.",
+     "right": false,
+     "why_not": "The check must come before sending."
+    }
+   ],
+   "advice_a": "Do not send: check the register or obtain clear consent first.",
+   "advice_b": null,
+   "law": "A person must not send a specified message to a Singapore number without valid confirmation that it is not listed, unless consent applies.",
+   "takeaway": "One unlawful text is still unlawful.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 43(1), (4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "valid confirmation that the Singapore telephone number is not listed in the relevant register.",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-20",
+   "pre": "A clinic will telephone unconsented, registered numbers to promote a health screening package. The calls use",
+   "a": "a live agent",
+   "b": "a recorded voice",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A voice call includes one using a recorded or synthetic voice.",
+     "right": true
+    },
+    {
+     "text": "A recorded message is not a voice call, so only the live call is caught.",
+     "right": false,
+     "why_not": "The definition includes recorded voices."
+    },
+    {
+     "text": "A live conversation is not a message, so only the recording is caught.",
+     "right": false,
+     "why_not": "A voice call containing the message is sending."
+    }
+   ],
+   "advice_a": "Do not call without consent; a recorded call is treated like any other voice call.",
+   "advice_b": null,
+   "law": "Sending includes making a voice call containing the message, and a voice call includes one with a recorded or synthetic voice.",
+   "takeaway": "Robocall or agent, the register applies.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 36(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr37-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M63"
+   ],
+   "support": [
+    {
+     "quote": "a call that involves a recorded or synthetic voice; or",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-marketing-21",
+   "pre": "A furniture company confirms numbers are unlisted a few days before texting promotions. It gets the result",
+   "a": "directly from the Commission",
+   "b": "from a paid checker",
+   "post": ", with no reason to doubt it.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A firm must check the Commission's register itself to have valid confirmation.",
+     "right": false,
+     "why_not": "A checker is a permitted route."
+    },
+    {
+     "text": "A paid checker takes over responsibility for accuracy and staleness alike.",
+     "right": false,
+     "why_not": "Known or reckless expiry defeats reliance."
+    },
+    {
+     "text": "Both routes give valid confirmation if the result is current and trusted.",
+     "right": true
+    }
+   ],
+   "advice_a": "You may send within the validity period; keep the dated result and identify yourself in the text.",
+   "advice_b": null,
+   "law": "Valid confirmation arises from the Commission's reply within the prescribed period, or a checker's information where the sender has no reason to believe, and is not reckless, that it is stale or wrong.",
+   "takeaway": "A checker is fine; a stale result is not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA ss 43(2), 43A",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M71",
+    "S160"
+   ],
+   "support": [
+    {
+     "quote": "the person has obtained from a checker information that the Singapore telephone number is not listed in the relevant register",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  }
+ ]
+}

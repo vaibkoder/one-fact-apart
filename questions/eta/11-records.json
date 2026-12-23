@@ -1,0 +1,686 @@
+{
+ "topic": "records",
+ "title": "Records, originals and cross-border",
+ "blurb": "Keeping, proving originality, and documents that cross borders.",
+ "questions": [
+  {
+   "id": "eta-records-01",
+   "pre": "A law requires a distributor to keep emailed invoices. Its archive keeps each invoice file",
+   "a": "with sender, recipient and date received",
+   "b": "stripped of all sending and receipt details",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The complete file is a secure electronic record, while the stripped one is only an ordinary record.",
+     "right": false,
+     "why_not": "Retention does not require secure status."
+    },
+    {
+     "text": "Retention needs the information identifying origin, destination and timing, where such information exists.",
+     "right": true
+    },
+    {
+     "text": "Stripped files still comply if the company can later rebuild the routing details from its mail server.",
+     "right": false,
+     "why_not": "Retention requires the information to be kept where it exists, not rebuilt later."
+    }
+   ],
+   "advice_a": "Keep the archive as it is, with accessibility checks.",
+   "advice_b": "Fix the archive now to keep origin, destination and timing data, and recover what you can.",
+   "law": "ETA s 9(1): electronic retention needs accessibility, accurate format, identifying origin, destination and date and time information, and any agency requirements.",
+   "takeaway": "Keep the envelope data, not just the letter.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 9",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr9-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S150",
+    "M15"
+   ],
+   "support": [
+    {
+     "quote": "such information (if any) as enables the identification of the origin and destination of an electronic record and the date and time when it was sent or received, is retained",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-02",
+   "pre": "A statute requires records to be kept. A company converts its accounting files to a new format that",
+   "a": "can be shown to represent them accurately",
+   "b": "cannot be shown to match the originals",
+   "post": ". The information stays accessible.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The verified conversion may replace the originals, while the unverified one passes if the originals were signed electronically.",
+     "right": false,
+     "why_not": "A signature does not supply the accuracy condition."
+    },
+    {
+     "text": "A converted format qualifies only if it can be demonstrated to represent the original information accurately.",
+     "right": true
+    },
+    {
+     "text": "The unverified version fails only because it is no longer accessible, unlike the verified one.",
+     "right": false,
+     "why_not": "The facts say the information stays accessible; accuracy is what is missing."
+    }
+   ],
+   "advice_a": "Keep the converted files with a record of the accuracy check.",
+   "advice_b": "Keep the original files and stop deletion until accuracy is demonstrated.",
+   "law": "ETA s 9(1)(b): retention in the original format, or one demonstrably representing the information accurately.",
+   "takeaway": "Verify a conversion before deleting the source.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 9",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr9-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S150",
+    "M15"
+   ],
+   "support": [
+    {
+     "quote": "the electronic record is retained in the format in which it was originally generated, sent or received, or in a format which can be demonstrated to represent accurately the information originally generated, sent or received;",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-03",
+   "pre": "A company must retain contracts under a rule of law. It keeps the electronic files",
+   "a": "on its own servers",
+   "b": "with an outside cloud provider",
+   "post": "under the same access and format controls.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both fail unless the written law requiring retention expressly permits electronic copies, whoever holds the files.",
+     "right": false,
+     "why_not": "Section 9 applies to retention requirements without such express permission."
+    },
+    {
+     "text": "Both pass because section 6 gives electronic records effect, so no further retention conditions arise.",
+     "right": false,
+     "why_not": "Section 9 sets conditions that must still be met."
+    },
+    {
+     "text": "A person may use another's services to retain records, if the statutory conditions are met.",
+     "right": true
+    }
+   ],
+   "advice_a": "Keep the arrangement, with contractual access rights and the required data preserved.",
+   "advice_b": null,
+   "law": "ETA s 9(3): retention requirements may be met using another person's services, provided the conditions in s 9(1) are met.",
+   "takeaway": "You can outsource the storage, not the conditions.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 9",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr9-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S150",
+    "M15"
+   ],
+   "support": [
+    {
+     "quote": "A person may satisfy the requirement mentioned in subsection (1) by using the services of any other person",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-04",
+   "pre": "A rule requires the original certificate of compliance. The electronic file sent was",
+   "a": "sealed against changes since first finalised",
+   "b": "retyped from memory after the final was lost",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The sealed file qualifies as original only with a secure signature, while the retyped one qualifies on certification.",
+     "right": false,
+     "why_not": "Neither a secure signature nor certification is the test."
+    },
+    {
+     "text": "An electronic original needs reliable assurance of integrity from when first made in final form.",
+     "right": true
+    },
+    {
+     "text": "Sealing qualifies the file only if it is a secure electronic signature; otherwise neither file can be an original.",
+     "right": false,
+     "why_not": "Section 10 asks for reliable assurance of integrity, not a particular signature."
+    }
+   ],
+   "advice_a": "Provide it, with the integrity evidence and the ability to display it.",
+   "advice_b": "Do not provide it as the original. Obtain a re-issue from the issuer.",
+   "law": "ETA s 10(1): original form is met if there is reliable assurance of integrity from first final form and the record can be displayed, plus any agency requirements.",
+   "takeaway": "An original has a history, not merely the right words.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 10",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr10-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S151",
+    "M16"
+   ],
+   "support": [
+    {
+     "quote": "there exists a reliable assurance as to the integrity of the information contained in the electronic record from the time the document, record or information was first made in its final form",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-05",
+   "pre": "A law requires the original of a signed inspection report, which is provided electronically. Since finalisation the file has",
+   "a": "gained routing headers when emailed",
+   "b": "had one price figure corrected",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A price correction is a change in the normal course of storage if the version history shows who made it.",
+     "right": false,
+     "why_not": "A logged alteration is still an alteration of the content."
+    },
+    {
+     "text": "Both changes alter the file, so neither copy is an original once it has left the maker's system.",
+     "right": false,
+     "why_not": "Changes arising in normal communication are disregarded."
+    },
+    {
+     "text": "Changes arising normally in communication are disregarded for integrity, but a changed price figure alters the information itself.",
+     "right": true
+    }
+   ],
+   "advice_a": "Provide it, keeping the delivery record.",
+   "advice_b": "Do not present it as the original. Keep the first version and document the correction separately.",
+   "law": "ETA s 10(2): integrity means complete and unaltered apart from changes arising in the normal course of communication, storage and display.",
+   "takeaway": "Transmission changes are fine; edits are not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 10",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr10-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S151",
+    "M16"
+   ],
+   "support": [
+    {
+     "quote": "the criterion for assessing integrity is whether the information has remained complete and unaltered, apart from the introduction of any changes that arise in the normal course of communication, storage and display",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-06",
+   "pre": "A supplier emails a Singapore buyer from a server located",
+   "a": "in Singapore",
+   "b": "in Frankfurt",
+   "post": ". The supplier's place of business is in Singapore. Time and place of despatch are questioned.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both are despatched when and where the buyer receives them, since section 13 fixes place by reference to receipt.",
+     "right": false,
+     "why_not": "Despatch has its own rule and place, the originator's place of business."
+    },
+    {
+     "text": "Despatch is deemed to occur at the originator's place of business, not where the server sits.",
+     "right": true
+    },
+    {
+     "text": "Despatch occurs when it leaves the sender's control, so place is wherever the sender happens to be at that moment.",
+     "right": false,
+     "why_not": "That describes time; place is deemed to be the place of business."
+    }
+   ],
+   "advice_a": "Treat despatch as taking place at the supplier's place of business.",
+   "advice_b": null,
+   "law": "ETA s 13(5) and (6): despatch and receipt are deemed at the parties' places of business, even if the information system is elsewhere. Parties may vary this.",
+   "takeaway": "The server's address does not move the place of business.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 13",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 2",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M17",
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "An electronic communication is deemed to be despatched at the place where the originator has its place of business",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-07",
+   "pre": "A seller's place of business is in issue. It has",
+   "a": "stated in the contract that it is in Jakarta",
+   "b": "only used a .id email domain",
+   "post": ". No other party has proved anything.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A place of business a party indicates is presumed to be correct, while a domain name alone creates no presumption.",
+     "right": true
+    },
+    {
+     "text": "A .id email domain raises a presumption of an Indonesian place of business, displaced only by a contrary statement.",
+     "right": false,
+     "why_not": "A domain name raises no presumption."
+    },
+    {
+     "text": "A statement in a contract binds only the counterparty's knowledge, so both versions need proof of actual premises.",
+     "right": false,
+     "why_not": "An indicated location is presumed unless disproved."
+    }
+   ],
+   "advice_a": "Proceed on Jakarta as presumed unless someone proves there is no business there.",
+   "advice_b": "Do not assume Indonesia. Obtain evidence of the actual establishment.",
+   "law": "ETA s 2(3): an indicated place of business is presumed unless disproved; use of a domain name or email address connected to a country creates no presumption.",
+   "takeaway": "A domain suffix is not an address.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 2",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "does not create a presumption that its place of business is located in that country",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-08",
+   "pre": "A carrier wants to switch a shipper to electronic bills of lading. The shipper",
+   "a": "has routinely accepted and used them",
+   "b": "says it will not use them",
+   "post": ". The records meet the statutory requirements.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A shipper who has used them must continue, while one who refuses may only object to the carrier's choice of platform.",
+     "right": false,
+     "why_not": "Consent may be inferred from conduct, but that does not bind a shipper for all future records."
+    },
+    {
+     "text": "Past use is consent to every future bill, while a refusal takes effect only if given in a signed notice.",
+     "right": false,
+     "why_not": "Consent may be inferred from conduct, but refusal needs no formality."
+    },
+    {
+     "text": "Using an electronic transferable record requires the person's consent, which may be inferred from how that person has behaved.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed, keeping evidence of the shipper's conduct.",
+   "advice_b": "Do not impose it. Issue paper unless the shipper consents.",
+   "law": "ETA s 16D: nothing in Part 2A requires use of an electronic transferable record without consent, which may be inferred from conduct.",
+   "takeaway": "Electronic bills are opt-in.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Part 2A (s 16D)",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M50"
+   ],
+   "support": [
+    {
+     "quote": "Nothing in this Part requires a person to use an electronic transferable record without the person’s consent.",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-09",
+   "pre": "A paper bill of lading is replaced by an electronic record, accurately reproducing it, that",
+   "a": "states there has been a change of medium",
+   "b": "contains no statement about changing medium",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The replacement takes effect only if it carries a statement that there has been a change of medium.",
+     "right": true
+    },
+    {
+     "text": "The statement makes the record a secure electronic record, while without it the record is ordinary.",
+     "right": false,
+     "why_not": "The statement concerns the change of medium, not secure status."
+    },
+    {
+     "text": "The statement matters only if the paper bill is destroyed; otherwise the holder may choose which to present.",
+     "right": false,
+     "why_not": "The statute makes the statement a condition of the replacement taking effect."
+    }
+   ],
+   "advice_a": "Rely on the electronic record and ensure the paper bill is made inoperative.",
+   "advice_b": "Do not treat the paper as replaced. Issue a compliant record with the statement.",
+   "law": "ETA s 16M: an electronic record may replace a paper instrument by a reliable method, with all information reproduced and a change of medium statement; the paper then ceases to have effect.",
+   "takeaway": "No statement, no switch.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16M",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16M-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S140",
+    "M50"
+   ],
+   "support": [
+    {
+     "quote": "a statement indicating a change of medium must be inserted in the electronic transferable record",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-10",
+   "pre": "A Singapore trader is offered an electronic bill of lading meeting the statutory requirements, which was issued",
+   "a": "by a Singapore carrier in Singapore",
+   "b": "by a foreign carrier outside Singapore",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Foreign issue is not by itself a ground to deny an electronic transferable record effect.",
+     "right": true
+    },
+    {
+     "text": "Neither has effect until the shipper's bank also agrees, since section 16D requires consent from every person affected.",
+     "right": false,
+     "why_not": "The question posed is place of issue; no bank consent rule of that kind appears."
+    },
+    {
+     "text": "Both are governed entirely by Part 2A, which displaces the conflict of laws rules once a record is electronic.",
+     "right": false,
+     "why_not": "Private international law rules for the paper instrument still apply."
+    }
+   ],
+   "advice_a": "Treat it as not defeated by its place of issue; check governing law separately.",
+   "advice_b": null,
+   "law": "ETA s 16P: an electronic transferable record is not denied effect solely because issued or used outside Singapore; private international law rules for the paper instrument still apply.",
+   "takeaway": "Foreign issue alone is no objection.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16P",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S140",
+    "M50"
+   ],
+   "support": [
+    {
+     "quote": "is not to be denied legal effect, validity or enforceability solely on the ground that it was issued or used outside Singapore",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-11",
+   "pre": "A consultant signs a Singapore-law services contract on a platform from",
+   "a": "an office in Singapore",
+   "b": "a hotel abroad",
+   "post": ". No statute requires writing or signature.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The signer's location does not remove the Act's recognition of electronic contracting here.",
+     "right": true
+    },
+    {
+     "text": "Both count only if the parties agreed Singapore-accredited certificates, because section 19 governs recognition wherever signing occurs.",
+     "right": false,
+     "why_not": "Recognition of a signature does not depend on certificates."
+    },
+    {
+     "text": "Both are deemed signed in Singapore under section 13, which is why the signer's location does not matter.",
+     "right": false,
+     "why_not": "Section 13 concerns despatch and receipt, not where a signature is made."
+    }
+   ],
+   "advice_a": "Accept the signature, and keep the audit trail; check capacity if the signer acts for a foreign company.",
+   "advice_b": null,
+   "law": "Sections 6 and 11 give electronic contracting effect. Formal validity under other laws is a separate conflict question.",
+   "takeaway": "Location of the signer is rarely the problem under a Singapore contract.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 11",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 8",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S130",
+    "M02",
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "Where an electronic communication is used in the formation of a contract, that contract is not to be denied validity or enforceability solely on the ground",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-12",
+   "pre": "A company is about to sign a Singapore-law agreement electronically, which will afterwards be given to",
+   "a": "a Singapore counterparty only",
+   "b": "a foreign registry abroad",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Foreign acceptance is for the foreign authority, which the Singapore Act cannot bind.",
+     "right": true
+    },
+    {
+     "text": "A Singapore counterparty must accept under section 6, while a foreign registry must accept if Singapore law governs.",
+     "right": false,
+     "why_not": "The Singapore Act cannot bind a foreign registry."
+    },
+    {
+     "text": "A Singpass signature meets any foreign registry's rules, because it is secure under section 19.",
+     "right": false,
+     "why_not": "Secure status is a Singapore presumption; the registry sets its own requirements."
+    }
+   ],
+   "advice_a": "Exchange the signed agreement as it is.",
+   "advice_b": "Ask the registry first about wet ink, notarisation and apostille, then sign accordingly.",
+   "law": "Whether a foreign authority accepts an electronic signature is outside the ETA; notarisation and apostille requirements follow that authority.",
+   "takeaway": "Ask the receiving authority before signing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 3",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S133",
+    "M45",
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "What foreign authorities accept is outside the ETA and was not researched",
+     "from": "kb"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-13",
+   "pre": "A Singapore-law deed is signed on paper by one director before a witness. The company is incorporated",
+   "a": "in Singapore",
+   "b": "in Delaware",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A Delaware company may execute with one director and a witness only if it is registered as a foreign company here.",
+     "right": false,
+     "why_not": "Registration as a foreign company does not make it a \"company\" for section 41B."
+    },
+    {
+     "text": "The statutory seal alternative applies to companies incorporated here, not foreign ones.",
+     "right": true
+    },
+    {
+     "text": "A Delaware company needs two directors instead, since only the witnessed route is limited to local companies.",
+     "right": false,
+     "why_not": "The whole of section 41B is addressed to Singapore companies."
+    }
+   ],
+   "advice_a": "Accept execution under section 41B, subject to delivery.",
+   "advice_b": "Do not rely on section 41B. Get execution under its home law, or authority under seal, with a foreign opinion.",
+   "law": "Companies Act s 41B applies to a \"company\" incorporated under the Act or corresponding previous law. Section 41(5) lets a corporation empower an attorney under common seal.",
+   "takeaway": "A foreign company cannot borrow the local two-director shortcut.",
+   "position": "cautious",
+   "open_note": "Foreign formalities and how far section 41(5) helps a foreign signatory are not settled in the sources located.",
+   "cites": [
+    {
+     "label": "Companies Act s 41B",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41B-",
+     "kind": "act"
+    },
+    {
+     "label": "Companies Act s 41(5)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S066",
+    "M36"
+   ],
+   "support": [
+    {
+     "quote": "A company may execute a document described or expressed as a deed without affixing a common seal onto the document by signature",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-records-14",
+   "pre": "A rule requires an original report. The company can show it is unchanged since finalisation through",
+   "a": "an agreed digital sealing procedure",
+   "b": "access controls and complete version logs",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Neither qualifies until a court declares the record a secure electronic record under section 17.",
+     "right": false,
+     "why_not": "Originality does not require secure status, and no declaration is involved."
+    },
+    {
+     "text": "The originality rule asks for reliable assurance of integrity, not any particular security procedure.",
+     "right": true
+    },
+    {
+     "text": "Both qualify automatically under section 6, since electronic form cannot be a ground for refusing an original.",
+     "right": false,
+     "why_not": "Section 10 still requires reliable assurance of integrity."
+    }
+   ],
+   "advice_a": "Provide it, with the integrity evidence; a seal under an agreed procedure also helps in a dispute.",
+   "advice_b": null,
+   "law": "ETA s 10(1)-(2): reliable assurance of integrity, judged by purpose and circumstances. Section 17 secure status, with its s 19(1) presumption, is a separate matter of proof.",
+   "takeaway": "Security procedures help proof; they are not the originality test.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 10",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 17",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr17-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S151",
+    "M16",
+    "M18"
+   ],
+   "support": [
+    {
+     "quote": "the standard of reliability required must be assessed in the light of the purpose for which the information was generated and in the light of all the relevant circumstances",
+     "from": "eta_current.txt"
+    }
+   ]
+  }
+ ]
+}

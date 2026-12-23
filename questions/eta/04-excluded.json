@@ -1,0 +1,452 @@
+{
+ "topic": "excluded",
+ "title": "Excluded documents",
+ "blurb": "What the First Schedule takes away, and what it does not.",
+ "questions": [
+  {
+   "id": "eta-excluded-01",
+   "pre": "Quayside Holdings wants to conclude by ordinary email a sale to another company of",
+   "a": "a fleet of forklifts",
+   "b": "a Singapore industrial unit",
+   "post": ", with price and terms fully agreed. There is no prescribed portal.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 16U takes all land sale contracts out of the exclusion, but only the industrial unit must also meet the reliability test in section 8.",
+     "right": false,
+     "why_not": "Section 16U applies only to contracts concluded in a prescribed system; ordinary email is not one."
+    },
+    {
+     "text": "A sale of goods needs no writing, so only the industrial unit is excluded because it needs a deed to contract.",
+     "right": false,
+     "why_not": "A contract for sale of land needs signed writing, not a deed."
+    },
+    {
+     "text": "A land sale contract is excluded, so Part 2 cannot be relied on for its writing and signature.",
+     "right": true
+    }
+   ],
+   "advice_a": "Conclude by email if terms are complete, and keep the chain in native form.",
+   "advice_b": "Do not rely on the Act. Use the prescribed portal or signed paper, and mark emails \"subject to contract\" meanwhile, since they may already bind.",
+   "law": "First Schedule item 3 disapplies Part 2 for contracts for sale of immovable property unless concluded in a prescribed system under s 16U. Civil Law Act s 6(d) requires signed writing, construed on its own terms.",
+   "takeaway": "Land takes you off the Act, not necessarily off the hook.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 4",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Joseph Mathew v Singh Chiranjeev at [32]-[37]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2009_SGCA_51/pdf#page=12",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S023",
+    "M06",
+    "M11"
+   ],
+   "support": [
+    {
+     "quote": "with the exception of a contract concluded in a prescribed electronic transaction system mentioned in section 16U",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-excluded-02",
+   "pre": "A vendor's director emails agreed terms for the sale of a shophouse, signing with his typed name. The purchaser's lawyer says it is binding and the vendor says",
+   "a": "\"the ETA excludes land\"",
+   "b": "\"no one used a secure signature\"",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Courts construe the land writing rule on its own terms, so neither objection by itself defeats the email.",
+     "right": true
+    },
+    {
+     "text": "Both objections fail because section 11 lets offer and acceptance be electronic, which satisfies the Civil Law Act writing rule.",
+     "right": false,
+     "why_not": "Section 11 is in Part 2, which the exclusion disapplies; the answer lies in how section 6(d) is construed."
+    },
+    {
+     "text": "Both objections succeed, because an excluded matter can be signed only by hand until a system is prescribed.",
+     "right": false,
+     "why_not": "Exclusion removes reliance on Part 2; it does not require a handwritten signature."
+    }
+   ],
+   "advice_a": "Tell the vendor he may well be bound, and assess the email on section 6(d): writing, signature, terms and intention.",
+   "advice_b": null,
+   "law": "Exclusion means Part 2 cannot be relied on. Courts have held that emails can satisfy s 6(d) on its own terms, and that a typed name or header name can sign.",
+   "takeaway": "Never advise a client that land emails are harmless because the Act excludes land.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Joseph Mathew v Singh Chiranjeev at [32]-[37]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2009_SGCA_51/pdf#page=12",
+     "kind": "case"
+    },
+    {
+     "label": "SM Integrated v Schenker at [74]-[80]",
+     "url": "https://www.elitigation.sg/gdviewer/gd/2005_SGHC_58/pdf#page=18",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "S023",
+    "M14",
+    "M11"
+   ],
+   "support": [
+    {
+     "quote": "there is nothing in s 7 of the ETA to suggest that the requirements under s 6(d) could not be satisfied by other means",
+     "from": "cases/2009_SGCA_51.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-excluded-03",
+   "pre": "A buyer issued Delta Agri an electronic promissory note meeting the statutory reliability conditions. It was issued",
+   "a": "in February 2021",
+   "b": "in February 2022",
+   "post": ". Delta Agri asks whether it can rely on it.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Electronic transferable instruments were excluded until 18 March 2021, and the Part 2A regime applies from 19 March 2021.",
+     "right": true
+    },
+    {
+     "text": "The earlier note relies on section 8 alone, while the later one also needs an accredited certificate under section 16H.",
+     "right": false,
+     "why_not": "Section 8 was unavailable before 19 March 2021, and section 16H asks for a reliable method, not accreditation."
+    },
+    {
+     "text": "Section 16H applies to any note held after 19 March 2021, so the date of issue matters only for limitation.",
+     "right": false,
+     "why_not": "A note issued in February 2021 was made while the exclusion applied; do not assume the later provisions rescue it."
+    }
+   ],
+   "advice_a": "Do not rely on the Act for the earlier record; assess it under the general law and consider reissuing.",
+   "advice_b": "Rely on the Act if the Part 2A conditions on authoritative record, control and integrity are met.",
+   "law": "The First Schedule excluded negotiable and transferable instruments until 18 March 2021. From 19 March 2021, a s 16H-compliant electronic record can meet a requirement for a transferable document or instrument.",
+   "takeaway": "Check the date of issue before the content of the record.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA Part 2A (ss 16A and 16H)",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16A-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S140",
+    "S141",
+    "M13",
+    "M52"
+   ],
+   "support": [
+    {
+     "quote": "Where a rule of law requires a transferable document or instrument, that requirement is met by an electronic record if",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-excluded-04",
+   "pre": "Rahman Logistics signs a contract to sell its Tuas warehouse outside any prescribed system, using",
+   "a": "an ordinary click signature",
+   "b": "a Sign with Singpass digital signature",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both satisfy section 16U, since each platform keeps an audit record that serves as the prescribed system for land contracts.",
+     "right": false,
+     "why_not": "A commercial audit record is not a prescribed system, and only the prescribed secure signature applied there counts."
+    },
+    {
+     "text": "Both fall within Part 2 because section 8 covers any reliable signature, and the exclusion reaches only the writing requirement.",
+     "right": false,
+     "why_not": "The exclusion disapplies Part 2 for signature requirements too."
+    },
+    {
+     "text": "The exclusion disapplies Part 2 for land sale contracts outside a prescribed system, whatever the quality of the signature used.",
+     "right": true
+    }
+   ],
+   "advice_a": "Execute in the prescribed portal or on signed paper. Do not rely on Part 2, though the signature may still bind.",
+   "advice_b": null,
+   "law": "First Schedule item 3 disapplies Part 2 unless the contract is concluded in a prescribed system under s 16U with a secure record and a prescribed secure signature applied there.",
+   "takeaway": "A better signature does not bring excluded land back into the Act.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 16U",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16U-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M11",
+    "M06",
+    "M29"
+   ],
+   "support": [
+    {
+     "quote": "that requirement for the contract for the sale or other disposition to be signed is met with respect to an electronic record if a prescribed secure electronic signature is applied",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-excluded-05",
+   "pre": "A beneficiary signs with her full name an email assigning to her brother her interest under a bare trust of",
+   "a": "shares in a private company",
+   "b": "a Singapore apartment",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The shares need signed writing under CLA section 7(2), but only the apartment interest may also be signed by email.",
+     "right": false,
+     "why_not": "It is the other way round: the apartment interest is the one Part 2 does not reach."
+    },
+    {
+     "text": "The apartment assignment fails because it must be a deed, while a shares assignment needs only signed writing.",
+     "right": false,
+     "why_not": "The point is the exclusion from Part 2, not a deed requirement for an equitable assignment."
+    },
+    {
+     "text": "A disposition of an equitable interest in land is excluded from Part 2 unless made through a prescribed system.",
+     "right": true
+    }
+   ],
+   "advice_a": "Accept it: writing and signature can be met under the Act. Keep the email.",
+   "advice_b": "Do not rely on the Act. Have her sign a written disposition on paper, or use the prescribed system.",
+   "law": "CLA s 7(2) requires signed writing to dispose of a subsisting equitable interest. First Schedule item 4 disapplies Part 2 for transfers of interests in immovable property, except PETS dispositions under s 16V.",
+   "takeaway": "Ask what the trust property is before relying on an email.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Civil Law Act s 7",
+     "url": "https://sso.agc.gov.sg/Act/CLA1909?WholeDoc=1#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S027",
+    "S028",
+    "M12",
+    "M30"
+   ],
+   "support": [
+    {
+     "quote": "must be in writing signed by the person disposing of the same",
+     "from": "cla_current.txt"
+    },
+    {
+     "quote": "with the exception of a disposition of an equitable interest respecting any immovable property or interest in such property, executed in a prescribed electronic transaction system",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-excluded-06",
+   "pre": "Two Singapore companies sign on a platform, under Singapore law, a contract to sell",
+   "a": "a condominium unit in Novena",
+   "b": "an apartment in London",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The land exclusion follows the governing law, so both Singapore law contracts engage it in exactly the same way.",
+     "right": false,
+     "why_not": "The reasoning is from the wording of item 3, which has no territorial limit; governing law is not the trigger."
+    },
+    {
+     "text": "The exclusion is read with section 16U, so it can reach only Singapore land capable of being sold in a prescribed system.",
+     "right": false,
+     "why_not": "The text of item 3 states no such limit, and it is not prudent to assume one."
+    },
+    {
+     "text": "The land exclusion refers to immovable property without any territorial limit, so it is prudently engaged.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not rely on Part 2. Sign the Singapore contract in wet ink and get advice on the law where the land is.",
+   "advice_b": null,
+   "law": "Item 3 covers any contract for sale of immovable property, outside s 16U. How it applies to foreign land, and the lex situs, need separate consideration.",
+   "takeaway": "Foreign land does not obviously escape the Singapore exclusion.",
+   "position": "cautious",
+   "open_note": "The Act does not say whether item 3 reaches foreign land, and no authority on the point was located.",
+   "cites": [
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S091",
+    "M11",
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "Any contract for the sale or other disposition of immovable property, or any interest in such property",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-excluded-07",
+   "pre": "A property buyer and seller agree the sale in the Digital Conveyancing Portal, signing with Sign with Singpass. The contract was concluded",
+   "a": "on 1 November 2026",
+   "b": "on 1 December 2026",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The later date matters because section 16U then became available to any platform, not merely the portal.",
+     "right": false,
+     "why_not": "The exception depends on a prescribed system; it did not extend to every platform."
+    },
+    {
+     "text": "The exception for land contracts concluded in a prescribed system took effect only on 19 November 2026, not before.",
+     "right": true
+    },
+    {
+     "text": "The date matters because a portal contract made before it is validated retrospectively only if both parties are companies.",
+     "right": false,
+     "why_not": "No retrospective validation of that kind appears."
+    }
+   ],
+   "advice_a": "Do not rely on Part 2 or s 16U for the earlier contract; analyse it under s 6(d) on its own terms.",
+   "advice_b": "Rely on s 16U, provided the record is secure and the prescribed signature was applied in the system.",
+   "law": "From 19 November 2026, a contract concluded in a prescribed system under s 16U is excepted from First Schedule item 3. Before then, Part 2 could not be relied on.",
+   "takeaway": "Date the contract before choosing the rule.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ETA s 16U",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16U-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S080",
+    "M52",
+    "M29"
+   ],
+   "support": [
+    {
+     "quote": "that requirement for the contract for the sale or other disposition to be in writing is met with respect to an electronic record if the electronic record is a secure electronic record",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-excluded-08",
+   "pre": "Both sides' email heads of terms for a land sale",
+   "a": "say nothing about signature method",
+   "b": "say electronic signatures will count",
+   "post": ". The buyer proposes signing the sale contract on a commercial platform.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Party agreement can shape how Part 2 applies, but it cannot take a land sale contract out of the statutory exclusion.",
+     "right": true
+    },
+    {
+     "text": "Section 5(3) lets parties vary sections 6 to 16, so their heads of terms can apply Part 2 to the sale.",
+     "right": false,
+     "why_not": "Variation works inside Part 2; it cannot apply Part 2 to a matter section 4 has taken out."
+    },
+    {
+     "text": "A term saying electronic signatures count is an agreed procedure, which makes the platform signature secure and overcomes the exclusion.",
+     "right": false,
+     "why_not": "Secure status goes to proof of a signature; it does not lift an exclusion."
+    }
+   ],
+   "advice_a": "Do not rely on the clause. Use the prescribed system or signed paper for the sale contract.",
+   "advice_b": null,
+   "law": "Section 4(1) disapplies Part 2 for listed matters. Section 5 preserves agreements about form under Part 2 but does not bring excluded matters within it.",
+   "takeaway": "You cannot contract your way into Part 2.",
+   "position": "cautious",
+   "open_note": "No authority located addresses whether agreement about form affects how the underlying land rule is construed.",
+   "cites": [
+    {
+     "label": "ETA s 4",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 5",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M06",
+    "M05",
+    "M11"
+   ],
+   "support": [
+    {
+     "quote": "The provisions of this Act specified in the first column of the First Schedule do not apply to any rule of law requiring writing or signatures in any of the matters specified in the second column",
+     "from": "eta_current.txt"
+    }
+   ]
+  }
+ ]
+}

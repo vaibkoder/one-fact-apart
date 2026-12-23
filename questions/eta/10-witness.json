@@ -1,0 +1,371 @@
+{
+ "topic": "witness",
+ "title": "Witnessing, oaths and courts",
+ "blurb": "Who must be present, and how the courts take electronic signatures.",
+ "questions": [
+  {
+   "id": "eta-witness-01",
+   "pre": "A shareholders' agreement is signed on a platform. It",
+   "a": "says nothing about witnesses",
+   "b": "requires each signature in the presence of a witness",
+   "post": ". One party's witness only watched by video.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Without a witness clause no witness is needed, while with one, video suffices if the witness later countersigns.",
+     "right": false,
+     "why_not": "A later countersignature does not establish presence."
+    },
+    {
+     "text": "A witness clause makes the agreement excluded from Part 2, while the plain agreement stays within it.",
+     "right": false,
+     "why_not": "Witnessing does not put an agreement on the excluded list."
+    },
+    {
+     "text": "An agreed witnessing requirement raises whether video counts as presence, which is open outside prescribed systems.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat the signature as sufficient, with no witness needed, and keep the audit trail.",
+   "advice_b": "Re-sign with the witness physically present, or vary the clause in writing first. Do not argue the video point.",
+   "law": "Parties may add form requirements (s 5(2)(b)). Section 16X permits virtual presence only for prescribed-system conveyancing.",
+   "takeaway": "A witness clause makes video a risk you can easily avoid.",
+   "position": "cautious",
+   "open_note": "No authority decides whether video presence meets a requirement to sign in a witness's presence outside prescribed-system conveyancing.",
+   "cites": [
+    {
+     "label": "ETA s 5",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 16X",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16X-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S114",
+    "M05",
+    "M32"
+   ],
+   "support": [
+    {
+     "quote": "imposing additional requirements as to the form or authentication of the contract or transaction by agreement",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-witness-02",
+   "pre": "A contract requires signature in a witness's presence. The witness saw the signing by video and then signed",
+   "a": "by clicking the platform's button.",
+   "b": "with Sign with Singpass.",
+   "post": "",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both satisfy the clause if the witness can see the document and signer, which section 16X recognises as presence.",
+     "right": false,
+     "why_not": "Section 16X is confined to prescribed-system conveyancing."
+    },
+    {
+     "text": "A stronger signature helps to prove who the witness is, but it cannot show that the witness was present at signing.",
+     "right": true
+    },
+    {
+     "text": "Both fail only because a contractual witness clause can be met solely with a paper signature from the witness.",
+     "right": false,
+     "why_not": "A contract can accept an electronic witness signature; the problem is presence."
+    }
+   ],
+   "advice_a": "Have the signature witnessed again in person, or agree a written variation.",
+   "advice_b": null,
+   "law": "Section 18 secure signatures give proof presumptions under s 19(2). Neither section addresses whether video witnessing is presence.",
+   "takeaway": "A better signature is not a closer witness.",
+   "position": "cautious",
+   "open_note": "No authority decides whether video presence meets a requirement to sign in a witness's presence outside prescribed-system conveyancing.",
+   "cites": [
+    {
+     "label": "ETA s 18",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 16X",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16X-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S114",
+    "M19",
+    "M32"
+   ],
+   "support": [
+    {
+     "quote": "such signature is treated as a secure electronic signature",
+     "from": "eta_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-witness-03",
+   "pre": "A sole director signs a company deed on paper in Singapore. The witness",
+   "a": "sits across the table",
+   "b": "watches by live video from home",
+   "post": ". The witness then signs the same paper.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The across-the-table witness may attest, but a video witness may attest only if she also holds Sign with Singpass.",
+     "right": false,
+     "why_not": "No signature method supplies presence."
+    },
+    {
+     "text": "The statute requires the director to sign in a witness's presence, and presence by video is unproven here.",
+     "right": true
+    },
+    {
+     "text": "In-person attestation is needed only for land deeds, so the video version fails only if land is involved.",
+     "right": false,
+     "why_not": "Section 41B(1)(c) is not limited to land."
+    }
+   ],
+   "advice_a": "Accept it as executed under section 41B, subject to delivery.",
+   "advice_b": "Re-execute with a witness physically present, or have a second director sign.",
+   "law": "Companies Act s 41B(1)(c) needs the director's signature in a witness's presence. No authority located extends video presence; s 16X is confined to prescribed-system conveyancing.",
+   "takeaway": "Wet ink does not rescue a remote witness.",
+   "position": "cautious",
+   "open_note": "No authority decides whether video presence meets a requirement to sign in a witness's presence outside prescribed-system conveyancing.",
+   "cites": [
+    {
+     "label": "Companies Act s 41B",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr4-,pr8C-,pr8D-,pr12A-,pr14-,pr15-,pr39-,pr40-,pr41-,pr41A-,pr41B-,pr41C-,pr124-,pr126-,pr127-,pr128-,pr129-,pr130-,pr130AA-,pr130AB-,pr130AC-,pr130AD-,pr130AE-,pr131-,pr132-,pr133-,pr134-,pr135-,pr136-,pr137-,pr138-,pr139-,pr184-,pr184A-,pr184B-,pr184C-,pr184D-,pr184DA-,pr184E-,pr184F-,pr184G-,pr186-,pr188-,pr189-,pr196A-,pr387A-,pr387B-,pr387C-,pr387D-,pr395-,pr396-,pr396A-#pr41B-",
+     "kind": "act"
+    },
+    {
+     "label": "ETA s 16X",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr16X-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S064",
+    "M35",
+    "M32"
+   ],
+   "support": [
+    {
+     "quote": "on behalf of the company by a director of the company in the presence of a witness who attests the signature.",
+     "from": "companies_act_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-witness-04",
+   "pre": "An affidavit is affirmed before a commissioner by live video link from Singapore. The maker and commissioner sign",
+   "a": "with secure electronic signatures",
+   "b": "with pasted signature images",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Pasted images suffice once both confirm them aloud on the video link, a step secure signatures make unnecessary.",
+     "right": false,
+     "why_not": "The direction refers to secure electronic signatures; spoken confirmation does not substitute."
+    },
+    {
+     "text": "The court directions provide for electronic signing by secure electronic signature, which a pasted image does not show itself to be.",
+     "right": true
+    },
+    {
+     "text": "Secure signatures make the video link unnecessary, while pasted images still require it.",
+     "right": false,
+     "why_not": "The signature method does not replace the video affirmation."
+    }
+   ],
+   "advice_a": "File it with the attestation stating how it was made and signed.",
+   "advice_b": "Do not file. Re-sign with a secure electronic signature, or swear it in person.",
+   "law": "Practice directions: for remote affidavits, maker and commissioner may sign electronically by a security procedure producing a secure electronic signature under ETA s 18.",
+   "takeaway": "For remote affidavits, use a secure signature.",
+   "position": "cautious",
+   "open_note": "The directions provide the secure signature route but do not say whether another electronic method is acceptable.",
+   "cites": [
+    {
+     "label": "Supreme Court Practice Directions 2021 para 81",
+     "url": "https://www.judiciary.gov.sg/news-and-resources/practice-directions/supreme-court-practice-directions/supreme-court-practice-directions-2021",
+     "kind": "other"
+    },
+    {
+     "label": "ETA s 18",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?WholeDoc=1#pr18-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "S110",
+    "S111",
+    "M44",
+    "M19"
+   ],
+   "support": [
+    {
+     "quote": "may sign the affidavit electronically by applying a security procedure that results in a secure electronic signature under section 18",
+     "from": "official/sc_practice_directions_2021_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-witness-05",
+   "pre": "A client's remote affidavit, to be signed by maker and commissioner with secure electronic signatures, is for proceedings in",
+   "a": "the Supreme Court",
+   "b": "the Family Justice Courts",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only the Supreme Court direction allows it, so family matters need wet ink signatures from both.",
+     "right": false,
+     "why_not": "The Family Justice Courts direction also provides for it."
+    },
+    {
+     "text": "Section 16X governs virtual presence for both, so the affidavit must be processed through a prescribed system.",
+     "right": false,
+     "why_not": "Section 16X is confined to conveyancing; remote affidavits rest on the court directions."
+    },
+    {
+     "text": "Both courts' directions provide for secure electronic signing of remote affidavits.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed, stating in the attestation how the affidavit was made and signed.",
+   "advice_b": null,
+   "law": "The Supreme Court and Family Justice Courts practice directions each allow maker and commissioner to sign remote affidavits with a secure electronic signature.",
+   "takeaway": "The secure signature route runs across these courts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Supreme Court Practice Directions 2021 para 81",
+     "url": "https://www.judiciary.gov.sg/news-and-resources/practice-directions/supreme-court-practice-directions/supreme-court-practice-directions-2021",
+     "kind": "other"
+    },
+    {
+     "label": "Family Justice Courts Practice Directions 2024 para 137(2)",
+     "url": "https://www.judiciary.gov.sg/news-and-resources/practice-directions/family-justice-courts-practice-directions/family-justice-courts-practice-directions-2024",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "S110",
+    "M44"
+   ],
+   "support": [
+    {
+     "quote": "may sign the affidavit electronically by applying a security procedure that results in a secure electronic signature under section 18",
+     "from": "official/fjc_practice_directions_2024_current.txt"
+    },
+    {
+     "quote": "may sign the affidavit electronically by applying a security procedure that results in a secure electronic signature under section 18",
+     "from": "official/sc_practice_directions_2021_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-witness-06",
+   "pre": "A remote affidavit was affirmed by video and signed with secure electronic signatures in Singapore. The attestation",
+   "a": "says it was made by video and signed electronically",
+   "b": "says nothing about video or electronic signing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The platform audit certificate records the video and signatures, so the attestation need not repeat them.",
+     "right": false,
+     "why_not": "The directions require the attestation itself to state it."
+    },
+    {
+     "text": "Only the silent attestation needs a paper original, because the stated version records the signatures on its face.",
+     "right": false,
+     "why_not": "The issue is what the directions require the attestation to say, not paper."
+    },
+    {
+     "text": "The directions require the attestation to state how the affidavit was made or signed.",
+     "right": true
+    }
+   ],
+   "advice_a": "File it.",
+   "advice_b": "Have the commissioner correct the attestation before filing.",
+   "law": "Practice directions: the attestation must state that the affidavit was affirmed and signed by live video link, or signed electronically, in Singapore, or both.",
+   "takeaway": "The jurat must say how it was done.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Supreme Court Practice Directions 2021 para 81",
+     "url": "https://www.judiciary.gov.sg/news-and-resources/practice-directions/supreme-court-practice-directions/supreme-court-practice-directions-2021",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "S110",
+    "M44"
+   ],
+   "support": [
+    {
+     "quote": "the attestation must state that the affidavit was affirmed and signed in Singapore with the maker of the affidavit appearing before the commissioner for oaths",
+     "from": "official/sc_practice_directions_2021_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "eta-witness-07",
+   "pre": "A live video link lets a commissioner take an affidavit under the remote procedure. The maker is",
+   "a": "in Singapore",
+   "b": "travelling in London",
+   "post": ". Both would use secure signatures.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A maker in London may use the procedure only with a secure signature, while a maker in Singapore may use any signature.",
+     "right": false,
+     "why_not": "The direction provides for Singapore affirmations and secure signatures; location is the point here."
+    },
+    {
+     "text": "The direction relied on covers affidavits affirmed and signed in Singapore, so where the maker sits decides whether it applies.",
+     "right": true
+    },
+    {
+     "text": "The London maker needs a commissioner physically in London, while the Singapore maker may appear before one by video.",
+     "right": false,
+     "why_not": "The direction concerns affirming in Singapore; it does not provide that overseas alternative."
+    }
+   ],
+   "advice_a": "Use the remote procedure and record it in the attestation.",
+   "advice_b": "Do not rely on that direction. Confirm what procedure applies to a deponent overseas before arranging anything.",
+   "law": "The practice direction on remote affidavits concerns affirming and signing in Singapore through live video link; its attestation wording refers to signing in Singapore.",
+   "takeaway": "Confirm where the deponent is before arranging the call.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Supreme Court Practice Directions 2021 para 81",
+     "url": "https://www.judiciary.gov.sg/news-and-resources/practice-directions/supreme-court-practice-directions/supreme-court-practice-directions-2021",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "S110",
+    "M44",
+    "M46"
+   ],
+   "support": [
+    {
+     "quote": "Affirming and signing of affidavits in Singapore before, and completing of attestation by, commissioner for oaths through live video link",
+     "from": "official/sc_practice_directions_2021_current.txt"
+    }
+   ]
+  }
+ ]
+}
