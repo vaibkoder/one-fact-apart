@@ -30,6 +30,7 @@
    "advice_b": null,
    "law": "Corporations use First Schedule Part 5; other organisations use Second Schedule Part 2 Division 2. Both require that identifiable form be reasonably necessary and the use appropriate.",
    "takeaway": "Different schedule, same answer.",
+   "note": "Go ahead with the internal analysis, but use only what the improvement needs. Being an unincorporated association instead of a company does not send you back to asking members for consent. Companies have a business improvement exception ({1|PDPA First Schedule Pt 5}), and other organisations have their own route for internal use on matching conditions ({2|Second Schedule Pt 2 Div 2}). Either way, you must reasonably need the data in identifiable form and the use must be appropriate. There is no notify and opt-out condition to satisfy first.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -84,6 +85,7 @@
    "advice_b": "Do not use that exception; obtain consent or test another route for each side.",
    "law": "First Schedule Part 5 permits collection and disclosure between a corporation and a related corporation (Companies Act meaning) for listed improvement purposes, subject to conditions.",
    "takeaway": "A commercial partner is not a related corporation.",
+   "note": "Sharing with your related subsidiary can proceed under the business improvement exception, provided identifiable data is truly needed and the sharing is appropriate. Sharing with your joint marketing partner cannot rely on it. The exception lets data pass between a company and a related company, in the Companies Act sense, for listed improvement purposes ({1|PDPA First Schedule Pt 5 paras 1–2}). Written safeguards are one of its conditions, but they do not make an outsider related. For the partner, obtain consent or test another route for each side.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -131,6 +133,7 @@
    "advice_b": "Put binding safeguard terms or corporate rules in place before any data moves.",
    "law": "Collection or disclosure between related corporations requires, among other things, that they be bound by a contract, agreement or binding corporate rules requiring appropriate safeguards (Part 5 para 1(3)(c)).",
    "takeaway": "Paper the safeguards first, then share.",
+   "note": "Before any data moves, make sure both companies are bound by a contract, agreement or binding corporate rules that require appropriate safeguards. If they already are, you may proceed, provided identifiable data is necessary and the sharing is appropriate. If they have agreed nothing, the exception is not yet available ({1|PDPA First Schedule Pt 5 para 1(3)}). Common ownership does not fill the gap. Nor is the condition limited to overseas sister companies, so it applies even if yours is already bound by the Act.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -178,6 +181,7 @@
    "advice_b": "Do not share her profile for this purpose without consent.",
    "law": "For behaviour or personalisation purposes, P must be an existing customer of the discloser and an existing or prospective customer of the recipient; prospective means having informed it of interest or negotiating.",
    "takeaway": "Check the overlap before sharing profiles.",
+   "note": "If she has enquired about the restaurant, you may share her profile to tailor dining offers, though actually sending an offer needs separate consent and Do Not Call checks. If she has never dealt with it, do not share without consent. For personalisation, she must be your existing customer and also an existing or prospective customer of the restaurant ({1|PDPA First Schedule Pt 5 paras 1(5), 2}). Prospective has a defined meaning, meaning she has told the restaurant of an interest or is in negotiation ({2|Key Concepts Guidelines}). Shopping with you alone does not make her one.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -234,6 +238,7 @@
    "advice_b": null,
    "law": "The customer condition in para 1(5) applies to purposes (c) and (d). Improving methods or processes is purpose (b); the necessity, appropriateness and safeguard conditions still apply.",
    "takeaway": "Do not import the customer test into process improvement.",
+   "note": "Share what the returns process improvement requires, under the safeguard terms. It does not matter that she has never bought from your sister company. The condition that she be an existing or prospective customer of the recipient applies only to sharing for behaviour or personalisation purposes, and streamlining a process is neither ({1|PDPA First Schedule Pt 5 para 1(2), (5)}). The other conditions still apply, so the data must be needed in identifiable form and the sharing must be appropriate.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -281,6 +286,7 @@
    "advice_b": "Use aggregated or anonymised figures; the exception does not cover identifiable use here.",
    "law": "Business improvement use requires that the purpose cannot reasonably be achieved without identifiable data and that a reasonable person would consider the use appropriate.",
    "takeaway": "If anonymised data will do, use it.",
+   "note": "The test is whether you can reasonably improve the routing process without identifying anyone. If aggregated figures would not reasonably do the job, you may use identifiable records, provided a reasonable person would think that use appropriate ({1|PDPA First Schedule Pt 5 para 1(4)}). If aggregates would serve just as well, use them or anonymised figures, because the exception then does not cover identifiable use. Keeping the data inside your firm does not excuse you from that test, and mere convenience does not meet it ({2|Key Concepts Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -333,6 +339,7 @@
    "advice_b": "Get marketing consent before sending; the exception stops short of the message.",
    "law": "The business improvement exception does not apply to processing for the purpose of sending a marketing message. The PDPC treats prior analytics on existing customers as preparatory activity it may cover.",
    "takeaway": "You may study customers; you may not message them on that basis.",
+   "note": "You can use the analysis for your own stock planning, but get marketing consent before you email anyone an offer. The business improvement exception does not extend to processing for the purpose of sending a marketing message ({1|PDPA First Schedule Pt 5 para 1(6)}). That does not spoil the earlier analysis. The Commission treats analytics to understand existing customers before marketing as preparatory work the exception may cover ({2|Key Concepts Guidelines}). The line falls at the message, so lawful analysis does not carry through to the offer.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -389,6 +396,7 @@
    "advice_b": "Do not disclose without consent; the disclosure exception needs consent to be impracticable.",
    "law": "Research use requires identifiable necessity, clear public benefit, no decisions affecting individuals and non-identifying publication. Disclosure adds that seeking consent be impracticable.",
    "takeaway": "Impracticability belongs to disclosure, not to use.",
+   "note": "Your own research team may study the records without consent, even though you could easily have asked. You should not hand them to the university without consent. Disclosure for research carries an extra condition, that it be impracticable to seek consent, and internal use does not ({1|PDPA Second Schedule Pt 2 Div 3 and Pt 3 Div 2}; {2|Key Concepts Guidelines}). The university would be studying for itself, so giving it the data is a disclosure. Its research ethics rules do not turn it into your data intermediary.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -447,6 +455,7 @@
    "advice_b": null,
    "law": "The research use paragraph requires identifiable necessity, clear public benefit, no decisions affecting individuals and non-identifying publication. Impracticability of consent is not listed.",
    "takeaway": "For your own research, ease of asking does not decide it.",
+   "note": "You may proceed with the internal study, using identifiable records only as far as it needs them. How easy it would be to ask the people concerned does not matter here. The conditions for research use are that identifiable data is necessary, there is clear public benefit, no decisions will affect the individuals and publication does not identify them ({1|PDPA Second Schedule Pt 2 Div 3}). Impracticability of consent is a condition for disclosing data for research, not for using your own ({2|Key Concepts Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -499,6 +508,7 @@
    "advice_b": "Do not rely on the research exception; find a basis that fits decisions about individuals.",
    "law": "The research exceptions require that the results not be used to make any decision that affects the individual.",
    "takeaway": "Research stops where individual decisions begin.",
+   "note": "If the results will only inform general product design, you may proceed, provided the other research conditions are met. If they will set each participant's next premium, do not rely on the research exception. It requires that the results not be used to make any decision affecting the individual ({1|PDPA Second Schedule Pt 2 Div 3}). It does not help that pricing happens later or that this is your own in-house study. You need a basis that fits making decisions about individuals.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -546,6 +556,7 @@
    "advice_b": "Get an agreement limiting use and disclosure to the transaction before releasing anything.",
    "law": "A prospective party may collect only necessary data, and the parties must have agreed that it be used or disclosed solely for transaction purposes (Part 4 para 1(3)).",
    "takeaway": "No use restriction, no data room.",
+   "note": "If you have agreed that the buyer uses the data only for this deal, disclose what it needs to make its decision. If you have agreed nothing on use, hold everything back until you have such an agreement. The diligence exception requires the parties to agree that the data will be used or disclosed solely for purposes related to the transaction ({1|PDPA First Schedule Pt 4 para 1(3)}). Needing diligence does not replace that agreement, and lightly pseudonymising records that can be linked back will not either.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -593,6 +604,7 @@
    "advice_b": null,
    "law": "If the business asset transaction does not proceed or is not completed, X must destroy, or return to Y, all personal data collected.",
    "takeaway": "No completion, no retention.",
+   "note": "Destroy or return all the staff data you collected, including copies held by your advisers and vendors. It makes no difference that the deal failed before or after the sale agreement was signed. The duty applies where the transaction does not proceed or is not completed ({1|PDPA First Schedule Pt 4 para 1(5)}), so a signed agreement that never completes is caught as well. Hoping to revive the deal does not justify keeping it, even in confidence, because it was collected for this transaction.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -640,6 +652,7 @@
    "advice_b": null,
    "law": "On completion, X or Y must notify the applicable individuals that the transaction has taken place and that their data has been disclosed to X (Part 4 para 1(4)(c)).",
    "takeaway": "Someone must notify; either side will do.",
+   "note": "Either of you may send the notice. It is therefore acceptable whether it comes from you as buyer or from the seller. Once the sale has completed, one of the parties must tell the affected individuals that the transaction has taken place and that their personal data has been disclosed to the buyer ({1|PDPA First Schedule Pt 4 para 1(4)(c)}). The seller having been the employer does not make it the seller's job alone. Nor does holding the data now make it solely yours.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -687,6 +700,7 @@
    "advice_b": "Do not rely on that route; obtain consent or another lawful basis for the sale.",
    "law": "Business asset transaction covers acquisitions of organisations, interests, businesses or assets, other than any personal data to be disclosed under the transaction provisions.",
    "takeaway": "You cannot buy a bare list through the M&A exception.",
+   "note": "If you are acquiring the business together with its customers, use the business asset transaction route and meet its conditions on necessity, agreement and notice. If you are buying the customer list and nothing else, that route is not available. A business asset transaction does not include a sale of personal data on its own ({1|PDPA First Schedule Pt 4 para 3}), so calling the list an asset will not do it. A seller's warranty of consent is not a basis either. Obtain consent or another lawful basis.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -734,6 +748,7 @@
    "advice_b": "Put deal-only use terms on both legs: target with seller, and seller with bidder.",
    "law": "For share deals, Part 4 para 2 requires an agreement restricting use with whichever discloses to X, and, where Y collects from Z, an agreement between Y and Z too.",
    "takeaway": "Map the route; each collector needs its own restriction.",
+   "note": "If the staff data comes straight from the target, have the target and bidder agree deal-only use before anything is disclosed. If it travels through the selling shareholder, you need that protection on both legs, one agreement between target and seller and another between seller and bidder. Each must require the recipient to use or disclose the data only for purposes related to the transaction ({1|PDPA First Schedule Pt 4 para 2(2)}). Going through the shareholder is allowed on those conditions, but a bidder's confidentiality undertaking does not cover each step.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -782,6 +797,7 @@
    "advice_b": null,
    "law": "Business asset transaction includes a transfer or disposal of a corporation's business or assets to a related corporation; the Part 4 conditions apply.",
    "takeaway": "Staying in the group does not waive the conditions.",
+   "note": "You can rely on the transaction exception only if you meet its conditions, and you need to meet them whichever company takes the business. Moving it to your own subsidiary does not take you outside them, because the definition of a business asset transaction includes a transfer of business or assets to a related corporation ({1|PDPA First Schedule Pt 4 para 3}). Nor is consent your only option just because the recipient is in your group. So limit the files to what is necessary, restrict their use and give the required notices.",
    "position": "settled",
    "open_note": null,
    "cites": [

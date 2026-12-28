@@ -30,6 +30,7 @@
    "advice_b": "Treat the details as ordinary personal data; obtain consent or identify another lawful route before sharing them.",
    "law": "Business contact information is outside the Data Protection Provisions, but the definition covers only details not provided solely for personal purposes.",
    "takeaway": "The same name card can be in or out, depending on why it was handed over.",
+   "note": "If she handed over her card to network at your corporate wellness booth, you may pass the work email to your sister company without consent under the Data Protection Provisions. They are business contact information, which those provisions do not cover ({1|PDPA s 2(1)}; {2}), but check the marketing rules separately. If she handed over the card to sign up for her own gym membership, that was solely personal. Treat the details as ordinary personal data and obtain consent or find another lawful route first ({3|Key Concepts Guidelines, ch 4}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -91,6 +92,7 @@
    "advice_b": null,
    "law": "Business contact information is excluded from the Data Protection Provisions; contact details of sole proprietors and partners qualify where not provided solely for personal purposes.",
    "takeaway": "Being the business does not strip a sole proprietor's work details of the exclusion.",
+   "note": "You can pass on the name, work phone and work email without consent under the Data Protection Provisions. It makes no difference whether the buyer is a company's purchasing manager or a sole proprietor buying for his own business. Business contact information falls outside those provisions ({1|PDPA s 2(1)}; {2}), and a sole proprietorship is a business too, so his details qualify where he did not provide them solely for personal purposes ({3|Key Concepts Guidelines, sole proprietors}). Registration as a company is not needed.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -152,6 +154,7 @@
    "advice_b": "The PDPA no longer restricts releasing his data; check confidentiality, contract and other law before deciding.",
    "law": "For an individual dead ten years or less, the provisions on disclosure and s 24 protection apply. Beyond ten years the Act does not apply to that data. Regulation 16 says who may consent.",
    "takeaway": "Ten years after death is where PDPA disclosure control ends; confidentiality may not.",
+   "note": "If he died eight years ago, do not release the history unless you have a PDPA basis, such as consent from the person entitled to act for him. The disclosure and protection provisions still apply where someone has been dead for ten years or less ({1}), and the regulations say who may consent ({2}). If he died twelve years ago, the PDPA no longer restricts the release. Even so, check confidentiality, contract and other law before you decide ({3|Key Concepts Guidelines, deceased individuals}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -213,6 +216,7 @@
    "advice_b": null,
    "law": "The PDPA applies to a deceased individual's data only as to disclosure and s 24 protection, and only where death was ten years ago or less.",
    "takeaway": "The ten-year tail does not carry access or correction rights with it.",
+   "note": "Do not treat her letter as a PDPA correction request, whether her father died three years ago or fifteen. After death, the Act reaches his data only as to disclosure and protection, and only where the death was ten years ago or less ({1}; {3|Key Concepts Guidelines, deceased individuals}). Correction is neither of those. The right to act for him under the regulations concerns consent, actions and complaints, so it does not help her here ({2}). Handle the error as a customer service or contractual matter.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -274,6 +278,7 @@
    "advice_b": "Treat the entry as personal data; obtain the resident's consent before using it in advertising.",
    "law": "The Act does not apply to personal data contained in a record that has existed for at least 100 years, whether or not the individual is alive.",
    "takeaway": "The 100-year exclusion attaches to the record's age, not the person's.",
+   "note": "If the register is 103 years old, the PDPA does not apply to the data in that entry, even though the resident is alive, because a record that has existed for at least 100 years is outside the Act ({1}; {3|Key Concepts Guidelines, excluded data}). You should still clear other legal and reputational risks. If it is only 97 years old, the entry is personal data, so obtain the resident's consent before using it in advertising. Having been recorded long ago does not help, because data collected before the appointed day carries forward only the purposes for which it was originally collected ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -336,6 +341,7 @@
    "advice_b": "Comply with all Data Protection Provisions for now, and put the arrangement in writing without delay.",
    "law": "Section 4(2) relieves a data intermediary of most Data Protection Provisions only where it processes for another under a contract evidenced or made in writing; ss 24, 25 and specified breach duties remain.",
    "takeaway": "No writing, no intermediary exemption.",
+   "note": "If you have a signed work order, you are relieved of most of the Data Protection Provisions for this processing, but you still owe the protection, retention and breach-to-principal duties ({1}). If the arrangement is purely verbal, comply with all of them for now and put it in writing without delay. The missing writing does not stop you processing on the hotel's behalf ({2|PDPA s 2(1)}), but the relief needs a contract that is made or at least evidenced in writing ({3|Key Concepts Guidelines, data intermediaries}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -392,6 +398,7 @@
    "advice_b": null,
    "law": "A data intermediary processes on behalf of another. The principal has the same obligations as if it processed the data itself. The PDPC's view is that the label in the contract is not decisive.",
    "takeaway": "A contract cannot rename a data intermediary out of its role.",
+   "note": "Treat the mailing house as your data intermediary and keep its protection and retention terms tight, because you answer for this processing as if you had done it yourself ({1}). Calling it an independent contractor liable for itself does not move that responsibility away from you. It prints and posts on your instructions and for your purposes ({2|PDPA s 2(1)}), and in the Commission's view the label in the contract is not decisive ({3|Key Concepts Guidelines, data intermediary}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -453,6 +460,7 @@
    "advice_b": null,
    "law": "Public agencies are excluded from the Data Protection Provisions; their contractors are not. A data intermediary remains subject to s 24 and must notify its principal of a suspected breach without undue delay (ss 26C(3), 26E).",
    "takeaway": "The public agency exclusion does not travel down to the vendor.",
+   "note": "Yes, you owe security duties for these records, and it does not matter that your client is a ministry rather than a private insurer. The exclusion covers the public agency itself and does not reach its private contractors ({1}; {3|Key Concepts Guidelines, public agencies}). As a data intermediary you must make reasonable security arrangements. If you suspect a breach, tell your client without undue delay ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -515,6 +523,7 @@
    "advice_b": "Comply with the Data Protection Provisions in full, as any private organisation must.",
    "law": "A public agency includes the Government, tribunals appointed under written law and statutory bodies specified by Gazette notification. Public agencies are excluded from the Data Protection Provisions.",
    "takeaway": "Check the statutory definition, not who owns the shares.",
+   "note": "If you are a statutory board that has been specified as a public agency, the Data Protection Provisions do not apply to you, so follow your own public sector rules ({1|PDPA s 2(1)}; {2}). If you are a company wholly owned by the Government, you need to comply with them in full, as any private organisation would. The difference is that public agency is a defined category, covering the Government, certain tribunals and statutory bodies specified by Gazette notification, and state ownership alone does not put a company in it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -567,6 +576,7 @@
    "advice_b": null,
    "law": "Organisation includes bodies whether or not formed in Singapore, or resident or having an office there. The PDPC's view is that all must comply for collection, use and disclosure in Singapore unless excluded.",
    "takeaway": "No Singapore office is not a defence.",
+   "note": "You need to comply with the Data Protection Provisions, including consent, for the collection, use and disclosure you carry out in Singapore. Being incorporated abroad with no office or staff here does not take you out, because the definition of organisation covers bodies whether or not they are formed, resident or have an office in Singapore ({1|PDPA s 2(1)}). The Commission's view is that all organisations must comply for activity in Singapore unless excluded ({2|Key Concepts Guidelines}). A Singapore company is in the same position.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -623,6 +633,7 @@
    "advice_b": null,
    "law": "Parts 3, 4, 5, 6 and 6A do not apply to business contact information unless expressly mentioned. Section 26, the transfer limitation, sits in Part 6.",
    "takeaway": "Pure business contact information can leave Singapore without a transfer mechanism.",
+   "note": "No transfer steps are needed for this list, whether it stays on Singapore servers or goes to your overseas head office. It holds only names, titles, work phones and work emails, which is business contact information. The transfer limitation sits in a Part of the Act that does not apply to such information ({1}; {2}; {3|Key Concepts Guidelines, business contact information}). That is why you need no group rules or other transfer mechanism. Look at this again if you add other fields.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -680,6 +691,7 @@
    "advice_b": "Treat the purchase history as personal data outside the exclusion; identify consent or another route before disclosing it.",
    "law": "Business contact information means name, title, business contact details and similar information not provided solely for personal purposes. Other data about the individual is not covered merely because it sits beside contact details.",
    "takeaway": "A business contact label does not cover the whole CRM record.",
+   "note": "You may hand over the director's name, title and work email without consent under the Data Protection Provisions, because they are business contact information ({1|PDPA s 2(1)}; {2}). His car purchase history is different, even though it was collected for his company's fleet account. The exclusion covers contact-type details and does not stretch to other information recorded beside them. So treat the history as personal data, and identify consent or another lawful route before you disclose it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -732,6 +744,7 @@
    "advice_b": null,
    "law": "Personal data means data, whether true or not, about an identifiable individual. Derived personal data is a species of personal data.",
    "takeaway": "A wrong inference about a named person is still personal data.",
+   "note": "Treat the pregnancy tags as personal data, whether they are usually wrong or mostly right. The definition covers data about an identifiable individual whether it is true or not, and data you derive yourself is included ({1|PDPA s 2(1)}; {2|Key Concepts Guidelines, truth and accuracy}). So a poor hit rate does not take the tags outside the Act. You should be able to justify the use, and you should not share them or act on them without checking that they are accurate.",
    "position": "settled",
    "open_note": null,
    "cites": [

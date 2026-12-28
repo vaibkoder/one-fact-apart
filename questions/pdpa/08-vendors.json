@@ -30,6 +30,7 @@
    "advice_b": "Treat the panel use as your own: comply with all Data Protection Provisions for it, including a lawful basis.",
    "law": "The partial exemption covers processing on behalf of and for the purposes of another. The PDPC's view is that a vendor using data beyond that processing is not an intermediary for that use.",
    "takeaway": "The exemption stops where the vendor's own purpose starts.",
+   "note": "While the vendor uses responses only for your report, it is your data intermediary. It must protect them, observe the retention duty and tell you of breaches, and you answer for the rest ({1|PDPA s 4(2)}). A written contract does not cover whatever else it does. If it also adds respondents to its own paid panel, that goes beyond processing for you, and the Commission's view is that it is then not an intermediary for that use ({2|Key Concepts Guidelines}). It must then meet all the data protection provisions for that use, including having a lawful basis.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -82,6 +83,7 @@
    "advice_b": "Respond to it yourself under the access provisions.",
    "law": "A data intermediary is not bound by the access provisions for processing on behalf of another under a written contract. The PDPC says it is fully bound for its own employees' data.",
    "takeaway": "Classify dataset by dataset, not firm by firm.",
+   "note": "If she works for a client company, pass her request to that client and help as your contract requires. You are processing her records for your client under a written contract, so the access duty is not yours ({1|PDPA s 4(2)}; {2|s 21}). If she is your own employee, answer it yourself under the access provisions. You are not an intermediary for your own staff's data, and the Commission says you are fully bound for it ({3|Key Concepts Guidelines}). Being a payroll bureau does not make you an intermediary across the board.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -139,6 +141,7 @@
    "advice_b": null,
    "law": "An organisation has the same obligations for data processed on its behalf by an intermediary. The PDPC's view is that this applies whether or not the data is actually transmitted to it.",
    "takeaway": "Not receiving the data does not mean not answering for it.",
+   "note": "You answer for the collection, whether you get all the raw records or only a summary. The researcher is collecting on your instruction and for your purposes, and you have the same obligations for that data as if you had processed it yourself ({1|PDPA s 4(3)}). Never seeing the records does not help, since the Commission's view is that this applies whether or not the data actually reaches you ({2|Key Concepts Guidelines}). So make sure there is a lawful basis, proper instructions and arrangements for individuals' rights, security and retention.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -191,6 +194,7 @@
    "advice_b": null,
    "law": "An organisation has the same obligation for data processed on its behalf as if it processed it itself (s 4(3)). The PDPC regards vendor certification as part of due diligence.",
    "takeaway": "A certificate is evidence, not a transfer of liability.",
+   "note": "You remain answerable for the customer files your cloud vendor holds, whether or not it has a security certificate. Handing the processing to a vendor does not move your obligations, which are the same as if you processed the data yourself ({1|PDPA s 4(3)}). A certificate is still worth looking at, because the Commission regards certification as part of due diligence when choosing and checking a vendor ({2|Key Concepts Guidelines}). It does not discharge your protection duty, so check the safeguards and contract terms either way.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -243,6 +247,7 @@
    "advice_b": null,
    "law": "A data intermediary remains subject to s 24, which requires reasonable security arrangements, despite the partial exemption.",
    "takeaway": "Silence in the contract does not silence s 24.",
+   "note": "Make reasonable security arrangements yourself, whether or not the contract mentions security. Although an intermediary is relieved of many duties for processing done for its client ({1|PDPA s 4(2)}), the protection obligation still applies to it directly by statute ({2|s 24}). So silence in the contract does not leave security to the client. A detailed list of measures does not settle it either, because the standard is what is reasonable, not what is listed. It is still sensible to ask for the contract to set the measures out.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -299,6 +304,7 @@
    "advice_b": "Do not keep it on that ground; delete or anonymise unless a real legal or business need is shown.",
    "law": "A data intermediary remains subject to s 25: it must cease retention or remove identifiers once retention no longer serves the purpose and is not necessary for legal or business purposes.",
    "takeaway": "A speculative return of the client is not a business need to hoard.",
+   "note": "If a law requires you to keep the files, keep only what it requires, securely and no longer than required. Do not keep them just in case the client returns; delete or anonymise them unless a real legal or business need is shown. The end of the engagement does not end your retention duty, because it stays with you as intermediary ({1|PDPA s 4(2)}). You must stop keeping the data, or remove identifiers, once it no longer serves its purpose and no legal or business need remains ({2|s 25}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -351,6 +357,7 @@
    "advice_b": "Put a written processing contract in place; she is a data intermediary with her own protection and retention duties.",
    "law": "Data intermediary excludes an employee of the organisation. Organisation includes an individual. Employees acting in the course of employment are excluded from the Data Protection Provisions.",
    "takeaway": "A contractor is an organisation; an employee is not.",
+   "note": "If the data entry is given to your own employee, manage it as a staff matter. Your company answers, and an employee acting in the course of employment has no obligations under the data protection provisions ({2|PDPA s 4(1)(b), (2)}), nor is she your data intermediary. If you use a freelancer, put a written processing contract in place. She is not an employee, and an individual can be an organisation and so a data intermediary ({1|s 2(1)}), with her own protection and retention duties. Working on your systems does not change that.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -403,6 +410,7 @@
    "advice_b": null,
    "law": "A data intermediary processes on behalf of another; the principal has the same obligations as if it processed the data itself. The exemption for the intermediary needs a written or evidenced contract.",
    "takeaway": "Free does not mean someone else's problem.",
+   "note": "You answer for your customers' data in the booking tool, on the free tier just as on a paid subscription. The provider acts only on your behalf under written terms, so it is your data intermediary and you have the same obligations as if you processed the data yourself ({1|PDPA s 4(2)–(3)}). What decides this is processing for you under writing, not whether you pay. Accepting the provider's standard terms does not shift responsibility to it, so check its safeguards and terms.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -449,6 +457,7 @@
    "advice_b": "Do not merge without establishing both clients' authority and a lawful basis for the sharing.",
    "law": "The exemption covers processing for the principal's purposes. A vendor acting beyond that is bound by all Data Protection Provisions, and each client's disclosure needs its own basis.",
    "takeaway": "One vendor, two clients, two walls.",
+   "note": "Running each client's reports from its own data is fine within that client's instructions. Do not merge the two sets into shared profiles without first establishing both clients' authority and a lawful basis for the sharing. Your relief as intermediary covers only processing for each principal's purposes ({1|PDPA s 4(2)–(3)}). If you go beyond that, all the data protection provisions bind you, as the Commission explains ({2|Key Concepts Guidelines}). Both clients using your platform does not make it one pool, and each client's disclosure needs its own basis.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -501,6 +510,7 @@
    "advice_b": null,
    "law": "The PDPC's view is that an agent is treated like any other organisation: excluded from most provisions only when processing for another under a written contract.",
    "takeaway": "Ignore the title; look at the processing.",
+   "note": "Her job title makes no difference, whether she is called an insurance agent or a data processing associate. What matters is what she does, and here she handles leads only for the insurer under a written contract. So treat her as a data intermediary for that processing and hold her to it. The Commission's view is that an agent is treated like any other organisation ({1|Key Concepts Guidelines}), relieved of most provisions only for processing on another's behalf under a written contract ({2|PDPA s 4(2)}). Any other use she makes is her own responsibility.",
    "position": "settled",
    "open_note": null,
    "cites": [

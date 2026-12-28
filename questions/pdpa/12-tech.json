@@ -30,6 +30,7 @@
    "advice_b": "Obtain consent from a parent or guardian, after telling them the purposes.",
    "law": "The PDPC considers a minor at least 13 may consent where policies are readily understandable; below 13 the organisation must obtain a parent's or guardian's consent.",
    "takeaway": "Thirteen is the PDPC's working line, subject to understanding.",
+   "note": "Whether you can rely on the child's own consent turns on age. For a fourteen year old, with plain notices and nothing suggesting limited understanding, you may rely on it, so keep the notices clear and make withdrawal easy. For a twelve year old you must obtain consent from a parent or guardian, after telling the parent the purposes. The Commission draws its working line at thirteen, and friendly wording does not move a younger child across it ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -78,6 +79,7 @@
    "advice_b": null,
    "law": "The PDPC considers that consent obtained from an individual, or parent or guardian, during minority remains valid when the individual reaches 21.",
    "takeaway": "A birthday does not expire a consent.",
+   "note": "You can carry on relying on the parent's consent for the same purposes, whether the user is now sixteen or twenty-one. The Commission's view is that consent properly given while someone was a minor, including by a parent, remains valid when the person reaches 21 ({1}). Reaching an age does not by itself end it, so there is no need to collect it afresh. But you must honour any withdrawal, and if you want to use the data for something new, obtain consent for that.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -124,6 +126,7 @@
    "advice_b": null,
    "law": "For a minor below 13, the organisation must obtain consent from the parent or guardian, notifying the parent of the purposes.",
    "takeaway": "The parent's yes carries the basis.",
+   "note": "Rely on the parent's consent, because that is what gives you your basis for a ten year old. Below thirteen the consent has to come from a parent or guardian, who should be told the purposes ({1}). Whether the child also ticks to agree makes no difference, since the tick adds nothing and could not stand in for the parent, whose consent is the one you point to ({1|Selected Topics Guidelines}; {2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -176,6 +179,7 @@
    "advice_b": null,
    "law": "Personal data includes data identifying an individual together with other information the organisation has or is likely to access.",
    "takeaway": "A code with a key is not anonymity for the key holder.",
+   "note": "Yes, treat the dataset as personal data while you keep the means to link it back, whether the codes are random numbers or hashes of email addresses. Data is personal if the person can be identified from it together with other information you have or are likely to access ({1}). Your lookup table does exactly that. Random codes or one-way hashing do not help you while you can reverse or match them, so carry on applying the Act to the records ({2|Selected Topics Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -228,6 +232,7 @@
    "advice_b": "Treat B's data as personal data and justify the use.",
    "law": "The PDPC's example treats a department as using anonymised data where effective controls prevent its users from re-identifying, including access restrictions on the source data.",
    "takeaway": "Barriers must be real, not organisational chart.",
+   "note": "What matters is whether the barrier between the departments is real. If department B is effectively barred from the original records, it may be treated as using anonymised data, so keep those controls in place and review them ({1}). If B can open the originals on request, treat what it holds as personal data and make sure you can justify the use. Removing identifiers is not enough on its own, and a line on the organisation chart will not do the job ({1|Selected Topics Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -276,6 +281,7 @@
    "advice_b": "Treat it as a disclosure of personal data: establish a basis or anonymise further.",
    "law": "Data is not anonymised if there is a serious possibility of identification, considering the data, other information the recipient has or is likely to have, and safeguards.",
    "takeaway": "Ask what the recipient already knows.",
+   "note": "Ask what the analytics firm already holds, because the Commission's guidance judges anonymity against that. If it has no means of re-identifying anyone, its use falls outside the data protection provisions, though you should still keep your contract controls. If it holds records that readily match yours, treat the transfer as a disclosure of personal data, and either establish a basis for it or anonymise further. A promise not to re-identify does not by itself cure a serious possibility of identification ({1|Selected Topics Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -324,6 +330,7 @@
    "advice_b": null,
    "law": "The PDPC's view is that where only anonymised data is shared and the recipient cannot re-identify, the Data Protection Provisions do not apply to the recipient.",
    "takeaway": "One dataset can be personal for the sender and not for the recipient.",
+   "note": "No, the researcher's use is not caught by the data protection provisions if it receives only anonymised data and has no way of identifying anyone. That is the Commission's view, and it holds whether you keep the lookup table or destroy it, because the researcher's position turns on its own means of identification ({1}). Keeping the table may well leave the data personal in your own hands. Put a contractual bar on re-identification in place anyway before you send it ({1|para 3.18}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -371,6 +378,7 @@
    "advice_b": "Do not treat it as anonymised for external sharing; generalise further or show equivalent low risk.",
    "law": "Selected Topics suggests a minimum k-anonymity of 5 with safeguards for external sharing, and 3 with internal controls for use within an organisation, or equivalent demonstrated risk.",
    "takeaway": "Internal and external sharing have different yardsticks.",
+   "note": "A value of three may be enough inside your company but not for sharing outside it. Between your own departments, the dataset may be considered reasonably anonymised if you keep your internal controls. Before it goes to an outside organisation, do not treat it as anonymised: generalise the data further, or show that the risk is equivalently low. The Commission's guidance suggests a minimum of five with safeguards externally, and three with internal controls, so these are suggested yardsticks rather than statutory tests ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -417,6 +425,7 @@
    "advice_b": "Stop: that is use of personal data and needs a lawful basis under the Act.",
    "law": "The PDPC generally does not treat unintentional re-identification as collection, but the data should be deleted; using or disclosing it engages the PDPA.",
    "takeaway": "Find it by accident, delete it on purpose.",
+   "note": "Recognising someone by accident is generally not treated as collecting their data, but acting on it is another matter. If you delete the identifying information at once, record what happened and tighten the anonymisation. If you go on to make that person an offer, stop, because using the data brings the Act into play and you would need a lawful basis. You do not have to destroy the whole dataset because one person was recognised, but the identifying information should be deleted ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -463,6 +472,7 @@
    "advice_b": "Escalate: she may have committed an offence; contain the data and assess your own duties.",
    "law": "An individual commits an offence by re-identifying anonymised information without the organisation's authority, knowing or reckless as to that (s 48F), subject to defences.",
    "takeaway": "Permission is the line between testing and offending.",
+   "note": "Everything here turns on whether you authorised her to do it. If you authorised the test, there is no offence of unauthorised re-identification, but the output is now personal data, so secure it accordingly. If you did not, escalate this, because an individual who knowingly or recklessly re-identifies anonymised information without authority may commit an offence, subject to the statutory defences ({1}). In that case also contain the data and assess your own duties.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -510,6 +520,7 @@
    "advice_b": null,
    "law": "Part 6A applies to breaches affecting personal data in the organisation's possession or control; the PDPC says the duty to inform remains for minors, and parents may also be told.",
    "takeaway": "A consent problem does not shrink a breach problem.",
+   "note": "Your notification duty is the same whether the parents consented properly or nobody did. The breach rules apply to personal data in your possession or control, and they turn on harm and scale, not on how consent was obtained ({1}). So assess the breach and notify as required. The Commission says the duty to inform remains where the people affected are minors, and you may also tell their parents, which is worth considering ({2}). Fix any defect in the sign-up consent as a separate piece of work.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -562,6 +573,7 @@
    "advice_b": null,
    "law": "Business improvement use requires that identifiable form be reasonably necessary and the use appropriate. The PDPC's AI guidelines explain how existing routes apply; they create none.",
    "takeaway": "AI is a method, not a lawful basis.",
+   "note": "Look at whether the business improvement exception is met, because that is the same exercise for a simple rules table and a machine learning model. You must be able to show that identifiable data is reasonably necessary and that the use is appropriate ({1}). Keep the data to what you need, and deal with any marketing messages separately. Using AI neither adds a new consent requirement nor supplies a basis of its own, since the Commission's AI guidelines only explain how the existing routes apply ({2|AI Guidelines, paras 4–6}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -619,6 +631,7 @@
    "advice_b": "Obtain consent for the advertising cookies before using them.",
    "law": "The PDPC says consent may not be needed for activities the user clearly requested; targeted advertising using cookies that collect personal data requires consent.",
    "takeaway": "Basket yes, behavioural advertising no.",
+   "note": "What the cookie does for the shopper decides it. If it only keeps the basket, the Commission's view is that consent may not be needed, because the shopper has clearly asked for that function, though you should still explain the cookie clearly. If it builds advertising profiles for third parties from personal data, obtain consent before you use it. Needing the advertising for your own business does not put it on the same footing as the basket ({1|Selected Topics Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -666,6 +679,7 @@
    "advice_b": "Do not rely on the settings; obtain consent directly.",
    "law": "The PDPC says consent may be reflected in how a user configures the browser, but mere failure to manage settings does not imply consent to all websites.",
    "takeaway": "A default is not a decision.",
+   "note": "An active choice may count as consent, but an untouched default does not. If the user set the browser to accept your cookies, consent may be reflected in that choice, so keep evidence of it and offer a control on your own site as well. If the user never changed the default settings, do not rely on them and obtain consent directly. The Commission's position is that failing to manage browser settings does not imply consent to every website ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [

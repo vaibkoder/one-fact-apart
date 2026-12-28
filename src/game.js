@@ -36,6 +36,17 @@ function cites(q){
   q.cites.forEach(function(c){p.appendChild(el("a",{href:c.url,target:"_blank",rel:"noopener noreferrer",text:c.label}));p.appendChild(document.createTextNode(" "));});
   return p;
 }
+/* the note to the client: {1} and {2|short form} become links to that entry in q.cites */
+function note(q){
+  var p=el("p"),re=/\{(\d+)(?:\|([^{}]+))?\}/g,at=0,m;
+  while((m=re.exec(q.note))){
+    var c=q.cites[m[1]-1];
+    p.appendChild(document.createTextNode(q.note.slice(at,m.index)));
+    p.appendChild(el("a",{href:c.url,target:"_blank",rel:"noopener noreferrer",title:c.label,text:m[2]||c.label}));at=re.lastIndex;
+  }
+  p.appendChild(document.createTextNode(q.note.slice(at)));
+  return el("div",{cls:"note"},el("h3",{text:"How a partner might put it to the client"}),p);
+}
 function show(label){
   main.textContent="";where.textContent=label||"";window.scrollTo(0,0);
   for(var i=1;i<arguments.length;i++)if(arguments[i])main.appendChild(arguments[i]);
@@ -64,7 +75,7 @@ function home(){
   keyHandler=null;
   var s=statute(),nt=nextTopic(s),all=pairsOf(s);
   var bad=all.filter(missed),started=all.some(state);
-  var tabs=el("div",{cls:"tabs",role:"group","aria-label":"Statute"});
+  var tabs=el("div",{cls:"tabs",role:"group","aria-label":"Subject"});
   DATA.forEach(function(d){tabs.appendChild(el("button",{type:"button","aria-pressed":String(d.id===s.id),text:d.name,on:function(){mem.statute=d.id;save();home();}}));});
   var go=el("div",{cls:"go"},
     el("button",{type:"button",cls:"btn main",text:(started?"Next round: ":"Start with: ")+nt.title,on:function(){start(nt);}}),
@@ -75,7 +86,7 @@ function home(){
   });
   show("",el("div",{cls:"intro"},
     el("h1",{text:"Two client situations, one fact apart. Does your advice change?"}),
-    el("p",{cls:"soft",text:"Make the call, then say why: a point for each. Pairs you miss come back in later rounds."}),notice()),tabs,scorePanel(all,started),go,ul,el("p",{cls:"asat",text:"Law as at "+s.asAt+"."}),flagsPanel(),started?resetPanel(s,all):null);
+    el("p",{cls:"soft",text:"Make the call, then say why: a point for each. Pairs you miss come back in later rounds."}),notice()),tabs,scorePanel(all,started),go,ul,el("p",{cls:"asat",text:"Law as at "+s.asAt+"."}),s.pending?el("p",{cls:"asat pending",text:s.pending}):null,flagsPanel(),started?resetPanel(s,all):null);
 }
 function scorePanel(all,started){
   if(!started)return null;
@@ -175,10 +186,11 @@ function play(queue,title,topic){
         el("p",{cls:"remember",text:q.takeaway}),
         callRight&&!full?el("p",{cls:"wrong",text:"Your reason: \u201c"+r.text+"\u201d "+r.why_not}):null,
         full?null:el("p",{text:"The reason: "+right.text}),
-        el("p",{text:q.law}),
+        q.note?null:el("p",{text:q.law}));
+      var rest=el("div",{cls:"rest"},q.note?note(q):null,
         q.open_note?el("p",{cls:"open",text:"The law here is not settled, so this is prudent advice and not a ruling. "+q.open_note}):null,
-        el("p",{cls:"verify",text:"AI-generated and not reviewed by a lawyer. Not legal advice. Verify against the sources cited:"}),cites(q),flagger(q));
-      stage.appendChild(el("div",{cls:"expl"},text,el("div",null,next)));
+        el("p",{cls:"verify",text:"AI-generated and not reviewed by a lawyer. Not legal advice. Verify against the sources "+(q.note?"linked above.":"cited:")}),q.note?null:cites(q),flagger(q));
+      stage.appendChild(el("div",{cls:"expl"},text,el("div",{cls:"onward"},next),rest));
       keyHandler=function(e){if(e.key==="Enter"&&!e.target.closest("a,button,textarea")){e.preventDefault();step(i+1);}};
       if(stacked())ask.scrollIntoView({block:"start"});
       next.focus({preventScroll:true});
@@ -237,7 +249,7 @@ function notes(){
     box.appendChild(ul);
   });
   if(any)box.insertBefore(el("div",{cls:"bar"},el("button",{type:"button",cls:"btn",text:"Print",on:function(){window.print();}}),
-    el("button",{type:"button",cls:"btn",text:"Copy as text",on:function(e){copy("One Fact Apart: "+s.name+"\nLaw as at "+s.asAt+".\n\nImportant notice. "+NOTICE+"\n"+lines.join("\n"),e.target);}})),box.children[1]);
+    el("button",{type:"button",cls:"btn",text:"Copy as text",on:function(e){copy("One Fact Apart: "+s.name+"\nLaw as at "+s.asAt+"."+(s.pending?"\n"+s.pending:"")+"\n\nImportant notice. "+NOTICE+"\n"+lines.join("\n"),e.target);}})),box.children[1]);
   box.insertBefore(el("p",{cls:"soft",text:any?"One line for each pair you have played.":"Play a round and the point of each pair is kept here."}),box.children[1]);
   if(any)box.insertBefore(notice(),box.children[2]);
   if(!any)box.appendChild(el("div",{cls:"bar"},el("button",{type:"button",cls:"btn main",text:"Choose a topic",on:home})));

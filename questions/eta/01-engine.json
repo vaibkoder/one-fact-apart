@@ -30,6 +30,7 @@
    "advice_b": "Write it out in ink and serve it physically unless the provision can clearly be read to admit electronic means.",
    "law": "Section 7: an electronic record satisfies a writing requirement if accessible for subsequent reference. Where a provision specifies a physical manner of execution, the reach of the ETA is a question of construing that provision.",
    "takeaway": "A rule that names the manner, not just writing, needs construing before you rely on the Act.",
+   "note": "If the rule asks only for notice in writing, you can email it, because an electronic record satisfies a writing requirement if it stays accessible for later reference ({1|ETA s 7}). Keep proof of sending and receipt, and follow any separate service rule. If it says handwritten in ink, write it out and serve it physically unless the provision can clearly be read to allow electronic means. That turns on construing the provision ({2|SM Integrated at [76]-[77]}), and the point has not been decided for this kind of rule.",
    "position": "cautious",
    "open_note": "Whether ss 7 and 8 displace a specifically prescribed manner of execution has not been decided for this kind of provision; the safe course is to follow the stated manner.",
    "cites": [
@@ -84,6 +85,7 @@
    "advice_b": "Sign the amendment in wet ink. Do not rely on the platform or assume the other side has waived the clause.",
    "law": "Section 5(2): nothing in Part 2 prevents parties from excluding electronic records or signatures, or adding form or authentication requirements, by agreement.",
    "takeaway": "Read the contract's own execution clause before reaching for the Act.",
+   "note": "Where the contract says nothing about how amendments are signed, you can sign this one on the platform and keep the audit certificate with the contract. Where it requires wet ink, sign in wet ink. The Electronic Transactions Act lets parties agree between themselves to exclude electronic signatures or to add their own form requirements ({1|ETA s 5}), and your clause is that kind of agreement. Do not rely on the platform, and do not assume the other side has waived the point.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -132,6 +134,7 @@
    "advice_b": null,
    "law": "Section 11: offer and acceptance may be expressed by electronic communications, and a contract is not invalid solely for that. Formation itself remains a question for the general law.",
    "takeaway": "No form requirement means no signature hunt: ask only whether a contract was formed.",
+   "note": "Treat the reply as concluding a contract, provided the terms are complete and both sides meant to be bound. An offer and its acceptance may be made by electronic communication, and a contract is not invalid just for that reason ({1|ETA s 11}; {2|ETA s 6}). It makes no difference that you have never dealt with this customer before, because no earlier course of dealing is needed. Keep the email chain in its native form. Whether a contract was formed remains a matter of ordinary contract law.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -185,6 +188,7 @@
    "advice_b": "Do not treat it as concluded. Get a formal document signed before your client performs or relies on it.",
    "law": "The Act allows electronic offer and acceptance but does not decide intention to be bound. Parties not wishing to be bound before formal signature can mark their emails \"subject to contract\".",
    "takeaway": "Section 11 removes the medium objection, never the question of intention.",
+   "note": "Under a heading asking for confirmation, you can treat the reply of \"agreed\" as binding if the terms are complete, and hold the other side to it. If the heading said \"subject to contract\", do not treat the deal as concluded. Get a formal document signed before you perform or rely on it. Email is no bar to a contract in either case ({1|ETA s 11}), but the Act does not decide whether you meant to be bound, and those words reserve exactly that ({2|Joseph Mathew at [38]}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -238,6 +242,7 @@
    "advice_b": null,
    "law": "Section 15: a contract formed with an automated message system is not denied validity or enforceability solely because no natural person reviewed or intervened in the system's individual actions.",
    "takeaway": "No human in the loop is not, by itself, a defence.",
+   "note": "You should treat the accepted order as a contract on your site's terms, whether a sales officer checked it or your system accepted it unseen. A contract formed through an automated message system is not denied validity or enforceability just because no person reviewed or stepped into its actions ({1|ETA s 15}). So the absence of a human does not give you, by itself, a way out. Keep the order record and the system logs, because they will show what was ordered and accepted.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -285,6 +290,7 @@
    "advice_b": "Do not rely on section 16. Assess general law mistake and negotiate; the Act gives no withdrawal right here.",
    "law": "Section 16: a natural person's input error with another party's automated system giving no opportunity to correct may be withdrawn, if notified promptly and no material benefit received. Other rules on mistake are unaffected.",
    "takeaway": "Check for the review screen before promising the client a way out.",
+   "note": "If the system gave you no chance to review or correct the order, write now to withdraw the excess, say it was an input error, and take no benefit from it. The statute allows this for a person's keying mistake if the other side is told promptly and no material benefit has been received ({1|ETA s 16}). A confirmation screen changes that, because it was your opportunity to correct. You then have no statutory withdrawal, so negotiate and assess what the general law of mistake offers.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -332,6 +338,7 @@
    "advice_b": null,
    "law": "Section 16(1): where a natural person makes the input error, that person, or the party on whose behalf that person was acting, may withdraw the portion, subject to prompt notice and no material benefit.",
    "takeaway": "A company can use the input error right when its staff make the slip.",
+   "note": "Withdraw the mistaken quantity promptly and state that it was an input error. You can do this whether the order was your own or placed for your employer, because the right belongs to the person who made the slip or to the party on whose behalf that person was acting ({1|ETA s 16}). A large company is therefore not shut out for not being a consumer. The right also depends on the site having offered no correction step, as here, and on no material benefit having been used or received, so do not use anything from the order.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -379,6 +386,7 @@
    "advice_b": "Do not promise a section 16 withdrawal. Negotiate, and check other rules on mistake.",
    "law": "Section 16(2): the right applies only if the error is notified as soon as possible and the person or principal has not used or received any material benefit or value from the goods or services.",
    "takeaway": "Tell the client to stop using the goods the moment the error surfaces.",
+   "note": "If no licence keys have arrived, withdraw the excess now in writing, and do not accept or activate the extra keys. You had no chance to correct the order and you told the seller the same day. If the extra licences are already in use, do not count on the statutory withdrawal. It is lost once you have used or received any material benefit or value ({1|ETA s 16}), and offering to pay for that use does not bring it back. Negotiate, and check the other rules on mistake.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -426,6 +434,7 @@
    "advice_b": "Treat orders as acceptances of a standing offer. Honour them or negotiate, and change the wording and stock limits now.",
    "law": "Section 14: a proposal to contract made electronically and generally accessible, including through interactive ordering applications, is an invitation to make offers unless it clearly indicates an intention to be bound.",
    "takeaway": "Words of commitment, not clever functionality, turn a web listing into an offer.",
+   "note": "With live stock and a shopping basket alone, you may decline orders you have not accepted, and your terms should say so clearly. A proposal open to the public online, including through an interactive ordering page, is an invitation to make offers unless it clearly shows an intention to be bound on acceptance ({1|ETA s 14}). If your page says any order placed will bind you, treat orders as accepting a standing offer. Honour them or negotiate, and change the wording and stock limits now.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -473,6 +482,7 @@
    "advice_b": "Treat service as late: send further notices to the designated address, and do not assume this one met the deadline.",
    "law": "Section 13(2)-(4): receipt at a designated address is when capable of retrieval; at another address, also when the addressee becomes aware it was sent there. Parties may vary this.",
    "takeaway": "Deadline notices go to the designated address, every time.",
+   "note": "If you sent it to the address the recipient designated for notices, treat it as received on 30 June if it could be retrieved there that day, and keep the delivery record. If it went to a director's address that was never designated, treat service as late, send a further notice to the designated address, and do not assume this one met the deadline. There, receipt also requires the addressee to become aware that it was sent to that address ({1|ETA s 13}), and it was first noticed on 2 July. Parties can vary these timing rules by agreement ({2|ETA s 5}), but your contract does not.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -524,6 +534,7 @@
    "advice_b": "Change the method: attach or otherwise give a copy the patient can keep and return to.",
    "law": "Section 7: where a rule requires writing, an electronic record satisfies it if the information is accessible so as to be usable for subsequent reference.",
    "takeaway": "A record the reader cannot return to is a poor candidate for writing.",
+   "note": "Emailing the PDF is a sound way to give patients this information. An electronic record meets a requirement of writing if the information stays accessible so that it can be used later ({1|ETA s 7}), so keep proof of sending and meet any other rule on service. A link to a page that vanishes after 24 hours is a different matter, because the patient cannot go back to it. Change the method, and give them a copy they can keep and return to.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -571,6 +582,7 @@
    "advice_b": null,
    "law": "Section 13(2) and (4): receipt at a designated address is when the communication is capable of being retrieved there, presumed when it reaches the address. Parties may vary this.",
    "takeaway": "At the designated address, an unopened email has still arrived.",
+   "note": "Date the notice from Friday, when it could be retrieved at your designated address, whether you opened it that afternoon or the following week. At a designated address, receipt is when the message is capable of being retrieved there, and that is presumed once it reaches the address ({1|ETA s 13}). The presumption can be answered with evidence that it could not be retrieved, but leaving it unread is not such evidence. Keep the delivery log so that you can show when it arrived.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -617,6 +629,7 @@
    "advice_b": null,
    "law": "Sections 11 and 12: offer, acceptance and declarations of intent are not denied effect solely because they are electronic. A signature question arises only where a rule of law or agreement requires one.",
    "takeaway": "Ask first whether any rule needs a signature before arguing about what counts.",
+   "note": "You can treat the reply as acceptance, with or without her name at the end, provided the terms are complete. Nothing here requires a signature, so the real issue is whether she expressed acceptance. An offer and acceptance may be made by email ({1|ETA s 11}), and a statement is not denied effect just because it is electronic ({2|ETA s 12}). Keep the email with its headers in case she disputes that she wrote it. A signature question would arise only if a law or your agreement required one.",
    "position": "settled",
    "open_note": null,
    "cites": [

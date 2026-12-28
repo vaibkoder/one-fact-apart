@@ -1,0 +1,619 @@
+{
+ "topic": "scope",
+ "title": "Is it outsourcing?",
+ "blurb": "Which services the rules catch, and which only look as if they are caught.",
+ "questions": [
+  {
+   "id": "outsourcing-scope-01",
+   "pre": "A bank uses SWIFT for its",
+   "a": "cross-border payment messages",
+   "b": "transaction screening service",
+   "post": ". Can it rely on the exclusion for SWIFT in Notice 658?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Anything bought from SWIFT is excluded, but screening touches customer names, which brings it back in.",
+     "right": false,
+     "why_not": "Not everything SWIFT sells is excluded, and customer data does not undo an Annex B exclusion."
+    },
+    {
+     "text": "Screening is a compliance task, and compliance tasks may never be bought from a messaging provider.",
+     "right": false,
+     "why_not": "No rule bars it; the bank must simply assess it as a possible outsourcing."
+    },
+    {
+     "text": "The exclusion covers SWIFT's core messaging, not services another provider could perform.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Record that it falls within the exclusion, and still manage the risk as a third-party service.",
+   "advice_b": "Do not rely on the SWIFT exclusion. Assess it against the definition, looking at who does the screening and clears the hits.",
+   "law": "Annex B excludes SWIFT's global messaging infrastructure. MAS's FAQ says transaction screening is outside that exclusion, because a bank could do it itself or use someone else.",
+   "takeaway": "The exclusion follows the service, not the supplier's name.",
+   "note": "For your cross-border payment messages, you can rely on the SWIFT exclusion, since it covers SWIFT's global messaging infrastructure ({1}). Record that, and still manage the risk as you would for any third-party service. Do not rely on it for transaction screening. MAS says screening is not part of SWIFT's core messaging, because a bank could do it itself or use someone else ({2}). Assess that service against the Notice's definition of outsourced relevant service, looking at who does the screening and clears the hits. Buying it from SWIFT does not settle the matter.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, Annex B item 1(vii)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=21",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A17",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M043",
+    "M096",
+    "M124"
+   ],
+   "support": [
+    {
+     "quote": "global financial messaging infrastructure provided by Society for Worldwide Interbank Financial Telecommunication (SWIFT)",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "it would not be considered part of the core messaging infrastructure offered by SWIFT and not covered by Para 1(vii) of Annex B.",
+     "from": "faq_notices.txt"
+    },
+    {
+     "quote": "Banks are expected to conduct their own assessment against the definition of ORS in the Notice when determining whether to treat other services offered by SWIFT",
+     "from": "faq_notices.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-02",
+   "pre": "For anti-money laundering checks, a bank pays a vendor that",
+   "a": "supplies a database the bank's staff use to screen names",
+   "b": "screens names and clears the hits for the bank",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A database is a product, and products are always outside the rules, while services are always inside.",
+     "right": false,
+     "why_not": "Neither is true; the test is the definition and the annexes."
+    },
+    {
+     "text": "What matters is who performs the screening, and in one version the vendor does.",
+     "right": true
+    },
+    {
+     "text": "Clearing hits needs customer consent, and it is the consent that makes it outsourcing.",
+     "right": false,
+     "why_not": "Consent has no part in deciding whether a service is outsourced."
+    }
+   ],
+   "advice_a": "Do not treat it as outsourcing. Put controls around the tool so the screening stays effective.",
+   "advice_b": "Treat it as an outsourced service. Assess whether it is material and apply Notice 658.",
+   "law": "Annex A lists name screening performed by third parties on the bank's behalf. MAS says that using a tool or database is not outsourcing if bank staff do the screening and clear the results.",
+   "takeaway": "Buying a tool is different from handing over the task.",
+   "note": "What matters is who actually does the screening. If the vendor screens names and clears the hits for you, that is an outsourced service, listed as such ({1|Notice 658, Annex A item 10}); assess whether it is material and apply Notice 658. If it only supplies a database that your own staff use, and they screen and clear the results, MAS's view is that this is not outsourcing, because your bank is still performing the obligation ({2|MAS response to feedback, Appendix C, item 7}). You should still put controls around the tool so that the screening remains effective.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, Annex A item 10",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=20",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices, Appendix C, item 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=40",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M042",
+    "M112"
+   ],
+   "support": [
+    {
+     "quote": "Performance of name screening services by third party providers for antimoney laundering and countering the financing of terrorism (AML/CFT) or know-your-client (KYC) purposes on behalf of the bank.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "the substantive obligation of screening (including clearing the results) is still being performed by the Bank itself.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-03",
+   "pre": "A bank subscribes to a market information service of the kind listed in Annex B to Notice 658. It is delivered",
+   "a": "through a dedicated terminal",
+   "b": "through a public cloud platform",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Public cloud is a listed outsourced service, but only when the bank itself signs with the cloud host.",
+     "right": false,
+     "why_not": "The listing has no such limit; the point is that Annex B exclusions apply on any platform."
+    },
+    {
+     "text": "Market data is public, so the outsourcing rules cannot apply to any service that carries it.",
+     "right": false,
+     "why_not": "The exclusion comes from Annex B, not from the data being public."
+    },
+    {
+     "text": "A service on the excluded list stays excluded, however it is delivered.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as excluded from Notice 658, note why, and keep ordinary third-party risk controls over it.",
+   "advice_b": null,
+   "law": "Annex B services are outside the definition of outsourced relevant service. MAS says this holds regardless of the medium or platform, although the service still needs sound risk management.",
+   "takeaway": "Cloud delivery does not pull an excluded service back in.",
+   "note": "Treat the service as excluded from Notice 658 whether it reaches you through a dedicated terminal or a public cloud platform, and note why. Market information services of this kind are on the excluded list ({1|Notice 658, Annex B item 1(iv)}), and MAS says the exclusion holds regardless of the medium or platform of delivery ({2|MAS response to feedback, Appendix C, item 14}). The move to cloud therefore does not bring the subscription back in. Excluded does not mean unmanaged, though. You should still apply your ordinary third-party risk controls to it, because it still needs sound risk management.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, Annex B item 1(iv)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=21",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices, Appendix C, item 14",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=42",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M044",
+    "M113"
+   ],
+   "support": [
+    {
+     "quote": "market information services such as those provided by Bloomberg, Moody’s and Standard & Poor’s",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "regardless of the medium or platform in which they are delivered.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-04",
+   "pre": "A bank needs a long-term site for the servers that run its core systems. It",
+   "a": "rents data centre space and runs the servers itself",
+   "b": "pays the operator to run and manage the data centre",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Renting space is outside the rules, while running the data centre is a listed service.",
+     "right": true
+    },
+    {
+     "text": "Servers hold customer data in both, so only the size of the site makes a difference here.",
+     "right": false,
+     "why_not": "Size is not the test; who operates the facility is."
+    },
+    {
+     "text": "A lease is an interest in land, and Notice 658 excludes all contracts dealing with land.",
+     "right": false,
+     "why_not": "There is no such exclusion; MAS's view rests on what the service is."
+    }
+   ],
+   "advice_a": "Treat the rental as outside the outsourcing rules, but manage the site risk.",
+   "advice_b": "Treat it as an outsourced service. Assess materiality, enter it in the register and sign the terms that its classification requires.",
+   "law": "Annex C lists data centre operations and facilities management as outsourced relevant services. MAS has said that renting or leasing data centre space is not one.",
+   "takeaway": "Space is rent. Operations are outsourcing.",
+   "note": "If you rent the space and run your own servers, this falls outside the outsourcing rules, although you still need to manage the risk of the site. If you pay the operator to run and manage the data centre, treat it as outsourced. Data centre operations and facilities management are listed services ({1|Notice 658, Annex C item 4}), whereas MAS has said that renting or leasing space is not one ({2|MAS response to feedback para 21.3}). In the second case, assess materiality, enter the arrangement in your register and sign the terms its classification requires.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, Annex C item 4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=24",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 21.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=32",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M045",
+    "M111"
+   ],
+   "support": [
+    {
+     "quote": "Data centre operations or data centre facilities management services",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "renting and leasing of data centre space would not be considered an outsourced relevant service.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-05",
+   "pre": "A bank stops settling trades itself and passes the work to",
+   "a": "an unrelated processing company",
+   "b": "a processing company in its own group",
+   "post": ". Is this an outsourced service?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Group companies are caught only when customer information leaves Singapore with the work.",
+     "right": false,
+     "why_not": "The definition has no such limit for group companies."
+    },
+    {
+     "text": "Group work is internal, but a bank should treat it as outsourcing out of prudence.",
+     "right": false,
+     "why_not": "It is not a matter of prudence; a group company is a service provider."
+    },
+    {
+     "text": "The test looks at the service, and applies whether or not the provider is in the group.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Assess materiality, put a written contract in place and record it in the register.",
+   "advice_b": null,
+   "law": "A service the bank performed before is an outsourced relevant service. MAS's view is that the answer does not turn on whether the provider belongs to the bank's group.",
+   "takeaway": "Keeping it in the family does not take it outside the rules.",
+   "note": "This is an outsourced service whether the processing company belongs to your group or not. Your bank used to settle the trades itself, and a service the bank performed before falls within the definition ({1|Notice 658, para 2.1}). MAS's view is that the answer does not turn on whether the provider is a group company ({2|MAS response to feedback, Appendix C, item 5}), so keeping the work in the family gives you no shortcut. Assess whether the arrangement is material, put a written contract in place and record it in your outsourcing register.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, para 2.1, outsourced relevant service",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices, Appendix C, item 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=39",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M013",
+    "M114"
+   ],
+   "support": [
+    {
+     "quote": "is integral to any business that the bank may carry on under section 30(1) of the Act, which includes, but is not limited, to any relevant service set out in Annex A",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "whether a service is an outsourced relevant service is therefore not contingent on whether the service provider is from the Bank’s group.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-06",
+   "pre": "A Singapore-incorporated bank moves its loan processing from its main office in Singapore to",
+   "a": "another of its branches in Singapore",
+   "b": "a wholly owned subsidiary in Singapore",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A Singapore branch is the same bank, while a subsidiary is a separate provider.",
+     "right": true
+    },
+    {
+     "text": "A subsidiary is caught because it is presumed to be less closely supervised than a branch.",
+     "right": false,
+     "why_not": "No presumption is involved; the subsidiary is a different legal person."
+    },
+    {
+     "text": "Both are within the bank's group, so only a move outside Singapore would engage the Notice.",
+     "right": false,
+     "why_not": "A Singapore subsidiary is a service provider under the second limb of the definition."
+    }
+   ],
+   "advice_a": "Treat it as an internal move. No outsourcing arrangement arises under Notice 658.",
+   "advice_b": "Treat the subsidiary as a service provider and apply Notice 658, including a written contract.",
+   "law": "MAS's FAQ explains that a bank's Singapore branches and offices are already part of the bank in Singapore, so they are not its service providers. Another legal entity is, even in the same group.",
+   "takeaway": "A branch is you. A subsidiary is someone else.",
+   "note": "Moving the work to another of your own branches here is an internal move, and no outsourcing arrangement arises under Notice 658. Your Singapore branches and offices are already part of the bank in Singapore, so they are not its service providers ({1}). Moving it to your wholly owned subsidiary is different, even though the subsidiary is also in Singapore, because it is a separate legal entity. Treat it as a service provider and apply the Notice, including a written contract.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A14",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M095"
+   ],
+   "support": [
+    {
+     "quote": "Given that a bank’s branches and offices within Singapore are already part of the bank in Singapore, they are not service providers of the said bank in Singapore.",
+     "from": "faq_notices.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-07",
+   "pre": "An insurer hires a facilities company for its office. The work covers",
+   "a": "evening cleaning, with no access to files",
+   "b": "evening cleaning and shredding old claim files",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Facilities work is exempt as a class, but shredding needs a licence from MAS first.",
+     "right": false,
+     "why_not": "No such licence exists, and facilities work is not exempt as a class."
+    },
+    {
+     "text": "Old claims are no longer customer information, so only their volume brings the rules in.",
+     "right": false,
+     "why_not": "Age does not take information about customers outside the definition."
+    },
+    {
+     "text": "The exemption needs a provider with no access to confidential or customer information.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as exempt, and check that the cleaners really have no access to files.",
+   "advice_b": "Treat the shredding as outsourcing. Do due diligence and sign terms on confidentiality and destruction.",
+   "law": "The Guidelines exempt services that are not for the financial business where the provider has no access to confidential or customer information. Destruction of records is a listed example of outsourcing.",
+   "takeaway": "Access to files ends the exemption for the cleaners.",
+   "note": "Evening cleaning with no access to files can be treated as exempt, but check that the cleaners really cannot get at them. The exemption is for services outside your financial business where the provider has no access to confidential or customer information, and cleaning is one of the examples given ({1|Guidelines for non-banks, Annex 1 item 2}). Once the same company shreds old claim files, treat that work as outsourcing, since destruction of records is a listed example ({2|Guidelines for non-banks, Annex 2 para 1(n)}). Carry out due diligence and agree terms on confidentiality and destruction. The age of the files does not help.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks), Annex 1 item 2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=27",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks), Annex 2 para 1(n)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=28",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M082",
+    "M083"
+   ],
+   "support": [
+    {
+     "quote": "Examples of such services include cleaning, gardening and pantry services including the maintenance of vending machines.",
+     "from": "guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "support services related to archival, storage and destruction of data and records",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-08",
+   "pre": "A bank adds a national digital identity login to its app. The service is wholly provided by",
+   "a": "GovTech",
+   "b": "an agent appointed by GovTech",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The exemption covers GovTech and the agents it appoints.",
+     "right": true
+    },
+    {
+     "text": "An agent is a private company, but its contract with the bank can adopt the exemption.",
+     "right": false,
+     "why_not": "The exemption comes from the Notice, not from anything in the contract."
+    },
+    {
+     "text": "Identity services never involve customer information, whoever happens to provide them.",
+     "right": false,
+     "why_not": "That is not the ground of exemption, and it is not true."
+    }
+   ],
+   "advice_a": "Treat it as exempt from Notice 658 and keep evidence of who provides it.",
+   "advice_b": null,
+   "law": "Annex D exempts outsourced relevant services wholly provided by GovTech or agents appointed by GovTech. A bank need not comply with the Notice for an exempted service.",
+   "takeaway": "GovTech's appointed agents share its exemption.",
+   "note": "You can treat the login service as exempt from Notice 658 whether GovTech provides it itself or through an agent it has appointed. The exemption reaches outsourced relevant services wholly provided by either of them ({1}), and you need not comply with the Notice for an exempted service. So the fact that an agent may be a private company makes no difference, provided GovTech appointed it and the service is wholly provided by it. Keep evidence of who provides the service, because that is what the exemption rests on.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, Annex D item 1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=25",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M048"
+   ],
+   "support": [
+    {
+     "quote": "Outsourced relevant services wholly provided by Government Technology Agency (GovTech) or agents appointed by GovTech.",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-09",
+   "pre": "A licensed fund manager depends daily on vendor-hosted portfolio accounting software. The vendor sells it as",
+   "a": "a finished, off-the-shelf product",
+   "b": "a system configured for each client",
+   "post": ". Can the manager leave it out of its outsourcing framework?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Finished products are excluded, but accounting software is treated as an exception.",
+     "right": false,
+     "why_not": "There is no exclusion for finished products to begin with."
+    },
+    {
+     "text": "A finished product can still be outsourcing if the rest of the test is met.",
+     "right": true
+    },
+    {
+     "text": "Software is never outsourcing, although hosting contracts must still be kept on file.",
+     "right": false,
+     "why_not": "Hosted software is among the Guidelines' own examples of outsourcing."
+    }
+   ],
+   "advice_a": "No. Assess it as outsourcing: the manager depends on it continuously, could do the work itself, and it is integral to its service.",
+   "advice_b": null,
+   "law": "MAS's FAQ says that a finished product is not the sole determining factor. The test asks whether the institution could do it itself, depends on it on an ongoing basis, and whether it is integral to its financial service.",
+   "takeaway": "\"Off the shelf\" does not mean off the register.",
+   "note": "You should not leave it out. Whether the vendor calls it off-the-shelf or configures it for you, a finished product is not by itself decisive ({1|FAQ on the Outsourcing Guidelines, Q5}). The test is whether you could do the work yourself, whether you depend on the service on an ongoing basis and whether it is integral to the financial service you provide ({2|Guidelines for non-banks, para 3.1}). On your facts all three are met: you depend on it continuously, could do the work yourself and it is integral to your service. Assess it as outsourcing within your framework.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on the Outsourcing Guidelines, Q5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-on-mas-guidelines-on-outsourcing.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks), para 3.1, outsourcing arrangement",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M099",
+    "M126"
+   ],
+   "support": [
+    {
+     "quote": "a service that involves the provision of a finished product is not the sole determining factor in deciding whether the service falls within the definition",
+     "from": "faq_guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "the service is integral to the provision of a financial service by the institution",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-10",
+   "pre": "A bank signs a nine-month contract for loan document processing that uses no customer information. It",
+   "a": "has no plan to extend the contract",
+   "b": "plans to extend it by six months",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Intended extensions count towards the 12-month line for an ongoing service.",
+     "right": true
+    },
+    {
+     "text": "A contract becomes ongoing on renewal, so the bank must wait and see if it extends.",
+     "right": false,
+     "why_not": "Intention to extend is enough; the bank need not wait."
+    },
+    {
+     "text": "Each contract is measured alone, but any renewal at all makes a service material.",
+     "right": false,
+     "why_not": "Terms are added together, and duration does not decide materiality."
+    }
+   ],
+   "advice_a": "Treat it as not ongoing. Notice 658 does not require it in the register, but keep sound risk controls.",
+   "advice_b": "Treat it as ongoing now. Enter it in the register and assess whether it is material.",
+   "law": "A service is ongoing if obtained for more than 12 months, or for less where renewals or extensions, including intended ones, take the cumulative duration past 12 months.",
+   "takeaway": "Count the extensions you intend, not only the term you signed.",
+   "note": "If there is no plan to extend the nine-month contract, the service is not ongoing, so Notice 658 does not require it in your register, though you should still keep sound risk controls. If you already plan to extend it by six months, treat it as ongoing now. Enter it in the register and assess whether it is material. Intended renewals and extensions count towards the total, and here they take it past 12 months ({1|Notice 658, para 2.1}). You should not wait for the extension to be signed, and the absence of customer information does not change this.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, para 2.1, ongoing outsourced relevant service",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M012"
+   ],
+   "support": [
+    {
+     "quote": "renew or extend, such that the cumulative duration of the bank obtaining or receiving the relevant service exceeds or will exceed 12 months",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-scope-11",
+   "pre": "A bank provides medical cover for its staff. Claims go",
+   "a": "straight to the insurer for processing",
+   "b": "through a third party to the insurer for processing",
+   "post": ". Is claims processing an outsourced service?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Insurance is a regulated product, so only the third party's part can be outsourcing.",
+     "right": false,
+     "why_not": "MAS's FAQ says processing directly by insurers is generally caught too."
+    },
+    {
+     "text": "Staff are not customers, so it is caught only when their families are also covered.",
+     "right": false,
+     "why_not": "Staff information matters here; the listing does not depend on customers."
+    },
+    {
+     "text": "MAS treats processing staff medical claims as manpower management, by either route.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, generally. Classify it as outsourced, assess materiality and record it if it is ongoing.",
+   "advice_b": null,
+   "law": "Annex C lists manpower management services. MAS's FAQ says that processing staff medical insurance claims is generally an outsourced relevant service, directly or through a third party.",
+   "takeaway": "Staff benefits are on the list too.",
+   "note": "Generally yes, whether the claims go straight to the insurer or pass through a third party on the way. Classify the processing as an outsourced service, assess whether it is material and record it if it is ongoing. Manpower management, which includes benefits administration, is one of the listed services ({1}). MAS has said that processing staff medical claims directly by insurers is generally caught ({2}), and that the same applies when a third party sits in between ({3}). Routing the claims directly does not take you outside.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, Annex C item 6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=24",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A12",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=11",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A13",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M046",
+    "M093",
+    "M094"
+   ],
+   "support": [
+    {
+     "quote": "Services relating to manpower management including but not limited to payroll processing, benefits and compensation administration and recruitment",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "The processing of staff medical insurance claims directly by insurers is generally considered as an outsourced relevant service.",
+     "from": "faq_notices.txt"
+    },
+    {
+     "quote": "submit their medical insurance claims through a 3rd party to the insurer for processing, it would likewise be considered an",
+     "from": "faq_notices.txt"
+    }
+   ]
+  }
+ ]
+}

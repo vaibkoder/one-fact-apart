@@ -30,6 +30,7 @@
    "advice_b": "Fix the archive now to keep origin, destination and timing data, and recover what you can.",
    "law": "ETA s 9(1): electronic retention needs accessibility, accurate format, identifying origin, destination and date and time information, and any agency requirements.",
    "takeaway": "Keep the envelope data, not just the letter.",
+   "note": "If your archive keeps sender, recipient and date received with each invoice, leave it as it is and check that the files stay accessible. If those details have been stripped out, fix the archive now and recover what you can. Keeping records electronically requires you to retain whatever information exists to identify where each one came from, where it went and when it was sent or received ({1}). The invoice on its own is not enough, and planning to rebuild the routing details later from your mail server will not do.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -77,6 +78,7 @@
    "advice_b": "Keep the original files and stop deletion until accuracy is demonstrated.",
    "law": "ETA s 9(1)(b): retention in the original format, or one demonstrably representing the information accurately.",
    "takeaway": "Verify a conversion before deleting the source.",
+   "note": "The test is whether you can demonstrate that the converted files accurately represent the originals. If you can, keep them together with a record of the accuracy check. If you cannot show that they match, hold on to the original files and stop any deletion until accuracy has been demonstrated. A new format is acceptable only on that footing ({1}). The fact that the information is still accessible does not rescue you, because accuracy is a separate condition, and an electronic signature on the originals would not supply it either.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -124,6 +126,7 @@
    "advice_b": null,
    "law": "ETA s 9(3): retention requirements may be met using another person's services, provided the conditions in s 9(1) are met.",
    "takeaway": "You can outsource the storage, not the conditions.",
+   "note": "You can use the cloud provider, just as you can use your own servers. Retention requirements may be met through another person's services, provided the same statutory conditions are satisfied ({1}). So who holds the files is not what decides it. What counts is that the contracts stay accessible, are accurately represented and keep the required information, and that any requirements of the relevant agency are met. Make sure your agreement with the provider gives you contractual rights of access and preserves the data you are obliged to keep.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -171,6 +174,7 @@
    "advice_b": "Do not provide it as the original. Obtain a re-issue from the issuer.",
    "law": "ETA s 10(1): original form is met if there is reliable assurance of integrity from first final form and the record can be displayed, plus any agency requirements.",
    "takeaway": "An original has a history, not merely the right words.",
+   "note": "If the file was sealed against changes from the time it was first finalised, you can provide it, together with the evidence of its integrity and the means to display it. If it was retyped from memory after the final version was lost, do not put it forward as the original; ask the issuer to issue it again. An electronic original depends on reliable assurance that the information has stayed intact since it was first made in final form ({1}). A particular kind of signature is not the test, and any agency requirements still apply.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -218,6 +222,7 @@
    "advice_b": "Do not present it as the original. Keep the first version and document the correction separately.",
    "law": "ETA s 10(2): integrity means complete and unaltered apart from changes arising in the normal course of communication, storage and display.",
    "takeaway": "Transmission changes are fine; edits are not.",
+   "note": "Where the only change is that the report picked up routing headers when it was emailed, you can provide it and keep the delivery record. Changes that arise in the normal course of communication, storage and display do not count against integrity ({1}). A corrected price figure is different, because it alters the information itself. In that case do not present the file as the original. Keep the first version and document the correction separately, since a version history showing who made the change does not undo the alteration.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -265,6 +270,7 @@
    "advice_b": null,
    "law": "ETA s 13(5) and (6): despatch and receipt are deemed at the parties' places of business, even if the information system is elsewhere. Parties may vary this.",
    "takeaway": "The server's address does not move the place of business.",
+   "note": "Treat the email as sent from the supplier's place of business in Singapore, whether the server sits here or in Frankfurt. The law deems an electronic communication to be despatched from where the originator has its place of business, even if the information system is somewhere else ({1|ETA s 13}). Nor does a place become a place of business merely because the equipment is there ({2|ETA s 2}). The parties can agree a different rule, so check whether your contract does.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -286,6 +292,10 @@
    "support": [
     {
      "quote": "An electronic communication is deemed to be despatched at the place where the originator has its place of business",
+     "from": "eta_current.txt"
+    },
+    {
+     "quote": "a location is not a place of business merely because that location is",
      "from": "eta_current.txt"
     }
    ]
@@ -317,6 +327,7 @@
    "advice_b": "Do not assume Indonesia. Obtain evidence of the actual establishment.",
    "law": "ETA s 2(3): an indicated place of business is presumed unless disproved; use of a domain name or email address connected to a country creates no presumption.",
    "takeaway": "A domain suffix is not an address.",
+   "note": "If the seller has stated in the contract that its place of business is in Jakarta, you may proceed on that basis, because an indicated place of business is presumed correct unless someone disproves it ({1}). If all you have is an email address ending in .id, do not assume the seller is in Indonesia. A domain name or email address connected with a country creates no presumption about where the business is located, so get evidence of where it is actually established before you rely on the point.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -363,6 +374,7 @@
    "advice_b": "Do not impose it. Issue paper unless the shipper consents.",
    "law": "ETA s 16D: nothing in Part 2A requires use of an electronic transferable record without consent, which may be inferred from conduct.",
    "takeaway": "Electronic bills are opt-in.",
+   "note": "Where the shipper has routinely accepted and used electronic bills of lading, you can proceed, but keep evidence of that conduct. Where it says it will not use them, do not impose the change; issue paper unless it consents. Nobody is required to use an electronic transferable record without consent, although consent may be inferred from conduct ({1}). The fact that your records meet the statutory requirements does not override a refusal, and past use should not be read as binding the shipper for every future record.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -409,6 +421,7 @@
    "advice_b": "Do not treat the paper as replaced. Issue a compliant record with the statement.",
    "law": "ETA s 16M: an electronic record may replace a paper instrument by a reliable method, with all information reproduced and a change of medium statement; the paper then ceases to have effect.",
    "takeaway": "No statement, no switch.",
+   "note": "If the electronic record states that there has been a change of medium, you can rely on it, and should make sure the paper bill is made inoperative. If it contains no such statement, do not treat the paper bill as replaced; issue a compliant record that includes it. Replacement needs a reliable method, all the information reproduced and that statement, after which the paper ceases to have effect ({1}). An accurate copy is therefore not enough by itself, however faithfully it reproduces the bill.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -456,6 +469,7 @@
    "advice_b": null,
    "law": "ETA s 16P: an electronic transferable record is not denied effect solely because issued or used outside Singapore; private international law rules for the paper instrument still apply.",
    "takeaway": "Foreign issue alone is no objection.",
+   "note": "You need not turn the bill away because of where it was issued. An electronic transferable record is not denied legal effect solely because it was issued or used outside Singapore ({1}), so a foreign carrier's bill stands on the same footing as a Singapore carrier's in that respect. That does not settle every foreign element, however. The private international law rules that would apply to a paper bill still apply, so check the governing law separately before you rely on it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -503,6 +517,7 @@
    "advice_b": null,
    "law": "Sections 6 and 11 give electronic contracting effect. Formal validity under other laws is a separate conflict question.",
    "takeaway": "Location of the signer is rarely the problem under a Singapore contract.",
+   "note": "Accept the signature, whether the consultant signed from an office in Singapore or a hotel abroad, and keep the platform's audit trail. An electronic contract is not refused effect merely because it was made electronically ({1}), and the Act also recognises electronic signatures ({2}). Where the consultant happened to be sitting does not remove that recognition. Formal validity under another country's law is a separate conflict of laws question. If the signer acts for a foreign company, check that person's capacity to sign for it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -556,6 +571,7 @@
    "advice_b": "Ask the registry first about wet ink, notarisation and apostille, then sign accordingly.",
    "law": "Whether a foreign authority accepts an electronic signature is outside the ETA; notarisation and apostille requirements follow that authority.",
    "takeaway": "Ask the receiving authority before signing.",
+   "note": "If the signed agreement is going only to your Singapore counterparty, exchange it as it is. If it will then go to a foreign registry, ask the registry before anyone signs whether it needs wet ink, notarisation or an apostille, and sign accordingly. Our Act sets out to shape Singapore's own law on electronic transactions ({1|ETA s 3}). Whether a foreign authority accepts an electronic signature is outside it, and follows that authority's own requirements.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -574,6 +590,10 @@
     {
      "quote": "What foreign authorities accept is outside the ETA and was not researched",
      "from": "kb"
+    },
+    {
+     "quote": "to make the law of Singapore on electronic transactions, whether or not involving parties whose places of business are in different States",
+     "from": "eta_current.txt"
     }
    ]
   },
@@ -604,6 +624,7 @@
    "advice_b": "Do not rely on section 41B. Get execution under its home law, or authority under seal, with a foreign opinion.",
    "law": "Companies Act s 41B applies to a \"company\" incorporated under the Act or corresponding previous law. Section 41(5) lets a corporation empower an attorney under common seal.",
    "takeaway": "A foreign company cannot borrow the local two-director shortcut.",
+   "note": "For a company incorporated in Singapore, one director signing before a witness will do, subject to delivery, because the statute lets such a company execute a deed that way without its seal ({1}). A Delaware company cannot rely on that route. It is confined to companies incorporated under our Companies Act or the corresponding previous law. Have the deed executed under Delaware law, or by an attorney empowered under common seal ({2}), with a foreign law opinion. The foreign formalities, and how far the attorney route helps a foreign signatory, are not settled.",
    "position": "cautious",
    "open_note": "Foreign formalities and how far section 41(5) helps a foreign signatory are not settled in the sources located.",
    "cites": [
@@ -656,6 +677,7 @@
    "advice_b": null,
    "law": "ETA s 10(1)-(2): reliable assurance of integrity, judged by purpose and circumstances. Section 17 secure status, with its s 19(1) presumption, is a separate matter of proof.",
    "takeaway": "Security procedures help proof; they are not the originality test.",
+   "note": "Either way you can put the report forward, with the evidence of its integrity. The originality rule asks for reliable assurance that the information has stayed intact since it was first made in final form, judged by its purpose and all the circumstances ({1}). It does not require a particular security procedure, so access controls with complete version logs can meet it, as can an agreed digital seal. Where the seal helps is in a later dispute, because secure record status is a separate matter of proof ({2}). Meet any agency requirements too.",
    "position": "settled",
    "open_note": null,
    "cites": [

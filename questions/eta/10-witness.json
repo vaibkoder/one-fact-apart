@@ -30,6 +30,7 @@
    "advice_b": "Re-sign with the witness physically present, or vary the clause in writing first. Do not argue the video point.",
    "law": "Parties may add form requirements (s 5(2)(b)). Section 16X permits virtual presence only for prescribed-system conveyancing.",
    "takeaway": "A witness clause makes video a risk you can easily avoid.",
+   "note": "If the agreement says nothing about witnesses, you can treat the signature as sufficient without one, so keep the audit trail. If it requires each signature in a witness's presence, you have added a form requirement of your own ({1}), and video may not meet it. The provision allowing virtual presence is confined to conveyancing on a prescribed system ({2}), and no authority decides the point elsewhere. Have it signed again with the witness physically present, or vary the clause in writing first.",
    "position": "cautious",
    "open_note": "No authority decides whether video presence meets a requirement to sign in a witness's presence outside prescribed-system conveyancing.",
    "cites": [
@@ -83,6 +84,7 @@
    "advice_b": null,
    "law": "Section 18 secure signatures give proof presumptions under s 19(2). Neither section addresses whether video witnessing is presence.",
    "takeaway": "A better signature is not a closer witness.",
+   "note": "Have the signature witnessed again with the witness physically present, or agree a written variation of the clause. Using Singpass may seem to cure things, but a secure signature goes to proof of who signed ({1}), while your clause asks whether the witness was there. So the answer is the same as for a button click. The provision on presence by video is confined to conveyancing on a prescribed system ({2}), and outside it no authority decides whether video counts.",
    "position": "cautious",
    "open_note": "No authority decides whether video presence meets a requirement to sign in a witness's presence outside prescribed-system conveyancing.",
    "cites": [
@@ -133,9 +135,10 @@
     }
    ],
    "advice_a": "Accept it as executed under section 41B, subject to delivery.",
-   "advice_b": "Re-execute with a witness physically present, or have a second director sign.",
+   "advice_b": "Re-execute with a witness physically present, or have the company secretary sign as well.",
    "law": "Companies Act s 41B(1)(c) needs the director's signature in a witness's presence. No authority located extends video presence; s 16X is confined to prescribed-system conveyancing.",
    "takeaway": "Wet ink does not rescue a remote witness.",
+   "note": "Where the witness sat across the table, you can accept the deed as executed, subject to delivery, because the director signed in a witness's presence ({1}). If the witness only watched by video from home, have the deed signed again with a witness physically present, or have the company secretary sign as well. Signing the same paper afterwards does not settle whether the witness was present. The provision on presence by video is confined to conveyancing on a prescribed system ({2}), and no authority decides the point elsewhere.",
    "position": "cautious",
    "open_note": "No authority decides whether video presence meets a requirement to sign in a witness's presence outside prescribed-system conveyancing.",
    "cites": [
@@ -189,6 +192,7 @@
    "advice_b": "Do not file. Re-sign with a secure electronic signature, or swear it in person.",
    "law": "Practice directions: for remote affidavits, maker and commissioner may sign electronically by a security procedure producing a secure electronic signature under ETA s 18.",
    "takeaway": "For remote affidavits, use a secure signature.",
+   "note": "If both signed with secure electronic signatures, file the affidavit with an attestation stating how it was made and signed, because the Supreme Court Practice Directions provide for that route ({1|para 81}). If they pasted in images of their signatures, do not file it. A pasted image does not show itself to be a secure electronic signature ({2}), so re-sign with one or swear the affidavit in person. The directions do not say whether any other electronic method is acceptable.",
    "position": "cautious",
    "open_note": "The directions provide the secure signature route but do not say whether another electronic method is acceptable.",
    "cites": [
@@ -243,6 +247,7 @@
    "advice_b": null,
    "law": "The Supreme Court and Family Justice Courts practice directions each allow maker and commissioner to sign remote affidavits with a secure electronic signature.",
    "takeaway": "The secure signature route runs across these courts.",
+   "note": "You can proceed in either court, so long as the attestation states how the affidavit was made and signed. The Supreme Court directions provide for the maker and the commissioner to sign a remote affidavit with secure electronic signatures ({1|Supreme Court, para 81}), and the Family Justice Courts directions do the same ({2|Family Justice Courts, para 137(2)}). So the fact that yours is a family matter, or a Supreme Court one, does not change how you have it signed.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -299,6 +304,7 @@
    "advice_b": "Have the commissioner correct the attestation before filing.",
    "law": "Practice directions: the attestation must state that the affidavit was affirmed and signed by live video link, or signed electronically, in Singapore, or both.",
    "takeaway": "The jurat must say how it was done.",
+   "note": "Check the attestation before anything is filed. Where it says the affidavit was affirmed by live video link and signed electronically in Singapore, you can file it. If it is silent about both, have the commissioner correct it first, because the directions require the attestation itself to state how the affidavit was made or signed ({1|Supreme Court Practice Directions, para 81}). Using secure signatures does not remove that requirement.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -346,6 +352,7 @@
    "advice_b": "Do not rely on that direction. Confirm what procedure applies to a deponent overseas before arranging anything.",
    "law": "The practice direction on remote affidavits concerns affirming and signing in Singapore through live video link; its attestation wording refers to signing in Singapore.",
    "takeaway": "Confirm where the deponent is before arranging the call.",
+   "note": "Where your deponent is makes the difference, so confirm that before arranging any call. If the maker is in Singapore, you can use the remote procedure with secure signatures and record it in the attestation. If the maker is in London, do not rely on that direction, because it concerns affidavits affirmed and signed in Singapore before a commissioner through live video link ({1|Supreme Court Practice Directions, para 81}). Check what procedure applies to a deponent overseas before anything is arranged.",
    "position": "settled",
    "open_note": null,
    "cites": [

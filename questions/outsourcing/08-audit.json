@@ -1,0 +1,547 @@
+{
+ "topic": "audit",
+ "title": "Audit and MAS access",
+ "blurb": "Who may audit, how often, and what MAS must be able to reach.",
+ "questions": [
+  {
+   "id": "outsourcing-audit-01",
+   "pre": "An unrelated vendor provides a bank with a material ongoing service. The bank is approving its audit plan, which has the service independently audited",
+   "a": "every two years",
+   "b": "every four years",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The audit falls due on renewal of the contract, and older contracts are given longer.",
+     "right": false,
+     "why_not": "The interval is fixed and does not follow renewal."
+    },
+    {
+     "text": "Audits are annual, but MAS allows longer gaps where a vendor is lower risk.",
+     "right": false,
+     "why_not": "The limit is three years, not one."
+    },
+    {
+     "text": "A bank must have each material service audited at least once every three years.",
+     "right": true
+    }
+   ],
+   "advice_a": "The interval is within the limit. Record why it suits the risk.",
+   "advice_b": "Do not approve it. Shorten the interval to three years or less.",
+   "law": "Notice 658 requires independent audits of each material ongoing outsourced service at least once every three years, except that the board approves the frequency for intragroup providers. That paragraph took effect on 11 December 2024.",
+   "takeaway": "Three years is the longest gap for an outside vendor.",
+   "note": "Approve a two-year cycle, but not a four-year one. For each material ongoing service from an unrelated vendor, your bank must have an independent audit at least once every three years ({1|Notice 658 para 9.1}), and that requirement is already in force ({2|para 14.1}). Every two years falls within the limit, so record why it suits the risk. Every four years does not, so have the plan shortened to three years or less before you sign it off.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 9.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 14.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=18",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M033",
+    "M118"
+   ],
+   "support": [
+    {
+     "quote": "must conduct independent audits on each of its material ongoing outsourced relevant services, for the purposes mentioned in paragraph 7.1(d) at least once every three years.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "This Notice, other than paragraphs 7.1 and 12.8, takes effect on 11 December 2024.",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-02",
+   "pre": "A bank's audit committee asks who sets the audit interval for a material service. The provider is",
+   "a": "an outside vendor",
+   "b": "the bank's parent",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The parent's home supervisor sets the interval, and the bank merely receives the reports.",
+     "right": false,
+     "why_not": "The bank's own board must approve the frequency."
+    },
+    {
+     "text": "For intragroup services the board approves the frequency, instead of the fixed three-year rule.",
+     "right": true
+    },
+    {
+     "text": "Intragroup services need no audit, but the board may ask for one if it wishes.",
+     "right": false,
+     "why_not": "Audits are still required at the approved frequency."
+    }
+   ],
+   "advice_a": "Notice 658 does: at least once every three years. MAS's Guidelines also expect the bank to consider risk, which may mean more often.",
+   "advice_b": "The bank's board does. Have it approve a frequency that fits the service's nature, scope and complexity.",
+   "law": "Notice 658 sets a three-year minimum for material services generally. For intragroup providers it requires independent audits at a frequency approved by the board.",
+   "takeaway": "Group services swap a fixed limit for a board decision.",
+   "note": "Who the provider is to your bank decides this. For an outside vendor, the Notice itself sets the outer limit, which is at least once every three years ({2|Notice 658 para 9.1}), and MAS's Guidelines expect you to consider risk, which may mean auditing more often. If the provider is your parent, your board approves the frequency instead ({1|Notice 658 para 9.2}). The audits are still required, and the board should set an interval that fits the nature, scope and complexity of the service.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 9.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 9.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M034",
+    "M033"
+   ],
+   "support": [
+    {
+     "quote": "at a frequency approved by the board that is commensurate with the nature, scope and complexity of the relevant service.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "must conduct independent audits on each of its material ongoing outsourced relevant services, for the purposes mentioned in paragraph 7.1(d) at least once every three years.",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-03",
+   "pre": "A bank must audit a material service. The independent audit covers everything the Notice asks for and was commissioned by",
+   "a": "the bank alone",
+   "b": "several banks that share the vendor",
+   "post": ". Can the bank rely on it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A shared audit is acceptable for cloud vendors, who cannot host each bank separately.",
+     "right": false,
+     "why_not": "Pooled audits are accepted generally, not only for cloud vendors."
+    },
+    {
+     "text": "MAS accepts pooled audits, as long as the report meets the Notice's requirements.",
+     "right": true
+    },
+    {
+     "text": "A shared audit counts for one bank, and the others must follow at the next cycle.",
+     "right": false,
+     "why_not": "Each bank may rely on it if it meets the requirements."
+    }
+   ],
+   "advice_a": "Yes. Check its scope, method and the auditors' independence, and record why the bank is satisfied.",
+   "advice_b": null,
+   "law": "MAS's FAQ says that banks may rely on pooled audits or third-party certification if the audit reports fulfil the Notice's requirements. The bank must be satisfied about scope and competence.",
+   "takeaway": "Share the audit, not the judgement.",
+   "note": "You can rely on the audit even if other banks shared in commissioning it. MAS accepts pooled audits, provided the report fulfils the Notice's requirements ({1|MAS FAQ, A11}), and its Guidelines give an example of several banks using the same provider commissioning audits together ({2|Guidelines para 3.9.5}). So the shared commission is no objection, and an audit you commissioned alone gets no automatic pass either. Check the scope, the method and the auditors' independence, and record why you are satisfied.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A11",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.9.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=19",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M092",
+    "M059"
+   ],
+   "support": [
+    {
+     "quote": "Banks may rely on pooled audits or thirdparty certification to comply with the requirement in the ON, as long as the audit reports fulfill the requirements",
+     "from": "faq_notices.txt"
+    },
+    {
+     "quote": "by agents appointed by the Bank (e.g. audits commissioned by multiple Banks using the same service provider).",
+     "from": "guidelines_banks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-04",
+   "pre": "A vendor of a material service offers a bank a security certificate in place of an audit. The certificate rests on",
+   "a": "tests by an independent assessor",
+   "b": "the vendor's own signed declaration",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Certificates never count towards the audit duty, though a declaration helps in court.",
+     "right": false,
+     "why_not": "MAS accepts certification in the right conditions."
+    },
+    {
+     "text": "Certification can support the audit duty only if an independent audit lies behind it.",
+     "right": true
+    },
+    {
+     "text": "A signed declaration is stronger, because the vendor is liable if it is untrue.",
+     "right": false,
+     "why_not": "MAS excludes self-attestation, whatever liability it carries."
+    }
+   ],
+   "advice_a": "It may be relied on if it covers all the Notice's audit purposes, not only security. Check scope, method and independence first.",
+   "advice_b": "Do not rely on it. Arrange an independent audit.",
+   "law": "The Guidelines for banks allow reliance on audits done as part of a certification process, but not self-attestations, if the auditors are independent and competent and the scope is adequate.",
+   "takeaway": "Look for the auditor behind the certificate.",
+   "note": "Look at who did the testing behind the certificate. Work done as part of a certification process by independent and competent auditors, with adequate scope, may be relied on, but a self-attestation may not ({1|Outsourcing Guidelines (Banks) para 3.9.8}). So if an independent assessor tested the controls, you may rely on it after checking its scope, method and independence, provided it covers all the Notice's audit purposes and not only security ({2|MAS FAQ, A11}). If the certificate rests only on the vendor's signed declaration, arrange an independent audit instead.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.9.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A11",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M061",
+    "M092"
+   ],
+   "support": [
+    {
+     "quote": "Audits and/or expert assessments performed as part of a certification process (but not selfattestations) may be relied on to meet requirements or expectations on audit",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "Banks may rely on pooled audits or thirdparty certification to comply with the requirement in the ON, as long as the audit reports fulfill the requirements",
+     "from": "faq_notices.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-05",
+   "pre": "An audit report on an outsourced service has just been finalised. MAS has not asked for it. The client is",
+   "a": "a licensed bank",
+   "b": "a general insurer",
+   "post": ". Should the client send MAS a copy?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Banks send audit reports on request, while others should send them anyway.",
+     "right": true
+    },
+    {
+     "text": "Banks file reports with the register, and insurers file theirs with annual accounts.",
+     "right": false,
+     "why_not": "Neither regime sets out that filing method."
+    },
+    {
+     "text": "Insurers must publish the report as well, because policyholders depend on the service.",
+     "right": false,
+     "why_not": "There is no duty to publish."
+    }
+   ],
+   "advice_a": "Not unless MAS asks. Keep it ready, because for a material service the bank must then provide it.",
+   "advice_b": "Yes. Submit a copy, as the Guidelines expect.",
+   "law": "The Guidelines for banks speak of submitting audit reports to MAS upon request. For material services, Notice 658 makes that binding. The Guidelines for other institutions say that copies should be submitted, without that qualification.",
+   "takeaway": "Two similar texts, one missing phrase.",
+   "note": "Whether you send it now depends on what kind of institution you are. As a licensed bank, you are expected to submit copies when MAS asks ({1|Outsourcing Guidelines (Banks) para 3.9.7}), and for a material service you must then provide them or give access ({2|Notice 658 para 9.3}), so keep the report ready. As a general insurer, you fall under the Guidelines for non-banks, which say copies should be submitted to MAS without waiting for a request ({3|non-banks Guidelines para 5.9.8}). In that case, send it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.9.7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice 658 para 9.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.9.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=23",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M060",
+    "M115",
+    "M079"
+   ],
+   "support": [
+    {
+     "quote": "Copies of audit reports should be submitted by the Bank to MAS upon request.",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "The bank must, upon request by the Authority, provide the Authority with copies of, or access to, the reports of the independent audits",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "Copies of audit reports should be submitted by the institution to MAS.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-06",
+   "pre": "A large insurer has no internal audit team of its own and wants to outsource the whole function to",
+   "a": "its external audit firm",
+   "b": "a different accounting firm",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Internal audit may not be outsourced at all, but MAS overlooks smaller engagements.",
+     "right": false,
+     "why_not": "It may be outsourced, subject to safeguards."
+    },
+    {
+     "text": "The external auditor is the safer choice, because it already knows the insurer's books.",
+     "right": false,
+     "why_not": "That overlap is the independence problem."
+    },
+    {
+     "text": "One firm should not do both the internal and the external audit.",
+     "right": true
+    }
+   ],
+   "advice_a": "Advise against it. The Guidelines treat separation as sound practice, with room for departure only by small institutions.",
+   "advice_b": "It can proceed after checks on independence and expertise. Treat it as a material outsourcing.",
+   "law": "The Guidelines say that institutions should not outsource internal audit to their external audit firm. Any departure should be limited to small institutions and stay within the ethical standards.",
+   "takeaway": "The external auditor should not mark its own homework.",
+   "note": "Do not give internal audit to your external audit firm. MAS's Guidelines say that institutions should not do so ({1|Guidelines para 5.12.1}), and they limit any departure to small institutions, which you are not. A different accounting firm can take it on once you have checked its independence and expertise. Because you would be outsourcing the whole of an internal control function, treat that as a material outsourcing arrangement ({2|Annex 3 para 2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.12.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=25",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks), Annex 3 para 2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=30",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M081",
+    "M084"
+   ],
+   "support": [
+    {
+     "quote": "institutions should not outsource their internal audit function to the institution’s external audit firm",
+     "from": "guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "Outsourcing of all or substantially all of its risk management or internal control functions, including compliance, internal audit, financial accounting and actuarial (other than performing certification activities) is to be considered a material outsourcing arrangement.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-07",
+   "pre": "A fund manager's material outsourcing contract lets MAS inspect and obtain records from",
+   "a": "the provider alone",
+   "b": "the provider and its sub-contractors",
+   "post": ". The manager asks whether the clause is adequate.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS can inspect sub-contractors under statute, so naming the provider is enough.",
+     "right": false,
+     "why_not": "The Guidelines look for a contractual right that covers sub-contractors."
+    },
+    {
+     "text": "Access to sub-contractors is expected of banks, and fund managers may leave it out.",
+     "right": false,
+     "why_not": "The expectation is in the non-bank Guidelines."
+    },
+    {
+     "text": "The Guidelines expect MAS's access to reach sub-contractors as well as the provider.",
+     "right": true
+    }
+   ],
+   "advice_a": "Ask for the clause to be extended to sub-contractors, for both inspection and records.",
+   "advice_b": "That part of the clause is adequate. Check that the manager's own audit rights reach as far.",
+   "law": "The non-bank Guidelines say that material agreements should allow MAS, or its agent, to access and inspect the provider and its sub-contractors and to obtain records and reports.",
+   "takeaway": "MAS's access should go as deep as the chain.",
+   "note": "Make sure MAS's rights reach the sub-contractors as well as the provider. The Guidelines say that material agreements should allow MAS, or its agent, to access and inspect the service provider and its sub-contractors, and to obtain records and reports ({1|Guidelines para 5.9.2(b)}). If your clause names only the provider, ask for it to be extended on both inspection and records. If it already covers both, that part is adequate, though you should check that your own audit rights reach as far.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.9.2(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=22",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M077"
+   ],
+   "support": [
+    {
+     "quote": "access and inspect the service provider and its sub-contractors, and obtain records and documents",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-08",
+   "pre": "A material service is provided to a bank by its parent. The independent audit was done by",
+   "a": "an outside audit firm",
+   "b": "the group's internal audit team",
+   "post": ". Can the bank rely on it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Group auditors can never be independent of a parent, so their report has no value.",
+     "right": false,
+     "why_not": "MAS accepts them if they are sufficiently independent and competent."
+    },
+    {
+     "text": "Group internal auditors are acceptable if sufficiently independent and competent.",
+     "right": true
+    },
+    {
+     "text": "Group auditors are accepted for services within Singapore, but not from overseas.",
+     "right": false,
+     "why_not": "MAS draws no such distinction."
+    }
+   ],
+   "advice_a": "Yes, if the auditors are independent and competent and the scope is right. Record how the bank satisfied itself.",
+   "advice_b": null,
+   "law": "MAS says that audits by group internal auditors would meet the Notice's requirement if the auditors are sufficiently independent and competent.",
+   "takeaway": "Independence is about the auditor's position, not its employer.",
+   "note": "You can rely on the report whether an outside firm or your group's internal audit team did the work. MAS has said that audits by group internal auditors would meet the Notice's requirement if those auditors are sufficiently independent and competent ({1|MAS response para 14.5}). Coming from within the group, even where the provider is your parent, does not by itself disqualify them. Satisfy yourself on their independence, competence and scope, and record how you reached that view.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS response to feedback on the Notices para 14.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=21",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M108"
+   ],
+   "support": [
+    {
+     "quote": "would meet the requirement for audits in the Notices if the auditors are sufficiently independent and competent.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-09",
+   "pre": "An insurer last filed its outsourcing register with MAS a year ago. Since then its outsourcing arrangements",
+   "a": "have changed in several places",
+   "b": "have not changed at all",
+   "post": ". Should it file again now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A register is filed when it changes, and an unchanged one is confirmed by email.",
+     "right": false,
+     "why_not": "The expectation is submission at least annually."
+    },
+    {
+     "text": "Filing is needed only when MAS writes, so a change makes no difference to it.",
+     "right": false,
+     "why_not": "The Guidelines expect annual submission as well as submission on request."
+    },
+    {
+     "text": "The register is due at least once a year, changed or not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Submit the current register in MAS's template.",
+   "advice_b": null,
+   "law": "The non-bank Guidelines expect an institution to submit its outsourcing register, in MAS's template, at least annually or upon request.",
+   "takeaway": "No change is still a filing.",
+   "note": "File the register now, even if nothing in it has changed. MAS's Guidelines expect you to submit your outsourcing register, in its template, at least annually or upon request ({1|Guidelines para 4.1.1}). Because the expectation runs by the calendar, a year without changes does not excuse you, and several changes do not alter the answer either. Send the current version of the register.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 4.1.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M066"
+   ],
+   "support": [
+    {
+     "quote": "This should include submission of its outsourcing register in the template set out in Annex 4 at least annually or upon request.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-audit-10",
+   "pre": "A payment institution wants independent assurance on a non-material outsourced service. It proposes",
+   "a": "an independent audit",
+   "b": "an independent expert assessment",
+   "post": ". Does the choice meet the Guidelines?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Expert assessments are for technology services, and audits are for everything else.",
+     "right": false,
+     "why_not": "The Guidelines do not divide them by type of service."
+    },
+    {
+     "text": "The Guidelines accept independent audits, expert assessments or both.",
+     "right": true
+    },
+    {
+     "text": "Neither is expected for a service that is not material, so any choice is acceptable.",
+     "right": false,
+     "why_not": "The expectation covers all outsourcing arrangements."
+    }
+   ],
+   "advice_a": "Yes. Pick people with the right skills who are independent of the function, and set the frequency by risk.",
+   "advice_b": null,
+   "law": "The Guidelines say that independent audits and/or expert assessments of all outsourcing arrangements should be conducted, at a frequency that reflects the nature and extent of the risk.",
+   "takeaway": "Independence and skill matter more than the name of the exercise.",
+   "note": "Either route is acceptable. MAS's Guidelines say that independent audits and/or expert assessments of all your outsourcing arrangements should be conducted ({1|Guidelines para 5.9.5}), so an expert assessment can serve as well as an audit, and the service not being material does not take it outside that expectation. Choose people with the right skills who are independent of the function being reviewed, and set how often they look according to the nature and extent of the risk.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.9.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=23",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M078"
+   ],
+   "support": [
+    {
+     "quote": "An institution should ensure that independent audits and/or expert assessments of all its outsourcing arrangements are conducted.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  }
+ ]
+}

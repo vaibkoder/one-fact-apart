@@ -30,6 +30,7 @@
    "advice_b": "Do not rely on the Act. Use the prescribed portal or signed paper, and mark emails \"subject to contract\" meanwhile, since they may already bind.",
    "law": "First Schedule item 3 disapplies Part 2 for contracts for sale of immovable property unless concluded in a prescribed system under s 16U. Civil Law Act s 6(d) requires signed writing, construed on its own terms.",
    "takeaway": "Land takes you off the Act, not necessarily off the hook.",
+   "note": "For the forklifts, conclude by email if the terms are complete, and keep the whole chain in its native form. The industrial unit is different, because a contract to sell land is outside the Act's electronic records provisions unless concluded through a prescribed system ({1}; {2}), so use that or signed paper. Do not assume your emails are harmless: the Civil Law Act asks for signed writing and is read on its own terms ({3}; {4|Joseph Mathew}). Mark them \"subject to contract\" meanwhile.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -93,6 +94,7 @@
    "advice_b": null,
    "law": "Exclusion means Part 2 cannot be relied on. Courts have held that emails can satisfy s 6(d) on its own terms, and that a typed name or header name can sign.",
    "takeaway": "Never advise a client that land emails are harmless because the Act excludes land.",
+   "note": "You may well be bound, whichever of those objections you raise. Saying the Act excludes land only means its electronic records provisions cannot be relied on; it does not mean an email cannot meet the writing and signature rule for land ({1}). Courts have held that emails can satisfy that rule on its own terms, and that a typed name can sign, without any secure signature ({2|Joseph Mathew}; {3|SM Integrated}). So assess the email for writing, signature, terms and intention.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -151,6 +153,7 @@
    "advice_b": "Rely on the Act if the Part 2A conditions on authoritative record, control and integrity are met.",
    "law": "The First Schedule excluded negotiable and transferable instruments until 18 March 2021. From 19 March 2021, a s 16H-compliant electronic record can meet a requirement for a transferable document or instrument.",
    "takeaway": "Check the date of issue before the content of the record.",
+   "note": "The date of issue decides it, so check that first. Negotiable and transferable instruments were excluded from the Act until 18 March 2021 ({2}). For a note issued in February 2021, do not rely on the Act; assess it under the general law and consider reissuing. For one issued in February 2022, you can rely on the electronic record if the conditions on the authoritative record, control and integrity are met ({1}). Meeting reliability conditions alone does not rescue the earlier note.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -205,6 +208,7 @@
    "advice_b": null,
    "law": "First Schedule item 3 disapplies Part 2 unless the contract is concluded in a prescribed system under s 16U with a secure record and a prescribed secure signature applied there.",
    "takeaway": "A better signature does not bring excluded land back into the Act.",
+   "note": "Sign in the prescribed portal or on signed paper, because neither a click signature nor Sign with Singpass brings this sale within the Act. A contract to sell land is excluded unless it is concluded in a prescribed system ({1}), with a secure record and a prescribed secure signature applied there ({2}). A stronger signature used outside that system does not change this. Do not treat what you have already signed as harmless, though, since it may still bind you even without help from the Act.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -258,6 +262,7 @@
    "advice_b": "Do not rely on the Act. Have her sign a written disposition on paper, or use the prescribed system.",
    "law": "CLA s 7(2) requires signed writing to dispose of a subsisting equitable interest. First Schedule item 4 disapplies Part 2 for transfers of interests in immovable property, except PETS dispositions under s 16V.",
    "takeaway": "Ask what the trust property is before relying on an email.",
+   "note": "The answer depends on what the trust holds. Disposing of a subsisting equitable interest needs signed writing ({1}). Where the property is shares in a private company, you can accept her email with her full name, because writing and signature can be met under the Act, so keep the email. Where it is a Singapore apartment, do not rely on the Act, since dispositions of interests in land are excluded unless made in the prescribed system ({2}). Have her sign a written disposition on paper, or use that system.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -316,6 +321,7 @@
    "advice_b": null,
    "law": "Item 3 covers any contract for sale of immovable property, outside s 16U. How it applies to foreign land, and the lex situs, need separate consideration.",
    "takeaway": "Foreign land does not obviously escape the Singapore exclusion.",
+   "note": "Do not rely on the Act's electronic records provisions for either flat. Sign the Singapore law contract in wet ink, and take advice on the law of the place where the land is. The exclusion covers contracts to sell immovable property, unless made under the prescribed system, and its wording sets no territorial limit ({1}). So the London apartment does not obviously escape it. The Act does not say whether the exclusion reaches foreign land, and no authority was located, so the point is not settled.",
    "position": "cautious",
    "open_note": "The Act does not say whether item 3 reaches foreign land, and no authority on the point was located.",
    "cites": [
@@ -364,6 +370,7 @@
    "advice_b": "Rely on s 16U, provided the record is secure and the prescribed signature was applied in the system.",
    "law": "From 19 November 2026, a contract concluded in a prescribed system under s 16U is excepted from First Schedule item 3. Before then, Part 2 could not be relied on.",
    "takeaway": "Date the contract before choosing the rule.",
+   "note": "Check the date the contract was concluded. The exception for land contracts concluded in a prescribed system took effect on 19 November 2026 ({2}). For a contract made on 1 November 2026, do not rely on the Act or on that exception, and look at the Civil Law Act writing requirement on its own terms. For one made on 1 December 2026, you can rely on the exception ({1}), provided the electronic record is secure and the prescribed secure signature was applied in the system.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -417,6 +424,7 @@
    "advice_b": null,
    "law": "Section 4(1) disapplies Part 2 for listed matters. Section 5 preserves agreements about form under Part 2 but does not bring excluded matters within it.",
    "takeaway": "You cannot contract your way into Part 2.",
+   "note": "Use the prescribed system or signed paper for the sale contract, and do not rely on the clause about electronic signatures. A sale of land is a matter the Act's electronic records provisions do not apply to ({1}; {3}), and although parties may agree requirements about form within those provisions, their agreement cannot bring an excluded matter back in ({2}). Your position is the same if the heads of terms say nothing. Whether such a clause affects how the underlying land rule is read has not been addressed by any authority located.",
    "position": "cautious",
    "open_note": "No authority located addresses whether agreement about form affects how the underlying land rule is construed.",
    "cites": [

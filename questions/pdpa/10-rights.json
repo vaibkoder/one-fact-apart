@@ -30,6 +30,7 @@
    "advice_b": "Mask the others, or obtain their consent, before giving her access to her own image.",
    "law": "Access must not reveal another individual's data (s 21(3)(c)). The PDPC's view is this does not apply where an exception would allow disclosure, such as publicly available data; otherwise sever (s 21(5)).",
    "takeaway": "Where it was filmed decides whether to blur.",
+   "note": "For footage from the open walkway, you can give it to her without masking the other shoppers. You must not reveal other people's data, but the Commission's view is that this does not apply where an exception would allow disclosure, and images recorded in a public area are publicly available ({1}; {2|Key Concepts Guidelines}). If it comes from a hired private dining room, mask the others or obtain their consent first, and still give her access to her own image.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -87,6 +88,7 @@
    "advice_b": "Remove the neighbour's identifying details unless the neighbour consents or an exception applies, and give her the rest.",
    "law": "Sections 21(3)(c) and (d), protecting others' data and sources, do not apply to the requester's own user-provided or activity data (s 21(3A)). Otherwise they apply, with severance.",
    "takeaway": "Ask who typed it in.",
+   "note": "If she entered the name herself, include it, unless one of the other access prohibitions applies. The protection for other people's data and for sources does not apply to the requester's own user-provided data ({1}; {2|Key Concepts Guidelines}). If a neighbour entered it in a complaint about her, remove the details that identify the neighbour, unless the neighbour consents or an exception applies, and give her the rest. A complaint about her does not bring the complainant's name with it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -139,6 +141,7 @@
    "advice_b": "Send a written estimate first; you may not charge on the telephone figure.",
    "law": "An organisation must not charge an access fee unless it has given a written estimate, and must notify any higher fee in writing (reg 7(2)).",
    "takeaway": "No written estimate, no fee.",
+   "note": "If you have given the applicant a written estimate, you may charge a reasonable fee and wait for agreement before responding. If you have only quoted a figure by telephone, send the estimate in writing before you go further, because you may not charge without it ({1}). Telling the applicant before work starts is not enough on its own. If the fee later turns out to be higher than your estimate, notify that higher figure in writing as well ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -185,6 +188,7 @@
    "advice_b": "Make the correction without any fee.",
    "law": "A reasonable fee may be charged for access (reg 7(1)); no fee may be charged for complying with the correction obligation (reg 7(4)).",
    "takeaway": "Charge to show, never to fix.",
+   "note": "Charge for the copy of her file if you wish, but not for correcting her date of birth. For access you may charge a reasonable fee, having given her a written estimate first ({1|PDP Regulations reg 7(1)}; {2|Key Concepts Guidelines}). For correction no fee may be charged for complying, whatever it costs you and even if you give an estimate ({1|reg 7(4)}). Both are statutory rights, so what separates them is simply how the regulations treat the charge.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -237,6 +241,7 @@
    "advice_b": "Decline to alter the derived score; still check and correct any wrong underlying facts.",
    "law": "Derived personal data is excluded from the correction requirement (Sixth Schedule para 1(f)). The access exceptions in the Fifth Schedule do not list derived data as such.",
    "takeaway": "She may see it without being able to rewrite it.",
+   "note": "If she wants to see the score, provide it, subject to any access exception or prohibition that applies, because the access exceptions do not list derived data as such ({2}). If she wants it changed, you may decline to alter it, since derived personal data is excluded from the correction requirement ({1}; {3}). Do not stop there, though. Check the underlying facts that went into the score and correct any that are wrong.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -294,6 +299,7 @@
    "advice_b": "You need not alter the opinion; annotate the request and any factual errors beneath it separately.",
    "law": "An organisation must correct errors unless satisfied on reasonable grounds otherwise; it need not alter a professional or expert opinion (s 22(6)). Unmade corrections are annotated (s 22(5)).",
    "takeaway": "Facts are corrected; opinions are annotated.",
+   "note": "A wrong visit date is a matter of fact, so check it, correct it if it is wrong, and send the correction to recipients that need it. You may decline only if you are satisfied on reasonable grounds that no correction should be made. The doctor's opinion on fitness is different, because the Act does not require you to alter a professional or expert opinion ({1}). Record the correction the patient asked for against it, and deal separately with any factual errors underlying it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -341,6 +347,7 @@
    "advice_b": "No statutory duty to send it; consider accuracy and service reasons for doing so anyway.",
    "law": "Corrected data goes to every organisation it was disclosed to within a year before the correction, unless that organisation does not need it (s 22(2)(b)).",
    "takeaway": "Count back one year from the correction.",
+   "note": "If you disclosed the old address to the partner eight months before making the correction, send it the new one, since it still needs the data. If the disclosure was fourteen months earlier, you have no statutory duty to send it, because the onward notification duty reaches back only one year before the correction ({1}). You may still think it sensible to send it for accuracy and service reasons. The customer does not have to ask for recipients to be told.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -388,6 +395,7 @@
    "advice_b": "Do not tell her of that disclosure.",
    "law": "An organisation must not inform an individual that it disclosed data to a prescribed law enforcement agency without consent under the Act or other written law (s 21(4)).",
    "takeaway": "Police disclosures stay out of the access answer.",
+   "note": "If the disclosure went to your external auditors, include it in your answer, naming the recipient or the purpose as appropriate. If it went to a prescribed law enforcement agency without consent, do not tell her about it. The Act forbids you to inform an individual of such a disclosure ({1}; {2|Key Concepts Guidelines}). That silence is specific to those agencies, so do not leave out other disclosures merely because they were made without consent.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -440,6 +448,7 @@
    "advice_b": "You may decline as unreasonably burdensome; invite him to narrow it, and preserve what you refuse.",
    "law": "Access need not be provided for a request whose burden or expense would be unreasonable or disproportionate to the individual's interests (Fifth Schedule para 1(j)(ii)).",
    "takeaway": "Proportionality limits the search, not the right to ask.",
+   "note": "If he asks for a named hour last Tuesday, search for it and give it to him, applying the access prohibitions and masking or removing what must not be shown. If he wants every visit in the past year, you may decline where the burden or expense would be unreasonable or disproportionate to his interests ({1}; {2|Key Concepts Guidelines}). Invite him to narrow the request, and preserve whatever you refuse. Offering to pay a fee does not remove that exception.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -492,6 +501,7 @@
    "advice_b": "Within 30 days, tell the applicant in writing when you will respond, and still move as fast as reasonably possible.",
    "law": "If unable to respond within 30 days, the organisation must within that time inform the applicant in writing when it will respond, without relaxing the duty to act as soon as reasonably possible (reg 5).",
    "takeaway": "Miss day 30 only with a written date given before it.",
+   "note": "For a three-week turnaround, simply respond as soon as reasonably possible; you do not need to send a notice about timing. For seven weeks, tell the applicant in writing, within the first 30 days, when you will respond ({1}). A response after 30 days is allowed if that notice is given in time. The notice does not buy you leisure, however, because you must still respond as fast as reasonably possible.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -538,6 +548,7 @@
    "advice_b": null,
    "law": "The organisation must give information on how data has been or may have been disclosed within a year. The PDPC accepts an accurate standard list of possible third parties, individually named.",
    "takeaway": "May have been is wide enough for a named standard list.",
+   "note": "A list of all possible recipients can be an acceptable answer, just like a list of those who received her data, provided you keep it accurate and current. The Act asks how her data has been or may have been disclosed within the past year ({1}), and the Commission accepts in many cases an accurate standard list of possible third parties ({2|Key Concepts Guidelines}). It expects each organisation to be named, not just a category such as insurers.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -589,6 +600,7 @@
    "advice_b": null,
    "law": "The PDPC notes that the Act does not expressly require a reason for access; organisations may ask for particulars and consider purpose when choosing the form of access.",
    "takeaway": "No reason is not a ground to refuse.",
+   "note": "Process the request whether or not she says why she wants the records. Verify her identity, clarify the scope if you need to, and respond. The Commission notes that the Act does not expressly require a reason for access ({1}; {3|Key Concepts Guidelines}), so do not hold the request back until one arrives. A request must be in writing with enough detail to act on ({2}). You may consider her purpose when choosing how to give access.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -645,6 +657,7 @@
    "advice_b": null,
    "law": "Where access to personal data is refused, a complete and accurate copy must be preserved for not less than the prescribed period, at least 30 days, longer if review is sought (s 22A, reg 8).",
    "takeaway": "Refuse, then preserve.",
+   "note": "Stop the routine deletion of those records now and keep a complete, accurate copy. It does not matter whether you refused because of legal privilege or commercial confidence. Once you refuse access to personal data, you must preserve a copy for at least the prescribed period, which is not less than 30 days, and longer if she seeks a review ({1|PDPA ss 21(2), 22A}; {2|PDP Regulations reg 8}). So do not wait for a review application before suspending deletion.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -698,6 +711,7 @@
    "advice_b": null,
    "law": "The PDPC's view is that access applies equally to personal data in unstructured forms such as emails, subject to the statutory exceptions, including unreasonable burden.",
    "takeaway": "Inbox data is still data.",
+   "note": "Search for her data and provide it, whether it sits in your customer database or in old staff emails, subject to the exceptions, which include a burden that would be unreasonable or disproportionate. The duty covers personal data in your possession or control ({1}), and the Commission's view is that it applies equally to unstructured forms such as emails ({2|Key Concepts Guidelines}). Emails written by staff are not outside her request on that account.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -750,6 +764,7 @@
    "advice_b": null,
    "law": "Retention must cease, or identifiers be removed, once no purpose or legal or business need remains. The PDPC says data archived or with limited access is still retained.",
    "takeaway": "Archiving is not deleting.",
+   "note": "Moving the files into a restricted archive or an inactive folder is not enough. Destroy them, or remove the identifiers so that the data is anonymised. Once no purpose and no legal or business need remains, you have to stop retaining the data or take out what identifies people ({1}), and the Commission says archived or access-limited data is still retained ({2|Key Concepts Guidelines}). Keeping the files securely does not justify holding them in case of later need.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -801,6 +816,7 @@
    "advice_b": null,
    "law": "A request must be in writing with sufficient detail and may be sent to the data protection officer's published contact, under the Interpretation Act, or in another acceptable way. The PDPC includes the registered office.",
    "takeaway": "Do not reject a request for arriving by the wrong door.",
+   "note": "Treat the request as received and start on it, whether it came to your data protection officer's published email or by post to your registered office. Log the date for your response timeline. A written request with enough detail may be sent to the officer's published contact, in a way allowed under the Interpretation Act, or in another acceptable way ({1}), and the Commission includes the registered office ({2|Key Concepts Guidelines}). Do not insist on your own form.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -856,6 +872,7 @@
    "advice_b": null,
    "law": "An individual may request personal data in the organisation's possession or control; the one-year limit applies to information about use and disclosure.",
    "takeaway": "If you still hold it, he can still ask for it.",
+   "note": "Answer it, even though the customer left two years ago. Provide the account data still in your possession or under your control, subject to the exceptions ({1}), because the right attaches to the data you hold and not to a continuing relationship. The one-year limit you may be thinking of applies to information about how data has been used and disclosed. It does not make a former customer's right to the data itself lapse.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -902,6 +919,7 @@
    "advice_b": "The accuracy duty is not engaged by that; review whether retention is still justified.",
    "law": "An organisation must make a reasonable effort to ensure data is accurate and complete if likely to be used for a decision affecting the individual or disclosed to another organisation.",
    "takeaway": "Check before you decide or pass on.",
+   "note": "Before you use the records to set credit limits, make a reasonable effort to confirm that they are accurate and complete, because you are about to make a decision that affects those customers ({1}). If they will only sit untouched in an archive and go to nobody, that duty is not engaged by keeping them there. In that case, turn to whether you are still justified in retaining them at all.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -948,6 +966,7 @@
    "advice_b": null,
    "law": "Section 23 covers data collected by or on behalf of an organisation that is likely to be disclosed to another organisation.",
    "takeaway": "An agent's figures are your responsibility before you pass them on.",
+   "note": "Make a reasonable effort to check that the payment history is accurate and complete before you send it, whether your own staff or your managing agent compiled it. The accuracy duty covers data collected by you or on your behalf that is likely to be disclosed to another organisation ({1}). So you cannot leave it with the agent. Nor does it help that you are making no decision about the tenant, because the disclosure is enough.",
    "position": "settled",
    "open_note": null,
    "cites": [

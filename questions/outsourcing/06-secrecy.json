@@ -1,0 +1,443 @@
+{
+ "topic": "secrecy",
+ "title": "Customer information and secrecy",
+ "blurb": "When data counts as customer information, and who may receive it.",
+ "questions": [
+  {
+   "id": "outsourcing-secrecy-01",
+   "pre": "A bank sends its vendor customer records in a securely encrypted file. The key is held",
+   "a": "only by the bank",
+   "b": "by the bank and the vendor",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Encrypted records are always customer information, and sharing a key is a separate offence.",
+     "right": false,
+     "why_not": "Secure encryption takes them outside the definition if the recipient cannot decrypt."
+    },
+    {
+     "text": "Encryption ends secrecy in both, but a shared key means the vendor must be audited.",
+     "right": false,
+     "why_not": "It does not end secrecy where the vendor can read the data."
+    },
+    {
+     "text": "Encrypted records remain customer information for a recipient that can decrypt them.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not treat it as disclosing customer information, provided the encryption is secure. Keep the key away from the vendor.",
+   "advice_b": "Treat it as disclosure of customer information. Apply the safeguards and contract terms in full.",
+   "law": "MAS says that securely encrypted information not referable to a named customer is not customer information under the Notices. If the recipient is able to decrypt it, it is.",
+   "takeaway": "Follow the key, not the padlock.",
+   "note": "Who can unlock the file is what matters here. If only your bank holds the key and the encryption is secure, you need not treat the transfer as a disclosure of customer information, so keep the key away from the vendor. But if the vendor holds the key too, it can read the records, and MAS treats what it receives as customer information ({1|MAS response para 12.4}). You then have to apply the safeguards and contract terms in full.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS response to feedback on the Notices para 12.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M105"
+   ],
+   "support": [
+    {
+     "quote": "where a recipient receives encrypted customer information and is able to decrypt the information, the information disclosed to that recipient will be considered “customer information”.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-secrecy-02",
+   "pre": "A bank gives a due diligence vendor details about people who are",
+   "a": "existing account holders",
+   "b": "applicants who are not yet customers",
+   "post": ". It asks which confidentiality rules apply to those details.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Applicants consented by applying, so their details may be shared without safeguards.",
+     "right": false,
+     "why_not": "Applying is not general consent, and safeguards are still expected."
+    },
+    {
+     "text": "Applicants are protected more strictly, because no contract yet limits the bank's use.",
+     "right": false,
+     "why_not": "The Notices are narrower for them, not stricter."
+    },
+    {
+     "text": "MAS does not treat potential customers' details as customer information under the Notices.",
+     "right": true
+    }
+   ],
+   "advice_a": "Apply bank secrecy and the Notice's customer information requirements.",
+   "advice_b": "The Notice's customer information rules do not apply, but apply the PDPA and sensible controls.",
+   "law": "MAS's view is that potential customers are not customers under the Notices and their information is not customer information. Banks should still safeguard it and check other laws such as the PDPA.",
+   "takeaway": "Not yet a customer still means personal data.",
+   "note": "Whether these people are already your customers decides which rules you apply. For existing account holders, apply bank secrecy and the Notice's requirements on customer information. For applicants who are not yet customers, MAS does not treat their details as customer information, so those requirements do not reach them ({1|MAS response para 12.6}). That is not a free pass, though. You should still safeguard their details, and you need to check other laws, such as the PDPA, before handing anything to the vendor.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS response to feedback on the Notices para 12.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=19",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M106"
+   ],
+   "support": [
+    {
+     "quote": "Potential customers and information of potential customers would not be considered “customers” and “customer information” respectively in the Notices.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-secrecy-03",
+   "pre": "A bank outsources card statement printing and will send account details directly to the printer. The customers",
+   "a": "have consented in writing",
+   "b": "have not been asked",
+   "post": ". May the bank disclose the details to the printer?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Third Schedule permits disclosure to the outsourced provider itself.",
+     "right": true
+    },
+    {
+     "text": "Consent is needed for deposit details, but card details are outside bank secrecy.",
+     "right": false,
+     "why_not": "Card account details are customer information, and the exception does not turn on consent."
+    },
+    {
+     "text": "Customers are taken to consent when they open accounts, so there is no need to ask.",
+     "right": false,
+     "why_not": "The basis is the statutory exception, not deemed consent."
+    }
+   ],
+   "advice_a": "Yes. Rely on the outsourcing exception, meet MAS's conditions and disclose only what the printer needs.",
+   "advice_b": null,
+   "law": "Item 3 of Part 2 of the Third Schedule permits disclosure solely in connection with outsourced operational functions, to the person engaged to perform them, subject to MAS's conditions.",
+   "takeaway": "The direct provider needs no consent. The next one down does.",
+   "note": "You may send the printer the account details whether or not your customers have consented. Disclosure to a provider engaged to perform your outsourced operational functions is permitted, provided it is solely in connection with those functions and MAS's conditions are met ({1|Third Schedule, Part 2, item 3}). MAS has confirmed that disclosure to a contractor you engage directly continues to be allowed ({2|MAS FAQ, A1}). Missing consent therefore does not stop you. Card details are still customer information, so send only what the printer needs.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Banking Act 1970, Third Schedule, Part 2, item 3",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=Sc3-#Sc3-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M009",
+    "M086"
+   ],
+   "support": [
+    {
+     "quote": "Disclosure is solely in connection with the performance of operational functions of the bank where such operational functions have been out-sourced.",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "the disclosure of customer information to any contractor directly engaged by the bank (i.e. a service provider) to perform outsourced functions continues to be allowed",
+     "from": "faq_notices.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-secrecy-04",
+   "pre": "A card processing vendor holds customer records that a bank disclosed to it under an outsourcing. For its own product research, it wants to share them with",
+   "a": "its sister company",
+   "b": "an unrelated analytics firm",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Sharing in a group is allowed if the sister company signs the same confidentiality terms.",
+     "right": false,
+     "why_not": "A confidentiality agreement does not create an exception to the Act."
+    },
+    {
+     "text": "The Act bars the recipient from passing it on, even to a group company.",
+     "right": true
+    },
+    {
+     "text": "Vendors are bound only by contract, so the bank's contract should be checked first.",
+     "right": false,
+     "why_not": "Section 47(5) binds the recipient directly, on pain of a criminal penalty."
+    }
+   ],
+   "advice_a": "Do not share them. The vendor itself would commit an offence.",
+   "advice_b": null,
+   "law": "Section 47(5) of the Banking Act bars a person who receives customer information under Part 2 of the Third Schedule from disclosing it to anyone else, except as that Schedule authorises or a court orders.",
+   "takeaway": "Bank secrecy travels with the data.",
+   "note": "The vendor must not share these records for its research, whether with its sister company or with the analytics firm. Someone who receives customer information under the outsourcing exception may not pass it to anyone else unless the Third Schedule authorises it or a court orders it ({1|Banking Act s 47(5)}). Belonging to the same group does not change that, and neither does a confidentiality undertaking from the recipient. The bar binds the vendor itself, so a disclosure would be an offence on its part, whatever your contract says.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Banking Act 1970 s 47(5)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47-#pr47-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M002"
+   ],
+   "support": [
+    {
+     "quote": "must not, at any time, disclose the customer information or any part of the customer information to any other person, except as authorised under that Schedule or if required to do so by an order of court.",
+     "from": "banking_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-secrecy-05",
+   "pre": "A vendor that processed a bank's customer records wants to name some of those customers in a sales pitch. Its contract with the bank",
+   "a": "is still running",
+   "b": "ended last year",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The duty ends with the contract, but the PDPA then takes over for individuals' records.",
+     "right": false,
+     "why_not": "The Banking Act duty itself continues."
+    },
+    {
+     "text": "The statutory duty of secrecy continues after the engagement ends.",
+     "right": true
+    },
+    {
+     "text": "The duty lasts for the period that the contract states, or a year if it is silent.",
+     "right": false,
+     "why_not": "The Act sets no such period."
+    }
+   ],
+   "advice_a": "Do not use them. The duty of secrecy still binds the vendor, and it should not keep the records after exit unless an exception applies.",
+   "advice_b": null,
+   "law": "Under section 47(5) and (7)(b) of the Banking Act, a person who received customer information under Part 2 of the Third Schedule must keep it secret, and the obligation continues after the engagement ends.",
+   "takeaway": "The contract ends. The secrecy does not.",
+   "note": "The vendor must not name any of those customers, whether its contract with you is still running or ended last year. The duty of secrecy continues after the engagement ceases ({1|Banking Act s 47(7)(b)}), so the bar on passing customer information to others still applies ({2|s 47(5)}). The end of the contract does not release the records for a sales pitch. The vendor also should not be keeping them after exit unless an exception applies, so that is worth checking now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Banking Act 1970 s 47(7)(b)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47-#pr47-",
+     "kind": "act"
+    },
+    {
+     "label": "Banking Act 1970 s 47(5)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47-#pr47-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M003",
+    "M002"
+   ],
+   "support": [
+    {
+     "quote": "continues after the termination or cessation of the officer’s or other person’s appointment, employment, engagement or other capacity",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "must not, at any time, disclose the customer information or any part of the customer information to any other person, except as authorised under that Schedule or if required to do so by an order of court.",
+     "from": "banking_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-secrecy-06",
+   "pre": "A bank must tell its provider in writing about their confidentiality obligations. It plans to do so",
+   "a": "in a separate letter",
+   "b": "in a clause of the outsourcing agreement",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Notice requires writing and leaves the bank to choose how to give it.",
+     "right": true
+    },
+    {
+     "text": "A separate letter is required, because a contract clause binds only while it is in force.",
+     "right": false,
+     "why_not": "MAS has said that the agreement can carry the notice."
+    },
+    {
+     "text": "Either works for a local provider, but an overseas one must sign an acknowledgement.",
+     "right": false,
+     "why_not": "The Notice does not require a signed acknowledgement."
+    }
+   ],
+   "advice_a": "Either is fine. Cover the bank's duty, the provider's own duty and, for work abroad, local customer information laws.",
+   "advice_b": null,
+   "law": "Notice 658 requires written notice of the bank's and the provider's confidentiality obligations. MAS says that banks may decide how to give it, for example in the outsourcing agreement.",
+   "takeaway": "Any written form will do, if it says all that it must.",
+   "note": "Use whichever you prefer, because both count as writing. The Notice requires you to tell the provider in writing about the confidentiality obligations ({1|Notice 658 para 8.1(a)}), and MAS has said that you may decide how to do it, for example by building it into the outsourcing agreement ({2|MAS response para 13.4}). What matters is the content. Cover your own duty, the provider's own duty under the Act and, where the work is done abroad, the local laws on customer information.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 8.1(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=11",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 13.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=20",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M032",
+    "M107"
+   ],
+   "support": [
+    {
+     "quote": "the service provider’s obligation to keep customer information confidential under the Act",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "such as by incorporating it in their outsourcing agreements.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-secrecy-07",
+   "pre": "For an academic paper, a bank wants to give a university researcher a table of deposit balances",
+   "a": "by product, with no customers identifiable",
+   "b": "by customer, with names shown",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Balances are deposit information, which is protected even when no one can be identified.",
+     "right": false,
+     "why_not": "The deposit limb also requires information referable to a named person."
+    },
+    {
+     "text": "Information that cannot be referred to a named customer is outside the definition.",
+     "right": true
+    },
+    {
+     "text": "Product totals are confidential to the bank, so both need the customers' consent.",
+     "right": false,
+     "why_not": "The bank's own confidential figures do not need customers' consent."
+    }
+   ],
+   "advice_a": "Share it under ordinary confidentiality terms, after checking that no small group can be picked out.",
+   "advice_b": "Do not send it. Remove the names first, or get the customers' written permission.",
+   "law": "Customer information does not include information that is not referable to any named customer or group of named customers. Otherwise section 47 bars disclosure unless the Act provides for it, for example with the customer's written permission.",
+   "takeaway": "Take out the names before you need an exception.",
+   "note": "You can give the researcher the product table, but not the list with names unless the customers permit it in writing. Bank secrecy bars disclosure of customer information except as the Act provides ({1|Banking Act s 47(1)}). Figures that cannot be referred to any named customer or group fall outside that term ({2|MAS response para 12.4}), so share the totals under ordinary confidentiality terms after checking that no small group can be picked out. For the named balances, remove the names first, or obtain written permission ({3|Third Schedule, Part 1, item 1}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Banking Act 1970 s 47(1)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47-#pr47-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 12.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=18",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Banking Act 1970, Third Schedule, Part 1, item 1",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=Sc3-#Sc3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M001",
+    "M105",
+    "M010"
+   ],
+   "support": [
+    {
+     "quote": "Customer information must not, in any way, be disclosed by a bank in Singapore or any of its officers to any other person except as expressly provided in this Act.",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "where a recipient receives encrypted customer information and is able to decrypt the information, the information disclosed to that recipient will be considered “customer information”.",
+     "from": "response_2025.txt"
+    },
+    {
+     "quote": "Disclosure is permitted in writing by the customer or, if he or she is deceased, his or her appointed personal representative.",
+     "from": "banking_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-secrecy-08",
+   "pre": "A fund manager sends a vendor customer data that the vendor cannot decrypt. It was encrypted with",
+   "a": "a well-established international standard",
+   "b": "an untested method written in-house",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "In-house encryption is safer, because no outsider knows how the method works.",
+     "right": false,
+     "why_not": "MAS looks for algorithms that outside experts have tested."
+    },
+    {
+     "text": "MAS looks for recognised, tested encryption before data counts as secure.",
+     "right": true
+    },
+    {
+     "text": "Encryption is ignored for fund managers, since the exclusion was written for banks.",
+     "right": false,
+     "why_not": "The non-bank definition contains the exclusion."
+    }
+   ],
+   "advice_a": "Treat it as outside the definition if identities cannot readily be inferred, and record the standard used.",
+   "advice_b": "Treat it as customer information and apply the safeguards, or encrypt it again with a recognised standard.",
+   "law": "The non-bank Guidelines exclude data encrypted securely so that identities cannot readily be inferred. MAS's FAQ expects algorithms of well-established international standards that experts have scrutinised or official or professional bodies have approved.",
+   "takeaway": "Encryption counts only if it would stand up to experts.",
+   "note": "The strength of the method decides this, not merely the fact that the file was encrypted. MAS expects algorithms of well-established international standards that experts have scrutinised or official or professional bodies have approved ({1|MAS FAQ on the Outsourcing Guidelines, Q4}). If yours meets that and identities cannot readily be inferred, the data falls outside customer information ({2|Guidelines para 3.1}), and you should record the standard used. An untested method written in-house does not give you that comfort, so apply the safeguards or encrypt the data again with a recognised standard.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on the Outsourcing Guidelines, Q4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-on-mas-guidelines-on-outsourcing.pdf#page=1",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks), para 3.1, customer information",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M098",
+    "M064"
+   ],
+   "support": [
+    {
+     "quote": "Institutions are expected to adopt encryption algorithms that are of well-established international standards",
+     "from": "faq_guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "does not include any information that is public, anonymised, or encrypted in a secure manner such that the identities of the customers cannot be readily inferred",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  }
+ ]
+}

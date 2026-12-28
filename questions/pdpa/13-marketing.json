@@ -30,6 +30,7 @@
    "advice_b": "Treat it as a specified message: check the register first or obtain clear consent.",
    "law": "A message is specified if one of its purposes is promotional. A message whose sole purpose is market research or a survey is excluded.",
    "takeaway": "One pitch turns a survey into marketing.",
+   "note": "If your text only asks households for survey answers, it can fall outside the marketing rules, because a message whose sole purpose is market research or a survey is excluded ({1|PDPA Eighth Schedule}). Keep it pure, and keep your basis for using the personal data as a separate matter. If the same text also pitches an upgrade, treat it as a specified message. One promotional purpose is enough, so check the register first or obtain clear consent before it goes out.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -77,6 +78,7 @@
    "advice_b": "Remove the offer, unless you have her clear, evidenced consent.",
    "law": "A message solely to facilitate, complete or confirm a transaction previously agreed is excluded. An added promotion can make it a specified message.",
    "takeaway": "Keep service texts clean.",
+   "note": "A text that only confirms her booking can go, even though her number is on the register. A message sent solely to facilitate, complete or confirm a transaction she has already agreed to is excluded ({1|PDPA Eighth Schedule para 1(1)(d)}). If you add a hotel discount, confirming the booking is no longer the sole purpose, and the message can become a specified one. Her being an existing customer does not help with that. Take the offer out unless you have her clear, evidenced consent.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -124,6 +126,7 @@
    "advice_b": "Do not call without a register check or clear consent.",
    "law": "Messages sent to an organisation, other than an individual acting personally or domestically, for any purpose of the receiving organisation are excluded.",
    "takeaway": "Ask whose purpose the pitch serves.",
+   "note": "The toner call can fall within the exclusion for business recipients, so confine it to the firm's own purposes. That exclusion covers messages sent to an organisation for any purpose of that organisation ({1|PDPA Eighth Schedule para 1(1)(g)}). A personal holiday club is different, because it is offered to the purchasing manager for personal enjoyment and not for anything the firm does. Do not make that call without a register check or clear consent. The work number does not settle it, since what matters is whose purpose the pitch serves.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -171,6 +174,7 @@
    "advice_b": null,
    "law": "The business recipient exclusion covers messages for the receiving organisation's purposes, not offers to an individual acting in a personal capacity.",
    "takeaway": "Whose phone is not the test.",
+   "note": "Check the register before you send, or get clear and evidenced consent first, whichever phone you text. The offer is for a loan on her own flat, so it reaches her in a personal capacity. The business recipient exclusion covers messages for the receiving organisation's purposes, and this is not one ({1|PDPA Eighth Schedule para 1(1)(g)}). A company-issued phone therefore does not take you outside the duty not to send to a listed number without valid confirmation or consent ({2|s 43}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -223,6 +227,7 @@
    "advice_b": "Do not send without a register check or clear consent.",
    "law": "A message sent during an ongoing relationship whose sole purpose relates to the subject matter of that relationship is excluded.",
    "takeaway": "The relationship covers its own subject, not its partners' wares.",
+   "note": "You can text her about changes to the class timetable without a register check, provided the message stays on that subject only. A message sent during an ongoing relationship is excluded where its sole purpose relates to the subject matter of that relationship ({1|PDPA Eighth Schedule para 1(1)(e)}). A partner's insurance plan is not part of her gym membership, however useful you think she may find it. Do not send that one unless you have checked the register or have her clear consent.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -270,6 +275,7 @@
    "advice_b": "Check the register or obtain clear consent before sending.",
    "law": "Part 9 applies to a specified message addressed to a Singapore telephone number. Personal data rules apply separately to email.",
    "takeaway": "The register is about numbers, not inboxes.",
+   "note": "If you use her email address, the Do Not Call rules do not apply, because they reach specified messages addressed to Singapore telephone numbers ({1|PDPA s 38}). That does not clear the email altogether. You still need to settle your basis for using her personal data and check any other rules. If you text her Singapore mobile number instead, check the register or obtain clear consent before sending. Her not having objected gives you no free first approach by text.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -316,6 +322,7 @@
    "advice_b": "Stop within the prescribed period and suppress her number.",
    "law": "Adding a number to the register is not a withdrawal of consent already given. The subscriber may withdraw consent by notice at any time.",
    "takeaway": "The register does not speak to you; the customer does.",
+   "note": "If she has only added her number to the register, you may keep texting her on the consent she gave. Adding a number is not treated as withdrawing consent already given, and her registration does not override it ({1|PDPA s 47}). If she tells you to stop, that is different, because she may withdraw at any time by notice to you. You then need to stop within the prescribed period and suppress her number. Written consent does not take that right away.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -363,6 +370,7 @@
    "advice_b": "Do not rely on it; get evidenced consent before calling.",
    "law": "A sender does not breach the register duty if the subscriber or user gave clear and unambiguous consent evidenced in written or other accessible form.",
    "takeaway": "If you cannot show it, do not rely on it.",
+   "note": "With the signed enquiry form, you can make the call within the terms she consented to, and you should keep the form where you can retrieve it. Her registration does not stop you, because clear and unambiguous consent that is evidenced in written or other accessible form answers the register duty ({1|PDPA s 43(4)}). If the yes was only spoken and nothing records it, do not rely on it. Get evidenced consent before next week's call, not during or after it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -409,6 +417,7 @@
    "advice_b": "Unbundle it; consent forced this way is not validly given.",
    "law": "A person must not require consent to specified messages beyond what is reasonable as a condition of supply; such consent is not validly given.",
    "takeaway": "No sale should be hostage to a marketing tick.",
+   "note": "A separate optional box is a sound way to do this. You can rely on it where the buyer has ticked it, as long as you keep the evidence and honour any withdrawal. If agreeing to calls is required to complete the purchase, separate it out before you rely on it. You cannot require marketing consent beyond what is reasonable as a condition of supply, and consent obtained that way is not validly given ({1|PDPA s 46(1)}). The buyer going ahead with the sale does not cure it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -455,6 +464,7 @@
    "advice_b": "Do not call those listed on that basis; the statement rules out consent.",
    "law": "Consent obtained by false or misleading information about the sending of the message, or deceptive practices, is not validly given.",
    "takeaway": "The stated use is the consented use.",
+   "note": "If the form said the numbers would be used for promotional calls as well as the draw, your staff can call those who clearly consented, within those terms, and you should keep the evidence. If it said they were only for telling winners, do not make sales calls on the strength of it. Consent obtained by false or misleading information about the sending of a message is not validly given ({1|PDPA ss 43(4), 46(2)}). Entering a draw does not supply the missing consent.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -501,6 +511,7 @@
    "advice_b": "Check again before sending; that confirmation is stale.",
    "law": "A sender needs valid confirmation when sending. The DNC regulations set a 21-day validity period for checks.",
    "takeaway": "Diarise the check date, not the campaign date.",
+   "note": "A check made ten days before sending still holds, so you may send, identifying your firm and giving a contact. You need valid confirmation at the time of sending that the number is not listed ({1|PDPA s 43(1)–(2)}), and a result stays valid for 21 days ({2|DNC Guidelines, pp 22–24}; {3|DNC Regulations regs 15–17A}). A check made thirty days before is stale, so run it again before anything goes out. A clear result does not last until you hear that the number has been listed.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -562,6 +573,7 @@
    "advice_b": "Treat it as a likely breach: stop, investigate and fix suppression.",
    "law": "After a withdrawal notice, the sender and its agents must cease sending after the prescribed period, which the regulations set at 21 days.",
    "takeaway": "Twenty-one days is the outer edge, not a target.",
+   "note": "A promotion that reaches her five days after she withdrew may still be within the period the law allows, but confirm that her number is being suppressed. You and your agents must stop after the prescribed period ({1|PDPA s 47(3)}), which the regulations set at 21 days ({2|DNC Regulations}). If one reaches her sixty days later, treat it as a likely breach. Stop, find out what happened and fix the suppression. A campaign that was already scheduled does not buy you any extra time.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -618,6 +630,7 @@
    "advice_b": null,
    "law": "\"Send\" includes causing or authorising the sending of a message; a sender is a person who does any of these.",
    "takeaway": "Outsourcing the send does not outsource the duty.",
+   "note": "Hold these texts until the numbers have been checked against the register or you have consent, and control any agency by contract. Using an agency does not move the duty off you. Sending includes causing or authorising a message to be sent, so you are a sender whether your own staff press the button or an agency does ({1|PDPA ss 36, 43}). It also makes no difference that you did not approve the exact wording, because authorising the sending is enough.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -665,6 +678,7 @@
    "advice_b": "Act now: it risks being deemed to have authorised them.",
    "law": "One who authorises another to promote its goods is deemed to authorise resulting messages, unless it takes reasonable steps to stop them.",
    "takeaway": "Act on complaints, and keep proof.",
+   "note": "Where you take reasonable steps to stop the reseller's texts, you are treated as not having authorised them, so keep a record of what you did. If you ignore the complaints, act now. Having given a general authority to promote your goods, you risk being deemed to have authorised the resulting messages ({1|PDPA s 37(3)–(4)}). The fact that the reseller chooses what to send does not protect you by itself.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -711,6 +725,7 @@
    "advice_b": null,
    "law": "Part 9 applies to a specified message to a Singapore number where the sender is in Singapore when it is sent, or the recipient is when it is accessed.",
    "takeaway": "One end in Singapore will do.",
+   "note": "Treat the Do Not Call rules as applying in both situations, and check the register or obtain consent before you send. The rules reach a marketing message to a Singapore number where the sender is in Singapore when it is sent, or where the recipient is in Singapore when it is accessed ({1|PDPA s 38}). So sending from abroad does not help you if the reader is here, and a recipient who is overseas does not help if you are sending from Singapore.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -757,6 +772,7 @@
    "advice_b": null,
    "law": "Applicable purposes include offering to supply services and advertising or promoting services or a supplier.",
    "takeaway": "Free is still promotion.",
+   "note": "Do not text those registered numbers without consent, whether you are inviting them to the paid course or the free seminar. Advertising or promoting your services, or yourself as a supplier, is enough to make the message a specified one ({1|PDPA s 37 and Tenth Schedule}). Charging nothing does not change that, because the seminar is there to showcase what you sell. Calling it educational does not turn it into research either, since that exclusion covers only messages sent solely for research or surveys.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -803,6 +819,7 @@
    "advice_b": null,
    "law": "A person must not send, cause or authorise applicable messages to numbers obtained by dictionary attack or address-harvesting software, where there is a Singapore link.",
    "takeaway": "Generated lists are out, clean or not.",
+   "note": "Stop these texts, even if you screen the numbers against the register first. Where there is a Singapore link, you must not send, cause or authorise marketing messages to numbers produced by a dictionary attack or address-harvesting software ({1|PDPA ss 48A–48B}). That ban stands apart from the register duty, so removing listed numbers does not cure it. It also does not matter whether the combinations your software builds turn out to be real numbers. The problem is how the list was made.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -850,6 +867,7 @@
    "advice_b": "Advise her of personal exposure: the officer carve-out applies.",
    "law": "Section 43(1) does not apply to an employee acting in good faith under instructions, save an officer who knew of the listing and consented, connived or was neglectful.",
    "takeaway": "Rank plus knowledge removes the shield.",
+   "note": "If she is a junior marketing assistant who sent these in good faith on your instructions, she has a defence, although your company remains exposed. If she is a director who knew the numbers were listed, tell her that she is personally at risk. The protection for employees does not extend to an officer who knew of the listing and consented, connived or was neglectful ({1|PDPA s 48}). So your instruction is not a complete answer for someone of that rank who approved or sent the messages.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -896,6 +914,7 @@
    "advice_b": null,
    "law": "A person must not send a specified message to a Singapore number without valid confirmation that it is not listed, unless consent applies.",
    "takeaway": "One unlawful text is still unlawful.",
+   "note": "Check the register, or get clear consent, before you text even that one parent. You must not send a marketing message to a Singapore number without valid confirmation that it is not listed, unless consent applies ({1|PDPA s 43(1), (4)}). There is no minimum volume, so a list of one is treated in the same way as a list of five thousand. Nor can you send first and simply stop if the parent asks, because the check has to come before the message goes.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -942,6 +961,7 @@
    "advice_b": null,
    "law": "Sending includes making a voice call containing the message, and a voice call includes one with a recorded or synthetic voice.",
    "takeaway": "Robocall or agent, the register applies.",
+   "note": "Do not make these calls without consent, whether a live agent or a recording does the talking. The numbers are on the register, and sending a marketing message includes making a voice call that contains it. A voice call for this purpose includes one using a recorded or synthetic voice ({1|PDPA s 36(1)}). Switching to a recording therefore gains you nothing, and neither does the argument that a live conversation is not a message. Both are caught in the same way.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -988,6 +1008,7 @@
    "advice_b": null,
    "law": "Valid confirmation arises from the Commission's reply within the prescribed period, or a checker's information where the sender has no reason to believe, and is not reckless, that it is stale or wrong.",
    "takeaway": "A checker is fine; a stale result is not.",
+   "note": "You may send on either result while it is still within its validity period, so keep the dated result and identify yourself in the text. Valid confirmation can come from the Commission's own reply, or from a checker where you have no reason to believe, and are not reckless about whether, its information is stale or wrong ({1|PDPA ss 43(2), 43A}). You therefore do not have to go to the Commission yourself. Paying a checker does not let you ignore signs that a result is out of date.",
    "position": "settled",
    "open_note": null,
    "cites": [

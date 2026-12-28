@@ -30,6 +30,7 @@
    "advice_b": null,
    "law": "Employee includes a volunteer. Reasonable processing to manage or terminate the relationship needs no consent (First Schedule Part 3 para 10), but purpose notification is required (s 20(4)–(5)).",
    "takeaway": "Unpaid does not mean outside the employment provisions.",
+   "note": "You can use her records without consent where that is reasonable for managing your relationship with her, but tell her the purpose first. Whether she is salaried or an unpaid volunteer makes no difference, because the Act treats unpaid volunteer work as employment ({1|PDPA s 2(1)}). So the same ground for proceeding without consent applies to both ({2|First Schedule Pt 3 para 10}). Being unpaid also does not remove the duty to tell her why, which comes with this ground ({3|s 20(4)–(5)}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -87,6 +88,7 @@
    "advice_b": null,
    "law": "No consent is needed for processing reasonable for managing the employment relationship, but the employer must inform the individual of the purpose on or before doing it (s 20(4)–(5)).",
    "takeaway": "Exempt from consent is not exempt from telling.",
+   "note": "You may start the reviews if they are reasonable for managing the employment relationship, but tell staff the purpose on or before you begin, and name a contact when asked. Whether the contracts mention monitoring makes no difference, because this ground does not depend on consent ({1|PDPA First Schedule Pt 3 para 10}). So silent contracts do not stop you. Nor does a clause or an exception let you skip telling staff why you are looking, since the notice duty applies either way ({2|s 20(4)–(5)}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -143,6 +145,7 @@
    "advice_b": null,
    "law": "Reasonable processing for entering into an employment relationship or appointment needs no consent; the organisation must still inform the individual of the purpose.",
    "takeaway": "The employment ground starts before the job does.",
+   "note": "Collect what is reasonable for deciding on the appointment, and tell the person the purpose before you do. You do not need consent for that, whether this is an employee seeking a transfer or someone applying from outside. The ground covers entering into employment or making an appointment as well as managing staff you already have ({1|PDPA First Schedule Pt 3 para 10}). Do not treat an outside applicant as someone who need be told nothing, because the notice duty applies to entering into the relationship too ({2|s 20(4)–(5)}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -196,6 +199,7 @@
    "advice_b": "Stop: the employment ground does not reach him; obtain his consent or identify another basis.",
    "law": "Part 3 para 10 covers personal data about an individual processed for the organisation's employment relationship with that individual.",
    "takeaway": "Her job application does not open his file.",
+   "note": "Check the applicant's own employment history as far as is reasonable for the hiring decision, and tell her the purpose. If it is her husband's history you want, stop. The employment ground concerns your organisation's relationship with the person whose data it is, and you have no such relationship with him ({1|PDPA First Schedule Pt 3 para 10}). His history may also say something about her, since information can be personal data of two people at once ({2|Key Concepts Guidelines}), but that does not let you collect it. Get his consent or identify another basis.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -252,6 +256,7 @@
    "advice_b": "Do not hand them over on the employment ground; obtain consent or establish another basis for both sides.",
    "law": "The employment ground covers the organisation's own employment relationship or appointment. Another group company needs its own basis, and the employer needs one to disclose.",
    "takeaway": "Group membership is not employment.",
+   "note": "Use your staff records for your own recruitment where that is reasonable for managing or appointing your own people, with notice to them. If a sister company wants them, do not hand them over on the employment ground. That ground is tied to the organisation's own employment relationship or appointment ({1|PDPA First Schedule Pt 3 para 10}), and a sister company does not share it merely by being in the group. So obtain consent, or establish another basis both for your disclosure and for its collection.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -299,6 +304,7 @@
    "advice_b": "Do not assume the employment ground covers it; obtain consent for the campaign.",
    "law": "Processing without consent must be reasonable for entering into, managing or terminating the employment relationship. Product advertising should not be assumed to qualify.",
    "takeaway": "Running the workforce is one thing; fronting the campaign is another.",
+   "note": "Putting the work-pass portraits on the staff directory is fine where that is reasonable for managing your relationship with staff, once you have told them the purpose. Billboards are a different matter. Processing without consent has to be reasonable for entering into, managing or ending employment ({1|PDPA First Schedule Pt 3 para 10}), and you should not assume that advertising your products qualifies. The fact that colleagues see these faces every day does not help. Get your staff's consent before using their portraits in the campaign ({2|s 14}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -352,6 +358,7 @@
    "advice_b": null,
    "law": "No consent is needed where disclosure is necessary for an evaluative purpose, which includes determining suitability for employment (First Schedule Part 3 para 2).",
    "takeaway": "References stand on the evaluative ground, consent or not.",
+   "note": "You may give the reference, keeping it to what is necessary for the hiring assessment and making sure it is accurate. You do not need the candidate's consent, so having it or not makes no difference. Disclosure that is necessary for an evaluative purpose does not require consent ({1|PDPA First Schedule Pt 3 para 2}), and judging someone's suitability for a job is one ({2|s 2(1)}). That the person no longer works for you does not matter, because this ground does not depend on a current relationship.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -408,6 +415,7 @@
    "advice_b": "You may withhold them under the evaluative opinion exception; tell her of the exclusion and preserve a copy.",
    "law": "An organisation need not provide opinion data kept solely for an evaluative purpose (Fifth Schedule para 1(a)). It must notify the exclusion and preserve copies of refused personal data.",
    "takeaway": "Her pay records are hers to see; the referees' opinions need not be.",
+   "note": "Give her the salary payment records, subject to any specific exception, as soon as reasonably possible. Being employment records does not take them outside her right of access. Referee opinions kept solely for promotion decisions are different, because opinion data kept solely for an evaluative purpose need not be provided ({1|PDPA Fifth Schedule para 1(a)}). If you withhold them, tell her of the exclusion, and preserve a copy of the personal data you have refused ({2|s 21(2), (7)}; {3|PDP Regulations reg 8}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -465,6 +473,7 @@
    "advice_b": "Do not disclose for that sales purpose without consent.",
    "law": "Reasonable processing for managing the employment relationship needs no consent. The exception does not cover another organisation's marketing to employees.",
    "takeaway": "Payroll is administration; a sales list is not.",
+   "note": "You can send names and salaries to your payroll bureau without asking your staff. Use a written contract so that it acts as your data intermediary, and tell staff the purpose. Running payroll is part of managing employment ({1|PDPA First Schedule Pt 3 para 10}), and you remain responsible for what is processed on your behalf ({2|s 4(2)–(3)}). An insurer wanting to sell them policies is another matter. That is its marketing, which the employment ground does not cover, so do not disclose for that purpose without consent.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -522,6 +531,7 @@
    "advice_b": null,
    "law": "The Data Protection Provisions impose no obligation on an employee acting in the course of employment (s 4(1)(b)). Acts in that course are treated as the employer's too (s 53(1)).",
    "takeaway": "The employee is excluded; the employer is not.",
+   "note": "Your HR executive is not personally bound by the consent provisions when she handles staff files as part of her job, and the undertaking does not change that either way. The data protection provisions place no obligation on an employee acting in the course of employment ({1|PDPA s 4(1)(b)}), and a private promise cannot alter a statutory exclusion. The company is the one answerable, because what employees do in their work is treated as the employer's doing too ({2|Key Concepts Guidelines}). So train and supervise her properly.",
    "position": "settled",
    "open_note": null,
    "cites": [

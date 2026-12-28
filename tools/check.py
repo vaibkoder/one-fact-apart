@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Checks question files against RULES.md and, where the research packs are present, against their sources. Usage: check.py pdpa|eta"""
+"""Checks question files against RULES.md and, where the research packs are present, against their sources. Usage: check.py pdpa|eta|outsourcing"""
 import json, re, sys, glob, os, collections
+import note_rules
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-st = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("pdpa", "eta") else sys.exit(__doc__)
+st = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("pdpa", "eta", "outsourcing") else sys.exit(__doc__)
 # packs.local.json is not published. It says where the research packs are: {"pdpa": {"kb": "file.json", "sources": "folder"}, "eta": {...}}
 LOCAL = os.path.join(HERE, "tools", "packs.local.json")
 pack = json.load(open(LOCAL)).get(st) if os.path.exists(LOCAL) else None
@@ -71,7 +72,7 @@ for f in files:
             if not pack: pass
             elif u.split("#")[0].split("?")[0] not in stems: E(f"url not in the pack: {u}")
             elif u not in urls: W(f"url differs from the pack's exact link: {u[:110]}")
-            if c.get("kind") not in ("act", "regulations", "guidelines", "case", "other"): E("bad cite kind")
+            if c.get("kind") not in ("act", "regulations", "notice", "guidelines", "case", "other"): E("bad cite kind")
         for r in q.get("records") or []:
             if pack and r not in ids: E(f"no such record {r}")
         src = False
@@ -82,7 +83,8 @@ for f in files:
             if hit or not pack: src = True
             elif t not in kbtext: E(f"support quote not found anywhere: {s.get('quote','')[:90]}")
         if not src: weak.append(i)
-        text = " ".join(str(q.get(k) or "") for k in ("pre", "a", "b", "post", "advice_a", "advice_b", "law", "takeaway", "open_note")) + " ".join(r.get("text", "") + " " + (r.get("why_not") or "") for r in R)
+        for m in note_rules.problems(q): E("note: " + m)
+        text = " ".join(str(q.get(k) or "") for k in ("pre", "a", "b", "post", "advice_a", "advice_b", "law", "takeaway", "open_note", "note")) + " ".join(r.get("text", "") + " " + (r.get("why_not") or "") for r in R)
         if re.search(r"\b[SMQGFWK]\d{2,3}\b", text): W("looks like a record id in player text")
         if "\u2014" in text: E("em dash")
         if re.search(r"\bit depends\b", text, re.I): E("says 'it depends'")

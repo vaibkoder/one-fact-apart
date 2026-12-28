@@ -30,6 +30,7 @@
    "advice_b": "Treat the email as capable of satisfying the statute; check the terms are sufficiently recorded.",
    "law": "CLA s 6(b) bars an action on a promise to answer for another's debt unless it, or a memorandum of it, is signed writing. ETA ss 7 and 8 apply, as guarantees are not excluded.",
    "takeaway": "An email can turn a phone promise into an enforceable guarantee.",
+   "note": "If the director only confirmed the promise by phone, the supplier cannot sue on it, so have it put into signed writing. If he confirmed it by email signed with his full name, treat that email as capable of meeting the requirement, and check that the terms are sufficiently recorded. An action on a promise to pay another's debt needs signed writing or a signed memorandum ({1}), and guarantees are not excluded from the provisions recognising electronic writing and signatures ({2}; {3}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -87,6 +88,7 @@
    "advice_b": null,
    "law": "CLA s 6(b) requires signed writing; ETA s 8 accepts a reliable or proven method. Secure status matters for s 19 presumptions, not validity.",
    "takeaway": "Secure signatures buy presumptions, not validity.",
+   "note": "You can treat the guarantee as signed, whether the director used the ordinary platform signature or Singpass, and you should keep the records showing authority. A guarantee that is not a deed needs signed writing ({1}), and an electronic signature counts if its method is as reliable as appropriate, or proven in fact to have identified the signer and shown intention ({2}). Secure status would add presumptions that help with proof ({3}), but it is not a condition of validity, and here authority is admitted.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -145,6 +147,7 @@
    "advice_b": null,
    "law": "CLA s 6(b) applies to any promise to answer for another's debt; ETA ss 7 and 8 satisfy writing and signature. Value is relevant to reliability, not to validity.",
    "takeaway": "There is no dollar limit on an electronic guarantee.",
+   "note": "Sign on the platform and retain the identity and audit evidence, whether the cap is S$5,000 or S$5 million. The amount may feel like it should change the answer, but the signed writing rule applies to any promise to answer for another's debt, whatever the sum ({1}), and an electronic signature can satisfy it ({2}). Value matters to how reliable the signing method needs to be, not to validity, so consider a stronger method for proof on large sums.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -197,6 +200,7 @@
    "advice_b": "Send written notice by email or letter; until then treat the assignment as not a legal assignment.",
    "law": "CLA s 4(8) needs an absolute assignment under the assignor's hand and express notice in writing to the debtor; s 7 lets an accessible electronic record be writing.",
    "takeaway": "Sign it, then tell the debtor in writing.",
+   "note": "If notice goes to the debtor by email, keep proof that it was sent and received, and the legal right passes from that notice. If you only telephone, send written notice by email or letter, and until then do not treat this as a legal assignment. A legal assignment must be absolute, signed by the assignor, and followed by express notice to the debtor in writing ({1}). An accessible electronic record can be writing ({2}); a call is not.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -249,6 +253,7 @@
    "advice_b": "Sign the agreement in wet ink, or move the power into a separate wet-ink instrument.",
    "law": "Item 2 excludes Part 2 for creating, performing or enforcing a power of attorney. The Act does not say whether a clause takes the whole instrument with it.",
    "takeaway": "Search the boilerplate for an attorney clause before sending the envelope.",
+   "note": "Without any attorney appointment, sign the facility agreement on the platform and keep the audit trail. If it appoints the lender as attorney on default, either sign the whole agreement in wet ink or move the power into a separate wet-ink instrument. The clause matters because powers of attorney are excluded from the electronic signing provisions ({1}). Whether that exclusion reaches the rest of an agreement containing such a clause has not been decided, and either of those routes avoids having to argue it.",
    "position": "cautious",
    "open_note": "Whether an attorney clause brings the rest of the agreement within the power of attorney exclusion has not been decided.",
    "cites": [
@@ -297,6 +302,7 @@
    "advice_b": "Do not sign on the platform. Use the portal or wet ink.",
    "law": "ETA s 16W(2) lets a document securing payment under a mortgage be a deed electronically only if all s 16W(3) conditions are met in a prescribed system.",
    "takeaway": "The portal is a statutory route, not just another platform.",
+   "note": "In the Digital Conveyancing Portal, proceed with a secure record, the statement on the face that it is a deed, the prescribed signatures, witnessing and delivery. On a commercial platform, do not sign it; use the portal or wet ink. Having the signatures and witness your bank asked for does not rescue the platform version, because a mortgage security document can be an electronic deed only if every condition is met in a prescribed system ({1}; {2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -350,6 +356,7 @@
    "advice_b": null,
    "law": "CLA s 6(b) requires signed writing; ETA ss 7 and 8 can satisfy it. CA s 41(3)(b) lets a person acting under the company's authority sign for a company.",
    "takeaway": "Guarantor's identity changes the checks, not the route.",
+   "note": "Sign on the platform, whether the guarantor is the director personally or the parent company. Verify identity for the individual and check authority for the company. Each is a promise to answer for the borrower's debt, so each needs signed writing ({1}), and an electronic signature can provide it ({2}). A company guarantor does not change that, because someone acting under its authority, express or implied, may sign for it ({3}). Neither guarantee needs to be a deed here.",
    "position": "settled",
    "open_note": null,
    "cites": [

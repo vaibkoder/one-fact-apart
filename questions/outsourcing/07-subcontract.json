@@ -1,0 +1,510 @@
+{
+ "topic": "subcontract",
+ "title": "Sub-contractors",
+ "blurb": "What changes when the provider passes the work on.",
+ "questions": [
+  {
+   "id": "outsourcing-subcontract-01",
+   "pre": "A bank's provider of a material service wants to engage a sub-contractor that",
+   "a": "will never see customer information",
+   "b": "needs to see customer information",
+   "post": ". The bank asks what it must do first.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Consent is needed in both, but in one version it can be taken from account terms.",
+     "right": false,
+     "why_not": "No consent is needed where no customer information is disclosed."
+    },
+    {
+     "text": "Consent is tied to customer information reaching the sub-contractor.",
+     "right": true
+    },
+    {
+     "text": "The outsourcing exception covers sub-contractors, so the difference is one of paperwork.",
+     "right": false,
+     "why_not": "The exception reaches the direct provider but not sub-contractors."
+    }
+   ],
+   "advice_a": "No customer consent is needed. Document the risk assessment before agreeing.",
+   "advice_b": "Do not allow it until customers have consented in writing. Document the risk assessment too.",
+   "law": "Notice 658 bars sub-contracting of a material service unless it involves no disclosure of customer information or the bank has the customer's written consent, subject to an exception for certain financial institutions.",
+   "takeaway": "One step down the chain, consent comes back.",
+   "note": "Start by finding out whether the sub-contractor will see any customer information. For a material service, you must not allow sub-contracting that requires disclosing it unless the customers have consented in writing, subject to an exception for certain financial institutions ({1|Notice 658 para 6.1}). If the sub-contractor will never see it, you need no consent. The outsourcing exception covers disclosure to the provider you engage directly ({2|MAS FAQ, A1}), but it does not reach further down. In either case, document your risk assessment before agreeing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 6.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M024",
+    "M086"
+   ],
+   "support": [
+    {
+     "quote": "where the sub-contracting arrangement requires the disclosure of customer information, the bank has obtained the consent in writing of the customer",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "the disclosure of customer information to any contractor directly engaged by the bank (i.e. a service provider) to perform outsourced functions continues to be allowed",
+     "from": "faq_notices.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-subcontract-02",
+   "pre": "A bank's provider of a material service needs to pass customer information to a sub-contractor. The only customers affected are",
+   "a": "companies that trade electronics",
+   "b": "other banks",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Companies have no privacy rights, so only the other banks would need to consent.",
+     "right": false,
+     "why_not": "Bank secrecy protects companies, and other banks are the exception."
+    },
+    {
+     "text": "The consent requirement does not apply to customers that carry on banking business.",
+     "right": true
+    },
+    {
+     "text": "Other banks have consented already, by joining the interbank payment systems.",
+     "right": false,
+     "why_not": "The Notice's exception applies, not implied consent."
+    }
+   ],
+   "advice_a": "Get each company's written consent before the information is passed on.",
+   "advice_b": "No customer consent is needed. Still assess the sub-contractor and apply the other requirements.",
+   "law": "The written consent rule in Notice 658 does not apply to customers that are companies carrying on banking business, or to financial institutions designated by MAS.",
+   "takeaway": "Corporate customers count. Bank customers do not.",
+   "note": "Who your customers are matters here. Ordinarily you need each customer's written consent before a sub-contractor of a material service receives their information ({2|Notice 658 para 6.1}), and that protects companies too, so obtain it from the electronics traders first. If the only customers affected are other banks, the consent requirement does not apply, because it excludes companies that carry on banking business ({1|Notice 658 para 6.2(a)}). You should still assess the sub-contractor and meet the other requirements.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 6.2(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 6.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M025",
+    "M024"
+   ],
+   "support": [
+    {
+     "quote": "does not apply where the customer information pertains to a customer which is – (a) a company which carries on banking business",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "where the sub-contracting arrangement requires the disclosure of customer information, the bank has obtained the consent in writing of the customer",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-subcontract-03",
+   "pre": "A bank is drafting written customer consent to disclosure to sub-contractors of a material service. The draft states the scope and purpose, and",
+   "a": "names every sub-contractor",
+   "b": "does not name the sub-contractors",
+   "post": ". Can the bank use it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Unnamed recipients make the consent invalid, unless all of them are in Singapore.",
+     "right": false,
+     "why_not": "MAS has said that names are not needed, with no such condition."
+    },
+    {
+     "text": "Names may be left out only for corporate customers, who can ask for them later.",
+     "right": false,
+     "why_not": "MAS draws no such line between customers."
+    },
+    {
+     "text": "MAS does not expect the names, as long as scope and purpose are made known.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Take reasonable steps to ensure that customers know they are giving the consent.",
+   "advice_b": null,
+   "law": "The Guidelines for banks say that consent need not name the service providers, though the scope and purpose of the disclosure should be made known. It can be given through onboarding terms.",
+   "takeaway": "Name the purpose, not every vendor.",
+   "note": "You can use the draft even though it names no sub-contractors, just as you could if it listed them all. MAS's Guidelines say that the consent need not name the providers who will receive the information, so long as the scope and purpose of the disclosure are made known ({1|Guidelines para 3.5.2}). The consent must still be in writing ({2|Notice 658 para 6.1}), and it can be taken through your onboarding terms. Take reasonable steps to make sure customers know they are giving it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.5.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice 658 para 6.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M057",
+    "M024"
+   ],
+   "support": [
+    {
+     "quote": "Such consent need not name the service providers to whom customer information is to be disclosed, though the scope and purpose for the disclosure should be made known",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "where the sub-contracting arrangement requires the disclosure of customer information, the bank has obtained the consent in writing of the customer",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-subcontract-04",
+   "pre": "A bank needs written customer consent before a material service is sub-contracted with customer information. It proposes to rely on customers who",
+   "a": "sign new terms that contain the consent",
+   "b": "stay silent after a notice of the change",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Silence is enough for companies, but individuals must always sign a consent form.",
+     "right": false,
+     "why_not": "The rule draws no such line between customers."
+    },
+    {
+     "text": "Either is acceptable, but silence must first be recorded in the outsourcing register.",
+     "right": false,
+     "why_not": "The register has no role in obtaining consent."
+    },
+    {
+     "text": "The rule calls for consent in writing, and silence is unlikely to meet that.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed for those customers, and keep the signed terms.",
+   "advice_b": "Do not rely on silence. Obtain written consent, or keep those customers' information away from the sub-contractor.",
+   "law": "Notice 658 requires the customer's consent in writing. Asked about an opt-out approach, MAS replied that it was not immediately clear that this would satisfy the requirement.",
+   "takeaway": "Silence is a poor substitute for a signature.",
+   "note": "Rely on signed terms, not on silence. The Notice requires the customer's consent in writing before information goes to the sub-contractor ({1|Notice 658 para 6.1}), so where customers sign new terms containing it, you may proceed for them and should keep the signed copies. Asked about an opt-out approach, MAS said it was not immediately clear that this would satisfy the requirement ({2|MAS FAQ, A1}). It has not ruled that opting out always fails, so the point is not settled. The prudent course is to obtain written consent or keep those customers' information back.",
+   "position": "cautious",
+   "open_note": "MAS has not said that an opt-out approach always fails. It left banks to assess the best way of obtaining consent in writing.",
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 6.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M024",
+    "M087"
+   ],
+   "support": [
+    {
+     "quote": "where the sub-contracting arrangement requires the disclosure of customer information, the bank has obtained the consent in writing of the customer",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "it is not immediately clear that the “opt out” approach as has been described in the query would satisfy this requirement.",
+     "from": "faq_notices.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-subcontract-05",
+   "pre": "A bank's provider of a material service will pass information about individual customers to a sub-contractor. The sub-contractor is",
+   "a": "the provider's own affiliate",
+   "b": "a company unrelated to the provider",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Affiliates share the provider's contract, so telling the bank about them is enough.",
+     "right": false,
+     "why_not": "An affiliate is a separate person, and written consent is still needed."
+    },
+    {
+     "text": "An affiliate engaged to do part of the work is a sub-contractor like any other.",
+     "right": true
+    },
+    {
+     "text": "Affiliates are exempt if they are overseas, where Singapore secrecy law does not reach.",
+     "right": false,
+     "why_not": "There is no such exemption."
+    }
+   ],
+   "advice_a": "Obtain the customers' written consent first, and assess the sub-contractor.",
+   "advice_b": null,
+   "law": "Notice 658 defines a sub-contractor by its engagement to provide the whole or part of the service. MAS's FAQ refers to a provider's affiliates serving as sub-contractors.",
+   "takeaway": "The provider's family is still a third party.",
+   "note": "You need the customers' written consent before the information goes across, and being part of the provider's own group does not help. MAS speaks of affiliates of a provider serving as sub-contractors ({1|MAS FAQ, A2}), and what makes a company a sub-contractor is that it is engaged to do the whole or part of the service. An affiliate doing that is treated like an unrelated company, so the consent rule applies to both ({2|Notice 658 para 6.1}). Assess the sub-contractor as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice 658 para 6.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M089",
+    "M024"
+   ],
+   "support": [
+    {
+     "quote": "sub-contractors (including affiliates of the service providers serving as sub-contractors)",
+     "from": "faq_notices.txt"
+    },
+    {
+     "quote": "where the sub-contracting arrangement requires the disclosure of customer information, the bank has obtained the consent in writing of the customer",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-subcontract-06",
+   "pre": "A bank's provider of a material service engages a sub-contractor, who receives no customer information, without the bank's earlier agreement. It tells the bank in writing after",
+   "a": "20 days",
+   "b": "60 days",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS reads a reasonable time for this notice as no more than 30 days.",
+     "right": true
+    },
+    {
+     "text": "Any notice after the event breaches the Notice, but a short delay may be waived.",
+     "right": false,
+     "why_not": "The Notice allows notice within a reasonable time afterwards."
+    },
+    {
+     "text": "The limit is 14 working days, which only one of these is close to meeting.",
+     "right": false,
+     "why_not": "That limit is for telling MAS about disclosures to overseas supervisors."
+    }
+   ],
+   "advice_a": "The notice is in time. Assess the sub-contractor now, and add a prior approval clause if there is none.",
+   "advice_b": "Find out whether there was a good reason, assess the sub-contractor now and get prompter notice in future.",
+   "law": "Notice 658 requires written notice before, or within a reasonable time of, the engagement. The Guidelines for banks expect it no later than 30 days, and separately expect the bank's prior approval.",
+   "takeaway": "Thirty days is the outer edge of reasonable.",
+   "note": "The number of days matters here. The Notice requires you to ensure that your provider tells you in writing before, or within a reasonable time of, the engagement ({1|Notice 658 para 6.3(a)}), and MAS's Guidelines expect that to be no later than 30 days ({2|Guidelines para 3.5.4}). At 20 days the notice is in time. At 60 days it is late, so find out whether there was a good reason and secure prompter notice. Either way, assess the sub-contractor now. You are also expected to approve sub-contracting beforehand ({3|Guidelines para 3.5.1}), so add such a clause if you lack one.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 6.3(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.5.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=15",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.5.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M026",
+    "M058",
+    "M056"
+   ],
+   "support": [
+    {
+     "quote": "ensure that the service provider notifies the bank in writing prior to or within a reasonable time of the engagement of a sub-contractor",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "no later than 30 days. Where a notification occurs after 30 days, Banks should assess if the service provider",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "A Bank should ensure that the sub-contracting of any part of MOORS is subject to the Bank’s prior approval.",
+     "from": "guidelines_banks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-subcontract-07",
+   "pre": "An insurer's material outsourcing contract lets the provider sub-contract parts of the work",
+   "a": "only with the insurer's prior approval",
+   "b": "freely, with notice to the insurer afterwards",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Notice afterwards is enough for parts of the work, and approval is for the whole.",
+     "right": false,
+     "why_not": "The expectation extends to any part."
+    },
+    {
+     "text": "The insurer is expected to approve any sub-contracting beforehand.",
+     "right": true
+    },
+    {
+     "text": "Either will do, if the sub-contractor signs the same contract with the insurer.",
+     "right": false,
+     "why_not": "The Guidelines still expect prior approval."
+    }
+   ],
+   "advice_a": "The clause meets this expectation. Make sure that someone at the insurer owns the approvals.",
+   "advice_b": "Ask for a change so that sub-contracting any part needs the insurer's prior approval.",
+   "law": "The Guidelines for institutions other than banks say that the institution should ensure that sub-contracting of any part of a material outsourcing arrangement is subject to its prior approval.",
+   "takeaway": "Afterwards is too late for an insurer.",
+   "note": "Your contract should require your approval before any part of this work is sub-contracted. MAS's Guidelines say that an insurer should make sub-contracting of any part of a material arrangement subject to its prior approval ({1|Guidelines para 5.5.2(j)}). If your clause already does that, it meets the expectation, and you only need to make sure someone owns the approvals. If it lets the provider sub-contract freely and tell you afterwards, ask for it to be changed, because notice after the event is not approval.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.5.2(j)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M074"
+   ],
+   "support": [
+    {
+     "quote": "The institution should ensure that the sub-contracting of any part of material outsourcing arrangements is subject to the institution’s prior approval",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-subcontract-08",
+   "pre": "A trust company's provider refuses to accept liability in the contract for its sub-contractor. The trust company",
+   "a": "approved the sub-contractor",
+   "b": "had no say in choosing it",
+   "post": ". Should it accept the refusal?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The provider should answer for its sub-contractor, approved or not.",
+     "right": true
+    },
+    {
+     "text": "Approval transfers the risk to the client, unless the client was misled about it.",
+     "right": false,
+     "why_not": "The Guidelines expect provider liability with no exception for approved sub-contractors."
+    },
+    {
+     "text": "The sub-contractor should be liable to MAS directly, which makes the clause redundant.",
+     "right": false,
+     "why_not": "The Guidelines look to contractual liability of the provider."
+    }
+   ],
+   "advice_a": "No. Ask for a clause making the provider liable for its sub-contractor's performance and risk management.",
+   "advice_b": null,
+   "law": "The Guidelines say that an institution should include clauses that make the provider contractually liable for the performance and risk management practices of its sub-contractor.",
+   "takeaway": "Approving a sub-contractor is not adopting it.",
+   "note": "Do not accept that refusal, whether or not you approved the sub-contractor. MAS's Guidelines say that you should include clauses making the provider contractually liable for its sub-contractor's performance and risk management practices ({1|Guidelines para 5.5.2(j)}). They make no exception for a sub-contractor you approved, so having had a say does not move the risk to you. Ask for wording that keeps the provider answerable on both counts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.5.2(j)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M073"
+   ],
+   "support": [
+    {
+     "quote": "clauses making the service provider contractually liable for the performance and risk management practices of its sub-contractor",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-subcontract-09",
+   "pre": "A bank's provider of a material service discloses individual customers' information to a sub-contractor engaged for",
+   "a": "the whole service",
+   "b": "a small part of the service",
+   "post": ". Is the customers' written consent needed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Small parts are exempt, but the bank should ask the provider to confirm the size.",
+     "right": false,
+     "why_not": "There is no exemption for small parts."
+    },
+    {
+     "text": "The definition covers any part of the service, so a small role does not avoid the rule.",
+     "right": true
+    },
+    {
+     "text": "Consent is needed only if the small part would be material on its own.",
+     "right": false,
+     "why_not": "The service as a whole is what is assessed, and any part passed on is caught."
+    }
+   ],
+   "advice_a": "Yes. Obtain it first, or arrange the work so that the sub-contractor receives no customer information.",
+   "advice_b": null,
+   "law": "Under Notice 658 a sub-contracting arrangement is one to provide the whole or any part of a relevant service. The consent rule then applies if customer information is disclosed.",
+   "takeaway": "A small slice of the work can still carry the whole secret.",
+   "note": "You need the customers' written consent even if the sub-contractor handles only a small part of the service. A sub-contractor includes anyone who agrees to provide the whole or any part of the service ({1|Notice 658, para 2.1}), so a minor role is caught just as a complete one is. Once that party receives customer information, the consent rule applies ({2|Notice 658 para 6.1}). Obtain the consent first, or arrange the work so that no customer information reaches the sub-contractor.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, para 2.1, sub-contractor",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=4",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 6.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M015",
+    "M024"
+   ],
+   "support": [
+    {
+     "quote": "agrees to provide the whole or any part of a relevant service to the bank in Singapore",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "where the sub-contracting arrangement requires the disclosure of customer information, the bank has obtained the consent in writing of the customer",
+     "from": "notice_658.txt"
+    }
+   ]
+  }
+ ]
+}

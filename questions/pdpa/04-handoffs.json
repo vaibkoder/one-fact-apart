@@ -30,6 +30,7 @@
    "advice_b": "Stop: do not use the list until the broker can show consent for these people and this purpose.",
    "law": "A recipient relying on a source's consent should exercise appropriate due diligence that the source could consent or had consent to disclose. A contractual undertaking is one possible measure the PDPC lists.",
    "takeaway": "A warranty cannot outrank evidence that consent is missing.",
+   "note": "If the people called confirm that they agreed, keep the spot check on file and use the list for the purpose they consented to, dealing with marketing rules separately. If they deny ever agreeing, do not use the list until the broker can show consent for these people and this purpose. You are expected to check that the source had consent to disclose ({1|Key Concepts Guidelines}), and the broker's warranty is only one such step. Where you rely on their consent to the broker's disclosure ({2}), that consent has to exist, and a warranty does not answer their denials.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -86,6 +87,7 @@
    "advice_b": null,
    "law": "A collecting organisation relying on s 15(2) or s 14(4) needs an actual consent basis. The PDPC lists contractual undertakings among diligence measures to be chosen as appropriate to the circumstances.",
    "takeaway": "An indemnity is a risk allocation, not a legal basis.",
+   "note": "Do not use the list yet. First verify what these people consented to, who they gave that consent to and for what purpose. The uncapped indemnity is tempting, but it only settles who pays if something goes wrong. It does not supply anyone's consent, and you still need an actual consent basis ({2}). A contractual undertaking such as the warranty is one diligence measure that the regulator lists, to be chosen as the circumstances call for ({1|Key Concepts Guidelines}). With no record of what individuals were told, neither offer gets you there.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -138,6 +140,7 @@
    "advice_b": "Collect only for consistent or permitted purposes, and give the clinic enough information about your purpose first.",
    "law": "Section 15(2) applies where the individual consents to A's disclosure. A recipient of an exception-based disclosure relies on s 17(2)(a), for consistent or permitted purposes, and must give A sufficient purpose information (s 20(2)).",
    "takeaway": "Ask how it left the sender before deciding how you may take it.",
+   "note": "Ask how the details left the clinic before you decide how to take them. If the patient consented to the disclosure, you, as the laboratory, can rely on the patient's deemed consent for that same purpose ({1}), after checking that the clinic really did obtain consent. If the clinic relied on a legitimate interests exception, deemed consent does not follow. You may then collect only for consistent or permitted purposes ({2}), and you must first give the clinic sufficient information about your purpose ({3}). The clinic's exception does not travel with the data.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -200,6 +203,7 @@
    "advice_b": "Do not use her details for the pitch without a fresh basis; obtain her consent.",
    "law": "Where an individual consents to A's disclosure to B for a particular purpose, the individual is deemed to consent to B's collection, use or disclosure for that particular purpose only.",
    "takeaway": "The purpose travels with the data.",
+   "note": "Booking and running her sessions is fine, because she agreed that the gym could pass her details on for exactly that. Her consent to that disclosure carries with it deemed consent for you to use them for that particular purpose ({1}; {2|Key Concepts Guidelines}). Pitching your own insurance product is a different matter. The deemed consent stops at arranging sessions, so do not use her details for the pitch without a fresh basis. In practice that means obtaining her consent first.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -252,6 +256,7 @@
    "advice_b": "Do not disclose on her word; obtain his consent or proof that she may act for him.",
    "law": "References to an individual's consent include consent by any person validly acting on that individual's behalf (s 14(4)). Authority and its scope have to be established.",
    "takeaway": "A relationship is not a mandate.",
+   "note": "If the account file shows that he authorised her to get the records, you can release them within the scope of that authority, and record that you did. Consent from someone validly acting for him counts as his own ({1}; {2|Key Concepts Guidelines}). If the file shows only that they are married, do not release anything on her word. Marriage does not by itself give her authority to act for him, so obtain his consent or proof that she may act on his behalf.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -304,6 +309,7 @@
    "advice_b": "Do not rely on the assistant; obtain the man's own consent for the offers.",
    "law": "Consent by a person validly acting on the individual's behalf counts as the individual's consent; the authority's scope must cover the purpose.",
    "takeaway": "Authority to book a repair is not authority to subscribe him to offers.",
+   "note": "You can rely on the assistant for the repair itself. A person validly acting for the man can consent on his behalf, and that counts as his consent, but only as far as the authority reaches ({1}). Here he authorised the assistant to arrange an air-conditioner repair, which covers scheduling and carrying it out. Partner insurance offers fall outside that, even though the assistant agreed to them on his behalf. For the offers, do not rely on the assistant and obtain the man's own consent.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -351,6 +357,7 @@
    "advice_b": "Check the company's basis for disclosing, typically as its data intermediary, before using the details.",
    "law": "No consent is needed where another individual provides the data so the organisation can provide a service for that individual's personal or domestic purposes, and it is used solely for that (First Schedule Part 3 para 8).",
    "takeaway": "The domestic-service exception has no corporate version.",
+   "note": "Where a man is sending gifts to his friends, use their names and addresses to deliver the gifts and for nothing else. You need no consent from the recipients, because another individual gave you the details to obtain a service for his own personal purposes ({1}). Where a company is sending gifts to its clients, that exception is not available, since it covers only an individual's personal or domestic purposes. You will typically be acting as its data intermediary, so check its basis for disclosing before you use the details.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -398,6 +405,7 @@
    "advice_b": null,
    "law": "First Schedule Part 3 para 8: data provided by another individual to obtain a service for personal or domestic purposes may be handled solely for that purpose without consent.",
    "takeaway": "A surprise bouquet is still within the exception.",
+   "note": "You can deliver the flowers, and you should use the address for that and nothing else. Whether the friend is expecting them makes no difference. The man gave you her address so that you could provide a service for his own personal purposes, and in that situation you may use it solely for that purpose without her consent ({1}; {2|Key Concepts Guidelines}). You do not need to contact her for permission first.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -449,6 +457,7 @@
    "advice_b": null,
    "law": "A third party source can support collection only if it can validly consent for the individual or the individual consented to the disclosure. Appropriate diligence should verify which.",
    "takeaway": "Who referred her matters less than whether she agreed.",
+   "note": "Do not add her to the programme or call her until you have verified that she agreed, and check the Do Not Call requirements too. It may seem that a sister is different from a colleague, but being family does not by itself give the member authority to consent for her ({2}). The member's referral can support your collection only if the member could validly consent for her, or if she herself consented to the disclosure. You are expected to do proper diligence on which it is ({1|Key Concepts Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -502,6 +511,7 @@
    "advice_b": null,
    "law": "Collecting without consent from another organisation requires giving it sufficient purpose information (s 20(2)). The PDPC's view is that a consented third-party collection also requires notifying the source of the purposes.",
    "takeaway": "Whatever your route, tell the source your purpose.",
+   "note": "Tell the former landlord why you want the reference, in enough detail for it to decide whether to disclose. Having the applicant's consent does not remove the need for this. If you collect without her consent under an exception, the Act requires you to give the former landlord sufficient information about your purpose ({1}). If you collect with her consent, the regulator's view is that you should still notify the source of your purposes ({2|Key Concepts Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -559,6 +569,7 @@
    "advice_b": null,
    "law": "Section 15(2) deems consent to the recipient's collection, use or disclosure for the particular purpose for which disclosure was consented. Diligence about the source remains appropriate.",
    "takeaway": "A consented handoff needs checking, not re-signing.",
+   "note": "You can use the details for that advice without collecting a new signature, although you are free to ask for one. The client consented to the partner passing them to you for this purpose, so the client is deemed to consent to your collecting and using them for that same purpose ({1}). What you should not skip is checking. Make sure the partner really did obtain that consent, since proper diligence about your source is still expected ({2|Key Concepts Guidelines}). The deemed consent goes no further than that particular advice.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -613,6 +624,7 @@
    "advice_b": "Do not assume you may disclose onward; identify an exception that itself covers your disclosure, or get consent.",
    "law": "Publicly available data may be disclosed without consent. Section 17(2)(b) refers to collection under s 17(1)(a) and does not expressly mention data received under s 17(2)(a).",
    "takeaway": "Do not assume a lender's exception travels onward with the data.",
+   "note": "If the details came from a publicly available register, you can pass them to your client under the public data exception, for an appropriate purpose ({2|PDPA First Schedule}). If they came to you through a lender's legitimate interests disclosure, do not assume you can send them on. The provision allowing disclosure for a consistent purpose refers to data collected under a different limb ({1}) and does not expressly say whether it reaches yours, so the point is not settled. The prudent course is to find an exception that covers your own disclosure, or get the person's consent.",
    "position": "cautious",
    "open_note": "Whether consistent-purpose use and disclosure under s 17(2)(b) reaches data collected only under s 17(2)(a) is not expressly stated. The prudent course is not to assume it.",
    "cites": [

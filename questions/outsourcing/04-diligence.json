@@ -1,0 +1,512 @@
+{
+ "topic": "diligence",
+ "title": "Checking the provider",
+ "blurb": "What due diligence must cover, who may do it and when to repeat it.",
+ "questions": [
+  {
+   "id": "outsourcing-diligence-01",
+   "pre": "A bank is evaluating a provider for a material service with no customer information. The provider is",
+   "a": "a company in the bank's own group",
+   "b": "an unrelated company",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Group companies need no evaluation, provided that the parent bank guarantees the service.",
+     "right": false,
+     "why_not": "Group providers must still be evaluated, and a guarantee does not replace that."
+    },
+    {
+     "text": "The Notice sets a shorter minimum list for group providers than for outsiders.",
+     "right": true
+    },
+    {
+     "text": "Outsiders must be evaluated each year, while group companies are evaluated just once.",
+     "right": false,
+     "why_not": "Both need repeat checks, first within 24 months and then as the board approves."
+    }
+   ],
+   "advice_a": "Assess at least its risk management framework and its track record in similar services.",
+   "advice_b": "Assess those, and also its reputation, financial strength and resources.",
+   "law": "Under Notice 658 the framework for an intragroup provider must cover its risk management framework and track record. For others it must also cover reputation, financial strength and resources.",
+   "takeaway": "Group providers get a shorter list, not a free pass.",
+   "note": "How much you must look at depends on who the provider is. If it belongs to your own group, your evaluation must cover at least its risk management framework and its track record in similar services ({1}). If it is unrelated to you, assess those and also its reputation, financial strength and resources ({2}). A group company therefore gets a shorter minimum list, but it still has to be evaluated, so do not treat the relationship as a substitute for diligence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 5.1(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=6",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 5.1(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=6",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M018",
+    "M019"
+   ],
+   "support": [
+    {
+     "quote": "in the case where the service provider is an intragroup entity of the bank in Singapore, the service provider’s risk management framework, and its track record in providing similar relevant services",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "the service provider’s financial strength and resources",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-02",
+   "pre": "A bank needs a vendor to process its loan documents, a material service. The vendor is",
+   "a": "a payment company licensed by MAS",
+   "b": "an unlicensed document processor",
+   "post": ". Can the bank skip due diligence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The bank's own duty to check is not lightened by the provider's MAS licence.",
+     "right": true
+    },
+    {
+     "text": "A licence covers conduct but not solvency, so only the financial checks are still needed.",
+     "right": false,
+     "why_not": "All of the required checks are still needed, not only the financial ones."
+    },
+    {
+     "text": "MAS shares its inspection findings with banks, so they check only unlicensed vendors.",
+     "right": false,
+     "why_not": "There is no such practice to rely on."
+    }
+   ],
+   "advice_a": "No. Run the full due diligence and document it. A licence is one piece of information, not a substitute.",
+   "advice_b": null,
+   "law": "Notice 658 requires due diligence before any material service is obtained. MAS says that a bank's responsibilities are not alleviated just because the entity it engages is regulated by MAS.",
+   "takeaway": "MAS supervises the vendor for MAS, not for you.",
+   "note": "You cannot skip it, even if the vendor holds a MAS licence. MAS has said that your due diligence responsibilities are not lightened just because the entity you engage is regulated by MAS ({1|MAS response to feedback para 5.8}). This service is material, so run the full due diligence and document it, including the vendor's financial strength and resources ({2}) where it is outside your group. The licence is a useful piece of information, but it cannot stand in for your own checks.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS response to feedback on the Notices para 5.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice 658 para 5.1(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=6",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M100",
+    "M019"
+   ],
+   "support": [
+    {
+     "quote": "its due diligence responsibilities are not alleviated just because an entity it engages is regulated by MAS.",
+     "from": "response_2025.txt"
+    },
+    {
+     "quote": "the service provider’s financial strength and resources",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-03",
+   "pre": "A bank began receiving a material service this month. It plans its first repeat due diligence",
+   "a": "in 18 months",
+   "b": "in 30 months",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The first repeat must fall within 24 months of obtaining the service.",
+     "right": true
+    },
+    {
+     "text": "The first repeat must fall within 12 months, unless the board approves up to 24.",
+     "right": false,
+     "why_not": "MAS consulted on 12 months but settled on 24, and the limit does not need approval."
+    },
+    {
+     "text": "The first repeat must match the three-year audit, so both dates should be aligned.",
+     "right": false,
+     "why_not": "The audit limit is separate from the due diligence limit."
+    }
+   ],
+   "advice_a": "That is within the limit. Record why 18 months suits the risk.",
+   "advice_b": "Bring it forward to within 24 months, or sooner if the risk calls for it.",
+   "law": "Notice 658 lets the bank choose a period commensurate with the risk for the first repeat, but no later than 24 months from obtaining the service. After that, the board approves the frequency.",
+   "takeaway": "Twenty-four months is the ceiling, not the target.",
+   "note": "Your first repeat due diligence must take place no later than 24 months from obtaining the service ({1}). Planning it at 18 months is within that limit, so keep the date and record why it suits the risk. A plan for 30 months is too late, and you should bring it forward to within 24 months, or sooner if the risk calls for it. Twenty-four months is only the outer limit, since the period should be commensurate with the risk.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 5.2(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=7",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M021"
+   ],
+   "support": [
+    {
+     "quote": "but no later than 24 months of obtaining the material ongoing outsourced relevant service",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-04",
+   "pre": "A bank wants to give a material service to a provider that has",
+   "a": "ten years of similar work",
+   "b": "just started up, with no similar work",
+   "post": ". Does the rule on assessing track record rule the provider out?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Start-ups are barred from material services, unless the group parent has the experience.",
+     "right": false,
+     "why_not": "They are not barred, with or without an experienced parent."
+    },
+    {
+     "text": "Track record matters only for services that disclose customer information overseas.",
+     "right": false,
+     "why_not": "It is part of the minimum assessment for every material service."
+    },
+    {
+     "text": "Track record must be assessed, but MAS does not read that as barring start-ups.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Engage it if the checks satisfy the bank that it can deliver, and document the basis.",
+   "advice_b": null,
+   "law": "Notice 658 makes track record part of the minimum assessment. MAS has said that this should not preclude start-ups, but the bank must satisfy itself of the provider's ability to deliver.",
+   "takeaway": "Assess track record. Do not treat it as an entry ticket.",
+   "note": "A start-up is not ruled out simply because it has no similar work behind it. Track record is part of the minimum assessment ({2}), but MAS has said this should not preclude banks from engaging start-ups ({1|MAS response to feedback para 5.10}). What you must do is satisfy yourself that the provider can deliver. If your checks show that it can, you may engage it, and you should document the basis for that view.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS response to feedback on the Notices para 5.10",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice 658 para 5.1(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=6",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M101",
+    "M019"
+   ],
+   "support": [
+    {
+     "quote": "this should not preclude Banks from engaging service providers that are startups.",
+     "from": "response_2025.txt"
+    },
+    {
+     "quote": "the service provider’s financial strength and resources",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-05",
+   "pre": "A bank wants a consultancy to run due diligence on a material service provider. The consultancy",
+   "a": "will undertake in writing to hand over its records",
+   "b": "will share a summary but refuses such an undertaking",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A consultancy may collect facts, but under the Notice the bank must do all the checks.",
+     "right": false,
+     "why_not": "The Notice allows a third party to perform the checks if conditions are met."
+    },
+    {
+     "text": "A summary is enough, provided that the consultancy is itself regulated by MAS.",
+     "right": false,
+     "why_not": "No such exception exists; the undertaking is required."
+    },
+    {
+     "text": "Relying on a third party needs its written undertaking to provide records to the bank or MAS.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead if satisfied of its ability. Document that, get its basis in writing and review its evaluation.",
+   "advice_b": "Do not rely on it. Get the undertaking, use someone else or do the checks in-house.",
+   "law": "For a material service, Notice 658 allows reliance if the bank is satisfied that the third party is able to do the checks, and the third party undertakes in writing to provide its records on request by the bank or MAS.",
+   "takeaway": "For a material service: no undertaking, no reliance.",
+   "note": "You may rely on the consultancy only if you are satisfied it can do the checks and it undertakes in writing to provide its records when you or MAS ask ({1}). If it will give that undertaking, go ahead, document why you are satisfied, get its basis in writing and review its evaluation. A summary is not a substitute. If it refuses, do not rely on its work for this material service, so get the undertaking, use someone else or do the checks yourselves.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 5.4(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=7",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M022"
+   ],
+   "support": [
+    {
+     "quote": "the bank has obtained a written undertaking from the third party to this effect.",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-06",
+   "pre": "A bank relied on a consultancy's due diligence for a material service, and the work turns out to be poor. The consultancy's contract",
+   "a": "accepts full liability for errors",
+   "b": "excludes liability for errors",
+   "post": ". Who answers to MAS?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The consultancy answers to MAS once it has given an undertaking to provide records.",
+     "right": false,
+     "why_not": "The undertaking is about access to records, not regulatory responsibility."
+    },
+    {
+     "text": "The bank stays responsible for due diligence whoever performed it.",
+     "right": true
+    },
+    {
+     "text": "Responsibility is shared between them, in the proportions that the contract has fixed.",
+     "right": false,
+     "why_not": "A contract can allocate loss but not the bank's obligations under the Notice."
+    }
+   ],
+   "advice_a": "The bank does. Redo the checks and document them. Whatever the bank can recover from the consultancy is a separate matter.",
+   "advice_b": null,
+   "law": "Notice 658 says that, whatever reliance is placed on a third party, the bank remains responsible for its due diligence obligations.",
+   "takeaway": "You can delegate the checking, not the answering.",
+   "note": "You do. Whatever reliance you placed on the consultancy, the bank remains responsible for its due diligence obligations ({1}). Accepting or excluding liability in the consultancy's contract may affect what you can recover from it, but it does not move your obligations to the consultancy. So redo the checks and document them now, and deal with any claim against the consultancy as a separate matter.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 5.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M023"
+   ],
+   "support": [
+    {
+     "quote": "notwithstanding any reliance on a third party in accordance with paragraph 5.4, the bank in Singapore remains responsible for its obligations",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-07",
+   "pre": "An insurer's claims hotline is staffed by people who are",
+   "a": "its own employees",
+   "b": "employees of an outsourced call centre",
+   "post": ". Should they meet the insurer's hiring policies for the role?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The insurer's own hiring criteria carry over to the provider's staff.",
+     "right": true
+    },
+    {
+     "text": "Vendor staff are the vendor's concern, so only a confidentiality agreement is needed.",
+     "right": false,
+     "why_not": "The Guidelines expect more than confidentiality from the provider's staff."
+    },
+    {
+     "text": "Vendor staff are covered only if they handle payments or have signing authority.",
+     "right": false,
+     "why_not": "The expectation covers staff doing any part of the outsourced work."
+    }
+   ],
+   "advice_a": "Yes. Have the call centre's staff checked against the same criteria, such as offences and financial soundness.",
+   "advice_b": null,
+   "law": "The Guidelines say that an institution should ensure that the provider's employees on the arrangement have been assessed to meet its hiring policies for the role, consistently with its own employees.",
+   "takeaway": "Same role, same checks.",
+   "note": "Hold them to the same hiring criteria whether they are your employees or the call centre's. The Guidelines say you should ensure that the provider's staff working on the arrangement have been assessed to meet your hiring policies for the role, consistently with your own employees ({1|Outsourcing Guidelines para 5.4.4}). Using a vendor does not change what the role requires. So have the call centre's staff checked against the same criteria, such as offences and financial soundness.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.4.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=16",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M070"
+   ],
+   "support": [
+    {
+     "quote": "An institution should ensure that the employees of the service provider undertaking any part of the outsourcing arrangement have been assessed to meet the institution’s hiring policies for the role they are performing",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-08",
+   "pre": "A fund manager has used an administrator for years. The contract is about to be",
+   "a": "replaced by one with a new administrator",
+   "b": "renewed with the same one on the same terms",
+   "post": ". Is due diligence needed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Renewal calls for due diligence, as a new engagement does.",
+     "right": true
+    },
+    {
+     "text": "Renewal on the same terms needs none, unless the volume of work has gone up.",
+     "right": false,
+     "why_not": "The Guidelines name renewal itself, without a volume condition."
+    },
+    {
+     "text": "Due diligence is needed only for a new provider, though a file note is good practice.",
+     "right": false,
+     "why_not": "A renewal is expressly covered, and a file note does not meet the point."
+    }
+   ],
+   "advice_a": "Yes. Carry out and document proportionate due diligence before committing, using current information.",
+   "advice_b": null,
+   "law": "The Guidelines say that an institution should subject the provider to appropriate due diligence when considering, renegotiating or renewing an outsourcing arrangement.",
+   "takeaway": "Renewal is a decision, so check before you make it.",
+   "note": "Carry out due diligence before you commit, whether you are moving to a new administrator or renewing with the old one. The Guidelines say you should subject the provider to appropriate due diligence when considering, renegotiating or renewing an arrangement ({1|Outsourcing Guidelines para 5.4.1}). Keeping the same terms and knowing the firm for years does not remove that step, because the Guidelines name renewal itself. Make the checks proportionate, use current information and document them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.4.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M069"
+   ],
+   "support": [
+    {
+     "quote": "In considering, renegotiating or renewing an outsourcing arrangement, an institution should subject the service provider to appropriate due diligence processes",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-09",
+   "pre": "A bank will use an overseas provider for a material service performed abroad. The work",
+   "a": "needs no customer information",
+   "b": "needs customers' account records",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Customer information may go abroad only to a company within the bank's own group.",
+     "right": false,
+     "why_not": "There is no such limit on who may receive it."
+    },
+    {
+     "text": "Customer information going abroad adds specific confidentiality checks to the evaluation.",
+     "right": true
+    },
+    {
+     "text": "MAS must first approve the country, and it then publishes that approval on its website.",
+     "right": false,
+     "why_not": "There is no country approval step."
+    }
+   ],
+   "advice_a": "Evaluate the provider on the standard matters, including country risk.",
+   "advice_b": "Also assess the legal risk to confidentiality, its record in safeguarding, staff obligations and protective measures.",
+   "law": "Where a material service is obtained outside Singapore and discloses customer information, Notice 658 adds matters to the evaluation, including the risk of the bank being unable to meet its confidentiality obligations.",
+   "takeaway": "Data crossing the border brings four more questions.",
+   "note": "Start with the standard evaluation, including country risk, and then ask whether customer information goes to the provider. If the overseas work needs none, the standard matters are enough for this purpose. If it needs customers' account records, Notice 658 adds further matters to the evaluation of a material service performed abroad, including the risk that you cannot meet your confidentiality obligations ({1}). Assess that legal risk, the provider's record in safeguarding, its staff obligations and its protective measures.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 5.1(c)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=6",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M020"
+   ],
+   "support": [
+    {
+     "quote": "is obtained or received outside Singapore by the bank and involves the disclosure of customer information to the service provider",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-diligence-10",
+   "pre": "A payment institution is amending a material outsourcing contract to",
+   "a": "update the vendor's notice address",
+   "b": "move all processing to a new platform and country",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any amendment restarts the arrangement, but only a change of country needs MAS approval.",
+     "right": false,
+     "why_not": "There is no approval step, and a clerical change does not call for full due diligence."
+    },
+    {
+     "text": "A material amendment calls for fresh, comprehensive due diligence.",
+     "right": true
+    },
+    {
+     "text": "Amendments never need due diligence, but a new country needs a new contract.",
+     "right": false,
+     "why_not": "A material amendment does need due diligence, whether or not the contract is new."
+    }
+   ],
+   "advice_a": "Record and review the change in proportion. It does not call for comprehensive due diligence.",
+   "advice_b": "Do comprehensive due diligence first, including country risk, and review the change before and after it goes live.",
+   "law": "The Guidelines say that if an outsourcing arrangement is materially amended, a comprehensive due diligence of the arrangement should also be conducted.",
+   "takeaway": "Big change, full check.",
+   "note": "The answer depends on how big the change really is. The Guidelines say that if an arrangement is materially amended, comprehensive due diligence of it should also be conducted ({1|Outsourcing Guidelines para 5.8.2(f)}). Updating the vendor's notice address does not call for that, so record it and review it in proportion. Moving all processing to a new platform and country does, so do the full checks first, including country risk, and review the change before and after it goes live.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.8.2(f)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=22",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M076",
+    "M127"
+   ],
+   "support": [
+    {
+     "quote": "If an outsourcing arrangement is materially amended, a comprehensive due diligence of the outsourcing arrangement should also be conducted.",
+     "from": "guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "Perform comprehensive pre- and post- implementation reviews of new outsourcing arrangements or when amendments are made to the outsourcing arrangements.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  }
+ ]
+}

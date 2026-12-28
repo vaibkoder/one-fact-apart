@@ -30,6 +30,7 @@
    "advice_b": "Sign the general power on paper in wet ink. Do not use the platform.",
    "law": "First Schedule item 2 excludes powers of attorney from Part 2, except lasting powers of attorney. MCA s 12A lets an LPA in the electronic transaction system be a deed if its conditions are met.",
    "takeaway": "The LPA route is a special lane, not a general licence for powers of attorney.",
+   "note": "For a lasting power of attorney, proceed in OPG Online, with a certificate issuer present, the deed statement, a secure signature and an application to register. For a general power, do not use the commercial platform; sign on paper in wet ink. Powers of attorney, except lasting ones, are excluded from the electronic signing provisions ({1}), while a lasting power made in the government system can be a deed if the conditions are met ({2}). Whether a general power could still take effect electronically under the general law has not been decided.",
    "position": "cautious",
    "open_note": "No authority decides whether an electronic power of attorney can be effective on the general law once Part 2 is unavailable.",
    "cites": [
@@ -88,6 +89,7 @@
    "advice_b": null,
    "law": "Part 2 cannot be relied on for rules requiring writing or signature for a power of attorney. Secure status gives proof presumptions only, and does not lift the exclusion.",
    "takeaway": "Stronger authentication does not lift a subject-matter exclusion.",
+   "note": "Sign the power of attorney on paper in wet ink, and expect banks and registries to ask for the original. Choosing Singpass over the click signature does not help, because the exclusion turns on the kind of document, not the technology ({1}). A secure signature only gives presumptions that help with proof ({2}); it does not lift the exclusion. Whether an electronic power of attorney could still take effect under the general law has not been decided.",
    "position": "cautious",
    "open_note": "No authority decides whether an electronic power of attorney can be effective on the general law once Part 2 is unavailable.",
    "cites": [
@@ -141,6 +143,7 @@
    "advice_b": "Do not rely on the platform. Have her sign the land trust in wet ink.",
    "law": "CLA s 7(1) requires trusts of immovable property to be proved by signed writing; First Schedule item 2 disapplies Part 2. No statutory writing rule was found for trusts of shares.",
    "takeaway": "Ask what is held on trust before asking how it was signed.",
+   "note": "If the declaration covers her shares, you can accept the platform version. Keep the signed record, and check that the intention, subject matter and beneficiaries are certain. If it covers her apartment, do not rely on the platform; have her sign the land trust in wet ink. The difference is that a trust of land must be proved by signed writing ({1}), and the electronic signing provisions do not apply to that requirement ({2}). No comparable writing rule was found for shares.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -194,6 +197,7 @@
    "advice_b": "Plead the resulting trust, and preserve payment records and messages.",
    "law": "CLA s 7(1) requires signed writing for an express trust of land; s 7(3) excludes resulting, implied and constructive trusts, which the item 2 exception also leaves in the Act.",
    "takeaway": "Plead the trust that does not need a signature.",
+   "note": "If you say the messages expressly declared a trust, treat the writing requirement as a live issue, because an express trust of land needs signed writing. Assess that on its own terms, and plead a resulting trust in the alternative. If your case is that the trust arises because the payment was not a gift, plead the resulting trust and preserve the payment records and messages. Resulting trusts need no signed writing ({1}), and the electronic transactions exclusion for trusts does not reach them ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -247,6 +251,7 @@
    "advice_b": null,
    "law": "First Schedule item 2 disapplies Part 2 for rules requiring writing or signature for declarations of trust. CLA s 7(1) covers land only; no rule was found for trusts of money.",
    "takeaway": "An excluded label matters only where some rule requires writing or signature.",
+   "note": "Sign on the platform, with or without the clause holding the proceeds on trust. The clause may look like a problem, because declarations of trust are excluded where a law requires writing or signature ({2}). The writing rule for trusts covers land only, though ({1}), and none was found for trusts of money, so the exclusion has nothing to bite on here. If you include the clause, check that the intention, subject matter and beneficiaries are certain.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -303,6 +308,7 @@
    "advice_b": null,
    "law": "First Schedule item 1 disapplies Part 2 for wills. Wills Act s 6 requires writing, signature at the end, and two witnesses present together who subscribe in the testator's presence.",
    "takeaway": "No screen-signed will is worth testing.",
+   "note": "Sign the will again on paper in wet ink, with both witnesses physically present together. That applies whether they watched in the same room or by video call. A will must be in writing, signed at the end, and witnessed by two people present together who then sign in your presence ({1}), and the electronic signing provisions do not apply to wills ({2}). No authority located decides whether an electronic will can meet those requirements, so do not rely on either platform version.",
    "position": "cautious",
    "open_note": "No authority located decides whether an electronically made will can satisfy Wills Act s 6.",
    "cites": [
@@ -355,6 +361,7 @@
    "advice_b": "Treat the codicil as capable of taking effect, after checking the other Wills Act requirements.",
    "law": "Wills Act s 6 requires writing, signature at the foot or end, and two witnesses present at the same time. First Schedule item 1 disapplies Part 2 for wills.",
    "takeaway": "Instructions by email are not a codicil.",
+   "note": "If all you have is the email with her typed name, treat it as evidence of her instructions only, and do not administer the estate on it. If she signed the paper codicil before two witnesses present together, it is capable of taking effect once the other formalities are checked. A codicil needs writing, a signature at the foot or end and two witnesses ({1}). The rules that give effect to electronic signatures do not help the email, because wills are excluded ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -412,6 +419,7 @@
    "advice_b": "Do not certify by video. Arrange physical attendance, and check the current OPG position.",
    "law": "MCA First Schedule requires execution in the presence of a witness who is the certificate issuer. Remote witnessing provisions were enacted in 2025 but not in the current text located.",
    "takeaway": "Electronic lasting power, physical witness.",
+   "note": "With the certificate issuer there in person, proceed: include the deed statement ({2}), sign with a secure signature, complete the witnessing and certificate, then apply to register. If the witnessing is to be by live video, do not certify that way; arrange for attendance in person and check the current OPG position. The donor must sign before a witness who is the certificate issuer ({1}). Remote witnessing has been legislated, but no commencement was located, and current practice requires physical presence.",
    "position": "cautious",
    "open_note": "Remote witnessing for lasting powers was legislated but no commencement was located.",
    "cites": [
@@ -466,6 +474,7 @@
    "advice_b": "Do not rely on section 12B. Advise a fresh lasting power with the statement, while the donor has capacity.",
    "law": "MCA s 12B saves instruments made 14 November 2022 to 4 January 2024, otherwise compliant with s 12A, from invalidity for lack of the deed statement.",
    "takeaway": "Check the making date to the day.",
+   "note": "If the lasting power was made on 10 December 2023, the missing deed statement does not on its own make it invalid as a deed, though you should confirm the other requirements. If it was made on 10 February 2024, you cannot rely on the saving provision; the donor should make a fresh lasting power containing the statement while they still have capacity. The date matters because the statutory validation covers only instruments made from 14 November 2022 to 4 January 2024 ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -513,6 +522,7 @@
    "advice_b": null,
    "law": "MCA s 12B: an instrument made between 14 November 2022 and 4 January 2024 in compliance with s 12A, except the face statement, is not invalid as a deed for that reason.",
    "takeaway": "A missing deed statement from that window has been cured.",
+   "note": "The lasting power does not fail for want of the deed statement, so long as the other requirements are met. It makes no difference here whether the statement appears, because it was made in June 2023. Parliament has provided that an instrument made between 14 November 2022 and 4 January 2024, otherwise compliant, is not invalid as a deed only because it does not state on its face that it is intended to be one ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -560,6 +570,7 @@
    "advice_b": null,
    "law": "CLA s 7(3): the writing requirements do not affect resulting, implied or constructive trusts. First Schedule item 2 excepts them.",
    "takeaway": "For resulting trusts, the money trail matters more than the signature.",
+   "note": "Pursue the resulting trust, and preserve the messages and the payment trail. It does not matter whether the messages carry typed names. A resulting trust arises by operation of law, so the writing requirements for trusts of land do not touch it ({1}), and no signature is needed to bring it into being. The exclusion of trusts from the electronic signing provisions also leaves resulting trusts outside it ({2}), so unsigned messages are not shut out by that exclusion.",
    "position": "settled",
    "open_note": null,
    "cites": [

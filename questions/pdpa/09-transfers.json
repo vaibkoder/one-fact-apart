@@ -30,6 +30,7 @@
    "advice_b": "Do not rely on it; give the written protection summary and obtain consent again, or use another mechanism.",
    "law": "An individual is not taken to consent to a transfer unless first given a reasonable written summary of the extent of protection comparable to the Act in that country (reg 10(3)(a)).",
    "takeaway": "Worldwide wording is not transfer consent.",
+   "note": "If customers saw a written summary of the protection abroad before agreeing, you may rely on their consent for that recipient and country, provided it was not forced or misled. If all they saw was a clause saying data may go worldwide, do not rely on it. Without a reasonable written summary of comparable protection given first, they are not taken to have consented ({1}; {2|Key Concepts Guidelines}). Give the summary and ask again, or use another transfer mechanism.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -83,6 +84,7 @@
    "advice_b": "Make the transfer consent optional; consent forced for it will not count.",
    "law": "Consent to transfer is not effective if required as a condition of providing a product or service unless the transfer is reasonably necessary to provide it (reg 10(3)(b)).",
    "takeaway": "Compel only what the service needs.",
+   "note": "Keep the compulsory consent only if the transfer is reasonably necessary to deliver the service, and keep evidence of why it is necessary. If the data is going abroad just to support an optional partner programme, make that consent optional, because a consent required for an unnecessary transfer will not count ({1}). Giving users a written summary of the protection does not cure this, since the difficulty lies in the condition itself and not in what they were told.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -129,6 +131,7 @@
    "advice_b": "Do not transfer on that basis; put a contract, certification or transfer consent in place.",
    "law": "A transferring organisation satisfies the requirement where consent to the disclosure is deemed under s 15(3) to (8) (reg 10(2)(b)). Section 15(1) is not listed.",
    "takeaway": "Only the contractual kind of deemed consent crosses the border.",
+   "note": "You may send the data if her deemed consent arises because the supplier performs her contract, but only so far as performance reasonably requires. If it arises only because she volunteered the data for that purpose, do not transfer on that footing. The regulation accepts deemed consent under section 15(3) to (8) and does not list consent deemed from conduct under section 15(1) ({1}; {2|PDPA s 15}). Put a contract, certification or transfer consent in place instead.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -182,6 +185,7 @@
    "advice_b": null,
    "law": "Regulation 10(2)(b) lists only s 15(3) to (8). Consent for transfer requires a prior written summary of protection. Otherwise the recipient must be bound by comparable obligations.",
    "takeaway": "A lawful disclosure is not yet a lawful export.",
+   "note": "Put a transfer mechanism in place before anything is sent, such as a compliant contract or a certification. It makes no difference which of these two steps you have completed. A completed opt-out process does not help, because the regulation accepts only certain forms of deemed consent and that one is not among them ({1|PDP Regulations reg 10}; {2|PDPA s 15A}). A consent to disclosure obtained without a transfer summary does not help either, since consent to a transfer needs a written summary of the protection first ({1|reg 10}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -235,6 +239,7 @@
    "advice_b": "Do not rely on the PRP certificate; use a contract or another mechanism.",
    "law": "For a data intermediary, reg 12 lists APEC or Global PRP and CBPR. For any other recipient it lists only APEC or Global CBPR.",
    "takeaway": "PRP is for processors only.",
+   "note": "The role the recipient plays decides this. If it receives the data as your data intermediary, its APEC PRP certification can support the transfer, so confirm that it is valid and covers this work. If it receives the data for its own purposes, do not rely on the certificate. For a recipient that is not an intermediary, only the APEC or Global CBPR certifications are listed ({1}; {2|Key Concepts Guidelines}), so use a contract or another mechanism.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -288,6 +293,7 @@
    "advice_b": null,
    "law": "An organisation must not transfer any personal data outside Singapore except in accordance with the prescribed requirements (s 26(1)).",
    "takeaway": "One record abroad is still a transfer.",
+   "note": "Put a recognised transfer mechanism in place with the vendor before you send the email. The size of the file does not help you. The Act restricts the transfer of any personal data out of Singapore unless the prescribed requirements are met ({1}), and there is no allowance for small volumes. The figure of 500 people that you may have in mind belongs to breach notification, not transfers. So one customer's details need the same treatment as ten thousand.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -334,6 +340,7 @@
    "advice_b": null,
    "law": "The recipient must be bound by legally enforceable obligations to give comparable protection, or another prescribed condition must apply (reg 10).",
    "takeaway": "Security measures do not replace legal obligations on the recipient.",
+   "note": "Put a recognised transfer mechanism in place with the processor before the files go, whether or not you encrypt them. Encryption is a sensible safeguard, but it does not replace the requirement that the recipient be bound by legally enforceable obligations to give comparable protection, unless another prescribed condition applies ({1}). If the processor holds the key, it can read the files and identify your customers, so what you are sending it is still personal data ({2|PDPA s 2(1)}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -386,6 +393,7 @@
    "advice_b": null,
    "law": "Section 26(1) applies to any personal data transferred from Singapore; individual means a natural person, with no nationality or residence limit.",
    "takeaway": "Nationality is not a transfer exemption.",
+   "note": "Put a transfer mechanism in place for all of the member records before you send them. It makes no difference that most of your members are visitors. The restriction covers any personal data transferred out of Singapore ({1}), and an individual means any natural person, with no test of nationality or residence ({2|PDPA s 2(1)}). Their home law may apply as well, but that would not remove your duty here.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -442,6 +450,7 @@
    "advice_b": null,
    "law": "A recipient is taken to be bound only on holding a specified certification, namely the APEC or Global CBPR or PRP schemes. ISO certifications are not listed.",
    "takeaway": "ISO 27001 is security evidence, not a transfer route.",
+   "note": "Sign a compliant transfer contract ({2}), or rely on another listed mechanism, before the payroll data moves. The processor's ISO 27001 certificate will not do the job. A recipient is taken to be bound by the necessary obligations only if it holds a specified certification, and those are the APEC or Global CBPR or PRP schemes ({1}). ISO certifications are not on that list, so you are in the same position as with a processor holding no certificate at all.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -494,6 +503,7 @@
    "advice_b": null,
    "law": "Before transfer, the recipient must be bound by legally enforceable obligations giving comparable protection, or another prescribed condition met. Relatedness alone is not a condition.",
    "takeaway": "Group membership is not a transfer mechanism.",
+   "note": "Bind the firm to transfer obligations before any records go, even if it is your own subsidiary. You can do that by contract, by binding corporate rules where you are eligible, or by another permitted route. A subsidiary is a separate organisation and therefore a separate recipient, so being related to you is not by itself a condition that satisfies the rule ({1}; {2|Key Concepts Guidelines}). The position with an unrelated outsourcer is the same.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -546,6 +556,7 @@
    "advice_b": "Put a transfer mechanism in place with the provider before the data moves.",
    "law": "Recipient excludes the transferring organisation and its employees (reg 9). The PDPC treats self-maintained overseas servers as remaining within the organisation's direct obligations.",
    "takeaway": "Your own server abroad is still you; a provider's is not.",
+   "note": "If the server abroad is one you own and maintain directly, you do not need a transfer mechanism, because you are not handing the data to anyone else. The regulations exclude the transferring organisation and its employees from being recipients ({1}), and the Commission treats such servers as staying within your own direct obligations ({2|Key Concepts Guidelines}). Keep meeting your protection, access, correction and retention duties there. If you rent the service from a provider, it is a separate recipient, so put a mechanism in place first.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -598,6 +609,7 @@
    "advice_b": "Treat this as a transfer to another organisation and put a compliant mechanism in place.",
    "law": "Recipient excludes the transferring organisation and its employees acting in employment. A sister company is a different organisation.",
    "takeaway": "Check who employs the person looking.",
+   "note": "Your own employee viewing the records while travelling needs no transfer arrangement, because employees acting in the course of their employment are not treated as recipients ({1}; {2|Key Concepts Guidelines}). Secure the access and control it. If the person abroad works for your overseas sister company, treat it as a transfer to another organisation and put a compliant mechanism in place. The records staying on a server in Singapore does not change that, since a foreign organisation is getting access to them.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -651,6 +663,7 @@
    "advice_b": "Do not transfer yet; add a contract or other mechanism, as that exception does not carry data abroad.",
    "law": "Regulation 10(2)(c) covers transfers necessary for use or disclosure under First Schedule Part 1 or Part 2 para 2, with reasonable steps against other use. Legitimate interests is in Part 3.",
    "takeaway": "Consent exceptions and transfer exceptions are different lists.",
+   "note": "If a life-threatening emergency requires the data to go, send what the emergency requires and take reasonable steps to stop any other use. If your ground is only an assessed legitimate interest, do not send it yet. Of the consent exceptions in the First Schedule, the regulation carries abroad only Part 1 and paragraph 2 of Part 2 ({1}), and legitimate interests sits in Part 3 ({2}). Put a contract or another mechanism in place first, however thorough your assessment was.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -704,6 +717,7 @@
    "advice_b": "Do not treat it as in transit; analyse the Singapore use and any onward transfer in full.",
    "law": "Data in transit is transferred through Singapore without being accessed, used or disclosed here by another organisation except for transportation (reg 9); it is deemed compliant (reg 10(2)(d)).",
    "takeaway": "Look at what happens in Singapore, not where the data began.",
+   "note": "If the data is only routed through your servers on its way to another country, it is data in transit and the transfer requirement is treated as met ({1|PDP Regulations reg 9}; {2|reg 10(2)(d)}). Once you analyse it here for your own insights, you can no longer treat it that way, because transit does not allow access or use beyond transportation. Then look at both your use in Singapore and any onward transfer in full. Its foreign origin alone does not take it outside the rules.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -757,6 +771,7 @@
    "advice_b": "Do not rely on it; use a contract, certification or another mechanism.",
    "law": "A transferring organisation is taken to satisfy the requirement where the personal data is publicly available in Singapore (reg 10(2)(e)).",
    "takeaway": "Public where matters: the answer must be Singapore.",
+   "note": "You may rely on the public availability route for details that are publicly available in Singapore, but only for those. If they can be found publicly only in the destination country, the route is not open to you, because the regulation refers specifically to availability in Singapore ({1}). Use a contract, a certification or another mechanism instead. Being public does not take the data outside the Act, so the transfer question still has to be answered.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -804,6 +819,7 @@
    "advice_b": null,
    "law": "The PDPC's view is that an organisation engaging an intermediary is responsible for complying with the transfer limitation, whether the intermediary is in Singapore or abroad.",
    "takeaway": "A local supplier does not localise your data.",
+   "note": "You carry the responsibility, whether you move the data to London yourself or your Singapore cloud provider does it for you. The Commission's view is that an organisation engaging an intermediary remains responsible for complying with the transfer limitation, wherever the intermediary is ({1}; {2|Key Concepts Guidelines}; {3|Selected Topics Guidelines}). So make sure your contract with whoever holds the data secures comparable protection and deals with the permitted locations. Using a local counterparty does not keep the data local.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -861,6 +877,7 @@
    "advice_b": "Ask for named countries in the contract before relying on it; do not treat certification alone as enough.",
    "law": "Regulation 11(2)(b) requires a transfer contract to specify countries. Selected Topics 9.9–9.10 says open-location contracts with certified, assured Singapore providers may satisfy the obligation.",
    "takeaway": "Name the countries; do not rest on the guidance example.",
+   "note": "If your contract names the countries, proceed so long as it also requires comparable protection, and keep the certification and assurances on file. If it leaves locations to the provider, ask for them to be named before you rely on it. The regulation says a transfer contract must specify the countries ({1}), while the guidelines suggest a certified, assured Singapore provider may be enough without them ({2|Selected Topics Guidelines}). The point is not settled, so do not treat certification alone as enough.",
    "position": "cautious",
    "open_note": "The guidelines suggest certification and assurances may suffice where locations are unspecified, which sits uneasily with reg 11(2)(b). The safer course is to name the locations.",
    "cites": [
@@ -917,6 +934,7 @@
    "advice_b": "Do not send on that footing; use an existing mechanism until an exemption is granted.",
    "law": "The Commission may on application exempt an organisation by written notice, subject to conditions; it need not be gazetted (s 26(2)–(4)).",
    "takeaway": "An application is not an exemption.",
+   "note": "If you hold the Commission's written exemption covering this transfer, you may send the data within its terms and conditions, while keeping your other duties under the Act. It does not need to appear in the Gazette to count. If your application is still pending, do not send on that footing, because only a granted written notice exempts you and good faith in applying gives no interim effect ({1}). Use an existing transfer mechanism until the exemption is granted.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -964,6 +982,7 @@
    "advice_b": "Amend it to require comparable protection before sending data.",
    "law": "A transfer contract must require a standard of protection at least comparable to the Act and specify the destination countries and territories (reg 11(2)).",
    "takeaway": "Secrecy is one duty; the Act has several.",
+   "note": "A contract that requires your processor to give protection comparable to the Act and names the destination countries can satisfy the contract route, though check that the obligations suit what the processor does. If it requires confidentiality only, amend it before any data goes. A processor's duties go beyond keeping things secret, and naming the countries is only one of two requirements. The other is protection at least comparable to the Act ({1|Personal Data Protection Regulations regs 10–11}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -1010,6 +1029,7 @@
    "advice_b": "Use a contract or another route; the rules cannot cover unrelated recipients.",
    "law": "Binding corporate rules may only be used for recipients related by control to the transferring organisation (reg 11(3)(c), (4)).",
    "takeaway": "Rules bind the family, not the guests.",
+   "note": "For your sister company abroad, you may rely on the binding corporate rules, provided they specify the recipient, the countries and the rights and obligations. For the outside joint venture partner you may not, even though it has signed up to them. Such rules may only be used for recipients related by control to the sending company, and signature does not create that relationship ({1|Personal Data Protection Regulations reg 11(3)–(4)}). Use a contract or another route for the partner.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -1056,6 +1076,7 @@
    "advice_b": "Control the onward step through the first processor's contract and your continuing duties.",
    "law": "A transfer recipient does not include an organisation receiving data from a recipient (reg 9). Terms with the first recipient should govern onward sharing.",
    "takeaway": "Flow down the terms; do not assume they flow.",
+   "note": "If you are sending straight to the second processor, make sure it is bound to comparable protection before anything goes. If it receives the data from your first processor, it is not itself a recipient under the regulations ({1|Personal Data Protection Regulations regs 9–11}). Control that onward step through the terms in your first processor's contract ({2|Key Concepts Guidelines}) and through your continuing duties. That does not mean you can leave onward sharing to foreign law, so deal with it when you draft the first contract.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -1107,6 +1128,7 @@
    "advice_b": null,
    "law": "A recipient is related if it controls the transferring organisation, is controlled by it, or is under common control with it, directly or indirectly.",
    "takeaway": "Up, down and sideways all count.",
+   "note": "You can rely on the group's binding corporate rules whether the data goes to the overseas parent or to the overseas sister company, so long as you stay within the recipients, countries and rights they specify. A recipient counts as related if it controls the sender, is controlled by it, or is under common control with it, directly or indirectly ({1|Personal Data Protection Regulations reg 11(3)–(4)}). So the direction of the flow within the group does not matter, and a sister company needs no direct control over the sender.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -1153,6 +1175,7 @@
    "advice_b": null,
    "law": "A transferring organisation must ensure the recipient is bound by legally enforceable obligations; a contract must require comparable protection and specify countries.",
    "takeaway": "The terms satisfy the route; size informs diligence.",
+   "note": "The contract route is met with either processor, since both accept terms requiring comparable protection and naming the destination countries. Still carry out your diligence and monitor how they perform. What the regulations ask is that the recipient be bound by legally enforceable obligations ({1|Personal Data Protection Regulations regs 10–11}), and a two-person start-up can be bound just as a global provider can. Equally, a large provider's reputation does not reduce what the contract has to say, so do not soften the terms for it.",
    "position": "settled",
    "open_note": null,
    "cites": [

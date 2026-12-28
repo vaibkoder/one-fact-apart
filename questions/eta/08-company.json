@@ -30,6 +30,7 @@
    "advice_b": "Do not count it. Ask her to send a signed agreement before the resolution lapses.",
    "law": "Companies Act s 184A(5)-(6A): formal agreement needs a document received in legible or permitted alternative form showing agreement by signature or other constitutional method, identifying the resolution.",
    "takeaway": "A spoken yes is not a written resolution.",
+   "note": "If the member replied by email with her name, count it, after checking that email is a form agreed with her, and keep the email with the resolution text. If she only agreed on the phone, do not count it; ask her to send a signed agreement before the resolution lapses. Formal agreement needs a document that identifies the resolution and shows agreement by signature or another method the constitution allows ({1}), and an electronic signature can qualify ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -82,6 +83,7 @@
    "advice_b": "Do not count it. Recirculate the resolution and collect fresh agreement.",
    "law": "Companies Act s 184DA: unless the constitution provides otherwise, a written resolution lapses if not passed within 28 days from circulation; later agreement is ineffective.",
    "takeaway": "Electronic signing does not stop the clock.",
+   "note": "If the last signature needed arrives 20 days after circulation, count it, record when it was received and tell the members the resolution passed. If it arrives 35 days after circulation, do not count it; circulate the resolution again and collect fresh agreement. Your constitution is silent, so the statutory default applies: the resolution lapses if not passed within 28 days from circulation, and later agreement has no effect ({1}). Signing electronically makes no difference to that period.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -129,6 +131,7 @@
    "advice_b": "Do not use a written resolution. Call a general meeting with the special notice.",
    "law": "Companies Act s 184A(1)-(2): private and unlisted public companies may act by written means, but not for a s 175A(1)(a) resolution or one requiring special notice.",
    "takeaway": "Check the type of resolution before choosing the signing tool.",
+   "note": "For an ordinary change to the share option plan, circulate a written resolution with the text and collect your members' agreement by email in an agreed form. If the matter requires special notice, do not use a written resolution at all; call a general meeting and give that notice. Private companies may act by written means, but not on a resolution requiring special notice ({1}). However carefully members sign or return their agreement, it will not get round that bar.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -176,6 +179,7 @@
    "advice_b": "Lock down the folder now, add verification and change logs, and check past files for alteration.",
    "law": "Companies Act ss 395-396: records may be electronic if reproducible in hard copy, with reasonable precautions against falsification and a manner of authentication and verification.",
    "takeaway": "Electronic minute books need locks and logs.",
+   "note": "If your shared folder logs every change and verifies each file, keep the system and document how records are authenticated and reproduced. If any staff member can edit without trace, lock it down now, add verification and change logs, and check past files for alteration. Minute books may be electronic if they can be reproduced in hard copy, but you need reasonable precautions against falsification and a way of authenticating and verifying them ({1}). Being able to print the files is not enough.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -227,6 +231,7 @@
    "advice_b": null,
    "law": "Companies Act s 188(1): minutes are entered within one month and signed by the chairperson of the meeting or of the next succeeding meeting.",
    "takeaway": "Either chair can sign the minutes.",
+   "note": "Accept the signed minutes, whether they were signed by the chairperson of that meeting or of the next one, and check that they were entered within one month of the meeting. The Companies Act allows either person to sign ({1}), so the fact that a different chairperson signed does not weaken them. Using a platform is not a difficulty in itself, because an electronic signature can satisfy a signature requirement where the method is reliable or proven ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -279,6 +284,7 @@
    "advice_b": null,
    "law": "Stamp Duties Act s 60A: an instrument that effects a transaction includes an electronic record that effects it. Companies Act s 126(1) requires a proper instrument of transfer for private companies.",
    "takeaway": "Going paperless does not go duty free.",
+   "note": "Stamp duty is not avoided by signing on a platform, so assess and pay it on the instrument whether it is on paper or electronic. It can be tempting to think there is no instrument without paper, but stamp duty law treats an electronic record that effects the transaction as an instrument ({1}). The same applies where an electronic record and a physical document together effect it. Your private company still needs a proper instrument of transfer in either case.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -326,6 +332,7 @@
    "advice_b": null,
    "law": "Companies Act s 41(3)(b): a contract needing signed writing may be made by writing signed by any person acting under the company's authority, express or implied.",
    "takeaway": "Check authority, not job title.",
+   "note": "Treat Cobalt Foods as bound by the supply contract, whether the director or the authorised purchasing manager signed it, and keep the board authority on file. The signer's office is not the test. A contract that needs signed writing may be made by writing signed by any person acting under the company's authority, express or implied ({1}), and an electronic signature on the platform can meet the signature requirement ({2}). What matters is that the manager was authorised.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -380,6 +387,7 @@
    "advice_b": "Accept the execution, checking the other officer or witness requirement for each company.",
    "law": "Companies Act s 41B(3): a person signing for more than one company is not treated as signing under s 41B unless she signs separately in each capacity.",
    "takeaway": "Two hats, two signatures.",
+   "note": "If she signed only once, with both company names beneath, have her sign again separately for Alder and for Birch before anyone relies on the deed. If she already signed twice, once for each company, you can accept the execution after checking the other officer or witness requirement for each. A person signing for more than one company is not treated as signing under the statutory execution rule unless she signs separately in each capacity ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -426,6 +434,7 @@
    "advice_b": "Do not release it. Have the director sign again before a witness who attests, or add the secretary's or a second director's signature.",
    "law": "Companies Act s 41B(1): without the common seal, sign by director and secretary, two directors, or a director in the presence of an attesting witness.",
    "takeaway": "A sole director needs company or a witness.",
+   "note": "If the company secretary also signed, treat the deed as properly executed and arrange delivery. If the director signed with no one else present, do not release it. Have the director sign again before a witness who attests the signature, or add the signature of the secretary or a second director. Without the common seal, a company can sign a deed by a director and the secretary, by two directors, or by a director before a witness who attests ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -473,6 +482,7 @@
    "advice_b": null,
    "law": "Companies Act s 41C: where written law or rule of law requires a company's common seal, signature in the s 41B(1)(a), (b) or (c) and (3) manner satisfies it.",
    "takeaway": "The seal is optional, however the rule is phrased.",
+   "note": "You can accept either form, whether two directors signed or one director signed before an attesting witness, subject to any condition you have agreed in a contract. The reference to the common seal does not force you to use it. Where a written law requires a company's seal, signing in the statutory manner satisfies that requirement ({1}), and both of your forms are within it ({2}). The seal wording makes no difference between them.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -524,6 +534,7 @@
    "advice_b": "Sign with Singpass and follow the specified format; do not send the ordinary PDF.",
    "law": "ETA s 25(2)-(4): a public agency may specify format and signature type, including a secure signature; subject to ss 9 and 10, the Act does not compel it to accept electronic documents.",
    "takeaway": "Read the agency's specification before the statute's general rules.",
+   "note": "If the agency has specified Sign with Singpass for this filing, sign that way, follow the specified format and do not send the ordinary PDF. If it has specified no signature type, confirm that it will accept your PDF before you rely on the filing date. A public agency may specify the format and the type of electronic signature it requires, including a secure one, and the Act does not by itself generally compel it to accept electronic documents ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -572,6 +583,7 @@
    "advice_b": null,
    "law": "Section 25 governs how agencies perform functions electronically and does not compel acceptance. It does not say acceptance makes a document valid as between private parties.",
    "takeaway": "A registry stamp is not a validity ruling.",
+   "note": "Deal with the form objection on its merits, looking at the form requirement itself and any exclusions, whether or not the registry has processed your document. Do not plead registration as a complete answer. The provision on public agencies governs how they carry out their own functions electronically ({1}); it does not say that acceptance makes a document valid between private parties. That reading comes from how the section is built and has not been decided.",
    "position": "cautious",
    "open_note": "That acceptance does not validate is an inference from the structure of section 25, not a decided point.",
    "cites": [

@@ -1,0 +1,490 @@
+{
+ "topic": "material",
+ "title": "Material or not?",
+ "blurb": "What makes an arrangement material, and what follows if it is not.",
+ "questions": [
+  {
+   "id": "outsourcing-material-01",
+   "pre": "A bank pays a small monthly fee for vendor software, hosted on public cloud, that",
+   "a": "authorises its customers' card payments",
+   "b": "books its meeting rooms",
+   "post": ". Is the arrangement likely to be material?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any service that a customer can see is material, and internal tools never are.",
+     "right": false,
+     "why_not": "Visibility to customers is not the test, and internal tools can be material."
+    },
+    {
+     "text": "Card payments are listed as material, and meeting rooms are listed as exempt services.",
+     "right": false,
+     "why_not": "There is no list of material services of that kind."
+    },
+    {
+     "text": "Materiality looks at the harm if the service fails, and low cost does not lower that.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as material: failure would hurt customers and the bank. Apply the full Notice.",
+   "advice_b": "Probably not. Record why. Unless an exemption applies, keep it in the register as an ongoing non-material service.",
+   "law": "A bank's service is material if there are reasonable grounds to believe that failure or unauthorised access will or is likely to have a material adverse effect on its business, customers, reputation, risk management or compliance.",
+   "takeaway": "Ask what breaks, not what it costs.",
+   "note": "Ask what would happen if the software failed, because the small fee does not settle it. If it authorises your customers' card payments, treat it as material and apply the full Notice, since failure would hurt both your customers and the bank ({1|MAS Notice 658, para 2.1}). If it only books meeting rooms, it is probably not material. Record why and, unless an exemption applies, keep it in the register as an ongoing non-material service ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, para 2.1, material ongoing outsourced relevant service",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 3.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=5",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M011",
+    "M016"
+   ],
+   "support": [
+    {
+     "quote": "will materially affect adversely or is likely to materially affect adversely",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "outsourced relevant services obtained or received from a service provider, which involves the disclosure of customer information.",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-material-02",
+   "pre": "An insurer outsources its whole compliance function for a fee that is",
+   "a": "a large part of its operating costs",
+   "b": "a tiny part of its operating costs",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Cost is the leading factor, but compliance fees are always counted at their market value.",
+     "right": false,
+     "why_not": "Cost is only one factor, and there is no such valuation rule."
+    },
+    {
+     "text": "Compliance touches customers directly, which makes every compliance contract a material one.",
+     "right": false,
+     "why_not": "Only outsourcing all or substantially all of the function is automatically treated this way."
+    },
+    {
+     "text": "Handing over a whole control function is treated as material, whatever it costs.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as material. Apply the board oversight, contract terms, annual review and audit expected for material arrangements.",
+   "advice_b": null,
+   "law": "The Guidelines say that outsourcing all or substantially all of a risk management or internal control function, including compliance, is to be considered material. Cost is only one factor in other cases.",
+   "takeaway": "A whole control function is material at any price.",
+   "note": "Treat this as material, however small the fee. When you outsource all or substantially all of your compliance function, the Guidelines say it is to be considered material ({1|Outsourcing Guidelines, Annex 3 para 2}). Cost is only one factor in other cases, so a low figure does not help you here. You should therefore apply the board oversight, contract terms, annual review and audit expected for material arrangements.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks), Annex 3 para 2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=30",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M084"
+   ],
+   "support": [
+    {
+     "quote": "Outsourcing of all or substantially all of its risk management or internal control functions, including compliance, internal audit, financial accounting and actuarial (other than performing certification activities) is to be considered a material outsourcing arrangement.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-material-03",
+   "pre": "A bank has an ongoing outsourced payroll service. After a proper assessment it concludes that the service is",
+   "a": "material",
+   "b": "not material",
+   "post": ". Must the service be in the register sent to MAS?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The register covers all ongoing outsourced services, material or not.",
+     "right": true
+    },
+    {
+     "text": "Payroll involves staff data, and staff data always has to be reported to MAS.",
+     "right": false,
+     "why_not": "The register rule turns on ongoing services and customer information, not staff data."
+    },
+    {
+     "text": "Non-material services are left out, but payroll counts as material by its nature.",
+     "right": false,
+     "why_not": "Non-material services are included, and payroll has no fixed status."
+    }
+   ],
+   "advice_a": "Yes. Enter it, and record the materiality assessment behind it.",
+   "advice_b": null,
+   "law": "Notice 658 requires the register to list all ongoing outsourced relevant services, and all those that involve disclosure of customer information. It does not limit the list to material services.",
+   "takeaway": "Non-material does not mean unregistered.",
+   "note": "Put the payroll service in the register you send to MAS, and record the materiality assessment behind it. That is so whether you found it material or not, because the register must list all your ongoing outsourced relevant services, as well as all those that involve disclosure of customer information ({1}). The list is not limited to material services, so a finding that payroll is not material does not take it off.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 3.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=5",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M016"
+   ],
+   "support": [
+    {
+     "quote": "outsourced relevant services obtained or received from a service provider, which involves the disclosure of customer information.",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-material-04",
+   "pre": "Two years ago a fund manager assessed a vendor's reporting service as not material. Since then",
+   "a": "the service has stayed the same",
+   "b": "the vendor has also taken on trade settlement",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Added services from the same vendor can turn a non-material arrangement into a material one.",
+     "right": true
+    },
+    {
+     "text": "Materiality is fixed at signing, so only a new contract can change the first answer.",
+     "right": false,
+     "why_not": "The Guidelines expect periodic reviews because the answer can change."
+    },
+    {
+     "text": "Two years have passed, and an assessment lapses on its second anniversary in each case.",
+     "right": false,
+     "why_not": "There is no such expiry; reviews are periodic and driven by change."
+    }
+   ],
+   "advice_a": "Keep the assessment, and check it again at the next periodic review.",
+   "advice_b": "Reassess now. If it has become material, bring the contract, oversight and audit up to that level.",
+   "law": "The Guidelines say that an arrangement that was not material may become so through incremental services from the same provider, more volume or a change in nature.",
+   "takeaway": "Watch for vendors that grow one task at a time.",
+   "note": "Whether you need to reassess now depends on what the vendor is doing for you today. If the service has not changed, keep your assessment and check it again at your next periodic review. If the vendor has also taken on trade settlement, reassess now, because added services from the same provider can make an arrangement material when it was not before ({1|Outsourcing Guidelines, Annex 3 para 3}). If it has become material, bring the contract, oversight and audit up to that level.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks), Annex 3 para 3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=30",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M085"
+   ],
+   "support": [
+    {
+     "quote": "An outsourcing arrangement that was previously not material may subsequently become material from incremental services outsourced to the same service provider or an increase in volume",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-material-05",
+   "pre": "A payment institution's analytics vendor could suspend service with little effect on the business. The vendor receives",
+   "a": "anonymised usage counts",
+   "b": "customers' names and transaction histories",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Analytics is a listed material service whenever its results are shown to customers.",
+     "right": false,
+     "why_not": "There is no such listing."
+    },
+    {
+     "text": "A leak that could hurt customers can be enough to make it material.",
+     "right": true
+    },
+    {
+     "text": "Transaction histories are secret under the Banking Act, so the vendor needs MAS approval.",
+     "right": false,
+     "why_not": "Section 47 binds banks and merchant banks, and there is no approval step."
+    }
+   ],
+   "advice_a": "Assess it as likely not material, and check that the counts cannot identify anyone.",
+   "advice_b": "Assess whether a leak could materially affect customers. If so, treat it as material even though an outage would not matter.",
+   "law": "The non-bank definition has two limbs. The second covers an arrangement that involves customer information where unauthorised access, disclosure, loss or theft may have a material impact on customers.",
+   "takeaway": "A harmless outage can still be a harmful leak.",
+   "note": "Do not stop at the fact that an outage would hardly matter, because a leak counts too ({1|Outsourcing Guidelines, para 3.1}). If the vendor receives only anonymised usage counts, you can assess it as likely not material, but check that nobody can be identified from them, since anonymised information falls outside customer information ({2|para 3.1}). If it receives names and transaction histories, assess whether a leak could materially affect your customers, and if so treat it as material.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks), para 3.1, material outsourcing arrangement",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks), para 3.1, customer information",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M065",
+    "M064"
+   ],
+   "support": [
+    {
+     "quote": "which involves customer information and, in the event of any unauthorised access or disclosure, loss or theft of customer information, may have a material impact on an institution’s customers",
+     "from": "guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "does not include any information that is public, anonymised, or encrypted in a secure manner such that the identities of the customers cannot be readily inferred",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-material-06",
+   "pre": "One master agreement gives a bank an excluded market data service and a material trade processing service. The two are",
+   "a": "clearly separable in the contract",
+   "b": "bundled so they cannot be separated",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An excluded service stays excluded in every bundle, but its price must be shown separately.",
+     "right": false,
+     "why_not": "The exclusion does not survive if the parts cannot be separated."
+    },
+    {
+     "text": "A mixed service is split if it can be, and is material as a whole if it cannot.",
+     "right": true
+    },
+    {
+     "text": "Any master agreement is judged by its main purpose, and trade processing is larger.",
+     "right": false,
+     "why_not": "MAS uses separation, not main purpose."
+    }
+   ],
+   "advice_a": "Apply the material service requirements to the trade processing only, and document the split.",
+   "advice_b": "Treat the whole service as material and apply the full requirements to it.",
+   "law": "MAS's general principle is that the material requirements apply to the portion that is material. If the service cannot be clearly segregated, the entire service should be considered material.",
+   "takeaway": "Separate it clearly or treat it all as material.",
+   "note": "It turns on whether the two services can be clearly pulled apart. MAS's stated general principle is that the material service requirements apply to the portion that is material, but if a service cannot be clearly segregated, the whole of it should be considered material ({1|MAS response to feedback para 19.4}). So if your contract separates them clearly, apply those requirements to the trade processing only and document the split. If they are bundled inseparably, apply them to everything.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS response to feedback on the Notices para 19.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=28",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M110"
+   ],
+   "support": [
+    {
+     "quote": "If it is not possible to clearly segregate the service into different components, the entire service should be considered a MOORS.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-material-07",
+   "pre": "A bank's settlement vendor could halt all its trading if it failed. In ten years the vendor has had",
+   "a": "no incidents at all",
+   "b": "several minor outages",
+   "post": ". Is the service material?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A good record removes materiality only if an independent auditor has confirmed it.",
+     "right": false,
+     "why_not": "A good record does not remove materiality at all."
+    },
+    {
+     "text": "Settlement is material by definition, and the bank has no assessment of its own to make.",
+     "right": false,
+     "why_not": "The bank must assess; settlement is not deemed material."
+    },
+    {
+     "text": "The test asks how bad a failure would be, not how likely it is.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Treat it as material, and use the track record in due diligence.",
+   "advice_b": null,
+   "law": "A service is material where failure or unauthorised access will or is likely to have a material adverse effect on the bank. Track record belongs to the evaluation of the provider.",
+   "takeaway": "A reliable vendor can still hold a critical service.",
+   "note": "Treat the settlement service as material. What counts is how badly a failure would affect you, and a service whose failure could halt all your trading meets that test ({1|MAS Notice 658, para 2.1}). A clean ten years, or a few minor outages, does not change the answer. The track record still matters, but it belongs in your evaluation of the provider, so use it in your due diligence ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, para 2.1, material ongoing outsourced relevant service",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 5.1(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=6",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M011",
+    "M019"
+   ],
+   "support": [
+    {
+     "quote": "will materially affect adversely or is likely to materially affect adversely",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "the service provider’s reputation and track record in providing similar",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-material-08",
+   "pre": "A bank outsources a single three-month data migration, which its own team used to do. It is not material. The vendor will work with",
+   "a": "made-up test data",
+   "b": "live customer records",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Migration projects are ongoing by nature, because the migrated data stays in use for years.",
+     "right": false,
+     "why_not": "The service lasts three months; the life of the data is irrelevant."
+    },
+    {
+     "text": "A short project is exempt either way, but live data needs the customers' written consent.",
+     "right": false,
+     "why_not": "It is not exempt, and disclosure to a directly engaged provider does not need consent."
+    },
+    {
+     "text": "The customer information rules reach one-off services too.",
+     "right": true
+    }
+   ],
+   "advice_a": "Neither the register nor the contract terms in Notice 658 apply. Keep ordinary vendor controls.",
+   "advice_b": "Before it starts, complete the confidentiality due diligence, sign the Section C terms and enter it in the register.",
+   "law": "Section C of Notice 658 applies to any outsourced relevant service that involves disclosure of customer information, even if not ongoing. The register also covers those services.",
+   "takeaway": "One-off work with real customer data is never off the books.",
+   "note": "What matters is whether the vendor will see real customer information. With made-up test data, neither the register nor the Notice 658 contract terms apply to this one-off project, so keep ordinary vendor controls. With live customer records, complete the confidentiality due diligence and sign the Section C terms before it starts ({1}), and enter it in the register ({2}). The Banking Act provides for disclosure solely in connection with outsourced operational functions ({3|Third Schedule, Part 2, item 3}), but that does not remove those duties.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 12.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=15",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 3.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=5",
+     "kind": "notice"
+    },
+    {
+     "label": "Banking Act 1970, Third Schedule, Part 2, item 3",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=Sc3-#Sc3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M039",
+    "M016",
+    "M009"
+   ],
+   "support": [
+    {
+     "quote": "before obtaining an outsourced relevant service which involves the disclosure of customer information, a bank in Singapore must enter into an outsourcing agreement with the service provider",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "outsourced relevant services obtained or received from a service provider, which involves the disclosure of customer information.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "Disclosure is solely in connection with the performance of operational functions of the bank where such operational functions have been out-sourced.",
+     "from": "banking_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-material-09",
+   "pre": "A bank's operations team proposes to host a customer-facing system on public cloud. The provider's brochure calls it",
+   "a": "a mission-critical service",
+   "b": "a non-critical service",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Cloud is automatically material for a bank, so nothing in the brochure can matter.",
+     "right": false,
+     "why_not": "Public cloud is a listed outsourced service, but not automatically material."
+    },
+    {
+     "text": "Public cloud is a listed service, and the bank must judge materiality for itself.",
+     "right": true
+    },
+    {
+     "text": "Brochures bind the provider only when they are attached to the signed agreement.",
+     "right": false,
+     "why_not": "Whether the brochure binds has nothing to do with materiality."
+    }
+   ],
+   "advice_a": "Treat it as an outsourced service and assess materiality by its effect on the bank, ignoring the label.",
+   "advice_b": null,
+   "law": "Annex C lists public cloud services as outsourced relevant services. Materiality depends on whether the bank has reasonable grounds to expect a material adverse effect from failure or unauthorised access.",
+   "takeaway": "The label is marketing. The assessment is yours.",
+   "note": "Set the brochure's label aside and make your own assessment. Public cloud services are listed as outsourced relevant services ({1|MAS Notice 658, Annex C item 1}), but that does not by itself make this one material. That depends on whether you have reasonable grounds to believe that a failure or unauthorised access will, or is likely to, materially harm the bank ({2|MAS Notice 658, para 2.1}). So judge it by that effect, whether the provider calls it mission-critical or not.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658, Annex C item 1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=24",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658, para 2.1, material ongoing outsourced relevant service",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=2",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M047",
+    "M011"
+   ],
+   "support": [
+    {
+     "quote": "Public cloud services including, but not limited to, software-as-a-service, platform-as-a-service and infrastructure-as-a-service",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "will materially affect adversely or is likely to materially affect adversely",
+     "from": "notice_658.txt"
+    }
+   ]
+  }
+ ]
+}

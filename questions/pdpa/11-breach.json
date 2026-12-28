@@ -30,6 +30,7 @@
    "advice_b": "Notify the Commission within three calendar days of assessing it; individual notification is not triggered by scale alone.",
    "law": "A breach is notifiable if it causes or is likely to cause significant harm, or is of significant scale: not fewer than 500 affected individuals. Individual notification attaches to the harm limb.",
    "takeaway": "Scale reaches the Commission; harm reaches the individuals.",
+   "note": "If the list covers 300 customers, you do not have to notify on these facts, but record your assessment and fix the weakness. Names with email addresses alone are not prescribed data, and no other harm is likely. If it covers 700, tell the Commission within three calendar days of assessing the breach, because 500 or more affected individuals makes it significant in scale ({1}; {2|Data Breaches Regulations reg 4}). Scale alone does not require you to tell the customers, since that duty follows the risk of harm ({1|ss 26B, 26D}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -82,6 +83,7 @@
    "advice_b": "Notify the Commission and the affected customers, unless an exception applies.",
    "law": "Significant harm is deemed where the breach relates to a full name, alias or identification number with prescribed data, which includes credit card numbers.",
    "takeaway": "Small numbers do not help with prescribed data.",
+   "note": "What matters here is the kind of data, not the small number affected. If the file showed credit card numbers, notify the Commission and the forty customers unless an exception applies, because a full name with a card number is deemed to cause significant harm ({1|Data Breaches Regulations reg 3}; {2}). If it showed only loyalty point balances, the breach is not deemed notifiable on these facts, since balances are not on the prescribed list ({1|Regulations reg 3}). You should still assess the likely harm and record your conclusion.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -134,6 +136,7 @@
    "advice_b": null,
    "law": "Deemed significant harm requires notifying the Commission and affected individuals, whatever the number, subject to the statutory exceptions.",
    "takeaway": "Where harm is deemed, count is beside the point.",
+   "note": "Notify the Commission within three calendar days of assessing the breach, and tell the customers at the same time or afterwards, whether the file covered fifteen people or four hundred. A full name with a credit card number is deemed to cause significant harm, so both the Commission and the individuals must be told unless a statutory exception applies, and none does here ({1}; {2|Data Breaches Regulations reg 3}). The smaller number does not help, because the 500 figure belongs to a separate test of significant scale ({1|ss 26B, 26D}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -190,6 +193,7 @@
    "advice_b": "Assess it promptly; it goes outside the organisation, and 600 affected people make it notifiable.",
    "law": "A breach involving unauthorised access, use or disclosure only within an organisation is deemed not notifiable, despite the harm and scale limbs (s 26B(4)).",
    "takeaway": "Inside the company stays unnotifiable; next door in the group does not.",
+   "note": "If the appraisals only went to another department of your company, you do not need to notify under the Act. A breach that stays within one organisation is deemed not notifiable, even with 600 employees covered ({1}; {2|Key Concepts Guidelines}). Contain it, review who has access and record the incident. If they went to a manager at your sister company, the exception is gone, because that is a separate organisation. With 600 people affected the breach is then notifiable, so have it assessed promptly.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -242,6 +246,7 @@
    "advice_b": null,
    "law": "Notwithstanding the harm and scale limbs, a breach relating to unauthorised access only within an organisation is deemed not notifiable (s 26B(4)). Protection duties continue.",
    "takeaway": "Not notifiable is not the same as not a problem.",
+   "note": "You do not need to send a PDPA breach notification, whether the clerk opened eight patients' files or eight thousand. Unauthorised access that stays within your organisation is deemed not notifiable, and that overrides both the harm test and the number affected ({1}). The larger figure therefore does not bring in the Commission. It is still a breach, though, so investigate it, tighten who can open billing files, and check whether you have met your duty to protect the data ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -295,6 +300,7 @@
    "advice_b": null,
    "law": "A data intermediary with reason to believe a breach occurred must notify the organisation without undue delay; that organisation assesses notifiability (s 26C(3)).",
    "takeaway": "The vendor reports; the client assesses.",
+   "note": "Tell your client now, without undue delay, and do not wait until you have finished investigating. As a vendor processing for the client, your duty arises once you have reason to believe a breach has occurred ({1}). It makes no difference whether five records or five thousand were accessed, because the duty does not depend on any finding about harm or scale. Deciding whether the breach is notifiable is your client's job, and it needs your report to do that ({1}; {2|Key Concepts Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -347,6 +353,7 @@
    "advice_b": "Notify the Commission and the affected customers.",
    "law": "Individual notification is not required where a pre-existing technological measure makes significant harm unlikely (s 26D(5)(b)). The Commission must still be notified of a notifiable breach.",
    "takeaway": "Encryption can spare the letters, not the report.",
+   "note": "Either way the Commission has to be told, because card data for 900 customers is a notifiable breach ({1}). What changes is whether the customers must hear from you. If the laptop was already protected by strong encryption that makes significant harm unlikely, you need not notify them individually ({1|s 26D(5)(b)}; {2|Key Concepts Guidelines}). If the files were readable by anyone, notify the customers as well. The protection has to have been in place before the loss, so check exactly how the files on it were protected.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -403,6 +410,7 @@
    "advice_b": "Notify the Commission and affected customers.",
    "law": "Individual notification is not required if action taken after assessment makes significant harm unlikely (s 26D(5)(a)); the Commission is still notified.",
    "takeaway": "Contain it well and the letters may not be needed.",
+   "note": "Notify the Commission in both cases, because deleting a misdirected file of 1,000 names and card numbers does not remove the duty to report it. The difference lies with your customers. If the vendor confirms it deleted the file unopened, and that makes significant harm unlikely, you need not tell them individually ({1}; {2|Key Concepts Guidelines, remedial action}). If the vendor does not answer at all, you have nothing that reduces the risk, so notify the affected customers too ({1|s 26D(5)(a)}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -455,6 +463,7 @@
    "advice_b": "Treat it as notifiable to the Commission and the individuals, subject to exceptions.",
    "law": "The prescribed classes exclude publicly available data and data disclosed as required or permitted by law, but not data publicly available solely because of a breach.",
    "takeaway": "Already public matters; public because of the leak does not.",
+   "note": "If the salary figures had already been lawfully published, the rule that deems harm does not apply to them, because publicly available data is left out of the prescribed list ({1|Data Breaches Regulations Schedule Pt 2}). You still need to assess whether actual harm is likely. If the figures were private until this incident, treat the breach as notifiable to the Commission and the sixty people, subject to the exceptions ({2}). Data that is public only because of a breach does not count as already public ({1|Regulations Schedule Pt 2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -506,6 +515,7 @@
    "advice_b": "Assess actual harm and record the result; it is not deemed notifiable.",
    "law": "Significant harm is deemed where the breach relates to an account identifier and any password, code or other data used to access the account (reg 3(1)(b)).",
    "takeaway": "Identifier plus key is enough, with or without a name.",
+   "note": "If passwords were taken with the account names, notify the Commission and the thirty users unless an exception applies. An account identifier together with data used to get into the account is deemed to cause significant harm, even without real names and however few users are affected ({1|Data Breaches Regulations reg 3(1)(b)}). If only their chosen app language went with the account names, the breach is not deemed notifiable, because that gives no access to anything. You should still assess the actual harm and record the result ({1|reg 3(1)(b)}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -553,6 +563,7 @@
    "advice_b": "Notify the Commission and the patients, subject to the exceptions.",
    "law": "Prescribed data includes assessment or treatment by a health professional of HIV infection and certain other listed conditions; with a full name it is deemed significant harm.",
    "takeaway": "Check the list; sensitivity alone does not deem harm.",
+   "note": "If the list shows HIV infection, notify the Commission and the twenty-five patients, subject to the exceptions, because that diagnosis with a full name is deemed to cause significant harm ({1|Data Breaches Regulations Schedule para 18}; {2}). If it shows seasonal influenza, the deeming rule does not apply, since the Schedule covers only particular conditions and contexts ({1|Regulations Schedule para 18}). Health information being sensitive is not enough on its own. For the influenza list you still need to assess whether actual harm is likely, so do not simply close the file.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -604,6 +615,7 @@
    "advice_b": "Notify the Commission and, where required, the individuals.",
    "law": "An organisation must not notify affected individuals if a prescribed law enforcement agency so instructs or the Commission so directs (s 26D(6)). The Commission notification duty continues.",
    "takeaway": "Police can stop the letters, not the report.",
+   "note": "If a prescribed law enforcement agency has instructed you not to tell the individuals, you must not notify them, but you still notify the Commission ({1}). The instruction stops only the notices to affected people. If the agency has simply acknowledged your report, nothing has changed, so notify the Commission and, where required, the individuals. Reporting the matter to the police does not by itself suspend any of your notification duties, so do not wait for the investigation to end ({1|s 26D(6)}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -650,6 +662,7 @@
    "advice_b": null,
    "law": "The PDPC's view is that organisations sharing possession or control are individually responsible; one may lead the assessment, but each must conclude and notify.",
    "takeaway": "A lead organisation coordinates; it does not absolve.",
+   "note": "You must still notify the Commission yourself and record your own conclusion on the assessment, whether or not the other retailer agrees to lead it. The Commission's view is that organisations sharing possession or control of the data are each responsible for it ({1|Key Concepts Guidelines}). One of you may lead the assessment, but that does not take away your duties. Do not assume the other retailer's notification covers you, even if it was their system that was hit ({1|Key Concepts Guidelines}; {2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -701,6 +714,7 @@
    "advice_b": null,
    "law": "Notification to the Commission and individuals applies concurrently with any obligation under other written law to notify others (s 26D(9)).",
    "takeaway": "One regulator told does not mean all told.",
+   "note": "Notify the Commission within three calendar days of your assessment, and deal with any individual notices the Act requires, whether or not you have already told your sector regulator. The data protection notification runs alongside any duty under other written law to tell someone else ({1|PDPA s 26D(9)}). Reporting to the sector regulator, however fully, does not discharge it, and the time does not wait for that regulator to respond. So treat the two reports as separate items and check each is made ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -747,6 +761,7 @@
    "advice_b": null,
    "law": "Parts 3, 4, 5, 6 and 6A do not apply to business contact information except where expressly mentioned (s 4(5)).",
    "takeaway": "Pure business contact details do not trigger Part 6A.",
+   "note": "You do not need to make a data protection breach notification for this list, whether it has 200 names or 2,000. Names, job titles, work emails and work numbers are business contact information, and the breach notification rules do not apply to it except where the Act expressly says so ({1}). That is why passing 500 people makes no difference here ({2}). Still secure the system, and check carefully that nothing else was taken, because other personal data would need to be assessed separately ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -799,6 +814,7 @@
    "advice_b": null,
    "law": "Data breach includes unauthorised access, disclosure and other listed events; notifiability turns on significant harm or scale.",
    "takeaway": "Accident or attack, the test is the same.",
+   "note": "Assess the breach promptly and notify the Commission and the eighty customers, unless an exception applies, whether this was a criminal hack or a staff member addressing something wrongly. An unauthorised disclosure is a data breach however it came about ({1}). Full names with card numbers are deemed to cause significant harm, so the small number does not help either ({2|Data Breaches Regulations reg 3}). That it was an honest mistake may matter to you internally, but it is not part of the test for notification ({1|ss 26A–26B}).",
    "position": "settled",
    "open_note": null,
    "cites": [

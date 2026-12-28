@@ -30,6 +30,7 @@
    "advice_b": "Do not rely on deemed consent; obtain express consent and meet the Do Not Call requirements.",
    "law": "Consent is deemed where an individual voluntarily provides data for a purpose and it is reasonable to do so. The PDPC limits this to purposes objectively obvious and reasonably appropriate in the circumstances.",
    "takeaway": "Deemed consent stops at the errand the data was given for.",
+   "note": "If you are using her number to confirm when the bouquet will arrive, go ahead. She gave it to you while ordering, so she is deemed to consent to its use for completing and reporting on that order ({1}). If you want to invite her to paid flower workshops, do not rely on that. Get her express consent and meet the Do Not Call requirements, because deemed consent by conduct reaches only purposes objectively obvious from why she handed the number over ({2|Key Concepts Guidelines, deemed consent}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -86,6 +87,7 @@
    "advice_b": "Do not rely on deemed consent by notification; redesign, obtain express consent or test another exception.",
    "law": "Section 15A requires a determination that the proposed processing is not likely to have an adverse effect. The PDPC's view is that residual likely adverse effect bars reliance; legitimate interests instead allows a balancing test.",
    "takeaway": "Notification has no balancing test; legitimate interests does.",
+   "note": "If your assessment finds that no adverse effect on customers is likely after safeguards, you can proceed. Notify them, give a reasonable period and manner to opt out, wait for it to expire and keep the assessment ({1}). If some adverse effect is still likely, do not rely on notification, and a longer opt-out period would not cure it ({2|Key Concepts Guidelines, assessments}). Redesign the use, obtain express consent or test another exception, such as legitimate interests, which has its own balancing test ({3|First Schedule Pt 3 para 1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -147,6 +149,7 @@
    "advice_b": "Do not rely on opt-out; obtain express consent for the promotional messages.",
    "law": "Deemed consent by notification does not apply to the prescribed purpose of sending a message for an applicable marketing purpose (s 15A(3), reg 13).",
    "takeaway": "Opt-out by notice never delivers marketing consent.",
+   "note": "If the new use is to suggest workout plans, proceed once a reasonable opt-out period has expired, and leave out anyone who objects. If it is to email paid-plan promotions, do not rely on opt-out. Get express consent for those messages. Your finding of no adverse effect does not help with the emails, because deemed consent by notification is not available for sending a message for an applicable marketing purpose ({1}; {2}). That they already use your app does not change this.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -198,6 +201,7 @@
    "advice_b": "Do not rely on opt-out by signage; obtain consent or notify far enough ahead to allow a real choice.",
    "law": "The organisation must take reasonable steps to notify the intention and purpose, and a reasonable period and manner to object. The PDPC says notification should not be relied on where there is no reasonable opportunity to opt out.",
    "takeaway": "A sign at the door gives notice but no opt-out period.",
+   "note": "If you email members a month beforehand with a way to opt out, you can rely on that notification once the period expires. Honour any objections and keep your assessment. If they first learn of the sensors from signs as they walk in, do not rely on opt-out. You must give a reasonable period to object ({1}), and the Commission says notification should not be relied on without a reasonable opportunity to opt out ({2|Key Concepts Guidelines, opt-out period}). So obtain consent or tell them far enough ahead.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -249,6 +253,7 @@
    "advice_b": "Provide the retained assessment to the Commission.",
    "law": "The organisation must retain the assessment throughout reliance (reg 14(3)). The PDPC's view is that it must be provided to the Commission on request but need not be given to individuals.",
    "takeaway": "Keep it for the regulator; you need not publish it.",
+   "note": "If an affected policyholder asks for your assessment, you need not hand it over. Answer her questions about the purpose and about how to withdraw. If the Commission asks for it, provide it. You must keep a copy for as long as you rely on the deemed consent ({1}), and the Commission's view is that it must be provided on request but need not be given to individuals, since it may contain commercially sensitive information ({2|Key Concepts Guidelines, assessments}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -304,6 +309,7 @@
    "advice_b": null,
    "law": "Consent is deemed where the organisation takes reasonable steps to bring the required information to attention and the individual does not object before the period expires. The notification must be adequate and effective.",
    "takeaway": "Reasonable steps, not a read receipt.",
+   "note": "You can treat her as having consented to the notified purpose, whether or not her system shows that she opened the email. The test is that you took reasonable steps to bring the information to her attention and she did not object before the period ran out ({1}), so proof that she read it is not required. The notification does need to have been adequate and effective, so be satisfied that email was a reasonable method ({2|Key Concepts Guidelines, notification}). If she withdraws later, honour it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -360,6 +366,7 @@
    "advice_b": "Do not pass the address on that basis; obtain his agreement to vary the term, or deliver in-house.",
    "law": "Consent to disclosure reasonably necessary for performance is deemed (s 15(6)), but this does not affect contractual obligations restricting what may be disclosed or for what purposes (s 15(9)).",
    "takeaway": "Read the customer contract before invoking deemed consent.",
+   "note": "If the sales contract says nothing about who delivers, you can pass his address to the new delivery firm, because he is deemed to consent to disclosure reasonably necessary to perform the contract ({1|PDPA s 15(6)}). Limit what you send to what delivery needs. If the contract promises delivery only by your in-house staff, do not pass it on that basis. The deemed consent does not override a contractual restriction on disclosure ({1|PDPA s 15(9)}), so agree a variation with him or deliver yourselves.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -407,6 +414,7 @@
    "advice_b": null,
    "law": "Section 15(6) deems consent to disclosure by A to B, and onward, where reasonably necessary to perform the contract with the individual; s 15(7) applies it recursively.",
    "takeaway": "The chain can be long, provided each link is necessary.",
+   "note": "You do not need her fresh consent, whether the driver's company gets the address from you directly or from your logistics partner that subcontracted the delivery. Where disclosure is reasonably necessary to perform her contract, consent is deemed and carries on down the delivery chain ({1}; {2|Key Concepts Guidelines, contractual necessity}). So the extra link does not matter, and you need not have told her about the subcontractor. Make sure each party uses the address only for that delivery.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -463,6 +471,7 @@
    "advice_b": "Do not disclose on deemed consent; obtain his express consent for the referral first.",
    "law": "Section 15(6)(a)(ii) covers disclosure reasonably necessary for a contract between A and B entered at P's request, or which a reasonable person would consider in P's interest.",
    "takeaway": "The other contract must be for him, not for your revenue.",
+   "note": "If he asked you to arrange cover, give the insurer what it reasonably needs for that cover, because disclosure reasonably necessary for a contract between you and the insurer, made at his request, is deemed consented to ({1}). If you are selling the insurer a sales lead, do not disclose on that basis. Get his express consent for the referral first. A lead serves no contract made at his request or reasonably in his interest, and your own commercial arrangement with the insurer does not fill the gap.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -511,6 +520,7 @@
    "advice_b": null,
    "law": "Section 15(8) applies the performance route to data provided before 1 February 2021 under a contract still in force then; s 15(9) restrictions still apply.",
    "takeaway": "A live legacy contract gets the same performance route.",
+   "note": "You can give the subcontractor what is reasonably necessary to perform his maintenance contract, whether he signed it in 2019 or in 2023. The 2019 date does not take it outside deemed consent, because the same route applies to data provided before 1 February 2021 under a contract that was still in force then, as his was ({1|PDPA s 15(8)}). Check the contract first for any restriction on disclosure, since such a restriction still binds you ({1|PDPA s 15(9)}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -559,6 +569,7 @@
    "advice_b": null,
    "law": "An individual may, on reasonable notice, withdraw any consent given or deemed given; the organisation must explain likely consequences and cease, subject to other legal bases.",
    "takeaway": "Deemed consent is revocable too.",
+   "note": "Stop the booking reminders on reasonable notice, tell her what is likely to follow, and pass the instruction to any intermediary that sends them for you. It makes no difference that her consent may only have been deemed from leaving her number, not given on a form. The right to withdraw covers consent that is given or deemed to be given ({1}), so the same steps apply in both cases. Other legal bases for using her data are unaffected.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -606,6 +617,7 @@
    "advice_b": null,
    "law": "Consent is deemed where data is voluntarily provided for a purpose and it is reasonable to do so (s 15(1)); the s 20(1) notification duty does not apply where consent is deemed under s 15 (s 20(3)(a)).",
    "takeaway": "Obvious purpose, no notice needed; new purpose, start again.",
+   "note": "Yes, use her medical history for the screening she booked, with or without a written purpose statement. She volunteered it for that screening and it is reasonable that she would, so her consent is deemed from what she did ({1}). Where consent is deemed in this way, the usual duty to tell her the purpose first does not apply ({2}; {3|Key Concepts Guidelines, deemed consent}). The sensitivity of the history does not change that here. Give notice before any use beyond the screening.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -667,6 +679,7 @@
    "advice_b": "Do not send; obtain consent or find another basis first.",
    "law": "Data given with a view to a contract is deemed consented for disclosure to and use by others where reasonably necessary to conclude it (s 15(3)).",
    "takeaway": "Necessary to conclude, not merely related to the sale.",
+   "note": "If the recipient is the firm verifying her income, you can rely on deemed consent at the contract stage, even though nothing is signed yet. Send only what concluding her loan contract reasonably needs ({1}). If it is an accessory shop looking for leads, do not send her details. Obtain her consent or find another basis first, because the deemed consent reaches only what is reasonably necessary to conclude her contract, and a connection with the car she is buying is not enough.",
    "position": "settled",
    "open_note": null,
    "cites": [

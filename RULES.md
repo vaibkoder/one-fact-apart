@@ -29,6 +29,8 @@ judgments, with notes on them. The packs are not in this repository. Nothing fro
 You may invent facts; you may not invent law, sharpen a hedge, drop a condition, or cite something you have not read.
 Distinguish the Act and regulations (binding) from guidelines (how the PDPC reads them) and from practice suggestions. When a
 guideline carries the point, say "the PDPC's view" or "the guidelines".
+For MAS outsourcing, the Banking Act and the Notices bind banks ("must"). Guidelines, FAQs and response papers say what MAS expects
+("should"). Say which kind of institution the client is whenever the answer turns on it. A consultation paper is never support.
 
 ## One JSON file per topic: questions/<statute>/<nn>-<topic>.json
 { "topic": "transfers", "title": "Overseas transfers", "blurb": "one short sentence on what this round sharpens",
@@ -43,8 +45,9 @@ guideline carries the point, say "the PDPC's view" or "the guidelines".
     "advice_b": "what you tell the client on the second version; null when changes is false",
     "law": "the rule that decides it, with its conditions",
     "takeaway": "the point to remember, one sentence",
+    "note": "four to six sentences to the client, with citations in line as {1} or {2|short form}",
     "position": "settled", "open_note": null,
-    "cites": [ {"label": "PDP Regulations reg 10(3)", "url": "a url recorded in the pack", "kind": "act|regulations|guidelines|case|other"} ],
+    "cites": [ {"label": "PDP Regulations reg 10(3)", "url": "a url recorded in the pack", "kind": "act|regulations|notice|guidelines|case|other"} ],
     "records": ["S107", "M49"],
     "support": [ {"quote": "verbatim passage of 40 to 300 characters from a stored source text or a knowledge base record", "from": "regulations_current.txt"} ]
   } ] }
@@ -61,5 +64,20 @@ Limits: `pre`+longest version+`post` 25 to 60 words. `a` and `b` 1 to 14 words e
 - Plain, short, spoken by a careful colleague. British spelling. No em dashes, no slogans, no "it depends".
 - Never put record IDs (S107, M49, Q03) in any text the player reads.
 - No two questions may test the same point with different names. Vary what the changed fact is: person, purpose, place, time, form, number, document.
+
+## The note to the client
+Every answer ends with a `note`: what a partner would tell the client, in one paragraph of 60 to 100 words (about five lines on
+the page). It is the text people should be able to repeat in a meeting, so it is written to be said aloud.
+- Speak to the client as "you". Start with the answer or the step to take, never with background or the name of a statute.
+- Then the reason in ordinary words, then what turns on the changed fact. When the advice changes, cover both situations and name
+  them by their facts ("If the file went to your sister company, ..."). When it stays the same, say why the tempting fact does not help.
+- Put each citation where it supports the words before it. `{1}` prints and links the first entry in `cites`; `{1|Notice 658 para 6.1}`
+  prints a shorter form of the same reference. Use every entry in `cites` at least once. The section numbers in a short form must be
+  in the full label.
+- The note adds no law. Everything in it must already be in the question's `law`, `advice_*`, `open_note`, reasons or `support`.
+  Keep every condition and hedge. "Must" is for statutes, regulations and notices; guidelines and FAQs say what is expected.
+- On an open point, say plainly that the point is not settled and give the prudent course. Do not predict the outcome, and do not add
+  a view of your own on how much risk to take.
+- No greeting, sign-off, "I", firm, name of an adviser, or claim of experience. No padding ("it is important to note").
 
 Run `python3 tools/check.py <statute>` from the one-fact-apart folder. Everything it reports as ERROR must be fixed; read every WARN.

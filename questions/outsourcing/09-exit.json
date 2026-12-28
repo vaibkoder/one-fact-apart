@@ -1,0 +1,463 @@
+{
+ "topic": "exit",
+ "title": "Overseas, incidents and exit",
+ "blurb": "Foreign providers, telling MAS, and getting out cleanly.",
+ "questions": [
+  {
+   "id": "outsourcing-exit-01",
+   "pre": "A payment institution plans a material outsourcing to a provider overseas. Under that country's law, MAS's prompt access to information at the provider",
+   "a": "is not restricted",
+   "b": "may be blocked by a data export ban",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Access restrictions are acceptable if the customers have consented to them in writing.",
+     "right": false,
+     "why_not": "Customer consent does not solve a problem of supervisory access."
+    },
+    {
+     "text": "Restrictions matter only for banks, and other institutions need only disclose them.",
+     "right": false,
+     "why_not": "The point is made in the non-bank Guidelines too."
+    },
+    {
+     "text": "The Guidelines say not to use providers where law may impede MAS's prompt access.",
+     "right": true
+    }
+   ],
+   "advice_a": "It can go ahead after country risk checks. Give MAS written confirmation of its inspection and access rights.",
+   "advice_b": "Advise against it. Choose another location or provider where MAS can get prompt access.",
+   "law": "The Guidelines say that an institution should not outsource to providers in jurisdictions where prompt access to information by MAS may be impeded by legal or administrative restrictions.",
+   "takeaway": "If MAS cannot reach it, do not put it there.",
+   "note": "First settle whether the law there could stand between MAS and your information. MAS's Guidelines say you should not use a provider where legal or administrative restrictions may impede its prompt access ({1|Guidelines para 5.10.2(b)}). If there is no such restriction, you can go ahead after your country risk checks and give MAS written confirmation of its inspection and access rights. If a data export ban may block access, choose another location or provider.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.10.2(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=24",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M080"
+   ],
+   "support": [
+    {
+     "quote": "An institution should not enter into outsourcing arrangements with service providers in jurisdictions where prompt access to information by MAS or agents appointed by MAS to act on its behalf, at the service provider, may be impeded by legal or administrative restrictions.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-exit-02",
+   "pre": "A bank's overseas provider of a material ongoing service is a regulated institution there. Its supervisor has just obtained the bank's customer information. Local law",
+   "a": "allows the bank to tell MAS",
+   "b": "forbids the bank to tell MAS",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A foreign ban suspends the duty, but the bank should tell MAS once the ban is lifted.",
+     "right": false,
+     "why_not": "MAS has said that there will be no such exception."
+    },
+    {
+     "text": "Supervisors share information with each other, so notice by the bank is optional.",
+     "right": false,
+     "why_not": "The bank must notify, whatever supervisors do."
+    },
+    {
+     "text": "The undertaking to tell MAS has no exception for conflicting foreign law.",
+     "right": true
+    }
+   ],
+   "advice_a": "Notify MAS in writing within 14 working days. If local law conflicts, take urgent local advice and engage MAS early.",
+   "advice_b": null,
+   "law": "For material ongoing services, Notice 658 requires a written undertaking to notify MAS within 14 working days of any disclosure of customer information to the overseas supervisor. MAS says that there are no exceptions for foreign laws.",
+   "takeaway": "Deal with the conflict before signing, because the undertaking will not bend.",
+   "note": "You have to tell MAS, even if local law there says you may not. For a material ongoing service, you must give a written undertaking to notify MAS within 14 working days of any disclosure of customer information to the overseas supervisor ({1|Notice 658 para 11.2(b)}), and MAS has said there are no exceptions for foreign laws that prohibit it ({2|MAS response para 15.7}). If the law allows you to report, simply do so in writing. If it forbids it, take urgent local advice and engage MAS early.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 11.2(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=14",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 15.7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=23",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M038",
+    "M109"
+   ],
+   "support": [
+    {
+     "quote": "a written undertaking to notify the Authority in writing of any disclosure of Customer Information to the supervisory authority, within 14 working days after such disclosure.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "must be complied with and there will not be exceptions to cater for applicable (foreign) laws prohibiting such disclosure to MAS.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-exit-03",
+   "pre": "A vendor of a material service has leaked a bank's customer information. After considering the matter, the bank decides to",
+   "a": "end the contract",
+   "b": "stay while the vendor fixes the problem",
+   "post": ". Should it tell MAS?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only a decision to stay is reportable, since that is when the risk continues.",
+     "right": false,
+     "why_not": "The Notice's duty is attached to the decision to exit."
+    },
+    {
+     "text": "The Notice requires a report of every leak by a vendor within 14 working days.",
+     "right": false,
+     "why_not": "That period is for disclosures to overseas supervisors."
+    },
+    {
+     "text": "The breach itself calls for notice, whichever way the bank decides.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, as soon as possible. The Notice requires it on exit and the Guidelines expect it if the bank stays. Document the decision too.",
+   "advice_b": null,
+   "law": "Notice 658 requires notice to MAS if the bank decides to exit after such a failure. The Guidelines for banks separately expect notice as soon as possible of any breach of customer confidentiality.",
+   "takeaway": "Staying with the vendor does not mean staying quiet.",
+   "note": "Tell MAS as soon as possible, whether you end the contract or stay. If you decide to exit after a failure of this kind, the Notice requires you to notify MAS ({1|Notice 658 para 10.1(a)}). If you stay while the vendor fixes the problem, MAS's Guidelines still expect notice of any breach of customer confidentiality ({2|Guidelines para 2.2}). Your choice affects the basis for telling MAS, not whether you should. Document the decision as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 10.1(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks) para 2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M035",
+    "M051"
+   ],
+   "support": [
+    {
+     "quote": "notify the Authority of the circumstances that have arisen as soon as possible; or",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "A Bank should notify MAS as soon as possible of any adverse development arising from its outsourcing arrangements that could impact the Bank.",
+     "from": "guidelines_banks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-exit-04",
+   "pre": "The performance of a bank's material service provider has deteriorated, with no loss of data. The provider",
+   "a": "is able and willing to fix the problems",
+   "b": "will not fix the problems",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Deterioration ends the contract automatically, unless the provider starts to fix it.",
+     "right": false,
+     "why_not": "Nothing in the Notice triggers automatic termination."
+    },
+    {
+     "text": "Exit is considered only after a data loss, so the bank should wait in both versions.",
+     "right": false,
+     "why_not": "Deterioration in performance is itself a trigger for considering exit."
+    },
+    {
+     "text": "The bank must consider exit in both, but it may stay where the problem can be put right.",
+     "right": true
+    }
+   ],
+   "advice_a": "Consider and document the option to exit. The bank may stay and work through a fix.",
+   "advice_b": "Consider and document exit, and prepare to leave. Tell MAS if prolonged disruption is possible; MAS may also direct an exit.",
+   "law": "Notice 658 requires the bank to consider termination and document it. The Guidelines for banks say that it need not terminate if it can remediate with the provider, and when MAS may direct exit.",
+   "takeaway": "The duty is to decide and record, not always to leave.",
+   "note": "You have to consider ending the arrangement in both cases, and write down your reasoning, because deterioration in performance triggers that duty ({1|Notice 658 para 10.1(b)}; {2|para 10.3(d)}). If the provider is able and willing to fix things, you need not terminate and may work through the problem with it ({3|Outsourcing Guidelines (Banks), footnote 15}). If it will not, prepare to leave, as MAS may direct an exit if you have not chosen one ({4|Guidelines para 3.4.5}). Tell MAS if prolonged disruption is possible ({5|para 2.2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 10.1(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 10.3(d)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=13",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks), footnote 15",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.4.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks) para 2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M036",
+    "M037",
+    "M054",
+    "M055",
+    "M051"
+   ],
+   "support": [
+    {
+     "quote": "in all other cases, consider whether to exercise its right to terminate the outsourcing agreement or to stop receiving the material ongoing outsourced relevant service from the service provider, and document the bank’s considerations.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "there has been a deterioration in the ability of the service provider to provide the material ongoing outsourced relevant service in accordance with the outsourcing agreement",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "Banks do not have to exercise the termination rights if they are able to work with the service provider to remediate the issues giving rise to the ground(s) for termination.",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "the service provider is unable or unwilling to remediate issues and the Bank did not elect to terminate the outsourcing agreement of its own accord",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "A Bank should notify MAS as soon as possible of any adverse development arising from its outsourcing arrangements that could impact the Bank.",
+     "from": "guidelines_banks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-exit-05",
+   "pre": "A bank ends a material service performed overseas by an outside vendor. The vendor wants to keep customer information because",
+   "a": "the law there forbids deletion",
+   "b": "its own policy is to keep files for seven years",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Seven years is a normal limitation period, so the policy should be treated as law.",
+     "right": false,
+     "why_not": "A policy is not a legal prohibition on deletion."
+    },
+    {
+     "text": "A legal prohibition excuses deletion, and a vendor's policy does not.",
+     "right": true
+    },
+    {
+     "text": "Neither reason works, because customer information must always be deleted at once.",
+     "right": false,
+     "why_not": "The Notice contains an exception for a legal prohibition."
+    }
+   ],
+   "advice_a": "Accept retention only of what that law requires. Verify it, keep confidentiality terms in force and delete the rest.",
+   "advice_b": "Refuse. Require deletion as soon as possible and obtain confirmation.",
+   "law": "Notice 658 requires customer information to be removed, deleted, destroyed or made unusable as soon as possible on exit, except where law prohibits it for a service performed overseas, or in a limited intragroup case.",
+   "takeaway": "Law can justify keeping it. Habit cannot.",
+   "note": "Only a legal bar lets the vendor hold on to the information. On exit you must have customer information removed, destroyed or made unusable as soon as possible ({1|Notice 658 para 10.2}), and for a service performed overseas there is an exception where written or foreign law prohibits it ({2|para 7.1(f)}). If local law truly forbids deletion, verify that, accept retention only of what it requires, keep confidentiality terms in force and delete the rest. A seven-year company policy is no excuse, so insist on deletion and get confirmation.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 10.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 7.1(f)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=10",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M116",
+    "M029"
+   ],
+   "support": [
+    {
+     "quote": "must ensure that all customer information given to the service provider or sub-contractor, where applicable, are removed from the possession",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "the service provider is prohibited from doing so by written law or foreign laws, in the case where the material ongoing outsourced relevant service is performed overseas",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-exit-06",
+   "pre": "A fund manager ends an outsourcing. The provider still holds",
+   "a": "customers' personal details",
+   "b": "only internal procedures and business records of the manager",
+   "post": ". Should the provider be made to return or destroy them?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The exit expectation covers everything that was given to the provider.",
+     "right": true
+    },
+    {
+     "text": "Only customer information must go, and business records are a matter for negotiation.",
+     "right": false,
+     "why_not": "The Guidelines refer to all documents, records and information."
+    },
+    {
+     "text": "Business records belong to the provider once the contract under which it had them ends.",
+     "right": false,
+     "why_not": "Ending the contract does not pass ownership to the provider."
+    }
+   ],
+   "advice_a": "Yes. Have everything promptly removed, deleted, destroyed or made unusable, and get written confirmation.",
+   "advice_b": null,
+   "law": "The non-bank Guidelines expect plans to ensure that all documents, records of transactions and information given to the provider are promptly removed or deleted, destroyed or made unusable.",
+   "takeaway": "Clear out everything, not just the customer files.",
+   "note": "Yes, have the provider remove or destroy both kinds of material. MAS's Guidelines expect your exit plans to ensure that all documents, records of transactions and information given to the provider are promptly removed, deleted, destroyed or made unusable ({1|Guidelines para 5.7.2(c)}). So it does not help the provider that what it holds is only your internal procedures and business records rather than customers' personal details. Ask for written confirmation once it is done.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.7.2(c)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=20",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M075"
+   ],
+   "support": [
+    {
+     "quote": "all documents, records of transactions and information previously given to the service provider should be promptly removed from the possession of the service provider or deleted, destroyed or rendered unusable.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-exit-07",
+   "pre": "An outsourced system has suffered a security breach that could affect the group. The institution is a Singapore insurer. The breach hit",
+   "a": "the insurer's own system",
+   "b": "the system of an affiliate overseas",
+   "post": ". Should the insurer notify MAS?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Guidelines extend the expectation of notice to adverse developments within the group.",
+     "right": true
+    },
+    {
+     "text": "An affiliate reports to its own supervisor, who then informs MAS where it matters.",
+     "right": false,
+     "why_not": "The Guidelines expect the institution itself to notify MAS."
+    },
+    {
+     "text": "Group events are reported only by the parent, and only if the parent is in Singapore.",
+     "right": false,
+     "why_not": "The expectation falls on the institution."
+    }
+   ],
+   "advice_a": "Yes, as soon as possible, with what is known about the effect on the insurer.",
+   "advice_b": null,
+   "law": "The non-bank Guidelines expect notice to MAS as soon as possible of adverse developments in an institution's outsourcing, and also of such developments encountered within its group.",
+   "takeaway": "Listen for bad news across the whole group.",
+   "note": "Notify MAS as soon as possible, whether the breach hit your own system or your affiliate's overseas. MAS's Guidelines expect notice of adverse developments in your outsourcing, and also of such developments encountered within your group ({1|Guidelines para 4.2.1}). The expectation falls on you, so do not leave it to the affiliate to tell its own supervisor or to your parent to report. Say what you know so far about the effect on your business.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 4.2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M068"
+   ],
+   "support": [
+    {
+     "quote": "An institution should also notify MAS of such adverse developments encountered within the institution’s group.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-exit-08",
+   "pre": "A bank with a branch in Vietnam asks whether it must have a group policy making that branch comply with Notice 658. The bank is incorporated",
+   "a": "in Singapore",
+   "b": "in Japan, with a Singapore branch",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The duty falls on whichever bank has the larger outsourcing spend in the region.",
+     "right": false,
+     "why_not": "Spend is not the test; place of incorporation is."
+    },
+    {
+     "text": "The group policy duty falls on banks incorporated in Singapore.",
+     "right": true
+    },
+    {
+     "text": "The Notice applies only to services within Singapore, so neither needs such a policy.",
+     "right": false,
+     "why_not": "It reaches foreign branches of Singapore-incorporated banks."
+    }
+   ],
+   "advice_a": "Yes. The branch must comply as if it were in Singapore, with limited flexibility on contract terms if risks are addressed.",
+   "advice_b": "No. The Notice applies to the Singapore branch, not to the bank's branch in Vietnam.",
+   "law": "Notice 658 requires a bank incorporated in Singapore to implement a group policy so that each of its branches complies. A branch overseas may depart from paragraph 7.1 terms if it has an agreement and the risks are documented and addressed.",
+   "takeaway": "Incorporation in Singapore exports the rule.",
+   "note": "Where your bank is incorporated settles this. If it is incorporated in Singapore, you must have a group policy ensuring that each branch, including the one in Vietnam, complies with the Notice ({1|Notice 658 para 13.1}). That branch has limited flexibility on contract terms if it has an outsourcing agreement and the risks are documented and addressed ({2|para 13.2}). If you are incorporated in Japan and have a Singapore branch, the Notice applies to that branch but does not require the policy for Vietnam.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 13.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=18",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 para 13.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=18",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M040",
+    "M117"
+   ],
+   "support": [
+    {
+     "quote": "a bank incorporated in Singapore must implement a group policy relating to outsourced relevant services to ensure that each of its branches comply with all requirements in this Notice",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "the bank may elect not to comply with paragraph 7.1 as if the branch was a bank in Singapore provided the bank ensures the branch has entered into an outsourcing agreement",
+     "from": "notice_658.txt"
+    }
+   ]
+  }
+ ]
+}

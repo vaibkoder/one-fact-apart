@@ -30,6 +30,7 @@
    "advice_b": null,
    "law": "Land contracts are excluded from Part 2, so SM Integrated construed Civil Law Act s 6(d) on its own terms: a sender's name in the \"From\" line could sign.",
    "takeaway": "A header name can sign, where the sender plainly meant to be identified.",
+   "note": "Treat the signature requirement as met in either case. A name by which the director identifies himself can count as his signature, even if it appears only in the \"From\" line, and he admits sending the messages. A lease of land sits outside the Act's signature rule, but the court read the Civil Law Act requirement on its own terms and held a header name capable of satisfying it ({1}). Keep the full headers in case authorship is later challenged.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -78,6 +79,7 @@
    "advice_b": "Do not rely on it. Have the assignor execute a fresh written assignment with his full name, and give notice again.",
    "law": "Section 4(8) needs writing under the assignor's hand and express notice. It can be typed, but a generic label gave no sufficiently objective indication of intention in Metupalle.",
    "takeaway": "What signs a contract may not sign an assignment.",
+   "note": "With the assignor's full name, you can proceed, provided you keep the email and give the debtor express written notice. The assignment must be under the assignor's hand ({1}), and a typed name can serve ({3}). If the only signature is the nickname used as his email label, do not rely on it, because a generic label has been held not to show clearly enough an intention to sign ({2}). Have him execute a fresh written assignment with his full name, and give notice again.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -136,6 +138,7 @@
    "advice_b": "Do not count on the terms. Add a tick box or equivalent assent before the user proceeds.",
    "law": "The Act permits electronic offer and acceptance. Whether online terms are incorporated turns on actual or constructive notice on the facts; Beltran distinguishes clickwrap, sign-in wrap and browse-wrap.",
    "takeaway": "Design for an affirmative click if you want to enforce the terms.",
+   "note": "A tick box beside the link is the arrangement to keep, so record which version was accepted and the click, and make the link prominent. Terms can be accepted electronically ({1}), but whether they bind a user depends on the notice the user actually had or should be taken to have had ({2}). If people simply browse and the link sits in the footer, do not count on your terms, including the arbitration clause. Require a tick or similar assent before they proceed.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -193,6 +196,7 @@
    "advice_b": null,
    "law": "Where no form requirement applies, a contract may be found from emails or messaging exchanges read with conduct; section 11 allows offer and acceptance by electronic communications.",
    "takeaway": "The app does not matter; the content and conduct do.",
+   "note": "You can assert the contract, whether the price and scope were agreed by email or on a phone chat app. The channel makes no difference, because offer and acceptance can be made by electronic communications ({1}), and no statute here asks for writing or a signature. What matters is what the messages say and what the parties then did, including starting work ({2}). Export and preserve the whole thread with its metadata, and gather the evidence of performance.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -245,6 +249,7 @@
    "advice_b": null,
    "law": "Civil Law Act s 6(b) needs writing signed by the person to be charged or an authorised agent. A typed name can suffice; section 8 asks whether the method identifies and shows intention reliably or provably.",
    "takeaway": "Signature is about identity and intention, not about penmanship.",
+   "note": "Accept the guarantee as signed, and keep the covering email that shows the director sent it. It does not matter that one version has only a typed name and the other a picture of his signature. A guarantee needs writing signed by the guarantor or an authorised agent ({2}), and what matters is whether the method identifies the signer and shows intention, reliably or as a proven fact ({1}). Neither has to look handwritten to do that ({3}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -308,6 +313,7 @@
    "advice_b": "Do not ratify. Sign a fresh document with a properly authorised signatory, and investigate the misuse.",
    "law": "Ratification can cure a signature given on another's behalf without authority. It cannot cure a forged signature, which is a nullity (DZD v DZE at [67]-[68]).",
    "takeaway": "Ask whether the signer claimed to act for someone, or to be them.",
+   "note": "Look at whose signature the office manager put there. If he signed his own name for the company without authority, the board can adopt it, so pass a resolution ratifying the signature and confirm that to the counterparty in writing. If he inserted the managing director's signature image, do not try to ratify, because a forged signature is a nullity and ratification cannot cure it ({1}). Have a properly authorised person sign a fresh document, and investigate the misuse.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -357,6 +363,7 @@
    "advice_b": null,
    "law": "Section 8 needs identification and intention, by a method either as reliable as appropriate or proven in fact to have performed those functions, alone or with further evidence.",
    "takeaway": "A humble method that did the job is good enough, if you can prove it did.",
+   "note": "Treat the notice as signed, and record the sender's admission in writing. It makes no difference whether he typed his name or used a one-time code, because the method must identify him and show his intention, and it is enough that it is proved in fact to have done so ({1}). He admits sending it from his own phone and nobody disputes that he meant to sign. A code would not by itself turn this into a secure signature, so do not assume it adds that status.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -405,6 +412,7 @@
    "advice_b": "Do not treat it as signed. Ask for an express, approved sign-off before relying on it.",
    "law": "Signed means a method used to identify a person and to indicate that person's intention in respect of the information. A name attached to a disclaimed draft shows no such intention.",
    "takeaway": "A name identifies; only intention makes it a signature.",
+   "note": "Where the message ends \"Agreed\" with her name, treat the schedule as signed for this purpose, but confirm that she had authority. A signature has to identify the person and also indicate her intention about the information ({1}; {2}). If the message says it is a draft not yet approved, the name still tells you who sent it, but it shows no intention to sign those prices. So do not rely on it, and ask for an express, approved sign-off first.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -458,6 +466,7 @@
    "advice_b": null,
    "law": "Civil Law Act s 6 requires signature by the party to be charged or some other person lawfully authorised by him. Whether authority existed is a question of fact and agency law.",
    "takeaway": "Authorised hands can sign; just keep proof of the authority.",
+   "note": "You can accept the guarantee even if the assistant typed the name, provided the guarantor expressly instructed it. The Civil Law Act allows signature by the person to be charged or by someone he has lawfully authorised ({1}). Who pressed the keys is therefore not decisive, but whether the assistant had authority is a question of fact, and the electronic signature provision does not settle it for you ({2}). Record the instruction in writing now, so that the authority can be proved later.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -512,6 +521,7 @@
    "advice_b": "Do not treat the amendment as made. Ask J to re-send it with the agreed digital signature.",
    "law": "Section 5(2)(b): nothing in Part 2 prevents parties from imposing additional requirements as to form or authentication by agreement.",
    "takeaway": "An agreed higher standard beats the statute's baseline.",
+   "note": "It turns on what your agreement asks for. Parties may add their own requirements on how a transaction is signed or authenticated, and the Act's electronic signature provisions do not override them ({1}). If the clause accepts an authorised signatory's signature in any electronic form, the typed name can count as a signature ({2}), so treat it as signed once you are satisfied the director is authorised, and file the email with the contract. If the clause requires a certificate-based digital signature, do not treat the amendment as made. Ask J to re-send it signed that way.",
    "position": "settled",
    "open_note": null,
    "cites": [

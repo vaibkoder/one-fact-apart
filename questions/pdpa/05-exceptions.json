@@ -8,7 +8,7 @@
    "pre": "A bank cannot reach a customer and discloses his details without consent",
    "a": "so paramedics can respond to his collapse",
    "b": "so a partner bank can freeze a suspected scam",
-   "post": ". Assume an exception applies.",
+   "post": ". It relies on the vital interests exception.",
    "changes": true,
    "reasons": [
     {
@@ -30,6 +30,7 @@
    "advice_b": "Disclose only what is needed, and notify him of the disclosure and its purpose as soon as practicable.",
    "law": "Para 1 (clearly in the individual's interests) requires notifying the individual and the purpose as soon as practicable. Para 2 (emergency threatening life, health or safety) has no such express condition.",
    "takeaway": "The vital interests paragraphs are not interchangeable.",
+   "note": "If you are passing details to paramedics because he has collapsed, disclose what the response needs and record why. The emergency ground sets no express condition that you tell him afterwards ({1}). If you are telling a partner bank so that it can freeze a suspected scam, and you rely on this being clearly in his interests, there is a further step. Disclose only what is needed, and then notify him of the disclosure and its purpose as soon as practicable ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -81,6 +82,7 @@
    "advice_b": null,
    "law": "No consent is needed where necessary to respond to an emergency that threatens the life, health or safety of the individual or another individual.",
    "takeaway": "The person in danger need not be the person whose data it is.",
+   "note": "Give the responders what they need to deal with the emergency. You do not need the guest's consent. It may be tempting to think the ground only protects the guest himself, so that a threat to a stranger would be different. It is not, because the exception covers an emergency that threatens the life, health or safety of the individual or of another individual ({1}). Keep the disclosure to what is necessary.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -128,6 +130,7 @@
    "advice_b": "Send the contact message only; do not include appraisal history.",
    "law": "Collection, use or disclosure without consent is allowed for contacting the next-of-kin or a friend of an injured, ill or deceased individual.",
    "takeaway": "Permission to contact is not permission to share the file.",
+   "note": "You can contact his sister to tell her that he is in hospital, sharing only what that contact requires. There is no need to have his consent for this, because the Act allows personal data to be used for contacting the next of kin or a friend of someone who is injured ({1}). That permission goes no further than making contact. So if you were also thinking of sending her his appraisal history, leave it out. Being his sister, while he cannot be asked, does not open his employment records to her.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -175,6 +178,7 @@
    "advice_b": "Do not rely on public availability; notify the family and obtain consent before posting.",
    "law": "Publicly available data includes what can be observed by reasonably expected means at a location open to the public. The PDPC's view is that a private event in a booked room is not open to the public.",
    "takeaway": "Private spaces exist inside public places.",
+   "note": "Photos from the open dining area can rely on the publicly available data exception, because the family could be observed at a place open to the public ({1}; {2}). Keep the use reasonable and consider putting up a notice. The booked private room is different, even though it sits inside your restaurant. The regulator's view is that a private event in a booked room is not open to the public ({3|Key Concepts Guidelines}). For those photos, do not rely on public availability. Tell the family and obtain their consent before posting.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -237,6 +241,7 @@
    "advice_b": null,
    "law": "The PDPC's position is that data publicly available at the point of collection may be used and disclosed under the corresponding exceptions even if no longer public when used.",
    "takeaway": "Keep evidence of what was public on the day you took it.",
+   "note": "You can still use what you copied, even though the profile is now restricted to friends. The regulator's position is that data which was publicly available when you collected it may be used and disclosed under the matching exceptions after it stops being public ({2|Key Concepts Guidelines}; {1}). The later restriction therefore does not change the answer. What you do need is to be able to show that the profile was open when you took the details, and your purpose for using them should be a reasonable one.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -289,6 +294,7 @@
    "advice_b": null,
    "law": "Data observed by reasonably expected means at an event open to the public is publicly available. The PDPC's view is that a fee does not by itself stop an event being open to the public.",
    "takeaway": "Ask who can get in, not whether they pay.",
+   "note": "You can photograph shoppers for publicity under the publicly available data exception, but put up notices and keep the use reasonable. Selling tickets does not turn the event into a private one. Data observed by reasonably expected means at an event open to the public counts as publicly available ({1}), and the regulator's view is that a fee does not by itself stop an event being open to the public ({2|Key Concepts Guidelines}). Free entry and paid tickets sold to anyone are treated alike here.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -341,6 +347,7 @@
    "advice_b": "Stop until you have done the legitimate interests assessment, applied mitigation and made reliance known.",
    "law": "Evaluative purposes (Part 3 para 2) include suitability for awards and need only necessity. General legitimate interests (para 1) needs a prior assessment, mitigation, balancing and reasonable access to information about reliance.",
    "takeaway": "Specific exceptions do not import the legitimate interests paperwork.",
+   "note": "For the bursary decision you can go ahead and gather what is necessary. Judging suitability for an award is an evaluative purpose, which needs no legitimate interests assessment ({1}; {2}). Building a fraud screening list is not on that defined list, so you would be relying on the general legitimate interests exception. Stop until you have done the assessment, applied measures to reduce any adverse effect, weighed your interests against that effect, and given applicants reasonable access to information that you rely on it ({1}; {3|Key Concepts Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -403,6 +410,7 @@
    "advice_b": null,
    "law": "Withdrawal requires cessation unless collection, use or disclosure without consent is required or authorised under the Act or other written law (s 16(4)).",
    "takeaway": "You cannot withdraw a consent that was never the basis.",
+   "note": "Carry on screening as you assessed it, but answer her and explain that you rely on legitimate interests. Her written refusal does not end it. You never relied on her consent, so there is nothing for her to withdraw, and the duty to stop on withdrawal does not apply to processing that is authorised without consent ({1}). Your footing is the legitimate interests exception, which you have properly assessed ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -455,6 +463,7 @@
    "advice_b": null,
    "law": "Investigation means an investigation relating to a breach of an agreement, a contravention of written law or professional rules, or conduct that may result in a legal remedy. Necessary processing needs no consent.",
    "takeaway": "No police report is needed to investigate.",
+   "note": "Go ahead and collect what the investigation reasonably needs, and use it only for that. You do not need a police report or the employee's consent. An investigation includes looking into a breach of an agreement, a breach of written law or professional rules, or conduct that may lead to a legal remedy ({1}), so your own inquiry into a suspected false claim qualifies. The processing that is necessary for it needs no consent ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -511,6 +520,7 @@
    "advice_b": "Do not send it; pursue the patient directly or through lawful recovery steps.",
    "law": "No consent is needed where collection, use or disclosure is necessary for the organisation to recover a debt the individual owes it.",
    "takeaway": "Recovery, yes; leverage, no.",
+   "note": "You can send your collection agency what it needs to recover the debt, and you should bind it to that purpose. Consent is not required where disclosure is necessary to recover a debt the patient owes you ({1}). Telling the patient's employer is another matter. It might well put pressure on the patient, but the test is whether the disclosure is necessary to recover the debt, not whether it is useful leverage. So do not send it, and pursue the patient directly or through lawful recovery steps.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -558,6 +568,7 @@
    "advice_b": null,
    "law": "No consent is needed where necessary for the organisation to obtain legal services. The paragraph is not tied to any investigation or proceedings.",
    "takeaway": "Legal services stands apart from investigations.",
+   "note": "Send your lawyers the records that the advice actually requires. You do not need the staff's consent for that, whether the advice is about a claim already filed or a restructuring with no dispute in sight. The reason is that obtaining legal services is a ground of its own ({1}), and it is not tied to any investigation or proceedings. So you do not have to wait for a dispute before you can take advice. Keep the disclosure to what is necessary.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -605,6 +616,7 @@
    "advice_b": "Do not rely on that exception; obtain consent or find another lawful basis before using the report.",
    "law": "The credit report paragraph does not apply to a credit bureau that is required by other written law to be licensed and does not hold the licence.",
    "takeaway": "Check the bureau's licence before relying on its report.",
+   "note": "If the bureau holds the licence that the law requires, you may rely on the credit report exception to use its report for this loan application. If it is required to be licensed and is not, do not rely on that exception, because it expressly does not apply to such a bureau ({1}). Your good faith and the fact that the application is genuine do not get round this. Obtain the applicant's consent or find another lawful basis before you use the report.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -652,6 +664,7 @@
    "advice_b": "Do not rely on the news exception; find consent or another exception before publishing.",
    "law": "The exception applies to a news organisation solely for its news activity. News organisation is defined by reference to broadcasting, newswire and newspaper publication and licensing.",
    "takeaway": "A corporate newsroom is not a news organisation.",
+   "note": "A licensed newspaper company's newsroom can publish the family details without consent, provided it is doing so solely for its news activity, though other legal duties still apply. A property developer's communications team cannot rely on that exception. It belongs to news organisations as defined, by reference to broadcasting, newswire and newspaper publication and licensing ({1}), and writing a story in the public interest does not make you one. In that case, obtain consent or find another exception before you publish.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -699,6 +712,7 @@
    "advice_b": "Do not publish it identifiably without consent; anonymise or leave it out.",
    "law": "Data may be handled solely for archival or historical purposes without consent if a reasonable person would not consider it too sensitive to the individual at the proposed time.",
    "takeaway": "History does not neutralise sensitivity.",
+   "note": "You can publish the long-service award for your heritage project, provided that the historical project is your sole purpose. The dismissal for dishonesty is different, even though the file is just as old. The exception applies only if a reasonable person would not consider the data too sensitive to the individual at the time you propose to use it ({1}), and forty years does not remove that condition. So do not publish the dismissal in a way that identifies him without his consent. Anonymise it or leave it out.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -746,6 +760,7 @@
    "advice_b": "Verify the agency is prescribed and the document genuine, then disclose what it certifies as necessary.",
    "law": "Disclosure without consent to a prescribed law enforcement agency officer needs production of written authorisation signed by its head, director or similar rank, certifying necessity. Other routes have their own conditions.",
    "takeaway": "Check the signatory before you hand over.",
+   "note": "Look at who signed before you hand over the visit log. If the officer has only a letter signed by himself, do not rely on the law enforcement paragraph. Ask for the required authorisation, or establish another route first. If he produces certification of necessity signed by his agency's head, or by a director or person of similar rank ({1}), the position changes. Verify that the agency is a prescribed one and that the document is genuine, then disclose what it certifies as necessary.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -793,6 +808,7 @@
    "advice_b": "Obtain consent or find another basis; a commercial win is not shown to be national interest.",
    "law": "No consent is needed where disclosure is in the national interest, which includes national defence, national and public security, essential services and international affairs.",
    "takeaway": "Commercial value and national interest are different things.",
+   "note": "To help restore a disrupted water supply, you can give the authority the details it needs without consent, and no more than that. National interest includes the maintenance of essential services ({1}; {2}). You do not have to wait for a Minister's certificate before relying on it. Helping to win an overseas supply tender is different. It may be valuable to the business, but a commercial win is not shown to be national interest. For that purpose, obtain consent or find another basis.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -844,6 +860,7 @@
    "advice_b": "Get consent for the portraits; the exception needs a solely artistic or literary purpose.",
    "law": "Collection, use or disclosure solely for artistic or literary purposes needs no consent (First Schedule Part 2 para 3).",
    "takeaway": "One commercial purpose spoils 'solely'.",
+   "note": "For an exhibition that is solely artistic, you can rely on the artistic purposes exception for these portraits, as long as you keep your use within that. Adding the client's adverts changes things, because the exception needs the collection, use or disclosure to be solely for artistic or literary purposes ({1}). Once an advertising purpose sits alongside the exhibition, that condition is not met, however good the photographs are. In that case, get your subjects' consent for the portraits before you go ahead.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -890,6 +907,7 @@
    "advice_b": "Do not; obtain consent for the sales approach.",
    "law": "No consent is needed to confer a benefit under a private trust or benefit plan and administer it at the request of the settlor or plan founder.",
    "takeaway": "Administer the benefit; do not market to it.",
+   "note": "Paying her the entitlement is fine, and you do not need her consent for it. The Act allows you to use her details to confer a benefit on her under a private trust or benefit plan, and to administer the plan at the settlor's request ({1}). Offering her your own insurance is not part of either task. She has not given her details in order to receive offers, so administering the plan does not open the door to selling to her. Obtain her consent before any sales approach.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -936,6 +954,7 @@
    "advice_b": "Do not rely on it; that use is inconsistent with why the report was produced.",
    "law": "No consent is needed for data about a person in a document produced for their work or profession, used for purposes consistent with the document's purpose.",
    "takeaway": "The document's purpose travels with the name.",
+   "note": "You can use his details from the report to raise your query on the design. The report was produced in the course of his professional work, and the Act lets you use data in such a document without consent for purposes consistent with the document's purpose ({1}). Approaching him about a job at another firm is not consistent with why the report was written, even though his name is there on a signed document. So do not rely on the work document exception for recruitment.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -982,6 +1001,7 @@
    "advice_b": "Do not; obtain consent before soliciting them.",
    "law": "An organisation may collect and use data disclosed by a public agency where consistent with the purpose of the agency's disclosure.",
    "takeaway": "The agency's purpose is the fence.",
+   "note": "Use the households' details to deliver the relief scheme, and record what the agency's purpose was when it gave them to you. That use is permitted because it is consistent with the purpose of the agency's disclosure ({1|PDPA Second Schedule}). Asking the same households for donations is not, even if the money would support the charity's good work. The measure is why the agency disclosed the data, not what your own objects are. So do not solicit them on these details unless you first obtain their consent.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -1028,6 +1048,7 @@
    "advice_b": "Find another basis, such as consent or the research conditions, before disclosing.",
    "law": "Data about current or former students may be disclosed without consent to a public agency for policy formulation or review.",
    "takeaway": "Check who is asking, not just why.",
+   "note": "If a public agency is asking for the former students' records for its policy review, you can rely on that route and send what the review needs, without consent. If the request comes from a private think tank, you cannot, even though the review it has in mind may be the same and may matter. The route for student data is for disclosure to a public agency ({1}). So for the think tank, find another basis before you disclose, such as consent or the research conditions.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -1074,6 +1095,7 @@
    "advice_b": null,
    "law": "No consent is needed to confer an interest or benefit under a private trust or benefit plan and to administer it at the request of the settlor or person establishing the plan.",
    "takeaway": "Trust or plan, administration is covered.",
+   "note": "Go ahead and use her details to pay her, keeping to what conferring and administering the benefit requires. You do not need her consent. It might seem that a staff plan is an employment matter and so stands apart from a family trust, but the exception names private trusts and benefit plans alike ({1}). What matters is that you are acting at the request of the settlor or whoever established the plan.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -1120,6 +1142,7 @@
    "advice_b": null,
    "law": "No consent is needed for data in a document produced in the course and for the purposes of the individual's employment, business or profession, used consistently with the document's purpose.",
    "takeaway": "Employee or freelancer, the work document rule travels.",
+   "note": "Send the report to your client for the purpose it was produced for. You do not need the author's consent, and it makes no difference whether the author wrote it as your employee or as an independent professional. The exception covers data in a document produced in the course of a person's employment, business or profession, used consistently with the document's purpose ({1}). You may be tempted to ask who owns the report, but the test is how it came to be produced, not ownership.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -1166,6 +1189,7 @@
    "advice_b": null,
    "law": "Evaluative purpose includes determining suitability or eligibility for awards, bursaries and similar benefits, and selection for an athletic or artistic purpose.",
    "takeaway": "Check the definition; more kinds of selection are in it than hiring.",
+   "note": "You can collect what the evaluation reasonably needs from others, and you do not need her consent. This is so whether you are deciding on a study bursary or on a place in the youth orchestra. It is easy to think of evaluation as something to do with hiring, but the Act's definition is wider. It covers suitability or eligibility for bursaries and similar benefits, and also selection for an artistic purpose ({1}). Both decisions therefore fall within the evaluative purposes exception ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [

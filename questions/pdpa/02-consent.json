@@ -30,6 +30,7 @@
    "advice_b": "Remove the condition: unbundle retailer sharing from membership. Do not rely on consents collected this way.",
    "law": "An organisation must not require, as a condition of providing a product or service, consent beyond what is reasonable to provide it. Consent so given is not validly given (s 14(2)(a), (3)).",
    "takeaway": "Compulsory extras produce consents you cannot use.",
+   "note": "If agreeing to the retailer promotions is a separate optional box, keep it unticked with a clear description, and share details only for members who tick it. If agreeing is a condition of joining, unbundle it and do not rely on the consents collected that way. You may not require consent beyond what is reasonable to provide the membership, and consent obtained like that is not validly given ({1}; {2|Key Concepts Guidelines}). Telling members clearly before they sign would not cure it.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -82,6 +83,7 @@
    "advice_b": "The draw entry may carry that condition; state the purpose clearly and keep the sharing reasonable.",
    "law": "Consent cannot be required beyond what is reasonable to provide a product or service. The PDPC's view is that offers, discounts or lucky draws may be conditional on specified data uses, subject to the other obligations.",
    "takeaway": "A draw can carry conditions that a sale cannot.",
+   "note": "If shoppers must agree to the email sharing just to buy groceries, remove that condition and ask separately, because you cannot require consent beyond what is reasonable to provide the goods ({1}). If it is a condition only of entering a free prize draw, the entry may carry it. State the purpose clearly and keep the sharing reasonable. The Commission's view is that lucky draws may be conditional on specified data uses, subject to your other obligations ({2|Key Concepts Guidelines}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -134,6 +136,7 @@
    "advice_b": "Rewrite the form to state the actual purposes before collecting; do not rely on the catch-all.",
    "law": "Consent requires the s 20 information, including purposes. The PDPC's view is that a statement that data may be used for valid business purposes is not sufficiently specific.",
    "takeaway": "A catch-all purpose clause is not notification.",
+   "note": "If your form says the data will be used to assess and administer this loan, rely on it for that, and get fresh consent for anything outside it. If the form says any valid business purpose, do not rely on it. Rewrite it to state the actual purposes before you collect. Consent depends on applicants being told the purposes ({1}; {2}), and the Commission's view is that a general business purposes formula is not specific enough ({3|Key Concepts Guidelines, purposes}). A signature does not fill that gap.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -190,6 +193,7 @@
    "advice_b": null,
    "law": "The PDPC's view is that an organisation need not specify every activity undertaken to provide a service, or internal corporate governance processes such as allowing auditors access for an audit.",
    "takeaway": "Notices state purposes, not every internal step.",
+   "note": "You do not need to change your notice to let the auditors see the data, and it makes no difference that the notice leaves them out. You must tell customers the purposes for which you handle their data ({1}), but the Commission's view is that you need not list internal governance processes, such as giving auditors access for an audit ({2|Key Concepts Guidelines, purposes}). Keep the moving service clearly stated as the purpose, and limit the auditors to what they need.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -242,6 +246,7 @@
    "advice_b": null,
    "law": "Consent requires notification of the purpose and consent for it. The PDPC's view is that verbal consent may be obtained, and recommends confirming or recording it.",
    "takeaway": "For data consent, spoken can be enough; unproven is the risk.",
+   "note": "Go ahead and send her details to the specialist for the quotation, whether she agreed on a signed form or over a recorded call. What matters is that she was told the purpose and consented to it ({1}), and the Act does not require that consent to be in writing, even for health details. The Commission's view is that verbal consent may be obtained, and it recommends confirming or recording it ({2|Key Concepts Guidelines, verbal consent}). Keep the evidence of what she was told and agreed.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -294,6 +299,7 @@
    "advice_b": "Obtain members' consent before using their addresses for the insurer's brochure.",
    "law": "Before a new use, ask whether it falls within the notified purposes, deemed consent or an exception; otherwise obtain fresh consent. The PDPC treats promoting an unsubscribed affiliate service as needing consent.",
    "takeaway": "Servicing the relationship is not the same as selling into it.",
+   "note": "For your own annual newsletter, you can use the addresses, because sending it falls within servicing the membership they joined, so no fresh consent is needed. For the partner insurer's brochure, obtain members' consent first. A partner's product is not an obvious purpose of giving an address on joining, and a new use needs fresh consent unless it falls within the purposes you notified, deemed consent or an exception ({1}; {2}; {3|Key Concepts Guidelines, different purpose}). Doing the mailing yourself, without giving the insurer the addresses, does not change that.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -351,6 +357,7 @@
    "advice_b": "Explain the consequences, tell the customer when withdrawal will take effect, and shorten the process if you can.",
    "law": "Withdrawal takes reasonable notice. The PDPC generally treats at least ten business days as reasonable, and as good practice expects an organisation needing longer to tell the individual when withdrawal takes effect.",
    "takeaway": "Ten business days is a rule of thumb, not a statutory deadline.",
+   "note": "Either way, explain the consequences to the customer, then stop the profiling and have your intermediaries and agents stop too ({1}). If your systems need five business days, simply finish within that time. If they need twenty, tell the customer when the withdrawal will take effect, and shorten the process if you can. The difference is that the Commission generally treats at least ten business days as reasonable notice, and expects an organisation needing longer to say so as good practice ({2|Key Concepts Guidelines, withdrawal}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -402,6 +409,7 @@
    "advice_b": "No PDPA duty to notify the hotel chain; stop further disclosure and answer her if she asks who received data.",
    "law": "On withdrawal the organisation must cease, and cause its data intermediaries and agents to cease. The PDPC's view is that it need not inform other organisations to which it disclosed the data.",
    "takeaway": "Withdrawal flows to your agents, not to every past recipient.",
+   "note": "If you gave her details to a mailing agent that sends your campaigns, tell the agent and make sure it stops using them for that marketing. You must cause your intermediaries and agents to stop, not only stop yourself ({1}). If you gave them to an independent hotel chain for its own offers, the PDPA does not require you to notify the chain ({2|Key Concepts Guidelines, withdrawal}). Stop any further disclosure to it, and answer her if she asks who received her data.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -458,6 +466,7 @@
    "advice_b": null,
    "law": "Withdrawal requires cessation of collection, use or disclosure, subject to s 25. The PDPC's view is that the PDPA does not require deletion on request; retention turns on the purpose and legal or business needs.",
    "takeaway": "There is no erasure right hiding inside withdrawal.",
+   "note": "Stop the marketing and tell her what follows from that, but you do not have to erase her records, even though she has demanded it. Withdrawing consent stops collection, use and disclosure, subject to the retention rule ({1}), and the Commission's view is that the Act does not require deletion on request ({3|Key Concepts Guidelines, withdrawal}). So keep what you still need for the warranty or for legal or business purposes ({2}). A bare withdrawal is handled the same way.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -516,6 +525,7 @@
    "advice_b": null,
    "law": "An organisation must not prohibit withdrawal (s 16(3)), though legal consequences of withdrawal are unaffected. Contractual performance is no excuse for contravening the Act.",
    "takeaway": "Irrevocable consent does not exist under the PDPA.",
+   "note": "Give effect to the member's withdrawal of consent to the optional sharing on reasonable notice, and explain the consequences. This is so even if your terms call the consent irrevocable, because you must not prohibit withdrawal ({1}; {3|Key Concepts Guidelines, withdrawal}). Performing the contract is no excuse for contravening the Act ({2}), although the legal consequences of withdrawing are unaffected. The member does not have to end the whole membership. Fix any term that suggests otherwise.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -574,6 +584,7 @@
    "advice_b": "Stop both email and postal marketing, and pass the instruction to any agents sending for you.",
    "law": "The PDPC considers the notice's content, clarity and channel. A general marketing unsubscribe through one channel applies to that channel only; a clearly wider notice has wider effect.",
    "takeaway": "Read the withdrawal for what it says, and how it arrived.",
+   "note": "If she clicked the link to stop these messages in a marketing email, stop the email marketing and tell her how to withdraw for other channels. If she wrote that you should stop all marketing by any channel, stop both email and post, and pass the instruction to any agents sending for you. The scope follows what she clearly expressed and what you offered ({1}). A general unsubscribe sent through one channel covers that channel only, while clearly wider words reach further ({2|Key Concepts Guidelines, withdrawal notice}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -625,6 +636,7 @@
    "advice_b": "Change to an unticked opt-in box before relying on it for marketing.",
    "law": "The PDPC expects express consent for direct marketing, generally by opt-in; it does not consider a pre-checked box appropriate. Deemed consent by notification is unavailable for marketing messages.",
    "takeaway": "For marketing, silence in a ticked box is not a yes.",
+   "note": "If the marketing box stays empty until the buyer ticks it, use it as designed, with a clear statement of purpose, and record each tick. If it is ticked unless the buyer clears it, change it before you rely on it. The Commission expects express consent for direct marketing, generally by opt-in, and does not consider a pre-checked box appropriate ({1|Key Concepts Guidelines, direct marketing}). Nor can you fall back on deemed consent by notification, which is unavailable for marketing messages ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -677,6 +689,7 @@
    "advice_b": null,
    "law": "Data may be handled only for purposes a reasonable person would consider appropriate (s 18). The PDPC's view is that a purpose harmful to the individual is unlikely to qualify. Debt-recovery processing must be necessary.",
    "takeaway": "Signed consent does not rescue public shaming.",
+   "note": "Do not put the display up, even if your leases contain the tenants' signed consent to it. You may handle their data only for purposes a reasonable person would consider appropriate ({1}), and the Commission's view is that a purpose harmful to the individual is unlikely to qualify ({3|Key Concepts Guidelines, purpose limitation}). Consent does not cure that. The debt recovery exception covers only what is necessary to recover the debt ({2}), so pursue the arrears by private demand and lawful recovery steps.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -739,6 +752,7 @@
    "advice_b": null,
    "law": "An organisation is taken to have made its designated individual's business contact information available if it does so in a record on the Commission's website or a readily accessible part of its official website (reg 1A).",
    "takeaway": "One of the two listed places is enough.",
+   "note": "Nothing more is needed, whether your officer's work email appears on your own public website or in your record on the Commission's website. You must make that business contact available ({2}), and the regulations treat you as having done so if it is in either place ({1}), provided that, if it is on your own official website, it sits in a readily accessible part. You do not have to publish it in both. Keep the entry accurate and easy to find.",
    "position": "settled",
    "open_note": null,
    "cites": [

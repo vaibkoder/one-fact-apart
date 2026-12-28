@@ -1,0 +1,570 @@
+{
+ "topic": "regimes",
+ "title": "Bank or non-bank?",
+ "blurb": "The same facts under the binding Notices and under the Guidelines.",
+ "questions": [
+  {
+   "id": "outsourcing-regimes-01",
+   "pre": "A client asks how often it must send its outsourcing register to MAS. It is",
+   "a": "a licensed bank",
+   "b": "a licensed fund manager",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Banks file twice a year, while other institutions file at least once a year.",
+     "right": true
+    },
+    {
+     "text": "Banks file yearly under the Guidelines, while fund managers file only when MAS writes to ask.",
+     "right": false,
+     "why_not": "This has it the wrong way round for banks, and understates the rest."
+    },
+    {
+     "text": "Both file twice a year, but only a bank must include its non-material arrangements.",
+     "right": false,
+     "why_not": "Non-banks are expected to file at least annually."
+    }
+   ],
+   "advice_a": "File twice a year, and whenever MAS asks.",
+   "advice_b": "File at least once a year, and whenever MAS asks, using MAS's template.",
+   "law": "Notice 658 requires a bank to submit its register semi-annually and on request. The Guidelines for other institutions expect submission at least annually or on request.",
+   "takeaway": "Banks and merchant banks twice a year, others at least once.",
+   "note": "As a licensed bank you must file your outsourcing register twice a year, and whenever MAS asks ({1}). A merchant bank has the same duty under its own Notice ({2}). If instead you are a licensed fund manager, you are under the Guidelines, which expect you to submit the register at least once a year, and whenever MAS asks, using MAS's template ({3}). So the kind of licence you hold decides the frequency. In neither case can you simply wait to be asked, because the periodic filing comes on top of any request.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 3.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=5",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 1121 para 3.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-1121/mas-notice-1121---4.pdf?sc_lang=en&hash=D36BBDB8490D9FC5DB2264AA0351E4C2#page=5",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 4.1.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M017",
+    "M128",
+    "M066"
+   ],
+   "support": [
+    {
+     "quote": "submit the register to the Authority semi-annually and at any time upon request by the Authority.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "submit the register to the Authority semi-annually and at any time upon request by the Authority.",
+     "from": "notice_1121.txt"
+    },
+    {
+     "quote": "This should include submission of its outsourcing register in the template set out in Annex 4 at least annually or upon request.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-regimes-02",
+   "pre": "A vendor refuses any audit right for MAS in a material outsourcing contract. The client asks if taking the service anyway would be an offence. The client is",
+   "a": "a licensed bank",
+   "b": "a general insurer",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS may audit an insurer's vendors under general law, so only banks need a contract term.",
+     "right": false,
+     "why_not": "The Guidelines still expect the term in an insurer's material agreements."
+    },
+    {
+     "text": "A penalty backs the bank's duty, while the insurer is subject to Guidelines.",
+     "right": true
+    },
+    {
+     "text": "The offence is committed by the vendor, and it arises only when its customer is a bank.",
+     "right": false,
+     "why_not": "Section 47A(11) makes the bank liable, not the vendor."
+    }
+   ],
+   "advice_a": "Yes, it can be. Do not take the service without the term; the Banking Act makes a compliant contract a precondition.",
+   "advice_b": "Not under the Guidelines. Still insist on the term, because MAS can require remedial steps and weigh the gap in its assessment.",
+   "law": "Section 47A(4) and (11) of the Banking Act make it an offence for a bank to obtain the service without the contract terms MAS specifies. For other institutions, the Guidelines set expectations with supervisory consequences.",
+   "takeaway": "For banks and merchant banks it is law. For others it is supervision.",
+   "note": "If you are a licensed bank, do not take the service without the audit right. The Banking Act requires a contract meeting the terms MAS specifies ({1|Banking Act s 47A(4)}), obtaining the service without them can be an offence by the bank ({2|Banking Act s 47A(11)}), and Notice 658 lists MAS's audit right among those terms ({3|Notice 658 para 7.1(d)}). If you are a general insurer, the position is different, because the Guidelines do not create that offence. You should still insist on the clause, which they expect ({4|Guidelines for non-banks para 5.9.2(b)}), since MAS may require additional measures where it finds the arrangement deficient ({5|Guidelines for non-banks para 4.1.2}) and can weigh the gap in its assessment of you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Banking Act 1970 s 47A(4)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47A-#pr47A-",
+     "kind": "act"
+    },
+    {
+     "label": "Banking Act 1970 s 47A(11)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47A-#pr47A-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS Notice 658 para 7.1(d)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=9",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.9.2(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=22",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 4.1.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M004",
+    "M006",
+    "M028",
+    "M125",
+    "M067"
+   ],
+   "support": [
+    {
+     "quote": "enter into a contract with the person that satisfies requirements specified by the Authority by written notice to the bank.",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $250,000 and, in the case of a continuing offence, to a further fine not exceeding $25,000",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "a requirement that the Authority, or an auditor appointed by the Authority, be allowed to audit the books, systems and premises of the service provider",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "allow MAS, or any agent appointed by MAS, where necessary or expedient, to exercise the contractual rights of the institution",
+     "from": "guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "MAS may require the institution to take additional measures to address the deficiencies noted, which could include pre-notification of new material outsourcing arrangements.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-regimes-03",
+   "pre": "A client's provider wants to pass customer information to a sub-contractor for a material service. The customers are individuals. The client is",
+   "a": "a full bank",
+   "b": "a merchant bank",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Merchant banks fall under the non-bank Guidelines, which happen to ask for consent too.",
+     "right": false,
+     "why_not": "Merchant banks are excluded from those Guidelines and have their own Notice."
+    },
+    {
+     "text": "A mirror Notice binds merchant banks, with the same rule on written consent.",
+     "right": true
+    },
+    {
+     "text": "Consent comes from the PDPA here, and that Act applies to both kinds of bank.",
+     "right": false,
+     "why_not": "The requirement is in the MAS Notices and the Banking Act."
+    }
+   ],
+   "advice_a": "Do not allow it until the customers have consented in writing.",
+   "advice_b": null,
+   "law": "Notice 658 (banks) and Notice 1121 (merchant banks) each bar sub-contracting of a material service that needs disclosure of customer information without the customer's written consent.",
+   "takeaway": "A merchant bank is a bank for these purposes.",
+   "note": "Do not let the provider pass the information on until the individual customers have consented in writing. That is so whether you are a full bank or a merchant bank. Notice 658 requires written consent where sub-contracting a material service calls for disclosure of customer information ({1}), and Notice 1121 imposes the same rule on merchant banks ({2}), to which the relevant banking provisions apply as they do to banks ({3}). Being a merchant bank therefore gives you no lighter route.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 6.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=8",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 1121 para 6.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-1121/mas-notice-1121---4.pdf?sc_lang=en&hash=D36BBDB8490D9FC5DB2264AA0351E4C2#page=8",
+     "kind": "notice"
+    },
+    {
+     "label": "Banking Act 1970 s 55ZJ(1)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr55ZJ-#pr55ZJ-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M024",
+    "M050",
+    "M008"
+   ],
+   "support": [
+    {
+     "quote": "where the sub-contracting arrangement requires the disclosure of customer information, the bank has obtained the consent in writing of the customer",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "where the sub-contracting arrangement requires the disclosure of customer information, the merchant bank has obtained the consent in writing of the customer",
+     "from": "notice_1121.txt"
+    },
+    {
+     "quote": "apply to or in relation to a merchant bank in Singapore as they apply to or in relation to a bank in Singapore.",
+     "from": "banking_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-regimes-04",
+   "pre": "A client gives a mailing vendor a customer list. Everything on it, including who its customers are, has already been published. The client is",
+   "a": "a private bank",
+   "b": "a licensed financial adviser",
+   "post": ". Is it customer information under the outsourcing rules?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only the non-bank definition leaves out information that is public.",
+     "right": true
+    },
+    {
+     "text": "Both definitions leave out public information, but banks must also comply with the PDPA.",
+     "right": false,
+     "why_not": "For banks, MAS says that public information is not left out."
+    },
+    {
+     "text": "Financial advisers hold no accounts, so nothing they have can be customer information.",
+     "right": false,
+     "why_not": "The non-bank definition covers information relating to an adviser's customers."
+    }
+   ],
+   "advice_a": "Yes. Use the outsourcing route for disclosure and apply every customer information safeguard.",
+   "advice_b": "No, not under the Guidelines. Check the PDPA separately, and confirm that all of it really is public.",
+   "law": "The non-bank Guidelines exclude information that is public. MAS says the opposite for banks: information already made public would still be considered customer information.",
+   "takeaway": "Public is not a safe harbour for a bank.",
+   "note": "If you are a private bank, treat the list as customer information, use the outsourcing route for disclosing it and apply every safeguard. MAS says that information already made public still counts for banks ({1|Guidelines for banks, footnote 4}). If you are a licensed financial adviser, the Guidelines leave public information out of the definition ({2|Guidelines for non-banks, para 3.1}), so under them it is not customer information. You should still check the position under the PDPA separately, and confirm that everything on the list, including who your customers are, really is public.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (Banks), footnote 4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks), para 3.1, customer information",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M052",
+    "M064"
+   ],
+   "support": [
+    {
+     "quote": "Customer information which had previously been made public or is otherwise public information would still be considered customer information.",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "does not include any information that is public, anonymised, or encrypted in a secure manner such that the identities of the customers cannot be readily inferred",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-regimes-05",
+   "pre": "An unrelated vendor provides a material service. The client asks how often it must be independently audited. The client is",
+   "a": "a licensed bank",
+   "b": "a life insurer",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An insurer must audit every year because the Guidelines ask for an annual review.",
+     "right": false,
+     "why_not": "The annual review of material arrangements is not an independent audit."
+    },
+    {
+     "text": "Neither has a fixed limit, but a bank's board must approve the interval in each case.",
+     "right": false,
+     "why_not": "Board-approved intervals apply to a bank's intragroup services, not to outside vendors."
+    },
+    {
+     "text": "A bank has a three-year outer limit, while an insurer goes by risk.",
+     "right": true
+    }
+   ],
+   "advice_a": "At least once every three years, for each material service.",
+   "advice_b": "Set the interval by risk and impact, and record why. The Guidelines fix no number of years.",
+   "law": "Notice 658 requires independent audits of each material service at least every three years, with a separate rule for intragroup providers. The non-bank Guidelines tie audit frequency to risk and impact.",
+   "takeaway": "Three years is a limit for banks, not a norm for all.",
+   "note": "If you are a licensed bank, you must have each material ongoing service from an outside vendor independently audited at least once every three years ({1}). If you are a life insurer, there is no fixed number of years. The Guidelines expect independent audits or expert assessments to be conducted, with their frequency tied to risk and impact ({2}), so set your own interval on that basis and record why you chose it. Neither kind of institution can borrow the other's rule. A bank's intragroup providers fall under a separate rule.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 9.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.9.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=23",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M033",
+    "M078"
+   ],
+   "support": [
+    {
+     "quote": "must conduct independent audits on each of its material ongoing outsourced relevant services, for the purposes mentioned in paragraph 7.1(d) at least once every three years.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "An institution should ensure that independent audits and/or expert assessments of all its outsourcing arrangements are conducted.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-regimes-06",
+   "pre": "A vendor's draft lets it sub-contract parts of a material service freely. The client asks if that is acceptable to MAS. The client is",
+   "a": "a licensed bank",
+   "b": "a major payment institution",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only customer information triggers approval, and both kinds of client will hold it.",
+     "right": false,
+     "why_not": "The approval expectation covers any part of a material service, with or without customer information."
+    },
+    {
+     "text": "Neither set of Guidelines deals with sub-contracting, so general contract prudence applies.",
+     "right": false,
+     "why_not": "Both deal with it expressly."
+    },
+    {
+     "text": "Both sets of Guidelines expect the client's prior approval before any part is sub-contracted.",
+     "right": true
+    }
+   ],
+   "advice_a": "Ask for a clause that requires the client's prior approval before any part is sub-contracted.",
+   "advice_b": null,
+   "law": "Both the bank and the non-bank Guidelines expect sub-contracting of any part of a material arrangement to be subject to the client's prior approval. Banks also have binding rules in Notice 658.",
+   "takeaway": "Prior approval is the common ground.",
+   "note": "Do not accept a free right to sub-contract, whichever of the two you are. Ask for a clause requiring your prior approval before any part of the material service is passed on. The Guidelines for banks expect exactly that ({1|Guidelines for banks para 3.5.1}), and so do the Guidelines for other institutions, which would cover you as a major payment institution ({2|Guidelines for non-banks para 5.5.2(j)}). The expectation is not limited to sub-contracting that involves customer information. If you are a bank, remember that you also have binding requirements under Notice 658, so check the clause against those as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.5.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.5.2(j)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M056",
+    "M074"
+   ],
+   "support": [
+    {
+     "quote": "A Bank should ensure that the sub-contracting of any part of MOORS is subject to the Bank’s prior approval.",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "The institution should ensure that the sub-contracting of any part of material outsourcing arrangements is subject to the institution’s prior approval",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-regimes-07",
+   "pre": "A vendor outage may lead to prolonged disruption of customer services. The client asks whether to tell MAS under the outsourcing rules. The client is",
+   "a": "a licensed bank",
+   "b": "a licensed trust company",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only banks must notify, but a trust company would be wise to copy that practice.",
+     "right": false,
+     "why_not": "The non-bank Guidelines contain the same expectation."
+    },
+    {
+     "text": "Both may wait for the next register filing, which is where incidents are reported.",
+     "right": false,
+     "why_not": "The expectation is notice as soon as possible, not at the next filing."
+    },
+    {
+     "text": "Both sets of Guidelines expect prompt notice of adverse developments in an outsourcing.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell MAS as soon as possible, and check separately for incident reporting duties under other MAS rules.",
+   "advice_b": null,
+   "law": "Each set of Guidelines says that an institution should notify MAS as soon as possible of any adverse development, including events that could lead to prolonged service failure or disruption.",
+   "takeaway": "Bad news goes to MAS early, whoever the client is.",
+   "note": "Tell MAS as soon as possible, whether you are a licensed bank or a licensed trust company. The Guidelines for banks ask for prompt notice of any adverse development in an outsourcing that could affect the bank ({1}), and the Guidelines for other institutions carry the same expectation, including for events that could lead to prolonged service failure or disruption ({2}). Do not leave it for your next register filing. You should also check separately whether incident reporting duties apply to you under other MAS rules.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (Banks) para 2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 4.2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M051",
+    "M068"
+   ],
+   "support": [
+    {
+     "quote": "A Bank should notify MAS as soon as possible of any adverse development arising from its outsourcing arrangements that could impact the Bank.",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "An institution should also notify MAS of such adverse developments encountered within the institution’s group.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-regimes-08",
+   "pre": "A client in good standing with MAS is about to sign its first material outsourcing. It asks whether it must notify MAS beforehand. The client is",
+   "a": "a licensed bank",
+   "b": "a licensed insurer",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Banks need approval instead of notice, and insurers were released from both in 2023.",
+     "right": false,
+     "why_not": "Banks do not need prior approval of each material outsourcing."
+    },
+    {
+     "text": "Neither regime expects advance notice, unless MAS asks a client for it.",
+     "right": true
+    },
+    {
+     "text": "Both must notify, but filing the updated register at once will count as notice.",
+     "right": false,
+     "why_not": "There is no such standing duty, and the register is a separate filing."
+    }
+   ],
+   "advice_a": "No, not for the outsourcing itself. Do the due diligence and paper it properly, so that you can show MAS on request.",
+   "advice_b": null,
+   "law": "MAS removed the expectation that institutions notify it before a material outsourcing. The Guidelines keep pre-notification as something MAS may require where observance is deficient.",
+   "takeaway": "Readiness to show your work has replaced advance notice.",
+   "note": "You do not need to notify MAS before signing, and the answer is the same for a bank and an insurer in good standing. MAS has removed the expectation of advance notice for material outsourcing ({1}). Do the due diligence and document the arrangement properly, so that you can show your work if MAS asks. Pre-notification can still come back, because where MAS finds that observance is deficient, it may require it of a bank ({2}) or of another institution ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on the Outsourcing Guidelines, Q1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-on-mas-guidelines-on-outsourcing.pdf#page=1",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 4.1.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M097",
+    "M053",
+    "M067"
+   ],
+   "support": [
+    {
+     "quote": "MAS has removed the expectation for institutions to notify MAS before making any material outsourcing commitment with immediate effect.",
+     "from": "faq_guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "MAS may require the Bank to take additional measures to address the deficiencies noted, which could include pre-notification of new material ongoing outsourced relevant services (MOORS).",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "MAS may require the institution to take additional measures to address the deficiencies noted, which could include pre-notification of new material outsourcing arrangements.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-regimes-09",
+   "pre": "A banking group's compliance team is preparing an outsourcing register for MAS. The entity that will file it is",
+   "a": "the bank",
+   "b": "the group's licensed fund manager",
+   "post": ". Should it use the version 1.1 template?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The parent bank's template governs every entity in its group, with extra columns for funds.",
+     "right": false,
+     "why_not": "MAS says version 1.1 should be used only for banks."
+    },
+    {
+     "text": "Version 1.1 follows the bank Notice, and the group's non-bank entities keep the old one.",
+     "right": true
+    },
+    {
+     "text": "Fund managers may file in any format, because the Guidelines do not mention a template.",
+     "right": false,
+     "why_not": "The non-bank Guidelines do refer to MAS's template."
+    }
+   ],
+   "advice_a": "Yes. Version 1.1 is the bank template.",
+   "advice_b": "No. Use the register template for institutions other than banks.",
+   "law": "MAS's FAQ says that a group with both kinds of entity should use version 1.1 only for banks and continue with the existing register for its non-bank entities.",
+   "takeaway": "One group, two templates.",
+   "note": "Which template you use turns on which entity is filing. If it is the bank, use the version 1.1 template. If it is your group's licensed fund manager, do not; carry on with the existing register for institutions other than banks. MAS says that a group containing both should adopt version 1.1 only for its banks and continue using the existing register for its non-bank entities ({1}). Belonging to the same group as a bank does not bring the fund manager onto the bank template, so your compliance team may need to maintain both.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M091"
+   ],
+   "support": [
+    {
+     "quote": "should adopt the outsourcing register (version 1.1) template only for banks and continue to use the existing register for its non-bank entities.",
+     "from": "faq_notices.txt"
+    }
+   ]
+  }
+ ]
+}

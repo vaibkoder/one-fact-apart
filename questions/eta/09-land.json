@@ -30,6 +30,7 @@
    "advice_b": "Do not rely on the platform. Redo it in the portal or on signed paper.",
    "law": "ETA s 16U: writing and signature are met by a secure electronic record in a prescribed system with the prescribed secure signature applied there. The Sign with Singpass signature is prescribed.",
    "takeaway": "The right signature in the wrong system does not count.",
+   "note": "If you both signed inside the Digital Conveyancing Portal, you can rely on the option; keep the transaction reference and a copy. If you used a commercial platform, do not rely on it; redo the option in the portal or on signed paper. Sign with Singpass is a prescribed secure signature ({2|Prescribed Secure Electronic Signature Regulations reg 2}), but it must be applied to a secure record in a prescribed system ({1}). Outside that route, land contracts are excluded from the general electronic signing provisions ({3}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -89,6 +90,7 @@
    "advice_b": null,
    "law": "ETA s 16T(2): where a record meets the requirement of being stored in a prescribed system, that requirement does not cease merely because it is later retained in another system.",
    "takeaway": "Saving a copy elsewhere is safe.",
+   "note": "Keep your working copies on the firm's file server, together with the portal record and its reference. Saving the signed option elsewhere as well does not undo compliance. Where the requirement that a record be stored in a prescribed system has been met, it does not cease to be met only because the record is later retained in another system ({1}). So keeping it in the portal alone, or also saving it to the server, makes no difference on this point.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -136,6 +138,7 @@
    "advice_b": "Do not rely on it. Add the face statement and have it re-signed and witnessed in the system.",
    "law": "ETA s 16W(3)(b): an electronic deed in a prescribed system must clearly state on its face that it is intended to be a deed by each person executing it as a deed.",
    "takeaway": "Check the face of the record says deed.",
+   "note": "If the record states on its face that she intends it to be her deed, proceed to deliver it in the system. If it says nothing about being a deed, do not rely on it; add the statement and have it signed and witnessed again in the system. Using the right system, signature and witness is not enough on its own, because the statement is one of the statutory conditions for an electronic deed ({1}), which is how the usual deed requirement for a transfer can be met electronically ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -188,6 +191,7 @@
    "advice_b": null,
    "law": "ETA s 16X: in prescribed-system conveyancing, with signatory and witness in Singapore, a live two-way audiovisual method meeting s 16X(3) satisfies presence.",
    "takeaway": "In the portal, a proper video link is presence.",
+   "note": "Go ahead, with the witness attesting by prescribed signature in the system, and keep records of the session. It does not matter whether the witness sits beside your seller or watches by live video. In conveyancing through a prescribed system, with both of them in Singapore, presence can be virtual over a live two-way audiovisual link that meets the statutory conditions ({1}). Here the link lets the witness verify everything required.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -235,6 +239,7 @@
    "advice_b": "Do not witness by video. Arrange signing in Singapore, or take advice on physical witnessing.",
    "law": "ETA s 16X(4): witnessing takes place in Singapore only if signatory and witness, among those specified, are in Singapore at the time.",
    "takeaway": "Ask where the signatory is before booking the video call.",
+   "note": "If your seller is at home in Singapore, the video witnessing can proceed; keep the record of the session. If she is signing from a hotel in Tokyo, do not witness by video. Arrange for her to sign in Singapore, or take advice on witnessing her in person. The difference is that the remote route treats witnessing as taking place in Singapore only if both the signatory and the witness are there at the time ({1}). The witness being in Singapore is not enough.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -284,6 +289,7 @@
    "advice_b": null,
    "law": "ETA s 16W(3)(e): a body corporate applies its electronic seal in the system, or executes there without a common seal under the relevant statute, such as Companies Act ss 41B and 41C.",
    "takeaway": "In the portal, companies have two routes.",
+   "note": "Either route works, so proceed and then deliver the transfer as a deed in the system. A company may apply its electronic seal there, or it may execute without a common seal in the manner the companies legislation allows ({1}), which includes two directors signing ({2}). Choosing Sign with Singpass for two directors in place of the seal does not leave you with anything missing, provided the other statutory conditions are met, as you say they are.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -337,6 +343,7 @@
    "advice_b": "Do not complete. Add an eligible witness who attests with a prescribed signature.",
    "law": "ETA s 16W(3)(d): an individual executing as a deed signs in a witness's presence, who attests. A company may execute under ss 41B and 41C, with two directors.",
    "takeaway": "Individuals need witnesses even in the portal.",
+   "note": "Where the transferor is a company acting by two directors, proceed with prescribed signatures and delivery in the system. Where the transferor is an individual, do not complete; add an eligible witness who attests with a prescribed signature. The statutory conditions require an individual executing a deed to sign in a witness's presence ({1}). A company may instead execute by two directors, who sign for it and need no witness ({2}). A lone director would be different and would need one.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -390,6 +397,7 @@
    "advice_b": "Do not treat the emails as the lease. Have a deed executed before the tenant takes the full term.",
    "law": "CLPA s 53: a lease up to seven years at a rack rent needs no deed; a longer one does, or is void at law. Item 3 excludes land contracts from Part 2.",
    "takeaway": "Count the years before choosing how a lease is signed.",
+   "note": "For the two-year tenancy, no deed is needed at a market rent ({1}). Treat the signed emails as a contract the courts may find sufficiently signed ({2}), but do not rely on the Electronic Transactions Act, because land contracts are excluded ({3}). For the ten-year term, do not treat the emails as the lease; have a deed executed before the tenant takes the full term. A lease longer than seven years that is not by deed is void at law ({1}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -448,6 +456,7 @@
    "advice_b": "Grant it on HDB's own OTP form following HDB's signing steps. Do not substitute a commercial platform.",
    "law": "HDB states endorsed documents need no further signature. The HDB OTP requires all sellers to sign. Part 2 cannot be relied on for land contracts outside an operating prescribed system.",
    "takeaway": "Endorsement on the portal is not a general e-signing licence.",
+   "note": "For resale documents you have already endorsed in the HDB Flat Portal, you need not sign again, because HDB says no further signature is needed ({1}). To grant an Option to Purchase, use HDB's own form and follow its signing steps, with all sellers signing ({2}); do not substitute a commercial platform. Endorsement is not a way of granting options. Land contracts cannot rely on the general electronic signing provisions outside an operating prescribed system ({3}), and the HDB system named in the Act is not shown as in operation on the sources located.",
    "position": "cautious",
    "open_note": "The HDB electronic system named in the Act is not shown as in operation on the sources located.",
    "cites": [
@@ -511,6 +520,7 @@
    "advice_b": "Do not rely on the portal. Declare the trust in signed wet ink.",
    "law": "ETA s 16V covers dispositions of equitable interests in land in a prescribed system. The First Schedule has no system exception for declarations of trust.",
    "takeaway": "A portal exception reaches only what it names.",
+   "note": "If you are assigning your existing beneficial interest, you can rely on the portal, provided the record is secure and the prescribed signature is applied there ({1}). If you are declaring a fresh trust over your land, do not use the portal; sign the declaration in wet ink. A trust of land must be proved by signed writing ({2}), declarations of trust are excluded from the electronic signing provisions, and there is no exception for doing it in a prescribed system ({3}).",
    "position": "settled",
    "open_note": null,
    "cites": [

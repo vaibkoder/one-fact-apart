@@ -30,6 +30,7 @@
    "advice_b": "Do not plan on any presumption. Gather audit trail, account and conduct evidence to prove the signature.",
    "law": "A signature verified through an agreed commercially reasonable procedure, meeting section 18's four attributes, is secure; section 19(2) then presumes it is the signer's, with intention, unless rebutted.",
    "takeaway": "Write the signing method into the contract before the dispute.",
+   "note": "Where your contract names the platform method as the agreed one, plead the statutory presumption and produce the agreement and the verification output. A signature verified through an agreed, commercially reasonable procedure meeting the statutory tests is secure ({1}), and is presumed to be that person's, made with intention, unless rebutted ({2}). If the contract says nothing, do not plan on any presumption, and prove the signature from the audit trail, account records and conduct. Whether platform terms or one side's choice of platform can amount to agreement has not been decided.",
    "position": "cautious",
    "open_note": "Whether each side's acceptance of a platform's own terms, or one side's choice of platform, amounts to agreement by the parties has not been decided.",
    "cites": [
@@ -84,6 +85,7 @@
    "advice_b": "Expect to prove he signed. Collect access logs, IP and account data, and conduct after signing.",
    "law": "Digital signatures with certificates from GovTech as public certification authority, made in the certificate's operational period and verified, are secure; section 19(2) presumptions apply. Otherwise section 19(3): no presumption.",
    "takeaway": "Certificate route means a presumption; a plain click means proof.",
+   "note": "With Sign with Singpass, you can rely on the presumption that the signature is the buyer's unless the contrary is shown ({2}), so keep the validation report showing the certificate was valid at signing. A verified digital signature on a GovTech certificate is secure without any agreement about signing methods ({1}; {3|IMDA list of certification authorities}). The platform's ordinary click signature can still be proved to be his, but nothing is presumed for you ({2}). Expect to prove it from access logs, IP and account data, and his conduct after signing.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -143,6 +145,7 @@
    "advice_b": "Do not rely on a presumption. Prove the signature through identity, validation and conduct evidence.",
    "law": "Third Schedule para 3 needs a signature within a valid certificate's operational period, verified, and a trustworthy certificate: accredited, recognised or public authority, or express agreement between sender and recipient.",
    "takeaway": "For foreign certificates, put the digital signature clause in the contract.",
+   "note": "The clause in your contract makes the difference. A certificate from an overseas provider that is not accredited here can still be treated as trustworthy where sender and recipient have expressly agreed to use digital signatures as a security procedure ({1}). With that clause, rely on secure status once you have verified the signature against the sender's public key, within the certificate's valid period. If the contract is silent, do not rely on a presumption ({2}). Prove the signature through identity, validation and conduct evidence instead.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -197,6 +200,7 @@
    "advice_b": null,
    "law": "A verified digital signature made within a valid certificate's operational period is secure if the issuer is an accredited, recognised or approved public certification authority. Section 19(2) then applies.",
    "takeaway": "Either accredited or public certificate will do without a clause.",
+   "note": "Plead the presumption, and produce the validation report and the certificate details. It does not matter whether the certificate came from an accredited authority or from GovTech as public certification authority, because either makes it trustworthy without any agreement between the parties ({1}; {2|IMDA list of certification authorities}). The signature was made while the certificate was valid and it verifies, so it is treated as secure. The other side may still try to rebut the presumption, but your silence about signing methods does not hurt you.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -251,6 +255,7 @@
    "advice_b": null,
    "law": "A digital signature is secure if created during the operational period of a valid certificate and verified against its public key, with a trustworthy certificate (Third Schedule para 3).",
    "takeaway": "Look at the certificate on the signing date, not today.",
+   "note": "You can rely on the signature as secure, whether or not the certificate has since expired. What matters is that the signature was created while the certificate was valid and that it verifies against the public key in it, not how things stand when the dispute arrives ({1}). The certificate must also be one the law treats as trustworthy. So keep proof of the certificate's status at the time of signing, because that is the date the other side and the court will need to look at.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -299,6 +304,7 @@
    "advice_b": "Do not claim secure status. Prove authorship by other evidence, and check the revocation timing.",
    "law": "The operational period ends when a certificate expires or is earlier revoked or suspended; a signature made outside it is not secure under para 3(a).",
    "takeaway": "Check the revocation timestamp against the signing timestamp.",
+   "note": "Compare the time of signing with the time of revocation. A certificate's operating period ends when it is revoked, and a signature made outside that period is not secure ({1}). If the signature was created the day before, you can rely on the presumption, but expect the other side to bring evidence of the phone theft to rebut it. If it was created two days after, do not claim secure status. You would need to prove who signed with other evidence, and check the revocation timing carefully.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -347,6 +353,7 @@
    "advice_b": "Do not pay yet. Confirm the account by a separate known channel and record the checks.",
    "law": "Unless law or contract provides otherwise, a relying party assumes the risk of an invalid signature if reliance was unreasonable, given what it knew, the value, course of dealing and trade usage.",
    "takeaway": "A valid signature does not excuse ignoring a red flag.",
+   "note": "If the instruction asks you to pay the client's usual account, pay in the ordinary course and keep the validation record. If it names a new overseas account, breaking their usual practice, do not pay yet, even though the signature verifies. Unless law or contract says otherwise, you carry the risk of an invalid signature if relying on it was unreasonable, judged by what you knew, the value, your course of dealing and trade usage ({1}). Confirm the account through a separate known channel and record your checks.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -394,6 +401,7 @@
    "advice_b": "Do not lean on the presumption. Prove the director's authority and intention, and stop credential sharing now.",
    "law": "A secure signature must be under the sole control of the person using it; a subscriber must take reasonable care to retain control of the private key (Third Schedule para 24).",
    "takeaway": "A shared Singpass turns a presumption into an argument.",
+   "note": "If the director signed on her own phone, you can rely on the presumption, supported by the validation report. If her assistant signed with her login, do not lean on it. A secure signature assumes the means of signing was under the sole control of the person using it ({1}), and the certificate holder must take reasonable care to keep control of the private key ({2}). No decision says how authorised sharing affects secure status, so prove her authority and intention directly, and stop the sharing of credentials now.",
    "position": "cautious",
    "open_note": "No decision addresses how credential sharing affects secure status where the holder authorised it.",
    "cites": [
@@ -447,6 +455,7 @@
    "advice_b": null,
    "law": "Secure status needs a specified or agreed procedure meeting section 18; it matters for presumptions. Ordinary signatures can be proved in fact under section 8(b)(ii).",
    "takeaway": "Do not pay for proof you no longer need to give.",
+   "note": "Enforce the agreement, and keep whatever audit record you have. How detailed that record is does not matter here, because the purchaser admits both the agreement and the signature, and a signature can be proved in fact to have identified him and shown his intention ({1}). Secure status, which needs a specified or agreed security procedure, matters for presumptions about disputed signing ({2}). So do not spend effort on further proof of who signed.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -500,6 +509,7 @@
    "advice_b": "Preserve the native files and instruct a forensic expert before suing. Prove the guarantee's authenticity.",
    "law": "Without secure status there is no statutory presumption; the party relying on a document must prove authenticity and the party alleging forgery must prove forgery, often overlapping questions.",
    "takeaway": "Once forgery is pleaded, secure the native file.",
+   "note": "If the guarantor admits pasting the image himself, enforce the guarantee and keep the email showing that he sent the PDF. If he says someone copied it from an old letter, slow down before suing: preserve the native files and instruct a forensic expert. No presumption helps you, because this is not a secure signature ({1}). So you will have to prove the document is authentic, while he must prove the forgery, and those questions often overlap ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -553,6 +563,7 @@
    "advice_b": "Do not count on the authority beyond the limit. Look to other parties and check insurance.",
    "law": "Para 11(b): an accredited, public or recognised authority that has not waived the paragraph is not liable beyond the recommended reliance limit for loss from misrepresented facts it had to confirm.",
    "takeaway": "Read the reliance limit before relying on a high-value signature.",
+   "note": "If your loss is below the certificate's recommended reliance limit, claim from the certification authority on the misstatement, after checking that the other conditions of liability are met. If it is ten times that limit, do not count on the authority for the excess. An accredited, public or recognised authority that has not waived the protection is not liable beyond the limit for misstated facts it had to confirm ({1}). For anything above it, look to other parties and check your insurance.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -601,6 +612,7 @@
    "advice_b": null,
    "law": "Third Schedule para 3(b)(iv): a certificate is trustworthy where sender and recipient expressly agreed to use digital signatures and the signature was properly verified against the sender's public key.",
    "takeaway": "Express agreement can stand in for accreditation between the two parties.",
+   "note": "You can treat the signature as secure in either case. It does not matter that the overseas provider has no accreditation here, because you and the other company expressly agreed to use digital signatures between yourselves, and that agreement is itself a route that makes the certificate trustworthy ({1}). Here the signature was made within the certificate's life and has been verified, which must be against the sender's public key. Keep the agreement clause and the verification record, so that you can rely on the presumption if the signature is disputed ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -654,6 +666,7 @@
    "advice_b": null,
    "law": "Section 19(2) presumptions attach only to secure electronic signatures. Without one, section 19(3) creates no presumption; authorship is proved in the ordinary way, including section 8(b)(ii).",
    "takeaway": "A squiggle on glass proves no more than a click.",
+   "note": "Plan to prove that the borrower signed, using account access, IP, timing and evidence of conduct. Drawing with a finger on a touchscreen is no stronger for this purpose than pressing a \"Sign\" button, because neither used a security procedure that was agreed or specified. Without a secure signature, no statutory presumption arises ({1}). Authorship is proved in the ordinary way, and you can still show that the method in fact identified him and showed his intention ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [

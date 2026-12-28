@@ -1,0 +1,606 @@
+{
+ "topic": "contract",
+ "title": "The outsourcing agreement",
+ "blurb": "Which terms are needed, in what form, and by when.",
+ "questions": [
+  {
+   "id": "outsourcing-contract-01",
+   "pre": "A vendor will sign a bank's material outsourcing contract if the mandatory terms",
+   "a": "are copied word for word from Notice 658",
+   "b": "are in its own wording with the same effect",
+   "post": ". Is that enough on this point?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The vendor's wording is acceptable once MAS has cleared it for use in the industry.",
+     "right": false,
+     "why_not": "The Notice has no clearance step; the bank must be able to explain the wording."
+    },
+    {
+     "text": "Only the audit and termination terms may be reworded, and the others must be copied.",
+     "right": false,
+     "why_not": "The same test of effect applies to all of the listed terms."
+    },
+    {
+     "text": "The Notice asks for terms that achieve the same effect, not for its own wording.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Keep a note that maps each clause to the Notice, so the bank can explain it to MAS.",
+   "advice_b": null,
+   "law": "Notice 658 requires terms which achieve the same effect as those it lists. MAS says that banks need not replicate the language but should be ready to explain how the effect is achieved.",
+   "takeaway": "Match the effect and keep the map.",
+   "note": "Its own wording is enough if it achieves the same effect as each of the mandatory terms. The Notice asks for that effect ({1}), and MAS has said that you need not copy the language but should be ready to explain how the effect is achieved ({2|MAS response to feedback para 8.3}). So do not hold out for a word for word copy. Keep a note that maps each of the vendor's clauses to the Notice, so you can show MAS.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 7.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=9",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 8.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M027",
+    "M102"
+   ],
+   "support": [
+    {
+     "quote": "must enter into an outsourcing agreement that contains terms which achieve the same effect as all of the following",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "Banks should be prepared to explain to MAS how the terms of their outsourcing agreements achieve the same effect as those set out in the Notices.",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-02",
+   "pre": "A bank in Singapore will receive a material trade support service, performed overseas, from",
+   "a": "the bank's own head office overseas",
+   "b": "a separate company in the bank's group",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A head office is supervised at home, so MAS accepts its undertaking in place of terms.",
+     "right": false,
+     "why_not": "The Act and Notice still require policies and procedures with the same effect."
+    },
+    {
+     "text": "A head office is part of the same bank, so policies and procedures stand in for a contract.",
+     "right": true
+    },
+    {
+     "text": "A group company may use a policy document as well, if both boards have approved it.",
+     "right": false,
+     "why_not": "For any other person, the Notice's definition calls for a written contract."
+    }
+   ],
+   "advice_a": "Put written policies and procedures in place that achieve the same effect as the Notice's terms.",
+   "advice_b": "Sign a written contract with terms that achieve the same effect as the Notice's terms.",
+   "law": "Section 47A separates a bank's overseas branch or office from any other person. Notice 658 defines the agreement as written policies and procedures for the first and a written contract for the second.",
+   "takeaway": "You cannot contract with yourself, but you must still write it down.",
+   "note": "What you need turns on whether the provider is legally part of your bank. If it is your own head office overseas, put written policies and procedures in place that achieve the same effect as the Notice's terms ({1}; {2|MAS Notice 658, para 2.1}). If it is a separate group company, sign a written contract to that effect. MAS's response paper speaks of policies and procedures for any group entity ({3|response para 8.4}), while the Notice allows that only for your own branches and offices. The point is not settled, so the prudent course is the written contract.",
+   "position": "cautious",
+   "open_note": "MAS's response paper describes the agreement for any group entity as written policies and procedures, such as a service level agreement. The Notice allows that only for the bank's own branches and offices.",
+   "cites": [
+    {
+     "label": "Banking Act 1970 s 47A(2)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47A-#pr47A-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS Notice 658, para 2.1, outsourcing agreement",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 8.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M005",
+    "M014",
+    "M122"
+   ],
+   "support": [
+    {
+     "quote": "implement policies and procedures by which the branch or office is to provide the relevant service, that satisfy requirements specified by the Authority by written notice to the bank.",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "in the case where the service provider is any person, a written contract between a bank in Singapore and the person",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "In cases where the service provider of a Bank is an intragroup entity of the Bank, an outsourcing agreement refers to written policies and procedures",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-03",
+   "pre": "A vendor asks a bank to delete the clause in a material contract that bars it from disclosing customer information to third parties. The service",
+   "a": "discloses customer information to the vendor",
+   "b": "discloses no customer information",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The bank may leave out any listed term if it records a risk-based reason in its files.",
+     "right": false,
+     "why_not": "MAS rejected a general risk-based approach to leaving terms out."
+    },
+    {
+     "text": "MAS accepts leaving this one clause out where no customer information is disclosed.",
+     "right": true
+    },
+    {
+     "text": "The clause duplicates the Banking Act, so it can go whenever Singapore law governs.",
+     "right": false,
+     "why_not": "The term is required by the Notice wherever customer information is disclosed."
+    }
+   ],
+   "advice_a": "Refuse. The clause is mandatory, subject only to disclosure compelled by law.",
+   "advice_b": "The bank may agree, but should keep every other mandatory term and record why.",
+   "law": "MAS's FAQ says that paragraph 7.1(c) of Notice 658 need not be included if no customer information is disclosed. Otherwise it expects compliance with the requirements in full.",
+   "takeaway": "One clause has an exception. The rest do not.",
+   "note": "Whether you can give way depends on whether the vendor receives any customer information. If it does, refuse, because the clause barring disclosure to third parties is mandatory, subject only to disclosure compelled by law ({2}). If the service discloses no customer information, you may agree to delete it, since MAS's FAQ says that this one term need not be included ({1|MAS FAQ, A2}). Keep every other mandatory term, and record why this one was left out.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice 658 para 7.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=9",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M088",
+    "M027"
+   ],
+   "support": [
+    {
+     "quote": "Paragraph 7.1(c) need not be included in outsourcing agreements if the outsourced relevant service does not involve the disclosure of customer information.",
+     "from": "faq_notices.txt"
+    },
+    {
+     "quote": "must enter into an outsourcing agreement that contains terms which achieve the same effect as all of the following",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-04",
+   "pre": "A cloud provider wants to strike out MAS's audit right from a bank's material contract. It",
+   "a": "holds a current international security certificate",
+   "b": "holds no security certificate",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A certificate replaces the right if its scope covers every system used for the bank.",
+     "right": false,
+     "why_not": "A certificate may help with audits, but the contract term is separate."
+    },
+    {
+     "text": "The audit right is a mandatory term, and a certificate does not replace it.",
+     "right": true
+    },
+    {
+     "text": "The right may be dropped for cloud providers because they serve many other customers.",
+     "right": false,
+     "why_not": "There is no cloud exception, although MAS limits audits to what is relevant."
+    }
+   ],
+   "advice_a": "Do not agree. Explain that MAS expects to use the right only when warranted and for relevant systems.",
+   "advice_b": null,
+   "law": "Notice 658 requires terms that let MAS, or an auditor it appoints, audit the provider's books, systems and premises. Independent certification bears on the bank's own audit duty, not on this term.",
+   "takeaway": "A certificate is not a waiver of MAS's rights.",
+   "note": "Do not agree to strike it out, with or without a security certificate. Your material outsourcing contract must let MAS, or an auditor it appoints, audit the provider's books, systems and premises ({1}), and a certificate does not replace that term. To ease the provider's concern, explain that MAS has said it expects to use the right when circumstances warrant ({2|MAS response to feedback para 9.3}), and would inspect only what is relevant to the service provided to you ({3|para 9.4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 7.1(d)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=9",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 9.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=14",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 9.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M028",
+    "M120",
+    "M121"
+   ],
+   "support": [
+    {
+     "quote": "a requirement that the Authority, or an auditor appointed by the Authority, be allowed to audit the books, systems and premises of the service provider",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "MAS expects to exercise its right to audit when warranted by circumstances",
+     "from": "response_2025.txt"
+    },
+    {
+     "quote": "The books, systems and premises inspected would be limited to those relevant to the provision of MOORS to a Bank",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-05",
+   "pre": "A bank signed a material outsourcing contract in 2022. The contract",
+   "a": "renewed automatically in March 2025",
+   "b": "runs to 2028 with no renewal before then",
+   "post": ". Are the terms in Notice 658 paragraph 7.1 mandatory yet?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "For older contracts the duty begins at the next extension, and automatic renewal counts as one.",
+     "right": true
+    },
+    {
+     "text": "Automatic renewal does not count, but a fixed term over five years ends the grace period.",
+     "right": false,
+     "why_not": "MAS's FAQ says that automatic renewal extends the tenure, and there is no five-year rule."
+    },
+    {
+     "text": "Every contract had to comply by 11 December 2024, but long ones get a further year.",
+     "right": false,
+     "why_not": "The date depends on the next extension, not on a further year."
+    }
+   ],
+   "advice_a": "Yes, since the March 2025 renewal. Fix any missing terms urgently.",
+   "advice_b": "Not until the tenure is next extended. MAS still expects to be told, with a plan to bring it into line.",
+   "law": "For material contracts signed before 11 December 2023, paragraph 7.1 applies from the next extension of tenure or 11 December 2024, whichever is later. MAS wants a plan for long-dated contracts.",
+   "takeaway": "A silent renewal still starts the clock.",
+   "note": "For a material contract signed before 11 December 2023, paragraph 7.1 of Notice 658 bites from your next extension of tenure or 11 December 2024, whichever is later ({1}). If yours renewed automatically in March 2025, that counts as an extension ({2|MAS FAQ, A5}), so the terms are mandatory now and any gaps need urgent fixing. If it simply runs to 2028, they are not mandatory until the tenure is next extended, but MAS still expects to be told, with a plan to bring it into line.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 14.2(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=18",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on Notices 658 and 1121, A5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/bd/faq-on-outsourcing-guidelines/faq-for-notice-658-and-1121_11dec2024.pdf#page=7",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M041",
+    "M090"
+   ],
+   "support": [
+    {
+     "quote": "on the date which the bank next extends the tenure of the outsourcing agreement or 11 December 2024, whichever is later.",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "the auto-renewal would constitute extending the tenure of the agreement for the purposes of determining the date by which the agreement is to be brought into compliance",
+     "from": "faq_notices.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-06",
+   "pre": "A bank wants a material service to start on Monday. By then the parties will have",
+   "a": "signed the full outsourcing agreement",
+   "b": "agreed the price, with the terms to follow",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The service may begin on agreed commercial terms if papering ends within 30 days.",
+     "right": false,
+     "why_not": "There is no such grace period."
+    },
+    {
+     "text": "The agreement with the required terms must be in place before the service begins.",
+     "right": true
+    },
+    {
+     "text": "A bank needs only a signed confidentiality agreement before a material service begins.",
+     "right": false,
+     "why_not": "All of the paragraph 7.1 terms are needed first."
+    }
+   ],
+   "advice_a": "Start on Monday, once the due diligence is also complete and documented.",
+   "advice_b": "Do not start. Finish and sign the agreement first.",
+   "law": "Notice 658 requires the bank to enter into the outsourcing agreement before obtaining a material service, and the Banking Act makes failure an offence.",
+   "takeaway": "Paper first, service second.",
+   "note": "The service can start on Monday only if the full agreement is signed first. The Notice requires you to enter into an agreement with the required terms before obtaining a material service ({1}), MAS has said it needs to be in place before commencement ({2|MAS response to feedback para 8.4}), and failing to comply is an offence under the Banking Act ({3|s 47A(11)}). So if it is signed and due diligence is complete and documented, go ahead. If only the price is agreed, do not start.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 7.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=9",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 8.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Banking Act 1970 s 47A(11)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47A-#pr47A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M027",
+    "M103",
+    "M006"
+   ],
+   "support": [
+    {
+     "quote": "must enter into an outsourcing agreement that contains terms which achieve the same effect as all of the following",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "An outsourcing agreement needs to be in place before the commencement of the MOORS",
+     "from": "response_2025.txt"
+    },
+    {
+     "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $250,000 and, in the case of a continuing offence, to a further fine not exceeding $25,000",
+     "from": "banking_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-07",
+   "pre": "An insurer is taking up a cloud claims system. The contract is",
+   "a": "negotiated by the insurer's lawyers",
+   "b": "the provider's standard online terms",
+   "post": ". Should it cover the minimum provisions in the Guidelines?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Standard terms are accepted for cloud, provided that the insurer keeps a dated copy.",
+     "right": false,
+     "why_not": "There is no such allowance for cloud contracts."
+    },
+    {
+     "text": "Minimum provisions are expected only for contracts above a set annual value.",
+     "right": false,
+     "why_not": "The Guidelines set no value threshold."
+    },
+    {
+     "text": "The Guidelines apply to every outsourcing agreement, whoever drafted it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Check it against the list, have it legally vetted and seek an addendum for any gaps.",
+   "advice_b": null,
+   "law": "The Guidelines say that every outsourcing agreement should address the risks identified and, at the very least, listed aspects such as confidentiality, audit, termination and sub-contracting.",
+   "takeaway": "\"Standard terms\" is not a reason to accept gaps.",
+   "note": "Hold the contract to the same standard whether your lawyers negotiated it or it is the provider's online terms. The Guidelines say that every outsourcing agreement should address the risks you identified and, at the very least, matters such as confidentiality, audit, termination and sub-contracting ({1|Outsourcing Guidelines para 5.5.2}). Who drafted it makes no difference. So check the terms against that list, have them legally vetted, and seek an addendum for any gaps.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.5.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=16",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M071"
+   ],
+   "support": [
+    {
+     "quote": "An institution should ensure that every outsourcing agreement addresses the risks identified at the risk evaluation and due diligence stages.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-08",
+   "pre": "A material contract lets the client exit on default, on reasonable notice, on MAS's direction or if data security fails or declines. It is silent on the vendor changing owners. The client is",
+   "a": "a licensed bank",
+   "b": "a general insurer",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The bank Notice lists more exit rights than the Guidelines, including one for ownership.",
+     "right": false,
+     "why_not": "It is the other way round on ownership."
+    },
+    {
+     "text": "Insurers need MAS approval for a vendor's new owner, so the contract must provide for it.",
+     "right": false,
+     "why_not": "There is no such approval; the point is an expected exit right."
+    },
+    {
+     "text": "A change of ownership is on the non-bank list of exit rights, not the bank's.",
+     "right": true
+    }
+   ],
+   "advice_a": "The mandatory exit rights are covered. If a change of ownership might affect whether you can still be satisfied of the vendor's ability, consider terminating and document your reasoning.",
+   "advice_b": "Ask for an exit right on change of ownership, and on insolvency events too.",
+   "law": "Notice 658 para 7.1(g) lists four exit rights, not including change of ownership. But a change that might adversely affect whether the bank can satisfy itself of the vendor's ability triggers a duty to consider terminating. The non-bank Guidelines expect a termination right on change of ownership or insolvency.",
+   "takeaway": "Check the exit list that applies to your client.",
+   "note": "Which exit list applies depends on what kind of institution you are. If you are a licensed bank, this contract has the exit rights the Notice requires ({1|MAS Notice 658 para 7.1(g)}; {3|Banks Guidelines para 3.4.3}), and change of ownership is not among them. But if a new owner might affect whether you can still be satisfied of the vendor's ability, you must consider terminating and document your reasoning ({2|paras 10.1(b), 10.3(c)}). If you are a general insurer, ask for an exit right on change of ownership, and on insolvency events too, because the non-bank Guidelines expect both ({4|para 5.5.2(i)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 7.1(g)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=10",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice 658 paras 10.1(b), 10.3(c)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=13",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (Banks) para 3.4.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf#page=11",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.5.2(i)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=17",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M030",
+    "M123",
+    "M072"
+   ],
+   "support": [
+    {
+     "quote": "if directed by MAS to terminate the outsourcing agreement or to stop receiving the material ongoing outsourced relevant service from the service provider",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "A Bank should have the right to terminate the outsourcing agreement in the event of default",
+     "from": "guidelines_banks.txt"
+    },
+    {
+     "quote": "the service provider undergoes a change in ownership",
+     "from": "guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "the service provider has undergone or is undergoing a change in ownership",
+     "from": "notice_658.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-09",
+   "pre": "A bank and its vendor agree all the terms of a material outsourcing contract. It is recorded",
+   "a": "on signed paper",
+   "b": "as an electronic document accepted by both",
+   "post": ". Does the format satisfy Notice 658?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Electronic form is accepted only if both sides use a certificate-based signature.",
+     "right": false,
+     "why_not": "MAS's statement carries no such condition."
+    },
+    {
+     "text": "Electronic form works for branches, because their agreements are only policies.",
+     "right": false,
+     "why_not": "MAS's statement is not limited to branches."
+    },
+    {
+     "text": "MAS accepts that an outsourcing agreement may be an electronic document.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Make sure that the final version, the acceptance and the date can be proved later.",
+   "advice_b": null,
+   "law": "MAS's response paper describes the agreement as a written document acknowledged by both parties that sets out their rights and roles, and adds that agreements may be electronic documents.",
+   "takeaway": "Written does not mean paper.",
+   "note": "An electronic document is acceptable. MAS describes the agreement as a written document acknowledged by both parties that sets out their rights and roles ({2|MAS response to feedback para 8.4}), and it has said that outsourcing agreements may be electronic documents ({1|footnote 12}). Being on screen instead of signed paper therefore does not by itself cause a difficulty. What you should do is make sure that you can later prove the final version, the acceptance and the date.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS response to feedback on the Notices, footnote 12",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Notices para 8.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2023/response-to-feedback-received-on-outsourcing-notice-march-2025.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "M104",
+    "M103"
+   ],
+   "support": [
+    {
+     "quote": "Outsourcing agreements may be electronic documents.",
+     "from": "response_2025.txt"
+    },
+    {
+     "quote": "An outsourcing agreement needs to be in place before the commencement of the MOORS",
+     "from": "response_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "outsourcing-contract-10",
+   "pre": "A bank receives a material service from an outside vendor. The contract with the vendor was signed by",
+   "a": "the bank itself",
+   "b": "its parent company on the bank's behalf",
+   "post": ". Must the Notice's terms be in it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A bank must ensure that the terms are in, even where a group entity signs for it.",
+     "right": true
+    },
+    {
+     "text": "A parent's contract follows its home rules, but the bank should keep a certified copy.",
+     "right": false,
+     "why_not": "The bank must ensure that the Notice's terms are included."
+    },
+    {
+     "text": "The terms are needed only if the parent recharges the cost of the service to the bank.",
+     "right": false,
+     "why_not": "Cost recharging has no bearing on the requirement."
+    }
+   ],
+   "advice_a": "Yes. Check the terms before the service starts, and have the contract amended if any are missing.",
+   "advice_b": null,
+   "law": "Where an intragroup entity has entered into the outsourcing agreement on the bank's behalf, Notice 658 requires the bank to ensure that the paragraph 7.1 terms are included before it obtains the service.",
+   "takeaway": "A global contract still needs the Singapore terms.",
+   "note": "The terms need to be in the contract whoever signed it. Where an intragroup company has entered into the outsourcing agreement on your bank's behalf, you must ensure that the paragraph 7.1 terms are included before you obtain the service ({1}). Having your parent sign therefore does not take the duty away from you. So check the terms before the service starts, and have the contract amended if any are missing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 para 7.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=11",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "M031"
+   ],
+   "support": [
+    {
+     "quote": "Where an intragroup entity of the bank in Singapore has entered into an outsourcing agreement on behalf of the bank, the bank must ensure that the terms set out in paragraph 7.1 are included",
+     "from": "notice_658.txt"
+    }
+   ]
+  }
+ ]
+}
