@@ -1,0 +1,493 @@
+{
+ "topic": "roles",
+ "title": "Provider, deployer, importer",
+ "blurb": "Which role a company holds, and how it changes without anyone planning it.",
+ "questions": [
+  {
+   "id": "euai-roles-01",
+   "pre": "It is 2028. A Korean developer launched its high-risk AI hiring tool in the EU this year. A Singapore company will resell it, unchanged, to employers in Spain. Its contract says nothing about roles under the Act. It will sell the tool under",
+   "a": "the developer's brand",
+   "b": "its own brand",
+   "post": ". Does it take on the provider's duties?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Whoever puts its own name on a high-risk system already on the market is treated as its provider.",
+     "right": true
+    },
+    {
+     "text": "Selling under its own brand makes the company the importer, and importers carry the provider's duties.",
+     "right": false,
+     "why_not": "An importer must be in the EU, and it has separate duties of its own."
+    },
+    {
+     "text": "A reseller that keeps the developer's brand is only an agent, and agents fall outside the Act.",
+     "right": false,
+     "why_not": "It can be a distributor, and distributors have duties too."
+    }
+   ],
+   "advice_a": "No, but it is not free of duties. It is likely to be a distributor. Before each sale, check the CE marking, the EU declaration, the instructions, and that the developer and importer have met the duties that article 24 names. Confirm the role with EU counsel.",
+   "advice_b": "Yes. Treat it as the provider, with the full set of duties. Before launch, either agree in writing with the developer who carries them, and take EU advice on whether that is enough, or keep the developer's brand.",
+   "law": "Under article 25(1)(a), a distributor, importer, deployer or other third party that puts its name or trademark on a high-risk system already on the market is treated as its provider. This is without prejudice to contracts that allocate the obligations otherwise. Distributors have the checks in article 24.",
+   "takeaway": "Your logo on a high-risk system can make you its provider.",
+   "note": "Think carefully before you put your own brand on this tool. If you do, the Act treats you as its provider ({1}), and you would answer for matters such as the conformity assessment ({2}). That is without prejudice to a contract that allocates the obligations differently, but yours is silent. Settle this in writing first, and take EU advice on whether that is enough. If you keep the developer's brand, you are more likely to be a distributor. You must then make the checks set for distributors, such as the CE marking and the instructions ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 25(1)(a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_25",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 16",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_16",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 24(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_24",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E028",
+    "E040",
+    "E039",
+    "E031",
+    "E018",
+    "E019",
+    "E159",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "they put their name or trademark on a high-risk AI system already placed on the market or put into service, without prejudice to contractual arrangements stipulating that the obligations are otherwise allocated",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "ensure that the high-risk AI system undergoes the relevant conformity assessment procedure as referred to in Article 43, prior to its being placed on the market or put into service",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "distributors shall verify that it bears the required CE marking, that it is accompanied by a copy of the EU declaration of conformity referred to in Article 47 and instructions for use",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Any distributor, importer, deployer or other third-party shall be considered to be a provider of a high-risk AI system for the purposes of this Regulation and shall be subject to the obligations of the provider under Article 16",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-roles-02",
+   "pre": "It is 2028. A Singapore company licenses a high-risk AI tool for marking exams. It retrains the tool so heavily that the developer's conformity assessment no longer holds, then supplies it to schools in Lyon. Its licence",
+   "a": "says nothing about roles under the Act",
+   "b": "says that the developer stays the provider",
+   "post": ". Is the company now the provider?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Anyone who retrains an AI system becomes its provider, however small the change.",
+     "right": false,
+     "why_not": "Only a substantial modification does this."
+    },
+    {
+     "text": "A substantial modification makes the company the provider, and that rule has no exception for contracts.",
+     "right": true
+    },
+    {
+     "text": "Schools are public bodies, and a company that supplies an AI system to a public body is always its provider.",
+     "right": false,
+     "why_not": "The customer's status does not decide who the provider is."
+    }
+   ],
+   "advice_a": "Yes. Plan for a new conformity assessment and the provider's other duties before supplying the schools. Use the contract to secure the developer's documents and help. It should not be relied on to move the role. Take EU advice.",
+   "advice_b": null,
+   "law": "Article 25(1)(b) makes a third party the provider if it substantially modifies a high-risk system that stays high-risk. The words about contractual arrangements appear only in article 25(1)(a), on rebranding. Article 43(4) requires a new conformity assessment after a substantial modification.",
+   "takeaway": "A contract can share the work. It does not undo a substantial modification.",
+   "note": "Plan on being the provider of the tool that you supply to the schools, whatever your licence says. A company that substantially modifies a high-risk system takes on the provider's role ({1}). The Act mentions contracts that allocate the duties differently only for rebranding, not for this case ({2}). You should expect a new conformity assessment before the retrained tool goes to Lyon ({3}). Your licence is still useful. Use it to get the developer's documents, access and help, and take EU advice before the first delivery.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 25(1)(b)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_25",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 25(1)(a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_25",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 43(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_43",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E029",
+    "E028",
+    "E041",
+    "E024",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "they make a substantial modification to a high-risk AI system that has already been placed on the market or has already been put into service in such a way that it remains a high-risk AI system pursuant to Article 6",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "they put their name or trademark on a high-risk AI system already placed on the market or put into service, without prejudice to contractual arrangements stipulating that the obligations are otherwise allocated",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "shall undergo a new conformity assessment procedure in the event of a substantial modification",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "which is not foreseen or planned in the initial conformity assessment carried out by the provider and as a result of which the compliance of the AI system with the requirements set out in Chapter III, Section 2 is affected or results in a modification to the intended purpose for which the AI system has been assessed",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-roles-03",
+   "pre": "It is 2028. A Singapore company bought a general AI assistant that is not high-risk. Its Dublin office now adapts the assistant's purpose, so that it can",
+   "a": "answer staff questions about leave",
+   "b": "rank people who apply for jobs",
+   "post": ". Does the company take on a provider's duties for a high-risk system?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Job applicants are outsiders, while a tool used only by staff stays outside the high-risk rules.",
+     "right": false,
+     "why_not": "Tools used on staff can be high-risk too. The purpose decides."
+    },
+    {
+     "text": "Applications hold more sensitive data than leave records, and sensitive data makes a system high-risk.",
+     "right": false,
+     "why_not": "The high-risk list is made of uses, not kinds of data."
+    },
+    {
+     "text": "Giving an ordinary system a high-risk purpose makes the company its provider.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Answering questions about leave is not on the high-risk list. The company remains a deployer. Take steps on staff AI literacy, and set a rule that no one uses the assistant for hiring without checking first.",
+   "advice_b": "Yes. Stop until this has been planned. The company would be the provider of a high-risk hiring system, as well as its user. Take EU advice, or buy a tool that is sold for hiring.",
+   "law": "Under article 25(1)(c), a deployer that changes the intended purpose of a system that was not high-risk, including a general-purpose one, so that it becomes high-risk is treated as its provider. Annex III lists systems intended to filter applications and evaluate candidates.",
+   "takeaway": "Change the purpose and you may change your role.",
+   "note": "Do not let the Dublin office rank job applicants with this assistant until you have planned for it. Hiring tools are on the Act's high-risk list ({1}). A company that gives an ordinary AI system a high-risk purpose is treated as the provider of that system ({2}). You would carry a developer's duties for a product that you only bought. Answering staff questions about leave is not on that list, so there you remain a user of the tool. Write down which uses are allowed, so that nobody crosses the line by accident.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act Annex III point 4(a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#anx_III",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 25(1)(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_25",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E061",
+    "E030",
+    "E031",
+    "E016",
+    "E140",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "they modify the intended purpose of an AI system, including a general-purpose AI system, which has not been classified as high-risk and has already been placed on the market or put into service in such a way that the AI system concerned becomes a high-risk AI system",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-roles-04",
+   "pre": "It is 2028. A Singapore developer sells an ordinary AI text tool in the EU. Without asking, a French bank turned it into a high-risk system that ranks job applicants. The bank now wants the technical documents. The developer's terms",
+   "a": "clearly bar any change into a high-risk system",
+   "b": "are silent on any change into a high-risk system",
+   "post": ". Must the developer hand them over?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A customer that breaks the developer's terms is in breach of contract, and loses its rights under the Act.",
+     "right": false,
+     "why_not": "The exception turns on what the developer clearly specified, not on the customer's breach."
+    },
+    {
+     "text": "The duty to help the new provider falls away if the developer clearly ruled out that change.",
+     "right": true
+    },
+    {
+     "text": "Silence in the terms leaves the developer as provider of the bank's new system.",
+     "right": false,
+     "why_not": "The bank becomes the provider in both cases. Silence only leaves the duty to help."
+    }
+   ],
+   "advice_a": "No, not under article 25(2). Check that the wording is clear and that nothing else in the contract promises the documents. Reply in writing, and point the bank to the term.",
+   "advice_b": "Expect to. The developer must cooperate closely, share necessary information and give reasonably expected technical access. Agree confidentiality terms first, and add a clear restriction to future contracts.",
+   "law": "Under article 25(2), the first provider must cooperate with a new provider and make necessary information available. This does not apply where it has clearly specified that its system is not to be changed into a high-risk AI system.",
+   "takeaway": "If you do not want your tool used for high-risk work, say so clearly.",
+   "note": "Look first at what your terms say about high-risk use. The bank became the provider of its own hiring system when it changed the tool's purpose ({1}). The original developer must then share necessary information and give reasonable technical help. That duty does not apply if you clearly specified that your tool is not to be changed into a high-risk system ({2}). With a clear term, you can decline, and you should do so in writing. If your terms are silent, expect to cooperate, agree confidentiality first, and fix the wording in future contracts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 25(1)(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_25",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 25(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_25",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E030",
+    "E033",
+    "E032",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "where the initial provider has clearly specified that its AI system is not to be changed into a high-risk AI system and therefore does not fall under the obligation to cooperate with the new providers and hand over the documentation",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "That initial provider shall closely cooperate with new providers and shall make available the necessary information and provide the reasonably expected technical access and other assistance",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "they modify the intended purpose of an AI system, including a general-purpose AI system, which has not been classified as high-risk and has already been placed on the market or put into service in such a way that the AI system concerned becomes a high-risk AI system",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-roles-05",
+   "pre": "It is 2028. A Singapore company has just launched a high-risk AI credit-scoring system under its own name. Its Dutch subsidiary sells the system to banks. The first company to place it on the EU market was",
+   "a": "the Dutch subsidiary itself",
+   "b": "an unrelated Belgian importer",
+   "post": ". What must the subsidiary check before it sells?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The first company in the EU to place a foreign system on the market has the importer's fuller checks.",
+     "right": true
+    },
+    {
+     "text": "A subsidiary shares its parent's role, unless an importer stands between them.",
+     "right": false,
+     "why_not": "Roles attach to what each company does, not to the group it belongs to."
+    },
+    {
+     "text": "Once an importer has checked a system, later sellers may rely on that and check nothing.",
+     "right": false,
+     "why_not": "A later seller is a distributor, with checks of its own."
+    }
+   ],
+   "advice_a": "It is the importer. Verify the conformity assessment, technical documentation, CE marking, declaration, instructions and authorised representative. Put its name and address on the system or its documents, and keep the key papers for 10 years.",
+   "advice_b": "It is a distributor. Verify the CE marking, the declaration of conformity and the instructions, and that the provider and the importer have met the duties that article 24 names.",
+   "law": "An importer is a person in the Union that places on the market a system bearing the name of a person outside it. Article 23 lists the importer's checks. A distributor is any other person in the supply chain that makes the system available, and article 24 sets lighter checks.",
+   "takeaway": "First into the EU is the importer. Next in line is a distributor.",
+   "note": "Work out who first placed the system on the EU market, because that fixes your subsidiary's checks. If it was your subsidiary, it is the importer, even though you own it ({1|AI Act art 3(6)}). It must verify your conformity assessment, your documents, the CE marking and your authorised representative before it sells ({2}). If a Belgian importer came first, your subsidiary is a distributor. It must still check the CE marking, the declaration and the instructions, and that you and the importer have done your named parts ({3}). Build the right checklist into its sales process.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 3(6) and (7)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 23(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_23",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 24(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_24",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E018",
+    "E035",
+    "E039",
+    "E158",
+    "E019",
+    "E036",
+    "E037",
+    "E038",
+    "E159",
+    "E020",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "located or established in the Union that places on the market an AI system that bears the name or trademark of a natural or legal person established in a third country",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Before placing a high-risk AI system on the market, importers shall ensure that the system is in conformity with this Regulation by verifying that",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "the relevant conformity assessment procedure referred to in Article 43 has been carried out by the provider of the high-risk AI system",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "distributors shall verify that it bears the required CE marking, that it is accompanied by a copy of the EU declaration of conformity referred to in Article 47 and instructions for use",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-roles-06",
+   "pre": "It is 2028. A Singapore company with no office in the EU will launch a new high-risk AI system that helps banks in Poland to assess people who apply for loans. It will sell",
+   "a": "through an importer in Warsaw",
+   "b": "directly to the banks",
+   "post": ". Must it appoint an authorised representative in the EU?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Banks are regulated, and every foreign supplier to a regulated customer needs a local representative.",
+     "right": false,
+     "why_not": "The duty comes from the high-risk system and the provider's location, not from the customer."
+    },
+    {
+     "text": "A provider outside the EU needs one before its high-risk system is made available there.",
+     "right": true
+    },
+    {
+     "text": "A company that sells into the EU already needs a GDPR representative, and the same person fills this role.",
+     "right": false,
+     "why_not": "This is a separate appointment, made by a written mandate under the AI Act."
+    }
+   ],
+   "advice_a": "Yes. Appoint one in the EU by written mandate before the system is made available there. Using an importer does not replace this. The importer has to check that it has been done.",
+   "advice_b": null,
+   "law": "Under article 22(1), providers in third countries must appoint an authorised representative established in the Union, by written mandate, before making high-risk systems available there. Under article 23(1)(d), an importer must verify that the provider has done so.",
+   "takeaway": "An importer does not stand in for your authorised representative.",
+   "note": "Yes, appoint an authorised representative in the EU before the first bank receives the system. A provider outside the EU must do this in writing for a high-risk system ({1}). Selling through an importer in Warsaw does not replace the appointment. The importer must check, before it places the system on the market, that you have made it ({2}). So build the appointment into your plan, whichever way you sell. Choose someone who can deal with the authorities, and have the mandate reviewed by EU counsel.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 22(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_22",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 23(1)(d)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_23",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E034",
+    "E036",
+    "E017",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "Prior to making their high-risk AI systems available on the Union market, providers established in third countries shall, by written mandate, appoint an authorised representative which is established in the Union.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "the provider has appointed an authorised representative in accordance with Article 22(1)",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-roles-07",
+   "pre": "A Singapore hotel group built its own AI concierge, which chats with guests. The group runs it under its own name in its hotel in Paris. It",
+   "a": "uses the system only in its own hotel",
+   "b": "also licenses the system to other hotels in France",
+   "post": ". Is the group a provider under the Act?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every company that uses a chatbot with the public is its provider.",
+     "right": false,
+     "why_not": "A company that uses someone else's chatbot is normally a deployer."
+    },
+    {
+     "text": "Hotels must identify themselves to their guests, and that duty extends to every system that they run in the hotel.",
+     "right": false,
+     "why_not": "The Act's definition of provider does not turn on hotel rules."
+    },
+    {
+     "text": "Putting its own system into service in the EU, even for its own use, makes the group a provider.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. The group is the provider of the concierge, and its deployer in its own hotel. The system must make clear to guests, from the first exchange, that it is AI unless that is obvious.",
+   "advice_b": null,
+   "law": "A provider develops an AI system, or has one developed, and places it on the market or puts it into service under its own name, whether for payment or free of charge. Putting into service includes own use in the Union. Article 50(1) places the notice duty on providers.",
+   "takeaway": "Building a system for your own use can still make you its provider.",
+   "note": "Yes, your group is the provider of this concierge, even if no other hotel ever uses it. A provider includes a company that builds an AI system and puts it into service under its own name ({1|AI Act art 3(3)}), and that covers own use in the EU. The European Commission gives the same example of a chatbot built in-house ({2|Commission Guidelines on Article 50, point 11}). So the duty to make clear to guests that they are dealing with AI is yours ({3}). Licensing the system to others adds customers. It does not create the role.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 3(3) and (11)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 11",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "AI Act art 50(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E015",
+    "E025",
+    "E079",
+    "E022",
+    "E027",
+    "E026",
+    "E125"
+   ],
+   "support": [
+    {
+     "quote": "develops an AI system or a general-purpose AI model or that has an AI system or a general-purpose AI model developed and places it on the market or puts the AI system into service under its own name or trademark, whether for payment or free of charge",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "the supply of an AI system for first use directly to the deployer or for own use in the Union for its intended purpose",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "that has developed an interactive AI system (e.g. chatbot) in-house and puts it into service in the Union for its own use and under its name or trademark",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  }
+ ]
+}

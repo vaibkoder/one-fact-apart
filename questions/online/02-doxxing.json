@@ -1,0 +1,506 @@
+{
+ "topic": "doxxing",
+ "title": "Doxxing",
+ "blurb": "When sharing someone's details crosses the line, and under which law.",
+ "questions": [
+  {
+   "id": "online-doxxing-01",
+   "pre": "An angry customer sends a hotel receptionist's name and mobile number, with the words \"make her regret it\", to",
+   "a": "one friend in a private message",
+   "b": "an open chat group with 3,000 members in Singapore",
+   "post": ". The hotel asks whether she can report doxxing.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Doxxing needs publication to the public or a section of it.",
+     "right": true
+    },
+    {
+     "text": "Doxxing covers only details that lead to actual contact, which one friend is unlikely to make.",
+     "right": false,
+     "why_not": "Actual contact is not part of the Act's definition of doxxing."
+    },
+    {
+     "text": "A single friend cannot be a witness, so the Commission would have nothing on which it could act.",
+     "right": false,
+     "why_not": "Proof is a separate matter. The gap here is in the definition."
+    }
+   ],
+   "advice_a": "Do not report it as doxxing. Keep the message, tell her to watch for calls, and consider whether the wording is a threat to her.",
+   "advice_b": "Help her report it to the Commission as doxxing straight away, with screenshots and a link to the group.",
+   "law": "Doxxing under OSRAA s 10 is the publication of identity information. To publish is to make it available online so that the public in Singapore, or a section of the public, perceives it.",
+   "takeaway": "No publication, no doxxing.",
+   "note": "If the number went to a single friend, do not report it as doxxing. Doxxing means publishing identity information that a reasonable person would conclude was likely meant to cause distress ({1|OSRAA s 10(1)}), and to publish is to put it before the public or a section of the public ({2|OSRAA s 3(1)}). A private message to one person does not do that. Keep a copy and consider whether the words are a threat. If it went to an open group of 3,000, report it now with screenshots. The Commission gives posting a number in a large group and urging calls as an example ({3|Commission guidance on doxxing}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety Commission guidance, Doxxing",
+     "url": "https://www.osc.gov.sg/what-you-can-report/doxxing/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "O016",
+    "O017",
+    "O019",
+    "O022"
+   ],
+   "support": [
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "in any form such that the material or information is heard, seen or otherwise perceived by the public in Singapore or a section of the public in Singapore",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Posts your phone number and photo in a large Singapore-based online group, and urges others to call and harass you",
+     "from": "osc_doxxing.txt"
+    },
+    {
+     "quote": "“identity information” means any information that, whether on its own or with other information, identifies or purports to identify a person",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-doxxing-02",
+   "pre": "A diner posts a video of a dispute with a café supervisor. Her face and name badge are visible, and the caption",
+   "a": "gives a calm account of what was said",
+   "b": "adds her home address and \"pay her a visit\"",
+   "post": ". The café asks whether she can report doxxing.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A caption that mentions a home address turns any video into a criminal threat of violence.",
+     "right": false,
+     "why_not": "The address matters here because of the apparent purpose. It is not automatically a crime."
+    },
+    {
+     "text": "Sharing a face is doxxing only if it looks meant to distress her.",
+     "right": true
+    },
+    {
+     "text": "A video taken in a public place is never identity information, but a home address always is.",
+     "right": false,
+     "why_not": "A video of a person is identity information wherever it was filmed."
+    }
+   ],
+   "advice_a": "Do not report it as doxxing. Reply factually, and ask the diner or platform to blur her face if she wishes.",
+   "advice_b": "Help her report it to the Commission as doxxing now, and ask the platform to remove the post as well.",
+   "law": "A name, photograph or video can be identity information. It is doxxing only where a reasonable person would conclude that publishing it was likely to have been intended to cause harassment, alarm, distress or humiliation.",
+   "takeaway": "Showing a face is not enough. Look at the apparent purpose.",
+   "note": "With only a calm account of the dispute, do not report doxxing. Her face and name are identity information ({1|OSRAA s 10(2)}), but that is half the test. A reasonable person must also conclude that they were likely published to distress her ({2|OSRAA s 10(1)}). The Commission says sharing without that apparent aim is not doxxing ({3|Commission guidance on doxxing}). You can still ask for her face to be blurred. If the caption adds her home address and invites people to pay her a visit, the aim is plain enough. Help her report it now, and ask the platform to act too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety Commission guidance, Doxxing",
+     "url": "https://www.osc.gov.sg/what-you-can-report/doxxing/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "O016",
+    "O017",
+    "O018",
+    "O021"
+   ],
+   "support": [
+    {
+     "quote": "any photograph or video recording of the person;\n(c)\tany information about the person’s family, employment or education",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "It is not doxxing if no reasonable person would conclude that the sharing of the identity information was likely to have been intended to cause harassment",
+     "from": "osc_doxxing.txt"
+    },
+    {
+     "quote": "“identity information” means any information that, whether on its own or with other information, identifies or purports to identify a person",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-doxxing-03",
+   "pre": "A blogger posts a property agent's mobile number, telling readers to ring all night until he quits. The number",
+   "a": "already appears on his agency's website",
+   "b": "is a private one known only to his family",
+   "post": ". The agency asks whether this is doxxing.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Consent to being contacted for business is consent to being contacted by anyone at any hour.",
+     "right": false,
+     "why_not": "Listing a number for clients is not agreement to an organised campaign against him."
+    },
+    {
+     "text": "The definition of doxxing has no exception for details that are already public.",
+     "right": true
+    },
+    {
+     "text": "Any post giving out a telephone number is doxxing, so where it came from cannot matter.",
+     "right": false,
+     "why_not": "A number is identity information, but the post must also appear intended to cause distress."
+    }
+   ],
+   "advice_a": "Treat it as doxxing either way. Help him report it to the Commission now, quoting the call to ring all night.",
+   "advice_b": null,
+   "law": "Identity information includes a telephone number. Doxxing turns on whether a reasonable person would conclude that publishing it was likely intended to cause harassment or distress. The definition says nothing about whether the information was already available.",
+   "takeaway": "Public details can still be used to doxx.",
+   "note": "Help him report it as doxxing, even if the number is on your website. A telephone number is identity information ({1|OSRAA s 10(2)}), and the definition does not leave out details that can be found elsewhere. What counts is whether a reasonable person would conclude that this post was likely meant to cause him harassment or distress ({2|OSRAA s 10(1)}). Telling readers to ring all night until he quits answers that. Quote those words in the report. He can go to the Commission straight away, because doxxing does not need a platform report first ({3|Reports Regulations reg 3(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(2)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O016",
+    "O017",
+    "O027",
+    "O035"
+   ],
+   "support": [
+    {
+     "quote": "“identity information” means any information that, whether on its own or with other information, identifies or purports to identify a person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Paragraph (1) does not apply if the alleged online harmful activity falls within any of the following types of online harmful activity",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "is eligible to make a report to the Commissioner about the alleged online harmful activity",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-doxxing-04",
+   "pre": "A post attacks a factory manager over layoffs and says \"make him feel it at home\". It gives the address of",
+   "a": "the manager himself",
+   "b": "his elderly mother, who lives alone",
+   "post": ". The factory asks whether the manager can report doxxing.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The manager was named in the post, and anyone named may report whatever details it reveals.",
+     "right": false,
+     "why_not": "Being named is not the test. He is a victim because the post was aimed at distressing him."
+    },
+    {
+     "text": "An address identifies a building, so whose home it is makes no difference to the Act.",
+     "right": false,
+     "why_not": "An address is identity information about the person who lives there."
+    },
+    {
+     "text": "The Act protects the person identified and anyone that person would be seriously concerned about.",
+     "right": true
+    }
+   ],
+   "advice_a": "Support his report of doxxing now. Say whose address it is, and suggest he alert the police if anyone may turn up.",
+   "advice_b": null,
+   "law": "Doxxing covers identity information published with the apparent aim of distressing the person identified or a related person. Each is a victim. A person's related person is someone about whose safety or wellbeing that person would reasonably be expected to be seriously concerned.",
+   "takeaway": "Publishing a parent's address can make the child a victim too.",
+   "note": "He can report doxxing whether the address is his own or his mother's. The Act covers identity information published with the apparent aim of distressing the person identified or a related person, and it treats each of them as a victim ({1|OSRAA s 10(1)}). A mother would reasonably be expected to be seriously concerned about her son's wellbeing, so he counts as related to her ({2|OSRAA s 3(1)}). The post says the aim is to make him feel it at home. Say in the report whose address it is, and tell the police if anyone may turn up.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O016",
+    "O017",
+    "O020"
+   ],
+   "support": [
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "another person about whose safety or wellbeing the firstmentioned person would reasonably be expected to be seriously concerned",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "“identity information” means any information that, whether on its own or with other information, identifies or purports to identify a person",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-doxxing-05",
+   "pre": "A blogger publishes a pharmacist's mobile number, meaning to have strangers harass him. So far",
+   "a": "strangers have rung him nightly, and he is distressed",
+   "b": "nobody has rung him, and he is not troubled by it",
+   "post": ". He asks about suing the blogger for damages under the Protection from Harassment Act 2014.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A claim under section 3 needs actual harassment or distress as a result.",
+     "right": true
+    },
+    {
+     "text": "Without actual distress the post breaks no law of any kind, so no route is left to him.",
+     "right": false,
+     "why_not": "Doxxing under the newer Act does not require actual distress."
+    },
+    {
+     "text": "Once strangers ring him, distress is enough, and the blogger's intention need not be proved.",
+     "right": false,
+     "why_not": "Section 3 needs both the intention and the resulting harm."
+    }
+   ],
+   "advice_a": "Consider a claim now. Gather call logs and other evidence of his distress and of the blogger's intention.",
+   "advice_b": "Hold off suing under section 3, as no harm has resulted. If the post itself shows the aim of having him harassed, report it to the Commission as doxxing.",
+   "law": "Under POHA s 3 it is a contravention to publish identity information with intent to cause harassment, alarm, distress or humiliation, and as a result cause it. The victim may sue under s 11. The Commission's route does not require actual distress.",
+   "takeaway": "POHA section 3 needs a result as well as an intention.",
+   "note": "If the calls have distressed him, he can consider suing now. Publishing his number with intent to cause harassment or distress breaches the Protection from Harassment Act where it in fact causes it ({1|POHA s 3(1)}), and he may then claim damages ({2|POHA s 11(1)}). Gather call logs and evidence of what the blogger meant. If nobody has rung and he is untroubled, hold off a claim on this ground, because the result is missing. If the post itself shows the blogger's aim, he can still report doxxing to the Commission. That turns on what a reasonable person would conclude about the post, not on his own distress ({3|OSRAA s 10(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 11(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O016",
+    "O023",
+    "O026",
+    "O035"
+   ],
+   "support": [
+    {
+     "quote": "publish any identity information of the target person or a related person of the target person,\nand as a result causing the target person or any other person",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "The victim under section 3, 4, 5 or 7 may bring civil proceedings in a court against any individual or entity alleged to have contravened that section",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Paragraph (1) does not apply if the alleged online harmful activity falls within any of the following types of online harmful activity",
+     "from": "regs_reports_s396.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-doxxing-06",
+   "pre": "On a public thread",
+   "a": "calling for a driver to be hunted down and beaten",
+   "b": "grumbling about a driver's late parcels",
+   "post": ", a courier firm's own account replies with his home address. Its social media officer says she meant him no harm. The firm asks about its exposure.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Reasonable cause to believe that the address is likely to help violence is enough.",
+     "right": true
+    },
+    {
+     "text": "A reply takes its purpose from the thread, whatever its writer knew or had reason to believe.",
+     "right": false,
+     "why_not": "The offence asks what the publisher intended, knew or had reason to believe."
+    },
+    {
+     "text": "A firm is liable for any staff post, but only when the thread it appears on is unlawful.",
+     "right": false,
+     "why_not": "Liability turns on the elements of the offence, not on whether the whole thread is unlawful."
+    }
+   ],
+   "advice_a": "Delete it at once, warn the driver, keep records and take criminal advice. Lack of intention does not by itself answer this offence.",
+   "advice_b": "Delete it and apologise. The violence offence is unlikely on these facts, but it may still be doxxing, whatever she meant.",
+   "law": "Under POHA s 5(1A) an individual or entity must not publish identity information knowing, or having reasonable cause to believe, that it is likely to facilitate violence or make the victim fear it. Reasonable conduct is a defence. Doxxing under the OSRAA is judged by what a reasonable person would conclude.",
+   "takeaway": "On a violent thread, \"meant no harm\" is not enough.",
+   "note": "Take the address down whichever thread it was. If the thread called for him to be hunted down, warn him and take criminal advice, because your firm is exposed even though your officer meant no harm. Reasonable cause to believe that the address is likely to help violence is enough ({1|POHA s 5(1A)}), and the statute gives a reply like this as an example, though reasonable conduct is a defence ({2|POHA s 5(3)}). If the thread was about late parcels, that offence is unlikely, but it may still be doxxing if a reasonable person would think it was meant to distress him ({3|OSRAA s 10(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 5(1A)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 5(3)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O016",
+    "O024",
+    "O025",
+    "O026",
+    "O124"
+   ],
+   "support": [
+    {
+     "quote": "knowing or having reasonable cause to believe that it is likely —\n(i)\tto cause the victim to believe that unlawful violence will be used against the victim or any other person; or\n(ii)\tto facilitate the use of unlawful violence",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "X writes a post (on a social media platform to which Y does not have access) containing threats of violence against Y and calling others to “hunt him down and teach him a lesson”. B posts Y’s home address in reply to X’s post. B is guilty of an offence under this section.",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "The victim under section 3, 4, 5 or 7 may bring civil proceedings in a court against any individual or entity alleged to have contravened that section",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "would be heard, seen or otherwise perceived by the victim; or\n(b)\tthat the accused’s conduct was reasonable",
+     "from": "poha_2014.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-doxxing-07",
+   "pre": "A shopper asks followers to track down a cashier and \"make his life miserable\". The post gives",
+   "a": "his full name and NRIC number",
+   "b": "only a photo of him at his counter",
+   "post": ". The supermarket asks whether he can report it as doxxing.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A photograph of a person is identity information in its own right.",
+     "right": true
+    },
+    {
+     "text": "The post was made about him at work, so his employer's own details have been published.",
+     "right": false,
+     "why_not": "Doxxing turns on information identifying the cashier, not on details of his employer."
+    },
+    {
+     "text": "Followers could find his name in time, so the photo will count once someone supplies it.",
+     "right": false,
+     "why_not": "The photo counts at once. It need not be paired with a name."
+    }
+   ],
+   "advice_a": "Help him report doxxing to the Commission now, attaching the post and the call to track him down.",
+   "advice_b": null,
+   "law": "Identity information is anything that identifies a person, alone or with other information. The Act lists names and NRIC numbers, and also any photograph or video recording of the person.",
+   "takeaway": "A face can identify someone as well as a name can.",
+   "note": "Help him report it as doxxing, even if the post shows only his photo. The Act counts any photograph or video of a person as identity information ({1|OSRAA s 10(2)}), alongside names and NRIC numbers, so a missing name does not weaken the report. The rest of the test is the apparent aim. Asking followers to track him down and make his life miserable would lead a reasonable person to conclude that the post was likely meant to distress him ({2|OSRAA s 10(1)}). Attach the post and those words. He may go to the Commission without waiting for the platform ({3|Reports Regulations reg 3(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(2)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O016",
+    "O017",
+    "O018",
+    "O035"
+   ],
+   "support": [
+    {
+     "quote": "any photograph or video recording of the person;\n(c)\tany information about the person’s family, employment or education",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Paragraph (1) does not apply if the alleged online harmful activity falls within any of the following types of online harmful activity",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "“identity information” means any information that, whether on its own or with other information, identifies or purports to identify a person",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  }
+ ]
+}

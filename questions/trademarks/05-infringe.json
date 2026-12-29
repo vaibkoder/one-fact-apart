@@ -1,0 +1,508 @@
+{
+ "topic": "infringe",
+ "title": "Infringement",
+ "blurb": "Keywords, decoration, websites, shipments and what a copy can cost.",
+ "questions": [
+  {
+   "id": "trademarks-infringe-01",
+   "pre": "A tuition centre buys a competitor's distinctive registered name as a keyword, so that its advertisement appears when parents search for the competitor. The advertisement itself does not show the name. The keyword was",
+   "a": "chosen by the centre's own manager",
+   "b": "suggested by the search engine's advertising tool",
+   "post": ". Could buying it still be infringing use?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Search engines pass every keyword on to the user, so the name is always visible to the parents who search.",
+     "right": false,
+     "why_not": "The user does not see which keywords were bought. The law does not require the public to see the name."
+    },
+    {
+     "text": "What counts is how the name is used, even if the public never sees it, and not whose idea it was.",
+     "right": true
+    },
+    {
+     "text": "Buying a rival's name as a keyword is always infringement.",
+     "right": false,
+     "why_not": "It is not automatic. The name must be used as a trade mark, judged on all the circumstances of the advertisement."
+    }
+   ],
+   "advice_a": "Yes, it could. Stop bidding on the name while you check how the advertisement looks to parents. Bid instead on plain words that describe what you teach.",
+   "advice_b": null,
+   "law": "Infringement needs use as a trade mark. For keywords, the Court of Appeal looks at the objective circumstances. Intention may be relevant but is not necessarily decisive. Keyword use can infringe even if the advertisement does not display the sign.",
+   "takeaway": "Leaving the name out of the text is not a safe harbour.",
+   "note": "Yes, it could, even if the search engine's tool put the name forward. The Court of Appeal has said that keyword use can infringe although the advertisement does not display the sign ({1|East Coast Podiatry at [71]}). It is not automatic. The name must have been used as a trade mark, judged on the objective circumstances ({2|the same case at [79(b)]}). What you intended may be relevant, but it is not necessarily decisive ({3|the same paragraph}). A distinctive name like this one is riskier than ordinary words. Bid on words such as maths tuition, and make it plain whose advertisement it is.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "East Coast Podiatry [2025] SGCA 28 at [71]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "East Coast Podiatry [2025] SGCA 28 at [79(b)]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "East Coast Podiatry [2025] SGCA 28 at [79(b)(i)]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGCA_28",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B065",
+    "B064",
+    "B081"
+   ],
+   "support": [
+    {
+     "quote": "keyword use cases can amount to infringement even though the resulting advertisement does not display the impugned signs.",
+     "from": "case_2025_SGCA_28.txt"
+    },
+    {
+     "quote": "the threshold test of “trade mark use” is applicable in the context of infringement claims involving internet keyword advertising.",
+     "from": "case_2025_SGCA_28.txt"
+    },
+    {
+     "quote": "The defendant’s subjective intentions may also be a relevant, but not necessarily decisive, factor",
+     "from": "case_2025_SGCA_28.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-infringe-02",
+   "pre": "A bag maker has a registered flower device. A rival sells fabric bags showing the same flower. On the rival's bags the flower appears",
+   "a": "scattered over the cloth in different sizes",
+   "b": "once, on a metal plate at the clasp",
+   "post": ". Is the rival using the flower as a trade mark?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "How the sign appears to buyers decides whether it is decoration or a badge of origin.",
+     "right": true
+    },
+    {
+     "text": "A sign that is repeated can never be a brand, and a sign shown once always is.",
+     "right": false,
+     "why_not": "There is no such rule. How buyers would take the sign is a question of fact in each case."
+    },
+    {
+     "text": "Metal fittings are listed as separate goods, so only a sign placed on metal can be used as a mark.",
+     "right": false,
+     "why_not": "The material does not matter. The place and manner of use tell buyers whether it is a badge of origin."
+    }
+   ],
+   "advice_a": "Probably not. It looks like decoration, which is not use as a trade mark. Consider copyright or design rights in the drawing instead.",
+   "advice_b": "Probably, yes. Placed alone where a brand usually sits, it is likely to be seen as a badge of origin. Send the evidence for a claim.",
+   "law": "Infringement needs use of the sign as a trade mark, that is, as a badge of origin. This is a question of fact. The Court of Appeal found that flowers scattered in varying shapes and sizes over a watch were decoration.",
+   "takeaway": "Where and how a sign appears tells you what it is doing.",
+   "note": "Look at what a buyer would take the flower to mean. Flowers scattered over the cloth in different sizes look like decoration, and decoration is not use as a trade mark. The Court of Appeal reached that conclusion about flowers spread over a watch ({1|City Chain at [38]}). A single flower on a plate at the clasp, where a brand normally sits, is much more likely to be read as a badge of origin. That is a question of fact in each case ({2|City Chain at [37]}), so photograph the bags as shoppers see them. If the pattern is the problem, ask about copyright or design protection.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "City Chain [2009] SGCA 53 at [38]",
+     "url": "https://www.elitigation.sg/gd/s/2009_SGCA_53",
+     "kind": "case"
+    },
+    {
+     "label": "City Chain [2009] SGCA 53 at [37]",
+     "url": "https://www.elitigation.sg/gd/s/2009_SGCA_53",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B066",
+    "B067"
+   ],
+   "support": [
+    {
+     "quote": "we find that the predominant use of the Solvil Flower is for decorative purposes.",
+     "from": "case_2009_SGCA_53.txt"
+    },
+    {
+     "quote": "a sign may have several functions, one of which is as a badge of origin.",
+     "from": "case_2009_SGCA_53.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-infringe-03",
+   "pre": "Skyweft Pte Ltd owns the mark SKYWEFT, registered for drones. It learns that someone else has just incorporated Skyweft Asia Pte Ltd. The new company",
+   "a": "has no business and appears only on the register",
+   "b": "sends out quotations for drones in that name",
+   "post": ". Is there infringing use of the registered mark now?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Papers that carry a company's name always infringe, whatever they are about.",
+     "right": false,
+     "why_not": "The name must be used in relation to goods or services. These papers matter because they offer drones."
+    },
+    {
+     "text": "Only a sale can infringe, and quotations prove that drones have been sold.",
+     "right": false,
+     "why_not": "A quotation does not prove a sale, and none is needed. Offering goods under the name can already be use."
+    },
+    {
+     "text": "A company name must be used in relation to goods or services before it can infringe.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not yet, on these facts. Watch the company, and consider asking the Registrar of Companies, within 12 months of its incorporation, to direct a change of name.",
+   "advice_b": "There is a claim to make. The name is now linked to drones. Keep the quotations and prepare an infringement claim.",
+   "law": "A company name used only to identify a company is not used in relation to goods or services. The High Court found such use where the name appeared on a supply contract and a commercial document. The Registrar of Companies considers complaints of similar names only within 12 months of incorporation.",
+   "takeaway": "A name on a register is not yet a name in trade.",
+   "note": "There is no infringing use while the name just sits on the companies register. The High Court has said that using a company name solely to identify a company is not use in relation to goods or services ({1|Dr Who Waterworks at [152]}). In that case, though, the name on a supply contract and a commercial document was enough ({3|the same case at [153]}). Offering goods for sale under a sign is also listed in the Act as a kind of use ({2|the Act s 27(4)(b)}). So keep any drone quotations. A complaint to the Registrar that the names are too similar must arrive within 12 months of incorporation ({4|the Companies Act s 27(2A)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Dr Who Waterworks [2023] SGHC 156 at [152]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_156",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 27(4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    },
+    {
+     "label": "Dr Who Waterworks [2023] SGHC 156 at [153]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_156",
+     "kind": "case"
+    },
+    {
+     "label": "Companies Act 1967 s 27(2A)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B068",
+    "B063",
+    "B069",
+    "B107"
+   ],
+   "support": [
+    {
+     "quote": "of a company name solely to identify a company is insufficient to amount to use in relation to goods or services.",
+     "from": "case_2023_SGHC_156.txt"
+    },
+    {
+     "quote": "offers or exposes goods for sale, puts them on the market or stocks them for those purposes under the sign, or offers or supplies services under the sign",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "I am satisfied that the use of the fourth defendant’s name was in relation to the goods it offered to IKEA",
+     "from": "case_2023_SGHC_156.txt"
+    },
+    {
+     "quote": "unless the Registrar receives the application within 12 months from the date of incorporation of the company.",
+     "from": "companies_act_s27.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-infringe-04",
+   "pre": "A bicycle maker's mark is registered in Singapore for bicycles. A shop in Poland uses the same name for bicycles on its website, which can be opened in Singapore. The shop",
+   "a": "delivers only within Poland",
+   "b": "advertises delivery to Singapore and prices in Singapore dollars",
+   "post": ". Is the name being used in Singapore?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A website is used here when it is aimed at buyers here, not merely open to them.",
+     "right": true
+    },
+    {
+     "text": "A website is used here only if its prices are shown in Singapore dollars, whatever else it says.",
+     "right": false,
+     "why_not": "Local prices are strong evidence, not a requirement. The court asks whether consumers here were targeted."
+    },
+    {
+     "text": "A shop that offers delivery to any foreign country is using its name in every country at once.",
+     "right": false,
+     "why_not": "Use is judged country by country. The offer to deliver to Singapore is what matters here."
+    }
+   ],
+   "advice_a": "No. Mere access from Singapore is not enough. Save dated copies of the site and check it again if the shop starts to sell further afield.",
+   "advice_b": "Yes, very likely. The site is aimed at buyers in Singapore. Save the delivery and price pages before writing to the shop.",
+   "law": "A sign on a website is used in Singapore only if the site targets consumers here. The High Court has said that the site's existence, and mere access from Singapore, are insufficient; the court looks for something more.",
+   "takeaway": "Ask who the website is talking to.",
+   "note": "The name is used here only if the shop is aiming at buyers here. The High Court has said that the mere fact that people in Singapore can open a website is insufficient, and that the site must target them ({1|Dr Who Waterworks at [125]}). A shop that delivers only in Poland is not doing that. Delivery to Singapore and prices in Singapore dollars point the other way, and the same name for the same goods, used here without your consent, infringes your mark ({2}). Save dated copies of the delivery and price pages now, as they are easily changed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Dr Who Waterworks [2023] SGHC 156 at [125]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_156",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 27(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B070",
+    "B061"
+   ],
+   "support": [
+    {
+     "quote": "mere access of the websites by consumers in Singapore will be insufficient to show that consumers in Singapore have been targeted by the websites",
+     "from": "case_2023_SGHC_156.txt"
+    },
+    {
+     "quote": "the person uses in the course of trade a sign which is identical with the trade mark in relation to goods or services which are identical with those for which it is registered.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-infringe-05",
+   "pre": "A freight forwarder arranges for a container to be brought into Singapore, on its way to another country. The goods inside are counterfeits bearing a registered mark. The forwarder",
+   "a": "had no knowledge or reason to believe that the mark was there",
+   "b": "had seen the mark on photographs of the goods",
+   "post": ". Is the forwarder at risk of liability for bringing them in?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Goods passing through Singapore count as imported only if the forwarder knew what was in the container.",
+     "right": false,
+     "why_not": "Import includes goods in transit, whatever the forwarder knew. Knowledge is a separate requirement, and it concerns the sign."
+    },
+    {
+     "text": "An importer is caught only if it knows, or has reason to believe, that the sign is on the goods it brings in.",
+     "right": true
+    },
+    {
+     "text": "A forwarder is liable only if it knew that the goods were counterfeit, and the photographs prove that it did.",
+     "right": false,
+     "why_not": "It need not know that the goods are counterfeit. Knowing of the sign, or having reason to believe it is there, is enough."
+    }
+   ],
+   "advice_a": "Not for bringing them in. If you now know of the mark, do not ship the goods on. Hold them, tell the brand owner and take advice.",
+   "advice_b": "Yes. It is no answer that you did not realise the goods were fake, or that they were only passing through. Stop the shipment and take advice.",
+   "law": "Import includes goods brought in only on transit. The importer must have known, or had reason to believe, that a sign was present on the goods. It need not know that the sign infringes. Knowledge is assessed separately at import and at export.",
+   "takeaway": "You need to know of the mark, not that it is a fake.",
+   "note": "You are at risk if you knew, or had reason to believe, that the mark was on the goods. You need not know that it infringes ({1|Burberry v Megastar at [68]}), so it does not help that you thought the goods on the photographs were genuine. Transit is no answer, as import covers it ({2|the same case at [74(a)]}). If you truly did not know, you are not liable for bringing them in. Shipping them out is judged separately, and once you are on notice you take the risk if you go ahead ({3|the same case at [72]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Burberry v Megastar [2019] SGCA 1 at [68]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_1",
+     "kind": "case"
+    },
+    {
+     "label": "Burberry v Megastar [2019] SGCA 1 at [74(a)]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_1",
+     "kind": "case"
+    },
+    {
+     "label": "Burberry v Megastar [2019] SGCA 1 at [72]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_1",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B073",
+    "B071",
+    "B083",
+    "B072"
+   ],
+   "support": [
+    {
+     "quote": "then it does not matter whether he knew that the sign or its use was infringing.",
+     "from": "case_2019_SGCA_1.txt"
+    },
+    {
+     "quote": "This includes goods that are brought into Singapore only on transit.",
+     "from": "case_2019_SGCA_1.txt"
+    },
+    {
+     "quote": "they take the risk of trade mark infringement if they nevertheless choose to export the goods.",
+     "from": "case_2019_SGCA_1.txt"
+    },
+    {
+     "quote": "a complete lack of knowledge that the infringing signs were on the goods that it was transhipping should exonerate the freight forwarder.",
+     "from": "case_2019_SGCA_1.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-infringe-06",
+   "pre": "A stall sells caps bearing a sign identical to a sportswear company's registered mark. The mark is registered for caps, and the company did not agree. Buyers",
+   "a": "are told by a large notice that the caps are unofficial",
+   "b": "are told nothing about who made the caps",
+   "post": ". The sign is used as a brand on the caps. Does the stall infringe?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A notice helps only if it has been approved by the brand owner before the goods go on sale.",
+     "right": false,
+     "why_not": "If the owner had approved the sale, there would be consent. A notice by itself does not remove infringement."
+    },
+    {
+     "text": "Clothing sold from a stall is always assumed to confuse buyers, whatever notices are put up.",
+     "right": false,
+     "why_not": "There is no such assumption. Confusion does not have to be shown at all when sign and goods are identical."
+    },
+    {
+     "text": "With an identical sign on identical goods, the owner need not show that buyers are confused.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Take the caps off sale. A notice does not cure this kind of infringement, because confusion is not part of the test.",
+   "advice_b": null,
+   "law": "A person who, without consent, uses in the course of trade a sign identical to a registered mark, for goods identical to those it is registered for, infringes. A likelihood of confusion is required only where the sign or goods are merely similar.",
+   "takeaway": "Identical mark, identical goods: a disclaimer will not save you.",
+   "note": "The stall infringes even if every buyer knows that the caps are unofficial. Where the sign and the goods are both identical to what is registered, using the sign in trade without consent is enough ({1}). A likelihood of confusion comes in only when the sign or the goods are merely similar ({2|the Act s 27(2)}). That is why your notice does not help: it answers a point that nobody has to prove. Take the caps off sale now, keep the supplier's papers, and do not sell off what is left. You will need those papers when the owner writes to you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 27(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 27(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B061",
+    "B062"
+   ],
+   "support": [
+    {
+     "quote": "the person uses in the course of trade a sign which is identical with the trade mark in relation to goods or services which are identical with those for which it is registered.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "there exists a likelihood of confusion on the part of the public.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-infringe-07",
+   "pre": "A trader sells counterfeit wallets and nothing else. The brand owner sues in one action and chooses statutory damages. Its proven loss is small. Each wallet bears",
+   "a": "one of its registered marks",
+   "b": "four of its registered marks",
+   "post": ". Is the maximum award the same?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The cap is counted by type of goods, so extra marks on a wallet do not raise it.",
+     "right": true
+    },
+    {
+     "text": "The cap is counted by the number of wallets sold, and that number is not affected by the marks.",
+     "right": false,
+     "why_not": "The number of items sold is not how the cap is set. It is fixed for each type of goods."
+    },
+    {
+     "text": "Statutory damages are a fixed sum of $1 million, so nothing about the wallets can change it.",
+     "right": false,
+     "why_not": "The $1 million figure is an overall ceiling that applies in most cases, not a fixed award."
+    }
+   ],
+   "advice_a": "Yes. Plan for a cap of $100,000 for wallets. Put your effort into the facts that show a flagrant infringement and the need to deter others.",
+   "advice_b": null,
+   "law": "For counterfeits, statutory damages may not exceed $100,000 for each type of goods or service, and $1 million in total unless actual loss is proved to be higher. The Court of Appeal counts types of goods, not marks.",
+   "takeaway": "Count the kinds of goods, not the logos.",
+   "note": "The maximum is the same, $100,000, because the trader sold one type of goods. Statutory damages for counterfeits are capped at that sum for each type of goods or service ({2|the Act s 31(5)(c)}). In 2026 the Court of Appeal confirmed that the cap follows the type of goods and not the number of marks copied ({1|Louis Vuitton v Ng Hoe Seng at [69(a)]}). Four marks on a wallet do not make four caps. It is a ceiling and not a set price, so lead evidence on how flagrant the copying was and why others need to be deterred.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Louis Vuitton v Ng Hoe Seng [2026] SGCA 22 at [69(a)]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGCA_22",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 31(5)(c)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr31-#pr31-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B075",
+    "B074"
+   ],
+   "support": [
+    {
+     "quote": "supports the Per Goods Interpretation and Per Action Interpretation rather than the Per Mark Interpretation.",
+     "from": "case_2026_SGCA_22.txt"
+    },
+    {
+     "quote": "not exceeding $100,000 for each type of goods or service in relation to which the counterfeit trade mark has been used",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-infringe-08",
+   "pre": "Counterfeit lamps are sold through a Singapore online marketplace, and the lamp brand owner wants to act against the operator for its own use of the mark. For these lamps, the operator",
+   "a": "hosts listings put up by independent sellers",
+   "b": "holds the stock and sells in its own name",
+   "post": ". Is there a clear claim that the operator itself infringed?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only someone who physically holds the goods can ever be said to use the mark on them.",
+     "right": false,
+     "why_not": "Holding stock is not essential. Offering goods for sale and advertising under the sign are also uses."
+    },
+    {
+     "text": "Stocking and selling goods under a mark is use by the seller, while hosting others' listings is less clear.",
+     "right": true
+    },
+    {
+     "text": "Holding goods in stock is always an infringement, even where the brand owner has agreed to it.",
+     "right": false,
+     "why_not": "Use with the owner's consent does not infringe. These lamps are counterfeits, so there was no consent."
+    }
+   ],
+   "advice_a": "Not a clear one. Sue the sellers, report the listings to the operator with proof, and keep a record of how it responds.",
+   "advice_b": "Yes. The operator is the seller. Buy a sample, keep the listing and the invoice, and claim against it directly.",
+   "law": "Offering goods for sale, putting them on the market or stocking them for those purposes under a sign is use of the sign. Selling goods under an identical sign for identical goods without consent infringes.",
+   "takeaway": "First find out who is really selling.",
+   "note": "You have a clear claim if the operator holds the stock and sells the lamps itself. Offering goods for sale or stocking them for sale under a sign is use of the sign ({1|Trade Marks Act s 27(4)(b)}), and using your exact mark for the same goods without consent infringes ({2|the Act s 27(1)}). If the operator only hosts other people's listings, the position is not settled in Singapore. The safe course is to go after the sellers and send the operator proof of the counterfeits, listing by listing. Keep a dated record of what it takes down, and when.",
+   "position": "cautious",
+   "open_note": "No Singapore court decision was found on whether a marketplace operator that only hosts listings itself uses the mark or is otherwise liable. The advice is to act against the sellers and give the operator proper notice.",
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 27(4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 27(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B063",
+    "B061"
+   ],
+   "support": [
+    {
+     "quote": "offers or exposes goods for sale, puts them on the market or stocks them for those purposes under the sign, or offers or supplies services under the sign",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "the person uses in the course of trade a sign which is identical with the trade mark in relation to goods or services which are identical with those for which it is registered.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  }
+ ]
+}

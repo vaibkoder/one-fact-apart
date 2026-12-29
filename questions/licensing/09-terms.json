@@ -1,0 +1,384 @@
+{
+ "topic": "terms",
+ "title": "Terms that do not do what they say",
+ "blurb": "Expired patents, ties, grant-backs, prices and caps on liability.",
+ "questions": [
+  {
+   "id": "licensing-terms-01",
+   "pre": "Nectarine Pumps pays royalties for a licence of one Singapore patent. The licence runs for 25 years, and the patent has now expired. The licence contains nothing but the patent rights. On early termination by Nectarine, it",
+   "a": "is silent",
+   "b": "says “not permitted”",
+   "post": ". Nectarine wants to stop paying.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A patent licence ends by itself on the day when the patent expires.",
+     "right": false,
+     "why_not": "It does not end by itself. The Act allows either party to end it on notice."
+    },
+    {
+     "text": "The statute allows notice after expiry, whatever the contract says.",
+     "right": true
+    },
+    {
+     "text": "Royalties paid after a patent expires can always be recovered from the patent owner.",
+     "right": false,
+     "why_not": "The provision on expired patents says nothing of the kind. It gives a way to end the licence."
+    }
+   ],
+   "advice_a": "Give the patent owner three months' written notice ending the licence, and rely on the Patents Act. Keep paying until the notice runs out, unless the owner agrees otherwise.",
+   "advice_b": null,
+   "law": "Under the Patents Act 1994, once the patents that protected the product when the contract was made are no longer in force, either party may end the licence, so far as it relates to that product, on three months' written notice, despite contrary terms.",
+   "takeaway": "After the last patent expires, you can give notice.",
+   "note": "Send the patent owner a written notice ending the licence in three months. Once the patents that protected the product when the contract was made are no longer in force, the Act lets either party do this despite anything to the contrary in the contract ({1}). So it does not matter whether your licence is silent on early termination or says that it is not permitted. Do not simply stop paying, because the licence does not end by itself. This route covers only the part of a contract that relates to the patented product, but yours contains nothing else.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 52(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr52-#pr52-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z031"
+   ],
+   "support": [
+    {
+     "quote": "despite anything to the contrary in the contract or licence or in any other contract, be determined, to the extent (and only to the extent) that the contract or licence relates to the product or invention, by either party on giving 3 months’ notice",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-terms-02",
+   "pre": "Apricot Labs has a licence to work a patented testing method. It must buy its ordinary glassware from the patent owner, but may leave that term on three months' notice, with compensation set by an arbitrator. When the licence was granted, the owner was",
+   "a": "also willing to license without that term",
+   "b": "willing to license only with that term",
+   "post": ". The terms on offer were reasonable and set out in the licence.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A tie is void only where the licensee had no other supplier for the goods.",
+     "right": false,
+     "why_not": "Other suppliers are not the test. The owner must have been willing to license without the term."
+    },
+    {
+     "text": "A tie is saved only if the licensee had a real choice of a licence without it.",
+     "right": true
+    },
+    {
+     "text": "An owner that refuses to negotiate loses the right to enforce any part of its licence.",
+     "right": false,
+     "why_not": "Only the tie is affected. The rest of the licence is not void for this reason."
+    }
+   ],
+   "advice_a": "Buy the glassware from the owner for now. If you want to stop, give three months' notice and expect to pay compensation.",
+   "advice_b": "You may buy your glassware elsewhere. The term is void, so tell the owner that you do not accept it.",
+   "law": "A patent licence term requiring the licensee to buy other things from the licensor is void. It is saved only if the licensor was willing to license without it on reasonable terms set out in the licence, and the licensee may leave it on three months' notice, subject to compensation.",
+   "takeaway": "Two conditions save a tie, and both must be met.",
+   "note": "Check what the owner was willing to offer before you signed. A term in a patent licence that makes you buy other things from the owner is void ({1}), unless two conditions are met. The owner must have been willing to license you without it on reasonable terms set out in the licence ({2|s 51(3)}), and you must be able to leave it on three months' notice, with compensation. If the owner was also willing to license without the term, it binds you until you give notice. If not, the term is void and you may buy your glassware elsewhere.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 51(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 51(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z027",
+    "Z029",
+    "Z030"
+   ],
+   "support": [
+    {
+     "quote": "to require the licensee to acquire from the licensor or the licensor’s nominee, or prohibit the licensee from acquiring from any specified person",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the supplier or licensor was willing to supply the product, or grant a licence to work the invention, (as the case may be) to the person supplied or the licensee, on reasonable terms",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "entitled under the contract or licence to relieve himself, herself or itself of his, her or its liability to observe the condition or term on giving to the other party 3 months’ notice in writing",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-terms-03",
+   "pre": "All of Quince Valve's current licences of its Singapore patent include a term requiring the licensee to buy unpatented fittings from Quince. The term is void under the Patents Act. Quince wants to sue for infringement. The proposed defendant is",
+   "a": "a licensee that exceeded its licence",
+   "b": "a stranger with no licence at all",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A patent owner may sue only after each of its licensees agrees to the claim.",
+     "right": false,
+     "why_not": "No such agreement is needed. The problem is the void term in the licences."
+    },
+    {
+     "text": "A void term is treated as if it had never been written, so it affects nobody.",
+     "right": false,
+     "why_not": "The Act gives it one further effect. While it is in force, it is a defence."
+    },
+    {
+     "text": "The void term in a current licence gives a defence to anyone who is sued.",
+     "right": true
+    }
+   ],
+   "advice_a": "Remove the term from every licence before you sue. While it is there, whoever you sue has a defence, and you cannot claim for infringements during that time.",
+   "advice_b": null,
+   "law": "In proceedings against any person for infringement, it is a defence that, at the time of the infringement, a licence granted by the claimant or with its consent was in force and contained a term that is void under section 51.",
+   "takeaway": "One bad term in one licence can protect every infringer.",
+   "note": "Clean up your licences before you sue anyone. Your term is void under the Patents Act ({1}), and the Act goes further. In proceedings against any person, it is a defence that a licence containing such a term was in force at the time of the infringement ({2|s 51(2)}). That covers a stranger as well as a licensee. So agree a written change with every licensee to take the term out. You can then claim for infringements after that date, but not for earlier ones.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 51(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 51(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z027",
+    "Z028"
+   ],
+   "support": [
+    {
+     "quote": "to require the licensee to acquire from the licensor or the licensor’s nominee, or prohibit the licensee from acquiring from any specified person",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "In proceedings against any person for infringement of a patent, it is a defence to prove that at the time of the infringement there was in force a contract relating to the patent",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-terms-04",
+   "pre": "Mulberry and Damson are the two main makers of battery sensors in Singapore, with 60 per cent of the market between them. Mulberry, your client, will license its technology to Damson. Damson must let Mulberry use any improvements it makes, under a licence that is",
+   "a": "non-exclusive",
+   "b": "exclusive",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any exclusive term between two large competitors is prohibited, whatever it is about.",
+     "right": false,
+     "why_not": "CCCS states no automatic ban of that kind. It looks at the effect of the term."
+    },
+    {
+     "text": "Improvements belong to whoever owned the first technology, unless a licence is non-exclusive.",
+     "right": false,
+     "why_not": "No such rule applies. The concern is what the term does to Damson's incentive to innovate."
+    },
+    {
+     "text": "CCCS says that an exclusive grant-back is likely to weaken the incentive to innovate.",
+     "right": true
+    }
+   ],
+   "advice_a": "Keep the term as it is. CCCS says that non-exclusive grant-backs are not likely to be objectionable.",
+   "advice_b": "Change it to a non-exclusive licence back, or get a competition law assessment before you sign.",
+   "law": "Agreements that restrict competition in Singapore are prohibited unless exempt. CCCS's guidelines say that non-exclusive grant-backs are not likely to be objectionable, but that exclusive ones are likely to reduce the licensee's incentive to innovate. They are CCCS's view, not law.",
+   "takeaway": "Ask for access to improvements, not for control of them.",
+   "note": "Ask for a non-exclusive licence of Damson's improvements. CCCS, the competition regulator, says that grant-backs of that kind are not likely to be objectionable ({1}). An exclusive one is likely to reduce the other side's incentive to innovate ({2|para 3.29}). With 60 per cent of the market between you, that matters, because agreements that restrict competition in Singapore are prohibited unless exempt ({3}). The guidelines are CCCS's view and not law, and they look at factors such as how long the arrangement lasts. If you need exclusivity, get a competition assessment before you sign. A non-exclusive licence still lets you use whatever Damson develops.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CCCS IP Guidelines (2022) para 3.30",
+     "url": "https://isomer-user-content.by.gov.sg/45/1654f332-1435-4dad-830b-dc4a1edbb961/CCCS%20Guidelines%202022_Interactive.pdf#page=265",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CCCS IP Guidelines (2022) para 3.29",
+     "url": "https://isomer-user-content.by.gov.sg/45/1654f332-1435-4dad-830b-dc4a1edbb961/CCCS%20Guidelines%202022_Interactive.pdf#page=264",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Competition Act 2004 s 34(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2004?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z054",
+    "Z055",
+    "Z044",
+    "Z056"
+   ],
+   "support": [
+    {
+     "quote": "Non-exclusive grantbacks are not likely to be objectionable.",
+     "from": "cccs_guidelines_2022.txt"
+    },
+    {
+     "quote": "An obligation to grant the licensor an exclusive licence to improvements of the licensed technology or to assign such improvements to the licensor is likely to reduce the licensee’s incentive to innovate",
+     "from": "cccs_guidelines_2022.txt"
+    },
+    {
+     "quote": "agreements between undertakings, decisions by associations of undertakings or concerted practices which have as their object or effect the prevention, restriction or distortion of competition within Singapore are prohibited",
+     "from": "competition_act_2004.txt"
+    },
+    {
+     "quote": "Factors that will be considered include the availability of competitive alternatives, the duration of the arrangement, and whether any innovation was or could have been suppressed by the agreement.",
+     "from": "cccs_guidelines_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-terms-05",
+   "pre": "Two competing makers of dental resin have 12 per cent of the affected market in Singapore between them. Kumquat, your client, will license its patented process to the other. The draft licence",
+   "a": "stops the licensee from sub-licensing the process",
+   "b": "fixes the price at which the licensee sells the resin",
+   "post": ". There are no other restrictions.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Patent owners may control who uses a process, but never anything the licensee does afterwards.",
+     "right": false,
+     "why_not": "The guidelines draw no such line. Price fixing between competitors always has an appreciable effect."
+    },
+    {
+     "text": "Only a term that raises prices can infringe competition law, and this one might not.",
+     "right": false,
+     "why_not": "Other terms can infringe it too. Price fixing between competitors always has an appreciable effect."
+    },
+    {
+     "text": "A small combined market share does not excuse competitors who agree to fix prices.",
+     "right": true
+    }
+   ],
+   "advice_a": "The term can stay. At this share, CCCS generally sees no appreciable effect. Record how you worked out the 12 per cent.",
+   "advice_b": "Take the term out before you sign. Let the licensee set its own prices, whatever your market shares are.",
+   "law": "CCCS's guidelines say that a licence between competitors generally has no appreciable effect if their aggregate share is 20 per cent or less. A licence between competitors that fixes prices always has one. A prohibited term is void to that extent.",
+   "takeaway": "No market share is small enough for fixing prices.",
+   "note": "Take out any term that fixes your licensee's prices. CCCS's guidelines say that a licence between competitors that involves price fixing will always have an appreciable effect on competition, whatever the market shares ({1}). A prohibited term is void ({2}). A bar on sub-licensing is a different matter, because where competitors have no more than 20 per cent of the market between them, CCCS generally sees no appreciable effect ({3|para 3.19}), and you have 12. You can keep that term, but record how you defined the market. The guidelines are CCCS's view and not law, so check again if your shares grow.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CCCS IP Guidelines (2022) para 3.20",
+     "url": "https://isomer-user-content.by.gov.sg/45/1654f332-1435-4dad-830b-dc4a1edbb961/CCCS%20Guidelines%202022_Interactive.pdf#page=263",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Competition Act 2004 s 34(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2004?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    },
+    {
+     "label": "CCCS IP Guidelines (2022) para 3.19",
+     "url": "https://isomer-user-content.by.gov.sg/45/1654f332-1435-4dad-830b-dc4a1edbb961/CCCS%20Guidelines%202022_Interactive.pdf#page=263",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Z052",
+    "Z045",
+    "Z053",
+    "Z044"
+   ],
+   "support": [
+    {
+     "quote": "a licensing agreement between competitors which involves price fixing, market sharing, output limitations or the restriction of a licensee’s ability to exploit its own technology rights, will always have an appreciable adverse effect on competition",
+     "from": "cccs_guidelines_2022.txt"
+    },
+    {
+     "quote": "Any provision of any agreement or any decision which is prohibited by subsection (1) is void on or after 1 January 2006 to the extent that it infringes that subsection.",
+     "from": "competition_act_2004.txt"
+    },
+    {
+     "quote": "if the aggregate market share of the parties to the agreement does not exceed 20% on any of the relevant markets affected by the agreement, where the agreement is made between competitors",
+     "from": "cccs_guidelines_2022.txt"
+    },
+    {
+     "quote": "agreements between undertakings, decisions by associations of undertakings or concerted practices which have as their object or effect the prevention, restriction or distortion of competition within Singapore are prohibited",
+     "from": "competition_act_2004.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-terms-06",
+   "pre": "Persimmon Soft licenses its software to business customers on its own written standard terms, which cap its liability at one month's fees. A customer has suffered a large loss and says that the cap must be reasonable. The contract covers",
+   "a": "the software licence only",
+   "b": "the software licence and support services",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "It is not safe to assume that either contract escapes the reasonableness test.",
+     "right": true
+    },
+    {
+     "text": "Any cap agreed between two businesses is valid, however the contract is made up.",
+     "right": false,
+     "why_not": "On one side's written standard terms, the cap may have to be reasonable."
+    },
+    {
+     "text": "A cap on liability must always be at least the total fees paid in a year.",
+     "right": false,
+     "why_not": "The Act sets no fixed figure. It asks if the term is reasonable."
+    }
+   ],
+   "advice_a": "Prepare to show that the cap is reasonable. Collect evidence on your resources, your insurance and how the price was set, and consider raising the cap in new contracts.",
+   "advice_b": null,
+   "law": "On written standard terms, a term limiting liability for breach must be reasonable, and the party relying on it must prove that. The Act does not extend this to a contract so far as it relates to creating or transferring a right or interest in IP.",
+   "takeaway": "Write the cap as if you will have to defend it.",
+   "note": "Get ready to defend the cap as reasonable. You are dealing on your own written standard terms, so a limit on your liability for breach normally has to be reasonable ({1|UCTA s 3}), and it is for you to show that it is ({2|s 11(5)}). The Act does not apply that rule to a contract so far as it relates to creating or transferring a right or interest in intellectual property ({3|First Schedule}). Whether an ordinary software licence does that is not settled, and support services are not obviously within it. So do not rely on the exception. Consider a higher cap in new contracts.",
+   "position": "cautious",
+   "open_note": "It is not settled whether a non-exclusive software licence creates or transfers “a right or interest” in intellectual property for this exception. We found no Singapore decision. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Unfair Contract Terms Act 1977 s 3",
+     "url": "https://sso.agc.gov.sg/Act/UCTA1977?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Unfair Contract Terms Act 1977 s 11(5)",
+     "url": "https://sso.agc.gov.sg/Act/UCTA1977?ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Unfair Contract Terms Act 1977 First Schedule para 1(c)",
+     "url": "https://sso.agc.gov.sg/Act/UCTA1977?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z049",
+    "Z050",
+    "Z051"
+   ],
+   "support": [
+    {
+     "quote": "This section applies as between contracting parties where one of them deals as consumer or on the other’s written standard terms of business.",
+     "from": "ucta_1977.txt"
+    },
+    {
+     "quote": "It is for those claiming that a contract term or notice satisfies the requirement of reasonableness to show that it does.",
+     "from": "ucta_1977.txt"
+    },
+    {
+     "quote": "any contract so far as it relates to the creation or transfer of a right or interest in any patent, trade mark, copyright, registered design, technical or commercial information or other intellectual property",
+     "from": "ucta_1977.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,593 @@
+{
+ "topic": "owners",
+ "title": "Owners' continuing duties",
+ "blurb": "Audits, risk assessments, changes and incidents once a system has been designated.",
+ "questions": [
+  {
+   "id": "cyber-owners-01",
+   "pre": "A water company owns a system designated as critical in 2023. Its last yearly risk assessment ended in February 2026. In January 2027 it thinks it has a fresh six months to do the next one, because CSA has",
+   "a": "just extended the designation",
+   "b": "just been told of a major rebuild",
+   "post": ". Is it right?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only a direction from CSA can restart the six months, and neither event is a direction.",
+     "right": false,
+     "why_not": "Nothing restarts it; a direction would add a further assessment."
+    },
+    {
+     "text": "A fresh six months is given only where the system moves to a new owner.",
+     "right": false,
+     "why_not": "The six months runs from the designation notice, and nothing says a new owner restarts it."
+    },
+    {
+     "text": "The yearly duty runs from the original designation notice, and neither event restarts it.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Complete the yearly assessment on the existing cycle. Do not wait, because CSA may also direct an extra one after a major change.",
+   "advice_b": null,
+   "law": "A risk assessment is due at least once a year, counted from the date of the designation notice (s 15(1)(b)). An extension does not reset that count (CII Regulations reg 6(2A)). The first-assessment period of 6 months runs from the same notice (reg 6(2)).",
+   "takeaway": "The clock starts with the first notice and keeps running.",
+   "note": "No, keep to the cycle you are on. A risk assessment is due at least once a year, counted from the original designation notice ({1|Cybersecurity Act 2018 s 15(1)(b)}). The regulations say that extending the designation does not reset that count ({2|CII Regulations 2018 reg 6(2A)}). The six months you have in mind is only for the very first assessment, and it also runs from the original notice ({3|reg 6(2)}). A rebuild does not reset anything either. If anything it adds work, because CSA may direct a further assessment after a material change ({4|Cybersecurity Act 2018 s 15(6)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 15(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "CII Regulations 2018 reg 6(2A)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr6-#pr6-",
+     "kind": "regulations"
+    },
+    {
+     "label": "CII Regulations 2018 reg 6(2)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr6-#pr6-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 15(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y043",
+    "Y045",
+    "Y046",
+    "Y047"
+   ],
+   "support": [
+    {
+     "quote": "at least once a year, starting from the date of the notice issued under section 7, conduct a cybersecurity risk assessment",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "starts from the date of the notice issued under section 7(1) or (1A) of the Act.",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "must be completed within 6 months after the date of the notice issued under section 7(1) or (1A) of the Act",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "may by written notice direct the owner to carry out another audit or cybersecurity risk assessment in addition to the audit or cybersecurity risk assessment mentioned in subsection (1).",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-owners-02",
+   "pre": "The two-yearly audit of a power company's critical system is due. To save time it plans to use",
+   "a": "its own internal audit team",
+   "b": "a large outside audit firm",
+   "post": ", and has not asked CSA about its choice. Will the audit count?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The auditor has to be one that the Commissioner has approved or appointed.",
+     "right": true
+    },
+    {
+     "text": "Only audits carried out by CSA's own officers count towards the two-yearly requirement.",
+     "right": false,
+     "why_not": "The auditor may be anyone the Commissioner approves or appoints."
+    },
+    {
+     "text": "The audit counts only if the same auditor also does the yearly risk assessment and signs both reports.",
+     "right": false,
+     "why_not": "The Act does not link the two pieces of work in this way."
+    }
+   ],
+   "advice_a": "Not yet. Ask for the Commissioner's approval of the auditor before work starts, and leave enough time for the answer. For existing owners, from 31 December 2027 an audit firm must also hold the Cyber Trust mark at Tier 5 or equivalent.",
+   "advice_b": null,
+   "law": "The audit, due at least once every 2 years from the date of the designation notice, must be carried out by an auditor approved or appointed by the Commissioner (s 15(1)(a)). The report is due within 30 days after it (s 15(2)). Code cl 3.3.3 adds the Cyber Trust mark.",
+   "takeaway": "Independence is not approval.",
+   "note": "Not as things stand, whichever of the two you choose. The two-yearly audit has to be done by an auditor whom CSA's Commissioner has approved or appointed ({1|Cybersecurity Act 2018 s 15(1)(a)}). An outside firm looks more independent than your own team, but independence is not the test. Write to CSA with your proposed auditor before any work begins, or you may pay for an audit that does not count. Plan the end of the project as well. The report must reach the Commissioner within 30 days after the audit is completed ({2|s 15(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 15(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 15(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y042",
+    "Y044",
+    "Y041",
+    "Y055",
+    "Y060"
+   ],
+   "support": [
+    {
+     "quote": "to be carried out by an auditor approved or appointed by the Commissioner",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "not later than 30 days after the completion of the audit mentioned in subsection (1)(a) or the cybersecurity risk assessment mentioned in subsection (1)(b), furnish a copy of the report",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "at least once every 2 years (or at such higher frequency as may be directed by the Commissioner in any particular case), starting from the date of the notice issued under section 7, cause an audit",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "be certified with Cyber Trust Mark Advocate (Tier 5) or its equivalent",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "the Compliance Dates as set forth herein apply only to existing CIIOs.",
+     "from": "ccop_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-owners-03",
+   "pre": "A port company owns a terminal system designated as critical. This week it transferred",
+   "a": "all of its legal ownership",
+   "b": "half of its legal ownership",
+   "post": " of the system to a logistics company. Who must tell CSA about the change?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The seller reports a full sale, while a part sale is reported only when the buyer takes control.",
+     "right": false,
+     "why_not": "A part sale must also be reported within 7 days; control is not the trigger."
+    },
+    {
+     "text": "After a full sale the former owner must report; otherwise an owner of the system must.",
+     "right": true
+    },
+    {
+     "text": "The buyer reports a full sale because it alone holds the system, and the seller reports a part sale.",
+     "right": false,
+     "why_not": "After a full sale the Act puts the duty on the former owner."
+    }
+   ],
+   "advice_a": "The port company, as former owner, within 7 days after the change. Diarise it as a completion step.",
+   "advice_b": "An owner of the system, within 7 days after the change. Both companies are now owners, so agree in the contract which of you will do it.",
+   "law": "A change in the beneficial or legal ownership of the system, including any share, must be notified within 7 days (s 13(1)). If the whole legal ownership passes, the former owner must notify. In any other case an owner must (s 13(3)).",
+   "takeaway": "Sell everything and you still have one thing left to do.",
+   "note": "Put this on the completion checklist, because CSA must be told within 7 days after the change ({1|Cybersecurity Act 2018 s 13(1)}). If you sold all of the system, the duty is yours, even though you no longer own it ({2|s 13(3)(a)}). If you sold only half, the duty falls on an owner of the system, and you and the buyer are now both owners ({3|s 13(3)(b)}). Agree in the contract which of you will notify, and ask for a copy. Do not wait for a change in who runs the system, since a change in any share of ownership is enough.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 13(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 13(3)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 13(3)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y032",
+    "Y033",
+    "Y034"
+   ],
+   "support": [
+    {
+     "quote": "the relevant person must inform the Commissioner of the change in ownership not later than 7 days after the date of that change in ownership.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the person who was the owner of the provider-owned critical information infrastructure before the change in ownership",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "in any other case, an owner of the provider-owned critical information infrastructure.",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-owners-04",
+   "pre": "Last year, in reply to a formal CSA notice, the owner of a critical system gave details of its security design. It has now replaced the login system with one that is",
+   "a": "much stronger",
+   "b": "weaker but cheaper",
+   "post": ". Must it tell CSA about the change?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A change counts if it affects or may affect the system's cybersecurity, for better or worse.",
+     "right": true
+    },
+    {
+     "text": "Every change to a critical system has to be notified, however small it is.",
+     "right": false,
+     "why_not": "Only material changes have to be notified."
+    },
+    {
+     "text": "CSA has to approve any new login system before it is used, so it must be told either way.",
+     "right": false,
+     "why_not": "The duty is to notify after the change; the Act sets no approval step here."
+    }
+   ],
+   "advice_a": "Yes. Notify CSA within 30 days after the change was made, describe what is different, and check that the new system still meets the Code.",
+   "advice_b": null,
+   "law": "Once information has been furnished under a notice, the owner must notify a material change in the system's design, configuration, security or operation within 30 days after it is made (s 10(5)). A change is material if it affects or may affect cybersecurity (s 10(6)).",
+   "takeaway": "Good news about security has to be reported too.",
+   "note": "Yes, tell CSA within 30 days after the change was made. The duty applies because you have already given CSA information about this system under a notice, and it covers material changes to its design, configuration, security or operation ({1|Cybersecurity Act 2018 s 10(5)}). A change is material if it affects or may affect the system's cybersecurity, or your ability to respond to an attack ({2|s 10(6)}). That test does not ask whether things got better or worse. A stronger login system affects security just as a weaker one does. Describe the old and new arrangements so that CSA's picture of the system stays correct.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 10(5)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 10(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y030",
+    "Y031",
+    "Y026"
+   ],
+   "support": [
+    {
+     "quote": "the owner of the provider-owned critical information infrastructure must notify the Commissioner of the change not later than 30 days after the change is made.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "a change is a material change if the change affects or may affect the cybersecurity of the provider-owned critical information infrastructure or the ability of the owner",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "require the owner of a provider-owned critical information infrastructure to furnish, within a reasonable period specified in the notice, the following",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-owners-05",
+   "pre": "The owner of a critical system wants an outside firm to do its yearly penetration test. The firm holds CSA's licence and its testers are certified. The firm's own industry accreditation",
+   "a": "is current",
+   "b": "lapsed last year",
+   "post": ". Can the owner use the firm?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A lapsed accreditation cancels the firm's CSA licence as well.",
+     "right": false,
+     "why_not": "The licence is separate; the point is what the Code asks of the owner."
+    },
+    {
+     "text": "CSA licenses a firm for critical systems only while its accreditation is current.",
+     "right": false,
+     "why_not": "The accreditation requirement comes from the Code that binds the owner, not from the licence."
+    },
+    {
+     "text": "The Code asks for accreditation as well, and a licence does not replace it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Keep copies of the certificates, and supervise the test so that it stays within scope and does not disrupt the system.",
+   "advice_b": "Not until the firm renews its accreditation. Choose an accredited firm if the test cannot wait.",
+   "law": "Under CSA's Code, which owners must follow (s 35A(6)), an outside firm that tests a critical system must hold industry-recognised accreditation, and its testers must be certified (cl 5.15.3). The owner must supervise the test (cl 5.15.4).",
+   "takeaway": "Licensed is not the same as accredited, and critical systems need both.",
+   "note": "Ask the firm for its accreditation as well as its licence. CSA's Code for critical systems binds you as owner ({1|Cybersecurity Act 2018 s 35A(6)}). It says that an outside testing firm must hold industry-recognised accreditation, on top of having certified testers ({2|CII Code of Practice 2026 cl 5.15.3(b)}). If the firm's accreditation is current, go ahead, and supervise the test so that it stays in scope and does not disrupt the system ({3|cl 5.15.4}). If it lapsed, the CSA licence does not fill the gap. Wait for the renewal, or use another firm.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 35A(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35A-#pr35A-",
+     "kind": "act"
+    },
+    {
+     "label": "CII Code of Practice 2026 cl 5.15.3(b)",
+     "url": "https://isomer-user-content.by.gov.sg/36/8b555ddb-16ab-486c-9fda-e12197a4e320/Cybersecurity%20Code%20of%20Practice%20(2026).pdf#page=42",
+     "kind": "other"
+    },
+    {
+     "label": "CII Code of Practice 2026 cl 5.15.4",
+     "url": "https://isomer-user-content.by.gov.sg/36/8b555ddb-16ab-486c-9fda-e12197a4e320/Cybersecurity%20Code%20of%20Practice%20(2026).pdf#page=43",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Y049",
+    "Y065",
+    "Y066",
+    "Y064"
+   ],
+   "support": [
+    {
+     "quote": "must comply with the codes of practice and standards of performance that apply to the person.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Service providers must have industry-recognised accreditation to demonstrate assurance of their policies and procedures in penetration testing service",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "conducted under supervision of the CIIO to ensure that activities carried out by the service providers are within the intended scope of the penetration test",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "possess industry-recognised accreditations and certifications respectively, for example CREST",
+     "from": "ccop_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-owners-06",
+   "pre": "A telecoms company cannot meet one clause of CSA's Code for critical systems. It has strong alternative controls and has explained them to CSA in a written request for a waiver. The waiver has been",
+   "a": "requested but not yet answered",
+   "b": "granted in writing for twelve months",
+   "post": ". May it leave the clause unmet?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The clause stops binding once CSA has read the request, and only the grant proves that it has.",
+     "right": false,
+     "why_not": "Reading the request is not the test; only a waiver releases the owner."
+    },
+    {
+     "text": "The clause binds until the Commissioner waives it, and asking is not enough.",
+     "right": true
+    },
+    {
+     "text": "A waiver counts only if it lasts twelve months or more, and a request has no length.",
+     "right": false,
+     "why_not": "The Act sets no minimum length; what matters is that the Commissioner has granted it."
+    }
+   ],
+   "advice_a": "No. Until a waiver is granted you are in breach. Keep the alternative controls running, press for a decision, and be ready for a direction from CSA.",
+   "advice_b": "Yes, for those twelve months and on the terms set. Diarise the end date and plan how you will comply after it.",
+   "law": "Owners must comply with the Code (s 35A(6)), although it has no legislative effect (s 35A(5)). The Commissioner may waive a provision (s 35A(7)). An owner asks in writing, with reasons and compensating controls (Code cl 1.6.2), and any waiver is on the terms set (cl 1.6.3).",
+   "takeaway": "A pending request protects no one.",
+   "note": "Do not rely on the request alone. You must comply with the Code ({1|Cybersecurity Act 2018 s 35A(6)}), and a clause stops applying only when CSA's Commissioner waives it ({2|s 35A(7)}). Until then you are in breach, however good your alternative controls are. Those controls support the request ({3|CII Code of Practice 2026 cl 1.6.2}), so press for an answer, and be ready for a direction to comply ({5|cl 1.4.7}). If the waiver has been granted, you may leave the clause unmet for the twelve months, on whatever terms CSA has set ({4|cl 1.6.3}). Diarise the end date, because the clause then returns.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 35A(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35A-#pr35A-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 35A(7)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35A-#pr35A-",
+     "kind": "act"
+    },
+    {
+     "label": "CII Code of Practice 2026 cl 1.6.2",
+     "url": "https://isomer-user-content.by.gov.sg/36/8b555ddb-16ab-486c-9fda-e12197a4e320/Cybersecurity%20Code%20of%20Practice%20(2026).pdf#page=15",
+     "kind": "other"
+    },
+    {
+     "label": "CII Code of Practice 2026 cl 1.6.3",
+     "url": "https://isomer-user-content.by.gov.sg/36/8b555ddb-16ab-486c-9fda-e12197a4e320/Cybersecurity%20Code%20of%20Practice%20(2026).pdf#page=15",
+     "kind": "other"
+    },
+    {
+     "label": "CII Code of Practice 2026 cl 1.4.7",
+     "url": "https://isomer-user-content.by.gov.sg/36/8b555ddb-16ab-486c-9fda-e12197a4e320/Cybersecurity%20Code%20of%20Practice%20(2026).pdf#page=14",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Y049",
+    "Y051",
+    "Y052",
+    "Y053",
+    "Y054",
+    "Y050"
+   ],
+   "support": [
+    {
+     "quote": "must comply with the codes of practice and standards of performance that apply to the person.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "waive the application to a person of any code of practice or standard of performance, or any part of it.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "by submitting a written request to the Commissioner with valid justifications and compensating controls supporting the request",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "shall be subject to such terms and conditions as the Commissioner may specify",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "the Commissioner may issue a direction in writing under section 12(1) of the Act to the CIIO for compliance with the relevant provision.",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "Any code of practice or standard of performance has no legislative effect.",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-owners-07",
+   "pre": "Hackers broke into a maintenance supplier's system. That system is connected to a broadcaster's designated critical system, which was not touched. The supplier has",
+   "a": "already told CSA itself",
+   "b": "told only the broadcaster",
+   "post": ". Must the broadcaster report the break-in to CSA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Suppliers have no standing to contact CSA, so the owner has to speak for them.",
+     "right": false,
+     "why_not": "Nothing stops a supplier from contacting CSA; the point is that the owner has its own duty."
+    },
+    {
+     "text": "An owner must report every incident that any of its suppliers suffers.",
+     "right": false,
+     "why_not": "The duty covers supplier systems that connect to or communicate with the critical system."
+    },
+    {
+     "text": "The owner has its own duty to report a hack of a connected supplier system.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Report it yourself, within 2 hours of becoming aware, with fuller details to follow. Do not rely on the supplier's report or on your own system being untouched.",
+   "advice_b": null,
+   "law": "The owner must notify the Commissioner, within 2 hours after becoming aware (CII Regulations reg 5(1)(a)), of a prescribed incident on a supplier's system that connects to or communicates with the critical system (s 14(1)(bb)). Hacking to gain unauthorised access is prescribed (reg 5(3)(a)).",
+   "takeaway": "A supplier's incident can be yours to report.",
+   "note": "Yes, report it yourself, even if the supplier has already spoken to CSA. An owner has to report a prescribed incident on a supplier's system if that system connects to or communicates with the critical one ({1|Cybersecurity Act 2018 s 14(1)(bb)}). A hack that gains unauthorised access is a prescribed incident ({2|CII Regulations 2018 reg 5(3)(a)}). It does not help that your own system was untouched, and nothing in the rule lets the supplier's report stand in for yours. Check that each connected supplier's contract obliges it to call you at once, because you have only 2 hours after you become aware to tell CSA ({3|reg 5(1)(a)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 14(1)(bb)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "CII Regulations 2018 reg 5(3)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "CII Regulations 2018 reg 5(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Y036",
+    "Y039",
+    "Y040"
+   ],
+   "support": [
+    {
+     "quote": "a prescribed cybersecurity incident in respect of any computer or computer system under the control of a supplier to the owner that is interconnected with or that communicates with the provider‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "any unauthorised hacking of the relevant computer or computer system to gain unauthorised access to or control of the relevant computer or computer system",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "within 2 hours after becoming aware of the occurrence",
+     "from": "cii_regs_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-owners-08",
+   "pre": "A rail operator's designated critical system stopped for forty minutes. Its investigation shows that the cause was",
+   "a": "an authorised software update that went wrong",
+   "b": "malicious code installed by an outsider",
+   "post": ". Must it report the stoppage to CSA as a cybersecurity incident?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A cybersecurity incident needs an act done without lawful authority, which a failed update is not.",
+     "right": true
+    },
+    {
+     "text": "Malicious code is reportable however short the stoppage, but other faults count only after an hour.",
+     "right": false,
+     "why_not": "No length of stoppage decides it; the test is an act without lawful authority."
+    },
+    {
+     "text": "Only the work of outsiders can be an incident, never anything done by an insider.",
+     "right": false,
+     "why_not": "The test is lawful authority; an insider who acts without it is caught too."
+    }
+   ],
+   "advice_a": "Not under the Cybersecurity Act's incident rule. Check whether your transport regulator or your contracts require a report of the outage.",
+   "advice_b": "Yes. It is a prescribed incident, so report it within 2 hours of becoming aware, and preserve the evidence.",
+   "law": "Owners must report prescribed cybersecurity incidents (s 14(1)(a)). A cybersecurity incident is an act carried out without lawful authority that harms cybersecurity (s 2(1)). Installing unauthorised malicious code is prescribed (CII Regulations reg 5(3)(b)), and the first report is due within 2 hours (reg 5(1)(a)).",
+   "takeaway": "An outage is not always an incident.",
+   "note": "Start with the cause, because the duty to report covers prescribed cybersecurity incidents, not every breakdown ({1|Cybersecurity Act 2018 s 14(1)(a)}). A cybersecurity incident is something done to a system without lawful authority ({2|s 2(1)}). If an outsider installed malicious code, you must report it ({3|CII Regulations 2018 reg 5(3)(b)}), within 2 hours of becoming aware ({4|reg 5(1)(a)}). If your own authorised update went wrong, it does not meet that definition, however bad the disruption was. Other rules or contracts may still require you to report an outage, so check those.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 14(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 2(1), cybersecurity incident",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "CII Regulations 2018 reg 5(3)(b)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "CII Regulations 2018 reg 5(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Y035",
+    "Y037",
+    "Y038",
+    "Y040"
+   ],
+   "support": [
+    {
+     "quote": "a prescribed cybersecurity incident in respect of the provider-owned critical information infrastructure;",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "means an act or activity carried out without lawful authority on or through a computer or computer system that jeopardises or adversely affects its cybersecurity",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "any installation or execution of unauthorised software, or computer code, of a malicious nature on the relevant computer or computer system",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "within 2 hours after becoming aware of the occurrence",
+     "from": "cii_regs_2018.txt"
+    }
+   ]
+  }
+ ]
+}

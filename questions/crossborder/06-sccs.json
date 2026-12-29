@@ -1,0 +1,493 @@
+{
+ "topic": "sccs",
+ "title": "EU standard clauses",
+ "blurb": "Choosing, completing and negotiating the EU's 2021 standard contractual clauses as a Singapore recipient.",
+ "questions": [
+  {
+   "id": "crossborder-sccs-01",
+   "pre": "A Czech employer sends staff data to a Singapore payroll provider under the EU standard clauses. The provider will use the data",
+   "a": "only to run the employer's payroll",
+   "b": "to run the payroll and to build its own salary benchmark",
+   "post": ". Is Module 2, controller to processor, enough?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any use of payroll data by a provider counts as processing for the employer who supplied it.",
+     "right": false,
+     "why_not": "The benchmark serves the provider's purposes, not the employer's."
+    },
+    {
+     "text": "Modules follow the main purpose of the deal, so a small extra use of the data falls under the same one.",
+     "right": false,
+     "why_not": "The Commission says to use the appropriate module for each transfer."
+    },
+    {
+     "text": "The parties must use the module that matches each role, and the benchmark is the provider's own.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Describe the payroll work in Annex I and keep to the employer's instructions.",
+   "advice_b": "No. Drop the benchmark, or have the employer's counsel confirm that it is lawful and add Module 1 for it.",
+   "law": "Under Module 2 the importer uses the data only for the stated purposes of the transfer, unless instructed otherwise. The Commission says parties with different roles for different transfers should use the appropriate module for each.",
+   "takeaway": "One relationship can need two modules.",
+   "note": "Rely on Module 2 if you use the data only to run the employer's payroll. It holds you to the purposes described in the annexes unless the employer instructs you otherwise ({1|EU standard clauses, Module 2 clause 8.2}). A salary benchmark of your own falls outside it, because there you decide the purpose. Either drop the benchmark or treat it as a separate transfer to you as a controller, under Module 1. The Commission says parties should use the appropriate module for each transfer between them ({2|Commission Q&A, question 28}). Have the employer's counsel first confirm that this use of staff data is lawful.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), Module 2 clause 8.2",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 28",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X083",
+    "X103",
+    "X099"
+   ],
+   "support": [
+    {
+     "quote": "only for the specific purpose(s) of the transfer, as set out in Annex I.B, unless on further instructions from the data exporter",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "they should use the appropriate module for each such transfer",
+     "from": "commission_scc_faq.txt"
+    },
+    {
+     "quote": "a Czech company uses the SCCs to transfer data of its employees to a payroll provider in Singapore",
+     "from": "commission_scc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-sccs-02",
+   "pre": "A Singapore cloud company is about to sign the EU standard clauses with an Austrian customer. It wants to",
+   "a": "delete the clause that lets the customer audit it",
+   "b": "add a 72-hour limit for reporting breaches",
+   "post": ". Can it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The clauses are a contract like any other, so the parties may delete what they do not want.",
+     "right": false,
+     "why_not": "Altered text needs a data protection authority's approval."
+    },
+    {
+     "text": "Nothing may be put in or taken out, because one extra word cancels the official approval.",
+     "right": false,
+     "why_not": "The parties may add terms that do not contradict the clauses or harm individuals."
+    },
+    {
+     "text": "The official text is fixed, but terms that fill it out without contradicting it are welcome.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Leave the text alone, and agree practical audit arrangements that do not cut the right down.",
+   "advice_b": "Yes, if the duty to report without undue delay stays in place and 72 hours is the outer limit.",
+   "law": "The clauses must not be modified, but other terms may be added if they do not contradict them or prejudice individuals. The Commission says altered clauses need approval by a data protection authority, and gives a 72-hour limit as a permitted addition.",
+   "takeaway": "Add to the EU clauses if you must. Never edit them.",
+   "note": "Do not delete the audit clause, but go ahead with the 72-hour limit. You may add terms to the EU standard clauses only if they do not contradict them or prejudice individuals ({1|EU standard clauses, clause 2(a)}). If the text itself is altered, it no longer supports the transfer unless a national data protection authority approves it ({2|Commission Q&A, question 7}). A fixed outer limit for breach reports is one of the Commission's own examples of a permitted addition, so long as the duty to report without undue delay stays ({3|question 8}). If audits worry you, agree practical arrangements that leave the right intact.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 2(a)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 7",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 8",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X076",
+    "X096",
+    "X097",
+    "X082"
+   ],
+   "support": [
+    {
+     "quote": "provided that they do not contradict, directly or indirectly, these Clauses or prejudice the fundamental rights or freedoms of data subjects",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "the modified clauses may no longer be used as a basis for data transfers to third countries, unless they are approved by a national data protection authority",
+     "from": "commission_scc_faq.txt"
+    },
+    {
+     "quote": "without undue delay, and in any event no later than 72 hours after the data importer becomes aware of the breach",
+     "from": "commission_scc_faq.txt"
+    },
+    {
+     "quote": "allow for and contribute to audits of the processing activities covered by these Clauses",
+     "from": "eu_scc_decision_2021_914.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-sccs-03",
+   "pre": "A Singapore data processor signs the EU standard clauses with a Belgian client. Its main services agreement caps its liability for all breaches. The cap is worded to cover claims by",
+   "a": "the client only",
+   "b": "the client and the individuals concerned",
+   "post": ". Does the cap work for breaches of the EU clauses?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The clauses fix liability to the client as well as to individuals, and a cap may not undercut them.",
+     "right": true
+    },
+    {
+     "text": "A cap agreed in the main agreement prevails, because it was negotiated and the clauses were not.",
+     "right": false,
+     "why_not": "The clauses prevail over conflicting terms in related agreements."
+    },
+    {
+     "text": "Liability between two businesses is theirs to settle, so only the cap on individuals' claims fails.",
+     "right": false,
+     "why_not": "The Commission says the clauses regulate liability between the parties too."
+    }
+   ],
+   "advice_a": "No. Reword the cap so that it does not apply to liability under the EU clauses. It can still cover other claims.",
+   "advice_b": null,
+   "law": "Clause 12 makes each party liable to the other for breaches of the clauses, and gives individuals compensation for breaches of their own rights under them. The Commission says caps in the wider contract may not contradict or undermine this, but may govern other aspects of the relationship.",
+   "takeaway": "A liability cap stops where the EU clauses start.",
+   "note": "Reword the cap so that it leaves out liability under the EU standard clauses. Limiting it to the client's claims does not save it. Those clauses make each party liable to the other for damage caused by a breach ({1|EU standard clauses, clause 12(a)}), and give individuals compensation for breaches of their own rights. The Commission says that liability caps in the wider contract may not contradict or undermine this scheme ({2|Commission Q&A, question 35}). The same answer confirms that your cap can still govern other parts of the relationship, such as service failures that do not breach the clauses.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 12(a)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 35",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X094",
+    "X106",
+    "X137"
+   ],
+   "support": [
+    {
+     "quote": "Each Party shall be liable to the other Party/ies for any damages it causes the other Party/ies by any breach of these Clauses",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "may not contradict or undermine these liability schemes of the SCCs",
+     "from": "commission_scc_faq.txt"
+    },
+    {
+     "quote": "In the event of a contradiction between these Clauses and the provisions of related agreements between the Parties",
+     "from": "eu_scc_decision_2021_914.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-sccs-04",
+   "pre": "A Singapore company and a Dutch company are completing the EU standard clauses. They would like Singapore law to govern them. The Singapore company is",
+   "a": "a processor receiving the Dutch company's data under Module 2",
+   "b": "a controller getting its own data back under Module 4",
+   "post": ". Can they choose Singapore law?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only the module for returning data to a controller allows the law of a country outside the EU.",
+     "right": true
+    },
+    {
+     "text": "The clauses are EU legislation, so no module can ever be governed by the law of another country.",
+     "right": false,
+     "why_not": "Module 4 allows the law of another country that gives third-party rights."
+    },
+    {
+     "text": "The parties to a commercial contract may always choose any law that they both agree on, in any module.",
+     "right": false,
+     "why_not": "Clause 17 limits the choice for Modules 1 to 3."
+    }
+   ],
+   "advice_a": "No. Choose the law of an EU Member State that allows third-party beneficiary rights. Start with Dutch law, and have Dutch counsel confirm.",
+   "advice_b": "Yes, once you have confirmed that Singapore law lets individuals enforce the clauses as third parties.",
+   "law": "For Modules 1 to 3, clause 17 requires the law of an EU Member State that allows third-party beneficiary rights. For Module 4, it may be the law of any country that allows such rights.",
+   "takeaway": "Singapore law is an option only under Module 4.",
+   "note": "Choose the law of an EU Member State if you are receiving the Dutch company's data as its processor. For that module clause 17 leaves no room for Singapore law, and the law chosen must let individuals enforce rights under the contract ({1|EU standard clauses, clause 17}). Dutch law is the place to start, as the exporter's own, with Dutch counsel to confirm. If you are a controller getting your own data back under Module 4, you may choose Singapore law. Confirm first that it lets individuals enforce the clauses as third parties, because that condition applies there too ({2|clause 17, Module 4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 17",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 17, Module 4",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X092",
+    "X093"
+   ],
+   "support": [
+    {
+     "quote": "These Clauses shall be governed by the law of one of the EU Member States, provided such law allows for third-party beneficiary rights",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "These Clauses shall be governed by the law of a country allowing for third-party beneficiary rights",
+     "from": "eu_scc_decision_2021_914.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-sccs-05",
+   "pre": "A Finnish client and a Singapore processor have signed the EU standard clauses, including the optional docking clause. All agree that the processor's Singapore affiliate should join. The affiliate has signed",
+   "a": "an amendment to the main services agreement only",
+   "b": "Annex I of the clauses, after completing the annexes",
+   "post": ". Is it now a party to the clauses?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The docking clause has its own steps, and changing the main agreement does not complete them.",
+     "right": true
+    },
+    {
+     "text": "An amendment to the main agreement carries into every document that is attached to it.",
+     "right": false,
+     "why_not": "The Commission says that such an amendment is not sufficient."
+    },
+    {
+     "text": "Affiliates are bound automatically once another company in their group has signed the same clauses.",
+     "right": false,
+     "why_not": "Each entity must accede for itself."
+    }
+   ],
+   "advice_a": "No. Have it complete the annexes and sign Annex I before it receives any data.",
+   "advice_b": "Yes. Keep a record that the existing parties agreed, and check that the annexes describe its role.",
+   "law": "Under clause 7, a new party joins with the parties' agreement by completing the Appendix and signing Annex I.A. The Commission says that amending the main agreement alone is not sufficient.",
+   "takeaway": "To join the EU clauses, sign the EU clauses.",
+   "note": "Hold back the data if the affiliate has signed only an amendment to the main services agreement. A new party joins the EU standard clauses, with the existing parties' agreement, by completing the annexes and signing the one that lists the parties ({1|EU standard clauses, clause 7}). The Commission says in terms that amending the main agreement is not sufficient ({2|Commission Q&A, question 12}). If the affiliate has done both of those things, it is a party from then on. Keep a record that the others agreed, and check that the annexes describe what the affiliate will do.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 7",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 12",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X077",
+    "X098"
+   ],
+   "support": [
+    {
+     "quote": "by completing the Appendix and signing Annex I.A",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "is not sufficient to add parties to the SCCs",
+     "from": "commission_scc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-sccs-06",
+   "pre": "A Danish retailer and its Singapore helpdesk provider have signed Module 2 of the EU standard clauses. The retailer's team is used to a separate GDPR data processing agreement, which has",
+   "a": "also been signed",
+   "b": "not been signed",
+   "post": ". Is anything missing for the GDPR's processor contract rules?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Module 2 deals only with moving the data, so the processing itself needs its own agreement.",
+     "right": false,
+     "why_not": "The Commission says Modules 2 and 3 incorporate the article 28 requirements."
+    },
+    {
+     "text": "Module 2 already contains the terms that the GDPR requires in a contract with a processor.",
+     "right": true
+    },
+    {
+     "text": "A signed processing agreement replaces the clauses, so having the two together is a mistake.",
+     "right": false,
+     "why_not": "They can sit together, provided nothing contradicts the clauses."
+    }
+   ],
+   "advice_a": "No. Rely on Module 2. If there is a separate agreement as well, check that nothing in it contradicts the clauses.",
+   "advice_b": null,
+   "law": "The Commission says the GDPR's processor contract requirements are built into Modules 2 and 3, so no separate processing agreement is needed. If a related agreement contradicts the clauses, the clauses prevail.",
+   "takeaway": "Module 2 does two jobs at once.",
+   "note": "Rely on Module 2, because nothing further is needed for the GDPR's rules on processor contracts. The Commission says those requirements are built into the module, so the parties do not need a separate data processing agreement ({1|Commission Q&A, question 29}). If your client has signed one as well, that is not a fault. Read it against the EU standard clauses, because the clauses prevail over a related agreement that contradicts them ({2|EU standard clauses, clause 5}). Offer to drop the extra document if it only repeats what the module already says.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "European Commission Q&A on the EU clauses, question 29",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 5",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X104",
+    "X137"
+   ],
+   "support": [
+    {
+     "quote": "controllers and processors do not need to enter into a separate data processing agreement",
+     "from": "commission_scc_faq.txt"
+    },
+    {
+     "quote": "In the event of a contradiction between these Clauses and the provisions of related agreements between the Parties",
+     "from": "eu_scc_decision_2021_914.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-sccs-07",
+   "pre": "A Singapore IT company still works for a Greek client under EU standard clauses signed in 2019, in the 2010 version. Since then, the processing has",
+   "a": "stayed the same",
+   "b": "grown to cover more services",
+   "post": ". Can the client keep relying on them?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The 2010 clauses were withdrawn only for new contracts, so existing contracts carry on.",
+     "right": false,
+     "why_not": "Existing contracts lost their protection after 27 December 2022."
+    },
+    {
+     "text": "Old clauses stay good for as long as the processing that they were first signed for has not changed.",
+     "right": false,
+     "why_not": "That condition applied only during the grace period."
+    },
+    {
+     "text": "The grace period for the old clauses ended in December 2022, whatever had changed by then.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Replace them with the 2021 clauses now, with a transfer assessment, and have Greek counsel advise on the gap.",
+   "advice_b": null,
+   "law": "Contracts made on the older clauses before 27 September 2021 were treated as providing appropriate safeguards only until 27 December 2022, and only if the processing remained unchanged.",
+   "takeaway": "EU clauses signed before the 2021 version have run out.",
+   "note": "Replace the old clauses with the 2021 version now, and carry out a transfer assessment as you do so. It makes no difference that the processing may have stayed the same. Contracts on the 2010 clauses counted as safeguards only until 27 December 2022, and unchanged processing was a condition of that grace period, not a way to extend it ({1|EU standard clauses, art 4(4)}). Without a valid tool the client's transfers lack the safeguards the GDPR asks for ({2}). Suggest that it take Greek advice on the period since then.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914) art 4(4)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#art_4",
+     "kind": "regulations"
+    },
+    {
+     "label": "GDPR art 46(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_46",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X075",
+    "X063"
+   ],
+   "support": [
+    {
+     "quote": "until 27 December 2022, provided the processing operations that are the subject matter of the contract remain unchanged",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "may transfer personal data to a third country or an international organisation only if the controller or processor has provided appropriate safeguards",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-sccs-08",
+   "pre": "A Belgian research firm works as processor for a Singapore consumer goods company. Under Module 4 of the EU standard clauses it will send back",
+   "a": "only the customer records the company supplied",
+   "b": "those records combined with survey answers collected in Spain",
+   "post": ". Must they carry out a transfer impact assessment?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Module 4 never calls for an assessment, because the data is going back to its controller.",
+     "right": false,
+     "why_not": "The exemption is lost where data collected in the EU is combined with it."
+    },
+    {
+     "text": "The exemption covers data that is only coming home, not data that was gathered in the EU.",
+     "right": true
+    },
+    {
+     "text": "Every transfer under the clauses calls for an assessment, whichever module the parties use.",
+     "right": false,
+     "why_not": "Clause 14 applies to Module 4 only where EU-collected data is combined."
+    }
+   ],
+   "advice_a": "No. Record that the firm returns only what the company supplied, and stop to reassess if that changes.",
+   "advice_b": "Yes. Assess Singapore law and practice for the whole combined set, not just the Spanish answers.",
+   "law": "For Module 4, clauses 14 and 15 apply only where the EU processor combines the controller's data with data it collected in the EU. The Commission says they then apply to the entire dataset.",
+   "takeaway": "Mix in EU-collected data and the whole set needs an assessment.",
+   "note": "Carry out an assessment if the survey answers from Spain are combined with your records. For Module 4, the clause that calls for it applies where the EU processor combines data received from you with data it collected in the EU ({1|EU standard clauses, clause 14 heading}). The Commission says it then covers the entire dataset ({2|Commission Q&A, question 44}), so do not limit the exercise to the Spanish answers. If the firm returns only the customer records you supplied, no assessment is needed. Record that fact, and look again before the scope of the work changes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 14 heading",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 44",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X091",
+    "X110",
+    "X109"
+   ],
+   "support": [
+    {
+     "quote": "where the EU processor combines the personal data received from the third country-controller with personal data collected by the processor in the EU",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "This applies to the entire dataset that is transferred to Chile",
+     "from": "commission_scc_faq.txt"
+    },
+    {
+     "quote": "There is therefore no need for the parties to carry out a “transfer impact assessment”",
+     "from": "commission_scc_faq.txt"
+    }
+   ]
+  }
+ ]
+}

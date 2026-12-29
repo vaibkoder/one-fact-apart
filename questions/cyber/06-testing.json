@@ -1,0 +1,451 @@
+{
+ "topic": "testing",
+ "title": "Testing, scraping and tools",
+ "blurb": "Security testing with and without permission, bug bounty terms, and collecting data from other people's websites.",
+ "questions": [
+  {
+   "id": "cyber-testing-01",
+   "pre": "A researcher told a retailer that its website had a weakness. The researcher had found it by testing the site without asking first. At the time, the retailer's website carried a policy that",
+   "a": "invited anyone to test it for weaknesses",
+   "b": "only said where to send reports of weaknesses",
+   "post": ". Did the researcher have permission to test?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An address for reports is consent to test only for people whom the retailer employs.",
+     "right": false,
+     "why_not": "An address for reports is not consent to test, for anyone."
+    },
+    {
+     "text": "An open invitation to test is consent to test, while an address for sending reports is not.",
+     "right": true
+    },
+    {
+     "text": "The first policy hired the researcher as a contractor, and only hired contractors may test.",
+     "right": false,
+     "why_not": "Nobody was hired; an open invitation is itself the consent."
+    }
+   ],
+   "advice_a": "Yes, within the limits of the policy. Check that the testing stayed inside them, thank the researcher and fix the weakness.",
+   "advice_b": "No. Fix the weakness first, then decide how to respond. Make the policy say plainly whether testing is allowed.",
+   "law": "Access is without authority unless someone entitled to control it consents to access of that kind (s 2(5)). CSA encourages owners to publish their own disclosure policies. Its own policy says that it authorises nothing that may break the Computer Misuse Act.",
+   "takeaway": "\"Tell us\" does not mean \"test us\".",
+   "note": "Read your own policy as a stranger would. Access is authorised only if someone entitled to control it has consented to access of that kind ({1|Computer Misuse Act 1993 s 2(5)}). An open invitation to test gives that consent, within whatever limits it sets. A page that only tells people where to send reports does not. CSA encourages owners to publish policies on how they handle reports ({2|SingCERT disclosure policy page 1}), so make yours clear. Say which systems may be tested, what is off limits, and what happens to anyone who stays inside the rules. Whatever you decide about this researcher, fix the weakness first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "SingCERT disclosure policy page 1",
+     "url": "https://isomer-user-content.by.gov.sg/36/ceac5c0b-4381-4d20-9d9d-fbad9e92ce45/Responsible%20Vulnerability%20Disclosure%20Policy.pdf#page=1",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Y135",
+    "Y160",
+    "Y158",
+    "Y159"
+   ],
+   "support": [
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "encouraged to develop their own vulnerability disclosure policies setting out how vulnerability reports will be received and handled",
+     "from": "singcert_rvd_policy.txt"
+    },
+    {
+     "quote": "nothing in this Policy or the Responsible Disclosure Guidelines authorises or permits the taking of any action which may contravene any applicable laws",
+     "from": "singcert_rvd_policy.txt"
+    },
+    {
+     "quote": "Where possible, the System Owner(s) permission should be obtained before performing any actions",
+     "from": "singcert_rvd_policy.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-testing-02",
+   "pre": "A travel agency has signed a letter allowing a security firm to test its booking system. The agency's booking system runs on",
+   "a": "servers that the agency owns and runs",
+   "b": "a software supplier's platform, shared with other customers",
+   "post": ". Is the agency's letter enough?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Testing a platform shared by several customers is banned, even if the supplier agrees.",
+     "right": false,
+     "why_not": "Nothing in the Act bans it; what is missing is the right person's consent."
+    },
+    {
+     "text": "A supplier's platform may be tested only by people whom the supplier itself employs.",
+     "right": false,
+     "why_not": "The supplier may consent to a test by anyone it likes."
+    },
+    {
+     "text": "Consent must come from whoever is entitled to control access to what is tested.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Check that the letter names the systems, the dates and the methods.",
+   "advice_b": "Not by itself. Get the supplier's written permission too, or check that the contract with it already allows such tests.",
+   "law": "Consent must come from a person entitled to control access of the kind in question to the program or data (s 2(5)). A customer may control its own data on a shared platform without controlling the platform itself or other customers' data.",
+   "takeaway": "You cannot lend permission that is not yours.",
+   "note": "Ask who controls each part of the system. Consent has to come from a person who is entitled to control that kind of access ({1|Computer Misuse Act 1993 s 2(5)}). On your own servers, that is you, but on a supplier's shared platform you may control only your own bookings, and not the platform itself or other customers' data. A test there could reach both. Look in your contract first, and if it is silent, get written permission that covers the dates and methods. The security firm should ask to see it before starting, for its own protection.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y135",
+    "Y134"
+   ],
+   "support": [
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-testing-03",
+   "pre": "A software company thinks that it has seen a weakness in a government website. GovTech runs a programme for reporting such weaknesses. The company wants to break in, once, to confirm the problem. It",
+   "a": "has reported weaknesses there before",
+   "b": "has never used the programme",
+   "post": ". May it go ahead?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only individual researchers may use the programme, so companies have to stay out of it.",
+     "right": false,
+     "why_not": "The programme's page does not shut companies out; it bars testing by anyone."
+    },
+    {
+     "text": "The programme welcomes reports but forbids anyone to test or exploit a weakness.",
+     "right": true
+    },
+    {
+     "text": "By law, a government website may be tested only by public officers and never by a private firm.",
+     "right": false,
+     "why_not": "The programme's page does not say that; it forbids participants to test."
+    }
+   ],
+   "advice_a": "No. Report what has been seen already, with dates and details, and leave the checking to GovTech.",
+   "advice_b": null,
+   "law": "GovTech says that its programme does not authorise anything that may break the law, and that attempts to exploit or test suspected weaknesses are prohibited. Access without authority is an offence (Computer Misuse Act 1993 s 3(1)). GovTech says that it gives those who report no immunity from liability.",
+   "takeaway": "Report the open window. Do not climb through it.",
+   "note": "No, report it and stop there. GovTech's programme invites reports of suspected weaknesses, but it says that attempts to exploit or test them are prohibited ({1|GovTech programme page}). Having reported before does not change that. Breaking in to prove the point could be an offence, because nobody has given you authority ({2|Computer Misuse Act 1993 s 3(1)}). Your report does not need proof of a break-in. Describe what you saw, where and when, and why it worries you. Tell your engineers too, because people who are proud of a discovery are often tempted to try it once.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GovTech disclosure programme",
+     "url": "https://www.tech.gov.sg/report_vulnerability",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y162",
+    "Y134",
+    "Y163",
+    "Y135"
+   ],
+   "support": [
+    {
+     "quote": "attempts to exploit or test suspected vulnerabilities (e.g., gaining unauthorised access to any computer program or data) are prohibited.",
+     "from": "govtech_vdp.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "Accord or provide you with any kind of exemption, immunity, indemnity or shield from civil or criminal liability",
+     "from": "govtech_vdp.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-testing-04",
+   "pre": "A security firm with a CSA licence for penetration testing wants to win a hospital as a client. Without asking, it plans to break in to the hospital's booking site and show the hospital how it was done. It will copy",
+   "a": "nothing at all",
+   "b": "one booking, as proof",
+   "post": ". Is the plan lawful?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A licensed firm may test without consent only if it tells CSA first, and this one has not.",
+     "right": false,
+     "why_not": "Telling CSA gives no consent; that must come from someone entitled to control the access."
+    },
+    {
+     "text": "Hospitals may be tested only by a government agency, so no private firm could do this.",
+     "right": false,
+     "why_not": "A hospital may hire a private firm; this one was not asked."
+    },
+    {
+     "text": "Only the hospital can permit the test, and a licence from CSA does not do so.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Offer the hospital a test, agree the scope in writing, and start only then.",
+   "advice_b": null,
+   "law": "Access is without authority unless someone entitled to control it consents (Computer Misuse Act 1993 s 2(5)). A CSA licence permits a firm to be in the business. Its conditions require the firm to comply with all applicable laws, including that Act, in the course of providing the service.",
+   "takeaway": "A licence to test is not a licence to break in.",
+   "note": "No. The hospital has not agreed, and without the consent of someone entitled to control the access, the break-in is unauthorised ({1|Computer Misuse Act 1993 s 2(5)}). A CSA licence lets a firm carry on the business of testing for customers. It does not open anyone's systems. In fact its conditions require the firm to comply with the Computer Misuse Act in the course of providing its service ({2|licence conditions para 3.1(b)}), so the plan could put the licence at risk too. Send a proposal instead. If you noticed something worrying as an ordinary visitor to the site, you can say so without testing it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "CSA licence conditions para 3.1(b)",
+     "url": "https://isomer-user-content.by.gov.sg/370/4e51391e-4c46-44f4-820c-f54ea46958d7/conditions_of_licence_wef_16_march_2026.pdf#page=2",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Y135",
+    "Y115",
+    "Y134",
+    "Y099"
+   ],
+   "support": [
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "Comply with all applicable laws in the course of providing the Service, including, but not limited to, the Computer Misuse Act 1993",
+     "from": "licence_conditions_2026.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-testing-05",
+   "pre": "A price comparison company collects a wholesaler's prices with software. The wholesaler's website terms say nothing about this. The software takes the prices from pages that",
+   "a": "anyone can open",
+   "b": "need a login, which a customer of the wholesaler has lent",
+   "post": ". Is the company at real risk under the Computer Misuse Act?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A borrowed login is not consent unless its lender may give it, which is unlikely here.",
+     "right": true
+    },
+    {
+     "text": "Prices behind a login are the wholesaler's property, and taking property is the offence.",
+     "right": false,
+     "why_not": "This Act asks about access without authority, not about who owns the prices."
+    },
+    {
+     "text": "Software may not be used behind a login, though a person could copy the same prices by hand.",
+     "right": false,
+     "why_not": "The borrowed login is the problem, whether software or a person uses it."
+    }
+   ],
+   "advice_a": "The risk is lower, though the point is not settled. Keep the software from slowing the site, and check copyright and contract points separately.",
+   "advice_b": "Yes. Stop using the borrowed login, and ask the wholesaler for access or for a price feed.",
+   "law": "Access needs consent from a person entitled to control it (s 2(5)). A login lent by a customer is not consent unless the customer is entitled to give it. The position of open pages has not been settled, but the risk is lower where the terms do not object.",
+   "takeaway": "Open pages invite visitors. Logins choose them.",
+   "note": "Yes, if you use the borrowed login. The wholesaler gave it to its customer, not to you, and access needs consent from someone entitled to control it ({1|Computer Misuse Act 1993 s 2(5)}). Your source probably cannot give that consent, and knowingly getting in without it can be an offence ({2|s 3(1)}). Pages that anyone can open carry less risk, because the wholesaler has put them there to be read and its terms do not object, though the point is not settled. Even there, collect gently. Copyright and contract are separate questions, so have both checked before you build a business on this.",
+   "position": "cautious",
+   "open_note": "The Act does not say when access to a page that anyone may open is unauthorised, and the decisions relied on here do not decide it. The borrowed login is the clearer case.",
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y135",
+    "Y134",
+    "Y144",
+    "Y141"
+   ],
+   "support": [
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "The key inquiry is therefore whether authorisation was granted for the specific purpose or use for which the accused person had accessed the relevant program or data.",
+     "from": "xu_yuanchen_2023_sghc_123.txt"
+    },
+    {
+     "quote": "it is the account holder who is entitled to access the data contained in the emails.",
+     "from": "lim_siong_khee_2001_sghc_69.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-testing-06",
+   "pre": "A research company wants to collect product reviews from a public website, using software. Anyone can read the reviews without logging in. The website's terms of use",
+   "a": "ban automated copying",
+   "b": "say nothing about automated copying",
+   "post": ". Should the company treat the collection as risky under the Computer Misuse Act?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Website terms have the force of law, so breaking any one of them is a computer offence.",
+     "right": false,
+     "why_not": "Terms are not law; they matter here as evidence of consent."
+    },
+    {
+     "text": "Clear terms may show that the owner does not consent to that kind of access.",
+     "right": true
+    },
+    {
+     "text": "A ban on copying shows that the reviews are secret, and the Act protects only secret data.",
+     "right": false,
+     "why_not": "The reviews are public, and the Act is not limited to secret data."
+    }
+   ],
+   "advice_a": "Yes, as a precaution. Ask for permission or use an official data feed, and do not start until that is settled.",
+   "advice_b": "The risk is lower. Collect gently, keep a dated copy of the terms, and check copyright, contract and personal data points separately.",
+   "law": "Access is without authority if the person has no consent to access of the kind in question (s 2(5)). The Act does not say whether a ban in website terms takes consent away from a page that everyone may read.",
+   "takeaway": "If the site says no robots, ask before sending one.",
+   "note": "Treat a clear ban as a warning. The Act asks whether you have consent to access of the kind in question ({1|Computer Misuse Act 1993 s 2(5)}). The High Court looks at the specific purpose or use for which authority was given ({2|Xu Yuanchen [2023] SGHC 123 at [106]}). A site that welcomes readers but bans automated copying can argue that your software was never invited. You could answer that the pages are open to all. The Act does not settle the point, so the safer course is to ask first. If the terms are silent, the risk is lower, but keep a dated copy of them, because terms change.",
+   "position": "cautious",
+   "open_note": "The Act does not say whether a ban in website terms makes access to a public page unauthorised, and the decisions relied on here do not decide it. The answer given is the careful one.",
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Xu Yuanchen [2023] SGHC 123 at [106]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_123",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Y135",
+    "Y144",
+    "Y134"
+   ],
+   "support": [
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "The key inquiry is therefore whether authorisation was granted for the specific purpose or use for which the accused person had accessed the relevant program or data.",
+     "from": "xu_yuanchen_2023_sghc_123.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-testing-07",
+   "pre": "A payment company pays rewards for reports of weaknesses. Its terms allow testing but forbid downloading customer records. To prove a weakness to the company, a researcher downloaded the records of three customers. The weakness turned out to be",
+   "a": "serious",
+   "b": "minor",
+   "post": ". Did the researcher stay within the permission given?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The terms set the limits of the consent, and they allow no download at all.",
+     "right": true
+    },
+    {
+     "text": "A reward scheme gives no permission of any kind, so all of the testing was unauthorised.",
+     "right": false,
+     "why_not": "The terms did allow testing; only the download went beyond them."
+    },
+    {
+     "text": "Downloading is allowed where proof is needed, but three records were more than was needed.",
+     "right": false,
+     "why_not": "The terms forbid downloads, whether or not proof is needed."
+    }
+   ],
+   "advice_a": "No. Get confirmation that the records are deleted, fix the weakness, and check whether the download must be reported under other laws.",
+   "advice_b": null,
+   "law": "Copying data to another place is itself a kind of access (s 2(2)(b)). It needs consent of that kind from someone entitled to give it (s 2(5)). Terms that allow testing but forbid downloads consent to the first and not to the second.",
+   "takeaway": "The terms are the permission, limits included.",
+   "note": "No, however useful the report was. Your terms are the researcher's permission, and they stop short of downloading customer records. The Act treats copying data to another place as a kind of access in its own right ({1|Computer Misuse Act 1993 s 2(2)(b)}), and consent has to cover that kind ({2|s 2(5)}). A serious weakness makes the report more valuable, but it does not widen the permission. Get the data deleted and confirmed in writing, and check whether other laws require you to report the download. Next time, let the terms say how to prove a weakness without touching real customers' data, for example with a test account.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 2(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y136",
+    "Y135",
+    "Y134"
+   ],
+   "support": [
+    {
+     "quote": "copies or moves it to any storage medium other than that in which it is held or to a different location in the storage medium in which it is held",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  }
+ ]
+}

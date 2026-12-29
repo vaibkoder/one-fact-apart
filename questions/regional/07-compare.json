@@ -1,0 +1,680 @@
+{
+ "topic": "compare",
+ "title": "Three countries, one privacy programme",
+ "blurb": "Where a single Singapore policy breaks down, and what does or does not differ between India, China and Malaysia.",
+ "questions": [
+  {
+   "id": "regional-compare-01",
+   "pre": "From August 2027 a Singapore research company will use online data to profile the shopping habits of people in",
+   "a": "India",
+   "b": "China",
+   "post": ". Neither it nor its clients offer goods or services to people there, and it has no office or supplier there. Does that country's privacy law reach the work?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "China's law covers analysing people's behaviour, while India's needs a link to offering goods or services.",
+     "right": true
+    },
+    {
+     "text": "Both laws reach every foreign company that handles local data, but India's Act exempts companies that have no office in India.",
+     "right": false,
+     "why_not": "Neither half is right. India's reach abroad depends on offering goods or services, office or not."
+    },
+    {
+     "text": "China's law covers people's shopping data only, while India's covers their financial data only.",
+     "right": false,
+     "why_not": "Neither law is limited in that way."
+    }
+   ],
+   "advice_a": "Probably not, while nobody involved offers goods or services to people in India. Have Indian counsel confirm, and check again if clients or services change.",
+   "advice_b": "Yes. Name a representative in China, find a lawful basis for the profiling, and take Chinese advice before starting.",
+   "law": "India's Act, from around 13 May 2027, reaches processing abroad connected with offering goods or services to people in India. China's Personal Information Protection Law also reaches processing abroad that analyses or evaluates the behaviour of people in China.",
+   "takeaway": "In China, watching people can be enough. In India, look for an offer to them.",
+   "note": "Profiling people in China brings you under Chinese law, while the same work on people in India probably does not bring you under India's Act. China's Personal Information Protection Law names analysing or evaluating people's behaviour as a ground of its own ({1}), and it then requires a representative in China ({2}). India's Act, whose main duties are due to start around 13 May 2027, reaches abroad only for activity related to offering goods or services to people in India ({3}). Ask about your clients' plans, because a client that sells in India could change the answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 3(2)",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 53",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 3(b)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=3",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R048",
+    "R062",
+    "R005",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "analyzing or evaluating the behaviors of natural persons within the territory of the People's Republic of China",
+     "from": "cn_pipl_en_p1.txt"
+    },
+    {
+     "quote": "shall set up specialized agencies or designate representatives within the territory of the People's Republic of China to be responsible for handling personal information protection related matters",
+     "from": "cn_pipl_en_p3.txt"
+    },
+    {
+     "quote": "if such processing is in connection with any activity related to offering of goods or services to Data Principals within the territory of India",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-compare-02",
+   "pre": "A Singapore company relies on the PDPA's legitimate interests exception to study each customer's purchases and choose personal offers, without consent. From August 2027 it will serve customers in",
+   "a": "India",
+   "b": "China",
+   "post": ". Can it use the same reasoning under that country's privacy law?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both countries ban personal offers, so no ground can support them.",
+     "right": false,
+     "why_not": "Neither bans it outright. The company needs a ground that the local law recognises."
+    },
+    {
+     "text": "Neither country's list of permitted grounds includes a general one for legitimate interests.",
+     "right": true
+    },
+    {
+     "text": "Both countries accept a Singapore assessment only if the PDPC has approved it.",
+     "right": false,
+     "why_not": "The PDPC does not approve these assessments for other countries, and approval would not add a ground."
+    }
+   ],
+   "advice_a": "No. Find a ground that the local law lists, which will often mean consent, and have local counsel confirm it before launch.",
+   "advice_b": null,
+   "law": "The PDPA lets a company weigh its legitimate interests against the effect on the individual. India's Act, from around 13 May 2027, permits processing with consent or for certain listed uses. China's law lists its grounds, and none is a general legitimate interests ground.",
+   "takeaway": "Legitimate interests does not travel to India or China.",
+   "note": "Do not carry your legitimate interests assessment into either country. In Singapore the exception lets you act without consent after weighing the effect on the individual ({1}). India's Act, from around 13 May 2027, allows processing only with consent or for certain uses that it lists ({2}). China's privacy law also works from a closed list ({3}). Neither has a general ground for a company's own interests. For personal offers you will often need consent, asked for separately from the sale. India does leave room, on set standards, for statistics that decide nothing about any individual, so ask about that for wider trends ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA, First Schedule Part 3 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 4(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=4",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 13",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 17(2)(b)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=12",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R168",
+    "R007",
+    "R049",
+    "R045",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "the legitimate interests of the organisation or other person outweigh any adverse effect on the individual",
+     "from": "sg_pdpa_2012.txt"
+    },
+    {
+     "quote": "A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "A personal information processor can process personal information of an individual only if one of the following circumstances exists",
+     "from": "cn_pipl_en_p1.txt"
+    },
+    {
+     "quote": "necessary for research, archiving or statistical purposes if the personal data is not to be used to take any decision specific to a Data Principal",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-compare-03",
+   "pre": "From August 2027 a Singapore music school will offer online lessons to 15-year-olds in",
+   "a": "India",
+   "b": "China",
+   "post": ". Does that country's privacy law itself require a parent's consent before the school uses a student's personal information?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "India's Act treats everyone under 18 as a child, while China's special rule stops at 14.",
+     "right": true
+    },
+    {
+     "text": "Both laws set the age at 16, but China lets music schools use a lower one.",
+     "right": false,
+     "why_not": "The ages in the two laws are 18 and 14, and neither has a rule for music schools."
+    },
+    {
+     "text": "China leaves decisions about children's data entirely to schools, while India leaves them to parents.",
+     "right": false,
+     "why_not": "China's law does require parental consent, but for children under 14."
+    }
+   ],
+   "advice_a": "Yes. Build in verifiable parental consent before the account opens, target no advertising at students, and limit tracking to what lessons or safety need.",
+   "advice_b": "Not under the rule for children, which stops at 14. Check with Chinese counsel whether other laws call for a parent's agreement to the lessons.",
+   "law": "India's Act, from around 13 May 2027, requires verifiable parental consent for anyone under 18. China's Personal Information Protection Law requires a parent's or guardian's consent for children under 14, whose data is also treated as sensitive.",
+   "takeaway": "Under 18 in India, under 14 in China. Ask for age and country together.",
+   "note": "You will need a parent's verifiable consent for a 15-year-old in India, but China's privacy law does not require it at that age. India's Act, from around 13 May 2027, treats everyone under 18 as a child ({1}) and requires verifiable consent from a parent ({2}). It also bars advertising targeted at children, though its rules let educational institutions track students for teaching or safety ({3|DPDP Rules 2025 (India), Fourth Schedule, Part A}). China's rule applies to children under 14 ({4}). Other Chinese laws may still call for a parent to agree to the lessons, so ask local counsel. Ask for age and location first on the sign-up form.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 2(f)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=2",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 9(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=8",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Rules 2025 (India), Fourth Schedule, Part A",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=37",
+     "kind": "regulations"
+    },
+    {
+     "label": "PIPL (China) art 31",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_2.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R023",
+    "R024",
+    "R044",
+    "R056",
+    "R025",
+    "R054",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "means an individual who has not completed the age of eighteen years",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "obtain verifiable consent of the parent of such child or the lawful guardian, as the case may be",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "for the educational activities of such institution",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "To process the personal information of minors under the age of 14, personal information processors shall obtain the consent of the parents or other guardians of the minors",
+     "from": "cn_pipl_en_p2.txt"
+    },
+    {
+     "quote": "shall not undertake tracking or behavioural monitoring of children or targeted advertising directed at children",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "including information such as biometrics, religious belief, specific identity, medical health status, financial accounts, and the person's whereabouts, as well as the personal information of a minor under the age of 14 years",
+     "from": "cn_pipl_en_p2.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-compare-04",
+   "pre": "A Singapore group's insurance subsidiary holds a file on a customer who has died. The customer's daughter wants a copy for her own claim to his estate. The subsidiary and the file are in",
+   "a": "Malaysia",
+   "b": "China",
+   "post": ". Does that country's privacy law give her a right she can use?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Children inherit privacy rights in both countries, but Malaysia requires a court to confirm it first.",
+     "right": false,
+     "why_not": "Malaysia's Act does not cover a deceased person, so it gives nothing to inherit."
+    },
+    {
+     "text": "Malaysia passes a dead person's rights to the insurer, while China passes them to the State.",
+     "right": false,
+     "why_not": "Neither law says this. The difference is whether relatives have rights at all."
+    },
+    {
+     "text": "China gives close relatives some rights over a dead person's data, and Malaysia does not.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Handle the request under insurance, estate and confidentiality rules, and ask for proof of her authority over the estate.",
+   "advice_b": "Yes, in principle. Check that she is a close relative with her own lawful interest and that he left no other arrangement, then respond.",
+   "law": "Malaysia's Act defines a data subject so as to exclude a deceased individual. Article 49 of China's Personal Information Protection Law lets close relatives exercise certain rights over the deceased's data for their own legal and legitimate interests, unless the deceased arranged otherwise.",
+   "takeaway": "Privacy rights can outlast the customer in China, but not in Malaysia.",
+   "note": "In China the daughter can rely on the privacy law, but in Malaysia she cannot. China's Personal Information Protection Law lets close relatives use certain rights over a dead person's data, for their own legal and legitimate interests ({1}). A claim to the estate looks like such an interest. Check that he left no different arrangement, and that the file does not expose other people. Malaysia's Act does not treat a deceased person as a data subject ({2}), so look to insurance, estate and confidentiality rules there. In both places, ask for proof of who she is.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 49",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_2.htm",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 4, data subject",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=17",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R060",
+    "R110"
+   ],
+   "support": [
+    {
+     "quote": "The close relatives of a deceased natural person may, for their own legal and legitimate interests, exercise the rights to handle the personal information of the deceased",
+     "from": "cn_pipl_en_p2.txt"
+    },
+    {
+     "quote": "means an individual who is the subject of the personal data and shall not include a deceased individual",
+     "from": "my_pdpa_reprint_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-compare-05",
+   "pre": "A director of a Singapore company also sits on the board of its subsidiary in",
+   "a": "Malaysia",
+   "b": "India",
+   "post": ". In August 2027 the subsidiary leaks customer data after ignoring basic security. Does that country's data protection Act treat directors as sharing the company's offence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Malaysia's Act makes directors answer for the company's offence, and India's has no matching rule.",
+     "right": true
+    },
+    {
+     "text": "India's Act makes directors resign after a leak, which takes the place of any penalty.",
+     "right": false,
+     "why_not": "India's Act has no such rule. Its penalties fall on the person who breached a duty."
+    },
+    {
+     "text": "Both Acts punish directors for the company's breach, but India's applies only to those who live in India.",
+     "right": false,
+     "why_not": "India's Act has no rule of this kind for directors, wherever they live."
+    }
+   ],
+   "advice_a": "Yes. The director may be charged with the company, and if it is found guilty is treated as guilty too unless able to prove a defence. Get Malaysian counsel at once.",
+   "advice_b": "Not by a rule like Malaysia's. The company faces the penalty, but have Indian counsel check the director's duties under other laws.",
+   "law": "Section 133 of the Malaysian Act lets directors be charged along with the company, and treats them as sharing its offence, once that is found, unless they prove a defence. India's Act imposes money penalties for a breach, up to 250 crore rupees for poor security.",
+   "takeaway": "In Malaysia, a company's data offence can become a director's own.",
+   "note": "A director of the Malaysian subsidiary can be personally exposed, while India's data protection Act has no matching rule. In Malaysia, a director may be charged with the company and, if it is found guilty, is treated as having committed its offence ({1}). The defence is to prove lack of knowledge, consent or connivance, and that all reasonable precautions and due diligence were taken ({2}). India's Act works through money penalties for the breach, which can reach 250 crore rupees for poor security ({3}). Other Indian laws may still matter. Either way, have the board ask for regular security reports.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 133(1)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=93",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 133(1)(b)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=93",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India), Schedule",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=21",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R128",
+    "R129",
+    "R038",
+    "R037",
+    "R130",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "may be charged severally or jointly in the same proceedings with the body corporate",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "that he had taken all reasonable precautions and exercised due diligence to prevent the commission of the offence",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "Breach in observing the obligation of Data Fiduciary to take reasonable security safeguards to prevent personal data breach under sub-section (5) of section 8. May extend to two hundred and fifty crore rupees",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "If the Board determines on conclusion of an inquiry that breach of the provisions of this Act or the rules made thereunder by a person is significant",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "liable to a fine not exceeding one million ringgit or to imprisonment for a term not exceeding three years or to both",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-compare-06",
+   "pre": "In September 2027 a Singapore group's subsidiary sends a newsletter that shows 100 customers' email addresses to one another. Nothing else is revealed and no harm is likely. The subsidiary is in",
+   "a": "Malaysia",
+   "b": "India",
+   "post": ". Must it notify the regulator?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Malaysia exempts newsletters from its breach rules, but India does not.",
+     "right": false,
+     "why_not": "Malaysia has no exemption for newsletters. The breach falls below its threshold."
+    },
+    {
+     "text": "Email addresses are personal data in India only, because Malaysia protects sensitive data alone.",
+     "right": false,
+     "why_not": "Malaysia's Act covers ordinary personal data too. The difference is the reporting threshold."
+    },
+    {
+     "text": "Malaysia's Commissioner asks to be told only of significantly harmful breaches, while India's rule covers every breach.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not under the Commissioner's guideline, though the Act's wording is wider. Record the breach and your reasons, and ask Malaysian counsel whether to notify.",
+   "advice_b": "Yes. Tell the Board and every affected customer without delay, with the detailed report within 72 hours. Check the six-hour CERT-In report too.",
+   "law": "Section 12B(1) of the Malaysian Act has no harm test, but the Commissioner's guideline calls for notice only where significant harm is caused or likely, and counts more than 1,000 people as enough. India's Act, from around 13 May 2027, requires notice of every personal data breach to the Board and each affected person, with details within 72 hours.",
+   "takeaway": "A breach too small for Malaysia's guideline will still be reportable in India.",
+   "note": "In India you must report this mistake, but the Malaysian Commissioner's guideline does not ask you to. Malaysia's Act speaks of notifying a breach, with no harm test ({1}). The guideline narrows that to breaches where significant harm is caused or likely ({2}), and 100 plain email addresses fall well short. Record your reasons, and ask Malaysian counsel whether to notify anyway. India's Act has no such filter. From around 13 May 2027, every personal data breach must go to the Data Protection Board and to each person affected ({3}). Check CERT-In's six-hour incident report too.",
+   "position": "cautious",
+   "open_note": "The Malaysian side follows the Commissioner's guideline. Section 12B(1) of the Malaysian Act is wider, because it speaks of notifying a breach without a harm test.",
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 12B(1)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 5.1",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "DPDP Act (India) s 8(6)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=7",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R118",
+    "R148",
+    "R017",
+    "R149",
+    "R018",
+    "R001",
+    "R040",
+    "R041"
+   ],
+   "support": [
+    {
+     "quote": "the data controller shall, as soon as practicable, notify the Commissioner in the manner and form as determined by the Commissioner",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "is only required to notify the Commissioner of a personal data breach if the personal data breach causes or is likely to cause “significant harm”",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "A personal data breach is considered to be of “significant scale” if the number of affected data subjects exceeds one thousand (1,000)",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "within seventy-two hours of becoming aware of the breach, or within such longer period as the Board may allow",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    },
+    {
+     "quote": "shall mandatorily report cyber incidents as mentioned in Annexure I to CERT-In within 6 hours of noticing such incidents or being brought to notice about such incidents",
+     "from": "in_certin_directions_2022.txt"
+    },
+    {
+     "quote": "Malicious code attacks such as spreading of virus/worm/Trojan/Bots/ Spyware/Ransomware/Cryptominers",
+     "from": "in_certin_directions_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-compare-07",
+   "pre": "A Singapore group keeps the names, work emails and direct lines of purchasing managers at its corporate customers. In August 2027 the records are held by its subsidiary in",
+   "a": "India",
+   "b": "Malaysia",
+   "post": ". Under the PDPA it treats such details as outside the data protection rules. Can it do the same there?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Neither country's Act has the PDPA's exclusion for business contacts.",
+     "right": true
+    },
+    {
+     "text": "Work emails belong to the employer, so both countries let the employer decide.",
+     "right": false,
+     "why_not": "Data about an identifiable person is covered whoever provides the email account."
+    },
+    {
+     "text": "Both countries protect business contacts only if the person's home address is included.",
+     "right": false,
+     "why_not": "Neither Act draws a line at the home address."
+    }
+   ],
+   "advice_a": "No. Treat the contact list as personal data, find a ground for using it, and cover it in the notice and security plan.",
+   "advice_b": null,
+   "law": "Section 4(5) of the PDPA leaves business contact information outside its data protection Parts. India's Act, from around 13 May 2027, applies to digital personal data processed in India. Malaysia's applies to personal data in respect of commercial transactions. Neither has a matching exclusion.",
+   "takeaway": "Business contact details lose their PDPA exemption when you cross the border.",
+   "note": "Treat the contact list as personal data in both countries. Singapore's PDPA leaves business contact information outside its main data protection duties ({1}). That is a choice made in Singapore law, and we found no matching exclusion in the other two Acts. India's Act, from around 13 May 2027, covers digital personal data processed there ({2}). Malaysia's covers personal data in respect of commercial transactions, and selling to corporate customers is one ({3}). In practice, add these contacts to your notices, choose a ground for using them, and include them in your breach plan.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 3(a)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=3",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 2(1)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=12",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R166",
+    "R004",
+    "R103",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "Except where business contact information is expressly mentioned, Parts 3, 4, 5, 6 and 6A do not apply to business contact information",
+     "from": "sg_pdpa_2012.txt"
+    },
+    {
+     "quote": "in non-digital form and digitised subsequently",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "any personal data in respect of commercial transactions",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-compare-08",
+   "pre": "A Singapore retailer tells customers about a new use of their data and gives them a month to object. Under the PDPA it treats silence as consent. From August 2027 it wants to do the same for customers in",
+   "a": "India",
+   "b": "China",
+   "post": ". Will silence count as consent there?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Silence counts in both countries only if the period to object is at least a year.",
+     "right": false,
+     "why_not": "No length of time turns silence into consent under these laws."
+    },
+    {
+     "text": "Both countries allow silence only after the regulator has approved the message, which has not happened.",
+     "right": false,
+     "why_not": "Neither law has an opt-out route of this kind, approved or not."
+    },
+    {
+     "text": "Both laws need something the customer actually does or says to show agreement.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Ask customers to agree by a clear action, record it, and leave the new use switched off for anyone who does not reply.",
+   "advice_b": null,
+   "law": "Section 15A of the PDPA allows consent to be deemed after an assessment, a notice and a period to opt out. India's Act, from around 13 May 2027, requires consent by a clear affirmative action. China's law requires consent to be voluntary, explicit and fully informed.",
+   "takeaway": "Opt-out consent works only at home.",
+   "note": "Silence will not do in either country, so ask customers to take a clear step to agree. Singapore's PDPA can treat silence as consent after a proper notice and an assessment ({1}). India's Act, from around 13 May 2027, asks for a clear affirmative action by the customer ({2}). China's law asks for consent that is voluntary, explicit and fully informed ({3}). Keep the new use switched off until the customer says yes. If your system sends one opt-out message to the whole region, split it by country before the next change of use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 15A(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr15A-",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 6(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=5",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 14",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R167",
+    "R009",
+    "R100",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "an individual is deemed to consent to the collection, use or disclosure of personal data about the individual by an organisation if",
+     "from": "sg_pdpa_2012.txt"
+    },
+    {
+     "quote": "unconditional and unambiguous with a clear affirmative action, and shall signify an agreement to the processing of her personal data for the specified purpose",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "the individual consent shall be voluntary, explicit, and fully informed",
+     "from": "cn_pipl_en_p1.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-compare-09",
+   "pre": "A Singapore company must decide whether a transfer from its Shanghai subsidiary breaks China's Personal Information Protection Law. Two English translations differ on one word. It is relying on the version from",
+   "a": "the National People's Congress website",
+   "b": "its own law firm",
+   "post": ". Can the English wording settle the point?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Chinese text is the law, and an English version only helps you read it.",
+     "right": true
+    },
+    {
+     "text": "English is an official language of legislation for companies with foreign owners.",
+     "right": false,
+     "why_not": "The English page describes itself as a translation for reference only."
+    },
+    {
+     "text": "The two versions should be averaged, by taking the meaning that asks less of the company.",
+     "right": false,
+     "why_not": "A doubt about translation is settled from the Chinese text, not by choosing the easier reading."
+    }
+   ],
+   "advice_a": "No. Go back to the Chinese text with a Chinese lawyer, and record the reading the company relies on.",
+   "advice_b": null,
+   "law": "The National People's Congress publishes its English version of the Personal Information Protection Law with the words \"Translation for Reference Only\". The regulator's 2024 cross-border provisions were issued in Chinese.",
+   "takeaway": "Where the English wording matters, check the Chinese.",
+   "note": "Neither translation can settle it, so take the point back to the Chinese text. Even the National People's Congress marks its English version of the law as a translation for reference only ({1}), and a law firm's version has no greater standing. Many of the detailed rules on exports were issued in Chinese, and any English version you are given needs the same care. Ask a Chinese lawyer to explain the disputed word and how the regulator applies it. Write down the reading you chose and the reason, so that the decision can be explained later.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China), page heading",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R071",
+    "R079"
+   ],
+   "support": [
+    {
+     "quote": "Resources>Laws（Translation for Reference Only） Personal Information Protection Law of the People's Republic of China",
+     "from": "cn_pipl_en_p1.txt"
+    },
+    {
+     "quote": "数据处理者向境外提供个人信息的，应当按照法律、行政法规的规定履行告知、取得个人单独同意、进行个人信息保护影响评估等义务",
+     "from": "cn_flows_2024_zh.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,809 @@
+{
+ "topic": "enforce",
+ "title": "Penalties, directions and appeals",
+ "blurb": "How large the exposure is, what can be withheld, and the deadlines that cannot be missed.",
+ "questions": [
+  {
+   "id": "dia-enforce-01",
+   "pre": "With Part 3 of the Digital Infrastructure Act in force, a licensed cloud provider with $200 million annual turnover in Singapore fails to do something it was told to do, and goes on providing the service. The requirement was in",
+   "a": "a condition of its licence",
+   "b": "a written direction from IMDA",
+   "post": ". Is its maximum financial penalty above $1 million?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A direction is only advice, so ignoring one leads at most to censure.",
+     "right": false,
+     "why_not": "Failing to comply with a written direction can lead to a financial penalty."
+    },
+    {
+     "text": "Breach of a direction has its own cap of $100,000, far below the cap for a licence condition.",
+     "right": true
+    },
+    {
+     "text": "Licence conditions carry a fixed fine for each day, while directions carry one fixed sum.",
+     "right": false,
+     "why_not": "The Act sets a maximum for each, and neither is a fixed daily fine."
+    }
+   ],
+   "advice_a": "Yes. The cap is 10% of Singapore turnover, which is $20 million here. Fix the breach, and prepare your case on seriousness and remedy.",
+   "advice_b": "No, the cap is $100,000 for that failure. Do not treat it as cheap, since suspension or revocation is also possible.",
+   "law": "Once in force, the Act will cap most Part 3 financial penalties at the higher of $1 million and 10% of annual turnover in Singapore. For failing to comply with a written direction without reasonable excuse, the cap is $100,000.",
+   "takeaway": "Know which rule was broken before you quote a maximum.",
+   "note": "If you broke a licence condition, yes. Once in force, the Act will allow a penalty of up to $1 million or 10% of your annual turnover in Singapore, whichever is higher ({1|Digital Infrastructure Act 2026 s 20(2)}). On $200 million that is $20 million. It is a ceiling, and MDDI has said the amount will be proportionate to the gravity of the case ({2|MDDI opening speech, para 90}). If you failed to follow a written direction, the ceiling for that failure is $100,000 ({3|s 20(3)}). Do not read that as a cheap option. IMDA can also suspend or revoke a licence if the cause is grave enough ({4|s 19(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 20(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI opening speech (6 Oct 2026) para 90",
+     "url": "https://www.mddi.gov.sg/newsroom/opening-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 20(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 19(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M131",
+    "M137",
+    "M133",
+    "M140",
+    "M134",
+    "M201"
+   ],
+   "support": [
+    {
+     "quote": "order the licensee to pay a financial penalty of an amount not exceeding the higher of the following amounts",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "This is a maximum and is not an automatic penalty.",
+     "from": "mddi_opening.txt"
+    },
+    {
+     "quote": "On the occurrence of a failure to comply mentioned in subsection (1)(d), the Authority may, instead of or in addition to taking any action under section 19(1) or (2)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "revoke, or suspend for a period not exceeding one year, a major FDI licence if the Authority is satisfied that there exists cause of sufficient gravity",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "order the licensee to pay a financial penalty of an amount not exceeding $100,000",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and continues, after the contravention or failure to comply, to provide the major foundational digital infrastructure service that is the subject of the major FDI licence",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-02",
+   "pre": "With Part 3 in force, a licensed cloud provider breaks a licence condition and carries on. Its group earns $4 billion a year worldwide. Its own annual turnover in Singapore is",
+   "a": "$6 million",
+   "b": "$300 million",
+   "post": ". Is its maximum financial penalty more than $1 million?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The cap is the higher of $1 million and 10% of the licensee's turnover in Singapore.",
+     "right": true
+    },
+    {
+     "text": "The cap is always $1 million for a first breach, and larger companies are treated as repeat offenders.",
+     "right": false,
+     "why_not": "The Act has no first-breach cap and no such presumption."
+    },
+    {
+     "text": "The cap is 10% of the group's worldwide turnover, reduced for providers that earn little here.",
+     "right": false,
+     "why_not": "The Act looks at the licensee's turnover in Singapore, not the group's worldwide figure."
+    }
+   ],
+   "advice_a": "No. 10% of Singapore turnover is $600,000, so the cap is $1 million. Report that figure to the group, and not one based on worldwide turnover.",
+   "advice_b": "Yes. 10% of Singapore turnover is $30 million, so that is the cap. Tell the board now, while the breach continues.",
+   "law": "Once in force, the Act will cap this penalty at the higher of $1 million and 10% of the licensee's annual turnover in Singapore.",
+   "takeaway": "Use the licensee's Singapore turnover. The cap is never below $1 million.",
+   "note": "It turns on your own turnover in Singapore, not on the group's $4 billion. Once in force, the Act will cap the penalty for breaking a licence condition at the higher of $1 million and 10% of the licensee's annual turnover in Singapore ({1|Digital Infrastructure Act 2026 s 20(2)}, {2|s 20(2)(b)}). On $6 million, 10% is $600,000, so the cap is $1 million. On $300 million, 10% is $30 million, and that is the cap. Both are ceilings and not a prediction. The Act does not say how turnover in Singapore is worked out, so ask finance to show how they reached the figure.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 20(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 20(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M131",
+    "M132",
+    "M201"
+   ],
+   "support": [
+    {
+     "quote": "order the licensee to pay a financial penalty of an amount not exceeding the higher of the following amounts",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "10% of the licensee’s annual turnover in Singapore",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and continues, after the contravention or failure to comply, to provide the major foundational digital infrastructure service that is the subject of the major FDI licence",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-03",
+   "pre": "With Part 3 in force, a licensed cloud provider has not met a clause of IMDA's code of practice and has no waiver. The board wants the largest possible penalty for the risk register. IMDA has",
+   "a": "not yet issued a written direction about it",
+   "b": "already issued a written direction about it",
+   "post": ". Can the board record $100,000 as the maximum?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Penalties for breaking a code have no maximum at all, so any figure would be too low.",
+     "right": false,
+     "why_not": "Every financial penalty under the Act has a maximum; the doubt is about which one applies."
+    },
+    {
+     "text": "Codes have no legislative effect, so no figure should be recorded in either case.",
+     "right": false,
+     "why_not": "Licensees must comply with an applicable code, and IMDA can enforce it."
+    },
+    {
+     "text": "The Act's wording may allow the higher cap for the breach of the code itself.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Record the higher figure as possible, note that the point is open, and fix the breach first.",
+   "advice_b": null,
+   "law": "Under the Act, not yet in force at the end of 2026, breach of a direction is capped at $100,000. But the higher cap covers non-compliance with any provision of Part 3 that is not an offence, and Part 3 requires compliance with codes.",
+   "takeaway": "Until this is clear, do not promise the board the lower cap.",
+   "note": "No, it would be safer not to. The Act was not yet in force at the end of 2026, and how it will penalise a breach of a code is not settled. A failure to follow a written direction is capped at $100,000 ({1|Digital Infrastructure Act 2026 s 20(3)}). But the Act also says that licensees must comply with a code that applies to them ({2|s 16(8)}), and the higher cap covers non-compliance with any provision of Part 3 that is not an offence ({3|s 20(1)(b)}). So the breach of the code might itself attract the higher cap, with or without a direction. Record both figures, say why, and close the gap.",
+   "position": "cautious",
+   "open_note": "The Act does not say expressly which cap applies to breach of a code of practice. IMDA may enforce a code through a written direction, which has a lower cap, but the wording of the higher cap may also reach the breach itself.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 20(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(8)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 20(1)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M133",
+    "M084",
+    "M135",
+    "M131",
+    "M083",
+    "M088",
+    "M134"
+   ],
+   "support": [
+    {
+     "quote": "On the occurrence of a failure to comply mentioned in subsection (1)(d), the Authority may, instead of or in addition to taking any action under section 19(1) or (2)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "every licensee must comply with any code of practice that applies to the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "contravenes or fails to comply with any provision of this Part (other than section 15), which contravention of or non‑compliance with is not an offence under this Act",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "order the licensee to pay a financial penalty of an amount not exceeding the higher of the following amounts",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A code of practice has no legislative effect.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "licensees will be required to comply with the Codes and IMDA can take enforcement action if they do not",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "order the licensee to pay a financial penalty of an amount not exceeding $100,000",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-04",
+   "pre": "The Digital Infrastructure Act is in force. A DC licensee has seven days to report a new 5% controller. It is still finding out who the buyer's associates are, and applied in writing for an extension on",
+   "a": "day five",
+   "b": "day nine",
+   "post": ". Can IMDA grant the extension?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "IMDA may extend only if it decides within the seven days, so only an early request can succeed.",
+     "right": false,
+     "why_not": "IMDA may extend after the time has expired, provided the application was made before then."
+    },
+    {
+     "text": "IMDA can extend the time only if it was asked before the time ran out.",
+     "right": true
+    },
+    {
+     "text": "IMDA can extend at any time, but after day seven it must ask the Minister first.",
+     "right": false,
+     "why_not": "The Act gives the Minister no part in this kind of extension."
+    }
+   ],
+   "advice_a": "Yes, if there are good reasons. Report what you know now all the same, and send the rest when you have it.",
+   "advice_b": "Not under this rule, because the time has passed. Report at once with what you have, and explain the delay.",
+   "law": "Once in force, section 58 will let IMDA extend, for good reasons, the time for something a person is required to do under the Act. After the time has expired, it may do so only if the application was made before the expiry.",
+   "takeaway": "Ask for more time before the time is up.",
+   "note": "If you asked on day five, yes. Once in force, the Act will give a DC licensee 7 days after becoming aware of a new controller to report it ({1|Digital Infrastructure Act 2026 s 33}). If you cannot do something the Act requires in time, you may apply for longer ({2|s 58(1)}), and IMDA may agree for good reasons, even after day seven, if you applied before the time ran out ({3|s 58(3)}). If you asked on day nine, it is too late under that rule. Either way, report the buyer now and say what you are still checking.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 33",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 58(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr58-#pr58-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 58(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr58-#pr58-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M113",
+    "M221",
+    "M154",
+    "M114"
+   ],
+   "support": [
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is unable to do any thing that the person is required to do under this Act within the time specified for it may apply in writing to the Authority for an extension of time",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "only if the application by the person was made to the Authority before the expiry of the time sought to be extended",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-05",
+   "pre": "The Digital Infrastructure Act is in force. IMDA has made an appealable decision against a licensee, which wants to go straight to the Minister without first asking IMDA to reconsider. The decision is about",
+   "a": "a small change to a licence condition",
+   "b": "the revocation of its whole licence",
+   "post": ". Can it go straight to the Minister?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Minister hears appeals only against penalties, and neither decision is a penalty.",
+     "right": false,
+     "why_not": "Many kinds of decision can be appealed, including those on conditions and revocation."
+    },
+    {
+     "text": "Every appeal goes to the High Court first, and the Minister hears only what is left.",
+     "right": false,
+     "why_not": "The Act's route is reconsideration by IMDA and then an appeal to the Minister."
+    },
+    {
+     "text": "Only a decision that IMDA has reconsidered can be appealed to the Minister.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Ask IMDA to reconsider first, within the time stated in the decision, and ask it to suspend the decision meanwhile.",
+   "advice_b": null,
+   "law": "Once in force, the Act will allow an appeal to the Minister only against a decision that IMDA has affirmed, or substituted, after reconsideration. The Act has no direct route for urgent cases.",
+   "takeaway": "Reconsideration first, Minister second, however urgent.",
+   "note": "No, however serious the decision is. Once in force, the Act will let you appeal to the Minister only against a decision that IMDA has already reconsidered ({1|Digital Infrastructure Act 2026 s 45(1)}). The first step is to ask IMDA to reconsider, within the time the decision states, which is at most 14 days ({2|s 44(2)(b)}). What you can do about urgency is ask IMDA to suspend the decision while it looks again, because the request alone does not stop it from taking effect ({3|s 44(7)}). Send both requests on the first day. Write them so that they can be used again if you need to appeal to the Minister later.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 45(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 44(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr44-#pr44-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 44(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr44-#pr44-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M149",
+    "M146",
+    "M151"
+   ],
+   "support": [
+    {
+     "quote": "an initial appealable decision affirmed on reconsideration under section 44; or",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "being a time not later than 14 days after the appealable decision was given to the applicant",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "does not affect the operation of that decision or prevent the taking of action to implement that decision",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-06",
+   "pre": "The Digital Infrastructure Act is in force. IMDA has suspended a licence from next Monday and has not agreed to any delay. The licensee has already filed",
+   "a": "a request that IMDA reconsider",
+   "b": "an appeal to the Minister, after IMDA reconsidered",
+   "post": ". Can it carry on providing the service after Monday?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Neither step stops the decision from taking effect, unless the Act, IMDA or the Minister says so.",
+     "right": true
+    },
+    {
+     "text": "Filing gives a fixed 14 days' delay, and that period would already be over by Monday.",
+     "right": false,
+     "why_not": "Filing gives no automatic delay of any length."
+    },
+    {
+     "text": "A delay is available only to licensees that have paid the penalty first.",
+     "right": false,
+     "why_not": "The Act does not make payment a condition of a delay."
+    }
+   ],
+   "advice_a": "No, unless the suspension is itself put on hold. Ask for that at once, in writing, and plan to stop safely on Monday.",
+   "advice_b": null,
+   "law": "Once in force, the Act will provide that neither a reconsideration request nor an appeal affects the operation of a decision, unless the Act, or IMDA or the Minister in the particular case, provides otherwise.",
+   "takeaway": "An appeal does not press pause.",
+   "note": "No. Once in force, the Act will say that asking IMDA to reconsider does not affect the operation of the decision ({1|Digital Infrastructure Act 2026 s 44(7)}), and it says the same of an appeal to the Minister ({2|s 45(6)}). So the suspension takes effect on Monday unless someone with the power to do so puts it on hold. If you have asked IMDA to reconsider, ask IMDA. If you have appealed, ask the Minister. Do it today, explain what will happen to customers, and propose safeguards for the period. Work on a safe shutdown as well, because providing the service while suspended would make your position much worse.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 44(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr44-#pr44-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 45(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M151",
+    "M152",
+    "M140"
+   ],
+   "support": [
+    {
+     "quote": "does not affect the operation of that decision or prevent the taking of action to implement that decision",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "An appeal against an appealable decision does not affect the operation of that decision or prevent the taking of action to implement that decision",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "revoke, or suspend for a period not exceeding one year, a major FDI licence if the Authority is satisfied that there exists cause of sufficient gravity",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-07",
+   "pre": "The Digital Infrastructure Act is in force. An IMDA officer sends a cloud company a proper notice asking for customer documents. The only thing against disclosure is a contract that promises confidentiality. The company",
+   "a": "has no licence, and is asked whether its service is major",
+   "b": "is licensed, and is asked about its compliance",
+   "post": ". May it withhold them because of the contract?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Licensed companies may withhold, since IMDA already supervises them, but others must hand everything over.",
+     "right": false,
+     "why_not": "For a contract, the Act does the reverse."
+    },
+    {
+     "text": "The contract excuse is allowed at the first stage, and is taken away from licensees.",
+     "right": true
+    },
+    {
+     "text": "Unlicensed companies may ignore such notices, because IMDA has no power over them.",
+     "right": false,
+     "why_not": "Failing to comply without reasonable excuse while continuing the service is an offence."
+    }
+   ],
+   "advice_a": "Yes, for what the contract protects. Say so in your reply, answer everything else, and offer figures without names.",
+   "advice_b": "No. Hand them over with care and in good faith. That is not treated as breaking the contract.",
+   "law": "Once in force, the Act will excuse a person asked whether its service is major from disclosing what a contract protects. For a licensee asked about compliance, a contract is no excuse, but disclosure with reasonable care and in good faith is not treated as a breach.",
+   "takeaway": "A confidentiality clause helps before you are licensed, not after.",
+   "note": "If you have no licence and IMDA is asking whether your service is major, you may hold back what the contract protects. Once in force, the Act will say you are not obliged to disclose it ({1|Digital Infrastructure Act 2026 s 14(4)}). Answer the rest, because ignoring the notice without reasonable excuse while you carry on is an offence ({2|s 14(3)}). If you are licensed and it is asking about compliance, the contract is no excuse ({3|s 47(3)}). You are protected if you disclose with reasonable care and in good faith to comply with the notice ({4|s 47(4)}). Add wording to your customer contracts now that allows disclosure to regulators.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 14(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 14(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 47(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr47-#pr47-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 47(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr47-#pr47-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M034",
+    "M033",
+    "M155",
+    "M156",
+    "M032"
+   ],
+   "support": [
+    {
+     "quote": "is not obliged to disclose any information or document that is subject to any right, privilege or immunity conferred, or obligation or limitation imposed, by or under any law, contract or rules of professional conduct",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "without reasonable excuse, fails to comply with a notice given under subsection (2); and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the performance of a contractual obligation is not an excuse for not disclosing the document or information",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is not treated as being in breach of any contractual obligation mentioned in subsection (3) for doing or omitting to do any act",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for the purpose of ascertaining whether the service is a major foundational digital infrastructure service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-08",
+   "pre": "The Digital Infrastructure Act is in force. A company launches a new major cloud service with no licence. One of its directors, who did nothing about it,",
+   "a": "knew there was no licence",
+   "b": "did not know, but reasonably ought to have known",
+   "post": ". Could the director be guilty of an offence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Directors are guilty automatically whenever their company is, whatever they knew or did.",
+     "right": false,
+     "why_not": "The Act requires one of several kinds of involvement or fault."
+    },
+    {
+     "text": "Every director is presumed to know which licences the company holds, so ignorance is never in point.",
+     "right": false,
+     "why_not": "There is no such presumption; the test is what the director knew or ought reasonably to have known."
+    },
+    {
+     "text": "Failing to take all reasonable steps is enough where the person knew or ought to have known.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. The board should confirm the licence position now, record the steps taken, and stop or license the service.",
+   "advice_b": null,
+   "law": "Once in force, the Act will make an officer guilty of the corporation's offence if, among other grounds, the officer knew or ought reasonably to have known of it and failed to take all reasonable steps to prevent or stop it.",
+   "takeaway": "Not asking is no defence for a director.",
+   "note": "Yes, in either case. Once in force, the Act will make it an offence for the company to provide a major service without a licence ({1|Digital Infrastructure Act 2026 s 7(2)}). An officer is guilty as well if they knew or ought reasonably to have known of the offence and failed to take all reasonable steps to prevent or stop it ({2|s 54(2)}). So a director who did not know is still exposed if they should have asked. The best protection is a short paper trail. Put the licence question on the board's agenda, get a written answer, and follow it up until the service is licensed or stopped.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 7(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 54(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr54-#pr54-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M012",
+    "M159",
+    "M011"
+   ],
+   "support": [
+    {
+     "quote": "shall be liable on conviction to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues after conviction",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "knew or ought reasonably to have known that the offence by the corporation (or an offence of the same type) would be or is being committed, and failed to take all reasonable steps to prevent or stop the commission of that offence",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "unless the person has in force a major FDI licence granted under section 8 that entitles the person to provide the service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-09",
+   "pre": "The Digital Infrastructure Act is in force. IMDA officers arrive unannounced at a licensee's data centre to check its compliance. The licensee does not agree to let them in. The officers have",
+   "a": "a Magistrate's warrant to enter",
+   "b": "a letter from IMDA, but no warrant",
+   "post": ". Can they come in?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A letter lets officers in only during office hours, and a warrant is needed at night.",
+     "right": false,
+     "why_not": "The Act makes no such distinction; it asks for consent or a warrant."
+    },
+    {
+     "text": "Without the occupier's consent, officers need a warrant to enter.",
+     "right": true
+    },
+    {
+     "text": "Without a warrant, officers may enter a licensed site only after 14 days' written notice.",
+     "right": false,
+     "why_not": "The Act sets no notice period; it requires consent or a warrant."
+    }
+   ],
+   "advice_a": "Yes. Check the warrant, let them in, go with them, and keep a list of what they copy or take.",
+   "advice_b": "Not without your consent. Think before refusing, though. Agreeing the scope of a visit is often the better course.",
+   "law": "Once in force, the Act will let an authorised officer enter a licensee's premises only with the occupier's consent or under a Magistrate's warrant. Searching or seizing requires a warrant.",
+   "takeaway": "Consent or a warrant: ask which one the officers rely on.",
+   "note": "Ask what they are relying on. Once in force, the Act will allow officers to enter only with the occupier's consent or under a Magistrate's warrant ({1|Digital Infrastructure Act 2026 s 48(3)(a)}). With a warrant, let them in, stay with them, and record what they copy or take. With only a letter, you may refuse. Refusing is rarely the end of it, since officers can apply for a warrant. You could agree to an inspection with a clear scope, since a search still needs a warrant ({2|s 48(3)(b)}). Give the front desk a one-page instruction now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 48(3)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr48-#pr48-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 48(3)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr48-#pr48-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M157",
+    "M204"
+   ],
+   "support": [
+    {
+     "quote": "with the consent of the occupier; or",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "to search any premises unless the search is made under a warrant of a Magistrate’s Court",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-10",
+   "pre": "With Part 3 in force, IMDA serves a notice on a licensed cloud provider saying what it intends to do about a breach, and when. The notice proposes",
+   "a": "a financial penalty",
+   "b": "a suspension of the licence",
+   "post": ". Does the Act guarantee at least 21 days before the order can be made?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The time is 21 days in every case, but a suspension starts from the breach and not from the notice.",
+     "right": false,
+     "why_not": "Suspension has its own process, with a different period."
+    },
+    {
+     "text": "Suspension needs no notice at all, because the public must be protected at once.",
+     "right": false,
+     "why_not": "The Act requires written notice before a suspension as well."
+    },
+    {
+     "text": "Penalties have a 21-day minimum, while a suspension can be ordered once the licensee has had a hearing.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Send your representations before the date in the notice, with evidence of what you have fixed.",
+   "advice_b": "No. Prepare your case at once, because an order can follow quickly once you have been heard. It would take effect no earlier than 14 days after service.",
+   "law": "Once in force, the Act will allow a penalty order no earlier than 21 days after the notice. For suspension, IMDA must not act within 14 days of the notice unless the licensee has had an opportunity to be heard.",
+   "takeaway": "Read what the notice proposes, then count the days.",
+   "note": "For a financial penalty, yes. Once in force, the Act will not let IMDA fix a date earlier than 21 days after its notice ({1|Digital Infrastructure Act 2026 s 21(3)}), and you can make representations until that date ({2|s 21(4)}). For a suspension, no. IMDA must not act in the first 14 days unless you have been given the opportunity to be heard ({3|s 19(4)}), so an early hearing can bring an early order. The order then takes effect no sooner than 14 days after it is served on you ({4|s 19(6)}). Either way, start on day one. Gather the facts, fix what you can, and tell IMDA what you have done.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 21(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 21(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 19(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 19(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M138",
+    "M202",
+    "M139",
+    "M203",
+    "M140"
+   ],
+   "support": [
+    {
+     "quote": "must not be earlier than 21 days after the date of the written notice in subsection (2)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "The licensee may make representations to the Authority at any time before the date mentioned in subsection (2)(b).",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "unless the licensee is given an opportunity to be heard, whether in person or by a representative and whether in writing or otherwise",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "being a date not earlier than 14 days after the service of the notice of the order on the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "revoke, or suspend for a period not exceeding one year, a major FDI licence if the Authority is satisfied that there exists cause of sufficient gravity",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-enforce-11",
+   "pre": "The Digital Infrastructure Act is in force. IMDA has published a notice about its resilience code, and a licensee thinks a clause it brings in is unworkable. The notice is about",
+   "a": "a new code",
+   "b": "an amendment to an existing code",
+   "post": ". Can the licensee formally ask IMDA to reconsider?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Issuing, approving and amending a code are all decisions that can be reconsidered and appealed.",
+     "right": true
+    },
+    {
+     "text": "Codes can be challenged only by a trade body, and either notice would be open to one.",
+     "right": false,
+     "why_not": "The Act does not reserve the right for trade bodies."
+    },
+    {
+     "text": "A code can be challenged only after a licensee has been penalised for breaking it.",
+     "right": false,
+     "why_not": "The decision to issue or amend the code can itself be challenged."
+    }
+   ],
+   "advice_a": "Yes. File within the time stated, which is at most 14 days after the notice is published, and ask for a waiver at the same time.",
+   "advice_b": null,
+   "law": "Once in force, the Act will make the issue, approval or amendment of a code an appealable decision. A request to reconsider must be made within the stated time, at most 14 days, counted from publication of the notice.",
+   "takeaway": "A new code can be challenged, but only in the first two weeks.",
+   "note": "Yes, whether the code is new or amended. Once in force, the Act will treat the issue, approval or amendment of a code as a decision that you can ask IMDA to reconsider ({1|Digital Infrastructure Act 2026 s 43}). You have at most 14 days ({2|s 44(2)(b)}), and for a code they run from the publication of the notice ({3|s 44(8)}), not from the day you first read it. So have someone check IMDA's notices every week. Ask for a waiver of the clause as well ({4|s 16(9)}), because asking for reconsideration does not put the clause on hold. The best time to speak up is earlier, when IMDA consults on a draft.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 43",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr43-#pr43-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 44(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr44-#pr44-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 44(8)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr44-#pr44-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(9)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M148",
+    "M146",
+    "M147",
+    "M085",
+    "M151"
+   ],
+   "support": [
+    {
+     "quote": "the issue, approval or amendment of a code of practice under section 16 or 37",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "being a time not later than 14 days after the appealable decision was given to the applicant",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a reference to the publication of the notice of the issue, approval or amendment (as the case may be) of the code of practice",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "waive the application to a licensee of any code of practice, or any part of it",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "does not affect the operation of that decision or prevent the taking of action to implement that decision",
+     "from": "dia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

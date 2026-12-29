@@ -1,0 +1,434 @@
+{
+ "topic": "europe",
+ "title": "One breach, Singapore and Europe",
+ "blurb": "The same breach measured against the PDPA and the GDPR.",
+ "questions": [
+  {
+   "id": "incident-europe-01",
+   "pre": "A hacker copies the names, home addresses and order histories of 100 customers of a Singapore online shop. Nothing else was taken, and the data can be read. The shop sells to people in both countries, but these 100 all live in",
+   "a": "Singapore",
+   "b": "Germany",
+   "post": ". Must it notify a data protection authority?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The EU asks if any risk is likely. Singapore asks for significant harm or 500 people.",
+     "right": true
+    },
+    {
+     "text": "The GDPR applies only from 100 people upwards, and the PDPA only from 500.",
+     "right": false,
+     "why_not": "Neither law works that way. In Singapore, 500 is only one of two tests, and the GDPR asks about risk."
+    },
+    {
+     "text": "Home addresses are on Singapore's list of harmful data only when the person lives abroad.",
+     "right": false,
+     "why_not": "They are not on the list. The person's country makes no difference."
+    }
+   ],
+   "advice_a": "Tell it probably not. Check that nothing taken is on the prescribed list and that no other significant harm is likely, then record the assessment and the reasons.",
+   "advice_b": "Tell it yes. Plan to notify the German authority within 72 hours of becoming aware, unless German advice is that a risk to people is unlikely.",
+   "law": "PDPA s 26B(1): a breach is notifiable if significant harm is likely or the scale is significant (500 people). GDPR Article 33(1): notify unless a risk to people is unlikely.",
+   "takeaway": "A breach too small for the PDPC can still be reportable in Europe.",
+   "note": "Sort the 100 by country before you decide that this is too small to report. In Singapore a breach is notifiable if significant harm is likely ({1}) or if it reaches 500 people ({2}). Names, addresses and orders do not normally get there. The GDPR starts from the other end. You notify within 72 hours unless a risk to people is unlikely ({3|GDPR Article 33(1)}), and there is no minimum number. A hacker holding home addresses is hard to describe as no risk. Take German advice quickly, since the clock is already running.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26B(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26B-#pr26B-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "GDPR Article 33(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q004",
+    "Q015",
+    "Q021",
+    "Q075",
+    "Q082"
+   ],
+   "support": [
+    {
+     "quote": "results in, or is likely to result in, significant harm to an affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "the individual’s full name or alias or identification number, and any of the personal data or classes of personal data relating to the individual set out in Part 1 of the Schedule",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-europe-02",
+   "pre": "A laptop is stolen with 900 local customers' records on it. The files are strongly encrypted, the key is safe and there is a full backup. The laptop belongs to",
+   "a": "a Singapore company",
+   "b": "the German subsidiary of a Singapore company",
+   "post": ". Must the owner notify its local data protection authority?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPC must hear of a breach of this size even if encryption protects it.",
+     "right": true
+    },
+    {
+     "text": "Singapore law does not recognise encryption as a protection.",
+     "right": false,
+     "why_not": "It does, but only as a reason not to write to the individuals."
+    },
+    {
+     "text": "Under the GDPR, the theft of a laptop does not count as a personal data breach.",
+     "right": false,
+     "why_not": "It does count. It may not need notifying because a risk to people is unlikely."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify the PDPC within three calendar days after assessing the breach. It can explain that encryption makes harm unlikely, and so customers may not need to be told.",
+   "advice_b": "Tell it probably not. Take German advice, keep a full record of the breach and the reasons, and look again if the key turns out to be exposed.",
+   "law": "PDPA s 26B and reg 4: 500 or more people is notifiable to the PDPC. The EDPB's view is that properly encrypted, backed-up data may not need notifying to an EU authority.",
+   "takeaway": "In Singapore, encryption can spare the customers' letters. In the EU, it can spare the report.",
+   "note": "Encryption helps you in both places, but not in the same way. In Singapore, 900 people is a significant scale, so the PDPC must be told whatever the protection ({1}). The encryption matters at the next step, because you need not write to customers if it makes significant harm unlikely ({2}). EU regulators say that properly encrypted data may not need to be notified at all ({3|EDPB Guidelines 9/2022 para 78}). That holds only while the key is safe. Even then you must document the breach ({4|GDPR Article 33(5)}), so write down your reasons.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "EDPB Guidelines 9/2022 para 78",
+     "url": "https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR Article 33(5)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q012",
+    "Q015",
+    "Q079",
+    "Q092"
+   ],
+   "support": [
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "had implemented, prior to the occurrence of the notifiable data breach, any technological measure that renders it unlikely",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "a confidentiality breach involving properly encrypted personal data may not need to be notified to the supervisory authority",
+     "from": "edpb_guidelines_9_2022.txt"
+    },
+    {
+     "quote": "The controller shall document any personal data breaches, comprising the facts relating to the personal data breach, its effects and the remedial action taken.",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-europe-03",
+   "pre": "A Singapore hotel-booking site has customers in Germany, France and Italy. A breach puts all of them at risk. The GDPR applies to the site. In the EU it has",
+   "a": "only an appointed representative in Berlin",
+   "b": "one branch, in Berlin, which runs its European bookings",
+   "post": ". Can it file once, with the Berlin authority?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A single lead authority needs an EU establishment. A representative is not one.",
+     "right": true
+    },
+    {
+     "text": "A representative may deal only with customers who live in the same city or state.",
+     "right": false,
+     "why_not": "Its location is not the point. A representative does not give the site a lead authority."
+    },
+    {
+     "text": "With a branch in Berlin, only the German customers have to be included in the report.",
+     "right": false,
+     "why_not": "All of them have to be included. The lead authority deals with the breach as a whole."
+    }
+   ],
+   "advice_a": "Tell it no. Prepare to notify the authority in every EU country where affected customers live, each within 72 hours of becoming aware, and take local advice on each filing.",
+   "advice_b": "Tell it yes, on these facts. File with the Berlin authority within 72 hours, name the other countries affected, and have a German adviser confirm that it is the lead authority.",
+   "law": "GDPR Article 56(1): the authority of a company's main or single establishment leads on cross-border processing. The EDPB's view is that a representative does not bring this system into play.",
+   "takeaway": "No EU establishment means no single EU filing.",
+   "note": "Find out what the Berlin office really is. If it is a real branch that handles the bookings, its authority can lead for the whole breach ({1|GDPR Article 56(1)}), and you file there. If it is only a representative, EU regulators say that every authority where affected people live must be notified ({2|EDPB Guidelines 9/2022 para 73}). For you that means Germany, France and Italy, all inside the same 72 hours ({3|GDPR Article 33(1)}). Settle this before any breach, and keep the three contacts and forms in your response plan.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR Article 56(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_56",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 9/2022 para 73",
+     "url": "https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf#page=18",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR Article 33(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q075",
+    "Q083",
+    "Q084",
+    "Q091"
+   ],
+   "support": [
+    {
+     "quote": "the supervisory authority of the main establishment or of the single establishment of the controller or processor shall be competent to act as lead supervisory authority",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "the breach will need to be notified to every supervisory authority for which affected data subjects reside in their Member State",
+     "from": "edpb_guidelines_9_2022.txt"
+    },
+    {
+     "quote": "not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "in the context of the activities of a single establishment of a controller or processor in the Union but which substantially affects or is likely to substantially affect data subjects in more than one Member State",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-europe-04",
+   "pre": "A Singapore company knows that its customers' medical details were stolen. The deadline is today, and it still doesn't know how many people are affected. The deadline is that of",
+   "a": "the PDPC",
+   "b": "the German data protection authority",
+   "post": ". Should it file now with the facts it has?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both laws accept a first notice built on what is known at the time.",
+     "right": true
+    },
+    {
+     "text": "The number of people does not matter to either authority when the data is medical.",
+     "right": false,
+     "why_not": "Both ask for it. It can follow once it is known."
+    },
+    {
+     "text": "Both authorities work out the number themselves once a notice has come in.",
+     "right": false,
+     "why_not": "The company has to find the number and send it."
+    }
+   ],
+   "advice_a": "Tell it yes. File today, give an estimate and say that it is one, list what is still being checked, and send the rest as soon as it is known.",
+   "advice_b": null,
+   "law": "PDPA s 26D(3): the notice reflects the organisation's knowledge and belief at the time. GDPR Article 33(4): information may be given in phases without undue further delay.",
+   "takeaway": "File on time with gaps, then fill them.",
+   "note": "File today and be open about the gaps. For the PDPC, a notice gives the best of your knowledge and belief at the time ({1}), and the actual number can follow when you have it ({2|Key Concepts Guidelines para 20.21}). The GDPR lets you give information in phases, without undue further delay ({3|GDPR Article 33(4)}). EU regulators recommend that the first notice says more is coming ({4|EDPB Guidelines 9/2022 para 57}). Mark every estimate as an estimate. That way a later correction reads as an update and not as a change of story.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.21",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=142",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR Article 33(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 9/2022 para 57",
+     "url": "https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf#page=15",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q007",
+    "Q017",
+    "Q027",
+    "Q078",
+    "Q090"
+   ],
+   "support": [
+    {
+     "quote": "must contain, to the best of the knowledge and belief of the organisation at the time it notifies the Commission or affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "may subsequently update the Commission of the actual number of affected individuals when it is established",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "the information may be provided in phases without undue further delay",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "the controller should also inform the supervisory authority if the controller does not yet have all the required information",
+     "from": "edpb_guidelines_9_2022.txt"
+    },
+    {
+     "quote": "the number of affected individuals affected by the notifiable data breach",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-europe-05",
+   "pre": "A Singapore company realises that it has missed the deadline to report a serious breach to",
+   "a": "the PDPC",
+   "b": "the French data protection authority",
+   "post": " by six days. A manager suggests saying nothing now and waiting to see whether anyone asks. Is that wise?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A late notice is still due under both laws, with reasons.",
+     "right": true
+    },
+    {
+     "text": "The time limit starts again when the mistake is noticed, so a notice today is on time.",
+     "right": false,
+     "why_not": "It does not start again. The notice is late and must say why."
+    },
+    {
+     "text": "Both authorities drop any penalty if a company owns up within a week.",
+     "right": false,
+     "why_not": "Neither law promises that. The company should file because the notice is still due."
+    }
+   ],
+   "advice_a": "Tell it no. File today, set out honestly why the notice is late, attach the evidence, and fix the step in the process that failed.",
+   "advice_b": null,
+   "law": "Data Breach Regulations reg 5(2): a late notice must give reasons and any supporting evidence. GDPR Article 33(1): a notice after 72 hours must be accompanied by reasons for the delay.",
+   "takeaway": "Late and explained is far better than silent.",
+   "note": "File today. Neither law treats a missed deadline as the end of the matter. In Singapore, a late notice must give the reasons and any supporting evidence ({1|Data Breach Regulations reg 5(2)}). The GDPR likewise requires reasons for the delay when a notice comes after 72 hours ({2|GDPR Article 33(1)}). Waiting to be asked turns a late notice into a decision not to notify, which is much harder to defend. Build the explanation from emails and logs, and take French advice if the filing is going to France.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Data Breach Regulations 2021 reg 5(2)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "GDPR Article 33(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q018",
+    "Q075",
+    "Q076"
+   ],
+   "support": [
+    {
+     "quote": "must additionally specify the reasons for the late notification and include any supporting evidence",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "Where the notification to the supervisory authority is not made within 72 hours, it shall be accompanied by reasons for the delay.",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-europe-06",
+   "pre": "A Singapore shop covered by both the PDPA and the GDPR looks into a small data breach. It decides that no regulator needs to be told. The customers affected live in",
+   "a": "Singapore",
+   "b": "Germany",
+   "post": ". Should it keep a written record of the breach and its reasons?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A decision not to notify has to be documented, for the PDPC and under the GDPR where it applies.",
+     "right": true
+    },
+    {
+     "text": "A written record makes up for a notice that should have been given.",
+     "right": false,
+     "why_not": "It does not. If a notice was due, it is still due."
+    },
+    {
+     "text": "The record must be sent to the regulator each year in place of a notice.",
+     "right": false,
+     "why_not": "Neither law sets up a yearly filing. The record is kept ready in case it is asked for."
+    }
+   ],
+   "advice_a": "Tell it yes. Keep a dated note of what happened, who was affected, how the decision was reached and what was fixed.",
+   "advice_b": null,
+   "law": "GDPR Article 33(5): the controller documents every personal data breach. The PDPC expects an organisation to document all the steps it takes in assessing a breach.",
+   "takeaway": "If you decide not to report, write down why.",
+   "note": "Yes, write it down while the facts are fresh. Where the GDPR applies, you must document any personal data breach, with its effects and what you did about it ({1|GDPR Article 33(5)}). That covers breaches you did not have to report. The PDPC expects you to document all the steps taken in assessing a breach ({2|Key Concepts Guidelines para 20.5}). A single page will usually do for a small one. If the breach turns out to be bigger than you thought, that page shows that you acted sensibly on what you knew.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR Article 33(5)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.5",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=130",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q024",
+    "Q079"
+   ],
+   "support": [
+    {
+     "quote": "The controller shall document any personal data breaches, comprising the facts relating to the personal data breach, its effects and the remedial action taken.",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "the organisation must document all steps taken in assessing the data breach",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  }
+ ]
+}

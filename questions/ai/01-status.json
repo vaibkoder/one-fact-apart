@@ -1,0 +1,429 @@
+{
+ "topic": "status",
+ "title": "Binding or voluntary?",
+ "blurb": "Which AI documents bind a company, and which only advise it.",
+ "questions": [
+  {
+   "id": "ai-status-01",
+   "pre": "A retailer launches an AI shopping chatbot. Relying on express consent, it collects customers' contact details through the chat. Nothing it shows them says",
+   "a": "how to report a wrong answer",
+   "b": "why their details are being collected",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Chatbot notices are compulsory only where personal data is collected during the conversation itself.",
+     "right": false,
+     "why_not": "No chatbot notice is compulsory as such. The PDPA duty follows personal data, however it is collected."
+    },
+    {
+     "text": "One gap breaks a statutory notice duty, while the other falls short of voluntary guidelines.",
+     "right": true
+    },
+    {
+     "text": "Reporting channels are compulsory for chatbots, but a purpose notice can wait until the data is used.",
+     "right": false,
+     "why_not": "It is the other way round. The purpose must be given on or before collection."
+    }
+   ],
+   "advice_a": "Add a way to report problems, as good practice. IMDA's voluntary guidelines encourage it, but leaving it out does not by itself break the law.",
+   "advice_b": "Fix this before collecting anything more. Without notice of the purpose, the customers have not validly consented to the collection.",
+   "law": "Under the PDPA, an organisation relying on consent must state its purposes on or before collection. Without that, consent has not been given. IMDA's chatbot guidelines, which encourage telling users how to report issues, are voluntary and impose no obligations.",
+   "takeaway": "Ask first whether the rule is a statute or an encouragement.",
+   "note": "Deal first with whatever a statute requires. If customers are not told why their details are collected, stop collecting until they are, because you must give the purpose on or before collection ({1}) and there is no consent without it ({2}). If the only gap is how to report a wrong answer, add a reporting channel as good practice. IMDA's guidelines encourage it, but they are voluntary and impose no obligations ({3|Chatbot Transparency Guidelines, Introduction}). Leaving it out does not by itself break the law.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 20(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 14(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, Introduction, objectives",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I008",
+    "I009",
+    "I003",
+    "I010"
+   ],
+   "support": [
+    {
+     "quote": "the purposes for the collection, use or disclosure of the personal data (as the case may be) on or before collecting the personal data",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "the individual has been provided with the information required under section 20",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "These guidelines are voluntary and do not impose obligations.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "Users should be able to easily identify the right channel to report an issue, understand what types of issues they can raise, and know how their report will be acknowledged and followed up.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-status-02",
+   "pre": "An audit finds that a property agency's generative AI chatbot departs in several ways from",
+   "a": "IMDA's chatbot transparency guidelines",
+   "b": "the PDPC's generative AI guidelines",
+   "post": ". The agency asks whether the departure is, by itself, a breach of the law.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both documents were issued by public authorities, so departing from either is itself a breach.",
+     "right": false,
+     "why_not": "Neither document binds anyone, whoever issued it."
+    },
+    {
+     "text": "Both documents address only companies that build AI models, so an agency cannot depart from them.",
+     "right": false,
+     "why_not": "Both also speak to organisations that deploy AI systems."
+    },
+    {
+     "text": "Neither document is legally binding, so any breach has to be found in the PDPA or another rule of law.",
+     "right": true
+    }
+   ],
+   "advice_a": "Say that it is not. Then check what the agency actually did against the PDPA and any other law that applies, because those duties do bind it.",
+   "advice_b": null,
+   "law": "The PDPC's Generative AI Guidelines say they are advisory and not legally binding, and that the PDPA prevails over them. IMDA's chatbot guidelines say they are voluntary and impose no obligations. Neither affects duties under other laws.",
+   "takeaway": "Guidelines tell you how to comply. Only the law can be breached.",
+   "note": "The departure is not, by itself, a breach of the law. The PDPC's guidelines say that they are advisory and not legally binding ({1|Generative AI Guidelines, para 1.5}), and IMDA's say that they are voluntary and impose no obligations ({2|Chatbot Transparency Guidelines, Introduction}). Do not stop there, though. Check what you actually did against the PDPA and any other law that applies, because the voluntary guidelines leave those duties untouched ({3|Chatbot Transparency Guidelines, footnote 3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Generative AI Guidelines, para 1.5",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, Introduction, objectives",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, footnote 3",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I001",
+    "I003",
+    "I004",
+    "I002",
+    "I058",
+    "I109"
+   ],
+   "support": [
+    {
+     "quote": "The Guidelines are advisory in nature, are not legally binding on the Commission or on any other party, and do not constitute legal advice.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "These guidelines are voluntary and do not impose obligations.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "these voluntary guidelines do not replace, modify or otherwise affect any obligations that may apply under other laws, regulations, or sector-specific requirements.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "The provisions of the PDPA and any subsidiary legislation will prevail over these Guidelines in the event of any inconsistency.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "System Deployers bear primary responsibility for ensuring that the Generative AI Systems they have chosen to use can meet their obligations under the PDPA.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "are primarily responsible for providing transparency to the end-users.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-status-03",
+   "pre": "Patient records leak from a clinic chain's AI scheduling tool because access to it was left open. Before the leak, the chain had",
+   "a": "adopted the Model AI Governance Framework",
+   "b": "never looked at the Model AI Governance Framework",
+   "post": ". Does the PDPA's security duty apply in full?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The framework is voluntary, and adopting it does not excuse anyone from what the law requires.",
+     "right": true
+    },
+    {
+     "text": "The duty falls on the tool's vendor, so the chain's own steps do not matter.",
+     "right": false,
+     "why_not": "An organisation must protect personal data in its possession or under its control."
+    },
+    {
+     "text": "The framework is only for companies that build AI models, so a clinic could not adopt it.",
+     "right": false,
+     "why_not": "It is written for organisations that deploy AI."
+    }
+   ],
+   "advice_a": "Treat the duty as applying in full. Show what safeguards were actually in place, and use any framework records only as supporting evidence.",
+   "advice_b": null,
+   "law": "Section 24 of the PDPA requires reasonable security arrangements for personal data in an organisation's possession or control. The voluntary 2020 framework says that adopting it does not absolve organisations from the law, though it helps them show accountability-based practices.",
+   "takeaway": "A framework can support your evidence but cannot replace compliance.",
+   "note": "The security duty applies to you in full either way. You must protect the personal data you hold or control by making reasonable security arrangements ({1}). The Model Framework is voluntary and says in terms that adopting it does not absolve you from the law ({2|Model Framework, para 2.12}). It can still help, because records of what you did under it can show accountable practices. What counts is the safeguards that were really in place when access was left open.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Model AI Governance Framework (2020), para 2.12",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/AI/SGModelAIGovFramework2.pdf#page=17",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I061",
+    "I005",
+    "I006"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "Adopting this voluntary Model Framework will not absolve organisations from compliance with current laws and regulations.",
+     "from": "pdpc_mgf_2020.txt"
+    },
+    {
+     "quote": "adopting it will assist organisations in demonstrating that they had implemented accountability-based practices in data management and protection",
+     "from": "pdpc_mgf_2020.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-status-04",
+   "pre": "An electronics retailer's sales chatbot falls well short of IMDA's voluntary chatbot guidelines. The retailer's website",
+   "a": "does not mention those guidelines",
+   "b": "tells shoppers that the chatbot meets them",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A public statement registers the retailer with IMDA and brings the chatbot under its supervision.",
+     "right": false,
+     "why_not": "There is no such registration, and the guidelines impose no obligations."
+    },
+    {
+     "text": "Falling short is no breach, but wrongly telling shoppers otherwise is a false claim.",
+     "right": true
+    },
+    {
+     "text": "A public statement forms a contract with every visitor to follow the guidelines from then on.",
+     "right": false,
+     "why_not": "The exposure here is for a false claim, not for breaking a contract with visitors."
+    }
+   ],
+   "advice_a": "Improve the chatbot's disclosures if you can. Falling short of voluntary guidelines is not by itself a breach of the law.",
+   "advice_b": "Take the statement down or make it true now. A false claim made to consumers in connection with your sales can be an unfair practice, and affected buyers may sue.",
+   "law": "IMDA's chatbot guidelines are voluntary. Under the Consumer Protection (Fair Trading) Act, it is an unfair practice for a supplier, in relation to a consumer transaction, to make a false claim or do anything that might reasonably mislead a consumer.",
+   "takeaway": "Voluntary standards bite when you claim to meet them.",
+   "note": "Take the statement down, or make it true, if your website says that the chatbot meets the guidelines when it does not. In relation to a consumer transaction, a false claim is an unfair practice ({1|Fair Trading Act s 4}), and a consumer who entered a transaction involving that practice may sue you ({2|section 6}). If your website does not mention the guidelines, falling short of them is not by itself a breach, because they are voluntary ({3|Chatbot Transparency Guidelines, Introduction}). Improving the chatbot's disclosures is still worthwhile.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Consumer Protection (Fair Trading) Act s 4",
+     "url": "https://sso.agc.gov.sg/Act/CPFTA2003?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Consumer Protection (Fair Trading) Act s 6",
+     "url": "https://sso.agc.gov.sg/Act/CPFTA2003?ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, Introduction, objectives",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I011",
+    "I012",
+    "I003"
+   ],
+   "support": [
+    {
+     "quote": "to do or say anything, or omit to do or say anything, if as a result a consumer might reasonably be deceived or misled; (b) to make a false claim",
+     "from": "cpfta_extracts.txt"
+    },
+    {
+     "quote": "A consumer who has entered a consumer transaction involving an unfair practice may commence an action in a court of competent jurisdiction against the supplier.",
+     "from": "cpfta_extracts.txt"
+    },
+    {
+     "quote": "These guidelines are voluntary and do not impose obligations.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-status-05",
+   "pre": "A furniture shop advertises its sofas with AI-generated pictures. The pictures show the real sofas accurately. They are",
+   "a": "labelled as AI-generated",
+   "b": "not labelled as AI-generated",
+   "post": ". May the shop run the advertisements?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Labels are required for AI-generated video and sound, and these are only still pictures.",
+     "right": false,
+     "why_not": "No general labelling rule exists for product advertisements in any of these forms."
+    },
+    {
+     "text": "An accurate AI picture is legally a photograph, which meets the labelling duty without more.",
+     "right": false,
+     "why_not": "There is no such duty to meet, and no such rule about photographs."
+    },
+    {
+     "text": "Accuracy is what the consumer law tests, and no general rule requires a label on AI pictures.",
+     "right": true
+    }
+   ],
+   "advice_a": "Run them, after checking each picture against the actual sofa. Labelling is a choice here and not a legal duty.",
+   "advice_b": null,
+   "law": "The Consumer Protection (Fair Trading) Act covers false or misleading claims, whether or not AI-generated. In November 2025 the Government had no plans for labelling rules on AI-generated product content. In August 2026 it said it would assess whether standards such as watermarking should be mandated.",
+   "takeaway": "For product pictures, check the truth before the label.",
+   "note": "You may run the advertisements with or without a label, as long as the pictures are accurate. The consumer law asks whether a claim is false or might mislead a consumer ({1|Fair Trading Act s 4}), and it applies whether or not AI made the picture. The Government has said that it had no plans for labelling rules on AI-generated product content ({2|written answer, 6 November 2025}). Watch for change, because it has also said that it will assess whether standards such as watermarking should be mandated ({3|written answer, 5 August 2026}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Consumer Protection (Fair Trading) Act s 4",
+     "url": "https://sso.agc.gov.sg/Act/CPFTA2003?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "MTI written answer on AI product images, 6 November 2025",
+     "url": "https://telescope.gov.sg/transcript/27285",
+     "kind": "other"
+    },
+    {
+     "label": "MDDI written answer on AI labelling, 5 August 2026",
+     "url": "https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-24137",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "I011",
+    "I014",
+    "I015",
+    "I013"
+   ],
+   "support": [
+    {
+     "quote": "to do or say anything, or omit to do or say anything, if as a result a consumer might reasonably be deceived or misled; (b) to make a false claim",
+     "from": "cpfta_extracts.txt"
+    },
+    {
+     "quote": "There are currently no plans to introduce specific disclosure requirements or labelling standards for AI-generated content of products and services.",
+     "from": "hansard_ai_advertising_2025.txt"
+    },
+    {
+     "quote": "We will also keep track of the maturity of technical standards, such as watermarking and digital provenance approaches, and assess if they should be mandated.",
+     "from": "hansard_labelling_2026.txt"
+    },
+    {
+     "quote": "protects consumers against businesses that make misleading or false claims about their products or services, whether or not they are AI-generated.",
+     "from": "hansard_ai_advertising_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-status-06",
+   "pre": "A logistics company's AI agent goes beyond its instructions. It",
+   "a": "emails customers' personal data to a stranger",
+   "b": "tries to open a customer database but is blocked",
+   "post": ". The company asks whether it has a legal duty to assess or report the incident.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Existing duties attach to actual breaches, and a blocked attempt may not amount to one.",
+     "right": true
+    },
+    {
+     "text": "Singapore's AI incident law covers completed acts and leaves out attempts that were stopped.",
+     "right": false,
+     "why_not": "There is no such law. The Government is still studying AI incident reporting."
+    },
+    {
+     "text": "Email leaks fall under the reporting rules, while databases are covered only by voluntary frameworks.",
+     "right": false,
+     "why_not": "The duty concerns personal data, wherever it is kept."
+    }
+   ],
+   "advice_a": "Assess promptly whether this is a notifiable data breach, as the PDPA requires. It makes no difference that an AI agent caused it.",
+   "advice_b": "Log the attempt, find the cause and tighten the controls. If no data was reached, it may fall outside existing reporting duties, but check the cybersecurity and sector rules that apply to you.",
+   "law": "Under the PDPA, an organisation with reason to believe a data breach has occurred must assess whether it is notifiable. The Government says existing reporting duties apply whether or not AI contributed, that near misses may fall outside them, and that it is studying further reporting.",
+   "takeaway": "An AI near miss may fall outside today's reporting duties.",
+   "note": "If the agent emailed customers' data to a stranger, assess promptly whether the breach is notifiable, because the PDPA requires that once you have reason to believe a data breach has occurred ({1}). It makes no difference that an AI agent was the cause. If the agent was blocked and reached nothing, the near miss may fall outside existing reporting duties, and the Government is studying whether to add more ({2|written answer, 4 November 2026}). Log it, tighten the controls and check the cybersecurity and sector rules that apply to you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI written answer on AI incidents, 4 November 2026",
+     "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-reporting-of-serious-and-near-miss-incidents-involving-autonomous-ai-systems/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "I019",
+    "I018",
+    "I016",
+    "I017"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "IMDA and CSA are therefore studying how to strengthen the reporting of serious AI-related incidents, including whether additional reporting or information-sharing arrangements are needed.",
+     "from": "mddi_pq_ai_incidents_2026.txt"
+    },
+    {
+     "quote": "These requirements apply regardless of whether AI contributed to the incident.",
+     "from": "mddi_pq_ai_incidents_2026.txt"
+    },
+    {
+     "quote": "Such incidents may fall outside existing reporting thresholds, particularly when they do not result in reportable harm.",
+     "from": "mddi_pq_ai_incidents_2026.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "topic": "defences",
+ "title": "Uses the owner cannot stop",
+ "blurb": "Own names, plain description, comparisons, genuine imports and earlier users.",
+ "questions": [
+  {
+   "id": "trademarks-defences-01",
+   "pre": "Tan Brothers Lighting Pte Ltd chose its name honestly, after its two founders. A registered mark for lamps, TAN BROTHERS with a red lantern, belongs to another company. On its shop sign the lighting company shows its name",
+   "a": "in plain lettering",
+   "b": "beside a red lantern of its own",
+   "post": ". Can it rely on the own name defence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Adding a picture shows that the company was dishonest from the day it chose its name.",
+     "right": false,
+     "why_not": "The name was chosen honestly. The problem is its use now with a feature that adds to the similarity."
+    },
+    {
+     "text": "A sign with a picture is a trade mark, and the defence covers only names used on business papers.",
+     "right": false,
+     "why_not": "The defence is not limited to papers. A shop sign with the plain name can be covered."
+    },
+    {
+     "text": "The defence covers the use of the name and nothing more that adds to the confusion.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Keep to the plain name, and keep records of how you chose it, because you have to prove honest use.",
+   "advice_b": "No. The lantern goes beyond your name and adds to the similarity. Take it down and go back to the plain name.",
+   "law": "A person does not infringe by using its own name in accordance with honest practices. The Court of Appeal has said that the defence covers the name and nothing more, and a company generally needs to explain how it devised the name.",
+   "takeaway": "Your name, honestly used, with no borrowed trimmings.",
+   "note": "Use your name in plain lettering and you can rely on the defence. The Act protects the honest use of a person's own name ({1}), and that includes a company's name. But it covers the name and nothing more ({2|Audience Motivation v AMC Live at [30]}). The red lantern is an extra feature close to the other company's mark, and it adds to the risk of confusion, so take it down. You will also have to show that you acted honestly. Keep papers showing that you were named after your founders, as the court will want to know how the name was devised ({3|the same case at [63]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 28(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    },
+    {
+     "label": "Audience Motivation v AMC Live [2016] SGCA 25 at [30]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_25",
+     "kind": "case"
+    },
+    {
+     "label": "Audience Motivation v AMC Live [2016] SGCA 25 at [63]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_25",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B076",
+    "B077",
+    "B078",
+    "B079"
+   ],
+   "support": [
+    {
+     "quote": "the person’s name or the name of the person’s place of business",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "the defence is only available insofar as one seeks to justify the use of one’s own name in the trade mark and nothing more.",
+     "from": "case_2016_SGCA_25.txt"
+    },
+    {
+     "quote": "and such use is in accordance with honest practices in industrial or commercial matters.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-defences-02",
+   "pre": "A vet group advertises VETS IN KATONG on search engines for a clinic in the Katong area of Singapore. A competitor owns a registered logo that includes the words KATONG VETS. When the advertisement ran, the new clinic was",
+   "a": "already open",
+   "b": "due to open three weeks later",
+   "post": ". Can the group say that it was only describing its services?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Words that tell people the service and the place describe it, and a planned opening does not change that.",
+     "right": true
+    },
+    {
+     "text": "Place names belong to the public, so no logo containing the name of a place can ever be registered or enforced.",
+     "right": false,
+     "why_not": "A logo that includes a place name may still be registered. The point here is how the words were used."
+    },
+    {
+     "text": "Advertisements on a search engine are not use in the course of trade until someone books an appointment.",
+     "right": false,
+     "why_not": "Advertising is use in the course of trade. The group's answer is that its use only describes the service."
+    }
+   ],
+   "advice_a": "Yes. Keep the wording plain, name your own group clearly in the advertisement, and keep proof of the date the clinic opened or was due to open.",
+   "advice_b": null,
+   "law": "Using a sign honestly to indicate the kind of service or its place does not infringe. Separately, the Court of Appeal held that a place name used with the service was descriptive and not use as a trade mark, before the new branch had opened. It did not decide the defence.",
+   "takeaway": "You may say what you do and where you do it.",
+   "note": "You can say that you were describing your services, whether the clinic was open or about to open. The Act allows honest use of a sign to show the kind of service and its place ({1}). In a 2025 case about a clinic, the Court of Appeal found such words descriptive ({2|East Coast Podiatry at [82]}) and saw nothing improper in advertising before the branch opened ({3|the same case at [83]}). It decided that this was not trade mark use at all ({4|the same case at [88]}), so you have two answers. Keep to plain words and show your own name clearly.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 28(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    },
+    {
+     "label": "East Coast Podiatry [2025] SGCA 28 at [82]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "East Coast Podiatry [2025] SGCA 28 at [83]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "East Coast Podiatry [2025] SGCA 28 at [88]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGCA_28",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B080",
+    "B084",
+    "B085",
+    "B082"
+   ],
+   "support": [
+    {
+     "quote": "the kind, quality, quantity, intended purpose, value, geographical origin or other characteristic of goods or services",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "When used in conjunction with the terms “podiatry” or “podiatrist”, the resulting phrase would be descriptive of podiatry services offered in the east coast region.",
+     "from": "case_2025_SGCA_28.txt"
+    },
+    {
+     "quote": "there is nothing improper in the Respondent pre-empting the opening of its new branch by ramping up its marketing efforts.",
+     "from": "case_2025_SGCA_28.txt"
+    },
+    {
+     "quote": "has failed to show that the Respondent had used the Signs in a trade mark sense.",
+     "from": "case_2025_SGCA_28.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-defences-03",
+   "pre": "A vitamin company's leaflet shows a chart comparing its tablet with a rival's, using the rival's registered name. The chart is based on",
+   "a": "one study that tested both tablets in the same way",
+   "b": "two studies with different scales, as the small print says",
+   "post": ". Consumers read it as a direct comparison. Is the fair comparison defence a good one?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A comparison of two products may rely on only one study.",
+     "right": false,
+     "why_not": "The number of studies does not decide it. These two used different scales, so the chart misleads."
+    },
+    {
+     "text": "A comparison that materially misleads its readers is not fair use of the rival's name.",
+     "right": true
+    },
+    {
+     "text": "Small print is never allowed in an advertisement that names a rival.",
+     "right": false,
+     "why_not": "Small print is not banned. Here it fails to cure the misleading impression that the chart gives."
+    }
+   ],
+   "advice_a": "Yes. Use the chart, keep the study ready, and check that the wording claims no more than the study shows.",
+   "advice_b": "No. The chart gives a misleading impression, and the small print does not cure it. Withdraw the leaflet and compare like with like.",
+   "law": "A registered mark may be used if that is fair use in comparative advertising. The High Court has held that the advertiser must prove fairness, and that a materially misleading comparison falls outside the defence.",
+   "takeaway": "Compare like with like, or do not compare.",
+   "note": "The leaflet is defensible only if the chart gives a true comparison. You may name a rival's product where that is fair use in comparative advertising ({1}), but it is for you to prove that it was fair ({2|Allergan v Ferlandz at [148]}). One study that tested both tablets in the same way gives you a good basis. Two studies on different scales do not, because readers will think that the tablets were tested side by side. The High Court rejected the defence for a materially misleading chart in a similar case, despite its small print ({3|the same case at [164]}). Withdraw that leaflet.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 28(4)(a)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    },
+    {
+     "label": "Allergan v Ferlandz [2016] SGHC 131 at [148]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGHC_131",
+     "kind": "case"
+    },
+    {
+     "label": "Allergan v Ferlandz [2016] SGHC 131 at [164]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGHC_131",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B086",
+    "B087",
+    "B088"
+   ],
+   "support": [
+    {
+     "quote": "constitutes fair use in comparative commercial advertising or promotion",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "I find that the burden of proving fair use lies with the defendant.",
+     "from": "case_2016_SGHC_131.txt"
+    },
+    {
+     "quote": "The Defendant cannot avail itself of the comparative advertising defence as it used the LATISSE mark in a materially misleading manner.",
+     "from": "case_2016_SGHC_131.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-defences-04",
+   "pre": "A camera maker sold a batch of its own branded cameras to a distributor in Vietnam. An importer bought the batch there and sells it, unaltered, in Singapore. The maker's contract with the distributor",
+   "a": "allowed resale only in Vietnam",
+   "b": "said nothing about where to resell",
+   "post": ". Can the maker use its trade mark to stop the importer?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Once the maker has sold the goods, its mark cannot control resale, even if it set conditions.",
+     "right": true
+    },
+    {
+     "text": "The maker lost its rights because it did not record the distribution contract with IPOS.",
+     "right": false,
+     "why_not": "Recording the contract would not have changed the result. The first sale is what ends control over these goods."
+    },
+    {
+     "text": "A foreign contract has no effect in Singapore, so the maker is treated as if it had never sold anything.",
+     "right": false,
+     "why_not": "The contract may well be effective between its parties. The maker's sale is what defeats the trade mark claim."
+    }
+   ],
+   "advice_a": "No. Do not threaten the importer over the mark. If the distributor broke its contract, take advice on a claim against the distributor.",
+   "advice_b": null,
+   "law": "A registered mark is not infringed by goods put on the market anywhere in the world under that mark by the owner, or with its consent, express or implied, conditional or otherwise. An exception needs both altered goods and unfair dilution.",
+   "takeaway": "Limits on resale bind the buyer, not the goods.",
+   "note": "Your trade mark will not stop the importer, even if the distributor was told to sell only in Vietnam. Once goods are put on the market under the mark by you or with your consent, in Singapore or abroad, using the mark for those goods is not infringement ({1}). That consent counts even if it came with conditions, and the High Court has given a restriction to one territory as an example ({2|Samsonite at [140]}). Your remedy, if any, is under the contract with the distributor. Check that the cameras really are unaltered, because altered goods that unfairly dilute the mark are treated differently.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 29(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    },
+    {
+     "label": "Samsonite [2017] SGHC 18 at [140]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGHC_18",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B089",
+    "B095",
+    "B091",
+    "B090"
+   ],
+   "support": [
+    {
+     "quote": "whether in Singapore or outside Singapore, under that trade mark by the proprietor of the registered trade mark or with the proprietor’s express or implied consent (conditional or otherwise).",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "even if the proprietor’s consent to the first putting on the market is conditional and not unqualified, it will still be treated as valid consent under s 29(1) of the TMA.",
+     "from": "case_2017_SGHC_18.txt"
+    },
+    {
+     "quote": "It does not matter where the market is situated.",
+     "from": "case_2017_SGHC_18.txt"
+    },
+    {
+     "quote": "the use of the registered trade mark in relation to those goods has caused dilution in an unfair manner of the distinctive character of the registered trade mark.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-defences-05",
+   "pre": "An importer brings genuine branded lunch boxes into Singapore from China without the brand owner's consent. In China, the brand owner had",
+   "a": "sold them at a profit to an independent wholesaler, which then resold them",
+   "b": "given them as free gifts for cooker buyers, but dealers sold them separately",
+   "post": ". The importer relies on an earlier release onto the market. Is that a good defence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Goods are put on the market only when the brand owner is paid money for them.",
+     "right": false,
+     "why_not": "Payment is not the whole test. Gifts that reached the intended buyers could have given the owner the value it wanted."
+    },
+    {
+     "text": "Free gifts always remain the brand owner's property, so nobody else can ever resell them.",
+     "right": false,
+     "why_not": "Ownership is not the test. The issue is whether the owner ever put the goods on the market."
+    },
+    {
+     "text": "The goods must first have been released in a way that let the owner realise their value.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. The wholesaler could deal with them freely after buying them. Keep the invoices that trace the goods back to that sale.",
+   "advice_b": "No. Gifts split from their bundle were never put on the market by the owner. Stop selling and look for goods with a clear first sale.",
+   "law": "The defence needs goods put on the market by the owner or with its consent. The High Court has read that as an independent third party acquiring the right to dispose of them, letting the owner realise their economic value. The relevant market may depend on the owner's economic aim.",
+   "takeaway": "Genuine goods are not enough; trace the first sale.",
+   "note": "The defence works if the brand owner sold the lunch boxes, but not if they were gifts split from the cookers. The goods must have been put on the market by the owner or with its consent ({3|the Act s 29(1)}). The High Court reads that as an independent buyer gaining the right to dispose of the goods, so that the owner realises their value ({1|Samsonite at [100]}). A sale to a wholesaler does that. In the same case, free bags split from their laptops never reached the consumers they were meant for, so they had not been put on the market ({2|Samsonite at [103]}). Ask your supplier for the first invoice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Samsonite [2017] SGHC 18 at [100]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGHC_18",
+     "kind": "case"
+    },
+    {
+     "label": "Samsonite [2017] SGHC 18 at [103]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGHC_18",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 29(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B092",
+    "B094",
+    "B089",
+    "B093"
+   ],
+   "support": [
+    {
+     "quote": "an independent third party has acquired the right of disposal of the goods bearing the trade mark.",
+     "from": "case_2017_SGHC_18.txt"
+    },
+    {
+     "quote": "Detained Backpacks have never been “put on the market” in the present case.",
+     "from": "case_2017_SGHC_18.txt"
+    },
+    {
+     "quote": "whether in Singapore or outside Singapore, under that trade mark by the proprietor of the registered trade mark or with the proprietor’s express or implied consent (conditional or otherwise).",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "may also depend on the economic objective of the proprietor of the trade mark.",
+     "from": "case_2017_SGHC_18.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-defences-06",
+   "pre": "A shop in Singapore sells a perfume company's genuine, unaltered bottles without buying through the company's local dealer. The company first sold these bottles to a wholesaler in",
+   "a": "Singapore",
+   "b": "Dubai",
+   "post": ". Can the company stop the shop by relying on its Singapore trade mark?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "By choosing a wholesaler, the company agreed to every resale, and that agreement is what the law requires.",
+     "right": false,
+     "why_not": "No agreement to resale is needed. The company's own first sale of these bottles is enough."
+    },
+    {
+     "text": "The first sale by the owner ends its control over those goods, wherever that sale took place.",
+     "right": true
+    },
+    {
+     "text": "Only the company's local dealer could sue, since it is the one losing sales here.",
+     "right": false,
+     "why_not": "A lost sale does not create a claim. The use of the mark on these goods is not infringement in the first place."
+    }
+   ],
+   "advice_a": "No. Leave the trade mark out of it. If the grey imports hurt your dealer, look at supply contracts, labelling and service instead.",
+   "advice_b": null,
+   "law": "A registered mark is not infringed by using it for goods that the owner, or someone with its consent, has put on the market under the mark, whether in Singapore or outside it.",
+   "takeaway": "Sold once, anywhere, means free to be resold here.",
+   "note": "You cannot stop the shop with your trade mark, and it makes no difference that the bottles were first sold in Dubai. In Singapore, a mark is not infringed by goods that you, or someone with your consent, already put on the market under it, here or abroad ({1}). The High Court has put it shortly: it does not matter where the market is ({2|Samsonite at [66]}). These are your own unaltered goods, and you were paid for them. If your local dealer is losing business, look at what your supply contracts say and at what extra service the dealer can offer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 29(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    },
+    {
+     "label": "Samsonite [2017] SGHC 18 at [66]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGHC_18",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B089",
+    "B091",
+    "B090"
+   ],
+   "support": [
+    {
+     "quote": "whether in Singapore or outside Singapore, under that trade mark by the proprietor of the registered trade mark or with the proprietor’s express or implied consent (conditional or otherwise).",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "It does not matter where the market is situated.",
+     "from": "case_2017_SGHC_18.txt"
+    },
+    {
+     "quote": "the use of the registered trade mark in relation to those goods has caused dilution in an unfair manner of the distinctive character of the registered trade mark.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-defences-07",
+   "pre": "A coffee stall has sold beans under the unregistered name KOPI LANE since 2012. A chain first used the same name in 2018 and has since registered it for coffee. The stall's use of the name",
+   "a": "has never stopped",
+   "b": "stopped for all of 2019 and 2020",
+   "post": ". Can the stall safely rely on being the earlier user?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The earlier user must have used the name continuously from before the chain began.",
+     "right": true
+    },
+    {
+     "text": "Any closure, even for a week, ends every right in an unregistered name.",
+     "right": false,
+     "why_not": "The Act has no such rule. Two whole years without use is a far longer gap, and puts continuous use in doubt."
+    },
+    {
+     "text": "A business that stops trading must register its name before it may start again.",
+     "right": false,
+     "why_not": "No registration is needed to use a name. The Act asks for continuous use from before the chain began."
+    }
+   ],
+   "advice_a": "Yes. Keep using the name for beans in the same way, and collect proof of use for every year from 2012.",
+   "advice_b": "No, not safely. The two-year gap breaks the continuous use you need. Consider another name, or whether you have grounds to attack the registration.",
+   "law": "A person does not infringe by using an unregistered mark that it has continuously used in trade for the same or similar goods from before the registration date or the owner's first use, whichever is earlier.",
+   "takeaway": "Being first is not enough; you must have kept going.",
+   "note": "You are protected if you have sold beans under the name without a break since 2012. The Act lets an earlier user carry on if it has continuously used the name, for the same or similar goods, from before the owner first used or registered it ({1}). You began six years before the chain, so the start date is on your side. The gap is the problem: if you stopped for the whole of 2019 and 2020, do not count on this defence. Whichever is true, gather invoices, photographs and stall licences year by year, because you will need to prove the use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 28(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B096"
+   ],
+   "support": [
+    {
+     "quote": "have continuously used in the course of trade the unregistered trade mark in relation to those goods or services from a time before",
+     "from": "tma_1998.txt"
+    }
+   ]
+  }
+ ]
+}

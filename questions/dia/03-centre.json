@@ -1,0 +1,702 @@
+{
+ "topic": "centre",
+ "title": "Who needs a data centre licence",
+ "blurb": "What counts as a data centre, who operates it, and four narrow exemptions.",
+ "questions": [
+  {
+   "id": "dia-centre-01",
+   "pre": "A manufacturer runs a server building in Singapore for its own use. It is designed to supply 3.2 MW to",
+   "a": "servers and network equipment",
+   "b": "servers, cooling and lighting together",
+   "post": ", and it asks whether it will need a DC licence.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Cooling is regulated separately as an environmental matter, so a building with cooling needs a different licence.",
+     "right": false,
+     "why_not": "There is one DC licence, and it covers energy efficiency as well."
+    },
+    {
+     "text": "The 3 MW threshold counts only the power designed for IT and network equipment.",
+     "right": true
+    },
+    {
+     "text": "Own-use buildings are caught only when everything in them, including lighting, serves the computers.",
+     "right": false,
+     "why_not": "Own use is covered, and the measure is the IT load alone."
+    }
+   ],
+   "advice_a": "Yes. Prepare to apply for a DC licence when Part 4 starts. Own use does not exempt you.",
+   "advice_b": "Probably not. Ask your engineers for the design figure for IT and network equipment alone, and record it.",
+   "law": "Once in force, the Act will treat a facility as a data centre at a critical IT load of 3 MW or more. Critical IT load is the maximum power the site is designed to supply to IT and network equipment. Own use counts.",
+   "takeaway": "Ask for the IT load, not the building's total load.",
+   "note": "Get the design figure for the IT load in writing. Once the Act is in force, a facility will count as a data centre at a critical IT load of 3 MW or more ({1|Digital Infrastructure Act 2026 s 2}). That load is the most power the site is designed to supply to IT and network equipment ({2|s 2}). If the whole 3.2 MW is for servers and network equipment, prepare to apply for a DC licence, even though the building is only for your own use ({3|s 23(2)(a)}). If it also covers cooling and lighting, the IT share is lower and probably below 3 MW.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, critical IT load",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M040",
+    "M027",
+    "M037",
+    "M035"
+   ],
+   "support": [
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means the maximum electrical power capacity for which the data centre is designed to supply electrical power to any information technology and network telecommunications equipment",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-02",
+   "pre": "A company operates two server buildings in Singapore, each designed for a critical IT load of 2 MW. The buildings are",
+   "a": "side by side on one site, sharing power and cooling",
+   "b": "on separate sites in Jurong and Tampines",
+   "post": ". Should it plan for a DC licence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The company's total load across Singapore is what counts, wherever the buildings are.",
+     "right": false,
+     "why_not": "The Act looks at structures within one facility, not at an operator's total."
+    },
+    {
+     "text": "Sharing power makes both buildings the property of one owner, and each owner needs one licence.",
+     "right": false,
+     "why_not": "Ownership is not the test."
+    },
+    {
+     "text": "Structures within one facility are counted together, and structures in different facilities are not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Treat the two buildings as one 4 MW data centre and prepare to apply when Part 4 starts.",
+   "advice_b": "Not on these figures, because each site is below 3 MW. Keep the design records and recheck before any expansion.",
+   "law": "The Act, not yet in force, defines a data centre as a structure, or group of structures, within a facility in Singapore that carries a critical IT load of 3 MW or more.",
+   "takeaway": "Add up the buildings in one facility, not the buildings in one company.",
+   "note": "If the two buildings stand on one site and share power and cooling, plan for a licence. The Act is not yet in force, but it treats a group of structures within one facility as a single data centre ({1|Digital Infrastructure Act 2026 s 2}), and together yours reach 4 MW against a 3 MW threshold ({2|s 2}). If they are in Jurong and Tampines, each is below the line, and nothing in the definition adds up an operator's sites. The Act does not define a facility, so the position of buildings that are close but separate is not settled. Ask IMDA if yours are in between.",
+   "position": "cautious",
+   "open_note": "The Act does not define \"facility\", so it is not settled when separate buildings close to each other form one data centre.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M041",
+    "M040",
+    "M035"
+   ],
+   "support": [
+    {
+     "quote": "means a structure, or group of structures, encompassed within a facility in Singapore, that houses",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-03",
+   "pre": "A logistics company operates a 5 MW data centre in Singapore. It is used by",
+   "a": "paying customers only",
+   "b": "the company's own warehouse systems only",
+   "post": ". Will it need a DC licence when Part 4 starts?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Data centres run for own use are licensed because they also need a major provider licence.",
+     "right": false,
+     "why_not": "An own-use site generally does not need the major licence."
+    },
+    {
+     "text": "Part 4 asks who operates the data centre, and it covers operation for own use.",
+     "right": true
+    },
+    {
+     "text": "Any company with warehouses is a critical service, so its data centre is always licensed.",
+     "right": false,
+     "why_not": "The Act has no such rule; the test is operating a data centre."
+    }
+   ],
+   "advice_a": "Yes. Prepare to apply for a DC licence within six months after Part 4 starts.",
+   "advice_b": null,
+   "law": "Once in force, section 23 will require a DC licence to operate a data centre in Singapore. A person operates one by controlling its operating, maintenance or environmental policies, whether to serve customers or for its own use.",
+   "takeaway": "Running a data centre only for yourself still needs a DC licence.",
+   "note": "Yes, in each case. The Act is not yet in force, but once Part 4 starts, no one may operate a data centre in Singapore without a DC licence ({1|Digital Infrastructure Act 2026 s 23(1)}). You operate it if you control its operating, maintenance or environmental policies, and the Act says this is so whether the site serves customers or your own use ({2|s 23(2)(a)}). At 5 MW you are over the 3 MW threshold ({3|s 2}). As you are already running the site, you will have six months from the start of Part 4 to apply ({4|s 71(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M035",
+    "M037",
+    "M040",
+    "M163",
+    "M165"
+   ],
+   "support": [
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-04",
+   "pre": "A company sets and carries out all the operating, maintenance and environmental policies of an 8 MW data centre in Singapore. The building belongs to",
+   "a": "the company itself",
+   "b": "a landlord with no say in those policies",
+   "post": ". Is the company the one that must apply for the DC licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act licenses whoever occupies the building, and the company occupies it in both cases.",
+     "right": false,
+     "why_not": "The Act licenses the operator, meaning whoever controls the policies, not the occupier."
+    },
+    {
+     "text": "The licence follows whoever pays the electricity bill, and the company pays it.",
+     "right": false,
+     "why_not": "Paying for power is not the test."
+    },
+    {
+     "text": "The operator is whoever controls those policies, and owning the building does not matter.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. You are the operator, so prepare the application. If you lease, make sure the lease lets you carry out what the licence will require.",
+   "advice_b": null,
+   "law": "Once in force, the Act will treat a person as operating a data centre if the person controls the introduction and implementation of its operating, maintenance or environmental policies. Ownership of the building is not mentioned.",
+   "takeaway": "The licence follows control of the policies, not ownership of the building.",
+   "note": "Yes, the application is yours to make. Under the Act, which is not yet in force, you operate a data centre if you control how its operating, maintenance or environmental policies are introduced and carried out ({1|Digital Infrastructure Act 2026 s 23(2)(a)}). It is the operator that must hold the DC licence ({2|s 23(1)}). Who owns the building does not come into it, so a landlord with no say in those policies is not the operator. If you do lease the building, read the lease now. You need the right to make the changes to equipment, metering and maintenance that the licence may require.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M037",
+    "M035"
+   ],
+   "support": [
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-05",
+   "pre": "An investor owns an 8 MW data centre in Singapore and pays a specialist firm to run it day to day. The operating, maintenance and environmental policies are decided by",
+   "a": "the investor, and the firm follows its instructions",
+   "b": "the firm, and the investor only receives reports",
+   "post": ". Who should prepare the DC licence application?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The operator is the one with the greatest authority to introduce and implement those policies.",
+     "right": true
+    },
+    {
+     "text": "An owner is the operator if it gives any instruction at all, and the manager is if it gives none.",
+     "right": false,
+     "why_not": "What counts is the greatest authority over the policies, not any instruction."
+    },
+    {
+     "text": "Whoever is named as the author of the policy documents must hold the licence.",
+     "right": false,
+     "why_not": "The Act looks at control over introducing and implementing the policies, not at authorship."
+    }
+   ],
+   "advice_a": "You, the investor. Put it in the contract that the firm acts on your instructions, and that it will supply what the licence requires.",
+   "advice_b": "The firm, on these facts. Agree in the contract that it will apply for and keep the licence, and how you will be told of problems.",
+   "law": "Once in force, the Act will treat whoever controls the introduction and implementation of the operating, maintenance or environmental policies as the operator. If more than one person does, only the one with the greatest authority over them counts.",
+   "takeaway": "Day-to-day work is not control; authority over the policies is.",
+   "note": "It turns on who has the final word on the policies, not on who is there every day. The Act, not yet in force, looks at who controls the operating, maintenance or environmental policies ({1|Digital Infrastructure Act 2026 s 23(2)(a)}), and if more than one person does, only the one with the greatest authority counts as the operator ({2|s 23(2)(b)}). If you decide them and the firm follows your instructions, prepare the application yourself. If the firm decides them and you only receive reports, the licence should be the firm's. IMDA has yet to publish how it will judge this ({3|MDDI closing speech, para 126}), so make the contract match what really happens.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 126",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M037",
+    "M038",
+    "M039",
+    "M035"
+   ],
+   "support": [
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person that has the greatest authority to introduce and implement the policies mentioned in that paragraph (and not the other person or persons) is taken to control",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "IMDA will provide greater clarity on how we assess which entity has control over the data centre and should be licensed.",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-06",
+   "pre": "Two companies jointly run a 6 MW data centre in Singapore. Both influence its energy and maintenance policies, and their contract does not say who has the final word. The first company paid",
+   "a": "half of the building cost",
+   "b": "80% of the building cost",
+   "post": ". Can the first company safely assume that it must hold the DC licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Joint operators must each hold a separate licence for their own share of the load.",
+     "right": false,
+     "why_not": "Only the one with the greatest authority is taken to be the operator."
+    },
+    {
+     "text": "What counts is who has the greatest authority over the policies, not who paid more.",
+     "right": true
+    },
+    {
+     "text": "The licence goes to the company that signed the electricity contract, which is not stated.",
+     "right": false,
+     "why_not": "The Act does not look at the electricity contract."
+    }
+   ],
+   "advice_a": "No. Agree in writing now who has the final word on those policies, make that company the applicant, and ask IMDA to confirm its view.",
+   "advice_b": null,
+   "law": "Under the Act, not yet in force, if several persons control the policies, only the one with the greatest authority to introduce and implement them is the operator. MDDI has said IMDA will explain how it assesses control.",
+   "takeaway": "Money put in is not the same as authority over the policies.",
+   "note": "No, do not assume it. The Act is not yet in force, but where two parties both control the operating, maintenance or environmental policies, only the one with the greatest authority over them will be treated as the operator ({1|Digital Infrastructure Act 2026 s 23(2)(b)}). Paying more of the building cost does not show that. How the test works in a joint arrangement is not settled, and MDDI has said IMDA will explain how it assesses control ({2|MDDI closing speech, para 126}). Agree now, in writing, who has the final word, let that company apply, and ask IMDA to confirm. Otherwise you risk operating with the wrong licence holder.",
+   "position": "cautious",
+   "open_note": "The Act does not explain how the greatest authority is measured in a joint arrangement, and IMDA's promised explanation has not been published.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 126",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M038",
+    "M039",
+    "M037",
+    "M035"
+   ],
+   "support": [
+    {
+     "quote": "the person that has the greatest authority to introduce and implement the policies mentioned in that paragraph (and not the other person or persons) is taken to control",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "IMDA will provide greater clarity on how we assess which entity has control over the data centre and should be licensed.",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-07",
+   "pre": "A polytechnic named in the Act's list of educational institutions operates a 4 MW data centre in premises that it neither owns nor occupies. The data centre is dedicated to",
+   "a": "supporting its research and development",
+   "b": "supporting its research and its student records systems",
+   "post": ". Will the polytechnic need a DC licence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Student records contain personal data, and a site that holds personal data always needs a licence.",
+     "right": false,
+     "why_not": "Personal data has nothing to do with the exemptions."
+    },
+    {
+     "text": "Student records make it a commercial site, and only commercial sites are licensed.",
+     "right": false,
+     "why_not": "Own-use sites are licensed too; the point is the research exemption."
+    },
+    {
+     "text": "The exemption is for a data centre dedicated to research and development.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. The exemption should apply. Keep records showing that the site is dedicated to research and development.",
+   "advice_b": "Do not rely on the research exemption. Move the records systems elsewhere, or prepare to apply.",
+   "law": "Once in force, Part 4 will not apply to a data centre operated by a listed educational institution and dedicated to supporting research and development activities.",
+   "takeaway": "A dedicated exemption is easily lost by sharing the site.",
+   "note": "If the data centre is dedicated to research and development, you should not need a DC licence. The Act, which is not yet in force, takes out a data centre that a listed educational institution operates and dedicates to that purpose ({1|Digital Infrastructure Act 2026 s 3(5)(c)}). If the site also runs student records, it is no longer dedicated to research, so do not rely on this exemption. Move those systems elsewhere, or prepare to apply, since 4 MW is over the 3 MW threshold ({2|s 2}). The separate exemption for a public authority needs a facility that it owns or occupies ({3|s 3(5)(b)}), so it does not help.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 3(5)(c)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 3(5)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M045",
+    "M040",
+    "M044",
+    "M035"
+   ],
+   "support": [
+    {
+     "quote": "a data centre operated by an educational institution and dedicated to the support of any research and development activities",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a data centre operated by a public authority and situated within a facility owned or occupied by the public authority",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-08",
+   "pre": "A licensed telecoms operator runs a 5 MW data centre in Singapore. The site supports its licensed telecoms network and",
+   "a": "the billing system for that network",
+   "b": "servers it hosts for outside companies",
+   "post": ". Will it need a DC licence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exemption allows licensed activities and uses ancillary to them, and nothing else.",
+     "right": true
+    },
+    {
+     "text": "Billing involves no telecoms equipment, so it is outside the Act, while hosting needs a telecoms licence.",
+     "right": false,
+     "why_not": "The question is whether the use is ancillary to the licensed activities."
+    },
+    {
+     "text": "Telecoms operators are exempt until outside customers use more than half of the site.",
+     "right": false,
+     "why_not": "There is no half-way mark; the site must be dedicated to the exempt uses."
+    }
+   ],
+   "advice_a": "Probably not. Billing for the licensed network looks ancillary to it. Record why, and review the use whenever a new system is added.",
+   "advice_b": "Yes, plan to apply. Hosting for outside companies is not ancillary to your licensed activities, so the site is no longer dedicated to them.",
+   "law": "Once in force, Part 4 will not apply to a data centre operated by a telecoms, electricity or gas licensee and dedicated to supporting its licensed activities and any other uses ancillary to them.",
+   "takeaway": "The exemption covers the licensed activity and its helpers, not a side business.",
+   "note": "If the site supports your licensed network and its billing system, you probably do not need a DC licence. The Act, not yet in force, takes out a data centre that a telecoms licensee operates ({1|Digital Infrastructure Act 2026 s 3(5)(d)}) and dedicates to its licensed activities and uses ancillary to them ({2|s 3(5)(d)(ii)}). Billing for the network looks ancillary, but the Act does not define the word, so write down your reasons. If you also host servers for outside companies, that is a business of its own. The site is no longer dedicated to the exempt uses, and you should plan to apply for a licence ({3|s 23(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 3(5)(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 3(5)(d)(ii)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M047",
+    "M200",
+    "M035",
+    "M046"
+   ],
+   "support": [
+    {
+     "quote": "a data centre operated by a licensee under the Telecommunications Act 1999, Electricity Act 2001 or Gas Act 2001 and dedicated to",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "any other uses that are ancillary to those activities",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "dedicated to —\n(i)\tthe support of activities that are the subject of the licence of the licensee; and",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-09",
+   "pre": "A 4 MW data centre stands in a building in Singapore that a government ministry occupies. It holds only that ministry's systems. It is operated by",
+   "a": "the ministry's own staff",
+   "b": "a private contractor that controls its operating and maintenance policies",
+   "post": ". Does the government exemption cover it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exemption depends on whose data is held, and a contractor always holds some of its own.",
+     "right": false,
+     "why_not": "The Act looks at who operates the site and who owns or occupies the facility."
+    },
+    {
+     "text": "The exemption needs a government operator as well as government premises.",
+     "right": true
+    },
+    {
+     "text": "Government data centres are exempt only up to 3 MW, unless a contractor shares the load.",
+     "right": false,
+     "why_not": "The exemption has no size limit."
+    }
+   ],
+   "advice_a": "Yes. A site operated by the Government in a facility it occupies is outside Part 4. No DC licence will be needed.",
+   "advice_b": "Do not assume so. The contractor looks like the operator, so it should prepare for a licence and raise the point with IMDA.",
+   "law": "Once in force, Part 4 will not apply to a data centre operated by the Government in a facility the Government owns or occupies. The operator is whoever controls the operating, maintenance or environmental policies.",
+   "takeaway": "Government premises are not enough; the Government must operate the site.",
+   "note": "The exemption has two conditions, and both matter. Under the Act, which is not yet in force, the data centre must be operated by the Government and must be in a facility the Government owns or occupies ({1|Digital Infrastructure Act 2026 s 3(5)(a)}). If the ministry's own staff run it, both are met and no DC licence is needed. If a private contractor controls its operating and maintenance policies, the contractor looks like the operator ({2|s 23(2)(a)}), so the first condition fails even though every system belongs to the ministry. The contractor should then prepare to apply, and should ask IMDA to confirm how it sees the arrangement.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 3(5)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M043",
+    "M037",
+    "M035",
+    "M038"
+   ],
+   "support": [
+    {
+     "quote": "a data centre operated by the Government and situated within a facility owned or occupied by the Government",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person that has the greatest authority to introduce and implement the policies mentioned in that paragraph (and not the other person or persons) is taken to control",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-centre-10",
+   "pre": "A company has a data centre in Singapore designed for a critical IT load of 3.5 MW. It operates the site for its own use, as its",
+   "a": "main site, running all day",
+   "b": "backup site, idle until the main site fails",
+   "post": ". Will it need a DC licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Backup sites are licensed because the Act requires every operator to have one.",
+     "right": false,
+     "why_not": "The Act does not say that; the licence follows from operating a data centre."
+    },
+    {
+     "text": "A site needs a licence once it has been switched on for a single day in the year.",
+     "right": false,
+     "why_not": "There is no such rule; the measure is designed capacity."
+    },
+    {
+     "text": "The threshold looks at the load the site was designed for, not at how often it runs.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Include the site in your licensing plan and prepare to apply when Part 4 starts.",
+   "advice_b": null,
+   "law": "Once in force, the Act will treat a facility as a data centre at a critical IT load of 3 MW or more, measured by the maximum power it is designed to supply to IT and network equipment. There is no exemption for standby sites.",
+   "takeaway": "An idle data centre is still a data centre.",
+   "note": "Yes, plan for a licence even if the site is only a backup. The Act is not yet in force, but it measures a data centre by its critical IT load, which means the most power it is designed to supply to IT and network equipment ({1|Digital Infrastructure Act 2026 s 2}). Yours is 3.5 MW whether it runs all day or waits for a failure, and the threshold is 3 MW ({2|s 2}). The list of exemptions says nothing about standby or disaster recovery sites. Once Part 4 starts you will need a DC licence to operate it ({3|s 23(1)}). List every location now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, critical IT load",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M027",
+    "M040",
+    "M035",
+    "M037"
+   ],
+   "support": [
+    {
+     "quote": "means the maximum electrical power capacity for which the data centre is designed to supply electrical power to any information technology and network telecommunications equipment",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

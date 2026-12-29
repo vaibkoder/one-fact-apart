@@ -1,0 +1,434 @@
+{
+ "topic": "dates",
+ "title": "Dates, training and fines",
+ "blurb": "What applies now, what comes later, and what a breach can cost.",
+ "questions": [
+  {
+   "id": "euai-dates-01",
+   "pre": "It is January 2027. A Singapore company sells its own AI image generator in the EU. The images carry no machine-readable sign that AI made them. The company first sold the generator there in",
+   "a": "May 2026",
+   "b": "September 2026",
+   "post": ". Is it in breach of the marking duty?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The duty has covered every generator since 2 August 2026, and nobody was given extra time.",
+     "right": false,
+     "why_not": "Generators already on the market before that date had until 2 December 2026."
+    },
+    {
+     "text": "Image generators are high-risk systems, and all high-risk systems have to be marked by now.",
+     "right": false,
+     "why_not": "The marking duty does not depend on being high-risk, and the high-risk rules have not started."
+    },
+    {
+     "text": "The extra time for older generators ran out on 2 December 2026.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Add machine-readable marking and a means of detection without delay. The EU's voluntary code of practice may help. Take EU advice on images already produced and on dealing with the authorities.",
+   "advice_b": null,
+   "law": "Article 50(2) requires providers of generative AI systems to mark outputs in a machine-readable format and make them detectable. It has applied since 2 August 2026. Article 111(4) gave providers of systems placed on the market before that date until 2 December 2026.",
+   "takeaway": "The grace period for older generators has ended.",
+   "note": "Yes, you are late, whichever month you launched. AI image generators must mark their images in a machine-readable form, so that they can be detected as AI-made ({1}). A generator that first went on sale in September 2026 had to do this from the start. One already on the EU market before 2 August 2026 was given extra time, but only until 2 December 2026 ({2}). That date has passed. Build in the marking now, and take EU advice on images already made and on any contact with the authorities. The EU code of practice on AI-generated content is voluntary, and may help.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 50(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 111(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_111",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E080",
+    "E137",
+    "E125",
+    "E105",
+    "E104",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "following that of its publication in the Official Journal of the European Union. It shall apply from 2 August 2026.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Even though adherence to the code is voluntary, the transparency requirements under article 50 of the AI Act are legal obligations.",
+     "from": "page_codetrans.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-dates-02",
+   "pre": "It is June 2028. A Singapore company has sold the same high-risk AI hiring tool to private employers in the EU since 2025. It is about to make one change to the tool, for the first time. It will",
+   "a": "update the logo and the colours",
+   "b": "replace the model that ranks applicants",
+   "post": ". Does the change bring the tool under the high-risk rules?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An older system comes under the high-risk rules once its design changes significantly.",
+     "right": true
+    },
+    {
+     "text": "Any new version of an older system starts a new product, but design work on a logo is exempt.",
+     "right": false,
+     "why_not": "There is no logo exemption. Only a significant change in design counts."
+    },
+    {
+     "text": "A new model is a general-purpose AI model, and those are always high-risk.",
+     "right": false,
+     "why_not": "The model need not be general-purpose, and the rules on models are separate."
+    }
+   ],
+   "advice_a": "No, not this change. Keep a record of why it leaves the design alone. Review each later change the same way before it is released.",
+   "advice_b": "Assume that it does. Hold the release until the tool meets the high-risk rules, including the conformity assessment. Take EU advice on whether the change is significant.",
+   "law": "Under article 111(2), high-risk systems on the market before the rules apply are covered only if their design changes significantly from that date. For Annex III systems, that date is 2 December 2027. Systems for public authorities must comply by 2 August 2030 in any case.",
+   "takeaway": "Small changes keep the older status. A new engine can end it.",
+   "note": "Hold back the new ranking model until you have dealt with the high-risk rules. Your tool was on the EU market before those rules began on 2 December 2027 ({1}), so it is covered only if its design changes significantly after that date ({2}). Replacing the part that ranks applicants is likely to be such a change, and full compliance would follow. New colours and a logo do not alter the design of the system. Set up a short review for every release, so that someone decides which side of the line it falls on and writes down why.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 113(c)(i)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_113",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 111(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_111",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E128",
+    "E130",
+    "E135",
+    "E136",
+    "E132",
+    "E061"
+   ],
+   "support": [
+    {
+     "quote": "only if, as from that date, those systems are subject to significant changes in their designs",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Any significant change to the design of that AI system after the date specified in Article 111(2) should trigger the obligation of the provider to fully comply",
+     "from": "reg_2026_1744.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-dates-03",
+   "pre": "A Singapore company plans to launch a high-risk AI system in the EU in October 2027. It scores the creditworthiness of individual borrowers. Before the high-risk rules start in December 2027, it will have lawfully supplied",
+   "a": "one private bank",
+   "b": "two hundred private banks",
+   "post": ". If the design never changes, can it go on selling the same model in 2028 without meeting those rules?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Each bank is judged on its own date, and a bank may order at any time before 2028.",
+     "right": false,
+     "why_not": "The date that counts is when the first unit of the type and model went on the market."
+    },
+    {
+     "text": "One unit lawfully on the market in time is enough for the whole type and model.",
+     "right": true
+    },
+    {
+     "text": "The high-risk rules cover only systems that were developed after they started.",
+     "right": false,
+     "why_not": "The relief depends on being on the market in time, and it ends if the design changes significantly."
+    }
+   ],
+   "advice_a": "Yes, on these facts. Keep proof of the first lawful supply and of the unchanged design. Plan for full compliance anyway, because a significant design change ends the relief. Confirm with EU counsel.",
+   "advice_b": null,
+   "law": "Under article 111(2), high-risk systems on the market before the rules apply are covered only after a significant design change, apart from systems for public authorities. Recital 39 of the 2026 amending regulation says that one individual unit lawfully placed on the market in time is enough for others of the same type and model.",
+   "takeaway": "The first sale fixes the date, not the number of sales.",
+   "note": "Yes, you can go on selling the same model in 2028, even if only one bank had it in time. Older high-risk systems are left alone until their design changes significantly ({1}). The recitals of the 2026 amending regulation explain that one unit lawfully on the market is enough for others of the same type and model, as long as the design stays the same ({2|Regulation (EU) 2026/1744, recital 39}). Keep proof of that first supply and a record of the design. The relief is fragile, because one significant improvement ends it. Have EU counsel confirm your position before you rely on it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 111(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_111",
+     "kind": "regulations"
+    },
+    {
+     "label": "Regulation (EU) 2026/1744 recital 39",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng#rct_39",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E130",
+    "E133",
+    "E134",
+    "E128",
+    "E135"
+   ],
+   "support": [
+    {
+     "quote": "only if, as from that date, those systems are subject to significant changes in their designs",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "if at least one individual unit of the high-risk AI system has been lawfully placed on the market or put into service before the date specified in Article 111(2), other individual units of the same type and model of high-risk AI system are subject to the grace period",
+     "from": "reg_2026_1744.txt"
+    },
+    {
+     "quote": "the decisive factor is the date on which the first unit of that type and model of high-risk AI system was placed on the market or put into service on the Union market for the first time",
+     "from": "reg_2026_1744.txt"
+    },
+    {
+     "quote": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-dates-04",
+   "pre": "A Singapore insurer has an office in Stockholm. The staff there use one AI tool at work, which is",
+   "a": "a general chatbot for drafting adverts",
+   "b": "a specialist system for sorting claims",
+   "post": ". Does the insurer have to take steps on AI literacy now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Insurers are regulated, and the literacy duty applies to regulated businesses.",
+     "right": false,
+     "why_not": "The duty applies to providers and deployers of AI systems in any industry."
+    },
+    {
+     "text": "Everyone who uses AI at work in the EU needs a training certificate, whatever the tool or the job.",
+     "right": false,
+     "why_not": "The Commission says that no certificate is needed."
+    },
+    {
+     "text": "The literacy duty covers staff who use any AI system at work, not only specialist or high-risk ones.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Give the staff training or guidance that fits the tool, the job and the risks. Keep a simple internal record. No certificate or fixed standard is required.",
+   "advice_b": null,
+   "law": "Article 4 requires providers and deployers to take measures to support the AI literacy of staff who work with AI. As amended in 2026, it does not require them to guarantee any level. A literacy duty has applied since 2 February 2025. The Commission's Q&A says that staff who write adverts with a chatbot should know its risks.",
+   "takeaway": "If staff use AI at work, help them to understand it.",
+   "note": "Yes, take steps now, even if the only tool is a general chatbot for adverts. Companies that use AI must take measures to support the AI literacy of the staff who work with it ({1}). The European Commission's own example is a company whose staff write adverts with a chatbot. It says that they should be told of risks such as made-up facts ({2|Commission AI literacy Q&A}). You do not have to guarantee a level of knowledge, and no certificate is needed. Give guidance that fits the tool and the job, and keep a short record of what you did.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 4(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_4",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission AI literacy Q&A, on chatbots and records",
+     "url": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E140",
+    "E142",
+    "E141",
+    "E143",
+    "E126",
+    "E002"
+   ],
+   "support": [
+    {
+     "quote": "Providers and deployers of AI systems shall take measures to support the development of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Does a company, whose employees are using ChatGPT for, e.g., writing advertisement text or translating text, need to comply with the AI literacy requirement of Article 4 of the AI Act? Yes, they should be informed about the specific risks, for example hallucination.",
+     "from": "page_litfaq.txt"
+    },
+    {
+     "quote": "There is no need for a certificate. Organisations can keep an internal record of trainings and/or other guiding initiatives.",
+     "from": "page_litfaq.txt"
+    },
+    {
+     "quote": "Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-dates-05",
+   "pre": "A Singapore software company with 80 staff and a turnover of EUR 20 million failed to label a deep fake advert in the EU. Its shares are held by",
+   "a": "its two founders, who own nothing else",
+   "b": "a multinational with 9,000 staff",
+   "post": ". Does the lower cap on fines for small and medium-sized companies (SMEs) protect it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A parent's figures are added in, so a subsidiary of a large group is not an SME.",
+     "right": true
+    },
+    {
+     "text": "The parent approves the budget, and a fine is always imposed on whoever approves the budget.",
+     "right": false,
+     "why_not": "The Act does not say that. Ownership matters here because it decides the company's size."
+    },
+    {
+     "text": "The lower cap for SMEs is only for companies that are owned by individuals.",
+     "right": false,
+     "why_not": "There is no such rule. Size is measured with linked companies included."
+    }
+   ],
+   "advice_a": "Yes. The maximum is the lower figure, 3% of worldwide turnover, which is EUR 600,000 here. Label the advert now, and take EU advice.",
+   "advice_b": "No. Plan on the higher of EUR 15 million and 3% of worldwide turnover as the maximum. Label the advert now, and take EU advice.",
+   "law": "Article 99(4) sets fines of up to EUR 15 million or 3% of worldwide turnover, whichever is higher, for breaches including article 50. For SMEs, article 99(6) takes the lower figure. The EU's SME definition, below 250 staff and within financial limits, counts linked companies' figures in full.",
+   "takeaway": "Count the whole group before you call yourself an SME.",
+   "note": "Check who owns your company before you rely on the lower cap. For a labelling breach, the maximum is EUR 15 million or 3% of worldwide turnover, whichever is higher ({1|AI Act art 99(4)}). A small or medium-sized company gets the lower of the two ({2}), which would be EUR 600,000 for you if the founders own nothing else. If a multinational holds your shares, its staff and turnover are added to yours in full ({3|Recommendation 2003/361/EC, Annex, art 6(2)}). You would then be far too large for that relief. These are maximum amounts. Label the advert now, and take EU advice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 99(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_99",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 99(6)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_99",
+     "kind": "regulations"
+    },
+    {
+     "label": "Recommendation 2003/361/EC, Annex, art 6(2)",
+     "url": "https://eur-lex.europa.eu/eli/reco/2003/361/oj/eng",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "E145",
+    "E147",
+    "E150",
+    "E149",
+    "E146",
+    "E160",
+    "E152",
+    "E083"
+   ],
+   "support": [
+    {
+     "quote": "shall be subject to administrative fines of up to EUR 15 000 000 or, if the offender is an undertaking, up to 3 % of its total worldwide annual turnover for the preceding financial year, whichever is higher",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "In the case of SMEs, including start-ups, each fine referred to in this Article shall be up to the percentages or amount referred to in paragraphs 3, 4 and 5, whichever thereof is lower.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "enterprises which employ fewer than 250 persons and which have an annual turnover not exceeding EUR 50 million, and/or an annual balance sheet total not exceeding EUR 43 million",
+     "from": "sme_recommendation_2003_361.txt"
+    },
+    {
+     "quote": "To the data referred to in the first and second subparagraph is added 100 % of the data of any enterprise, which is linked directly or indirectly to the enterprise in question",
+     "from": "sme_recommendation_2003_361.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-dates-06",
+   "pre": "A Singapore company with 500 staff and a turnover of EUR 100 million is a 'small mid-cap' under EU rules. Its EU office has broken the Act by",
+   "a": "publishing a deep fake advert without a label",
+   "b": "using AI to read its employees' emotions",
+   "post": ". Does the lower cap on fines for small mid-caps apply?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A missing label is a technical breach, and only serious breaches can be fined.",
+     "right": false,
+     "why_not": "Both can be fined. A missing label falls under the EUR 15 million or 3% cap."
+    },
+    {
+     "text": "The lower cap for small mid-caps leaves out the banned practices.",
+     "right": true
+    },
+    {
+     "text": "Employees complain to employment regulators, and the Act's caps do not bind them.",
+     "right": false,
+     "why_not": "Fines for breaking the Act's bans are set by the Act itself, whoever complains."
+    }
+   ],
+   "advice_a": "Yes. The maximum is the lower of EUR 15 million and 3% of worldwide turnover, which is EUR 3 million here. Label the advert and take EU advice.",
+   "advice_b": "No. The maximum is the higher of EUR 35 million and 7% of worldwide turnover, so EUR 35 million here. Stop the use today and take EU advice.",
+   "law": "Under article 99(6a), small mid-caps get the lower figure for fines under article 99(4) and (5) only. Fines for banned practices under article 99(3) are up to EUR 35 million or 7% of worldwide turnover, whichever is higher. Only SMEs get the lower figure there.",
+   "takeaway": "Small mid-caps get no discount for banned practices.",
+   "note": "Stop reading employees' emotions today, because no lower cap protects you there. Breaking one of the Act's bans can cost up to EUR 35 million or 7% of worldwide turnover, whichever is higher ({1}). For a company of your size that means up to EUR 35 million. The relief for small mid-caps takes the lower figure, but only for other breaches ({2}). An unlabelled deep fake is one of those, so the maximum there is 3% of your turnover, or EUR 3 million ({3}). These are maximum amounts. Take EU advice before you deal with any authority.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 99(3)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_99",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 99(6a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_99",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 99(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_99",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E144",
+    "E148",
+    "E145",
+    "E151",
+    "E146",
+    "E153",
+    "E042",
+    "E083"
+   ],
+   "support": [
+    {
+     "quote": "shall be subject to administrative fines of up to EUR 35 000 000 or, if the offender is an undertaking, up to 7 % of its total worldwide annual turnover for the preceding financial year, whichever is higher",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "In the case of SMCs, each fine referred to in paragraphs 4 and 5 shall be up to the percentages or amount referred therein, whichever is lower.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "shall be subject to administrative fines of up to EUR 15 000 000 or, if the offender is an undertaking, up to 3 % of its total worldwide annual turnover for the preceding financial year, whichever is higher",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "employ fewer than 750 persons and have an annual turnover not exceeding EUR 150 million or an annual balance sheet total not exceeding EUR 129 million",
+     "from": "smc_recommendation_2025_1099.txt"
+    }
+   ]
+  }
+ ]
+}

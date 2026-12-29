@@ -1,0 +1,501 @@
+{
+ "topic": "reports",
+ "title": "Reporting to the Commission",
+ "blurb": "Who may report, on whose behalf, and what must happen first.",
+ "questions": [
+  {
+   "id": "online-reports-01",
+   "pre": "An hour ago a stranger posted",
+   "a": "a stream of abuse aimed at a bank teller",
+   "b": "a bank teller's home address, urging people to frighten her",
+   "post": ". Nobody has contacted the platform. The bank asks whether she can report to the Online Safety Commission now.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A home address makes the matter urgent, and the Commission may waive any time limit for urgency.",
+     "right": false,
+     "why_not": "The exemption is written into the regulations by type of harm, not left to a waiver."
+    },
+    {
+     "text": "Doxxing may be reported at once, but harassment must go to the platform 24 hours earlier.",
+     "right": true
+    },
+    {
+     "text": "Abuse is a matter for the platform alone, and the Commission hears only cases of doxxing.",
+     "right": false,
+     "why_not": "The Commission hears harassment too, once the precondition is met."
+    }
+   ],
+   "advice_a": "Report it to the platform now and keep proof of the time. Report to the Commission once 24 hours have passed.",
+   "advice_b": "Report to the Commission now. Tell the platform as well, but do not wait for it.",
+   "law": "A person must have reported to the platform at least 24 hours before reporting to the Commissioner. That does not apply to doxxing, intimate image abuse or image-based child abuse.",
+   "takeaway": "Name the harm first. It sets the clock.",
+   "note": "For the abuse, start with the platform now and keep proof of when you did. She can go to the Commission only once that report is at least 24 hours old ({1|Reports Regulations reg 3(1)}), and the Commissioner may refuse a report that skipped the step ({2|OSRAA s 24(4)}). For the home address, go to the Commission straight away. Doxxing is one of the harms not subject to the waiting period ({3|Reports Regulations reg 3(2)}). Tell the platform too, since it may act sooner, but nothing requires her to wait for it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 24(4)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(2)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O034",
+    "O035",
+    "O036",
+    "O037"
+   ],
+   "support": [
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "the person who made the report did not comply with any prescribed requirement mentioned in section 23(2)",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Paragraph (1) does not apply if the alleged online harmful activity falls within any of the following types of online harmful activity",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "For online harassment and online stalking, you will need to report to the platform first.",
+     "from": "osc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-reports-02",
+   "pre": "Five hours ago a museum guide reported abusive posts to a platform. She wants to go to the Online Safety Commission today. The platform",
+   "a": "has not replied to her",
+   "b": "has already replied that it will not act",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The regulations require 24 hours from her report, with no exception for an early refusal.",
+     "right": true
+    },
+    {
+     "text": "The Commission accepts harassment reports only after a platform has given its reasons in writing.",
+     "right": false,
+     "why_not": "No reply is needed. The regulation asks only for the 24 hours."
+    },
+    {
+     "text": "A refusal can be appealed inside the platform, and that appeal must be finished first.",
+     "right": false,
+     "why_not": "The regulations ask only for a report made 24 hours earlier, not an internal appeal."
+    }
+   ],
+   "advice_a": "Wait until 24 hours have passed since her report to the platform, then report. Use the time to collect links and screenshots.",
+   "advice_b": null,
+   "law": "The report to the platform must be made at least 24 hours before the report to the Commissioner. The regulation makes exceptions by type of harm, not by how the platform responded.",
+   "takeaway": "An early no from the platform does not stop the clock.",
+   "note": "Wait until 24 hours have passed since she reported to the platform, even if it has already refused. The regulation asks for one thing, that the platform report was made at least 24 hours earlier ({1|Reports Regulations reg 3(1)}). Its exceptions go by type of harm and do not include harassment or an early refusal ({2|Reports Regulations reg 3(2)}). If she goes sooner, the Commissioner may decline to assess the report ({3|OSRAA s 24(4)}). Use the time to gather links, screenshots and any reply from the platform, so that the report is ready to file.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(2)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 24(4)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O034",
+    "O035",
+    "O036",
+    "O037"
+   ],
+   "support": [
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "Paragraph (1) does not apply if the alleged online harmful activity falls within any of the following types of online harmful activity",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "the person who made the report did not comply with any prescribed requirement mentioned in section 23(2)",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "For online harassment and online stalking, you will need to report to the platform first.",
+     "from": "osc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-reports-03",
+   "pre": "A supermarket wants to report doxxing to the Online Safety Commission for a cashier. He has agreed",
+   "a": "by signing the authorisation form",
+   "b": "over the telephone, but has signed nothing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A report for an adult victim needs written authorisation or consent.",
+     "right": true
+    },
+    {
+     "text": "Employers may report only for full-time staff, and the form is how that status is proved.",
+     "right": false,
+     "why_not": "Nothing limits this to full-time staff. The form records authority, not job status."
+    },
+    {
+     "text": "Spoken consent is valid, provided that the company keeps a dated note of the call.",
+     "right": false,
+     "why_not": "A note of a call is not the victim's written authorisation or consent."
+    }
+   ],
+   "advice_a": "File the report for him. Agree beforehand who will receive updates and make decisions about the case.",
+   "advice_b": "Do not file yet. Get his written authorisation first, or help him file the report himself.",
+   "law": "A person may report for a victim if the Commissioner is satisfied that the person has obtained the victim's written authorisation or written consent. The Government has said that employers may be authorised.",
+   "takeaway": "Get it in writing before you file.",
+   "note": "With his signed authorisation, you can file for him. The Act lets a person report on a victim's behalf where the Commissioner is satisfied that written authorisation or consent was obtained ({1|OSRAA s 22(2)(c)}), and the Government told Parliament that victims may authorise their employers ({2|MDDI speech, November 2025}). Agree with him who will receive updates and decide the next steps. If he has only agreed over the telephone, do not file yet, however clear he was. Get it in writing first, or sit with him while he files his own report.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 22(2)(c)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Minister of State (MDDI), second reading speech, November 2025",
+     "url": "https://www.mddi.gov.sg/newsroom/second-reading-opening-speech-by-mos-rahayu-mahzam-on-the-online-safety--relief-and-accountability--bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "O027",
+    "O030",
+    "O031"
+   ],
+   "support": [
+    {
+     "quote": "whom or which the Commissioner is satisfied has obtained the written authorisation or written consent to make the report on behalf of the victim",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "victims will be able to authorise other persons to file reports on their behalf – this includes authorising employers, or public agencies",
+     "from": "speech_mddi_rahayu_opening_2025.txt"
+    },
+    {
+     "quote": "is eligible to make a report to the Commissioner about the alleged online harmful activity",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-reports-04",
+   "pre": "A bakery chain finds dozens of abusive posts by one account. They attack",
+   "a": "the chain and its products",
+   "b": "its operations manager by name",
+   "post": ". The platform was told two days ago and did nothing. The chain asks who can go to the Online Safety Commission.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A company may report only after its losses from the posts have passed a set amount.",
+     "right": false,
+     "why_not": "No amount of loss makes a company an eligible reporter."
+    },
+    {
+     "text": "A company must use a public agency to report for it, while a manager may act alone.",
+     "right": false,
+     "why_not": "No agency can report for the company, because the company is not an eligible victim."
+    },
+    {
+     "text": "Only an individual can be the victim behind a report.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not plan on a report by the chain. If the posts state false facts, consider a court order. Otherwise use the platform's complaint process.",
+   "advice_b": "Have the manager report as the victim, or authorise the chain in writing. If she files, she should first report to the platform herself and wait 24 hours.",
+   "law": "A victim may report if a citizen, a permanent resident or a person with a prescribed connection. The prescribed connections are passes and diplomatic status held by individuals.",
+   "takeaway": "The Commission protects people, not brands.",
+   "note": "If the posts attack only the chain and its products, the chain cannot take them to the Commission. The victim must be a citizen, a permanent resident or someone with a prescribed connection ({1|OSRAA s 22(1)}), and the connections listed are held only by individuals ({2|Reports Regulations reg 2(1)}). If the posts state false facts, consider asking a court to stop them ({3|POHA s 15A(1)}). If they target your manager, she can report if she has that link to Singapore, after telling the platform herself and waiting 24 hours ({4|Reports Regulations reg 3(1)}). Or she can authorise the chain in writing to report for her ({5|OSRAA s 22(2)(c)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 22(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 2(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 15A(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr15A-#pr15A-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 22(2)(c)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O027",
+    "O028",
+    "O030",
+    "O032",
+    "O034",
+    "O116"
+   ],
+   "support": [
+    {
+     "quote": "is eligible to make a report to the Commissioner about the alleged online harmful activity",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "a person has a prescribed connection to Singapore if the person —\n(a)\tholds any of the following work passes",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "A court may, on an application by the subject of an alleged false statement of fact (called in this section the relevant statement), make a stop publication order against any individual or entity",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "whom or which the Commissioner is satisfied has obtained the written authorisation or written consent to make the report on behalf of the victim",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "a citizen of Singapore;\n(b)\ta permanent resident of Singapore; or\n(c)\ta person who has a prescribed connection to Singapore",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-reports-05",
+   "pre": "A foreign engineer on an employment pass was doxxed in August. He reports it to the Online Safety Commission in October. His pass was cancelled",
+   "a": "the day after he filed the report",
+   "b": "a week before he filed the report",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Eligibility is fixed on the day of the harm, unless the pass ends before the report.",
+     "right": false,
+     "why_not": "The day of the harm is not the test. The regulations look at the time of the report."
+    },
+    {
+     "text": "The pass must be valid at the moment the report is made, not when the post appeared.",
+     "right": true
+    },
+    {
+     "text": "A foreigner may report only while working, so what matters is the date his job ended.",
+     "right": false,
+     "why_not": "The regulations look at whether the pass was valid, not at the last day of work."
+    }
+   ],
+   "advice_a": "Carry on with the report. Keep proof that the pass was valid on the day it was filed.",
+   "advice_b": "Check whether he holds another listed pass or status. If not, use the platform, and consider court action.",
+   "law": "A holder of a listed work pass has a prescribed connection to Singapore only if the pass has not lapsed or been cancelled or revoked when the holder makes the report.",
+   "takeaway": "File before the pass goes.",
+   "note": "If his pass was cancelled the day after he filed, carry on, and keep proof of the filing date. The regulations ask whether the pass was valid at the time he made the report ({1|Reports Regulations reg 2(2)}). If it was cancelled a week before he filed, that pass no longer gives him the connection he needs, even though he held it when he was doxxed. Check whether he has another pass or status on the list ({2|Reports Regulations reg 2(1)}). If he has none, report to the platform and consider a court claim instead. For staff who are leaving, file before the pass is cancelled.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 2(2)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 2(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O027",
+    "O032",
+    "O033"
+   ],
+   "support": [
+    {
+     "quote": "is valid if it has not lapsed and has not been cancelled or revoked at the time that the person who holds the work pass or pass (as the case may be) makes the report",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "a person has a prescribed connection to Singapore if the person —\n(a)\tholds any of the following work passes",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "is eligible to make a report to the Commissioner about the alleged online harmful activity",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-reports-06",
+   "pre": "Abusive posts by a Singapore account, widely read here, target a Singaporean employee of a shipping group. She",
+   "a": "works in its Singapore office",
+   "b": "has lived and worked in Rotterdam for six years",
+   "post": ". The platform was told last week. The group asks whether she can report to the Online Safety Commission.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A Singapore citizen is eligible by status, and the Act does not ask where she lives.",
+     "right": true
+    },
+    {
+     "text": "Her employer is a Singapore group, and staff share the company's connection to Singapore.",
+     "right": false,
+     "why_not": "Employment by a Singapore group is not a prescribed connection. She qualifies as a citizen."
+    },
+    {
+     "text": "An overseas victim can report if the local regulator where she lives has refused to act.",
+     "right": false,
+     "why_not": "The Act has no condition about regulators in other countries."
+    }
+   ],
+   "advice_a": "Tell her she can report as a citizen. Include the platform report and show that the posts were read in Singapore.",
+   "advice_b": null,
+   "law": "A victim is eligible if a citizen, a permanent resident or a person with a prescribed connection. The online activity must be conducted in or from Singapore, or be perceived by one or more persons in Singapore.",
+   "takeaway": "A citizen living abroad can still report.",
+   "note": "She can report from Rotterdam just as she could from your Singapore office. The Act lists a citizen of Singapore as an eligible victim and does not add a condition about where she lives ({1|OSRAA s 22(1)}). The link to Singapore that the activity itself needs is there too. It was posted by a Singapore account and read here, and it is enough that one or more persons in Singapore perceived it ({2|OSRAA s 3(1)}). Attach last week's report to the platform and evidence that the posts were seen in Singapore.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 22(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O028",
+    "O029",
+    "O034"
+   ],
+   "support": [
+    {
+     "quote": "a citizen of Singapore;\n(b)\ta permanent resident of Singapore; or\n(c)\ta person who has a prescribed connection to Singapore",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "which is conducted in or from Singapore or which is perceived by one or more persons in Singapore",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-reports-07",
+   "pre": "HR filed a harassment report for a nurse and stated that the platform had been told. It had not. When filing, HR",
+   "a": "knew that this was untrue",
+   "b": "had not checked, though the nurse's email showed it was untrue",
+   "post": ". The hospital has just found out.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An error made for someone else is always the victim's responsibility and never the reporter's.",
+     "right": false,
+     "why_not": "The offence covers statements made for another person as well."
+    },
+    {
+     "text": "Any wrong statement to the Commission is an offence, however careful the person who made it was.",
+     "right": false,
+     "why_not": "Some fault is needed, and trivial errors that are not material are excluded."
+    },
+    {
+     "text": "The offence reaches a person who ought reasonably to have known, not only one who knew.",
+     "right": true
+    }
+   ],
+   "advice_a": "Correct it with the Commission promptly and in writing, report to the platform now, and take advice for both the hospital and the officer who filed.",
+   "advice_b": null,
+   "law": "Under OSRAA s 69 it is an offence to give the Commissioner materially false or misleading information in connection with a report, if the person knows, or ought reasonably to know, that it is, or is reckless.",
+   "takeaway": "\"We did not check\" is not a safe answer.",
+   "note": "Correct the statement with the Commission now, in writing, whichever it was. Knowing that it was untrue is the clearest case, but the offence also covers someone who ought reasonably to have known, or was reckless ({1|OSRAA s 69(1)}). The nurse's email made the truth easy to find, so not checking is no safe answer. Take advice for both the hospital, which could face a fine of up to $50,000, and the officer who filed, who could face a fine or imprisonment ({2|OSRAA s 69(2)}). Report to the platform as well, because the 24 hours have not yet begun to run ({3|Reports Regulations reg 3(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 69(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr69-#pr69-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 69(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr69-#pr69-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O030",
+    "O034",
+    "O038",
+    "O039"
+   ],
+   "support": [
+    {
+     "quote": "knows, or ought reasonably to know, that the document, statement or information is as described in paragraph (b)",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 12 months or to both; or\n(b)\tin any other case, to a fine not exceeding $50,000",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "whom or which the Commissioner is satisfied has obtained the written authorisation or written consent to make the report on behalf of the victim",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  }
+ ]
+}

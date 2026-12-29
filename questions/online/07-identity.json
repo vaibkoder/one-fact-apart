@@ -1,0 +1,521 @@
+{
+ "topic": "identity",
+ "title": "Finding out who posted",
+ "blurb": "When a user's identity can be obtained, and what may be done with it.",
+ "questions": [
+  {
+   "id": "online-identity-01",
+   "pre": "An airline steward was doxxed by an anonymous account. He asks the Commissioner to disclose who runs it, so that",
+   "a": "he can sue the person for damages",
+   "b": "his employer can discipline the person if a colleague",
+   "post": ". The airline is helping with the application.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Discipline first needs the colleague's written consent, which a court claim does not.",
+     "right": false,
+     "why_not": "Consent is not the test. The purpose must be a prescribed one."
+    },
+    {
+     "text": "An employer may receive a user's identity only if it applies in its own name first.",
+     "right": false,
+     "why_not": "An authorised employer may apply for the victim, but only for the victim's planned court proceedings."
+    },
+    {
+     "text": "Disclosure is allowed only for planned court proceedings.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead. State the intended claim, attach the evidence, and include any papers showing that a lawyer is instructed.",
+   "advice_b": "Do not apply for that purpose. Investigate through the airline's own channels instead.",
+   "law": "The Commissioner may disclose a user's identity only for a prescribed purpose. The regulations prescribe contemplated or intended court proceedings by the victim, or certain representatives, against or in relation to that user.",
+   "takeaway": "The identity route leads to court, not to HR.",
+   "note": "If he wants to sue, go ahead and help him apply. The Commissioner may disclose a user's identity only for a prescribed purpose ({1|OSRAA s 53(3)}), and court proceedings that the victim has in mind against that user are one ({2|End-User Identity Regulations reg 3}). Say what claim is planned and attach the evidence. If the aim is discipline at work, do not apply on that footing. It is not a prescribed purpose, and the Commission says the information may be used only to consider or start legal proceedings ({3|Commission guidance on anonymous accounts}). Investigate through your own channels instead.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 53(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr53-#pr53-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (End-User Identity) Regulations 2026 reg 3",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S412-2026?DocDate=20260626&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety Commission guidance, Anonymous accounts",
+     "url": "https://www.osc.gov.sg/how-to-apply-for-information-about-an-anonymous-account/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "O099",
+    "O100",
+    "O103"
+   ],
+   "support": [
+    {
+     "quote": "the disclosure is for a prescribed purpose",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "The purpose of any contemplated or intended proceedings in court by any specified person against or otherwise in relation to an end‑user",
+     "from": "regs_end_user_identity_s412.txt"
+    },
+    {
+     "quote": "You may only use the EUI information shared with you to consider taking legal action or to start legal proceedings.",
+     "from": "osc_eui.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-identity-02",
+   "pre": "The Commissioner gave a harassed journalist the name behind an anonymous account, on condition that she use it only for her court claim. Her newspaper wants to share the name",
+   "a": "in a notice to its own staff",
+   "b": "in a public post warning readers",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Sharing with staff is allowed after a judge has been told, and the same applies to the public.",
+     "right": false,
+     "why_not": "Telling a judge does not vary the Commissioner's condition."
+    },
+    {
+     "text": "The name becomes the newspaper's own information once she has passed it to her editor.",
+     "right": false,
+     "why_not": "The condition binds how she uses it. Passing it on for another purpose is the problem."
+    },
+    {
+     "text": "The condition limits use to the claim, and a staff notice breaks it as a public post does.",
+     "right": true
+    }
+   ],
+   "advice_a": "Share it with neither. Keep the name to those working on the claim, and ask the Commissioner first about any other use.",
+   "advice_b": null,
+   "law": "The Commissioner may attach conditions, including limits on publishing the information or using it for any purpose other than the approved one. An applicant who breaches a condition commits an offence.",
+   "takeaway": "A name given for a claim stays with the claim.",
+   "note": "Share it with neither your staff nor your readers. The name was disclosed on condition that she use it only for her claim, and the Act lets the Commissioner restrict both publishing it and using it for anything else ({1|OSRAA s 53(4)}). A staff notice feels safer than a public post, but it is still a different use. If she breaks the condition she commits an offence ({2|OSRAA s 53(5)}), and the paper should not put her in that position. Keep the name to those working on the claim, and ask the Commissioner before any wider use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 53(4)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr53-#pr53-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 53(5)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr53-#pr53-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O101",
+    "O102",
+    "O103"
+   ],
+   "support": [
+    {
+     "quote": "including restraining the applicant from publishing, directly or indirectly, the information or using, directly or indirectly, the information for any purpose other than the purpose for which the application was approved",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "An applicant who fails to comply with any condition imposed under subsection (4) shall be guilty of an offence",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "You may only use the EUI information shared with you to consider taking legal action or to start legal proceedings.",
+     "from": "osc_eui.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-identity-03",
+   "pre": "A chef saw an anonymous thread doxxing her on the day it was posted in November 2025. She applies today, 29 December 2026, for the writer's identity so that she can sue. The thread",
+   "a": "is still up and read in Singapore",
+   "b": "was taken down in March 2026",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A thread taken down is no longer doxxing, however recently it was removed from the site.",
+     "right": false,
+     "why_not": "Removal does not undo the publication. The difficulty here is with dates."
+    },
+    {
+     "text": "Old material still available after the Act began is treated as first published on that day.",
+     "right": true
+    },
+    {
+     "text": "Time runs only while a thread is hidden, because the victim cannot collect evidence then.",
+     "right": false,
+     "why_not": "Time runs from first publication or knowledge, whichever is later."
+    }
+   ],
+   "advice_a": "Apply now. She is within 12 months, counted from 29 June 2026. Capture proof that the thread is still visible.",
+   "advice_b": "Do not count on this route. If she applies, ask for a longer period and explain why, and plan another way to identify the writer.",
+   "law": "The application must be made within 12 months after the later of first publication and the victim's knowledge, or a longer period the Commissioner allows. Material first published before 29 June 2026 but available on or after it is treated as published that day.",
+   "takeaway": "For old posts, ask what was still up on 29 June 2026.",
+   "note": "If the thread is still up, she should apply now. She has 12 months from the later of publication and the day she knew of it ({1|End-User Identity Regulations reg 4(1)}), and older material still available in Singapore once the Act began is treated as first published on 29 June 2026 ({2|End-User Identity Regulations reg 4(2)}). If it came down in March 2026, that rule does not help. Her 12 months have run, so she would have to ask for longer and explain why ({3|Commission guidance on anonymous accounts}). Whether the Act reaches a post that had already gone by then is not settled, so plan another way to identify the writer.",
+   "position": "cautious",
+   "open_note": "It is not settled whether the identity route reaches a post that had gone before the Act came into force on 29 June 2026. The regulations deal expressly only with older material that was still available on or after that date.",
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (End-User Identity) Regulations 2026 reg 4(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S412-2026?DocDate=20260626&ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (End-User Identity) Regulations 2026 reg 4(2)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S412-2026?DocDate=20260626&ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety Commission guidance, Anonymous accounts",
+     "url": "https://www.osc.gov.sg/how-to-apply-for-information-about-an-anonymous-account/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "O099",
+    "O104",
+    "O105",
+    "O106"
+   ],
+   "support": [
+    {
+     "quote": "the prescribed period is 12 months starting after the later of the following dates",
+     "from": "regs_end_user_identity_s412.txt"
+    },
+    {
+     "quote": "is treated as having been first communicated or published on that date if the online material is made available to, or heard, seen or otherwise perceived by, one or more persons in Singapore on or after that date",
+     "from": "regs_end_user_identity_s412.txt"
+    },
+    {
+     "quote": "If more than 12 months have passed, you will need to explain",
+     "from": "osc_eui.txt"
+    },
+    {
+     "quote": "the disclosure is for a prescribed purpose",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-identity-04",
+   "pre": "An online service provider receives a notice under section 52 of the new Act to obtain details identifying a suspected harasser. It is prescribed under",
+   "a": "the regulations for Parts 5 and 6",
+   "b": "only the regulations for Parts 10 to 14",
+   "post": " of the Act. It asks whether that notice binds it.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Section 52 applies to providers prescribed for that section, and the two lists are not the same.",
+     "right": true
+    },
+    {
+     "text": "Any prescribed provider is bound, but one on the second list has 48 hours longer to respond.",
+     "right": false,
+     "why_not": "The second list sets response times for online harm notices. It gives no extra time here."
+    },
+    {
+     "text": "The second list is only for overseas providers, who cannot be ordered to collect information.",
+     "right": false,
+     "why_not": "Providers can be prescribed wherever they are located, and notices reach overseas entities."
+    }
+   ],
+   "advice_a": "Yes. Take reasonable steps to obtain the details, give the Commissioner what you collect, and report the steps taken, by the times stated.",
+   "advice_b": "Raise the point with the Commissioner promptly. Expect a section 49 notice for information already held, and preserve it now.",
+   "law": "A section 52 notice to go and obtain identifying details may be given only to a provider prescribed for it, in the regulations for Parts 5 and 6. A section 49 notice for information already held may go to any person.",
+   "takeaway": "There are two lists. Check which one you are on.",
+   "note": "If you are prescribed under the regulations for Parts 5 and 6, the notice binds you. You must take reasonable steps to obtain the details, hand over what you collect and tell the Commissioner what steps you took, by the times stated ({1|OSRAA s 52(1)}). If you appear only in the regulations for Parts 10 to 14, you are prescribed for a different purpose, the time limits for online harm notices ({2|Parts 10 to 14 Regulations reg 2}), and not for this power ({3|Parts 5 and 6 Regulations reg 2}). Do not simply stay silent. Raise it promptly and preserve what you hold, because the Commissioner may require any person to hand over information it already has ({4|OSRAA s 49(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 52(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr52-#pr52-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Prescribed Online Service Providers) (Parts 10 to 14) Regulations 2026 reg 2",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S400-2026?DocDate=20260625&ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Prescribed Online Service Providers) (Parts 5 and 6) Regulations 2026 reg 2",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S397-2026?DocDate=20260625&ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 49(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O055",
+    "O096",
+    "O097",
+    "O098"
+   ],
+   "support": [
+    {
+     "quote": "require the prescribed online service provider to —\n(a)\ttake reasonable steps to obtain specified information of that end‑user",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "For the purposes of section 94(8) of the Act, each of the following is a prescribed online service provider",
+     "from": "regs_prescribed_parts10_14_s400.txt"
+    },
+    {
+     "quote": "Each of the online service providers specified in the first column of the Schedule is a prescribed online service provider for the purposes of the corresponding provisions of the Act specified in the second column",
+     "from": "regs_prescribed_parts5_6_s397.txt"
+    },
+    {
+     "quote": "The Commissioner may, by written notice, require any person to provide, in the form and manner and within the time specified in the notice, any information or document",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-identity-05",
+   "pre": "A forum operator receives the Commissioner's written notice requiring a user's registration details. Its privacy notice tells users that their details will be",
+   "a": "kept confidential in all circumstances",
+   "b": "disclosed where the law requires it",
+   "post": ". It asks whether it can refuse.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A promise of confidentiality is no defence to failing to comply with the Commissioner's notice.",
+     "right": true
+    },
+    {
+     "text": "A privacy notice has no legal effect of any kind, whatever it says and whoever relies on it.",
+     "right": false,
+     "why_not": "It can matter in other settings. It does not override a statutory notice."
+    },
+    {
+     "text": "Registration details are not personal data when a user has chosen to sign up under a nickname.",
+     "right": false,
+     "why_not": "Details that identify a user are personal data. The law simply requires their disclosure."
+    }
+   ],
+   "advice_a": "Provide the details by the deadline and nothing beyond what the notice asks for. Correct any privacy notice that promises too much.",
+   "advice_b": null,
+   "law": "It is not a defence that a duty of confidentiality, privacy or contract prevented compliance with a notice under OSRAA s 49 or 52. The PDPA gives way to other written law where the two are inconsistent.",
+   "takeaway": "You cannot promise your way out of a statutory notice.",
+   "note": "Provide the details by the deadline, whatever your privacy notice says. The Commissioner may require any person to hand over information it holds ({1|OSRAA s 49(1)}), and a promise of confidentiality is not a defence if you fail to comply ({2|OSRAA s 73(2)}). The PDPA does not stand in the way either, because other written law prevails where the two are inconsistent ({3|PDPA s 4(6)}). Give what the notice asks for and no more, and keep a record. If your notice to users promises secrecy in all circumstances, correct it, because you cannot keep that promise.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 49(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 73(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr73-#pr73-",
+     "kind": "act"
+    },
+    {
+     "label": "Personal Data Protection Act 2012 (PDPA) s 4(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O054",
+    "O055",
+    "O056",
+    "O107",
+    "O108"
+   ],
+   "support": [
+    {
+     "quote": "The Commissioner may, by written notice, require any person to provide, in the form and manner and within the time specified in the notice, any information or document",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "It is not a defence to a charge for an offence under section 49(5) or 52(3) that the person is subject to a duty of confidentiality or privacy imposed by any rule of law or a duty imposed by any contract",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the provisions of other written law prevail to the extent that any provision of Parts 3, 4, 5, 6, 6A and 6B is inconsistent with the provisions of that other written law",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 months or to both; or\n(b)\tin any other case, to a fine not exceeding $10,000",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "if the act is done or omitted to be done in good faith and with reasonable care and for the purpose of complying with or giving effect to —\n(a)\tany Part 5 direction or order following non‑compliance given to the person; or\n(b)\tany written notice under section 49, 51 or 52 given to the person",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-identity-06",
+   "pre": "A review site holds the email address of a user who harassed a surgeon. The surgeon wants to sue. The site is asked for the address in",
+   "a": "a written notice from the Commissioner",
+   "b": "a letter from the surgeon's lawyers",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A lawyer's letter binds the site only after the user has been asked and has failed to reply.",
+     "right": false,
+     "why_not": "Silence from the user does not turn a letter into a legal requirement."
+    },
+    {
+     "text": "The PDPA forbids disclosure to lawyers, while a public body may always ask for anything.",
+     "right": false,
+     "why_not": "The PDPA has an exception for proceedings, and the Commissioner's powers have limits."
+    },
+    {
+     "text": "The Commissioner's notice compels disclosure, while a lawyer's letter can only request it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Provide it within the time stated. A duty of confidentiality is not a reason to refuse.",
+   "advice_b": "Do not hand it over just because it was requested. Preserve it, and point the surgeon to the Commission's identity process.",
+   "law": "A notice under OSRAA s 49 must be complied with unless there is a reasonable excuse. The PDPA permits disclosure without consent where necessary for proceedings, but permission is not an obligation.",
+   "takeaway": "Being allowed to disclose is not being required to.",
+   "note": "If the Commissioner sent a written notice, provide the address in time. The notice is binding ({1|OSRAA s 49(1)}), and confidentiality is not an answer to it ({2|OSRAA s 73(2)}). If the request is a lawyers' letter, you need not hand it over. The PDPA lets you disclose without consent where that is necessary for proceedings ({3|PDPA, First Schedule, Part 3 para 3}), but it does not oblige you to. The careful course is to preserve the address and point the surgeon to the Commission, which can disclose a user's identity for a planned claim ({4|End-User Identity Regulations reg 3}). If you do consider disclosing, be satisfied that it is necessary, and record why.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 49(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 73(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr73-#pr73-",
+     "kind": "act"
+    },
+    {
+     "label": "Personal Data Protection Act 2012 (PDPA), First Schedule, Part 3 para 3",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (End-User Identity) Regulations 2026 reg 3",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S412-2026?DocDate=20260626&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O055",
+    "O056",
+    "O100",
+    "O107",
+    "O109"
+   ],
+   "support": [
+    {
+     "quote": "The Commissioner may, by written notice, require any person to provide, in the form and manner and within the time specified in the notice, any information or document",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "It is not a defence to a charge for an offence under section 49(5) or 52(3) that the person is subject to a duty of confidentiality or privacy imposed by any rule of law or a duty imposed by any contract",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "of personal data about an individual is necessary for any investigation or proceedings",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "The purpose of any contemplated or intended proceedings in court by any specified person against or otherwise in relation to an end‑user",
+     "from": "regs_end_user_identity_s412.txt"
+    },
+    {
+     "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 months or to both; or\n(b)\tin any other case, to a fine not exceeding $10,000",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-identity-07",
+   "pre": "A member whose post was removed makes an access request to the forum's operator under the PDPA, asking for the complaint about him. The complainant",
+   "a": "asked the forum to keep her name out of it",
+   "b": "did not say anything about her name",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPA bars access that would reveal another person's data, whether or not she asked for that.",
+     "right": true
+    },
+    {
+     "text": "A complaint is the forum's own document, and members can never ask for personal data in it.",
+     "right": false,
+     "why_not": "Personal data about him in the complaint is still within an access request."
+    },
+    {
+     "text": "Complaints about harmful posts are secret under the new Act until the Commission releases them.",
+     "right": false,
+     "why_not": "The new Act has no such rule for a complaint made to a forum. The PDPA decides this."
+    }
+   ],
+   "advice_a": "Withhold her name and anything else that identifies her. Give him the rest of his data, and tell him some was left out.",
+   "advice_b": null,
+   "law": "An organisation must not give access that would reveal personal data about another individual, or the identity of someone who provided data about the requester and does not consent. There is an exception for the requester's own user activity and user-provided data. It must provide the rest where it can, and notify the requester.",
+   "takeaway": "He is entitled to his own data, not to hers.",
+   "note": "Do not reveal who complained, whether or not she asked you to keep her name out. You must not give access that would reveal personal data about someone else, or identify a person who gave information about him and does not consent to being identified ({1|PDPA s 21(3)}). Her silence is not consent. The request does not fall away, though. Give him the rest of his personal data with her details taken out, if that can be done ({2|PDPA s 21(5)}), and tell him that something has been left out ({3|PDPA s 21(7)}). Check that the wording of the complaint does not give her away.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Personal Data Protection Act 2012 (PDPA) s 21(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Personal Data Protection Act 2012 (PDPA) s 21(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Personal Data Protection Act 2012 (PDPA) s 21(7)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O110",
+    "O111",
+    "O112",
+    "O128",
+    "O132"
+   ],
+   "support": [
+    {
+     "quote": "reveal the identity of an individual who has provided personal data about another individual and the individual providing the personal data does not consent to the disclosure of his or her identity",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the organisation must provide the individual with access to the personal data and other information without the personal data or other information excluded under subsections (2), (3) and (4)",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the organisation must notify the individual of the exclusion, under subsection (2) or (3), of any of the personal data or other information so requested",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "if the provision of that personal data or other information (as the case may be) could reasonably be expected to —\n(a)\tthreaten the safety or physical or mental health of an individual other than the individual who made the request;\n(b)\tcause immediate or grave harm to the safety or to the physical or mental health of the individual who made the request;\n(c)\treveal personal data about another individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Subsection (3)(c) and (d) does not apply to any user activity data about, or any user‑provided data from, the individual who made the request",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  }
+ ]
+}

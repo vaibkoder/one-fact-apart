@@ -1,0 +1,569 @@
+{
+ "topic": "indiaduties",
+ "title": "India: consent, children and breaches",
+ "blurb": "What the Indian Act will ask of a Singapore company once its main duties start, and where PDPA habits fall short.",
+ "questions": [
+  {
+   "id": "regional-indiaduties-01",
+   "pre": "From June 2027 a Singapore travel site will ask customers in India to consent to the use of their data. The notice describing the data and the purposes appears",
+   "a": "only inside the general terms",
+   "b": "on its own screen before the consent button",
+   "post": ". Is the notice in the right place?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "General terms count only once they are signed, while a screen can be accepted with a click.",
+     "right": false,
+     "why_not": "The rule is about the notice standing alone, not about signature."
+    },
+    {
+     "text": "A notice in general terms works only after India's Data Protection Board approves the terms.",
+     "right": false,
+     "why_not": "The rules call for no approval of the terms."
+    },
+    {
+     "text": "The notice has to be understandable on its own.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Take it out of the terms and give a separate notice with every item the rules require.",
+   "advice_b": "Yes. Now check that the notice contains every item the rules require.",
+   "law": "Rule 3, due to start around 13 May 2027, requires a notice that can be understood independently of other information from the company. It must itemise the personal data, state the purposes, describe the goods, services or uses involved, and give links for withdrawing consent, using rights and complaining to the Board.",
+   "takeaway": "In India, the consent notice has to stand on its own.",
+   "note": "Move the notice out of your general terms and show it on its own screen. From around 13 May 2027, Indian rules require a notice that people can understand independently of anything else you give them ({1}). Buried in the terms, it fails that test, however clear the wording is. If it already has its own screen, turn to the content. It must itemise the data ({2}), state each purpose and describe the goods, services or uses involved. It must also tell people how to withdraw, use their rights and complain to the Data Protection Board.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Rules 2025 (India) rule 3(a)",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=24",
+     "kind": "regulations"
+    },
+    {
+     "label": "DPDP Rules 2025 (India) rule 3(b)",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=24",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R010",
+    "R011",
+    "R002"
+   ],
+   "support": [
+    {
+     "quote": "be presented and be understandable independently of any other information that has been, is or may be made available by such Data Fiduciary",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "an itemised description of such personal data",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the date of publication of this Gazette",
+     "from": "in_dpdp_rules_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiaduties-02",
+   "pre": "A Singapore remittance app will ask customers in India for consent in June 2027. Its request is in English only. Its customers there are mostly",
+   "a": "English-speaking professionals",
+   "b": "Tamil-speaking workers",
+   "post": ". Is English alone enough?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Indian regulators can act only on documents in an Indian language, so an English request has no effect.",
+     "right": false,
+     "why_not": "English is one of the choices."
+    },
+    {
+     "text": "Every consent request must offer a choice of English or any language listed in the Constitution's Eighth Schedule.",
+     "right": true
+    },
+    {
+     "text": "The request must be in Hindi as well as English, whoever the customers are.",
+     "right": false,
+     "why_not": "The choice covers every listed language, not Hindi alone."
+    }
+   ],
+   "advice_a": "No. Offer the notice and the request in English and in the listed Indian languages, and let the customer pick.",
+   "advice_b": null,
+   "law": "Section 6(3), due to start around 13 May 2027, requires every consent request to be in clear and plain language, with the option of English or any language in the Eighth Schedule to the Constitution.",
+   "takeaway": "Offer the choice of language even to customers who read English.",
+   "note": "Offer the consent request in English and in the listed Indian languages, and let each customer choose. From around 13 May 2027, the Act gives everyone the option of seeing the request in English or in any language listed in the Eighth Schedule to the Constitution ({1}). The duty is to offer the choice, so it does not fall away because your present customers happen to read English well. The person must also be able to give informed, unambiguous consent ({2}), which is hard to show for Tamil speakers faced with an English screen.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 6(3)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=5",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 6(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=5",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R008",
+    "R009",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "the option to access such request in English or any language specified in the Eighth Schedule to the Constitution",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "unconditional and unambiguous with a clear affirmative action, and shall signify an agreement to the processing of her personal data for the specified purpose",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiaduties-03",
+   "pre": "In August 2027 a shopper in India gives a Singapore-owned online pharmacy her mobile number and asks for a receipt by text. Nobody asks for her consent. The pharmacy uses the number for",
+   "a": "the receipt only",
+   "b": "the receipt and later offers",
+   "post": ". Is that allowed?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Consent to marketing has to be renewed every year, but consent to receipts does not.",
+     "right": false,
+     "why_not": "No consent was given here at all, and the Act sets no yearly renewal."
+    },
+    {
+     "text": "Pharmacies in India may send documents by text but are banned from advertising by text.",
+     "right": false,
+     "why_not": "The point here is the purpose for which she gave the number."
+    },
+    {
+     "text": "Without consent, volunteered data may be used only for the purpose for which it was given.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Send the receipt on the strength of her request, and do not reuse the number for anything else.",
+   "advice_b": "Not for the offers. Give her the notice and get her consent before sending any.",
+   "law": "Section 7(a), due to start around 13 May 2027, permits use without consent for the specified purpose for which a person voluntarily provided her data, unless she objects. The Act's own example is a pharmacy texting a receipt.",
+   "takeaway": "A number given for a receipt is not a number given for marketing.",
+   "note": "Send the receipt, but get consent before you send any offers. Once India's rules start, around 13 May 2027, you may use data that a customer volunteers for the purpose she gave it for, unless she tells you she does not agree ({1}). The Act's own example is a pharmacy texting a receipt to a customer who asked for one ({2|the illustration to section 7(a)}). Offers are a different purpose. For those you need consent, given by a clear affirmative action after a proper notice ({3}). A tick box shown at the checkout would be a sensible place to ask.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 7(a)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=6",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 7(a), illustration",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=6",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 6(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=5",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R012",
+    "R013",
+    "R009",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "for the specified purpose for which the Data Principal has voluntarily provided her personal data to the Data Fiduciary",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "Y may process the personal data of X for the purpose of sending the receipt",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "unconditional and unambiguous with a clear affirmative action, and shall signify an agreement to the processing of her personal data for the specified purpose",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiaduties-04",
+   "pre": "A Singapore games company has players in India who are under 18. From June 2027 it wants to show them advertising based on how they play. It has",
+   "a": "verifiable consent from their parents",
+   "b": "not yet asked their parents",
+   "post": ". Can it go ahead?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A parent's consent covers one advertisement at a time, so a general consent is never enough.",
+     "right": false,
+     "why_not": "No form of parental consent lifts the bar."
+    },
+    {
+     "text": "Advertising to children needs the Data Protection Board's approval on top of a parent's consent.",
+     "right": false,
+     "why_not": "Exemptions come from the rules or a Government notification, not from Board approval."
+    },
+    {
+     "text": "The Act bars targeted advertising at children, and a parent's consent does not lift the bar.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Switch off tracking and targeted advertising for players under 18 in India. Make sure you hold verifiable parental consent for the account itself.",
+   "advice_b": null,
+   "law": "Section 9, due to start around 13 May 2027, bars tracking, behavioural monitoring and advertising targeted at children, meaning anyone under 18. Prescribed exemptions are narrow. Verifiable parental consent is a separate requirement for processing a child's data at all.",
+   "takeaway": "Parental consent opens the account. It does not allow targeted advertising.",
+   "note": "Turn off tracking and targeted advertising for every player under 18 in India. From around 13 May 2027 the Act simply bars them ({1}), and a parent's consent does not change that. The consent does a different job. You need it, in verifiable form, before you process a child's data at all ({2}). So a company with consent can run the account, and one without it cannot, but neither may show these advertisements. A child here means anyone under 18 ({3}). Check with Indian counsel whether any prescribed exemption could fit your service.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 9(3)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=8",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 9(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=8",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 2(f)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=2",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R025",
+    "R024",
+    "R023",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "shall not undertake tracking or behavioural monitoring of children or targeted advertising directed at children",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "obtain verifiable consent of the parent of such child or the lawful guardian, as the case may be",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "means an individual who has not completed the age of eighteen years",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiaduties-05",
+   "pre": "In September 2027 a Singapore software company that serves customers in India emails the names and phone numbers of",
+   "a": "three",
+   "b": "3,000",
+   "post": " of them to the wrong business client. Does it have to tell India's Data Protection Board and the customers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act sets no minimum number of people and no test of harm for either of the two reports.",
+     "right": true
+    },
+    {
+     "text": "A company outside India must report every breach, while an Indian one may first weigh the harm.",
+     "right": false,
+     "why_not": "The same duty applies to every company the Act reaches."
+    },
+    {
+     "text": "Phone numbers are sensitive data in India, so any leak of them has to be reported.",
+     "right": false,
+     "why_not": "The duty covers all personal data and has no sensitive class."
+    }
+   ],
+   "advice_a": "Yes. Tell the Board and each affected customer without delay, and send the Board the detailed report within 72 hours of becoming aware.",
+   "advice_b": null,
+   "law": "Section 8(6) and rule 7, due to start around 13 May 2027, require notice of any personal data breach to the Board and to each affected person, without delay. Detailed information goes to the Board within seventy-two hours, unless it allows longer.",
+   "takeaway": "In India even a three-person breach will have to be reported.",
+   "note": "Tell the Data Protection Board and each customer without delay, whether three people are affected or 3,000. Once the duty starts, around 13 May 2027, the Act calls for notice of a personal data breach to the Board and to every affected person ({1}). It has no minimum number and no harm test, so a PDPA team used to asking about 500 people or significant harm will get this wrong. Send the Board the detailed report within 72 hours of becoming aware ({2}). Check the separate six-hour report to CERT-In as well ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 8(6)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=7",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Rules 2025 (India) rule 7(2)",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=26",
+     "kind": "regulations"
+    },
+    {
+     "label": "CERT-In Directions 2022 (India) para (ii)",
+     "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf#page=2",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "R017",
+    "R018",
+    "R040",
+    "R019",
+    "R173"
+   ],
+   "support": [
+    {
+     "quote": "the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "within seventy-two hours of becoming aware of the breach, or within such longer period as the Board may allow",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "shall mandatorily report cyber incidents as mentioned in Annexure I to CERT-In within 6 hours of noticing such incidents or being brought to notice about such incidents",
+     "from": "in_certin_directions_2022.txt"
+    },
+    {
+     "quote": "intimate to each affected Data Principal, in a concise, clear and plain manner and without delay",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "sg_breach_regs.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiaduties-06",
+   "pre": "In June 2027 the Indian subsidiary of a Singapore group wants to send customer records to a group company in",
+   "a": "Singapore",
+   "b": "a country with no data protection law",
+   "post": ". The Indian Government has restricted transfers to neither place. Does India's data protection Act require an approved form of transfer contract?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Transfers are open by default, and the Government closes a country by notification.",
+     "right": true
+    },
+    {
+     "text": "Transfers inside one group are exempt from the Act's rules on sending data abroad.",
+     "right": false,
+     "why_not": "The Act has no exemption for group companies."
+    },
+    {
+     "text": "India has published a list of approved countries, and both of these are on it.",
+     "right": false,
+     "why_not": "The Act has no approved list. It lets the Government restrict a country."
+    }
+   ],
+   "advice_a": "No approved form, but sign a valid contract if the group company will process data for the subsidiary. Check for new restrictions, and ask Indian counsel about sector rules.",
+   "advice_b": null,
+   "law": "Section 16, due to start around 13 May 2027, lets the Government restrict transfers to notified countries and preserves stricter Indian laws. Rule 15 allows requirements on making data available to foreign States. Section 8(2) requires a valid contract with a processor but prescribes no form.",
+   "takeaway": "India restricts by naming countries. Check the notifications before you send.",
+   "note": "No approved form of contract is needed under this Act for either country. From around 13 May 2027, India leaves transfers open unless the Government restricts a country by notification ({1}), so the other country's lack of a privacy law does not by itself stop you. Check for such a notification, and for any order about making data available to foreign States ({2}). If the group company will process the records for your subsidiary, the Act does require a valid contract ({3}), so write security terms into it. Stricter Indian laws continue to apply ({4}), so ask Indian counsel about your sector.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 16(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=11",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Rules 2025 (India) rule 15",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=30",
+     "kind": "regulations"
+    },
+    {
+     "label": "DPDP Act (India) s 8(2)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=7",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 16(2)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=11",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R031",
+    "R033",
+    "R046",
+    "R032",
+    "R016",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "may, by notification, restrict the transfer of personal data by a Data Fiduciary for processing to such country or territory outside India as may be so notified",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "specify in respect of making such personal data available to any foreign State, or to any person or entity under the control of or any agency of such a State",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "that provides for a higher degree of protection for or restriction on transfer of personal data by a Data Fiduciary outside India",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "by taking reasonable security safeguards to prevent personal data breach",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiaduties-07",
+   "pre": "A customer in India closes her account with a Singapore online bookshop in July 2027, a day after her only order. The shop deletes the order data and logs",
+   "a": "the same day",
+   "b": "one year after the order",
+   "post": ". Does that practice fit India's rules?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Deleting an order needs clearance from the Data Protection Board, which may take a year.",
+     "right": false,
+     "why_not": "The rules require no clearance to delete."
+    },
+    {
+     "text": "Customers must have forty-eight hours' warning of any deletion, which a year's wait allows for.",
+     "right": false,
+     "why_not": "That warning is for the large platforms listed in the rules, and it would not take a year."
+    },
+    {
+     "text": "The rules require personal data and logs to be kept for at least a year from the processing.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Keep the order data, traffic data and logs for at least a year from the processing, stop using them for anything else, and then delete them.",
+   "advice_b": "Yes. Delete them at the end of the year unless another law or a Government notification requires longer.",
+   "law": "Rule 8(3), due to start around 13 May 2027, requires personal data, traffic data and logs to be kept for at least one year from the processing, and then erased unless another law requires longer. Its example is an e-book buyer who deletes her account.",
+   "takeaway": "In India, deleting too early will be a breach too.",
+   "note": "Do not delete on the day. Keep the order data and logs for at least a year from the processing, and then erase them unless another law requires longer ({1}). This surprises companies used to clearing data as soon as the purpose ends. The Indian rules give almost your facts as their example, a buyer of an e-book who deletes her account ({2|the example in rule 8(3)}). If you already wait a year, the practice fits. In the meantime, lock the records away from marketing and other uses. The rule is due to start around 13 May 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Rules 2025 (India) rule 8(3)",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=27",
+     "kind": "regulations"
+    },
+    {
+     "label": "DPDP Rules 2025 (India) rule 8(3), illustration",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=27",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R021",
+    "R022",
+    "R002"
+   ],
+   "support": [
+    {
+     "quote": "for a minimum period of one year from the date of such processing",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "least one year from the date of the transaction, even if X deletes her account",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the date of publication of this Gazette",
+     "from": "in_dpdp_rules_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiaduties-08",
+   "pre": "In August 2027, after India's new duties start, an employee at a Singapore company's Indian office asks for a summary of the personal data it holds about him. The company processes that data",
+   "a": "for employment purposes, without consent",
+   "b": "on the basis of his consent",
+   "post": ". Does India's data protection Act give him the right to it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The access right belongs to people whose data is processed on consent or was volunteered.",
+     "right": true
+    },
+    {
+     "text": "Employment data belongs to the employer, while data given on consent stays the employee's.",
+     "right": false,
+     "why_not": "The Act says nothing about ownership. Access turns on consent or on volunteering the data."
+    },
+    {
+     "text": "Giving consent makes a contract that carries access, while other employees need a clause in their employment contract.",
+     "right": false,
+     "why_not": "The right comes from the Act and depends on the basis for processing, not on any contract."
+    }
+   ],
+   "advice_a": "Not under section 11, unless he volunteered some of it for a stated purpose. Reply through the grievance channel, check Indian employment law, and consider giving him the summary anyway.",
+   "advice_b": "Yes. Give him a summary of the data and the processing, and say who received which data.",
+   "law": "Section 11, due to start around 13 May 2027, gives access against a company to which the person previously gave consent, including data volunteered under section 7(a). Processing for employment purposes rests on section 7(i), a separate permitted use.",
+   "takeaway": "In India, the basis you choose decides the rights people have.",
+   "note": "If you rely only on the employment ground, the Act's access right does not reach the data, though a voluntary summary may still be wise. The right belongs to people who gave consent, or who volunteered the data for a stated purpose, so check for that first ({1}). Employment purposes are a permitted use of their own, without consent ({2}). If you rely on his consent, he is entitled to a summary and to the names of those you shared the data with. Either way, he can raise a grievance and you need a channel for it ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 11(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=9",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 7(i)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=7",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 13(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=10",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R029",
+    "R014",
+    "R030",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "whom she has previously given consent, including consent as referred to in clause (a) of section 7",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "for the purposes of employment or those related to safeguarding the employer from loss or liability",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "shall have the right to have readily available means of grievance redressal provided by a Data Fiduciary",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  }
+ ]
+}

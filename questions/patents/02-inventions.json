@@ -1,0 +1,506 @@
+{
+ "topic": "inventions",
+ "title": "Software, AI and what can be patented",
+ "blurb": "Where IPOS draws the line between an invention and a method of doing business.",
+ "questions": [
+  {
+   "id": "patents-inventions-01",
+   "pre": "A trading firm's trained model decides how to split a large share order so that the price moves less. It runs on ordinary servers. The firm's patent application claims",
+   "a": "a method of trading",
+   "b": "a server programmed to trade",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Patents Act lists computer programs as things that cannot be patented.",
+     "right": false,
+     "why_not": "The Act has no such list. IPOS's objection is that a mathematical and business method is not an invention."
+    },
+    {
+     "text": "A model that has been trained is a collection of data, and data belongs to nobody.",
+     "right": false,
+     "why_not": "Who owns the data is not the point. IPOS asks what the claimed invention contributes."
+    },
+    {
+     "text": "What the invention contributes is the same in each form.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it to expect the objection that this is not an invention. Changing the form of the claim will not help. Consider keeping the model secret instead.",
+   "advice_b": null,
+   "law": "IPOS's AI Guidance says that claims to a method, a program and a programmed computer that define the same task are expected to have the same actual contribution. In its example, a model for executing share trades was a mathematical method and a pure business method, so not an invention.",
+   "takeaway": "IPOS looks at what the invention adds, not at the label on the claim.",
+   "note": "Do not expect a patent for this, whether you claim it as a method or as a server. IPOS looks at the substance of the claim and at what it really adds ({1|IPOS Examination Guidelines para 8.3}), and it expects a method, a program and a programmed computer that do the same task to add the same thing ({2|IPOS AI Guidance para 9}). Its own example is a model for executing share trades on a server, which it treats as mathematics and a pure business method ({3|Example 2}). That is IPOS's view and not a ruling of a court. Consider keeping the model secret.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 8.3",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=291",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS AI Guidance para 9",
+     "url": "https://isomer-user-content.by.gov.sg/61/1889bce0-bd7f-4946-8879-4583d3a933a5/supplemental-guidance-for-the-examination-of-ai-related-patent-applications.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS AI Guidance, Example 2",
+     "url": "https://isomer-user-content.by.gov.sg/61/1889bce0-bd7f-4946-8879-4583d3a933a5/supplemental-guidance-for-the-examination-of-ai-related-patent-applications.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V021",
+    "V028",
+    "V032",
+    "V033",
+    "V027",
+    "V001"
+   ],
+   "support": [
+    {
+     "quote": "the Examiner should take into account the substance rather than the form of the claims in order to identify the actual contribution",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "define the same task are expected to be the same in substance and so have the same actual contribution.",
+     "from": "ipos_ai_supplemental_guidance.txt"
+    },
+    {
+     "quote": "therefore falls into the ambit of a mathematical method.",
+     "from": "ipos_ai_supplemental_guidance.txt"
+    },
+    {
+     "quote": "This specific problem, however, falls squarely into the category of a pure business method.",
+     "from": "ipos_ai_supplemental_guidance.txt"
+    },
+    {
+     "quote": "It should not be used as a set of legal requirements",
+     "from": "ipos_ai_supplemental_guidance.txt"
+    },
+    {
+     "quote": "a patentable invention is one that satisfies the following conditions:",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-inventions-02",
+   "pre": "A company wants to patent a model that it has trained and runs on ordinary hardware. The claim limits the model's inputs and outputs to one task:",
+   "a": "recognising spoken commands in recordings from factories",
+   "b": "setting commission for each tier of a selling scheme",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Being tied to a specific problem helps only if that problem is not purely a business one.",
+     "right": true
+    },
+    {
+     "text": "Sound is physical, and only claims about physical things can be patented.",
+     "right": false,
+     "why_not": "IPOS asks whether the claim solves a specific problem that is not a business method. It does not require a physical thing."
+    },
+    {
+     "text": "Commission schemes are already well known, whereas recognising speech is a new idea.",
+     "right": false,
+     "why_not": "Whether an idea is new is a separate test. The first question is whether there is an invention at all."
+    }
+   ],
+   "advice_a": "Tell it that IPOS would probably accept this as an invention, because the model is tied to a specific problem. It must still be new and inventive.",
+   "advice_b": "Tell it to expect an objection. The problem is specific, but it is a pure business problem. Do not file on this footing. Consider keeping the model secret.",
+   "law": "IPOS says that a machine learning method functionally limited to solving a specific problem is likely to be more than a mathematical method. That is not enough where the specific problem is itself a pure business method, such as setting pay in the tiers of a selling scheme.",
+   "takeaway": "A specific problem is not enough if it is a pure business problem.",
+   "note": "The kind of problem your model solves makes the difference. If it recognises spoken commands, IPOS would probably accept it as an invention, because the model is applied to a specific problem ({1|IPOS Examination Guidelines para 8.23}), the claim is limited to it ({2|para 8.24}) and speech recognition is one of its own examples ({3|para 8.25}). It must still be new and inventive. If it sets commission, expect an objection. IPOS says that a specific problem does not help when it is a pure business one ({4|IPOS AI Guidance para 13}), and it gives almost this example ({5|para 14}). In that case, consider keeping the model secret.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 8.23",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=298",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 8.24",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=298",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 8.25",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=298",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS AI Guidance para 13",
+     "url": "https://isomer-user-content.by.gov.sg/61/1889bce0-bd7f-4946-8879-4583d3a933a5/supplemental-guidance-for-the-examination-of-ai-related-patent-applications.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS AI Guidance para 14",
+     "url": "https://isomer-user-content.by.gov.sg/61/1889bce0-bd7f-4946-8879-4583d3a933a5/supplemental-guidance-for-the-examination-of-ai-related-patent-applications.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V024",
+    "V025",
+    "V026",
+    "V029",
+    "V030",
+    "V001"
+   ],
+   "support": [
+    {
+     "quote": "where the claimed subject matter relates to the application of a machine learning method to solve a specific (as opposed to a generic) problem",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "The claim should be functionally limited to solve the specific problem, either explicitly or implicitly.",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "to solve the specific problem of recognising human speech or recognising images would likely be considered an invention.",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "is likely not enough since the specific problem could itself be, for example, a pure business method.",
+     "from": "ipos_ai_supplemental_guidance.txt"
+    },
+    {
+     "quote": "the specific problem being solved falls into the category of a pure business method.",
+     "from": "ipos_ai_supplemental_guidance.txt"
+    },
+    {
+     "quote": "a patentable invention is one that satisfies the following conditions:",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-inventions-03",
+   "pre": "A medical technology company has invented a new way to detect liver disease early. The test is carried out",
+   "a": "by scanning the patient's abdomen and reading the image",
+   "b": "in a laboratory, on blood taken from the patient earlier",
+   "post": ". It asks whether it can patent the test method.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The scan is a process and the blood test is a product, and only products can be patented.",
+     "right": false,
+     "why_not": "Both are methods. A method can be patented unless it is excluded."
+    },
+    {
+     "text": "The bar is on diagnosis practised on the body, and a test on a blood sample is not.",
+     "right": true
+    },
+    {
+     "text": "The scan must be read by a doctor, and nothing that needs a doctor can be patented.",
+     "right": false,
+     "why_not": "The bar turns on whether the method is practised on the body, not on who carries it out."
+    }
+   ],
+   "advice_a": "Tell it no. A method of diagnosis practised on the body cannot be patented. Ask whether the scanner itself contains something new that could be claimed as a product.",
+   "advice_b": "Tell it that it can apply. IPOS accepts laboratory methods of diagnosis on blood samples. The method must still be new and inventive.",
+   "law": "A method of treatment by surgery or therapy, or of diagnosis, practised on the human or animal body is not capable of industrial application and so cannot be patented. IPOS's guidelines treat a laboratory diagnostic method performed on a patient's blood sample as an invention.",
+   "takeaway": "Diagnosis on the body is excluded. Diagnosis on a sample in a laboratory is not.",
+   "note": "Where the test is carried out decides this. If you scan the patient and read the image, that is a method of diagnosis practised on the body, and it cannot be patented ({1|Patents Act s 16(2)}). Ask your engineers whether the scanner itself is new, because the bar is on methods. If the test is done in a laboratory on blood taken earlier, you can apply to patent the method. IPOS's guidelines say that a diagnostic method performed on blood samples is an invention ({2|IPOS Examination Guidelines para 8.15}). It must still be new and inventive.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 16(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 8.15",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=296",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V013",
+    "V023",
+    "V001"
+   ],
+   "support": [
+    {
+     "quote": "of diagnosis practised on the human or animal body is not taken to be capable of industrial application.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "an in vitro diagnostic method performed on blood samples obtained from a patient is an invention",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "a patentable invention is one that satisfies the following conditions:",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-inventions-04",
+   "pre": "An engineering company used an AI tool to develop a new heat exchanger. In its Singapore patent application it proposes to name as inventor",
+   "a": "the engineer, who devised the design with the tool's help",
+   "b": "the AI tool, because no person contributed to the design",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The judgments describe the inventor as the natural person who devised the core idea.",
+     "right": true
+    },
+    {
+     "text": "Whoever gave the tool its instructions must be named, even if that person devised nothing.",
+     "right": false,
+     "why_not": "The test is who contributed to the core idea, not who operated the tool."
+    },
+    {
+     "text": "The Act forbids a patent for anything designed with AI, unless a person has checked the result.",
+     "right": false,
+     "why_not": "The Act has no such rule. It asks who actually devised the invention."
+    }
+   ],
+   "advice_a": "Name the engineer. Keep a record of what the engineer contributed to the core idea.",
+   "advice_b": "Do not name the tool. Check carefully who shaped the core idea, and name that person if there is one. If nobody did, the position is not settled, so take specialist advice before filing.",
+   "law": "The inventor is the actual deviser of the invention. Singapore judgments describe that as the natural person who came up with, or contributed to, the inventive concept. An applicant must identify the inventor to IPOS, or the application is treated as abandoned.",
+   "takeaway": "Look for the person behind the core idea before you file.",
+   "note": "Name a person, not the tool. The inventor is the actual deviser of the invention ({1|Patents Act s 2(1)}), and a Singapore court has described that as the natural person who formulated or contributed to the core idea ({2|NUH v Cicada Cube [2017] SGHC 53 at [51]}). If your engineer devised the design with the tool's help, name the engineer and keep the records. You must identify the inventor to IPOS in time ({3|s 24(2)}). If it seems that no person contributed, look again before you file. Whether an invention made by AI alone can be patented is not settled here, so take specialist advice first.",
+   "position": "cautious",
+   "open_note": "No Singapore judgment read for this subject decides whether an invention devised by AI alone can be patented. An application naming an AI system passed IPOS's formalities check in 2022 but was abandoned in 2023. In August 2026 MinLaw and IPOS announced a consultation on AI and intellectual property.",
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 2(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "NUH v Cicada Cube [2017] SGHC 53 at [51]",
+     "url": "https://www.elitigation.sg/gd/gd/2017_SGHC_53/pdf#page=25",
+     "kind": "case"
+    },
+    {
+     "label": "Patents Act 1994 s 24(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V034",
+    "V041",
+    "V039",
+    "V040",
+    "V042",
+    "V043"
+   ],
+   "support": [
+    {
+     "quote": "means the actual deviser of the invention and “joint inventor” is to be construed accordingly;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the inventor was the natural person who had formulated or contributed to the formulation of the inventive concept.",
+     "from": "2017_SGHC_53.txt"
+    },
+    {
+     "quote": "identifying the person or persons whom the applicant believes to be the inventor or inventors; and",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "it bears emphasis that an inventor must be a “natural person”",
+     "from": "2013_SGHCR_21.txt"
+    },
+    {
+     "quote": "The PCT application entered into the national phase in Singapore and the Formalities Examination was cleared on October 17, 2022.",
+     "from": "wipo_scp_38_5.txt"
+    },
+    {
+     "quote": "announced a public consultation on AI and IP",
+     "from": "ipos_news_ip_week_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-inventions-05",
+   "pre": "A company is patenting an AI method that finds cracks in pipelines. It wants to keep its training images secret. A skilled reader could not work out what is special about them, and they are",
+   "a": "the reason why the claimed method works",
+   "b": "no better for the claimed method than any ordinary set",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The images themselves must be filed with IPOS whenever they are what makes the method work.",
+     "right": false,
+     "why_not": "IPOS asks for the characteristics of the data, not for the images themselves."
+    },
+    {
+     "text": "The special features of the data must be disclosed when the claimed method depends on them.",
+     "right": true
+    },
+    {
+     "text": "A method that works only on special data is a mere presentation of information, so it cannot be patented.",
+     "right": false,
+     "why_not": "IPOS says that of a claim to data as such. This claim is to a method that finds cracks."
+    }
+   ],
+   "advice_a": "Tell it to choose. Either describe the special characteristics of the training images in the application, or keep the method secret and do not file.",
+   "advice_b": "Tell it to file and keep the images secret, provided that a skilled person could carry out the method from the application. The method does not depend on what is special about the images.",
+   "law": "A patent application must disclose the invention clearly and completely enough for a skilled person to perform it. IPOS's guidance says that if the claimed matter depends on particular characteristics of the training data, they must be disclosed, unless readily apparent or found from common general knowledge without undue burden.",
+   "takeaway": "If the data is what makes it work, the patent must say what is special about it.",
+   "note": "You may have to choose between a patent and secrecy. Your application must disclose the invention clearly and completely enough for a skilled person to carry it out ({1|Patents Act s 25(4)}). IPOS says that if the method depends on particular characteristics of the training data, you must disclose them, unless they are readily apparent or a skilled reader could work them out from common general knowledge without undue burden ({2|IPOS AI Guidance para 17}). So if those images are why it works, describe what is special about them or do not file. If any ordinary set would do as well, you can file and keep your images to yourself.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 25(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr25-#pr25-",
+     "kind": "act"
+    },
+    {
+     "label": "IPOS AI Guidance para 17",
+     "url": "https://isomer-user-content.by.gov.sg/61/1889bce0-bd7f-4946-8879-4583d3a933a5/supplemental-guidance-for-the-examination-of-ai-related-patent-applications.pdf#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V038",
+    "V031"
+   ],
+   "support": [
+    {
+     "quote": "must disclose the invention in a manner which is clear and complete for the invention to be performed by a person skilled in the art.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "those characteristics must be disclosed unless they are readily apparent, or the skilled person can determine them without undue burden using common general knowledge.",
+     "from": "ipos_ai_supplemental_guidance.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-inventions-06",
+   "pre": "A company has invented a more powerful motor for electric scooters and wants a Singapore patent. On public paths here, scooters with that much power are",
+   "a": "allowed",
+   "b": "banned by law",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An invention is not barred from protection only because its use would break the law.",
+     "right": true
+    },
+    {
+     "text": "IPOS does not look at how an invention will be used.",
+     "right": false,
+     "why_not": "It does. An invention expected to encourage offensive, immoral or anti-social behaviour is not patentable."
+    },
+    {
+     "text": "A patent covers exports, so the law on local paths does not concern IPOS.",
+     "right": false,
+     "why_not": "Exports are not the reason. The Act says that illegality alone is not enough to refuse."
+    }
+   ],
+   "advice_a": "Tell it to file if the motor is new and inventive. A legal ban on use does not by itself prevent a patent. Check the scooter rules separately before selling here.",
+   "advice_b": null,
+   "law": "An invention is not patentable if its publication or exploitation would generally be expected to encourage offensive, immoral or anti-social behaviour. Behaviour is not to be regarded as such only because Singapore law prohibits it.",
+   "takeaway": "Being banned is not, by itself, a bar to a patent.",
+   "note": "You can file, even if scooters that powerful are banned on public paths. The law refuses a patent where using the invention would generally be expected to encourage offensive, immoral or anti-social behaviour ({1|Patents Act s 13(2)}). It then says that behaviour is not to be treated that way only because it is against the law in Singapore ({2|s 13(3)}). So the ban is not a reason to hold back. The motor must still be new and inventive. Whether you may sell or use it here is a separate question, so check the scooter rules before you launch.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 13(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 13(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V002",
+    "V003",
+    "V001"
+   ],
+   "support": [
+    {
+     "quote": "would be generally expected to encourage offensive, immoral or anti-social behaviour is not a patentable invention.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "behaviour is not to be regarded as offensive, immoral or anti-social only because it is prohibited by any law in force in Singapore.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "a patentable invention is one that satisfies the following conditions:",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-inventions-07",
+   "pre": "A chain of clinics has a new way of ordering its appointment list so that fewer slots are wasted. It wants a patent. The method is carried out",
+   "a": "by staff using a printed chart",
+   "b": "by its app on an ordinary cloud server",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Methods used in healthcare cannot be patented, whoever or whatever carries them out.",
+     "right": false,
+     "why_not": "The healthcare bar covers surgery, therapy and diagnosis practised on the body, not running an appointment list."
+    },
+    {
+     "text": "An app can be protected only by copyright, just like a printed chart.",
+     "right": false,
+     "why_not": "Software can be part of an invention. IPOS asks whether the computer does more than run a business method."
+    },
+    {
+     "text": "An ordinary computer adds nothing to a pure business method.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it not to expect a patent. Arranging appointments is likely to be seen as a pure business method, and ordinary computing adds nothing. Consider keeping the method confidential.",
+   "advice_b": null,
+   "law": "IPOS's guidelines say that using a generic computer to perform a pure business method is not an invention. Computer hardware counts only if it interacts with the method to a material extent and in a way that addresses a specific problem.",
+   "takeaway": "Putting a business method on an ordinary computer does not make it an invention.",
+   "note": "Moving this from a printed chart to an app is unlikely to earn you a patent. Arranging appointments is likely to be seen as a business method. IPOS says that a generic computer running a pure business method does not make it an invention ({1|IPOS Examination Guidelines para 8.7}), because the examiner looks at what the claim really adds ({2|para 8.3}). It would be different if the hardware worked with the method to a material extent to address a specific problem, such as making transactions more secure. These guidelines are IPOS's view and do not bind a court. Consider keeping the method confidential.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 8.7",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=293",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 8.3",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=291",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V022",
+    "V021",
+    "V013"
+   ],
+   "support": [
+    {
+     "quote": "the use of a generic computer or computer system to perform a pure business method, then such an interaction would not be considered to be a material extent",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "the Examiner should take into account the substance rather than the form of the claims in order to identify the actual contribution",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "of diagnosis practised on the human or animal body is not taken to be capable of industrial application.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  }
+ ]
+}

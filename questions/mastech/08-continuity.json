@@ -1,0 +1,431 @@
+{
+ "topic": "continuity",
+ "title": "Business continuity",
+ "blurb": "What MAS's Business Continuity Management Guidelines add to the technology rules.",
+ "questions": [
+  {
+   "id": "mastech-continuity-01",
+   "pre": "A bank has identified a critical activity and asks which recovery planning steps MAS expects for it. The activity is",
+   "a": "taking deposits from customers",
+   "b": "payroll, an internal function",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Internal functions fall outside the Guidelines even when critical, so only services need these steps.",
+     "right": false,
+     "why_not": "MAS has said that its other expectations generally apply to critical functions too."
+    },
+    {
+     "text": "Two of the steps are meant only for critical services to customers.",
+     "right": true
+    },
+    {
+     "text": "Payroll can wait longer than deposits can, so fewer planning steps are needed for it.",
+     "right": false,
+     "why_not": "How long it can wait is not the test. The two steps are meant for services to customers."
+    }
+   ],
+   "advice_a": "Tell it to set a service recovery time objective and map everything the service relies on, as well as following the rest of the Guidelines.",
+   "advice_b": "Tell it that a service recovery time objective and dependency mapping are not expected for payroll by itself. The rest of the Guidelines generally still apply.",
+   "law": "The Business Continuity Management Guidelines expect a service recovery time objective for each critical business service. MAS has said that this and dependency mapping are specific to services, while the other expectations generally apply to critical functions too.",
+   "takeaway": "Service recovery objectives and dependency maps are for services to customers.",
+   "note": "Start by asking whether customers receive the activity. Deposit-taking is a service to customers, so if it is critical you should set a service recovery time objective for it ({1|Business Continuity Management Guidelines para 3.1}) and map the people, processes and technology it relies on. MAS has said that those two steps are specific to critical business services ({2|MAS response para 2.5}). Payroll is an internal function, but MAS accepts that it may be critical even if it supports no critical service ({3|para 2.6}). For payroll the two steps are not expected, but the other expectations generally are ({2|para 2.5}), so plan and test its recovery as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Business Continuity Management Guidelines para 3.1",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Business Continuity Management Guidelines para 2.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/response-to-feedback-received_bcmg-second-consultation-paper-2.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Business Continuity Management Guidelines para 2.6",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/response-to-feedback-received_bcmg-second-consultation-paper-2.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T124",
+    "T125",
+    "T144",
+    "T126"
+   ],
+   "support": [
+    {
+     "quote": "The FI should establish a Service Recovery Time Objective (SRTO) for each critical business service.",
+     "from": "bcm_guidelines_2022.txt"
+    },
+    {
+     "quote": "the expectations to establish the Service Recovery Time Objective (SRTO) and perform dependency mapping are specific to critical business services.",
+     "from": "response_bcm_2022.txt"
+    },
+    {
+     "quote": "The expectations in the Guidelines generally apply to both critical business services and functions.",
+     "from": "response_bcm_2022.txt"
+    },
+    {
+     "quote": "Examples of such functions may include payroll processing, security operations centre, legal and compliance.",
+     "from": "response_bcm_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-continuity-02",
+   "pre": "An insurer's business continuity audit is due under MAS's Guidelines. In its place, the insurer wants to rely on",
+   "a": "an independent certification audit of its continuity framework",
+   "b": "a successful full recovery test",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A test is run by the insurer's own staff, and only outsiders may carry out an audit.",
+     "right": false,
+     "why_not": "Internal auditors may do the audit. A test is a different exercise."
+    },
+    {
+     "text": "A certificate always replaces the audit in full, while a test covers only a single day.",
+     "right": false,
+     "why_not": "A certificate counts only for what it covers. The rest still needs an audit."
+    },
+    {
+     "text": "A certification audit can count for what it covers. A test cannot replace an audit.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that it can, to the extent that the certification covers the Guidelines. Compare the two, and audit whatever is left out.",
+   "advice_b": "Tell it no. Keep the test results, but arrange an independent audit, which should also look at how good the testing is.",
+   "law": "The Business Continuity Management Guidelines expect an audit of the framework and of each critical business service at least once every three years. MAS has said that institutions can rely on industry certification audits, but that tests are not substitutes for audits.",
+   "takeaway": "A certification audit may count. A test does not.",
+   "note": "Separate an audit from a test. The guidelines expect an audit of your framework, and of each critical business service, at least once every three years ({1|Business Continuity Management Guidelines para 8.2}). MAS lets you rely on an industry certification audit for this ({2|MAS response para 8.5}), but if it leaves some areas out, you may have to extend it or audit those separately ({2|same paragraph}). So compare its scope with the guidelines. A recovery test is different, however well it went. MAS has said that tests are not substitutes for audits ({3|para 8.4}), because an audit gives an independent view of the whole framework, including the quality of the tests.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Business Continuity Management Guidelines para 8.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf#page=17",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Business Continuity Management Guidelines para 8.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/response-to-feedback-received_bcmg-second-consultation-paper-2.pdf#page=16",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Business Continuity Management Guidelines para 8.4",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/response-to-feedback-received_bcmg-second-consultation-paper-2.pdf#page=16",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T130",
+    "T128",
+    "T129",
+    "T127"
+   ],
+   "support": [
+    {
+     "quote": "The FI should audit its overall BCM framework and the BCM of each of its critical business services at least once every three years.",
+     "from": "bcm_guidelines_2022.txt"
+    },
+    {
+     "quote": "FIs can rely on industry certification audits to meet the BCM audit expectations in the Guidelines.",
+     "from": "response_bcm_2022.txt"
+    },
+    {
+     "quote": "To cover the Guidelines fully, FIs may have to extend the scope of the audit, or conduct additional audits, to cover those areas not included under the industry certification.",
+     "from": "response_bcm_2022.txt"
+    },
+    {
+     "quote": "BCM tests are not substitutes for BCM audits.",
+     "from": "response_bcm_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-continuity-03",
+   "pre": "A payment institution has a problem that will not severely disrupt its business. To deal with it, the institution",
+   "a": "will use its normal procedures",
+   "b": "is about to activate its business continuity plan",
+   "post": ". Do MAS's continuity Guidelines expect a call within the hour?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Deciding to activate the plan is a trigger for notice, even without severe disruption.",
+     "right": true
+    },
+    {
+     "text": "A call is expected whenever an institution departs from its normal procedures, however small the problem.",
+     "right": false,
+     "why_not": "The trigger is that the continuity plan is going to be activated, not any departure from normal procedures."
+    },
+    {
+     "text": "MAS must approve the plan each time, just before an institution activates it.",
+     "right": false,
+     "why_not": "The Guidelines ask for notice, not for approval."
+    }
+   ],
+   "advice_a": "Tell it no. Neither trigger in the continuity Guidelines is met. Check separately whether the notice on technology risk applies, and watch for the problem getting worse.",
+   "advice_b": "Tell it yes. It should notify MAS as soon as possible and within one hour, then send an initial report on MAS's template within 24 hours and a final report within 14 days.",
+   "law": "The Business Continuity Management Guidelines expect notice as soon as possible, and within one hour of discovering an incident that will severely disrupt business operations, or when the business continuity plan is going to be activated. MAS's December 2025 circular adds an initial report within 24 hours and a final report within 14 days.",
+   "takeaway": "About to activate the continuity plan? Tell MAS within the hour.",
+   "note": "Ask whether the business continuity plan is going to be used. MAS's guidelines expect notice as soon as possible, and within one hour, in two cases ({1|Business Continuity Management Guidelines para 9.6}). One is an incident that will severely disrupt your operations. The other is that you are going to activate the plan, and that is enough even if the disruption is not severe. So if normal procedures will do, these guidelines do not call for notice, though the binding notice on technology risk has its own test. If the plan is about to be activated, tell MAS now. Written reports then follow within 24 hours and 14 days ({2|MAS circular on incident reporting para 8}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Business Continuity Management Guidelines para 9.6",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T063",
+    "T069"
+   ],
+   "support": [
+    {
+     "quote": "hour upon the discovery of incidents where business operations will be severely disrupted, or when the BCP is going to be activated in response to an incident.",
+     "from": "bcm_guidelines_2022.txt"
+    },
+    {
+     "quote": "The FI should submit an Initial Incident Report to MAS as soon as possible, but not later than 24 hours",
+     "from": "circular_tcrs_2025_08.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-continuity-04",
+   "pre": "After a careful, documented review, a small licensed trust company reports that it has no",
+   "a": "critical systems",
+   "b": "critical business services",
+   "post": ". Is that consistent with what MAS has said?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Critical systems are a concern for large firms, while critical services are for every firm.",
+     "right": false,
+     "why_not": "Size does not decide it. A small firm may also have a critical system."
+    },
+    {
+     "text": "MAS accepts that there may be no critical system, but expects at least one critical service.",
+     "right": true
+    },
+    {
+     "text": "MAS names a critical service for each type of firm, but it does not name any systems.",
+     "right": false,
+     "why_not": "Each firm identifies its own. MAS says that it should have at least one."
+    }
+   ],
+   "advice_a": "Tell it that this is possible. Keep the assessment, and it is sensible to revisit it when systems change.",
+   "advice_b": "Tell it to look again. MAS expects every institution to have at least one service that is core to its business and on which its viability depends.",
+   "law": "Notice FSM-N25 requires a framework to identify critical systems, and MAS's FAQ accepts that there may be none. On the Business Continuity Management Guidelines, MAS has said that every institution should have at least one critical business service.",
+   "takeaway": "No critical system is possible. No critical service is not.",
+   "note": "These are two different lists, and MAS treats them differently. For systems, you must have a framework and process to identify the critical ones ({1|Notice FSM-N25 para 4}), and MAS accepts that after an assessment you may find none ({2|MAS FAQ, A4}). Keep the record that shows how you got there. For services, MAS has said that every institution should have at least one that is core to its business and on which its viability depends, and that this one is critical ({3|MAS response para 3.14}). So if your review found no critical service, go back to it. Being small makes the plan simpler, but does not empty the list.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N25 (Technology Risk Management, licensed trust companies) para 4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n25/mas-notice-fsm-n25.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=1",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Business Continuity Management Guidelines para 3.14",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/response-to-feedback-received_bcmg-second-consultation-paper-2.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T137",
+    "T028",
+    "T131"
+   ],
+   "support": [
+    {
+     "quote": "must put in place a framework and process to identify critical systems.",
+     "from": "trm_fsm_n25.txt"
+    },
+    {
+     "quote": "It is possible that after an assessment, none of the FIs’ systems falls within the definition of “critical system” in the Notice.",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "Every FI should have at least one business service that is core to its business, and on which its viability depends.",
+     "from": "response_bcm_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-continuity-05",
+   "pre": "A bank wants its business continuity audit done by",
+   "a": "its own internal auditors",
+   "b": "an outside audit firm",
+   "post": ". The team is qualified and independent of the business continuity unit. Does the choice meet MAS's Guidelines?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Anyone who is employed as an auditor counts as independent for this purpose.",
+     "right": false,
+     "why_not": "The auditor must in fact be independent of the business continuity unit."
+    },
+    {
+     "text": "The choice of auditor is entirely for the bank, so any team that it appoints will do.",
+     "right": false,
+     "why_not": "The auditor should be qualified and independent of the business continuity unit."
+    },
+    {
+     "text": "What matters is knowledge and independence from the continuity unit, not who employs the auditors.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes. Either may carry out the audit, as long as the team has the knowledge to do it and is independent of the unit responsible for business continuity.",
+   "advice_b": null,
+   "law": "The Business Continuity Management Guidelines expect a qualified auditor who is independent of the unit responsible for business continuity. MAS has said that internal or external auditors, or another unit that meets both conditions, may do it.",
+   "takeaway": "Independent of the continuity unit, not necessarily of the bank.",
+   "note": "Yes, you can use either. The guidelines ask for two things: the auditor must have the knowledge and expertise for the job, and must be independent of the unit responsible for business continuity ({1|Business Continuity Management Guidelines para 8.3}). MAS has said that internal auditors, external auditors or people from another unit that meets both conditions may do it ({2|MAS response para 8.9}). So internal auditors are not ruled out because the bank employs them. Check instead that the team is independent of the unit responsible for business continuity, and record why you think that it is qualified.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Business Continuity Management Guidelines para 8.3",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf#page=17",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Business Continuity Management Guidelines para 8.9",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/response-to-feedback-received_bcmg-second-consultation-paper-2.pdf#page=17",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T133",
+    "T132"
+   ],
+   "support": [
+    {
+     "quote": "is independent of the unit or function responsible for the BCM of the FI.",
+     "from": "bcm_guidelines_2022.txt"
+    },
+    {
+     "quote": "The BCM audit can be conducted by the FI’s internal or external auditors, or personnel from a unit/department in the FI",
+     "from": "response_bcm_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-continuity-06",
+   "pre": "A bank's senior management gives the board its yearly attestation on business continuity. It reports",
+   "a": "full alignment with MAS's Guidelines",
+   "b": "several gaps against MAS's Guidelines",
+   "post": ". MAS has not asked for it. Do the Guidelines expect the bank to send MAS a copy now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The attestation is for the board, and goes to MAS only on request.",
+     "right": true
+    },
+    {
+     "text": "The attestation is confidential to the board, so MAS is not entitled to ask for it.",
+     "right": false,
+     "why_not": "It should be given to MAS on request."
+    },
+    {
+     "text": "The attestation reaches MAS only together with the audit reports, whatever it says.",
+     "right": false,
+     "why_not": "It should be provided to MAS on request. The Guidelines do not tie it to audit reports."
+    }
+   ],
+   "advice_a": "Tell it no. Give the attestation to the board, keep it ready in case MAS asks, and follow up any gaps that it reports.",
+   "advice_b": null,
+   "law": "The Business Continuity Management Guidelines expect senior management to give the board a yearly attestation on preparedness, alignment with the Guidelines and key issues. It should be provided to MAS upon request.",
+   "takeaway": "Attest to the board every year. Give it to MAS when asked.",
+   "note": "No, not unless MAS asks. The attestation is made by senior management to the board every year, and covers the state of your preparedness, how far you are aligned with the guidelines and the key issues ({1|Business Continuity Management Guidelines para 10.6}). It should be provided to MAS on request ({1|same paragraph}). Gaps do not change that, but they do matter. The board should see them set out plainly, and it is sensible to follow them up with a plan and dates. Do not soften the attestation because MAS might read it one day.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Business Continuity Management Guidelines para 10.6",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf#page=22",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T134",
+    "T135"
+   ],
+   "support": [
+    {
+     "quote": "The senior management should provide an annual attestation to the Board on the state of the FI’s BCM preparedness",
+     "from": "bcm_guidelines_2022.txt"
+    },
+    {
+     "quote": "The attestation should also be provided to MAS upon request.",
+     "from": "bcm_guidelines_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-continuity-07",
+   "pre": "An insurer last reviewed its critical business services and their recovery times 13 months ago. Since then, its business has",
+   "a": "not changed",
+   "b": "changed in several material ways",
+   "post": ". Is a review due now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A review is due at the start of each financial year, and a new one has begun since then.",
+     "right": false,
+     "why_not": "The Guidelines say at least once a year. They do not tie it to the financial year."
+    },
+    {
+     "text": "The review is expected at least once a year, even if nothing has changed.",
+     "right": true
+    },
+    {
+     "text": "A review is due every six months, so this one was missed long ago.",
+     "right": false,
+     "why_not": "The Guidelines expect it at least once a year, not every six months."
+    }
+   ],
+   "advice_a": "Tell it yes. More than a year has passed, so the review is overdue. Do it now and record the result, even if nothing needs to change.",
+   "advice_b": null,
+   "law": "The Business Continuity Management Guidelines expect critical business services and functions, their recovery time objectives and their dependencies to be reviewed at least once a year, or whenever material changes affect them.",
+   "takeaway": "Review every year, and sooner if something material changes.",
+   "note": "Yes, the review is due on either set of facts. MAS's guidelines expect you to look again at your critical business services and functions, their recovery time objectives and what they rely on at least once a year, or whenever material changes affect them ({1|Business Continuity Management Guidelines para 6.7}). After 13 months you have passed the yearly date, so it does not matter that nothing has changed. If your business has changed in material ways, you should not have waited for that date at all. Do the review now, record who took part and what they concluded, and put the next one in the calendar.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Business Continuity Management Guidelines para 6.7",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T136"
+   ],
+   "support": [
+    {
+     "quote": "their respective SRTOs/ RTOs and dependencies at least annually, or whenever there are material changes that affect them.",
+     "from": "bcm_guidelines_2022.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "topic": "restrictions",
+ "title": "Blocked records and sensitive conditions",
+ "blurb": "What a patient's block on the NEHR does from 4 January 2027, what gets past it, and who can ask for one.",
+ "questions": [
+  {
+   "id": "health-restrictions-01",
+   "pre": "In March 2027 a patient who has blocked all access to his NEHR record is brought to hospital with his life in danger. His treatment turns on his medical history. He is",
+   "a": "unconscious",
+   "b": "awake, and tells the doctor not to look",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The doctor may look, but only after two other doctors have certified the emergency.",
+     "right": false,
+     "why_not": "The Act has no such certificate. The access must be necessary for the emergency."
+    },
+    {
+     "text": "A block always lapses when a patient enters a hospital's emergency department.",
+     "right": false,
+     "why_not": "It gives way only where access is necessary to respond to a threat to life or health."
+    },
+    {
+     "text": "In such an emergency the block gives way, whether or not the patient consents.",
+     "right": true
+    }
+   ],
+   "advice_a": "The doctor may open what is necessary to respond to the emergency. Record why it was needed, because the access will be audited.",
+   "advice_b": null,
+   "law": "From 4 January 2027: an access restriction does not prevent access that is necessary to respond to an emergency threatening the patient's life or health, whether or not the patient consents. MOH says that only doctors may break glass, and that such access is audited.",
+   "takeaway": "In a true emergency, the block gives way, even to a refusal.",
+   "note": "The doctor may open the record if that is necessary to respond to the danger, even if the patient says no. The Act lifts the block for an emergency that threatens his life or health, whether or not he consents ({1|Health Information Act s 30(4)}). MOH's guidelines say that only doctors may break glass in this way ({2|MOH NEHR Guidelines section 4.3}), and that such access is audited, so record what made it necessary. The limit is what the emergency requires, which means no browsing once he is stable. His refusal does not keep the record closed in an emergency of this kind. This applies from 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 30(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Guidelines section 4.3",
+     "url": "https://isomer-user-content.by.gov.sg/377/ab4fb3e5-3a76-427c-97db-6a2e1e784ab7/Guidelines_on_Appropriate_Contribution__Use_and_Access_to_National_Electronic_Health_Record__NEH.pdf#page=15",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H033",
+    "H095"
+   ],
+   "support": [
+    {
+     "quote": "if the access, collection or disclosure is necessary to respond to an emergency that threatens the life or health of P, whether or not P consents or is able, at the material time, to consent",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "In medical emergencies, only doctors may “break glass” to access a patient’s full NEHR information despite an Access Restriction.",
+     "from": "moh_nehr_guidelines_mar2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-restrictions-02",
+   "pre": "In March 2027 a patient who has blocked all access to her NEHR record attends a clinic for routine travel advice. The doctor wants to see",
+   "a": "her past vaccinations",
+   "b": "her past scan reports",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Both are hidden, but vaccinations may be opened if the clinic gave them itself.",
+     "right": false,
+     "why_not": "Vaccination details in the NEHR stay visible to users, whoever gave them."
+    },
+    {
+     "text": "Vaccination records stay visible despite a block, and scan reports do not.",
+     "right": true
+    },
+    {
+     "text": "Vaccinations stay open because travel advice is preventive, while scans serve treatment.",
+     "right": false,
+     "why_not": "The purpose is not the test. Vaccinations are on the list of basic details."
+    }
+   ],
+   "advice_a": "Go ahead. The vaccination details stay visible, and the doctor needs them for the patient's care.",
+   "advice_b": "Leave the reports closed. Ask the patient about them, or ask her to bring copies.",
+   "law": "From 4 January 2027: a block does not cover certain basic information: name, identification number, date of birth, race, sex, adverse drug event history and vaccines administered. The rest stays closed unless an exception applies, such as an emergency threatening life or health.",
+   "takeaway": "Vaccines and drug reactions stay visible despite a block. Scan reports do not.",
+   "note": "The doctor can check the vaccinations, but not the scan reports. The regulations keep a short list of basic information open despite a block, and it includes vaccines administered and adverse drug event history ({1|HIA Access Regulations reg 12(1)}). A proper reason to look is still needed, and giving a patient travel advice is one ({2|Health Information Act s 19(2)(a)}). Scan reports are not on the list. With no emergency, opening them would break the block, which is an offence ({3|the Act s 38(4)}). Ask the patient about them, or ask for copies. These rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 12(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr12-#pr12-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Health Information Act 2026 s 19(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H080",
+    "H022",
+    "H040"
+   ],
+   "support": [
+    {
+     "quote": "adverse drug event history; (g) vaccines administered.",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "the provision of a healthcare service to P (other than carrying out any specified examination of P), but not the provision of a healthcare service for an excluded purpose",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both, unless paragraph (b) applies",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-restrictions-03",
+   "pre": "In March 2027 a doctor finds that a patient has blocked all access to his NEHR record. The visit is routine. When asked about the block, the patient",
+   "a": "says nothing about it",
+   "b": "says that he does not mind and asks the doctor to look",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Permission lifts the block only for the clinic that is the patient's regular provider.",
+     "right": false,
+     "why_not": "Permission given to a clinic does not lift the block for anyone."
+    },
+    {
+     "text": "Spoken permission is not enough, but a signed note in the file would be.",
+     "right": false,
+     "why_not": "A signed note is no better. The change has to go through Synapxe."
+    },
+    {
+     "text": "Only a change made through Synapxe lifts the block, not a word in the clinic.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not open the blocked information. He can ask Synapxe to lift or change the block, and you should wait until that takes effect.",
+   "advice_b": null,
+   "law": "From 4 January 2027: the patient asks for a block to be lifted on the prescribed form, through the HealthHub app or in person, and the change takes effect only when Synapxe notifies it. PDPA consent does not permit access. Opening a blocked record is an offence unless an exception applies.",
+   "takeaway": "The block is lifted by Synapxe, not across the desk.",
+   "note": "Leave the blocked information closed, even though he asks you to look. His agreement in your room does not lift the block, because consent under the PDPA does not count as permission for this purpose ({1|Health Information Act s 30(6)}). He has to make the request on the prescribed form, by the HealthHub app or in person ({2|HIA Access Regulations reg 13(1)}), and the change takes effect only when Synapxe notifies it ({3|Access Regulations, Second Schedule, para 3}). Until then, take his history yourself and use your own records. Opening the blocked information in a routine visit would be an offence. These rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 30(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 13(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr13-#pr13-",
+     "kind": "regulations"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960), Second Schedule, para 3",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=Sc2-#Sc2-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H034",
+    "H084",
+    "H083"
+   ],
+   "support": [
+    {
+     "quote": "The access, collection or disclosure of accessible health information about P is not considered to be permitted or required under any Act merely because the individual has consented",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "made to a System Operator in the form prescribed in the Second Schedule; and (b) submitted — (i) through the HealthHub app",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "will not take effect immediately and will only take effect upon notification by the System Operator.",
+     "from": "hia_access_regs_s960.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-restrictions-04",
+   "pre": "In March 2027 a 45-year-old woman cares for her mother, who lacks mental capacity. Nobody has a power of attorney or a court order for the mother. The daughter wants to",
+   "a": "see her mother's NEHR information",
+   "b": "block other people's access to it",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Family carers may do both, but a block needs a doctor's letter on her capacity.",
+     "right": false,
+     "why_not": "A doctor's letter does not give a daughter the authority to ask for a block."
+    },
+    {
+     "text": "Family carers may block the record at once, but may see it only through a doctor.",
+     "right": false,
+     "why_not": "The Act has it the other way round. She may view, but not block."
+    },
+    {
+     "text": "Family carers may view the record, but only a donee or deputy may ask for a block.",
+     "right": true
+    }
+   ],
+   "advice_a": "She can do this through HealthHub as her mother's representative.",
+   "advice_b": "She cannot ask for this as a daughter. She needs a court appointment as deputy, with power to decide these matters, before she applies.",
+   "law": "From 4 January 2027: if a patient lacks capacity and has no donee or deputy for personal welfare, an adult child aged 21 or over may view the NEHR information. A block can be requested only by a donee or deputy with authority to decide for that purpose.",
+   "takeaway": "Relatives can look. Only a donee or deputy can lock.",
+   "note": "She can see the information, but she cannot have it blocked. Where a patient lacks capacity and there is no donee or deputy for personal welfare, the Act treats a child aged 21 or over as a representative who may view it ({1|Health Information Act s 17(2)(b)}), and she does this through HealthHub ({2|HIA Access Regulations reg 3(1)}). A block is different. Only a donee or deputy with authority to decide such matters may ask for one ({3|the Act s 31(3)}). As her mother can no longer sign a power of attorney, the route is an application to court to be made deputy. This applies from 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 17(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 3(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Health Information Act 2026 s 31(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr31-#pr31-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H018",
+    "H075",
+    "H036"
+   ],
+   "support": [
+    {
+     "quote": "where there is no deputy mentioned in sub‑paragraph (i) or donee mentioned in sub‑paragraph (ii), an individual who is 21 years of age or older",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "an individual (P) or an authorised representative of P may access and collect accessible health information about P — (a) by using the HealthHub app",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "a donee of a lasting power of attorney granted by P under the Mental Capacity Act 2008, under which P confers on the donee authority to make decisions on P’s behalf for the purposes of this Part",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-restrictions-05",
+   "pre": "In March 2027 a patient wants to shut everyone out of his NEHR record except one provider. He is not in the Healthier SG programme. The provider is",
+   "a": "a private specialist clinic",
+   "b": "one public hospital he trusts",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Private clinics can be named only if they also treat patients for the public sector.",
+     "right": false,
+     "why_not": "A patient may name any user, and a private clinic can be named individually."
+    },
+    {
+     "text": "Public hospitals can never be shut out, so naming one of them has no effect.",
+     "right": false,
+     "why_not": "They can be shut out, but only as a group."
+    },
+    {
+     "text": "Public healthcare users are let in or kept out together, as a single group.",
+     "right": true
+    }
+   ],
+   "advice_a": "Name the clinic on the form. The other providers will be shut out, except for basic information and emergencies.",
+   "advice_b": "Tell him that he cannot let in only that hospital. He can admit public healthcare users as a whole, or shut them all out.",
+   "law": "From 4 January 2027: a patient may shut out all users except those he names. Public healthcare users, such as public hospitals, are treated as a single group and can be admitted or excluded only together. Basic information and emergency access are not affected.",
+   "takeaway": "Private providers can be picked singly. Public ones come as a set.",
+   "note": "He can pick out a private clinic, but not a single public hospital. The regulations let a patient shut out everyone except the users that he names ({1|HIA Access Regulations, First Schedule, para 1}), so naming one specialist clinic works. Public healthcare users are treated as a single group, and a restriction can admit or exclude them only together ({2|Access Regulations, Second Schedule, Notes}). If he wants that hospital to see his record, he must accept that the other public providers can see it too. Neither choice affects the basic information that always stays visible ({3|Access Regulations reg 12(1)}). The rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "HIA Access Regulations 2026 (S 960), First Schedule, para 1",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=Sc1-#Sc1-",
+     "kind": "regulations"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960), Second Schedule, Notes",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=Sc2-#Sc2-",
+     "kind": "regulations"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 12(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr12-#pr12-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H081",
+    "H082",
+    "H080"
+   ],
+   "support": [
+    {
+     "quote": "if P specifies that a public healthcare user may access, collect and disclose accessible health information about P — any public healthcare user",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "for the purposes of access restrictions, public healthcare users are treated as a single group. Access restrictions may only be imposed or revoked in relation to these entities collectively.",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "adverse drug event history; (g) vaccines administered.",
+     "from": "hia_access_regs_s960.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-restrictions-06",
+   "pre": "In March 2027 a GP is treating a patient whose NEHR record is not blocked. For that treatment she needs to look at entries about his",
+   "a": "diabetes",
+   "b": "HIV infection",
+   "post": ". Must she get his specific consent first?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act needs no consent for treatment, and MOH says this includes sensitive entries.",
+     "right": true
+    },
+    {
+     "text": "Sensitive entries need consent, but the patient gives it by coming to the clinic.",
+     "right": false,
+     "why_not": "No consent is needed at all, so there is no need to infer any."
+    },
+    {
+     "text": "Consent is needed only for psychiatric entries, so neither condition calls for it.",
+     "right": false,
+     "why_not": "No type of entry needs consent for access that follows the Act."
+    }
+   ],
+   "advice_a": "No. She may open the entries that his treatment needs. She should complete any extra checks the system asks for and make sure that nobody else can see the screen.",
+   "advice_b": null,
+   "law": "From 4 January 2027: consent is not required for access that follows the Act. MOH says that this includes more sensitive information, which only authorised professionals such as doctors, select nurses and pharmacists can open, with extra authentication and audit.",
+   "takeaway": "Sensitive entries need extra care, not extra consent.",
+   "note": "She does not need his specific consent, even for the HIV entries. The Act says that consent is not required for access that follows its rules ({1|Health Information Act s 11(1)}), and MOH's guidelines confirm that this includes information that may be deemed more sensitive ({2|MOH NEHR Guidelines section 5.3}). What changes is how the system treats it. Only certain professionals, such as doctors, can open it, and it asks for extra authentication. She should look only at what his treatment needs, in private, because the access will be audited. The Act's rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 11(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Guidelines section 5.3",
+     "url": "https://isomer-user-content.by.gov.sg/377/ab4fb3e5-3a76-427c-97db-6a2e1e784ab7/Guidelines_on_Appropriate_Contribution__Use_and_Access_to_National_Electronic_Health_Record__NEH.pdf#page=16",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H010",
+    "H092",
+    "H093"
+   ],
+   "support": [
+    {
+     "quote": "the consent of an individual (P) is not required for any of the following that is done in accordance with and for the purposes of this Part",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Consent from the patient is not required before accessing NEHR information that may be deemed more sensitive.",
+     "from": "moh_nehr_guidelines_mar2026.txt"
+    },
+    {
+     "quote": "Only authorised healthcare professionals (e.g. doctors, select nurses and pharmacists) are granted access to NEHR information that may be deemed more sensitive.",
+     "from": "moh_nehr_guidelines_mar2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-restrictions-07",
+   "pre": "A patient blocked all access to her NEHR record in February 2027. In March her husband, who holds a power of attorney covering such decisions, wants the block lifted. She has",
+   "a": "lost mental capacity after a stroke",
+   "b": "died",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A block that is in place when the patient dies cannot be revoked.",
+     "right": true
+    },
+    {
+     "text": "The husband can lift it in both cases, but after death he must be her executor.",
+     "right": false,
+     "why_not": "Being an executor does not help. The Act rules out revocation after death."
+    },
+    {
+     "text": "A block ends by itself when the patient dies, so there is nothing to lift.",
+     "right": false,
+     "why_not": "It does not end. It can no longer be revoked."
+    }
+   ],
+   "advice_a": "Help him to make the request to Synapxe in person, with a copy of the power of attorney.",
+   "advice_b": "Tell him that the block cannot be lifted. Ask the hospitals and clinics that treated her about their own records.",
+   "law": "From 4 January 2027: a donee with authority to decide such matters may ask Synapxe to revoke a block for a patient who lacks capacity. The right to request revocation does not apply to a block that was in force immediately before the patient died.",
+   "takeaway": "A block outlives the patient.",
+   "note": "He can have the block lifted while she is alive, but not after her death. If she has lost capacity, a donee whose power of attorney covers such decisions may ask Synapxe to revoke it ({1|Health Information Act s 31(3)}), in person ({2|HIA Access Regulations reg 13(2)}) and with a copy of the document. If she has died, the Act rules out revoking a block that was in force immediately before her death ({3|the Act s 32}). Being her husband or executor does not change that. He can still ask the hospitals and clinics that treated her about their own files. These rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 31(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr31-#pr31-",
+     "kind": "act"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 13(2)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr13-#pr13-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Health Information Act 2026 s 32",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr32-#pr32-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H036",
+    "H148",
+    "H038"
+   ],
+   "support": [
+    {
+     "quote": "a donee of a lasting power of attorney granted by P under the Mental Capacity Act 2008, under which P confers on the donee authority to make decisions on P’s behalf for the purposes of this Part",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "submitted in person at any place specified on the applicable website.",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "does not apply to or in relation to the revocation of any access restriction imposed in respect of accessible health information about a deceased individual",
+     "from": "hia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

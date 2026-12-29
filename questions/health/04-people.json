@@ -1,0 +1,409 @@
+{
+ "topic": "people",
+ "title": "Accounts, staff and colleagues",
+ "blurb": "Who may hold an NEHR account from 4 January 2027, how it must be used, and who else may be told.",
+ "questions": [
+  {
+   "id": "health-people-01",
+   "pre": "In March 2027 a GP clinic wants an NEHR account for the colleague who takes each patient's history before the doctor comes in. She is",
+   "a": "a registered nurse",
+   "b": "a clinic assistant with no health qualification",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An assistant can hold one too, but only if a doctor supervises her use in writing.",
+     "right": false,
+     "why_not": "Supervision does not bring someone into a listed class."
+    },
+    {
+     "text": "Assistants may hold accounts, but only at clinics that have no nurse of their own.",
+     "right": false,
+     "why_not": "There is no exception for clinics without nurses."
+    },
+    {
+     "text": "Only people in the listed professional classes can hold an account for a clinic.",
+     "right": true
+    }
+   ],
+   "advice_a": "Authorise her and apply to Synapxe for an account in her own name, linked to your clinic.",
+   "advice_b": "Do not apply. Have a doctor or nurse who holds an account open the record when it is needed.",
+   "law": "From 4 January 2027: an authorised individual must work for the user, belong to a class listed for that type of licence, be authorised by the user and be approved by Synapxe. For outpatient medical services, the classes are health professionals such as doctors and nurses. Access must be necessary for duties in providing care.",
+   "takeaway": "The job title must be on the list.",
+   "note": "Check her profession against the list for your licence. For an outpatient medical service, the listed classes are health professionals such as doctors and nurses ({1|Health Information Act, Second Schedule, Part 1, item 14}). A registered nurse can therefore have an account linked to your clinic, once you authorise her and Synapxe approves ({2|the Act s 18(1)}). She may open a record only where her work in caring for the patient needs it ({3|the Act s 19(4)}). A clinic assistant with no health qualification is not on the list, so do not apply for her. A doctor or nurse with an account should open the record instead. This applies from 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026, Second Schedule, Part 1, item 14",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=Sc2-#Sc2-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 18(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 19(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr19-#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H021",
+    "H019",
+    "H154"
+   ],
+   "support": [
+    {
+     "quote": "An HCSA licensee licensed to provide an outpatient medical service (a) Registered allied health professionals (b) Registered medical practitioners (c) Registered nurses",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "is specified, or belongs to any class of individuals specified opposite the specified user in the second column of Part 1 of the Second Schedule",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "the access and collection of the information by X is necessary to enable X to perform or discharge his or her duties for the specified user",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-people-02",
+   "pre": "In March 2027 a GP clinic wants NEHR access for a registered doctor who will see its patients. He is",
+   "a": "on its payroll as an employee",
+   "b": "a locum paid under a contract for services",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Locums are covered because the law treats every locum as an employee.",
+     "right": false,
+     "why_not": "The Act does not need that fiction. It covers people who are engaged."
+    },
+    {
+     "text": "The Act covers individuals a clinic engages, not just those it employs.",
+     "right": true
+    },
+    {
+     "text": "A doctor may use any clinic's account anywhere, because approval follows the doctor.",
+     "right": false,
+     "why_not": "Each account is linked to one user and must be used for that user's work."
+    }
+   ],
+   "advice_a": "Apply to Synapxe for an account linked to your clinic. He must use that account, and only that one, for your patients.",
+   "advice_b": null,
+   "law": "From 4 January 2027: an authorised individual may be employed or engaged by the user. The user must apply for an account that is linked to it, and must ensure that the individual uses that account when opening records for it.",
+   "takeaway": "Engaged counts. Borrowed accounts do not.",
+   "note": "Apply for an account for him, whether he is an employee or a locum. The Act covers someone who is employed or engaged by your clinic ({1|Health Information Act s 18(1)(a)}), so his contract for services is no obstacle. What matters more is which account he uses. You must apply for one that is linked to your clinic ({2|HIA Access Regulations reg 5(1)}), and you must ensure that he opens your patients' records only with that account ({3|Access Regulations reg 5(2)}). So he should not open them through access that is linked to another clinic. Build this into your locum checklist before the rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 18(1)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 5(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 5(2)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H020",
+    "H146",
+    "H147"
+   ],
+   "support": [
+    {
+     "quote": "an individual who is employed or engaged by the specified user",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "apply to a System Operator for an account to be assigned to the authorised individual that is linked to that user.",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "accesses and collects accessible health information about any individual only by using the authorised individual’s account that is linked to that user.",
+     "from": "hia_access_regs_s960.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-people-03",
+   "pre": "In March 2027 a clinic finds that an assistant has been opening patients' NEHR records with a doctor's login. The doctor",
+   "a": "did not know",
+   "b": "had told her to do it, to save time",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Assistants may use a doctor's login, but only for patients seen on the same day.",
+     "right": false,
+     "why_not": "There is no such allowance for same-day patients."
+    },
+    {
+     "text": "Only the account holder may use the account, with or without the holder's permission.",
+     "right": true
+    },
+    {
+     "text": "It is the individuals' breach either way, so the clinic has nothing to report.",
+     "right": false,
+     "why_not": "The clinic has its own duty and must notify Synapxe."
+    }
+   ],
+   "advice_a": "Stop it at once, tell Synapxe as soon as practicable, and have account holders open records themselves.",
+   "advice_b": null,
+   "law": "From 4 January 2027: a user must ensure that each account is used by its holder personally and that no one else uses it, even with the holder's consent. Breach is an offence. The user must notify Synapxe of unauthorised access as soon as practicable.",
+   "takeaway": "An NEHR login cannot be lent.",
+   "note": "Stop this today and tell Synapxe, even if the doctor had agreed to it. Your clinic must ensure that each account is used only by its holder, and the rule applies even where the holder consents ({1|HIA Access Regulations reg 5(3)}). A clinic that fails to do so commits an offence ({2|Health Information Act s 22(7)}). Because someone without authority has been opening records, you must also notify Synapxe as soon as practicable ({3|Access Regulations reg 7(1)}). The doctor's instruction explains how it happened, but it does not make it proper. These rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 5(3)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Health Information Act 2026 s 22(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 7(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H074",
+    "H031",
+    "H077"
+   ],
+   "support": [
+    {
+     "quote": "the authorised individual does not enable or allow any other individual to access the account, whether or not the other individual does so or purports to do so on behalf, or with the knowledge or consent, of the authorised individual.",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "A user who contravenes subsection (1) or (6) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Where a user has reason to believe that any unauthorised access, collection, use, disclosure, copying or modification of accessible health information (called in this regulation an applicable data breach) has occurred, that user must notify a System Operator",
+     "from": "hia_access_regs_s960.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-people-04",
+   "pre": "In March 2027 a nurse with an NEHR account works her last day at a clinic on a Friday. The clinic plans to tell Synapxe that she has left",
+   "a": "on Monday, the next working day",
+   "b": "at the end of the month, with the payroll",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Notice is due within a week of leaving, provided that her login is switched off.",
+     "right": false,
+     "why_not": "There is no week's grace, and switching off the login does not replace the notice."
+    },
+    {
+     "text": "Notice is due no later than the working day after she stops.",
+     "right": true
+    },
+    {
+     "text": "Notice is due within three calendar days, as for a data breach.",
+     "right": false,
+     "why_not": "That is the PDPA deadline for telling the PDPC about a breach. It has nothing to do with this."
+    }
+   ],
+   "advice_a": "That meets the legal deadline. Send the notice sooner if you can, by the online form, and keep a copy.",
+   "advice_b": "That is too late. Send it no later than Monday, and separate it from the payroll cycle.",
+   "law": "From 4 January 2027: a user must tell Synapxe when someone stops being an authorised individual or changes role, no later than the working day after it takes effect. Failing to do so is an offence: up to $50,000, 2 years' imprisonment or both. MOH's Directive already asks for departures to be reported immediately.",
+   "takeaway": "Leavers are reported by the next working day.",
+   "note": "Tell Synapxe by Monday. When someone stops being an authorised individual, your clinic must notify Synapxe no later than the working day after that takes effect ({1|HIA Access Regulations reg 8(2)}). So a notice on Monday is in time, and one at the end of the month is late. Missing the deadline is an offence by the clinic ({2|Health Information Act s 22(7)}). You must also give notice if she stays but changes role ({3|the Act s 22(6)}), by the same deadline. Tie the notice to your leaver checklist, not to payroll. The rule starts on 4 January 2027, and MOH's Directive already asks for departures to be reported immediately ({4|MOH NEHR Directive para 11(e)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 8(2)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr8-#pr8-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Health Information Act 2026 s 22(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 22(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Directive 2026 para 11(e)",
+     "url": "https://isomer-user-content.by.gov.sg/377/2d3332ac-071d-42fd-82a9-5e60fcc3a624/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf#page=3",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "H079",
+    "H031",
+    "H030",
+    "H152"
+   ],
+   "support": [
+    {
+     "quote": "The notification must be submitted to the System Operator no later than the working day after the day on which the cessation or change (as the case may be) takes effect.",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "A user who contravenes subsection (1) or (6) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "any change in the designation or role in the user’s organisation of any authorised individual of the user.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "They inform Synapxe immediately of any staff departure, changes in roles/departments",
+     "from": "moh_nehr_directive_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-people-05",
+   "pre": "In March 2027 a GP reads a scan report in a patient's NEHR record while treating his back pain. She wants to pass on what she read to",
+   "a": "the clinic's own nurse, who is helping to treat him",
+   "b": "his physiotherapist, who works for another company",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act lets her tell colleagues at her own clinic, not staff of another provider.",
+     "right": true
+    },
+    {
+     "text": "The Act lets her tell any registered professional, but physiotherapists are not registered.",
+     "right": false,
+     "why_not": "Registration is not the test. The recipient must work for the same user."
+    },
+    {
+     "text": "The Act lets her tell nurses anywhere, but physiotherapists only with his written consent.",
+     "right": false,
+     "why_not": "Profession and consent are not the test. The nurse must belong to her own clinic."
+    }
+   ],
+   "advice_a": "She may tell the nurse, but only what the nurse needs for his care.",
+   "advice_b": "Do not forward what she read. Refer him with her own clinical findings and his agreement, and let the physiotherapist open the NEHR if entitled to.",
+   "law": "From 4 January 2027: an authorised individual may pass on NEHR information only to someone employed or engaged by the same user who needs it for the patient's care, and no more than is necessary. MOH's guidelines speak more broadly of other professionals caring for the same patient.",
+   "takeaway": "Inside the clinic, share what is needed. Outside, refer.",
+   "note": "She may tell the clinic's own nurse what the nurse needs to treat him, because the Act allows necessary sharing among people who work for the same user ({1|Health Information Act s 21(3)}). She should not send it to the physiotherapist at another company, since the Act bars disclosure outside that group ({2|the Act s 21(2)}). The point is not settled, because MOH's guidelines refer more broadly to professionals caring for the same patient ({3|MOH NEHR Guidelines section 5.4}). Until that is clarified, the safer course is a referral with her own findings and his agreement. The Act's rule starts on 4 January 2027.",
+   "position": "cautious",
+   "open_note": "MOH's NEHR guidelines of March 2026 say that NEHR information may go to other healthcare professionals caring for the same patient. Section 21 limits it to people employed or engaged by the same user. How MOH will apply the two together is not settled.",
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 21(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 21(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Guidelines section 5.4",
+     "url": "https://isomer-user-content.by.gov.sg/377/ab4fb3e5-3a76-427c-97db-6a2e1e784ab7/Guidelines_on_Appropriate_Contribution__Use_and_Access_to_National_Electronic_Health_Record__NEH.pdf#page=17",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H028",
+    "H027",
+    "H094"
+   ],
+   "support": [
+    {
+     "quote": "the accessible health information disclosed to X is no more than is necessary to enable X to perform or discharge those duties.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "must not disclose accessible health information about any individual that is accessed and collected in accordance with section 19 except to any other individual employed or engaged by the specified user",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "NEHR information should only be disclosed to other healthcare professionals if they are involved in providing care to the same patient.",
+     "from": "moh_nehr_guidelines_mar2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-people-06",
+   "pre": "In March 2027 a dentist opens a patient's NEHR record and sees her list of medicines. He wants to forward the list to an orthodontist employed by",
+   "a": "an unrelated dental company",
+   "b": "a sister company in his own dental group",
+   "post": ", which holds its own licence.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Medicines are basic details that any dentist in Singapore may be sent.",
+     "right": false,
+     "why_not": "There is no rule that lets medicine lists be sent freely."
+    },
+    {
+     "text": "The group counts as one user, but only if the parent company holds a licence.",
+     "right": false,
+     "why_not": "Each licensee is its own user. A parent's licence does not merge them."
+    },
+    {
+     "text": "The Act looks at who employs or engages the recipient, not at the group.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not forward the list. The orthodontist can ask the patient, or open the record using that company's own NEHR access, if it has any.",
+   "advice_b": null,
+   "law": "From 4 January 2027: an authorised individual may pass NEHR information only to someone employed or engaged by the same user who needs it for a permitted purpose. A user is a listed licensee. The Act makes no exception for companies in the same group.",
+   "takeaway": "Sister companies are separate users.",
+   "note": "Do not forward the list, even to your sister company. The Act lets you pass on NEHR information only to people employed or engaged by the same user ({1|Health Information Act s 21(2)}), and your sister company is a different user because it holds its own licence. Sharing an owner does not help. MOH's guidelines do refer more broadly to professionals caring for the same patient ({2|MOH NEHR Guidelines section 5.4}), so the point is not settled, but the prudent course is to follow the Act. The orthodontist can ask the patient, or open the record under that company's own access. The rule starts on 4 January 2027.",
+   "position": "cautious",
+   "open_note": "MOH's NEHR guidelines of March 2026 say that NEHR information may go to other healthcare professionals caring for the same patient. Section 21 limits it to people employed or engaged by the same user. How MOH will apply the two together is not settled.",
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 21(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Guidelines section 5.4",
+     "url": "https://isomer-user-content.by.gov.sg/377/ab4fb3e5-3a76-427c-97db-6a2e1e784ab7/Guidelines_on_Appropriate_Contribution__Use_and_Access_to_National_Electronic_Health_Record__NEH.pdf#page=17",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H027",
+    "H094"
+   ],
+   "support": [
+    {
+     "quote": "must not disclose accessible health information about any individual that is accessed and collected in accordance with section 19 except to any other individual employed or engaged by the specified user",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "NEHR information should only be disclosed to other healthcare professionals if they are involved in providing care to the same patient.",
+     "from": "moh_nehr_guidelines_mar2026.txt"
+    }
+   ]
+  }
+ ]
+}

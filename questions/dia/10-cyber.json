@@ -1,0 +1,797 @@
+{
+ "topic": "cyber",
+ "title": "The Cybersecurity Act next door",
+ "blurb": "Which cybersecurity regime applies, to whom, and how it fits with the new licences.",
+ "questions": [
+  {
+   "id": "dia-cyber-01",
+   "pre": "In December 2026 CSA is considering whether a data company should be designated an entity of special cybersecurity interest. The company holds sensitive information about Singapore. It is",
+   "a": "a company incorporated in Singapore",
+   "b": "a UK company with an office in Singapore",
+   "post": ". Can it be designated?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Foreign companies are designated by their own regulator, and CSA only keeps a copy.",
+     "right": false,
+     "why_not": "The Act has no such arrangement; it limits who can be designated."
+    },
+    {
+     "text": "Only an entity incorporated or established under Singapore's written law can be designated.",
+     "right": true
+    },
+    {
+     "text": "Designation follows where the information is stored, and a foreign company is taken to store it abroad.",
+     "right": false,
+     "why_not": "The Act looks at how the entity was incorporated or established, not at where data is stored."
+    }
+   ],
+   "advice_a": "Yes, if the other criteria are met. Prepare now for incident reporting and for information requests from CSA.",
+   "advice_b": "Not on these facts. Check whether a Singapore subsidiary holds the information, because that company could be designated.",
+   "law": "Under Part 3C of the Cybersecurity Act, in force since 30 October 2026, the Commissioner may designate an entity only if, among other criteria, it is incorporated or established under any written law, which means Singapore legislation.",
+   "takeaway": "An office here is not the same as being incorporated here.",
+   "note": "If you are incorporated in Singapore, yes. Under rules in force since 30 October 2026 ({1|Commencement Notification S 790/2026 para 2}), CSA's Commissioner can designate an entity whose sensitive information or functions matter enough to Singapore ({2|Cybersecurity Act 2018 s 18(1)}). One condition is that the entity is incorporated or established under written law ({3|s 18(1)(b)}), which means Singapore legislation ({4|Interpretation Act 1965 s 2(1)}). A UK company with an office here does not appear to meet that. Look one level down, though. If a Singapore subsidiary holds the information, that company can be designated, and the duties would fall on it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Commencement Notification S 790/2026 para 2",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S790-2026",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 18(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 18(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Interpretation Act 1965 s 2(1), written law",
+     "url": "https://sso.agc.gov.sg/Act/IA1965?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M004",
+    "M174",
+    "M176",
+    "M216",
+    "M175"
+   ],
+   "support": [
+    {
+     "quote": "Section 16 of the Cybersecurity (Amendment) Act 2024 comes into operation on 30 October 2026.",
+     "from": "commencement_s790_2026.txt"
+    },
+    {
+     "quote": "designate the entity as an entity of special cybersecurity interest for the purposes of this Act",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the entity is incorporated or established under any written law",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "all Acts, Ordinances and enactments by whatever name called and subsidiary legislation made thereunder for the time being in force in Singapore",
+     "from": "interpretation_act_1965_extract.txt"
+    },
+    {
+     "quote": "to perform a function which, if disrupted, will have a significant detrimental effect on the defence, foreign relations, economy, public health, public safety or public order of Singapore",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-02",
+   "pre": "A designated entity of special cybersecurity interest learns at 9 am on Monday of a prescribed incident that breached data on its designated system. By Tuesday morning it",
+   "a": "knows exactly how the attackers got in",
+   "b": "still does not know how the attackers got in",
+   "post": ". Is its first report to CSA due by 9 am on Tuesday?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The time starts only when the cause is known, but CSA assumes that it is known within a day.",
+     "right": false,
+     "why_not": "Time runs from becoming aware of the incident, not from knowing its cause."
+    },
+    {
+     "text": "Weekday incidents have a deadline of 24 hours, and weekend incidents have 72 hours.",
+     "right": false,
+     "why_not": "The regulations make no distinction by day of the week."
+    },
+    {
+     "text": "The first report is due within 24 hours after becoming aware, and more detail follows later.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Report what you know by then, say what is still unknown, and send further details within 72 hours after becoming aware.",
+   "advice_b": null,
+   "law": "The entity must notify the Commissioner within 24 hours after becoming aware of a prescribed incident, and give supplementary details, including the cause, to the fullest extent practicable within 72 hours after becoming aware.",
+   "takeaway": "Report what you know at 24 hours; explain it at 72.",
+   "note": "Yes, whether or not you know how they got in. As a designated entity you must report a prescribed incident that breaches your data ({1|Cybersecurity Act 2018 s 18F(1)(a)}). The first report is due within 24 hours after you become aware of it ({2|ESCI Regulations 2026 reg 4(1)(a)}), so 9 am on Tuesday. Give the facts you have, and say what you do not yet know. The cause comes next, in the supplementary details due within 72 hours after you became aware, given as fully as is practicable ({3|reg 4(1)(b)}). These rules are in force now. Write down when you became aware, because every deadline is counted from it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 18F(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr18F-#pr18F-",
+     "kind": "act"
+    },
+    {
+     "label": "ESCI Regulations 2026 reg 4(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S791-2026?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "ESCI Regulations 2026 reg 4(1)(b)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S791-2026?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M206",
+    "M179",
+    "M207",
+    "M180"
+   ],
+   "support": [
+    {
+     "quote": "results in a breach in the availability, confidentiality or integrity of the entity’s data",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "within 24 hours after becoming aware of the occurrence",
+     "from": "esci_regs_2026.txt"
+    },
+    {
+     "quote": "by providing, to the fullest extent practicable, the following supplementary details in writing",
+     "from": "esci_regs_2026.txt"
+    },
+    {
+     "quote": "within 72 hours after becoming aware of the occurrence",
+     "from": "esci_regs_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-03",
+   "pre": "CSA has sent a company a written notice designating it an entity of special cybersecurity interest. The notice",
+   "a": "has also been published in the Gazette",
+   "b": "has not been published anywhere",
+   "post": ". Do the duties of a designated entity apply to it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The written notice makes the designation, and it need not be published in the Gazette.",
+     "right": true
+    },
+    {
+     "text": "An unpublished designation binds the company only for its first year, and publication extends it to five.",
+     "right": false,
+     "why_not": "The designation lasts five years unless withdrawn, whether or not it is published."
+    },
+    {
+     "text": "Publication matters only to the company's customers, who may ignore a private notice.",
+     "right": false,
+     "why_not": "Customers have no part in it; the notice is addressed to the entity."
+    }
+   ],
+   "advice_a": "Yes. Put the reporting process in place now, and find out who else in the company needs to know.",
+   "advice_b": null,
+   "law": "Under Part 3C of the Cybersecurity Act, in force since 30 October 2026, the Commissioner designates by written notice. The notice need not be published in the Gazette. The designation lasts 5 years unless withdrawn earlier.",
+   "takeaway": "You can be designated without the public ever knowing.",
+   "note": "Yes. Under rules in force since 30 October 2026, CSA's Commissioner designates an entity by written notice ({1|Cybersecurity Act 2018 s 18(1)}), and the Act says the notice need not be published in the Gazette ({2|s 18(4)}). So the lack of publication tells you nothing about whether you are bound. The designation lasts for 5 years unless it is withdrawn ({3|s 18(3)}). Read the notice for the system it names and the date for representations. Then make sure the people who would find an incident know that a prescribed one must first be reported within 24 hours ({4|ESCI Regulations 2026 reg 4(1)(a)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 18(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 18(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 18(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "ESCI Regulations 2026 reg 4(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S791-2026?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M174",
+    "M181",
+    "M177",
+    "M179"
+   ],
+   "support": [
+    {
+     "quote": "designate the entity as an entity of special cybersecurity interest for the purposes of this Act",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "A notice issued under this section need not be published in the Gazette.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Any designation under subsection (1) has effect for a period of 5 years, unless it is withdrawn by the Commissioner before the expiry of the period.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "within 24 hours after becoming aware of the occurrence",
+     "from": "esci_regs_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-04",
+   "pre": "A cloud company runs, on its own platform, a computer system that a power company needs to deliver electricity. CSA is preparing to designate the system as critical. The system is owned by",
+   "a": "the power company",
+   "b": "the cloud company",
+   "post": ". Should the cloud company expect to be asked for the commitments that Part 3A of the Cybersecurity Act requires?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Part 3A reaches only suppliers that do not own the system, so owning it takes the cloud company out.",
+     "right": false,
+     "why_not": "It applies precisely where the essential service provider does not own the system."
+    },
+    {
+     "text": "Commitments are needed only where the power company owns the system, because it is then the one at risk.",
+     "right": false,
+     "why_not": "It is the other way round: they are needed from an owner who is someone else."
+    },
+    {
+     "text": "Part 3A covers a critical system that the essential service provider does not own.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not those commitments. The owner carries the duties, unless it proves that you, and not it, have effective control and the ability and right to make changes.",
+   "advice_b": "Yes. The power company will have to obtain legally binding commitments from you. Prepare a standard set and price the work.",
+   "law": "Under Part 3A, in force since 31 October 2025, a provider designated for a critical system owned by someone else must obtain legally binding commitments from the owner, on matters such as information, standards, incidents and audits.",
+   "takeaway": "Who owns the critical system decides who signs up to what.",
+   "note": "If the power company owns the system, no. Part 3A does not apply to a system designated as the provider's own ({1|Cybersecurity Act 2018 s 3(2B)}). CSA may move the owner's duties to you if the power company proves that you, not it, have effective control and the ability and right to make changes ({2|s 7(5)}). If you own the system, the power company can be made responsible for the system's cybersecurity ({3|s 16A(1)}), and it must then obtain legally binding commitments from you as the owner ({4|s 16E(1)}). Without the incident-reporting one, CSA can order it to stop using the system ({5|s 16I(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 3(2B)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 7(5)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 16A(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16A-#pr16A-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 16E(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16E-#pr16E-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 16I(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16I-#pr16I-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M199",
+    "M217",
+    "M182",
+    "M183",
+    "M184",
+    "M208",
+    "M218"
+   ],
+   "support": [
+    {
+     "quote": "Part 3A does not apply to any provider of an essential service in relation to any computer or computer system which is a provider‑owned critical information infrastructure.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the Commissioner may amend the notice issued to the person under subsection (1) or (1A), and address and send that amended notice to the person mentioned in subsection (4)(b)",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "designate the provider as a provider of an essential service responsible for the cybersecurity of third‑party‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "must obtain a legally binding commitment from the owner of the third‑party‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the Commissioner may order the designated provider responsible for third‑party‑owned critical information infrastructure to cease using, directly or indirectly, the third-party-owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the computer or computer system is not owned by the provider of the essential service",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "another person has effective control over the operations of the computer or computer system and the ability and right to carry out changes to the computer or computer system",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-05",
+   "pre": "A hospital has been designated as responsible for a critical system that a vendor owns and runs. The vendor has given the commitments the law requires. Both learn of a prescribed incident on the system at 8 am. The client is",
+   "a": "the hospital",
+   "b": "the vendor",
+   "post": ". Is its first deadline 10 am the same day?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The hospital has two hours to tell CSA, and the vendor's statutory commitment allows 72 hours to tell the hospital.",
+     "right": true
+    },
+    {
+     "text": "The vendor reports to CSA itself, and vendors are given until the next working day.",
+     "right": false,
+     "why_not": "The vendor's commitment is to notify the hospital; the hospital reports to CSA."
+    },
+    {
+     "text": "Only hospitals treat incidents as urgent, and a vendor's time starts when the hospital asks.",
+     "right": false,
+     "why_not": "The vendor's time also runs from when it becomes aware."
+    }
+   ],
+   "advice_a": "Yes. Report to CSA within two hours after becoming aware, and send further details as they come in.",
+   "advice_b": "Not under the regulations, which set 72 hours for telling the hospital. Check the contract, which may well be much shorter, and call now.",
+   "law": "A provider designated under Part 3A must notify the Commissioner of prescribed incidents within 2 hours after becoming aware. The owner's binding commitment is to notify the provider within 72 hours after becoming aware.",
+   "takeaway": "Two hours for the hospital, 72 for the vendor, unless the contract says less.",
+   "note": "If you are the hospital, yes. The regulations give you 2 hours after becoming aware to notify CSA's Commissioner ({1|Third-Party-Owned CII Regulations 2026 reg 7(2)(a)}). If you are the vendor, your duty runs to the hospital. The commitment it had to obtain from you covers telling it about prescribed incidents ({2|Cybersecurity Act 2018 s 16I(1)}), and the period set for that is 72 hours ({3|Third-Party-Owned CII Regulations 2026 reg 5}). Check the contract before you rely on that figure, since the hospital may have asked for hours and not days. These rules are in force. Both sides should want the vendor to call at once, because the hospital can report only what it knows.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Third-Party-Owned CII Regulations 2026 reg 7(2)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S490-2026?ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 16I(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16I-#pr16I-",
+     "kind": "act"
+    },
+    {
+     "label": "Third-Party-Owned CII Regulations 2026 reg 5",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S490-2026?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "M187",
+    "M185",
+    "M186",
+    "M183"
+   ],
+   "support": [
+    {
+     "quote": "within 2 hours after becoming aware of the occurrence",
+     "from": "tpcii_regs_2026.txt"
+    },
+    {
+     "quote": "will notify the provider of the occurrence of any of the following within the prescribed period after becoming aware of such occurrence",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "For the purposes of section 16I(1) of the Act, the prescribed period is 72 hours.",
+     "from": "tpcii_regs_2026.txt"
+    },
+    {
+     "quote": "must obtain a legally binding commitment from the owner of the third‑party‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-06",
+   "pre": "A water company relies on a control system to supply Singapore. A vendor owns the system. Its loss would have a debilitating effect on the supply. The system is located in",
+   "a": "Singapore",
+   "b": "Malaysia",
+   "post": ". Can the water company be designated as responsible for its cybersecurity?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Designation follows where the vendor is incorporated, not where the system is located.",
+     "right": false,
+     "why_not": "The Act does not look at where the vendor is incorporated."
+    },
+    {
+     "text": "The Act covers a third party's critical system wherever it is located.",
+     "right": true
+    },
+    {
+     "text": "Location never matters under the Cybersecurity Act, which applies to any system anywhere in the world.",
+     "right": false,
+     "why_not": "Location matters elsewhere in the Act; this rule says expressly that it does not."
+    }
+   ],
+   "advice_a": "Yes. Plan for designation, and check that the vendor will give binding commitments under a contract you can enforce.",
+   "advice_b": null,
+   "law": "Under Part 3A, in force since 31 October 2025, a provider of an essential service in Singapore can be designated for a critical system it does not own, whether the system is located in or outside Singapore, if the criteria are met.",
+   "takeaway": "Moving a critical system offshore does not move it out of the Act.",
+   "note": "Yes, in both cases. Under rules in force since 31 October 2025, CSA's Commissioner can make a provider of an essential service responsible for the cybersecurity of a critical system that someone else owns ({1|Cybersecurity Act 2018 s 16A(1)}). The Act says this is so whether the system is located in or outside Singapore ({2|s 16A(1)(a)}). An overseas vendor makes the work harder, not optional. Once designated, you must obtain legally binding commitments from it as owner ({3|s 16E(1)}), so look at whether you could enforce them abroad. Without the one on reporting incidents, for example, CSA can order you to stop using the system ({4|s 16I(2)}). Ask the vendor now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 16A(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16A-#pr16A-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 16A(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16A-#pr16A-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 16E(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16E-#pr16E-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 16I(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16I-#pr16I-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M182",
+    "M188",
+    "M183",
+    "M184",
+    "M208"
+   ],
+   "support": [
+    {
+     "quote": "designate the provider as a provider of an essential service responsible for the cybersecurity of third‑party‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "(whether located in or outside Singapore) is necessary for the continuous delivery of the essential service provided by that provider",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "must obtain a legally binding commitment from the owner of the third‑party‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the Commissioner may order the designated provider responsible for third‑party‑owned critical information infrastructure to cease using, directly or indirectly, the third-party-owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the computer or computer system is not owned by the provider of the essential service",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-07",
+   "pre": "A large provider sells only ready-made business software from the cloud, used by thousands of businesses here. In December 2026 it asks whether its service is a kind that could be covered once the rules start, under",
+   "a": "Part 3 of the Digital Infrastructure Act",
+   "b": "Part 3D of the Cybersecurity Act",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Cybersecurity Act leaves out ready-made software, and the Digital Infrastructure Act covers every cloud service.",
+     "right": false,
+     "why_not": "It is the other way round."
+    },
+    {
+     "text": "The Digital Infrastructure Act covers every cloud service, but Part 3D is limited to data centres.",
+     "right": false,
+     "why_not": "The first leaves out Software-as-a-Service, and the list for the second includes cloud computing."
+    },
+    {
+     "text": "One Schedule leaves out Software-as-a-Service, and the other covers cloud services without that exception.",
+     "right": true
+    }
+   ],
+   "advice_a": "No, not as ready-made software. Record why, and look again if you start to offer platform or infrastructure services.",
+   "advice_b": "Yes, it could be, though this is unsettled for finished software. Prepare for possible designation, and watch for a start date and any change to the list.",
+   "law": "Neither regime is in force. Once they are, the Digital Infrastructure Act's cloud licence will leave out Software-as-a-Service. The Cybersecurity Act's new Third Schedule lists cloud computing without that exception, but Part 3D needs a foundational digital infrastructure service, as defined, and designation by the Commissioner.",
+   "takeaway": "Outside one regime does not mean outside the other.",
+   "note": "For the Digital Infrastructure Act, no. Its cloud licence will cover infrastructure and platform services and leaves out Software-as-a-Service ({1|Digital Infrastructure Act 2026 Sch para 3}). For Part 3D of the Cybersecurity Act, it could be. The list of services passed for that Act covers cloud computing in general terms and has no exception for ready-made software ({2|2024 amending Act s 30}). Whether such software meets that Act's definition of a foundational digital infrastructure service is not settled ({4|Cybersecurity Act 2018 s 2(1)}). You would be covered only if CSA's Commissioner designates you ({3|2024 amending Act s 17}). Neither regime is in force.",
+   "position": "cautious",
+   "open_note": "Part 3D will reach only a foundational digital infrastructure service. The definition does not say expressly whether finished cloud software is one, and the Digital Infrastructure Act will amend that definition when it starts.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, regulated cloud computing service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity (Amendment) Act 2024 s 30 (new Third Schedule)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/19-2024?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity (Amendment) Act 2024 s 17 (new s 18G(1))",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/19-2024?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 2(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M019",
+    "M173",
+    "M168",
+    "M009",
+    "M020",
+    "M010"
+   ],
+   "support": [
+    {
+     "quote": "falls within the category of Infrastructure‑as‑a‑Service or Platform‑as‑a‑Service but not Software‑as‑a‑Service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "that enables on‑demand administration and broad remote access to a scalable and elastic pool of shareable computing resources",
+     "from": "cs_amendment_act_2024.txt"
+    },
+    {
+     "quote": "designate the provider as a major foundational digital infrastructure service provider for the purposes of this Act, if the Commissioner is satisfied that",
+     "from": "cs_amendment_act_2024.txt"
+    },
+    {
+     "quote": "means any service which promotes the availability, latency, throughput or security of digital services, and is specified in the Third Schedule",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "can use the cloud computing service provider’s software applications running on a cloud computing infrastructure",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "The following services are specified as foundational digital infrastructure services",
+     "from": "cs_amendment_act_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-08",
+   "pre": "Part 3 of the Digital Infrastructure Act and Part 3D of the Cybersecurity Act have both started. CSA is considering whether to designate a cloud provider under Part 3D. The provider",
+   "a": "already holds a major provider licence from IMDA",
+   "b": "has no licence from IMDA",
+   "post": ". Can CSA still designate it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A licence from IMDA counts as a designation by CSA, so a second one would only be a formality.",
+     "right": false,
+     "why_not": "They are separate decisions by different bodies under different Acts."
+    },
+    {
+     "text": "CSA can designate only providers that IMDA has asked it to look at.",
+     "right": false,
+     "why_not": "The Commissioner decides on the criteria in the Cybersecurity Act."
+    },
+    {
+     "text": "The two regimes are separate, and a provider can be under both.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Prepare for designation. If you also hold or need an IMDA licence, build one control framework that meets the stricter requirement on each point.",
+   "advice_b": null,
+   "law": "Neither Part was in force at the end of 2026. Once they are, IMDA will license major providers and CSA's Commissioner will be able to designate them by written notice if the criteria are met. MDDI has said that a provider both licensed and designated will be subject to both regimes.",
+   "takeaway": "IMDA's licence does not keep CSA away.",
+   "note": "Yes. The two regimes are separate, and neither was yet in force at the end of 2026. Under Part 3D, CSA's Commissioner will be able to designate a major provider by written notice if the criteria are met ({1|2024 amending Act s 17}), and nothing there excludes a provider that IMDA has licensed. MDDI has said that a provider under both will be subject to the requirements of both ({2|MDDI opening speech, para 102}). There is some relief. IMDA's codes must not be inconsistent with CSA's codes that apply to the same licensee ({3|Digital Infrastructure Act 2026 s 16(3)}). So build one set of controls, and note which rule each one answers.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity (Amendment) Act 2024 s 17 (new s 18G(1))",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/19-2024?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI opening speech (6 Oct 2026) para 102",
+     "url": "https://www.mddi.gov.sg/newsroom/opening-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M168",
+    "M171",
+    "M087",
+    "M170"
+   ],
+   "support": [
+    {
+     "quote": "designate the provider as a major foundational digital infrastructure service provider for the purposes of this Act, if the Commissioner is satisfied that",
+     "from": "cs_amendment_act_2024.txt"
+    },
+    {
+     "quote": "will be subject to requirements under both regimes",
+     "from": "mddi_opening.txt"
+    },
+    {
+     "quote": "must not be inconsistent with any provision in any Cybersecurity Act code of practice or standard of performance applicable to that licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Part 3D of the Cybersecurity Act remains the framework for addressing cybersecurity risks relating to major digital infrastructure services.",
+     "from": "mddi_opening.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-09",
+   "pre": "A transport company owns a control system hosted on public cloud. CSA designated it as critical information infrastructure on",
+   "a": "1 March 2024",
+   "b": "1 March 2027",
+   "post": ". Must it comply with CSA's cloud code by 22 December 2027?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Systems designated before the code are exempt from it, and later ones have until 22 December 2027.",
+     "right": false,
+     "why_not": "Existing systems are covered; they have a year from the date the code took effect."
+    },
+    {
+     "text": "Systems already on cloud count from the code's effective date, and new ones from their designation.",
+     "right": true
+    },
+    {
+     "text": "Every owner has two years from designation, which gives each system a different date.",
+     "right": false,
+     "why_not": "The period for a new designation is 12 months, not two years."
+    }
+   ],
+   "advice_a": "Yes. Your date is 22 December 2027. Start with the mandatory controls, and ask early about waivers for Level 1 controls you cannot meet.",
+   "advice_b": "No. You have 12 months from designation, so your date is 1 March 2028. Use the extra time to agree changes with your cloud provider.",
+   "law": "CSA's cloud code took effect on 22 December 2026. Owners whose critical systems were already on cloud must comply by 22 December 2027. For systems designated on or after the effective date, the period is 12 months from designation.",
+   "takeaway": "Existing systems share one deadline; new ones each have their own.",
+   "note": "If the system was designated in 2024 and was already on cloud when the code took effect on 22 December 2026, your deadline is 22 December 2027 ({1|CSA Cloud Code for CII, compliance timeline}). If it was designated on 1 March 2027, the code gives you 12 months from the designation date, so your deadline is 1 March 2028 ({2|CSA Cloud Code para 1.4.1}). The code binds you as owner of the system, not your cloud provider ({3|para 1.5.2}), and you must comply with it under the Cybersecurity Act ({4|Cybersecurity Act 2018 s 35A(6)}). Many of the controls need the provider's help, so check that your contract gives you that before you plan the work.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CSA Cloud Code for CII (2026) compliance timeline",
+     "url": "https://isomer-user-content.by.gov.sg/36/95df37d9-9b2e-45bd-8c5b-91699b753a5b/Cybersecurity%20Code%20of%20Practice%20for%20Critical%20Information%20Infrastructure%20-%20Additional%20Requirements.pdf#page=3",
+     "kind": "other"
+    },
+    {
+     "label": "CSA Cloud Code for CII (2026) para 1.4.1, Compliance Date",
+     "url": "https://isomer-user-content.by.gov.sg/36/95df37d9-9b2e-45bd-8c5b-91699b753a5b/Cybersecurity%20Code%20of%20Practice%20for%20Critical%20Information%20Infrastructure%20-%20Additional%20Requirements.pdf#page=11",
+     "kind": "other"
+    },
+    {
+     "label": "CSA Cloud Code for CII (2026) para 1.5.2",
+     "url": "https://isomer-user-content.by.gov.sg/36/95df37d9-9b2e-45bd-8c5b-91699b753a5b/Cybersecurity%20Code%20of%20Practice%20for%20Critical%20Information%20Infrastructure%20-%20Additional%20Requirements.pdf#page=15",
+     "kind": "other"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 35A(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35A-#pr35A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M190",
+    "M192",
+    "M191",
+    "M193",
+    "M210"
+   ],
+   "support": [
+    {
+     "quote": "the Compliance Dates set forth herein apply only to CIIOs whose CII systems are wholly or partly deployed on cloud computing systems as at the Effective Date",
+     "from": "ccop_cloud_2026.txt"
+    },
+    {
+     "quote": "designated on or after the Effective Date, 12 months from the Designation Date",
+     "from": "ccop_cloud_2026.txt"
+    },
+    {
+     "quote": "This Code specifies the minimum additional cybersecurity requirements that the CIIO shall implement in respect of its CII that is deployed on cloud computing systems",
+     "from": "ccop_cloud_2026.txt"
+    },
+    {
+     "quote": "must comply with the codes of practice and standards of performance that apply to the person",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Level 1 controls are mandatory requirements for which the Commissioner may grant a waiver where there are strong justifications and sufficient compensating controls",
+     "from": "ccop_cloud_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-cyber-10",
+   "pre": "A cloud provider expects to be licensed by IMDA and designated by CSA once both regimes start. It has read that one report to IMDA will do where the two reporting rules are similar, in",
+   "a": "a government speech in Parliament",
+   "b": "an industry newsletter",
+   "post": ". Can its incident plan safely assume that one report will always be enough?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The government has promised a single report only where the two sets of requirements are similar.",
+     "right": true
+    },
+    {
+     "text": "The plan must name CSA alone, because cyberattacks are never reported to IMDA.",
+     "right": false,
+     "why_not": "The Act will require major provider licensees to report prescribed cyber incidents to IMDA."
+    },
+    {
+     "text": "Reports to IMDA are confidential, so CSA would never learn of them.",
+     "right": false,
+     "why_not": "MDDI has said IMDA will share the relevant information with CSA."
+    }
+   ],
+   "advice_a": "No. Keep a line for each body for now. Reduce it to one only when the regulations or published guidance confirm it for that kind of incident.",
+   "advice_b": null,
+   "law": "Neither reporting duty has started. MDDI has said that where incident reporting requirements are similar, licensees will need to report only to IMDA, which will share the information with CSA. That is a statement of policy, and the regulations are not yet made.",
+   "takeaway": "Plan for two reports until the rules say one will do.",
+   "note": "No, not yet. The government has said that where the cyber incident reporting requirements are similar, a licensee will need to report only to IMDA, which will pass the information to CSA ({1|MDDI closing speech, para 127}). That is a helpful promise, but it is not law, and which requirements count as similar is not settled. As they stand, each Act has its own reporting duty, and neither has started ({2|Digital Infrastructure Act 2026 s 15(d)}, {3|2024 amending Act s 17}). So keep a separate line for each body in the plan, with a contact and a time limit to be filled in. When the regulations come out, remove whatever is no longer needed.",
+   "position": "cautious",
+   "open_note": "The single report to IMDA is a policy statement limited to similar requirements. The regulations that will show which requirements are similar have not been made.",
+   "cites": [
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 127",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 15(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity (Amendment) Act 2024 s 17 (new s 18M(1))",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/19-2024?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M172",
+    "M080",
+    "M169"
+   ],
+   "support": [
+    {
+     "quote": "Where reporting requirements for cybersecurity incidents are similar, licensees will only need to report to IMDA, which will share the relevant information with CSA.",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "notify the Authority, in the prescribed form and manner, of the occurrence of such cybersecurity incident, or service delivery disruption, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "where the incident results in a disruption or degradation to the continuous delivery, in Singapore, of the foundational digital infrastructure service for which the provider is designated",
+     "from": "cs_amendment_act_2024.txt"
+    }
+   ]
+  }
+ ]
+}

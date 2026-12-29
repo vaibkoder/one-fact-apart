@@ -1,0 +1,590 @@
+{
+ "topic": "copyright",
+ "title": "Copying works to train AI",
+ "blurb": "The data analysis exception and every condition attached to it.",
+ "questions": [
+  {
+   "id": "ai-copyright-01",
+   "pre": "A company subscribes to a journal database. It wants to copy articles in Singapore to train an AI model, but its licence forbids text and data mining. That clause was",
+   "a": "in the publisher's standard terms",
+   "b": "negotiated line by line by both sides' lawyers",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A publisher cannot restrict how paying subscribers use the articles that they have bought access to.",
+     "right": false,
+     "why_not": "Other restrictions can still bind. Only certain permitted uses have this protection."
+    },
+    {
+     "text": "The Act makes such a ban void in any contract, whether or not the terms were negotiated.",
+     "right": true
+    },
+    {
+     "text": "Training a model is always fair use, and no contract can take fair use away.",
+     "right": false,
+     "why_not": "Whether use is fair needs its own assessment, and a negotiated term that is fair and reasonable can exclude it."
+    }
+   ],
+   "advice_a": "Treat the ban as void so far as it stops copying within the data analysis exception. Then check that every condition of that exception is met.",
+   "advice_b": null,
+   "law": "Under the Copyright Act 2021, a contract term is void to the extent that it excludes or restricts copying permitted for computational data analysis. That includes training a program on examples. The rule applies whether or not the term was negotiated.",
+   "takeaway": "Nobody can sign away the data analysis exception.",
+   "note": "The ban does not stop you, so far as your copying meets the exception for computational data analysis. The Copyright Act makes a term void to the extent that it excludes or restricts that use ({1|Copyright Act s 187(1)}). It makes no difference that both sides' lawyers negotiated the clause. The exception covers using works as examples to improve a program ({2|section 243}), but it has strict conditions on purpose, supply, lawful access and the source of the copy ({3|section 244(2)}). Check every one before you copy.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 187(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr187-#pr187-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 243",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr243-#pr243-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 244(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I081",
+    "I071",
+    "I073",
+    "I082",
+    "I083"
+   ],
+   "support": [
+    {
+     "quote": "Any contract term is void to the extent that it purports, directly or indirectly, to exclude or restrict any permitted use under any provision in",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "using the work or recording as an example of a type of information or data to improve the functioning of a computer program in relation to that type of information or data.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "X does not use the copy for any other purpose; (c) X does not supply (whether by communication or otherwise) the copy to any person other than for the purpose of",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "Division 7 (computer programs); (c) Division 8 (computational data analysis)",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "the contract is individually negotiated; and (b) the term is fair and reasonable, having regard to the circumstances",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-copyright-02",
+   "pre": "A developer wants to copy news articles in Singapore to train an AI model. It would get into the publisher's database by",
+   "a": "getting around the paywall",
+   "b": "using a login that a subscriber lent it, against the terms of use",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "News articles may never be copied for computational data analysis without the newspaper's agreement.",
+     "right": false,
+     "why_not": "The exception covers any work if its conditions are met."
+    },
+    {
+     "text": "A commercial developer cannot rely on the exception, however it comes by the articles.",
+     "right": false,
+     "why_not": "The exception does not exclude commercial users."
+    },
+    {
+     "text": "Neither route gives the developer lawful access, which the data analysis exception requires.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not copy the articles by either route. Take out a subscription or find another lawful source first.",
+   "advice_b": null,
+   "law": "The computational data analysis exception requires lawful access to the material copied. The Act's illustrations say that there is none where a paywall was circumvented, or where access breached a database's terms of use, ignoring terms that section 187 makes void.",
+   "takeaway": "How you got in matters as much as why.",
+   "note": "Do not copy the articles by either route. The exception for computational data analysis applies only if you have lawful access to what you copy. The Act's own illustrations rule out getting around a paywall ({1|Copyright Act s 244(2)(d)}). They also rule out access in breach of a database's terms of use, leaving aside terms that are void because they restrict data analysis ({2|illustration (b)}). A borrowed login may look more respectable, but it fails for the same reason. Take out a subscription or find another lawful source first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 244(2)(d)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 244(2)(d), illustration (b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I075",
+    "I076"
+   ],
+   "support": [
+    {
+     "quote": "X does not have lawful access to the first copy if X accessed the first copy by circumventing paywalls.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "X does not have lawful access to the first copy if X accessed the first copy in breach of the terms of use of a database (ignoring any terms that are void by virtue of section 187).",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-copyright-03",
+   "pre": "A company lawfully copied thousands of articles in Singapore to train an AI model, relying on the computational data analysis exception. It now keeps the copies",
+   "a": "to check and retrain the model",
+   "b": "as a reading library for its staff",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exception does not allow the copies to be used for any purpose other than the data analysis.",
+     "right": true
+    },
+    {
+     "text": "Copies must be deleted when training ends, unless they are needed to check the results.",
+     "right": false,
+     "why_not": "The Act sets no such deadline. It treats keeping copies like making them."
+    },
+    {
+     "text": "Letting staff read the copies publishes them, and the exception never covers published works.",
+     "right": false,
+     "why_not": "The problem is the new purpose, not publication."
+    }
+   ],
+   "advice_a": "Keep them for that purpose only. Restrict who can open them, and record why they are still needed.",
+   "advice_b": "Stop this use. Get a licence for a staff library, or delete the copies if no other permitted use applies.",
+   "law": "Copies made for computational data analysis may not be used for any other purpose. The Act treats storing or retaining a copy as making one, so the conditions continue to matter for as long as the copies are kept.",
+   "takeaway": "Training copies are for analysis, not for reading.",
+   "note": "You may keep the copies to check and retrain the model, because that is still computational data analysis. The Act treats storing or retaining a copy in the same way as making one ({1|Copyright Act s 244(3)}), so the conditions apply for as long as you hold them. Do not use them as a reading library for staff, because the exception does not allow the copies to be used for any other purpose ({2|section 244(2)(b)}). For that, get a licence, or delete the copies if no other permitted use applies.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 244(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 244(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I079",
+    "I073",
+    "I071"
+   ],
+   "support": [
+    {
+     "quote": "a reference in subsection (1) to making a copy includes a reference to storing or retaining the copy.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "X does not use the copy for any other purpose; (c) X does not supply (whether by communication or otherwise) the copy to any person other than for the purpose of",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "using the work or recording as an example of a type of information or data to improve the functioning of a computer program in relation to that type of information or data.",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-copyright-04",
+   "pre": "A biotech company lawfully copied research papers in Singapore for its own computational data analysis. It wants to give the set of copies to",
+   "a": "a university working with it on the same analysis",
+   "b": "a customer that buys ready-made training data",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Universities have a general exemption for research copying, which passes to any company working with them.",
+     "right": false,
+     "why_not": "The Act looks at the purpose of the supply. No general exemption passes across."
+    },
+    {
+     "text": "The Act allows supply only to verify results or for joint research relating to that purpose.",
+     "right": true
+    },
+    {
+     "text": "Supplying the set for money is banned, though the customer could be given it free of charge.",
+     "right": false,
+     "why_not": "The test is the purpose of the supply, whether or not money changes hands."
+    }
+   ],
+   "advice_a": "Share it for that joint research only. Bind the university in writing to use it for nothing else.",
+   "advice_b": "Do not supply it. The customer needs a licence, or must make its own copies and meet the exception itself.",
+   "law": "Copies made under the computational data analysis exception may be supplied to others only to verify the results of the analysis, or for collaborative research or study relating to its purpose.",
+   "takeaway": "You can share the set to collaborate, not to sell.",
+   "note": "You may give the copies to the university if it is working with you on the same analysis. The Act allows supply for collaborative research or study relating to the purpose of your analysis, and also to verify its results ({1|Copyright Act s 244(2)(c)}). Bind the university in writing to use them for nothing else. You may not supply the set to a customer that buys training data, because that is neither of the two permitted purposes. The customer needs a licence, or must make its own copies and meet the exception itself.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 244(2)(c)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I074",
+    "I073"
+   ],
+   "support": [
+    {
+     "quote": "collaborative research or study relating to the purpose of the computational data analysis carried out by X",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "X does not use the copy for any other purpose; (c) X does not supply (whether by communication or otherwise) the copy to any person other than for the purpose of",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-copyright-05",
+   "pre": "With lawful access to a genuine photo library, a developer copies photographs in Singapore to train an image recognition model. The developer is",
+   "a": "a university laboratory",
+   "b": "a company that will sell the model",
+   "post": ". Can it rely on the computational data analysis exception?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Photographs only record facts, so copying them to train a model is never infringement.",
+     "right": false,
+     "why_not": "Photographs can be protected works, which is why the exception matters."
+    },
+    {
+     "text": "Training is fair use whenever nobody can see the photographs in the finished model.",
+     "right": false,
+     "why_not": "Fair use is a separate test that weighs all the relevant matters."
+    },
+    {
+     "text": "The exception sets conditions on the copying but does not ask whether the user is commercial.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, in either case, if every condition is met. Use the copies only for the analysis, limit who gets them and keep proof of lawful access.",
+   "advice_b": null,
+   "law": "The Copyright Act's exception for computational data analysis is available to any person who meets its conditions on purpose, use, supply, lawful access and source. The Act gives training a program to recognise images as an example. It sets no condition about commercial use.",
+   "takeaway": "Commercial training can qualify if every condition is met.",
+   "note": "Yes, if every condition is met, whether you are a university or a company that will sell the model. The Copyright Act covers using works as examples to improve a program, and its own illustration is training one to recognise images ({1|section 243}). It sets no condition about commercial use. What it does require is that you use the copies for no other purpose and supply them to others only in limited cases ({2|section 244(2)(b) and (c)}). Keep proof of your lawful access as well, because you may need to show it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 243",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr243-#pr243-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 244(2)(b) and (c)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I071",
+    "I073",
+    "I075",
+    "I088"
+   ],
+   "support": [
+    {
+     "quote": "using the work or recording as an example of a type of information or data to improve the functioning of a computer program in relation to that type of information or data.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "X does not use the copy for any other purpose; (c) X does not supply (whether by communication or otherwise) the copy to any person other than for the purpose of",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "X does not have lawful access to the first copy if X accessed the first copy by circumventing paywalls.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "the purpose and character of the use, including whether the use is of a commercial nature or is for non‑profit educational purposes",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-copyright-06",
+   "pre": "A developer in Singapore copied e-books from a website to train an AI model. They turn out to be infringing copies, which it did not know. The website",
+   "a": "looked like a genuine publisher's",
+   "b": "was notorious for offering pirated books",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "For a flagrantly infringing site, ignorance does not help if you should have known.",
+     "right": true
+    },
+    {
+     "text": "No exception in the Act can ever apply to copies that come from a pirate site.",
+     "right": false,
+     "why_not": "It can still apply if the user did not know and could not reasonably have known."
+    },
+    {
+     "text": "A site that looks genuine gives its visitors an implied licence from the real publisher.",
+     "right": false,
+     "why_not": "The first case turns on lack of knowledge, not on a licence."
+    }
+   ],
+   "advice_a": "Keep evidence of why you did not know. Now that you do, stop using the files and obtain legitimate copies.",
+   "advice_b": "Do not rely on the exception. Stop using the files, get legitimate copies and take advice on the copying already done.",
+   "law": "If the source was an infringing copy, the computational data analysis exception requires that the user did not know. If it came from a flagrantly infringing online location, it must also be the case that the user could not reasonably have known. A prescribed purpose is a separate route.",
+   "takeaway": "Check the source site before you copy, not after.",
+   "note": "Stop using the files and obtain legitimate copies in both cases. What differs is the position on the copying already done. If the site looked genuine, the exception may still cover it, because you did not know that the copies were infringing ({1|Copyright Act s 244(2)(e)}). If the site was notorious for offering pirated books, that is not enough, because it must also be the case that you could not reasonably have known ({2|section 244(2)(e)(ii)(B)}). Do not rely on the exception there. Its other conditions apply in both cases. Keep your evidence, and take advice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 244(2)(e)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 244(2)(e)(ii)(B)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I077",
+    "I078",
+    "I080",
+    "I079"
+   ],
+   "support": [
+    {
+     "quote": "the first copy is an infringing copy but —(A) X does not know this; and",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "if the first copy is obtained from a flagrantly infringing online location (whether or not the location is subject to an access disabling order under section 325) — X does not know and could not reasonably have known that",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "whether the primary purpose of the online location is to commit or facilitate rights infringements",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "a reference in subsection (1) to making a copy includes a reference to storing or retaining the copy.",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-copyright-07",
+   "pre": "A data company and a publisher individually negotiated a licence. One clause, which is fair and reasonable in the circumstances, forbids copying that the Copyright Act would otherwise permit as",
+   "a": "computational data analysis",
+   "b": "fair use",
+   "post": ". The data company asks whether the clause binds it.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A ban on data analysis is too vague to enforce, while a ban on fair use has a settled meaning.",
+     "right": false,
+     "why_not": "The first ban fails because the statute makes it void, not because it is vague."
+    },
+    {
+     "text": "Contracts cannot restrict data analysis, but a reasonable negotiated term can limit fair use.",
+     "right": true
+    },
+    {
+     "text": "Data analysis involves no copying in law, so a clause about copying cannot reach it.",
+     "right": false,
+     "why_not": "Storing a work in a computer is copying. That is why the exception is needed."
+    }
+   ],
+   "advice_a": "You may disregard the clause so far as it bars copying within the exception. Meet every condition of the exception.",
+   "advice_b": "Comply with the clause. An individually negotiated term that is fair and reasonable can exclude fair use.",
+   "law": "Under the Copyright Act 2021, a contract may restrict a permitted use only by a term that is individually negotiated and fair and reasonable. For computational data analysis and some other uses, any such term is void, whether or not it was negotiated.",
+   "takeaway": "Data analysis is contract-proof. Fair use is not.",
+   "note": "It turns on which use the clause forbids. If it forbids computational data analysis, you may disregard it to that extent, because the Copyright Act makes such a term void ({1|section 187(1)}). You must still meet every condition of that exception. If it forbids fair use, comply with it. A contract can exclude fair use where it was individually negotiated and the term is fair and reasonable ({2|section 186(2)}), and yours is both.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 187(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr187-#pr187-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 186(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr186-#pr186-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I081",
+    "I083",
+    "I082",
+    "I084",
+    "I087"
+   ],
+   "support": [
+    {
+     "quote": "Any contract term is void to the extent that it purports, directly or indirectly, to exclude or restrict any permitted use under any provision in",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "the contract is individually negotiated; and (b) the term is fair and reasonable, having regard to the circumstances",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "Division 7 (computer programs); (c) Division 8 (computational data analysis)",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "a rights owner may, by contract with a person, exclude or restrict the application of a permitted use to that person.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "It is a permitted use of a work to make a fair use of the work.",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-copyright-08",
+   "pre": "A Singapore company has lawful access to a photo archive and meets every condition of the computational data analysis exception. It will copy the photos onto servers it controls",
+   "a": "in Singapore",
+   "b": "in another country",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act lets a company copy abroad only if it first registers the overseas server here.",
+     "right": false,
+     "why_not": "The exception has no registration condition. The question is where the copying is done."
+    },
+    {
+     "text": "Sending photos abroad supplies them to another person, which the exception does not allow.",
+     "right": false,
+     "why_not": "The company is copying to servers it controls, not supplying anyone else."
+    },
+    {
+     "text": "The Act deals with acts done in Singapore and does not settle what other countries allow.",
+     "right": true
+    }
+   ],
+   "advice_a": "Proceed on the exception. Keep records showing that each condition is met.",
+   "advice_b": "Do not assume that the Singapore exception protects this copying. Before you copy, get advice on the copyright law of the place where the servers are.",
+   "law": "Under the Copyright Act 2021, copyright is infringed by doing a protected act in Singapore, or authorising it to be done in Singapore. The computational data analysis exception is a permitted use under that Act. It does not settle what another country's law allows.",
+   "takeaway": "Check where the copying happens, not only who does it.",
+   "note": "Find out where the copies will be made. If your servers are in Singapore, you can proceed on the exception, because a permitted use is not an infringement ({1|Copyright Act s 183(1)}). If they are in another country, do not assume that you are protected. The Copyright Act deals with doing an act in Singapore, or authorising it to be done here ({2|section 146(1)}), and does not settle what another country allows. Whether copying started here onto a server abroad counts as done here is also an open point. Get advice there before you copy, or do the copying here.",
+   "position": "cautious",
+   "open_note": "No Singapore decision was found on whether copying started in Singapore onto a server abroad is an act done in Singapore.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 183(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr183-#pr183-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 146(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr146-#pr146-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I086",
+    "I085",
+    "I071"
+   ],
+   "support": [
+    {
+     "quote": "Where an act in relation to a work is a permitted use, the act is not an infringement of any copyright in the work.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "using the work or recording as an example of a type of information or data to improve the functioning of a computer program in relation to that type of information or data.",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-copyright-09",
+   "pre": "A developer with lawful access to web articles copies them in Singapore for an AI project. This set of copies is used only to",
+   "a": "clean and label the text for training",
+   "b": "train the model",
+   "post": ". Does the computational data analysis exception cover the copying?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The exception covers both preparing works for analysis and the analysis itself.",
+     "right": true
+    },
+    {
+     "text": "Both sets are temporary, and temporary copies need no permission of any kind.",
+     "right": false,
+     "why_not": "A stored copy is still a copy, even if it is kept only briefly."
+    },
+    {
+     "text": "Copies made only as a step in a computer process are never copies in law.",
+     "right": false,
+     "why_not": "Storing a work in a computer counts as copying it."
+    }
+   ],
+   "advice_a": "Yes, for either set, if the other conditions are met. Use the copies for nothing else and limit who receives them.",
+   "advice_b": null,
+   "law": "The Copyright Act 2021 permits copying for computational data analysis or for preparing a work for it. The conditions on other uses, supply, lawful access and infringing sources apply in both cases.",
+   "takeaway": "Preparing the data is covered along with the training.",
+   "note": "Yes, either set can be covered. The Copyright Act permits copying for computational data analysis, and also for preparing works for that analysis ({1|section 244(2)(a)}). Cleaning and labelling text for training is preparation, so you do not need a separate licence for that stage. The other conditions still apply to every set of copies that you make. In particular, do not use any of them for another purpose, and supply them to others only to verify your results or for joint research relating to that purpose ({2|section 244(2)(b) and (c)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 244(2)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 244(2)(b) and (c)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I072",
+    "I073",
+    "I071",
+    "I074"
+   ],
+   "support": [
+    {
+     "quote": "preparing the work or recording for computational data analysis",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "X does not use the copy for any other purpose; (c) X does not supply (whether by communication or otherwise) the copy to any person other than for the purpose of",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "using the work or recording as an example of a type of information or data to improve the functioning of a computer program in relation to that type of information or data.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "collaborative research or study relating to the purpose of the computational data analysis carried out by X",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  }
+ ]
+}

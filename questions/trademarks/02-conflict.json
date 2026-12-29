@@ -1,0 +1,446 @@
+{
+ "topic": "conflict",
+ "title": "Clashes with earlier marks",
+ "blurb": "Similar names, famous names, borrowed names and letters of consent.",
+ "questions": [
+  {
+   "id": "trademarks-conflict-01",
+   "pre": "A snack company opposes a newcomer's application. IPOS finds that the two marks, looked at as wholes, are not similar at all. The newcomer's goods are",
+   "a": "identical to the company's snacks",
+   "b": "only loosely related to the company's snacks",
+   "post": ". Can the opposition succeed on the ground of confusing similarity?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Closeness of goods matters only where the earlier mark is well known to the public.",
+     "right": false,
+     "why_not": "Similarity of goods is part of the ordinary test too. The opposition fails because the marks are not similar."
+    },
+    {
+     "text": "Similar marks are the first requirement, and without them the test stops, however close the goods are.",
+     "right": true
+    },
+    {
+     "text": "The company can oppose only if it has already shown that shoppers were actually confused.",
+     "right": false,
+     "why_not": "Actual confusion need not be proved. The question is likelihood of confusion, and it is never reached here."
+    }
+   ],
+   "advice_a": "No, not on this ground. Look at whether you have another one, such as bad faith, before spending more on the opposition.",
+   "advice_b": null,
+   "law": "This ground needs similar marks, similar or identical goods, and a likelihood of confusion arising from both. The Court of Appeal assesses them step by step, and similarity of the marks is a threshold.",
+   "takeaway": "No similarity of marks, no case.",
+   "note": "The opposition cannot succeed on this ground, even if the goods are identical. The Court of Appeal looks at three things in order: whether the marks are similar, whether the goods are similar, and whether the two together are likely to confuse the public ({1|Staywell at [15]}). All of them are needed ({2|Trade Marks Act s 8(2)}). Identical goods cannot make up for marks that are not similar. If you think the newcomer copied you, consider whether the evidence would support a different ground, such as bad faith, which has its own test.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Staywell [2013] SGCA 65 at [15]",
+     "url": "https://www.elitigation.sg/gd/s/2013_SGCA_65",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 8(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B020",
+    "B019"
+   ],
+   "support": [
+    {
+     "quote": "the three requirements of similarity of marks, similarity of goods or services, and likelihood of confusion arising from the two similarities, are assessed systematically.",
+     "from": "case_2013_SGCA_65.txt"
+    },
+    {
+     "quote": "it is similar to an earlier trade mark and is to be registered for goods or services identical with or similar to those for which the earlier trade mark is protected,",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-conflict-02",
+   "pre": "A watchmaker applies to register a mark very close to an earlier registered mark for watches. It argues that nobody will be confused, because its own watches sell for about $9,000 and the earlier owner's for",
+   "a": "about $60",
+   "b": "about $8,000",
+   "post": ". Will the price gap, or lack of one, decide the opposition?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Price is a marketing choice that either side could change, so it is left out.",
+     "right": true
+    },
+    {
+     "text": "Price matters only if it is stated in the specification of goods filed with the application.",
+     "right": false,
+     "why_not": "Adding a price to the application would not help. Pricing choices are left out of the comparison."
+    },
+    {
+     "text": "Watches of every kind are treated as bought on impulse, so buyers pay no attention to price.",
+     "right": false,
+     "why_not": "The degree of care buyers take can matter. What is excluded is the difference in price between the two traders."
+    }
+   ],
+   "advice_a": "No. Do not build the case on price or packaging. Argue from the marks themselves, the nature of the goods and how people buy watches.",
+   "advice_b": null,
+   "law": "On likelihood of confusion, a court or tribunal may consider the nature of the goods and its effect on consumers, but not differences created by the trader, such as pricing, packaging and other marketing choices.",
+   "takeaway": "You cannot price your way out of a clash.",
+   "note": "The prices will not decide this. The Court of Appeal has said that it is impermissible to look at pricing differences, packaging and other marketing choices when judging whether the public is likely to be confused ({1|Staywell at [95]}). A trader can change its prices next month, while the registration would last. The test is still whether similar marks on these goods are likely to cause confusion ({2|Trade Marks Act s 8(2)}). Spend your effort on how the marks look and sound, and on how much care people take when they buy a watch.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Staywell [2013] SGCA 65 at [95]",
+     "url": "https://www.elitigation.sg/gd/s/2013_SGCA_65",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 8(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B021",
+    "B019"
+   ],
+   "support": [
+    {
+     "quote": "it is unnecessary, unworkable and impermissible for the court to have regard to such issues as pricing differentials, packaging and other superficial marketing choices",
+     "from": "case_2013_SGCA_65.txt"
+    },
+    {
+     "quote": "it is similar to an earlier trade mark and is to be registered for goods or services identical with or similar to those for which the earlier trade mark is protected,",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-conflict-03",
+   "pre": "A paint company applies to register a name close to a noodle brand's earlier mark. Nobody would think that the two are connected. The noodle brand objects that the name dilutes its mark, which is recognised by",
+   "a": "most sectors of the public in Singapore",
+   "b": "regular noodle buyers in Singapore",
+   "post": ". Is this objection open to it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Wider recognition matters here because it shows that people would really be confused.",
+     "right": false,
+     "why_not": "This ground needs no confusion. Wide recognition matters because it is the condition for this extra protection."
+    },
+    {
+     "text": "Regular buyers of a brand are never counted when its fame is measured.",
+     "right": false,
+     "why_not": "They can make a mark well known in the narrower sense. This ground asks for recognition well beyond them."
+    },
+    {
+     "text": "Protection without any confusion or connection is only for marks known to the public at large.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. File evidence of recognition across the public, and of how the new name would unfairly dilute your mark.",
+   "advice_b": "No. Recognition among your own buyers may make the mark well known, but this ground needs the public at large. Without a likely connection, your case is weak.",
+   "law": "A later mark is refused for unfair dilution only if the earlier mark is well known to the public at large in Singapore. The Court of Appeal has said that this means recognition by most sectors of the public.",
+   "takeaway": "Dilution protects the very few names that almost everyone knows.",
+   "note": "You can use this ground only if most of the public knows your mark, not just people who buy noodles. The Act protects a mark against unfair dilution where it is well known to the public at large in Singapore ({1}). The Court of Appeal has read that as recognition by most sectors of the public, though not all ({2|City Chain at [94]}). A mark at that level is protected even where nobody is confused ({3|City Chain at [88]}). If only regular buyers know the name, it may still be well known in a narrower sense, but you would need to show a likely connection with you, which is missing here.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 8(4)(b)(ii)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "City Chain [2009] SGCA 53 at [94]",
+     "url": "https://www.elitigation.sg/gd/s/2009_SGCA_53",
+     "kind": "case"
+    },
+    {
+     "label": "City Chain [2009] SGCA 53 at [88]",
+     "url": "https://www.elitigation.sg/gd/s/2009_SGCA_53",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B022",
+    "B023",
+    "B024"
+   ],
+   "support": [
+    {
+     "quote": "if the earlier trade mark is well known to the public at large in Singapore",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "It must be recognised by most sectors of the public though we would not go so far as to say all sectors of the public.",
+     "from": "case_2009_SGCA_53.txt"
+    },
+    {
+     "quote": "even in the absence of a likelihood of confusion",
+     "from": "case_2009_SGCA_53.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-conflict-04",
+   "pre": "A dance studio finds that its former instructor has registered the studio's class name. She taught under that name and knew it was the studio's. Before she applied, the studio had",
+   "a": "never filed any application of its own",
+   "b": "told her that it meant to file one",
+   "post": ". Can the studio attack her registration?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Someone who works for a business can never own a mark there.",
+     "right": false,
+     "why_not": "There is no such ban. She may own a mark she did not take from the studio."
+    },
+    {
+     "text": "What counts is what she knew and how honest traders would see her conduct.",
+     "right": true
+    },
+    {
+     "text": "The studio's right arises because its name was put on the business names register first.",
+     "right": false,
+     "why_not": "That is not the basis. The ground here is bad faith, which looks at her knowledge and conduct."
+    }
+   ],
+   "advice_a": "Yes. Apply for a declaration of invalidity on the ground of bad faith, with proof that she taught under your name and knew it was yours.",
+   "advice_b": null,
+   "law": "A registration applied for in bad faith may be declared invalid. The test looks at what the applicant knew and at whether ordinary people adopting proper standards would find the conduct acceptable.",
+   "takeaway": "An unregistered name is not free for the taking.",
+   "note": "You can attack the registration, and it does not matter that you never filed for the name. A mark must not be registered if the application was made in bad faith ({1}). In a 2026 case with similar facts, the instructor explained that the business had not registered its name. The High Court treated that as a sign that she had seen an opportunity to take it for herself ({2|Rasa Fitness at [104]}), and found her conduct below acceptable commercial standards ({3|Rasa Fitness at [105]}). Gather class schedules, messages and payment records that show she knew the name was yours.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 7(6)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Rasa Fitness [2026] SGHC 251 at [104]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_251",
+     "kind": "case"
+    },
+    {
+     "label": "Rasa Fitness [2026] SGHC 251 at [105]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_251",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B008",
+    "B025",
+    "B026",
+    "B028"
+   ],
+   "support": [
+    {
+     "quote": "A trade mark must not be registered if or to the extent that the application is made in bad faith.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "she considered the absence of a registration an opportunity to exploit the name as a trade mark for herself",
+     "from": "case_2026_SGHC_251.txt"
+    },
+    {
+     "quote": "She was a former instructor who sought to register a mark associated with the business for which she had previously conducted classes.",
+     "from": "case_2026_SGHC_251.txt"
+    },
+    {
+     "quote": "but also that the Respondent knew of facts which, to an ordinary person, would have made the latter realise that what it was doing would be regarded as breaching those standards.",
+     "from": "case_2010_SGCA_14.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-conflict-05",
+   "pre": "A local shoe company applies to register a word that is identical to the brand of a small Danish shoemaker unknown in Singapore. The local company",
+   "a": "copied the word after visiting the Danish shop",
+   "b": "made up the word itself, unaware of the shoemaker",
+   "post": ". On these facts, does the shoemaker have a real case of bad faith?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Bad faith turns on what the applicant knew when it applied, and on how fair traders would see that.",
+     "right": true
+    },
+    {
+     "text": "A word that a company made up itself can always be registered, whoever else uses it.",
+     "right": false,
+     "why_not": "An honest creator can still clash with an earlier mark. Making up the word answers only the charge of bad faith."
+    },
+    {
+     "text": "Bad faith needs personal dealings between the two sides, and the visit counts as one.",
+     "right": false,
+     "why_not": "No personal dealing is needed. The visit matters because it shows what the company knew."
+    }
+   ],
+   "advice_a": "Yes. The local company knew that the brand was another trader's and took it. Expect a serious challenge, and withdraw or choose another name.",
+   "advice_b": "No. Identical words alone do not show bad faith. Keep records of how you created the word, in case you are challenged.",
+   "law": "Bad faith requires conduct below normally accepted standards of commercial behaviour, and knowledge of facts that would make an ordinary person realise that. It is a serious allegation and needs sufficient evidence.",
+   "takeaway": "Coincidence is not bad faith; copying may be.",
+   "note": "It turns on whether you knew of the shoemaker. If you copied the word after visiting the shop, there is a real case against you, because the test looks at what you knew and at whether honest traders would accept what you did ({1|Valentino Globe at [31]}). If you made the word up without knowing of the Danish brand, the match alone does not show bad faith, which is a serious claim and needs proper evidence ({2|Valentino Globe at [30]}). Keep dated drafts that show where the name came from. The IPOS tribunal has treated silence in answer to such an allegation as relevant ({3|Skins IP [2025] SGIPOS 3 at [29]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Valentino Globe [2010] SGCA 14 at [31]",
+     "url": "https://www.elitigation.sg/gd/s/2010_SGCA_14",
+     "kind": "case"
+    },
+    {
+     "label": "Valentino Globe [2010] SGCA 14 at [30]",
+     "url": "https://www.elitigation.sg/gd/s/2010_SGCA_14",
+     "kind": "case"
+    },
+    {
+     "label": "Skins IP [2025] SGIPOS 3 at [29]",
+     "url": "https://www.ipos.gov.sg/manage-ip/resolveip-disputes-overview/legal-decisions/legal-decision-list/symphony-holdings-limited-v-skins-ip-limited--2025--sgipos-3/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "B028",
+    "B029",
+    "B030",
+    "B008"
+   ],
+   "support": [
+    {
+     "quote": "but also that the Respondent knew of facts which, to an ordinary person, would have made the latter realise that what it was doing would be regarded as breaching those standards.",
+     "from": "case_2010_SGCA_14.txt"
+    },
+    {
+     "quote": "an allegation of bad faith is a serious claim to make and it must be sufficiently supported by the evidence",
+     "from": "case_2010_SGCA_14.txt"
+    },
+    {
+     "quote": "whether there has been a failure by the trade mark applicant to address the allegation of bad faith",
+     "from": "sgipos_2025_3.txt"
+    },
+    {
+     "quote": "A trade mark must not be registered if or to the extent that the application is made in bad faith.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-conflict-06",
+   "pre": "A sensor maker has redesigned its mark, and a rival's earlier mark blocks the application for the new version. The maker holds a letter, signed before the redesign, in which the rival",
+   "a": "consents to registration of any later version of the maker's mark",
+   "b": "agrees to coexist with the maker's marks existing on that date",
+   "post": ". Can the maker rely on it as consent?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An agreement to coexist can never amount to consent, whatever marks it covers.",
+     "right": false,
+     "why_not": "It turns on what the rival agreed to. This agreement falls short because it stops at the marks existing on that date."
+    },
+    {
+     "text": "A letter counts as consent only if it actually uses the word consent somewhere in its text.",
+     "right": false,
+     "why_not": "The label does not decide it. What matters is which marks the rival agreed to."
+    },
+    {
+     "text": "Consent must cover the mark being applied for, and an agreement on existing marks does not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. File the letter and ask IPOS to accept the mark. Allow for a refusal, because the Registrar still has a discretion.",
+   "advice_b": "No. The letter covers only the marks that existed when it was signed. Ask the rival for a fresh consent that names the new version.",
+   "law": "The Registrar may, in the Registrar's discretion, register a mark if the owner of the earlier mark consents to the registration. The High Court refused to treat an agreement limited to existing marks as consent to a later one.",
+   "takeaway": "Check which marks the consent actually covers.",
+   "note": "Read the letter for what it covers. If the rival consented to later versions, you can file it, but the Registrar has a discretion and does not have to accept the mark ({1}). If the rival only agreed to live with the marks that existed when it signed, the letter does not help you. The High Court reached that result where a coexistence agreement applied only to marks existing when it was made ({2|Digi v Teraoka at [83]}). Ask for a short new consent that names the mark and the goods, and in future agreements deal expressly with later versions.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 8(9)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "Digi v Teraoka [2021] SGHC 165 at [83]",
+     "url": "https://www.elitigation.sg/gd/s/2021_SGHC_165",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B031",
+    "B032"
+   ],
+   "support": [
+    {
+     "quote": "The Registrar may, in his or her discretion, register a trade mark where the proprietor of the earlier trade mark or other earlier right consents to the registration.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "the 2002 Agreement does not govern the registration of marks that have come into existence after the 2002 Agreement was concluded.",
+     "from": "case_2021_SGHC_165.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-conflict-07",
+   "pre": "IPOS objects to a bakery's application because of an earlier similar mark. The bakery shows that it has honestly traded under its own mark in Singapore for years alongside the earlier one. When the application is published, the earlier owner",
+   "a": "does nothing",
+   "b": "files an opposition based on its earlier mark",
+   "post": ". Does the bakery's honest use still overcome the earlier mark?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An owner that stays silent when a mark is published has agreed to its registration for good.",
+     "right": false,
+     "why_not": "Silence is not lasting consent. The owner can still apply later to have the registration declared invalid."
+    },
+    {
+     "text": "Honest use alongside the earlier mark removes the objection only until its owner raises it.",
+     "right": true
+    },
+    {
+     "text": "An owner that opposes is treated as proving that the bakery's use was dishonest.",
+     "right": false,
+     "why_not": "Opposing proves nothing about honesty. It simply brings the earlier mark back into play."
+    }
+   ],
+   "advice_a": "Yes. IPOS must not refuse the application because of the earlier mark. The owner can still apply later to have the registration declared invalid.",
+   "advice_b": "No. Once the owner opposes on that ground, honest use no longer keeps the objection away. Try to agree a consent, or defend the opposition on confusion.",
+   "law": "Where honest concurrent use in Singapore is shown, the Registrar must not refuse the application because of an earlier mark unless its owner raises that ground in opposition. A later invalidity application remains possible.",
+   "takeaway": "Honest use quiets IPOS, not the earlier owner.",
+   "note": "Your years of honest trading help you as long as the earlier owner stays out of it. If the owner does nothing, IPOS must not refuse your application because of the earlier mark ({1}). If the owner opposes on that ground, the protection falls away and the normal test applies: whether the marks and goods are close enough that the public is likely to be confused ({2|the Act s 8(2)}). Even if you do get registered, the owner can still apply to have your mark declared invalid, so a written consent is worth asking for early.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 9(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 8(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B033",
+    "B019"
+   ],
+   "support": [
+    {
+     "quote": "the Registrar must not refuse the application by reason of the earlier trade mark or other earlier right unless objection on that ground is raised in opposition proceedings by the proprietor of that earlier trade mark or other earlier right.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "it is similar to an earlier trade mark and is to be registered for goods or services identical with or similar to those for which the earlier trade mark is protected,",
+     "from": "tma_1998.txt"
+    }
+   ]
+  }
+ ]
+}

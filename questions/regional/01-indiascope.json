@@ -1,0 +1,461 @@
+{
+ "topic": "indiascope",
+ "title": "India: who is caught and when",
+ "blurb": "When India's data protection Act starts to bite, and which companies and data it reaches.",
+ "questions": [
+  {
+   "id": "regional-indiascope-01",
+   "pre": "A Singapore furniture seller will open a website for shoppers in India in",
+   "a": "February 2027",
+   "b": "July 2027",
+   "post": ". It asks whether its sign-up page must meet the consent rules of India's Digital Personal Data Protection Act on launch day.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Most duties under the Act start eighteen months after November 2025, which falls between the two dates.",
+     "right": true
+    },
+    {
+     "text": "A site opened before the start date keeps its early consents and never has to give the new notice.",
+     "right": false,
+     "why_not": "People who consented earlier must be given a notice as soon as reasonably practicable after the start."
+    },
+    {
+     "text": "Overseas sellers have until mid-2027 to comply, while Indian companies have been bound since November 2025.",
+     "right": false,
+     "why_not": "The start dates are the same for every company."
+    }
+   ],
+   "advice_a": "Not yet. Build the page to the new rules anyway, plan a notice to early customers for when the duties start, and take Indian advice on the older rules that apply until then.",
+   "advice_b": "Yes. Have the notice, the consent step and the withdrawal route working on launch day.",
+   "law": "Sections 3 to 5 and most of section 6 of the Act start eighteen months after a Gazette notification dated 13 November 2025, so around 13 May 2027. For consents given earlier, the company must then give a notice as soon as reasonably practicable.",
+   "takeaway": "India's main duties are due to start around 13 May 2027.",
+   "note": "For a February launch, the new consent rules will not yet bind you, but build the page to them anyway. The Act's main duties start eighteen months after a Gazette notification dated 13 November 2025 ({1|G.S.R. 843(E), para (c)}), so around 13 May 2027. If you launch in July, the notice, the consent step and the way to withdraw must be working from the first day. Customers who sign up before the start will need a notice as soon as reasonably practicable afterwards ({2}). Take Indian advice on the older rules that apply until then.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Indian Gazette notification G.S.R. 843(E) para (c)",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267647.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "DPDP Act (India) s 5(2)(a)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=4",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R001",
+    "R003",
+    "R002"
+   ],
+   "support": [
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    },
+    {
+     "quote": "the Data Fiduciary shall, as soon as it is reasonably practicable, give to the Data Principal a notice informing her",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the date of publication of this Gazette",
+     "from": "in_dpdp_rules_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiascope-02",
+   "pre": "In January 2027 the Indian subsidiary of a Singapore retailer finds that attackers entered its order system and",
+   "a": "copied its customer list",
+   "b": "locked it with ransomware, copying nothing",
+   "post": ". India's new data protection duties have not started. Can its report to the authorities wait until the investigation ends?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "CERT-In's six-hour reporting list covers both kinds of attack.",
+     "right": true
+    },
+    {
+     "text": "The PDPC must hear of both within three days, because the parent is a Singapore company.",
+     "right": false,
+     "why_not": "A Singapore parent does not by itself trigger a report to the PDPC, and no PDPC deadline would delay CERT-In's."
+    },
+    {
+     "text": "India's new breach duty already binds Indian companies, and it covers loss of access as well as copying.",
+     "right": false,
+     "why_not": "That duty is due to start around 13 May 2027."
+    }
+   ],
+   "advice_a": "No. Report to CERT-In within six hours of noticing the incident, with what is known by then, and send the rest later.",
+   "advice_b": null,
+   "law": "The CERT-In Directions of April 2022 require companies to report listed incidents within six hours of noticing them or being told of them. The list includes ransomware and data breaches. CERT-In says incomplete information may be given first and added to later.",
+   "takeaway": "India already has a six-hour incident report.",
+   "note": "Report to CERT-In, India's cyber incident agency, within six hours of noticing the attack. That duty has applied since 2022 and does not depend on the new data protection Act ({1|CERT-In Directions 2022, para (ii)}). Ransomware and data breaches are both on the list of incidents to report ({2|Annexure I}). CERT-In's published answers can be read as narrower for ransomware on private systems, but they do not amend the list, so report either attack. You will not know everything in six hours. CERT-In says you may give what you have and add to it later ({3|CERT-In FAQs, question 30}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CERT-In Directions 2022 (India) para (ii)",
+     "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "CERT-In Directions 2022 (India), Annexure I",
+     "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf#page=5",
+     "kind": "notice"
+    },
+    {
+     "label": "CERT-In FAQs 2022 (India), question 30",
+     "url": "https://www.cert-in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf#page=15",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R040",
+    "R041",
+    "R042"
+   ],
+   "support": [
+    {
+     "quote": "shall mandatorily report cyber incidents as mentioned in Annexure I to CERT-In within 6 hours of noticing such incidents or being brought to notice about such incidents",
+     "from": "in_certin_directions_2022.txt"
+    },
+    {
+     "quote": "Malicious code attacks such as spreading of virus/worm/Trojan/Bots/ Spyware/Ransomware/Cryptominers",
+     "from": "in_certin_directions_2022.txt"
+    },
+    {
+     "quote": "The entities may provide information to the extent available at the time of reporting",
+     "from": "in_certin_faq_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiascope-03",
+   "pre": "A Singapore bank has customer calls handled by a company in Bengaluru under a written contract. In August 2027 it asks how much of India's data protection Act covers the call records of customers who are in",
+   "a": "Singapore",
+   "b": "India",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act protects Indian citizens only, so customers in Singapore are outside every part of it.",
+     "right": false,
+     "why_not": "The Act does not turn on citizenship, and the security duty still applies to these records."
+    },
+    {
+     "text": "An exemption covers people outside India whose data is processed there under a contract with someone abroad.",
+     "right": true
+    },
+    {
+     "text": "The exemption covers a bank's records only for customers who hold no Indian bank account.",
+     "right": false,
+     "why_not": "The exemption turns on where the customers are and on the contract, not on their accounts."
+    }
+   ],
+   "advice_a": "Most duties fall away for these records, but security does not. Keep the contract in place, require reasonable safeguards, and have Indian counsel confirm that the exemption fits.",
+   "advice_b": "Treat the whole Act as applying. Work through notice, consent or another basis, breach reporting and customers' rights with Indian counsel.",
+   "law": "Section 17(1)(d), due to start around 13 May 2027, lifts most of the Act where data of people not in India is processed under a contract between a person outside India and one based there. The duties of responsibility and security in sections 8(1) and 8(5) stay.",
+   "takeaway": "Offshore customers' data processed in India is mostly exempt, but not from security.",
+   "note": "For customers in Singapore, most of the Indian Act falls away, but keep strong security terms in your contract. The Act has an exemption for people outside India whose data is processed there under a contract between someone abroad and someone based in India ({1}). The duties to answer for the processing and to keep the data secure remain ({2}). For customers who are in India, the exemption does not help, so plan for the full Act from around 13 May 2027. In both cases, ask Indian counsel to confirm the position before you rely on it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 17(1)(d)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=11",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 17(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=11",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R035",
+    "R036",
+    "R016",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "pursuant to any contract entered into with any person outside the territory of India by any person based in India",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "except sub-sections (1) and (5) of section 8, and those of Chapter III and section 16 shall not apply where",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "by taking reasonable security safeguards to prevent personal data breach",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiascope-04",
+   "pre": "A Singapore insurer will have the claims of its Singapore customers processed in Chennai from August 2027 under a written contract. The work will be done by",
+   "a": "an unrelated Indian company",
+   "b": "the insurer's own Indian subsidiary",
+   "post": ". Can it look to the Indian Act's exemption for offshore customers' data?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act does not reach data first collected outside India, whoever processes it.",
+     "right": false,
+     "why_not": "The Act covers processing within India, which is why an exemption was needed."
+    },
+    {
+     "text": "Work inside one group is not processing by a separate person, so ownership never matters.",
+     "right": false,
+     "why_not": "The subsidiary is a separate company, and the exemption rests on a contract with it."
+    },
+    {
+     "text": "The exemption needs a contract between a person outside India and one based there, and a subsidiary can be the one based there.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, with either. Sign a written contract with whichever company does the work, keep reasonable security safeguards in it, and have Indian counsel confirm the exemption.",
+   "advice_b": null,
+   "law": "Section 17(1)(d) covers data of people not within India that any person based in India processes under a contract with any person outside India. It keeps the duties in sections 8(1) and 8(5).",
+   "takeaway": "A group company can use the offshore exemption, but only with a contract.",
+   "note": "You can look to the exemption with either company, so long as there is a written contract. It covers data of people outside India that any person based in India processes under a contract with a person outside India ({1}). Your subsidiary is a separate company, so sharing a parent neither helps nor harms. What often goes wrong inside a group is that nobody signs anything. Put a contract in place, and write security into it, because the duty to protect the data survives the exemption ({2}). Ask Indian counsel to confirm the details.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 17(1)(d)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=11",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 17(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=11",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R035",
+    "R036"
+   ],
+   "support": [
+    {
+     "quote": "pursuant to any contract entered into with any person outside the territory of India by any person based in India",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "except sub-sections (1) and (5) of section 8, and those of Chapter III and section 16 shall not apply where",
+     "from": "in_dpdp_act_2023.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiascope-05",
+   "pre": "The Indian branch of a Singapore language school takes enrolments on paper forms in September 2027. The forms are",
+   "a": "kept in a cabinet and never copied",
+   "b": "scanned into its student system",
+   "post": ". Does India's data protection Act apply to them?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act covers paper files too, but its duties begin only once there is an electronic copy.",
+     "right": false,
+     "why_not": "Paper that is never digitised is outside the whole Act."
+    },
+    {
+     "text": "The Act covers only data collected by a computer, and a scan counts as a new collection.",
+     "right": false,
+     "why_not": "The Act expressly covers data collected on paper and digitised later."
+    },
+    {
+     "text": "The Act covers digital data, including data taken on paper and digitised later.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not while they stay on paper. Keep them secure anyway, and look again before anyone scans or types them up.",
+   "advice_b": "Yes. Settle whether a permitted use or consent applies, give notice with any consent request, and bring the scans into the school's security and breach plans.",
+   "law": "From around 13 May 2027 the Act applies to processing in India of data collected in digital form, or collected on paper and digitised later. Forms that stay on paper are outside it.",
+   "takeaway": "In India, scanning a form brings it under the Act.",
+   "note": "The forms in the cabinet are outside India's data protection Act, but scanned forms are inside it. The Act covers processing in India of data collected in digital form, or collected on paper and digitised later ({1}). So the scan is the turning point. Before you scan, settle whether you rely on one of the uses the Act permits, such as data volunteered for enrolment, or on consent ({2}). If it is consent, give the required notice with your request. Even for the paper files, sensible security is worth having, because a later decision to type them up would bring them in.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 3(a)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=3",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 4(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=4",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R004",
+    "R007",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "in non-digital form and digitised subsequently",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiascope-06",
+   "pre": "A Singapore recruiter will sell career services to engineers in India. In June 2027 it builds a contact list from",
+   "a": "profiles the engineers themselves posted openly",
+   "b": "a list a data broker built from private sources and published",
+   "post": ". Does India's data protection Act apply to those details?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exclusion is for data that the person herself, or someone under a legal duty, has made public.",
+     "right": true
+    },
+    {
+     "text": "Career details become personal data only when someone other than the engineer writes them down.",
+     "right": false,
+     "why_not": "They are personal data either way; the exclusion depends on who made them public."
+    },
+    {
+     "text": "Published lists are covered because Indian law requires every data broker to register before publishing.",
+     "right": false,
+     "why_not": "The Act turns on who made the data public, not on registration."
+    }
+   ],
+   "advice_a": "No, so far as the engineers posted the details themselves. Keep a record of the source, and treat anything added from elsewhere as covered.",
+   "advice_b": "Yes. Get the engineers' consent or find another permitted basis before using the list, or choose a different source.",
+   "law": "From around 13 May 2027 the Act reaches a company outside India that offers services to people in India. It does not apply to personal data made public by the person herself, or by someone with a legal duty in India to make it public.",
+   "takeaway": "Ask who made the data public, not whether it is public.",
+   "note": "You can use profiles the engineers posted openly themselves without the Act applying to those details, but keep a record of where each came from. From around 13 May 2027 the Act will reach you, because you will be offering services to people in India ({1}). It leaves out personal data that the person herself made public, or that someone was legally bound to publish ({2}). A broker's decision to publish private details does neither, even if anyone can download the list. For that list, get consent or find another basis the Act permits, or use a different source.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Act (India) s 3(b)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=3",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 3(c)(ii)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=4",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R005",
+    "R006",
+    "R007",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "if such processing is in connection with any activity related to offering of goods or services to Data Principals within the territory of India",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "personal data that is made or caused to be made publicly available",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-indiascope-07",
+   "pre": "A Singapore games company will have",
+   "a": "40,000",
+   "b": "40 million",
+   "post": " registered players in India by July 2027. The Indian Government has not notified it, or any class it belongs to, as a significant data fiduciary. Must it appoint a data protection officer based in India?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The company's Singapore officer meets the duty, wherever the players are.",
+     "right": false,
+     "why_not": "An officer appointed under this duty must be based in India."
+    },
+    {
+     "text": "An officer is needed only by companies that have an office in India, not by those that merely have players there.",
+     "right": false,
+     "why_not": "The Act sets no such condition. The duty follows notification."
+    },
+    {
+     "text": "That duty falls on significant data fiduciaries, and only a Government notification makes a company one.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not on these facts. Publish a contact who can answer players' questions, and watch for a notification that names the company or its class.",
+   "advice_b": null,
+   "law": "Under section 10 of the Act, due to start around 13 May 2027, the Government may notify a company or class as significant data fiduciaries, on factors that include the volume and sensitivity of the data. Only they must appoint an officer based in India. Everyone else must publish a contact.",
+   "takeaway": "In India, size alone does not trigger the officer duty. A notification does.",
+   "note": "You do not have to appoint an officer in India on these facts, but publish the contact details of someone who can answer players' questions ({1}). The duty to have an officer based in India falls on companies that the Government has notified as significant data fiduciaries ({2}). Volume is one of the factors it weighs ({3}), so 40 million players make a notification likelier. For this duty, though, the number alone does nothing. Size can matter elsewhere, because the rules set deletion periods for gaming platforms with several million registered users in India. These duties are due to start around 13 May 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "DPDP Rules 2025 (India) rule 9",
+     "url": "https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=27",
+     "kind": "regulations"
+    },
+    {
+     "label": "DPDP Act (India) s 10(2)(a)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=9",
+     "kind": "act"
+    },
+    {
+     "label": "DPDP Act (India) s 10(1)",
+     "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf#page=8",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R028",
+    "R027",
+    "R026",
+    "R001"
+   ],
+   "support": [
+    {
+     "quote": "the business contact information of the Data Protection Officer, if applicable, or a person who is able to answer on behalf of the Data Fiduciary",
+     "from": "in_dpdp_rules_2025.txt"
+    },
+    {
+     "quote": "be an individual responsible to the Board of Directors or similar governing body of the Significant Data Fiduciary",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "The Central Government may notify any Data Fiduciary or class of Data Fiduciaries as Significant Data Fiduciary",
+     "from": "in_dpdp_act_2023.txt"
+    },
+    {
+     "quote": "eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5",
+     "from": "in_dpdp_commencement_gsr843.txt"
+    }
+   ]
+  }
+ ]
+}

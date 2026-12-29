@@ -1,0 +1,427 @@
+{
+ "topic": "filing",
+ "title": "Filing and priority",
+ "blurb": "Filing dates, overseas filings, partial objections and Madrid.",
+ "questions": [
+  {
+   "id": "trademarks-filing-01",
+   "pre": "A drinks company sends IPOS a complete trade mark application on 3 March. A rival files for a similar name on 5 March. The company's application fee was",
+   "a": "paid on 3 March",
+   "b": "paid on 7 March",
+   "post": ". No fee was treated as paid earlier. Does the company have the earlier application date?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The application date is the earliest day on which the contents and the fees are all in.",
+     "right": true
+    },
+    {
+     "text": "An unpaid form is cancelled overnight, so the company has to send a new form on the day it pays.",
+     "right": false,
+     "why_not": "The form is not cancelled. The date simply moves to the day on which everything, including the fee, is in."
+    },
+    {
+     "text": "Between two pending applications, IPOS always prefers the company that paid its fee first.",
+     "right": false,
+     "why_not": "There is no separate race to pay. Payment matters because it is one part of fixing the application date."
+    }
+   ],
+   "advice_a": "Yes. The date is 3 March, before the rival. Keep the payment record with the application.",
+   "advice_b": "No. The date is 7 March, after the rival. Check at once whether you can claim priority from an earlier filing overseas.",
+   "law": "The application date is the earliest date on which the application has all the required contents and all the fees payable have been paid or are treated by the Registrar as paid.",
+   "takeaway": "No fee, no filing date.",
+   "note": "Your place in the queue is fixed by the later of two things: complete papers and paid fees. If the fee went in on 3 March with the form, that is your date and you are ahead of the rival. If it was paid only on 7 March, your date is 7 March, even though the form arrived earlier, and the rival's 5 March application comes first ({1}). In that case, check whether you filed the same mark overseas first, because that may give you an earlier priority date. From now on, pay on the day you file.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 5(4)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B003",
+    "B002"
+   ],
+   "support": [
+    {
+     "quote": "all the fees payable under subsection (3)",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-filing-02",
+   "pre": "A skincare company made its first application for a new mark in Japan, a Convention country, and was given a filing date. Five months later it files in Singapore for the same goods and claims that date. By then the Japanese application",
+   "a": "has been refused",
+   "b": "is still pending",
+   "post": ". Can it claim priority from the Japanese date?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Priority from Japan depends on a separate agreement signed by the two companies' lawyers.",
+     "right": false,
+     "why_not": "No agreement is needed. The Act gives the right to a person who filed first in a Convention country."
+    },
+    {
+     "text": "Singapore accepts any overseas filing made in the same calendar year as the application here.",
+     "right": false,
+     "why_not": "The limit is six months from the first filing, not a calendar year."
+    },
+    {
+     "text": "What matters is that the first filing was enough to fix a date, not what became of it afterwards.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Claim priority when you file here and give the details of the Japanese application. File before the six months run out.",
+   "advice_b": null,
+   "law": "A person who files here within six months of its first application in a Convention country may claim priority from that date. A filing adequate to establish its date counts, whatever later becomes of the application.",
+   "takeaway": "A refused first filing still gives you its date.",
+   "note": "You can claim the Japanese date even if Japan has refused the mark. The Act looks at whether the first filing was enough to establish its date, whatever later happens to it ({1}). You are also in time, because you have six months from that first filing to apply here ({2|the Act s 10(1)}). Make the claim when you file and have the Japanese details ready. The refusal may be a warning, though. The same objection could be raised here, so find out why it was refused before you spend money on the brand.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 10(5)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B035",
+    "B034"
+   ],
+   "support": [
+    {
+     "quote": "whatever may be the subsequent fate of the application.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "within 6 months after the date on which the first Convention application is filed",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-filing-03",
+   "pre": "A coffee chain applies to register its name for coffee. Its adviser suggests adding cosmetics to the list of goods. The chain",
+   "a": "has a real plan to sell a cosmetics range",
+   "b": "only wants to stop others using the name",
+   "post": ". Should cosmetics go on the list?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A company may list new goods only if it has a signed business plan for them.",
+     "right": false,
+     "why_not": "The Act asks for an honest intention, not a document. A plan is useful as proof of that intention."
+    },
+    {
+     "text": "The applicant must be using the mark for the goods or honestly intend to do so.",
+     "right": true
+    },
+    {
+     "text": "A registration held only to block others lapses as soon as another trader asks to use the name.",
+     "right": false,
+     "why_not": "It does not lapse on request. The difficulty comes at filing, when the company must state an intention it does not have."
+    }
+   ],
+   "advice_a": "Yes. State your intention to use the mark for cosmetics, and keep the business plan on file as proof.",
+   "advice_b": "No. Leave cosmetics out. You would have to state an intention to use the mark for them, and you do not have one.",
+   "law": "An application must state that the mark is being used for the listed goods or services, by the applicant or with its consent, or that the applicant has a bona fide intention that it should be so used.",
+   "takeaway": "List what you sell or honestly plan to sell.",
+   "note": "List cosmetics only if you really plan to sell them. The form requires you to state that the mark is in use for the goods, or that you have a bona fide intention to use it for them ({1|Trade Marks Act s 5(2)(e)}). If the aim is only to block others, you cannot honestly state that. An application made in bad faith can also be refused ({2|the Act s 7(6)}). How far a wide list alone amounts to bad faith is not settled in Singapore, so the safe course is to leave out what you do not plan to sell.",
+   "position": "cautious",
+   "open_note": "No Singapore court decision was found that settles exactly when an overly wide list of goods amounts to bad faith. The advice takes the safe course of listing only goods the applicant uses or plans to use the mark for.",
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 5(2)(e)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 7(6)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B001",
+    "B008"
+   ],
+   "support": [
+    {
+     "quote": "that the applicant has a bona fide intention that the trade mark should be so used.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "A trade mark must not be registered if or to the extent that the application is made in bad faith.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-filing-04",
+   "pre": "IPOS objects to a furniture maker's application. The maker misses the deadline for its reply. The objection was to",
+   "a": "all of the goods listed",
+   "b": "the lamps only, and not the chairs or tables",
+   "post": ". Does any part of the application go ahead anyway?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Missing the deadline ends only the part of the application that was under objection.",
+     "right": true
+    },
+    {
+     "text": "IPOS must split the list into separate applications when it objects.",
+     "right": false,
+     "why_not": "IPOS does not have to divide the application. The Act lets the unobjectionable goods go on in the same one."
+    },
+    {
+     "text": "IPOS drops an objection that covers only part of a list if nobody replies to it in time.",
+     "right": false,
+     "why_not": "The objection stands and the lamps are lost. The chairs and tables go on because nothing was wrong with them."
+    }
+   ],
+   "advice_a": "No. The whole application is treated as withdrawn. Within two months you can still ask IPOS to continue, if you send the missing response with the request.",
+   "advice_b": "Yes. The chairs and tables go on to acceptance, and only the lamps are treated as withdrawn. You have two months to ask IPOS to continue with the lamps.",
+   "law": "Since 26 May 2022, if an applicant does not respond in time, the application is treated as withdrawn only for the goods that do not meet the requirements. The Registrar must accept it for the rest. Continued processing may be requested within two months.",
+   "takeaway": "Silence now loses only the goods objected to.",
+   "note": "The chairs and tables survive if IPOS objected only to the lamps. Since May 2022, silence costs you only the goods that did not meet the requirements, and IPOS must accept the rest ({1}). If the objection was to the whole list, the whole application is treated as withdrawn. Either way there is a short second chance: you can ask IPOS to continue processing within two months, as long as you send the missing response with the request ({2|Trade Marks Rules r 77AA}). If you still want the lamps, or the whole application, do that now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 12(5)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr12-#pr12-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Rules r 77AA(3)",
+     "url": "https://sso.agc.gov.sg/SL/TMA1998-R1?ProvIds=pr77AA-#pr77AA-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "B036",
+    "B038",
+    "B037"
+   ],
+   "support": [
+    {
+     "quote": "is treated as withdrawn, but the Registrar must accept the application in relation to those goods and services for which registration is sought and the requirements for registration have been met.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "the request is made within 2 months starting on the date the application is treated as withdrawn",
+     "from": "tm_rules.txt"
+    },
+    {
+     "quote": "If, within 4 months after the date of the written notice of the Registrar, the applicant fails to",
+     "from": "tm_rules.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-filing-05",
+   "pre": "A noodle bar wants to update the logo on its registered mark, which contains neither its name nor its address. The new version would",
+   "a": "add a small chilli to the bowl",
+   "b": "replace the bowl with a wok",
+   "post": ". Can it change the registered mark to match?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Changes to a registered logo are allowed only at the time of renewal, on payment of a higher fee.",
+     "right": false,
+     "why_not": "Renewal does not help. The Act bars alteration during registration and on renewal."
+    },
+    {
+     "text": "A new version is protected once it has been used for three months.",
+     "right": false,
+     "why_not": "Using a new version does not amend the register, for any period of use."
+    },
+    {
+     "text": "Only the owner's name or address inside a mark can be changed after registration.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. File a new application for the new logo. Keep the old registration, and keep using the old logo unless the new one leaves its distinctive character unchanged.",
+   "advice_b": null,
+   "law": "A registered mark must not be altered, during registration or on renewal. The one exception covers the owner's name or address in the mark, where the change does not substantially affect the mark's identity.",
+   "takeaway": "A new logo needs a new application.",
+   "note": "You cannot change the registered logo, even by adding one small chilli. A registered mark must not be altered while it is registered or when you renew it ({1}). The only exception is for the owner's name or address inside the mark, and your logo has neither ({2|the Act s 20(2)}). File a fresh application for the new version before you launch it. Do not drop the old one straight away: if you stop using it, it may in time be open to removal for non-use, unless the new version keeps the old logo's distinctive character ({3|the Act s 22(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 20(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 20(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 22(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B039",
+    "B040",
+    "B054"
+   ],
+   "support": [
+    {
+     "quote": "a registered trade mark must not be altered in the register, either during the period of registration or on renewal.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "the alteration is limited to alteration of that name or address and does not substantially affect the identity of the mark.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "use of a trade mark includes use in a form differing in elements which do not alter the distinctive character of the mark in the form in which it was registered",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-filing-06",
+   "pre": "A gym files to register its name, and a rival opens under the same name the next month. The gym wants to sue the rival for trade mark infringement today. Its mark has",
+   "a": "now been registered",
+   "b": "been published but is not yet registered",
+   "post": ". Can it start the claim today?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An owner can claim only for what a rival does after the date on which the mark is registered.",
+     "right": false,
+     "why_not": "Once the mark is registered, rights date back to the application. The bar is only on starting the claim early."
+    },
+    {
+     "text": "Rights date back to the filing, but no claim can start until the mark is actually registered.",
+     "right": true
+    },
+    {
+     "text": "Publication allows a claim only if the owner has first sent the rival a copy of the published notice.",
+     "right": false,
+     "why_not": "Publication never opens the door to a claim, whatever has been sent. Only actual registration does."
+    }
+   ],
+   "advice_a": "Yes. Sue now, and claim for the rival's use since your application date, because your rights date back to then.",
+   "advice_b": "No. Wait until the mark is registered, then claim back to the application date. If you cannot wait, consider passing off, which needs goodwill.",
+   "law": "A registered mark takes effect from its application date, and the owner's rights run from then. But no infringement proceedings may begin before the date on which the mark is in fact registered.",
+   "takeaway": "Register first, then sue for the time since filing.",
+   "note": "If the mark is already registered, you can sue today. If it has only been published, you have to wait, because no infringement claim may be started before the mark is in fact registered ({1}). Waiting does not cost you the earlier period. Once registered, the mark is treated as registered from the date you applied ({2|the Act s 15(2)}), so the claim can cover what the rival has done since then. Save photographs, menus and price lists now. If you need to act sooner and customers already know you by the name, consider a claim in passing off.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 26(4)(a)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr26-#pr26-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 15(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B041",
+    "B043",
+    "B042"
+   ],
+   "support": [
+    {
+     "quote": "no infringement proceedings may be begun before the date on which the trade mark is in fact registered",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "A trade mark when registered is registered as of the date of the application for registration, and that date is deemed for the purposes of this Act to be the date of registration.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "The rights accrue to the proprietor as from the date of registration of the trade mark, except that",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-filing-07",
+   "pre": "A Singapore company gets an international registration under the Madrid system, based on its Singapore application. Two years later that application ends for good, because",
+   "a": "IPOS finally refuses it",
+   "b": "the company withdraws it",
+   "post": ". Is the international registration at risk?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "For five years the international registration falls with the application it was built on.",
+     "right": true
+    },
+    {
+     "text": "International registrations must be confirmed by each country again after two years.",
+     "right": false,
+     "why_not": "There is no such confirmation. The risk comes from losing the basic application within five years."
+    },
+    {
+     "text": "An international registration lasts only as long as the company keeps selling in Singapore.",
+     "right": false,
+     "why_not": "Sales in Singapore are not the test. The link is to the basic application or registration."
+    }
+   ],
+   "advice_a": "Yes. Expect it to be cancelled for the same goods. Ask local advisers at once whether it can be turned into national applications in the countries that matter.",
+   "advice_b": null,
+   "law": "If the basic application is finally refused, or withdrawn at the applicant's request, within five years of the international registration, the Registrar must notify the International Bureau and ask it to cancel the registration for those goods.",
+   "takeaway": "For five years, protect the home filing.",
+   "note": "The international registration is at risk whether IPOS refused the home application or you withdrew it. For the first five years it stands or falls with the Singapore application underneath it. If that application is lost, IPOS must ask the International Bureau to cancel the international registration for those goods ({1|International Registration Rules r 28(1)(b)}). That covers a final refusal ({2|r 28(2)(a)}) and your own withdrawal ({3|r 28(2)(c)}). Take local advice quickly on whether you can convert to national applications abroad. In future, do not drop the home filing in those five years without checking what rests on it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks (International Registration) Rules r 28(1)(b)",
+     "url": "https://sso.agc.gov.sg/SL/TMA1998-R3?ProvIds=pr28-#pr28-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Trade Marks (International Registration) Rules r 28(2)(a)",
+     "url": "https://sso.agc.gov.sg/SL/TMA1998-R3?ProvIds=pr28-#pr28-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Trade Marks (International Registration) Rules r 28(2)(c)",
+     "url": "https://sso.agc.gov.sg/SL/TMA1998-R3?ProvIds=pr28-#pr28-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "B046",
+    "B044",
+    "B045"
+   ],
+   "support": [
+    {
+     "quote": "request the International Bureau to cancel the international registration as regards those goods or services covered by the international application in respect of which the basic application or basic registration has ceased to subsist by reason of that event.",
+     "from": "tm_intl_rules.txt"
+    },
+    {
+     "quote": "before the expiry of the period of 5 years after the date of the international registration, the Registrar",
+     "from": "tm_intl_rules.txt"
+    },
+    {
+     "quote": "the basic application is withdrawn, or is restricted as regards goods or services covered by the international registration, as a result of a request by the applicant made",
+     "from": "tm_intl_rules.txt"
+    }
+   ]
+  }
+ ]
+}

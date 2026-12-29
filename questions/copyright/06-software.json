@@ -1,0 +1,526 @@
+{
+ "topic": "software",
+ "title": "Software and digital locks",
+ "blurb": "Back-ups, decompiling, testing, staff downloads and getting round technical protection.",
+ "questions": [
+  {
+   "id": "copyright-software-01",
+   "pre": "A company bought a copy of a design program on disc. The licence allows use on one computer and bans all copying. The company wants to make a second copy of the disc",
+   "a": "to keep in a safe, for use only if the first is lost",
+   "b": "to install the program on a second computer",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The licence limits the number of computers, and says nothing that would affect a disc in a safe.",
+     "right": false,
+     "why_not": "The licence bans all copying. The back-up is allowed because the Act overrides that ban."
+    },
+    {
+     "text": "The Act protects a spare copy kept only for use if the first is lost, not a copy for extra users.",
+     "right": true
+    },
+    {
+     "text": "A disc in a safe is not a copy in law, because nobody uses it.",
+     "right": false,
+     "why_not": "Making the disc is copying. It is allowed because the Act permits a back-up."
+    }
+   ],
+   "advice_a": "Make the back-up copy and lock it away. The licence cannot prevent that.",
+   "advice_b": "Do not install the program on the second computer. Buy another licence first.",
+   "law": "The owner of a copy of a program may copy it only for use if that copy is lost, destroyed or cannot be used. The source must not be an infringing copy. A contract term is void to the extent that it restricts this. Other copying needs a licence or another permitted use.",
+   "takeaway": "A back-up copy is for replacing the first, not for a second user.",
+   "note": "The Act lets the owner of a copy of a program make another only for use if the first is lost, destroyed or cannot be used ({1|section 237(2)(b)}). Your licence cannot take that away ({2|section 187(1)(b)}). A copy for the safe fits the rule. A copy for a second computer does not, so buy another licence first. A separate rule covers copies that are an essential step in running a program ({3|section 238(2)}), but whether it reaches a second computer is not settled.",
+   "position": "cautious",
+   "open_note": "The Act also permits an owner's copy that is an essential step in using a program with a machine. How that applies to a second computer beyond the licence is not settled.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 237(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr237-#pr237-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 187(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr187-#pr187-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 238(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr238-#pr238-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P041",
+    "P036",
+    "P042",
+    "P034"
+   ],
+   "support": [
+    {
+     "quote": "only for the purpose of being used by or on behalf of the owner if that copy is lost, destroyed or cannot be used.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(b) Division 7 (computer programs); (c) Division 8 (computational data analysis)",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "creating the copy or adaptation is an essential step in using the compilation or program with a machine",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Any contract term is void to the extent that it purports, directly or indirectly, to exclude or restrict any permitted use under any provision in",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-software-02",
+   "pre": "A company is a licensed user of an accounting program. It has asked for details of how other software can connect to the program, but the supplier refuses to give them. The company wants to decompile only the parts that it needs, in order to write",
+   "a": "an add-on that works with the accounting program",
+   "b": "a replacement with substantially similar code",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Decompiling is allowed if the result will help the supplier to sell more of its own program.",
+     "right": false,
+     "why_not": "The supplier's benefit is irrelevant. The Act looks at the purpose and at similarity of expression."
+    },
+    {
+     "text": "Decompiling is allowed to make an independent program work with others, not to reproduce the program.",
+     "right": true
+    },
+    {
+     "text": "A company that plans to compete with a program is no longer a lawful user of it.",
+     "right": false,
+     "why_not": "A lawful user is anyone with a right to use the program. It is the purpose that fails."
+    }
+   ],
+   "advice_a": "Go ahead, but decompile no more than you need for the add-on. Use the information for nothing else, and share it only where that is necessary for the same purpose.",
+   "advice_b": "Do not decompile the program for this purpose. Design the replacement independently.",
+   "law": "A lawful user may decompile a program if that is necessary to get information, not otherwise readily available, for creating an independent program that can operate with it or another program. The user may do no more than that purpose needs, share the information only where necessary, and not use it for a program substantially similar in expression.",
+   "takeaway": "You may decompile to make programs work together, not to copy one.",
+   "note": "You may decompile to build the add-on, but not to copy the program. The Act allows a lawful user to decompile where that is necessary to create an independent program that can operate with the original ({1|section 239(2)(c)}). The information must not be readily available elsewhere ({2|section 239(2)(d)}), and the supplier's refusal helps you to show that. Take only what you need and use it for nothing else. A replacement with substantially similar code is expressly ruled out ({3|section 239(2)(h)}), so design that one independently.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 239(2)(c)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr239-#pr239-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 239(2)(d)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr239-#pr239-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 239(2)(h)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr239-#pr239-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P043",
+    "P044",
+    "P045",
+    "P047"
+   ],
+   "support": [
+    {
+     "quote": "the decompiling is necessary to obtain the information needed for the purpose of creating an independent computer program that can be operated with the decompiled program or another computer program",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the information needed for that purpose is not otherwise readily available to X",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "X does not use the information obtained from decompiling to create a computer program that is substantially similar in its expression to the decompiled program",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person is a “lawful user” of a computer program if the person has a right to use the program",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-software-03",
+   "pre": "A company holds a licence to run a payroll program. While running it in the ordinary way, it wants to study how the program behaves and work out the ideas behind it, before designing its own. The licence",
+   "a": "says nothing about studying the program",
+   "b": "forbids any study or testing of the program",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A licence cannot stop a lawful user from studying a program while running it as the licence allows.",
+     "right": true
+    },
+    {
+     "text": "Ideas are free for everyone, so a user may open up and copy any program's code in order to find them.",
+     "right": false,
+     "why_not": "Observing a running program is permitted. Copying or decompiling the code has separate conditions."
+    },
+    {
+     "text": "A ban in a software licence is void unless the customer negotiated it line by line.",
+     "right": false,
+     "why_not": "For these uses the ban is void even if it was negotiated."
+    }
+   ],
+   "advice_a": "Go ahead and study the program while you run it as your licence allows. Do not copy or decompile its code without separate advice.",
+   "advice_b": null,
+   "law": "A lawful user may observe, study or test how a program functions to work out its underlying ideas and principles. The user must do so while loading, displaying, running, transmitting or storing it as entitled. A contract term is void to the extent that it restricts this.",
+   "takeaway": "You may study a program that you are entitled to run, whatever the licence says.",
+   "note": "Go ahead and study the program as you run it, even if the licence forbids it. The Act lets a lawful user observe, study or test a program to work out the ideas behind it, while running it in a way that the user is entitled to ({1|section 240(2)}). A term that restricts this is void to that extent ({2|section 187(1)(b)}). Your licence makes you a lawful user ({3|section 242}). Stay within its limits when you run the program. Copying the code or decompiling it is a different matter with its own conditions, so take advice before you do either.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 240(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr240-#pr240-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 187(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr187-#pr187-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 242",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr242-#pr242-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P046",
+    "P036",
+    "P047",
+    "P034"
+   ],
+   "support": [
+    {
+     "quote": "to determine the ideas and principles that underlie any element of the program; and (ii) while X is performing any act of loading, displaying, running, transmitting or storing the program that X is entitled to do.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(b) Division 7 (computer programs); (c) Division 8 (computational data analysis)",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person is a “lawful user” of a computer program if the person has a right to use the program",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Any contract term is void to the extent that it purports, directly or indirectly, to exclude or restrict any permitted use under any provision in",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-software-04",
+   "pre": "An engineer installed unlicensed design software on an unsecured company laptop, to improve his skills for his job. Nobody supervised how he used the laptop. The software's owner has now written to the company, which has",
+   "a": "a written policy that bans unlicensed software",
+   "b": "no policy on unlicensed software",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The engineer alone copied the software, so the company cannot be liable whatever its policy says.",
+     "right": false,
+     "why_not": "The High Court held an employer vicariously liable on similar facts."
+    },
+    {
+     "text": "Companies are always liable for anything that is found on a laptop that belongs to them.",
+     "right": false,
+     "why_not": "Liability needs a sufficient connection between the employment and the infringement. Owning the laptop is not enough."
+    },
+    {
+     "text": "An employer can be liable for infringement that is closely connected with the job, even if it banned the conduct.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat the company as exposed. Stop all use at once, but keep the laptop as it is and record what was used before you remove anything. Then prepare to negotiate, and tighten control of company laptops.",
+   "advice_b": null,
+   "law": "The High Court has held, under the earlier Act, that vicarious liability can apply to copyright infringement. An employer was liable for an employee's unlicensed installation where lax supervision gave him the opportunity and the employer stood to benefit. Its anti-piracy policy counted against additional damages but did not prevent liability.",
+   "takeaway": "A policy that nobody enforces will not keep the company out of the claim.",
+   "note": "Treat the company as exposed, with or without a policy. The High Court has held that an employer can be vicariously liable for an employee's copyright infringement ({1|Siemens at [35]}). On similar facts, lax supervision gave the employee his opportunity ({2|at [38]}), and the employer stood to benefit from his better skills ({3|at [40]}). The company there had an anti-piracy policy. It counted against additional damages ({4|at [74]}), but the company was still liable. Stop all use, but record what was used before you remove anything ({5|at [59]}). Then prepare to negotiate, and secure your laptops.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Siemens [2023] SGHC 50 at [35]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_50",
+     "kind": "case"
+    },
+    {
+     "label": "Siemens [2023] SGHC 50 at [38]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_50",
+     "kind": "case"
+    },
+    {
+     "label": "Siemens [2023] SGHC 50 at [40]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_50",
+     "kind": "case"
+    },
+    {
+     "label": "Siemens [2023] SGHC 50 at [74]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_50",
+     "kind": "case"
+    },
+    {
+     "label": "Siemens [2023] SGHC 50 at [59]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_50",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P126",
+    "P130",
+    "P129",
+    "P127",
+    "P128"
+   ],
+   "support": [
+    {
+     "quote": "the doctrine of vicarious liability, as it has developed in our local jurisprudence, may be extended to copyright infringement.",
+     "from": "2023_SGHC_50.txt"
+    },
+    {
+     "quote": "lax supervision of Mr Win afforded him the latitude and opportunity to commit the infringing acts.",
+     "from": "2023_SGHC_50.txt"
+    },
+    {
+     "quote": "the Defendant stood to benefit from the infringing acts",
+     "from": "2023_SGHC_50.txt"
+    },
+    {
+     "quote": "despite some lapses in implementation, it did have an anti-piracy policy in place.",
+     "from": "2023_SGHC_50.txt"
+    },
+    {
+     "quote": "rushed to uninstall the unauthorised NX Software without first establishing the extent of Mr Win’s misuse.",
+     "from": "2023_SGHC_50.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-software-05",
+   "pre": "A company bought an electronic manual. The publisher has protected the file with a lock, and the company's IT team knows how to defeat it. The publisher has not agreed. The lock",
+   "a": "stops anyone from opening the file without a code",
+   "b": "lets anyone open the file, but blocks printing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a lock that uses a code counts as a technological measure under the Act.",
+     "right": false,
+     "why_not": "Locks that limit copying count too. The ban on dealing in tools and services covers both kinds."
+    },
+    {
+     "text": "The Act forbids getting round a lock on access, but has no such ban for a lock that only limits copying.",
+     "right": true
+    },
+    {
+     "text": "A lock on opening a file is stronger, and the Act protects only the stronger kind of lock.",
+     "right": false,
+     "why_not": "Strength is not the difference. What matters is whether the lock controls access or only limits copying."
+    }
+   ],
+   "advice_a": "Do not defeat the lock. Ask the publisher for the code or a version that you can open.",
+   "advice_b": "Defeating the lock is not itself banned. Before you print, though, check that the licence or a permitted use allows the copying.",
+   "law": "The Act prohibits a person from circumventing an access control measure without the rights owner's authority. There is no matching ban for a measure that only prevents or limits infringing acts, but the copying itself may still infringe. Dealing in circumvention tools or services is prohibited for both kinds.",
+   "takeaway": "Ask what the lock controls: opening the work, or copying it.",
+   "note": "What the lock controls decides this. An access control measure is one that controls access to the work ({1|section 423}), and the Act prohibits getting round it ({2|section 425(1)}). If the lock stops the file from being opened, leave it alone and ask the publisher for the code. If the file opens freely and only printing is blocked, that prohibition does not apply. You still need a licence or a permitted use to print, because printing makes a copy. Do not supply tools or services for defeating locks to anyone, since that has its own prohibition ({3|section 426(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 423",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr423-#pr423-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 425(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr425-#pr425-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 426(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr426-#pr426-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P094",
+    "P096",
+    "P098",
+    "P095"
+   ],
+   "support": [
+    {
+     "quote": "in the normal course of its operation, effectively controls access to a protected copy",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person infringes this section if the person circumvents an access control measure.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person infringes this section if the person deals (wilfully or otherwise) in a circumventing device.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "effectively prevents or limits the doing of any act that constitutes a rights infringement",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-software-06",
+   "pre": "A security consultant wants to get past an access lock on a program that runs on another company's server. Her only aim is to find security flaws, in good faith. She will copy nothing. She",
+   "a": "has the server owner's written permission",
+   "b": "plans to tell the server owner after she has finished",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Telling the owner afterwards would leave it no time to repair the flaw before others found it.",
+     "right": false,
+     "why_not": "The time for repairs is not the test. The act must be done with the owner's authority."
+    },
+    {
+     "text": "Written permission makes her the server owner's employee, and only employees may run these tests.",
+     "right": false,
+     "why_not": "The exception is not limited to employees. She needs the computer owner's authority."
+    },
+    {
+     "text": "The exception needs the computer owner's authority, and needs it first.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead within the terms of the permission. Keep to security testing, and do nothing that infringes copyright or breaks another law.",
+   "advice_b": "Do not start the test. Get the server owner's written permission first.",
+   "law": "A person may circumvent an access control measure for the sole purpose of testing, investigating or correcting a computer's security flaw. The act must be in good faith, authorised by the computer's owner, not infringe rights in the protected copy, and not violate any other written law.",
+   "takeaway": "Get the computer owner's permission before the test, not after it.",
+   "note": "Do not touch the lock until the server's owner has agreed. The Act lets a person get past an access lock for the sole purpose of testing for security flaws ({1|section 433(1)(a)}). The conditions are strict. The work must be done in good faith and with the computer owner's authority, must not infringe copyright in the program, and must not break any other law ({2|section 433(1)}). Telling the owner afterwards does not meet that test, however useful the report is. Get written permission that describes the systems and methods, and stay within it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 433(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr433-#pr433-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 433(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr433-#pr433-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P100",
+    "P099",
+    "P096"
+   ],
+   "support": [
+    {
+     "quote": "the act is done for the sole purpose of testing, investigating or correcting a security flaw or vulnerability of a computer",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the act is done by or with the authority of the owner of the computer; (d) the act is not a rights infringement in relation to the protected copy; and (e) the act does not violate any written law other than this Act.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person infringes this section if the person circumvents an access control measure.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-software-07",
+   "pre": "An online shop sells a small device. Its only real use is to defeat the locks that control access to copyright games, and the games' owners have not agreed to its sale. The device's box",
+   "a": "says 'for lawful use only'",
+   "b": "carries no warning at all",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The shop is liable only if it wrote the advertising for the device itself.",
+     "right": false,
+     "why_not": "Who wrote the advertising can affect whether the dealing was wilful. It does not decide whether the dealing is prohibited."
+    },
+    {
+     "text": "The shop is liable only if a customer has in fact used the device to copy a game.",
+     "right": false,
+     "why_not": "Dealing in the device is itself prohibited. No use by a customer needs to be shown."
+    },
+    {
+     "text": "What counts is what the device is really for, not what its box says.",
+     "right": true
+    }
+   ],
+   "advice_a": "Stop selling the device, whatever the box says, and set aside the remaining stock. Carrying on for profit, now that you know what it is for, could be an offence.",
+   "advice_b": null,
+   "law": "A person must not deal, without the rights owner's authority, in a device with only a limited commercially significant purpose other than circumventing a technological measure. The ban applies whether or not the dealing is wilful. If it is proved not to be wilful, damages are ruled out but an injunction is not. Wilful dealing for gain is an offence.",
+   "takeaway": "A disclaimer on the box does not change what the device does.",
+   "note": "Stop selling the device. The Act prohibits dealing in a device that has only a limited commercially significant use other than getting round a technological lock ({1|section 426(2)(b)}). On your description, this device has no other real use. Words such as 'for lawful use only' do not change that. The ban applies whether or not the dealing is wilful ({2|section 426(1)}). If you prove that it was not wilful, damages are not available ({3|section 438(2)}), but an injunction is. Dealing in such devices wilfully and for gain is an offence ({4|section 439(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 426(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr426-#pr426-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 426(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr426-#pr426-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 438(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr438-#pr438-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 439(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr439-#pr439-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P097",
+    "P098",
+    "P101",
+    "P102",
+    "P094"
+   ],
+   "support": [
+    {
+     "quote": "has only a limited commercially significant purpose or use other than to circumvent the technological measure",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person infringes this section if the person deals (wilfully or otherwise) in a circumventing device.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "are not available against a defendant who deals in a circumventing device or service if it is proved that the dealing is not wilful.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "wilfully deals in a circumventing device or service; (b) the person does so to obtain a commercial advantage or private financial gain",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "in the normal course of its operation, effectively controls access to a protected copy",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  }
+ ]
+}

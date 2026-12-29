@@ -1,0 +1,416 @@
+{
+ "topic": "restraints",
+ "title": "Bans on competing",
+ "blurb": "Non-compete and non-solicitation clauses that sit beside a duty of confidence.",
+ "questions": [
+  {
+   "id": "confidence-restraints-01",
+   "pre": "An insurer's contract with its head of sales has a confidentiality clause and a 12-month ban on joining competitors. She resigns. The insurer says that the ban protects",
+   "a": "only its confidential information",
+   "b": "its confidential information and her ties with key clients",
+   "post": ". Does the ban protect a legitimate interest?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The confidentiality clause already covers the information, so the ban must protect something more.",
+     "right": true
+    },
+    {
+     "text": "Confidential information can never be a legitimate interest for a ban on competing.",
+     "right": false,
+     "why_not": "It can be one. The difficulty is that another clause already protects it."
+    },
+    {
+     "text": "Client ties count because insurance is a regulated business that depends on public trust.",
+     "right": false,
+     "why_not": "Regulation is not the reason. Influence over clients is what counts, in any industry."
+    }
+   ],
+   "advice_a": "Probably not. Rely on the confidentiality clause, and find out whether the ban protects anything else.",
+   "advice_b": "Yes, if the evidence shows her personal influence over those clients. The ban must still be reasonable in length and scope.",
+   "law": "Where another clause already protects confidential information, the employer must show that the restraint protects a legitimate interest over and above it. Trade connection with clients can be one, if the employee knows and influences them.",
+   "takeaway": "A ban on competing needs a job of its own.",
+   "note": "The ban is unlikely to stand if confidential information is all it protects. The Court of Appeal has held that where another clause already protects such information, the employer must show a legitimate interest over and above it ({1|Man Financial [2007] SGCA 53 at [92]}). The High Court still treats that as binding ({2|MoneySmart [2024] SGHC 94 at [32]}). You are better placed if you can show that she had personal knowledge of, and influence over, key clients ({3|Guy Carpenter [2025] SGHC 241 at [125]}). Even then, the ban must be reasonable in length and scope.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Man Financial (S) Pte Ltd v Wong Bark Chuan David [2007] SGCA 53 at [92]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_53",
+     "kind": "case"
+    },
+    {
+     "label": "MoneySmart Singapore Pte Ltd v Artem Musienko [2024] SGHC 94 at [32]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGHC_94",
+     "kind": "case"
+    },
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [125]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C105",
+    "C108",
+    "C077",
+    "C076"
+   ],
+   "support": [
+    {
+     "quote": "the covenantee will have to demonstrate that the restraint of trade clause in question covers a legitimate proprietary interest over and above the protection of confidential information or trade secrets",
+     "from": "2007_SGCA_53.txt"
+    },
+    {
+     "quote": "Man Financial has not been overturned and remains binding on the High Court",
+     "from": "2024_SGHC_94.txt"
+    },
+    {
+     "quote": "it must be shown that the employee has personal knowledge of, and influence over, the employer’s clients",
+     "from": "2025_SGHC_241.txt"
+    },
+    {
+     "quote": "it protects a legitimate interest of the employer",
+     "from": "2025_SGHC_241.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-restraints-02",
+   "pre": "A food importer's contracts require staff to keep its recipes and supplier prices confidential after they leave. A former buyer who left last year says that the clause goes on for too long. The clause",
+   "a": "has no end date",
+   "b": "ends after five years",
+   "post": ". Can it be enforced for prices that are still confidential?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Restraint of trade principles have no part to play in reading any confidentiality clause.",
+     "right": false,
+     "why_not": "They still guide the reading. The clause cannot cover the buyer's own skill and knowledge."
+    },
+    {
+     "text": "An employee who signs a clause gives up the right to question how long it lasts.",
+     "right": false,
+     "why_not": "Signing does not prevent a challenge. This clause simply does not need an end date."
+    },
+    {
+     "text": "The information is protected for as long as it stays confidential, so an end date is not needed.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Identify the prices that are still secret, and do not try to use the clause against the buyer's general know-how.",
+   "advice_b": null,
+   "law": "The High Court has held that a confidentiality clause need not have a fixed time limit, because information generally remains confidential until it ceases to be so. The clause cannot be read to cover the employee's skill and knowledge.",
+   "takeaway": "Secrets have no expiry date, but they can stop being secret.",
+   "note": "You can enforce the clause for prices that are still confidential, with or without an end date. The High Court saw no need for a confidentiality clause to have a time limit, since confidential information has no fixed shelf life ({1|Angliss [2021] SGHC 168 at [55]}). There are two limits. The information must still be confidential, so old or published prices are a weak basis for a claim. The clause also cannot be read so widely that it covers a former employee's own skill and knowledge ({1|at [55]}). List the prices that matter before you write to the buyer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Angliss Singapore Pte Ltd v Yee Heng Khay [2021] SGHC 168 at [55]",
+     "url": "https://www.elitigation.sg/gd/s/2021_SGHC_168",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C068",
+    "C069"
+   ],
+   "support": [
+    {
+     "quote": "Confidential information does not have a “shelf-life” so to speak. Generally, information is confidential until it is not",
+     "from": "2021_SGHC_168.txt"
+    },
+    {
+     "quote": "it cannot be read so widely as to include information which amounts to the skill and knowledge of the subject employee",
+     "from": "2021_SGHC_168.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-restraints-03",
+   "pre": "A financial adviser's contract says that for 12 months after leaving she must not entice clients away. It does not ban her from dealing with them. An old client moves to her new firm. The client",
+   "a": "chose her firm after its own tender",
+   "b": "moved after she urged it to switch",
+   "post": ". Has she broken the clause?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A client's tender process overrides any private agreement between an employer and its staff.",
+     "right": false,
+     "why_not": "A tender does not override her contract. It is evidence that she did not entice the client."
+    },
+    {
+     "text": "Enticing means influencing the client to move, and accepting its business is less than that.",
+     "right": true
+    },
+    {
+     "text": "A ban on enticing also bans dealing, unless the client starts the move by a tender.",
+     "right": false,
+     "why_not": "This clause does not ban dealing, with or without a tender."
+    }
+   ],
+   "advice_a": "Probably not. She should keep the tender papers, which show that the client made its own choice.",
+   "advice_b": "Probably yes. She should stop encouraging clients to move, keep her messages, and take advice on the claim.",
+   "law": "The High Court has held that enticement and inducement set a high threshold that goes beyond mere dealing. The employee must exert some influence to transfer or remove business. A non-dealing clause would be wider.",
+   "takeaway": "Accepting work is not the same as enticing it away.",
+   "note": "You have probably not broken the clause if the client chose your firm in its own tender. The High Court has said that words such as 'entice' set a high threshold that goes beyond mere dealing ({1|Guy Carpenter [2025] SGHC 241 at [142]}). Your contract does not ban dealing, so accepting the work is allowed. If you urged the client to switch, you used your influence to move its business, and that is what the clause forbids. Keep the tender papers or your messages, because the case will turn on them. Do not encourage any other client to move until the 12 months are over.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [142]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C079"
+   ],
+   "support": [
+    {
+     "quote": "set a high threshold, going beyond mere dealing",
+     "from": "2025_SGHC_241.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-restraints-04",
+   "pre": "A medical device maker wants an interim order holding a former manager to a 12-month ban on joining competitors. He disputes that 12 months is needed. On that point, its evidence",
+   "a": "explains the length with sales and contact records",
+   "b": "says only that 12 months is necessary",
+   "post": ". Has it done enough on the length of the ban for an interim order?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The employer has to justify the length of the ban with facts, even at this early stage of the case.",
+     "right": true
+    },
+    {
+     "text": "Twelve months is the longest ban that a court may ever allow, so it needs special proof.",
+     "right": false,
+     "why_not": "There is no fixed maximum. The length has to be justified on the facts."
+    },
+    {
+     "text": "Sales records prove that he has already broken the ban, which makes the length unimportant.",
+     "right": false,
+     "why_not": "Records of past sales do not prove a breach, and the length still matters."
+    }
+   ],
+   "advice_a": "It is well placed on that point. It must still meet the other tests for an interim order.",
+   "advice_b": "No. File evidence that explains why the period is needed before the hearing.",
+   "law": "The employer bears the burden of showing that the length of a restraint is not unreasonable. In 2026 an Assistant Registrar of the High Court refused an interim non-compete injunction where the case rested largely on bare assertions.",
+   "takeaway": "Explain the number, or risk losing the ban.",
+   "note": "You need evidence for the 12 months, and simply saying that the period is necessary will not do. The burden is on you to persuade the court that the length is not unreasonable, and at the interim stage you must at least give facts that support it ({1|Boston Scientific [2026] SGHCR 40 at [59]}). In that case, an Assistant Registrar of the High Court refused another device maker an interim order, and its case rested largely on bare assertions ({2|at [3]}). If you have sales and contact records that explain the period, file them now. They deal with this point only, so prepare your evidence on the other tests too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Boston Scientific Asia Pacific Pte Ltd v Elliot Lee [2026] SGHCR 40 at [59]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCR_40",
+     "kind": "case"
+    },
+    {
+     "label": "Boston Scientific Asia Pacific Pte Ltd v Elliot Lee [2026] SGHCR 40 at [3]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCR_40",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C111",
+    "C112"
+   ],
+   "support": [
+    {
+     "quote": "The burden is on the claimant seeking to enforce the restrictive covenant to persuade the court that the duration of the restraint is not unreasonable",
+     "from": "2026_SGHCR_40.txt"
+    },
+    {
+     "quote": "which is largely supported by bare assertions on affidavit, falls short of demonstrating a good arguable case",
+     "from": "2026_SGHCR_40.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-restraints-05",
+   "pre": "An app company's contract bans its developers from working for any competitor in any role for a year. A developer leaves and joins a competitor. His new job is as",
+   "a": "an app developer",
+   "b": "a workplace safety officer",
+   "post": ". Is the ban likely to be too wide?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A ban of one year on any kind of work is always longer than a court will accept.",
+     "right": false,
+     "why_not": "No fixed length is always too long. The problem here is the range of work covered."
+    },
+    {
+     "text": "App developers are in short supply, so public policy forbids any restriction on their moving jobs.",
+     "right": false,
+     "why_not": "There is no such exemption. Reasonable restraints can bind developers too."
+    },
+    {
+     "text": "The ban must relate closely to his old work, and this one covers every role.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Do not rely on it against him. In future contracts, limit it to the same or similar work, and check what duty of confidence still binds him.",
+   "advice_b": null,
+   "law": "There must be a close connection between the ban and the work that the employee did. The High Court has held a non-compete clause too wide where it was not confined to work in the same or a similar capacity.",
+   "takeaway": "Test what the clause bans, not only the job he took.",
+   "note": "Your ban is likely to be too wide, even against a developer who takes the same kind of job. The High Court has said that there must be a close connection between the restriction and the work the employee did before leaving ({1|MoneySmart [2024] SGHC 94 at [45]}). It refused to uphold a clause that was not confined to working in the same or a similar capacity ({2|at [46]}). Your clause has that fault, because it bans every role. The safety job shows how far it reaches, but the fault lies in the wording. Redraft it for future contracts, and check what duty of confidence still binds him.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MoneySmart Singapore Pte Ltd v Artem Musienko [2024] SGHC 94 at [45]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGHC_94",
+     "kind": "case"
+    },
+    {
+     "label": "MoneySmart Singapore Pte Ltd v Artem Musienko [2024] SGHC 94 at [46]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGHC_94",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C146",
+    "C107"
+   ],
+   "support": [
+    {
+     "quote": "he can do so if he can establish a close connection between the restriction and the work done by the employee prior to leaving",
+     "from": "2024_SGHC_94.txt"
+    },
+    {
+     "quote": "This prohibition is not confined to engaging with any business in the same or similar capacity as that in which the defendant was working",
+     "from": "2024_SGHC_94.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-restraints-06",
+   "pre": "A contract bans a former manager from joining competitors. A court thinks that only a ban for Singapore could be justified. The clause applies",
+   "a": "in Singapore, Malaysia and Thailand",
+   "b": "throughout Southeast Asia",
+   "post": ". Could the court save the ban by striking out words?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Naming three countries shows that the parties negotiated, and negotiated clauses are always upheld.",
+     "right": false,
+     "why_not": "Negotiation does not save an unreasonable clause. What remains must still make sense."
+    },
+    {
+     "text": "A court may cross out words that are there, but it will not write in new ones.",
+     "right": true
+    },
+    {
+     "text": "Each country in a list is a separate contract, while a region is a single one.",
+     "right": false,
+     "why_not": "A list is still one clause. The question is what can be cut without rewriting."
+    }
+   ],
+   "advice_a": "Possibly. It could strike out 'Malaysia and Thailand' if what is left makes sense and does not change the meaning.",
+   "advice_b": "No. It would have to write 'Singapore' into the clause, and courts will not rewrite a contract.",
+   "law": "A court may strike out words if the rest still makes sense, keeps its meaning and character, and remains supported by consideration. It will not rewrite the clause, and the High Court has refused to rescue an exceedingly wide restraint this way.",
+   "takeaway": "A court may delete words, but do not count on it.",
+   "note": "The ban might be saved if it lists the countries one by one, but not if it says 'Southeast Asia'. The Court of Appeal has explained that a court may strike out offending words if the rest still makes sense, but will not rewrite the contract ({1|Man Financial [2007] SGCA 53 at [127]}). In your list, it may be able to cross out 'Malaysia and Thailand'. In the single phrase, no deletion leaves 'Singapore' behind. Do not count on rescue even with a list, because the High Court has refused to sever an exceedingly wide restraint ({2|MoneySmart [2024] SGHC 94 at [63]}). Name only the countries you need.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Man Financial (S) Pte Ltd v Wong Bark Chuan David [2007] SGCA 53 at [127]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_53",
+     "kind": "case"
+    },
+    {
+     "label": "MoneySmart Singapore Pte Ltd v Artem Musienko [2024] SGHC 94 at [63]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGHC_94",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C106",
+    "C152",
+    "C151"
+   ],
+   "support": [
+    {
+     "quote": "the court will not rewrite the contract for the parties",
+     "from": "2007_SGCA_53.txt"
+    },
+    {
+     "quote": "I cannot allow severance to rectify the Non-Compete Clause, which is an exceedingly wide trade restraint clause",
+     "from": "2024_SGHC_94.txt"
+    },
+    {
+     "quote": "the severance must not change the fundamental character of the contract between the parties",
+     "from": "2024_SGHC_94.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-restraints-07",
+   "pre": "A reinsurance broker worked only on a firm's Korean desk. For 12 months after leaving, she may not deal with clients she handled in her last 18 months. The clause",
+   "a": "does not mention any geographical limit",
+   "b": "is limited to clients in Korea",
+   "post": ". Is it likely to be reasonable in scope?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The clients she actually handled set the limit in practice, whether or not a place is named.",
+     "right": true
+    },
+    {
+     "text": "Reinsurance is an international market, so courts never look at geography in such contracts.",
+     "right": false,
+     "why_not": "Courts do consider geography. Here her own work already limits the clause."
+    },
+    {
+     "text": "A ban on dealing with clients is always reasonable if it lasts for a year or less.",
+     "right": false,
+     "why_not": "No length is reasonable in every case. The look-back period and her role matter here."
+    }
+   ],
+   "advice_a": "Yes. Be ready to show which clients she handled in those 18 months and how close she was to them.",
+   "advice_b": null,
+   "law": "The High Court upheld a 12-month clause limited to clients dealt with in the previous 18 months. The missing geographical limit was not unreasonable, because the employees worked only on the Korean desk.",
+   "takeaway": "A clause tied to her own clients carries its own limits.",
+   "note": "The clause is likely to be reasonable in scope, even if it names no place. On very similar facts, the High Court upheld a 12-month restriction that covered only clients the employees had dealt with in their last 18 months ({1|Guy Carpenter [2025] SGHC 241 at [131]}). Leaving out a geographical limit was not unreasonable, because working on the Korean desk limited the clause in practice ({1|at [131]}). You must still show that she had personal knowledge of, and influence over, those clients ({2|at [125]}). Prepare a list of them, with records of her contact with each one.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [131]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    },
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [125]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C078",
+    "C143",
+    "C077"
+   ],
+   "support": [
+    {
+     "quote": "which limits the dealings falling within the scope of the covenant to those in the 18 months prior to the termination of employment, is a reasonable period of time",
+     "from": "2025_SGHC_241.txt"
+    },
+    {
+     "quote": "the lack of a geographical restraint is not unreasonable since the fact that the First and Second Defendants were employed under the Korean desk itself would, in a sense, serve as a practical limitation",
+     "from": "2025_SGHC_241.txt"
+    },
+    {
+     "quote": "it must be shown that the employee has personal knowledge of, and influence over, the employer’s clients",
+     "from": "2025_SGHC_241.txt"
+    }
+   ]
+  }
+ ]
+}

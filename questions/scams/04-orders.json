@@ -1,0 +1,511 @@
+{
+ "topic": "orders",
+ "title": "Police restriction orders",
+ "blurb": "Stopping a victim's payments under the Protection from Scams Act 2025, and where the Act stops.",
+ "questions": [
+  {
+   "id": "scams-orders-01",
+   "pre": "A fraudster on the telephone is persuading Mr Low, aged 71, to send S$300,000 to a fake court account. The money is in",
+   "a": "his personal savings account",
+   "b": "the account of his family company, on which he signs alone",
+   "post": ". His bank asks whether the police can order it to stop the transfer under the Protection from Scams Act 2025.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Personal savings are protected because he may need the money to live on.",
+     "right": false,
+     "why_not": "The Act does not ask what the money is for. It looks at who the victim is and whose name is on the account."
+    },
+    {
+     "text": "Police need a resolution of the company's board before they can act on its account.",
+     "right": false,
+     "why_not": "No resolution would help. The Act covers accounts held in the individual victim's name."
+    },
+    {
+     "text": "An order covers bank accounts in the victim's own name, and a company's account is not one.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Tell the police what you know now, and be ready to stop transfers and withdrawals as soon as an order arrives.",
+   "advice_b": "Not under this Act. Tell the police, and consider holding the payment yourself, because you have good reason to doubt the instruction.",
+   "law": "A scam victim under the Act is an individual. A bank account covered by an order is one held in the name of the victim, alone or with others. An officer needs reason to believe the victim will send money to a scammer, and the order must be necessary to protect the victim.",
+   "takeaway": "The Act protects a person's accounts, not a company's.",
+   "note": "If the money is in his own savings account, yes. The police may order you to stop transfers where they have reason to believe he will send money to a scammer and the order is needed to protect him ({1}). If it is in the family company's account, an order under this Act will not reach it. The victim must be an individual ({2}), and the account must be in his name. You can still hold the payment and call the police, because a bank with good reason to doubt that an instruction reflects its customer's true intention may refuse it ({3|Hsu v OCBC [23]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Scams Act 2025 s 4(1)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 2",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Hsu Ann Mei Amy v Oversea-Chinese Banking Corp Ltd [2011] SGCA 3 [23]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_3",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L052",
+    "L053",
+    "L057",
+    "L102"
+   ],
+   "support": [
+    {
+     "quote": "the restriction order is necessary for the protection of the scam victim",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "“scam victim” means an individual against whom a scam offence is committed or intended to be committed",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "where a bank has good reason to believe or suspect that a customer’s mandate may not be genuine or may not represent his or her true intention, the bank is entitled to refuse to comply with the mandate",
+     "from": "case_2011_SGCA_3.txt"
+    },
+    {
+     "quote": "with moneys standing to the credit of, and held in the name of, the scam victim",
+     "from": "psa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-orders-02",
+   "pre": "A woman aged 66 is about to send S$18,000 to a man she has met only online. She will not listen to her family or the police. Her money is held with",
+   "a": "a bank in Singapore",
+   "b": "a licensed e-wallet company that is not a bank",
+   "post": ". The institution asks whether the police can give it a restriction order today, 29 December 2026.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The police can give restriction orders only to banks in Singapore.",
+     "right": true
+    },
+    {
+     "text": "The Act covers only sums that are too large for an e-wallet to hold.",
+     "right": false,
+     "why_not": "The Act sets no minimum sum. The limit is on the kind of institution."
+    },
+    {
+     "text": "Money in an e-wallet belongs to the wallet company until it is spent, so no order can attach.",
+     "right": false,
+     "why_not": "The Act does not turn on who owns the money. It gives the power over banks only."
+    }
+   ],
+   "advice_a": "Yes. Give the police what they need, and prepare to block transfers, withdrawals and new credit on all her accounts with you.",
+   "advice_b": "Not a restriction order. Use your own controls: warn her, delay the payment if your terms allow it, and speak to the police. Watch for the new orders in the 2026 Act.",
+   "law": "A restriction order is directed to a bank in Singapore. An amending Act passed in September 2026 keeps it that way. It adds other orders, including one to disable a payment account used for scams, but it was not in force on 29 December 2026.",
+   "takeaway": "Restriction orders reach banks only.",
+   "note": "If her money is with a bank, the police can order it to stop transfers and withdrawals from her accounts ({1}). If it is with an e-wallet company that is not a bank, they cannot give that order today, because the Act speaks only of banks in Singapore ({2}). An amending Act passed in September 2026 does not change that. It adds other orders, including one to disable a payment account used for scams ({3|Act 21 of 2026 s 7}), but it was not in force on 29 December 2026. So warn her, delay the payment if your terms allow it, and speak to the police.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Scams Act 2025 s 3",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 2",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Scams (Countermeasures) and Other Matters Act 2026 (No. 21 of 2026) s 7",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/21-2026/Published/20260929?DocDate=20260929&ProvIds=pr7-#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L054",
+    "L056",
+    "L150"
+   ],
+   "support": [
+    {
+     "quote": "allow a transfer or withdrawal of money from any bank account of the scam victim maintained with that bank",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "“bank” means a bank in Singapore within the meaning given by section 2(1) of the Banking Act 1970",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "a bank account, payment account, digital payment token account, telephone line account or online account has been or will be used preparatory to, or in furtherance of",
+     "from": "scoma_2026_uncommenced.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-orders-03",
+   "pre": "A customer wants to withdraw S$50,000 in cash for a man who the police believe has tricked her with a fake property deal. All his dealings with her have been",
+   "a": "by video call",
+   "b": "face to face at her flat",
+   "post": ". Her bank asks whether to expect a restriction order.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An order needs a recorded trail of the deception, which meetings in person do not leave.",
+     "right": false,
+     "why_not": "The Act does not ask for a record. It asks for remote communication, and an unrecorded video call is enough."
+    },
+    {
+     "text": "A deal made in person is a contract, and the police may not interfere with contracts.",
+     "right": false,
+     "why_not": "The Act has no exception for contracts. What is missing is remote communication."
+    },
+    {
+     "text": "The Act reaches a scammer only if he has dealt with the victim by remote communication.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Prepare to block cash withdrawals as well as transfers from every account she holds with you.",
+   "advice_b": "Not under this Act. Ask her about the deal in private, hold the cash if you have good reason to suspect fraud, and work with the police.",
+   "law": "A scammer under the Act is someone an officer has reason to believe has committed or helped a scam offence and has interacted with the victim by remote communication for that purpose. Remote communication includes the internet, telephone and other electronic means.",
+   "takeaway": "No remote contact, no restriction order.",
+   "note": "If he has dealt with her by video call, be ready for an order. It can stop withdrawals as well as transfers from any account she holds with you ({1}). If every contact was face to face, an order under the Protection from Scams Act 2025 is not available, because the Act requires the scammer to have interacted with the victim by remote communication ({2}). One telephone call or message for the scam would change that, so ask her. Otherwise rely on your ordinary duty. You may refuse an instruction where you have good reason to suspect it does not reflect her true intention ({3|Hsu v OCBC [23]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Scams Act 2025 s 3",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 2",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Hsu Ann Mei Amy v Oversea-Chinese Banking Corp Ltd [2011] SGCA 3 [23]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_3",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L055",
+    "L056",
+    "L102"
+   ],
+   "support": [
+    {
+     "quote": "allow a transfer or withdrawal of money from any bank account of the scam victim maintained with that bank",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "has interacted with the scam victim via remote communication for the purposes of the activity or step",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "where a bank has good reason to believe or suspect that a customer’s mandate may not be genuine or may not represent his or her true intention, the bank is entitled to refuse to comply with the mandate",
+     "from": "case_2011_SGCA_3.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-orders-04",
+   "pre": "The police issue a restriction order to a bank to protect a woman who is being deceived by an online suitor. Her savings are in an account held",
+   "a": "in her name alone",
+   "b": "jointly with her husband, who has not been deceived",
+   "post": ". The bank asks whether to stop all transfers and withdrawals from it.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The bank may choose which of her accounts to block, as long as it blocks at least one.",
+     "right": false,
+     "why_not": "The bank has no such choice. The direction covers any account of hers with that bank."
+    },
+    {
+     "text": "Her husband is presumed to be helping the scammer, so his access is cut off as well.",
+     "right": false,
+     "why_not": "The Act presumes nothing about him. Joint accounts are covered whatever he knows."
+    },
+    {
+     "text": "An account that the victim holds jointly is covered in the same way as her own.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Stop them all. Tell her, and any joint holder, that either of them may ask the police officer to vary the order to permit a payment.",
+   "advice_b": null,
+   "law": "A restriction order covers any account of the victim with the bank, including one held in joint names. The victim or a joint holder may apply to a specified officer to vary the order and permit a payment, and may appeal.",
+   "takeaway": "One victim on a joint account is enough.",
+   "note": "Yes, stop all transfers and withdrawals, even if her husband shares the account and has not been deceived. The order covers any account of hers with your bank ({1}), and the Act counts an account held in joint names if at least one of the holders is the victim ({2}). This may be hard on the husband, so tell him what he can do. A joint holder may ask the officer to vary the order so that you can make a payment, within any limits the officer sets ({3}). Until you have that decision, do not release money to him.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Scams Act 2025 s 3",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 2",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 5(4)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L056",
+    "L059",
+    "L129"
+   ],
+   "support": [
+    {
+     "quote": "allow a transfer or withdrawal of money from any bank account of the scam victim maintained with that bank",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "with moneys standing to the credit of, and held in the names of, 2 or more persons, at least one of whom is the scam victim",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "vary a restriction order by permitting a bank which is subject to the restriction order to allow a transfer or withdrawal of money",
+     "from": "psa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-orders-05",
+   "pre": "A restriction order covers a customer's accounts. He insists that the payment he wants to make is genuine, and offers the bank",
+   "a": "only his word",
+   "b": "a signed indemnity against any loss",
+   "post": ". The branch asks whether it may release S$25,000 to him.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An indemnity would help only if his solicitor had witnessed the signature.",
+     "right": false,
+     "why_not": "No form of indemnity helps. The bank would still be breaking the order."
+    },
+    {
+     "text": "The order binds the bank, and the customer has no power to release the bank from it.",
+     "right": true
+    },
+    {
+     "text": "The bank could rely on an indemnity only once an appeal against the order has failed.",
+     "right": false,
+     "why_not": "An indemnity does not help at any stage. Only the police can permit a payment."
+    }
+   ],
+   "advice_a": "No. Tell him he can ask the police officer to vary the order, or appeal to the Commissioner of Police. Record what you told him.",
+   "advice_b": null,
+   "law": "A bank that contravenes a restriction order without reasonable excuse commits an offence. A specified officer can vary the order to permit a payment, and the Commissioner can change the officer's decision on appeal. A bank that complies with reasonable care and in good faith is protected from liability.",
+   "takeaway": "The customer cannot sign away a police order.",
+   "note": "No, do not release the money, even against a signed indemnity. The order was made by the police, so he cannot release you from it, and breaching it without reasonable excuse is an offence ({1}). If you comply with reasonable care and in good faith, the Act protects you from liability to him ({2}). Tell him about his real options. He can ask the officer to vary the order and permit this payment ({3}), or appeal within 10 days of receiving notice of the decision ({4}). Keep a note of the conversation.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Scams Act 2025 s 6(1)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 9(1)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 5(4)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Regulations 2025 reg 5",
+     "url": "https://sso.agc.gov.sg/SL/PSA2025-S467-2025?DocDate=20250630&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "L056",
+    "L059",
+    "L062",
+    "L064",
+    "L065"
+   ],
+   "support": [
+    {
+     "quote": "Any bank which contravenes a restriction order without reasonable excuse shall be guilty of an offence",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "for anything done or omitted to be done with reasonable care and in good faith in complying with any restriction order",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "vary a restriction order by permitting a bank which is subject to the restriction order to allow a transfer or withdrawal of money",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "the prescribed period is 10 days after the time of receipt of the notification relating to the decision appealed against",
+     "from": "psr_2025.txt"
+    },
+    {
+     "quote": "allow a transfer or withdrawal of money from any bank account of the scam victim maintained with that bank",
+     "from": "psa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-orders-06",
+   "pre": "A customer's accounts are under a restriction order. She wants to pay her renovation contractor S$8,000 today. Since the order was made, she",
+   "a": "has done nothing about it",
+   "b": "has lodged an appeal, which is still undecided",
+   "post": ". Her bank asks whether it may make the payment.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The order keeps its full effect while an appeal is waiting to be decided.",
+     "right": true
+    },
+    {
+     "text": "An appeal may challenge only the length of the order, not whether she can make a payment.",
+     "right": false,
+     "why_not": "She may appeal against any decision about the order. An appeal simply does not suspend it."
+    },
+    {
+     "text": "An appeal suspends an order only once the Commissioner has accepted it as valid.",
+     "right": false,
+     "why_not": "Accepting the appeal changes nothing. The order stands unless the Commissioner directs otherwise."
+    }
+   ],
+   "advice_a": "No. Suggest that she ask the police officer to vary the order for this payment, and tell the contractor that it will not come today. If she has appealed, a decision is due within five working days.",
+   "advice_b": null,
+   "law": "An appeal does not affect the operation of the decision appealed against, unless the Commissioner directs otherwise. The Commissioner must decide it within five working days. Separately, an officer may vary the order to permit a payment, on at least one working day's notice.",
+   "takeaway": "Appealing does not suspend the order.",
+   "note": "No, do not make the payment, whether or not she has appealed. The Protection from Scams Act 2025 says that an appeal does not affect the operation of the order ({1}). You would need a direction from the Commissioner, or a decision that changes the order. The Commissioner must decide within five working days of the appeal ({2}). For a genuine bill, she can also ask the officer to vary the order so that you can pay this contractor ({3}). That will not be in time for today, because notice of a variation is given at least one working day before it takes effect ({4|Protection from Scams Regulations 2025 reg 2(2)(e)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Scams Act 2025 s 7(8)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Regulations 2025 reg 7",
+     "url": "https://sso.agc.gov.sg/SL/PSA2025-S467-2025?DocDate=20250630&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 5(4)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Regulations 2025 reg 2(2)(e)",
+     "url": "https://sso.agc.gov.sg/SL/PSA2025-S467-2025?DocDate=20250630&ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "L059",
+    "L063",
+    "L066",
+    "L149"
+   ],
+   "support": [
+    {
+     "quote": "does not affect the operation of the decision appealed against or prevent the taking of any action to implement the decision",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "The appeal must be decided by the Commissioner within 5 working days after the date the appeal is made.",
+     "from": "psr_2025.txt"
+    },
+    {
+     "quote": "vary a restriction order by permitting a bank which is subject to the restriction order to allow a transfer or withdrawal of money",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "at least one working day before the date the variation takes effect",
+     "from": "psr_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-orders-07",
+   "pre": "A restriction order on a customer's accounts ends next week. She is still in contact with the scammer, and the police say they need more time. The order has already been extended",
+   "a": "four times",
+   "b": "five times",
+   "post": ". Her bank asks whether this order can be extended again.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "After the fifth extension, her family and not the police must apply for further time.",
+     "right": false,
+     "why_not": "The Act gives relatives no power to extend an order, before or after the fifth extension."
+    },
+    {
+     "text": "From the sixth extension on, the Commissioner of Police has to approve each one in advance.",
+     "right": false,
+     "why_not": "The Act has no such approval. One order cannot be extended a sixth time by anyone."
+    },
+    {
+     "text": "Five is the greatest number of times that one order can be extended.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, once more. Prepare for an extension of up to 30 days, and be ready to keep the block in place without a gap.",
+   "advice_b": "No. Ask the police now whether they plan a fresh order, be ready to act on one, and plan your own fraud checks on her payments in case none comes.",
+   "law": "A restriction order lasts up to 30 days. An officer may extend it by up to 30 days at a time if more time is needed to reduce the risk to the victim. It must not be extended more than five times. The Act does not say whether a fresh order may follow.",
+   "takeaway": "Count the extensions, not only the days.",
+   "note": "If the order has been extended four times, prepare for one more extension. An officer who needs more time can add up to 30 days ({1}). If it has been extended five times, this order cannot be extended again ({2}). The Act does not say whether a fresh order may follow, so ask the police now what they plan, and be ready to act on a new one. Plan your own checks as well, because a bank with good reason to suspect that an instruction does not reflect her true intention may refuse it ({3|Hsu v OCBC [23]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Scams Act 2025 s 5(5)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Scams Act 2025 s 5(6)",
+     "url": "https://sso.agc.gov.sg/Act/PSA2025?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    },
+    {
+     "label": "Hsu Ann Mei Amy v Oversea-Chinese Banking Corp Ltd [2011] SGCA 3 [23]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_3",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L058",
+    "L060",
+    "L061",
+    "L102"
+   ],
+   "support": [
+    {
+     "quote": "extend the restriction order for a period not exceeding 30 days",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "A restriction order must not be extended more than 5 times under subsection (5).",
+     "from": "psa_2025.txt"
+    },
+    {
+     "quote": "where a bank has good reason to believe or suspect that a customer’s mandate may not be genuine or may not represent his or her true intention, the bank is entitled to refuse to comply with the mandate",
+     "from": "case_2011_SGCA_3.txt"
+    },
+    {
+     "quote": "a restriction order is in force for 30 days or any shorter period that may be specified in the order",
+     "from": "psa_2025.txt"
+    }
+   ]
+  }
+ ]
+}

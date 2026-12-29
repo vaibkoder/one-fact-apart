@@ -1,0 +1,421 @@
+{
+ "topic": "cbpr",
+ "title": "Certified recipients",
+ "blurb": "Relying on Global CBPR, APEC CBPR and processor certificates when data leaves Singapore.",
+ "questions": [
+  {
+   "id": "crossborder-cbpr-01",
+   "pre": "A US group advertises its Global CBPR certificate, which names only the US parent. A Singapore retailer will send customer data to",
+   "a": "the US parent",
+   "b": "the group's German subsidiary",
+   "post": ". Can it rely on the certificate under the PDPA?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The recipient itself must hold the certificate, and only the parent is named in it.",
+     "right": true
+    },
+    {
+     "text": "A certificate held by a parent covers all the companies it controls, wherever they are.",
+     "right": false,
+     "why_not": "The regulation asks whether the recipient holds the certificate."
+    },
+    {
+     "text": "Certificates count only for processors, and neither of these companies is a processor.",
+     "right": false,
+     "why_not": "CBPR certificates are designed for controllers, and the PDPA accepts them for data intermediaries too."
+    }
+   ],
+   "advice_a": "Yes. Confirm the entry, its scope and its expiry date in the Forum's directory, and keep a record.",
+   "advice_b": "No. Use a contract, or another PDPA route, for the German company.",
+   "law": "A recipient is taken to be suitably bound if it holds a specified certification that is granted or recognised under the law of the destination. The PDPC's example checks the recipient against the Global CBPR Forum's list.",
+   "takeaway": "Match the certificate to the company that receives the data.",
+   "note": "Rely on the certificate only if the data goes to the US parent it names. The PDPA accepts a certificate that the recipient itself holds, granted or recognised under the law of the destination ({1}). Check the entry in the Global CBPR Forum's directory, as the PDPC's own example does ({2|PDPC Key Concepts Guidelines para 19.8}), and note its scope and expiry date. The German subsidiary is a different recipient and is not named. For that company, sign a contract requiring comparable protection and naming Germany, or use another PDPA route.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations 2021 reg 12(1)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 19.8",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=126",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X007",
+    "X012",
+    "X040"
+   ],
+   "support": [
+    {
+     "quote": "if the recipient holds a specified certification that is granted or recognised under the law of that country or territory to which the personal data is transferred",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "indeed certified under the Global CBPR System by referring to the list of certified organisations on the Global CBPR Forum website",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The Forum maintains a publicly accessible directory of organizations that have been certified by Accountability Agents",
+     "from": "global_cbpr_policies.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-cbpr-02",
+   "pre": "A Singapore airline will share loyalty data with a Japanese hotel chain that will use it for its own marketing. The chain holds a current",
+   "a": "APEC CBPR certificate only",
+   "b": "Global CBPR certificate only",
+   "post": ". Does that certificate satisfy the PDPA's transfer rule?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The regulations now list the two systems side by side for this kind of recipient.",
+     "right": true
+    },
+    {
+     "text": "The Global system replaced the APEC one, so older certificates stopped counting in March 2026.",
+     "right": false,
+     "why_not": "The amendment added the Global system and kept the APEC one."
+    },
+    {
+     "text": "Only the APEC system is named in the regulations, and the Global one is still just policy.",
+     "right": false,
+     "why_not": "The Global systems were added to the regulations with effect from March 2026."
+    }
+   ],
+   "advice_a": "Yes. Check that the certificate is current and covers this data, and keep evidence of the check.",
+   "advice_b": null,
+   "law": "Regulation 12 lists APEC CBPR and Global CBPR certifications for a recipient that is not a data intermediary. The Global systems were added from 2 March 2026. The recipient must hold the certificate, granted or recognised in its own country.",
+   "takeaway": "APEC and Global CBPR certificates both count under the PDPA.",
+   "note": "Rely on the certificate, once you have checked that it is current and covers the loyalty data. For a recipient that will use the data for its own purposes, the regulations accept a CBPR certificate under the APEC system or the Global system ({1}). The Global systems were added from 2 March 2026, and the APEC ones were kept. The chain must itself hold the certificate, and it must be granted or recognised under Japanese law ({2|reg 12(1)}). Keep evidence of your check with the contract file.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations 2021 reg 12(2)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDP Regulations 2021 reg 12(1)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X008",
+    "X007"
+   ],
+   "support": [
+    {
+     "quote": "in any other case — the Asia‑Pacific Economic Cooperation Cross-Border Privacy Rules System or the Global Cross-Border Privacy Rules System",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "if the recipient holds a specified certification that is granted or recognised under the law of that country or territory to which the personal data is transferred",
+     "from": "pdp_regulations_part3.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-cbpr-03",
+   "pre": "A Korean research firm sends a Singapore bank a copy of its Global CBPR certificate. The Forum's directory shows that it",
+   "a": "runs until next year",
+   "b": "ran out last month",
+   "post": ". Can the bank send customer data in reliance on it today?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The copy sent by the firm is conclusive, whatever the online directory happens to say.",
+     "right": false,
+     "why_not": "The PDPC's example relies on checking the Forum's list, not the recipient's word."
+    },
+    {
+     "text": "Once granted, a certificate counts for the life of the contract it was shown for.",
+     "right": false,
+     "why_not": "The regulation speaks of a recipient that holds a certificate."
+    },
+    {
+     "text": "The recipient must hold the certificate when the data goes, and a lapsed one is not held.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Save the directory entry, and require the firm to keep the certificate and report any change.",
+   "advice_b": "No. Wait for proof of renewal, or sign a contract that meets the regulations first.",
+   "law": "The recipient is taken to be bound if it holds a specified certification. The PDPC recommends a clause requiring the recipient to maintain the certification and promptly report any change in status.",
+   "takeaway": "Check the directory on the day, and contract for the days after.",
+   "note": "Send the data only if the directory shows a current certificate. The PDPA accepts a recipient that holds one ({1}), and a firm whose certificate ran out last month no longer does. In that case, wait for proof of renewal or sign a contract that meets the regulations first. If the certificate runs until next year, save the directory entry and go ahead. Add the PDPC's suggested clause as well, under which the firm must maintain its certification and promptly tell you of any change ({2|PDPC Guide to Cross-Border Data Transfers}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations 2021 reg 12(1)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Guide to Cross-Border Data Transfers, Specified certifications",
+     "url": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/guide-to-cross-border-data-transfers",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X007",
+    "X021",
+    "X040"
+   ],
+   "support": [
+    {
+     "quote": "if the recipient holds a specified certification that is granted or recognised under the law of that country or territory to which the personal data is transferred",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "shall maintain its certification under the",
+     "from": "pdpc_crossborder_guide_2026.txt"
+    },
+    {
+     "quote": "The Forum maintains a publicly accessible directory of organizations that have been certified by Accountability Agents",
+     "from": "global_cbpr_policies.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-cbpr-04",
+   "pre": "A US processor's Global CBPR certificate, issued under the current requirements, runs until August 2027. A Singapore software company plans to send it user data in",
+   "a": "March 2027",
+   "b": "May 2027",
+   "post": ". Will the certificate still count under the PDPA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Certificates issued under the old requirements all lapse on 1 April 2027 and must be replaced.",
+     "right": false,
+     "why_not": "Certified companies move to the new requirements at their recertification date."
+    },
+    {
+     "text": "The new requirements bite when a company recertifies, not on certificates already running.",
+     "right": true
+    },
+    {
+     "text": "The PDPA fixes its own list of requirements, so changes made by the Forum have no effect on it.",
+     "right": false,
+     "why_not": "The regulations refer to the Forum's certification, not to a list of their own."
+    }
+   ],
+   "advice_a": "Yes, while it remains current. Diarise August 2027 and ask for proof of recertification then.",
+   "advice_b": null,
+   "law": "From 1 April 2027, companies certifying for the first time or recertifying must meet the updated requirements. Companies already certified have until their recertification date. The PDPA regulations accept a recipient that holds the certification.",
+   "takeaway": "April 2027 changes the next certificate, not the one in hand.",
+   "note": "Rely on the certificate for as long as it is current, whether the data goes in March or May. The Global CBPR Forum's updated requirements apply from 1 April 2027 to companies certifying for the first time and to those recertifying ({1|Global CBPR Forum update}). A company already certified moves over when it recertifies. The PDPA asks whether the recipient holds the certification ({2}), and this one does until August 2027. Diarise that date, and ask for proof of recertification before you send anything after it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Global CBPR Forum update, timeline",
+     "url": "https://www.globalcbpr.org/updates-to-the-global-cross-border-privacy-rules-system-strengthen-global-interoperability-and-privacy/",
+     "kind": "other"
+    },
+    {
+     "label": "PDP Regulations 2021 reg 12(1)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X041",
+    "X007",
+    "X042"
+   ],
+   "support": [
+    {
+     "quote": "From April 1, 2027, companies certifying for the first time and those recertifying must certify to the updated PRs upon their recertification date",
+     "from": "global_cbpr_update_2026.txt"
+    },
+    {
+     "quote": "if the recipient holds a specified certification that is granted or recognised under the law of that country or territory to which the personal data is transferred",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "Companies certified under the current PRs will have until then to review their processes and implement the updated PRs before seeking recertification",
+     "from": "global_cbpr_update_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-cbpr-05",
+   "pre": "A Singapore fintech will send customer records to a software company in the United States. There is one Global CBPR certificate between them, and it is held by",
+   "a": "the Singapore fintech",
+   "b": "the US software company",
+   "post": ". Does it meet the PDPA's transfer rule?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The rule asks what protection binds the recipient, so the sender's certificate is no help.",
+     "right": true
+    },
+    {
+     "text": "Certificates matter only for data coming into Singapore, never for data going out.",
+     "right": false,
+     "why_not": "The regulations accept them for recipients outside Singapore."
+    },
+    {
+     "text": "A certificate held by the sender shows that all its transfers have already been approved.",
+     "right": false,
+     "why_not": "Certification of the sender says nothing about what binds the recipient."
+    }
+   ],
+   "advice_a": "No. Bind the US company by contract, or ask it to obtain a certificate of its own.",
+   "advice_b": "Yes. Check the directory entry, its scope and its expiry date before sending.",
+   "law": "The recipient is taken to be bound to comparable protection if the recipient holds a specified certification that is granted or recognised in the destination. The sender's own certification is not mentioned.",
+   "takeaway": "For exports, the recipient's certificate is the one that counts.",
+   "note": "Rely on the certificate only if the US company holds it. The PDPA's rule is about the protection that binds the recipient, and it is met where the recipient holds a recognised certificate in its own country ({1}). Check the entry in the Forum's directory before sending ({2|Global CBPR Policies, para 23}). If only your own company is certified, that may reassure partners who send data to you, but it does not cover your exports. Sign a contract that requires comparable protection and names the United States, or ask the US company to become certified.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations 2021 reg 12(1)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Global CBPR Policies, Rules and Guidelines para 23",
+     "url": "https://www.globalcbpr.org/wp-content/uploads/Global-CBPR-Policies-Rules-and-Guidelines_Final-as-of-April-11-2024.pdf#page=6",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "X007",
+    "X040"
+   ],
+   "support": [
+    {
+     "quote": "if the recipient holds a specified certification that is granted or recognised under the law of that country or territory to which the personal data is transferred",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "The Forum maintains a publicly accessible directory of organizations that have been certified by Accountability Agents",
+     "from": "global_cbpr_policies.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-cbpr-06",
+   "pre": "A Singapore clinic has a written contract with a Korean host for its patient records. The contract requires protection comparable to the PDPA and names Korea. The host",
+   "a": "also holds a Global PRP certificate",
+   "b": "holds no certificate",
+   "post": ". If the host loses the records, does the clinic still answer under the PDPA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Once data leaves Singapore lawfully, only the law of the destination applies to it.",
+     "right": false,
+     "why_not": "The organisation stays responsible for data processed on its behalf."
+    },
+    {
+     "text": "A certified processor takes over the clinic's duties for as long as it holds the records.",
+     "right": false,
+     "why_not": "The PRP system does not change who is responsible."
+    },
+    {
+     "text": "A processor certificate helps with the transfer but leaves responsibility where it was.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Keep checking the host, enforce the contract, and plan for a breach as if the records were in-house.",
+   "advice_b": null,
+   "law": "An organisation has the same obligations for data processed on its behalf as if it processed the data itself. The Global CBPR Forum says the processor system does not change the allocation of responsibility.",
+   "takeaway": "You can certify the processor, but you cannot pass on the duty.",
+   "note": "Plan on the footing that the clinic remains answerable for the records. The PDPA gives you the same obligations for data a processor handles for you as if you handled it yourself ({1}). A processor certificate does not alter that. The Forum that runs the scheme says it does not change the allocation of responsibility between controller and processor ({2|Global CBPR Policies, para 29}). So keep checking the host, enforce the contract, and have a breach plan that covers it. A certificate can support the transfer itself, but it moves none of your responsibility to the host.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Global CBPR Policies, Rules and Guidelines para 29",
+     "url": "https://www.globalcbpr.org/wp-content/uploads/Global-CBPR-Policies-Rules-and-Guidelines_Final-as-of-April-11-2024.pdf#page=7",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "X011",
+    "X038"
+   ],
+   "support": [
+    {
+     "quote": "An organisation has the same obligation under this Act in respect of personal data processed on its behalf and for its purposes by a data intermediary as if the personal data were processed by the organisation itself",
+     "from": "pdpa_s4.txt"
+    },
+    {
+     "quote": "nothing in the Global PRP System changes the allocation of responsibility in the controller-processor relationship under applicable laws",
+     "from": "global_cbpr_policies.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-cbpr-07",
+   "pre": "A Singapore employer will send staff files to a certified shared-services company in Japan. The scope of its Global CBPR certificate covers",
+   "a": "staff and customer data",
+   "b": "customer data only",
+   "post": ". Should the employer rely on the certificate alone?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Scope is an internal matter for the certifier and has no bearing on what others may rely on.",
+     "right": false,
+     "why_not": "The certified company's commitments extend only to data within scope."
+    },
+    {
+     "text": "A certified company is assessed only on data within the scope of its certificate.",
+     "right": true
+    },
+    {
+     "text": "Staff data is outside every CBPR certificate, because the system protects consumers only.",
+     "right": false,
+     "why_not": "The system covers personal information within the certificate's scope, whatever its type."
+    }
+   ],
+   "advice_a": "Yes. Keep a copy of the entry showing the scope, and watch the expiry date.",
+   "advice_b": "No. Add a contract that requires comparable protection for the staff files and names Japan.",
+   "law": "A certified organisation applies the programme requirements to personal information within the scope of its certification. The PDPA regulations ask whether the recipient holds a certification and do not mention scope.",
+   "takeaway": "Read the scope of a certificate as well as its date.",
+   "note": "Rely on the certificate alone only if its scope takes in staff data. If it covers customer data only, add a contract that requires comparable protection for the staff files and names Japan. A certified company commits to the programme's requirements for information within the scope of its certification ({1|Global CBPR Policies, para 8}). The PDPA regulations ask only whether the recipient holds a certificate ({2}), so it is not settled that an out-of-scope transfer fails. A contract is the prudent course, because the certificate gives those files no assessed protection.",
+   "position": "cautious",
+   "open_note": "The regulations ask whether the recipient holds a certification and say nothing about its scope. Whether an out-of-scope transfer qualifies is not settled. The prudent course is to add a contract.",
+   "cites": [
+    {
+     "label": "Global CBPR Policies, Rules and Guidelines para 8",
+     "url": "https://www.globalcbpr.org/wp-content/uploads/Global-CBPR-Policies-Rules-and-Guidelines_Final-as-of-April-11-2024.pdf#page=4",
+     "kind": "other"
+    },
+    {
+     "label": "PDP Regulations 2021 reg 12(1)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr12-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X037",
+    "X007"
+   ],
+   "support": [
+    {
+     "quote": "for all personal information that they have collected or received that is within the scope of its certification",
+     "from": "global_cbpr_policies.txt"
+    },
+    {
+     "quote": "if the recipient holds a specified certification that is granted or recognised under the law of that country or territory to which the personal data is transferred",
+     "from": "pdp_regulations_part3.txt"
+    }
+   ]
+  }
+ ]
+}

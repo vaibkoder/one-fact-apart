@@ -1,0 +1,399 @@
+{
+ "topic": "listed",
+ "title": "When the company is listed",
+ "blurb": "SGX disclosure alongside the regulators' notices.",
+ "questions": [
+  {
+   "id": "incident-listed-01",
+   "pre": "An attack will keep a listed manufacturer's main plant shut for weeks, enough to move its share price. Staff data was exposed too, and its assessment of that breach under the PDPA is",
+   "a": "finished",
+   "b": "still under way",
+   "post": ". Must it announce the shutdown on SGXNET now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The market must hear now. The PDPA assessment answers another question.",
+     "right": true
+    },
+    {
+     "text": "The exposure of staff data is always material to investors.",
+     "right": false,
+     "why_not": "It is not always. Here it is the shutdown that would move the share price."
+    },
+    {
+     "text": "A cyberattack must always be announced, however small it is.",
+     "right": false,
+     "why_not": "Only material information must be announced. Here the shutdown is material."
+    }
+   ],
+   "advice_a": "Tell it yes. Announce the shutdown now, with a trading halt if the market is open. Say that the data question is still being looked into if that is so, and update later.",
+   "advice_b": null,
+   "law": "SGX Rule 703(1): announce information likely to materially affect the share price. Practice Note 7.1 para 5.5: announce a developing event without delay, even if its impact cannot yet be measured.",
+   "takeaway": "Announce what is material today. The data assessment can follow.",
+   "note": "Announce the shutdown now, and don't wait for the data team. Information that is likely to move the share price materially has to be announced ({1|SGX Rule 703(1)}). SGX expects this without delay even while an event is developing and its impact cannot be measured ({2|Practice Note 7.1 para 5.5}). The PDPA assessment has its own purpose and its own standard, which is to be reasonable and quick ({3}). If it's unfinished, say that you are still checking whether personal data was affected. Follow up when you know more.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SGX Mainboard Rule 703(1)",
+     "url": "https://rulebook.sgx.com/rulebook/703-0",
+     "kind": "other"
+    },
+    {
+     "label": "SGX Practice Note 7.1 para 5.5",
+     "url": "https://rulebook.sgx.com/rulebook/practice-note-71-continuing-disclosure",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q003",
+    "Q095",
+    "Q099",
+    "Q106"
+   ],
+   "support": [
+    {
+     "quote": "An issuer must announce any information known to the issuer concerning it or any of its subsidiaries or associated companies which",
+     "from": "sgx_rule_703.txt"
+    },
+    {
+     "quote": "Issuers must still make disclosure of the event without delay.",
+     "from": "sgx_practice_note_7_1.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Material information must be disclosed when it arises, even if during trading hours. The Exchange will expect the issuer to request a trading halt",
+     "from": "sgx_appendix_7_1.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-listed-02",
+   "pre": "A data breach is big enough to move the share price of a company listed on SGX. The breach happened at",
+   "a": "its wholly owned subsidiary",
+   "b": "an associated company in which it holds 30%",
+   "post": ", which has already notified the PDPC. Must the listed company make an announcement itself?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "SGX's rule covers what a listed company knows about its subsidiaries and associated companies alike.",
+     "right": true
+    },
+    {
+     "text": "The notice to the PDPC names the listed company as owner, and that makes it announce.",
+     "right": false,
+     "why_not": "The duty comes from SGX's rules, whatever the PDPC notice says."
+    },
+    {
+     "text": "A listed company answers for any company in which it holds a single share.",
+     "right": false,
+     "why_not": "The rule names subsidiaries and associated companies. It does not reach every small holding."
+    }
+   ],
+   "advice_a": "Tell it yes. Announce on SGXNET as soon as it knows that the information is material. Agree the facts with the company that was breached, so that the PDPC notice and the announcement match.",
+   "advice_b": null,
+   "law": "SGX Rule 703(1) covers information known to the issuer about it or any of its subsidiaries or associated companies. The PDPC notice is the duty of the organisation whose data was breached.",
+   "takeaway": "The breached company tells the PDPC. The listed company tells the market.",
+   "note": "Yes, the announcement is yours to make, even though the breach happened elsewhere in the group. The rule covers information you know about the company itself and about its subsidiaries and associated companies ({1|SGX Rule 703(1)}). The notice to the PDPC is a different duty, and it belongs to the organisation whose data was breached ({2}). It has done its part. You now need the facts quickly, so ask it for a copy of what it filed. An announcement that differs from the PDPC notice will need explaining to both SGX and the PDPC.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SGX Mainboard Rule 703(1)",
+     "url": "https://rulebook.sgx.com/rulebook/703-0",
+     "kind": "other"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q026",
+    "Q095"
+   ],
+   "support": [
+    {
+     "quote": "An issuer must announce any information known to the issuer concerning it or any of its subsidiaries or associated companies which",
+     "from": "sgx_rule_703.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Where a data breach is notifiable to the Commission, each organisation has to notify the Commission.",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-listed-03",
+   "pre": "A listed IT company loses its biggest customer's confidential data. The loss of that customer would move its share price, and it has just been told that the contract is ended. The contract",
+   "a": "forbids any disclosure of security incidents",
+   "b": "says nothing about disclosing security incidents",
+   "post": ". Must it announce the loss of the contract?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A confidentiality clause does not excuse a listed company from announcing material information.",
+     "right": true
+    },
+    {
+     "text": "A clause like that is always void, so it can be ignored.",
+     "right": false,
+     "why_not": "The clause may still bind as a contract. SGX will not accept it as a reason for silence."
+    },
+    {
+     "text": "A listed company has to announce the end of every customer contract, whatever its size.",
+     "right": false,
+     "why_not": "Only material information must be announced. Here the loss would move the share price."
+    }
+   ],
+   "advice_a": "Tell it yes. Announce the end of the contract and its likely effect. Tell the customer first if there is time, keep its name and technical detail to what is needed, and check what the contract still requires it to keep confidential.",
+   "advice_b": null,
+   "law": "SGX Practice Note 7.1 para 4.5: SGX expects material information to be disclosed even if the company has signed a non-disclosure agreement. The exception is where disclosure would be a breach of law (Rule 703(2)).",
+   "takeaway": "Do not sign away the ability to tell the market.",
+   "note": "Plan the announcement, whatever the contract says. SGX expects material information to be announced even if you have signed a non-disclosure agreement ({1|SGX Practice Note 7.1 para 4.5}). The rule gives way only where disclosure would be a breach of law ({2|SGX Rule 703(2)}). Don't assume that breaking a contract counts as that. The clause can still leave you with a claim from the customer, so say no more than the market needs. For the next contract, add an exception for disclosures required by law or by a stock exchange.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SGX Practice Note 7.1 para 4.5",
+     "url": "https://rulebook.sgx.com/rulebook/practice-note-71-continuing-disclosure",
+     "kind": "guidelines"
+    },
+    {
+     "label": "SGX Mainboard Rule 703(2)",
+     "url": "https://rulebook.sgx.com/rulebook/703-0",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Q095",
+    "Q096",
+    "Q105"
+   ],
+   "support": [
+    {
+     "quote": "notwithstanding that the information is confidential or that the issuer has signed a non-disclosure agreement",
+     "from": "sgx_practice_note_7_1.txt"
+    },
+    {
+     "quote": "does not apply to information which it would be a breach of law to disclose",
+     "from": "sgx_rule_703.txt"
+    },
+    {
+     "quote": "An issuer must announce any information known to the issuer concerning it or any of its subsidiaries or associated companies which",
+     "from": "sgx_rule_703.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-listed-04",
+   "pre": "A listed company is looking into a suspected data breach. Nothing is confirmed, and it has tried to keep the matter confidential. It would move the share price if true. As of this morning, the details of the investigation are",
+   "a": "in an accurate report on a news site",
+   "b": "still known only to the team working on it",
+   "post": ". Must it make an announcement now?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exception for uncertain matters ends when confidentiality is lost.",
+     "right": true
+    },
+    {
+     "text": "A company must answer every news story about it, however vague.",
+     "right": false,
+     "why_not": "SGX generally does not expect replies to mere rumour. This story is accurate and detailed."
+    },
+    {
+     "text": "A news story ends the PDPA assessment, so the facts are treated as settled from then on.",
+     "right": false,
+     "why_not": "A news story does not finish an assessment, and SGX disclosure does not wait for one."
+    }
+   ],
+   "advice_a": "Tell it yes. Ask for a trading halt if the market is open, and release a holding statement that says what is known and what is still being checked.",
+   "advice_b": "Tell it not yet, as long as the matter stays confidential and uncertain. Limit who knows, prepare a holding statement now, and carry on with the PDPA assessment without delay.",
+   "law": "SGX Rule 703(3): the exception needs three conditions, including confidentiality. If one fails, the company must announce immediately (Appendix 7.1 para 10). Leaked material information must be announced (Practice Note 7.1 para 4.3).",
+   "takeaway": "When the secret is out, so is the exception.",
+   "note": "Have a holding statement ready from the first day, because one news story can change the answer. You may stay silent while all three conditions of the exception apply, and one of them is that the information is confidential ({1|SGX Rule 703(3)}). A leak ends that. You must then announce immediately ({2|Appendix 7.1 para 10}), and a holding statement is the right form if the facts are uncertain ({3|Practice Note 7.1 para 4.3}). None of this affects the PDPA. Your assessment of the suspected breach has to go on at the same pace ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SGX Mainboard Rule 703(3)",
+     "url": "https://rulebook.sgx.com/rulebook/703-0",
+     "kind": "other"
+    },
+    {
+     "label": "SGX Mainboard Rules, Appendix 7.1 para 10",
+     "url": "https://rulebook.sgx.com/rulebook/appendix-71-corporate-disclosure-policy",
+     "kind": "other"
+    },
+    {
+     "label": "SGX Practice Note 7.1 para 4.3",
+     "url": "https://rulebook.sgx.com/rulebook/practice-note-71-continuing-disclosure",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q003",
+    "Q097",
+    "Q098",
+    "Q104"
+   ],
+   "support": [
+    {
+     "quote": "does not apply to particular information while each of the following conditions applies",
+     "from": "sgx_rule_703.txt"
+    },
+    {
+     "quote": "Should any of the conditions cease to be satisfied, the exception will similarly cease to be available, and the issuer must disclose the information immediately.",
+     "from": "sgx_appendix_7_1.txt"
+    },
+    {
+     "quote": "An issuer is required to announce any material, non-public information that has leaked to the market",
+     "from": "sgx_practice_note_7_1.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-listed-05",
+   "pre": "A listed bank has suffered a serious data breach that will move its share price. It is about to announce it on SGXNET. An hour before that, it wants to give a private briefing to",
+   "a": "MAS, its regulator",
+   "b": "its two largest shareholders",
+   "post": ". Can it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Notifying a regulator is not selective disclosure. Briefing chosen investors is.",
+     "right": true
+    },
+    {
+     "text": "Large shareholders may be told early only if MAS agrees first, and it has not been asked.",
+     "right": false,
+     "why_not": "Consent from MAS would not help. SGX does not allow some investors to be told before the rest."
+    },
+    {
+     "text": "MAS must approve every SGXNET announcement that a bank makes.",
+     "right": false,
+     "why_not": "MAS gets its own notice of the incident. It does not approve the announcement."
+    }
+   ],
+   "advice_a": "Tell it yes, and mark the information as not yet public. Do not hold any required notice back for the briefing. Notice of a relevant incident is due within one hour of discovery.",
+   "advice_b": "Tell it no. The two shareholders should get the news from SGXNET with everyone else. A call can follow once the announcement is out.",
+   "law": "SGX Appendix 7.1 para 23 bars selective disclosure of material information to stockholders and others before it is made public. Notice FSM-N05 para 7 requires a bank to notify MAS within one hour of discovering a relevant incident.",
+   "takeaway": "Regulators can hear first. Investors hear together.",
+   "note": "Call MAS, and let the shareholders wait. If this is a relevant incident, you owe MAS a notice within one hour of discovery ({1|Notice FSM-N05 para 7}), whatever your timetable for the announcement. The shareholders are in a different position. SGX does not allow material information to be given to chosen stockholders before it has been made public ({2|SGX Appendix 7.1 para 23}). A private hour's warning would also give them a chance to trade on it. Prepare a short script for investor calls, and use it only once the announcement is live.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "SGX Mainboard Rules, Appendix 7.1 para 23",
+     "url": "https://rulebook.sgx.com/rulebook/appendix-71-corporate-disclosure-policy",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Q034",
+    "Q100"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "under no circumstances should disclosure of material information be made on an individual or selective basis to analysts, stockholders, or other persons unless",
+     "from": "sgx_appendix_7_1.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-listed-06",
+   "pre": "A listed retailer confirms a customer data breach that will move its share price, and has drafted its notice to the PDPC. The announcement on SGXNET is almost ready. It is",
+   "a": "2 pm on a trading day",
+   "b": "8 pm, after the market has closed",
+   "post": ". Should it ask SGX for a trading halt?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "SGX expects a halt for news released in trading hours.",
+     "right": true
+    },
+    {
+     "text": "A halt is there to protect the PDPC's inquiry, which runs only in office hours.",
+     "right": false,
+     "why_not": "The halt gives the market time to absorb the news. It has nothing to do with the PDPC."
+    },
+    {
+     "text": "News released after the close does not become material until trading starts again.",
+     "right": false,
+     "why_not": "The hour does not change whether it is material. No halt is needed tonight because there is no trading to stop."
+    }
+   ],
+   "advice_a": "Tell it yes. Ask for the halt now, release the announcement, and send the PDPC notice without waiting for trading to start again.",
+   "advice_b": "Tell it no halt is needed tonight. Release the announcement this evening, well before the market opens. Ask for a halt before the opening only if it cannot be released by then.",
+   "law": "SGX Appendix 7.1 para 21: material information is disclosed when it arises, even during trading hours, and SGX expects a request for a trading halt then. The PDPA deadline runs separately (s 26D(1)).",
+   "takeaway": "Trading hours decide the halt. They do not decide the duty.",
+   "note": "Look at the clock, then act either way. During trading hours, SGX expects you to ask for a halt so that everyone can read the news before dealing ({1|SGX Appendix 7.1 para 21}). At 8 pm there is no trading to stop, so publish tonight and let investors start the day informed. Don't hold the news until morning just because the market is shut. The PDPC notice follows its own timetable, as soon as practicable and within three calendar days after the day of assessment ({2}). Check that both say the same thing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SGX Mainboard Rules, Appendix 7.1 para 21",
+     "url": "https://rulebook.sgx.com/rulebook/appendix-71-corporate-disclosure-policy",
+     "kind": "other"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q095",
+    "Q099"
+   ],
+   "support": [
+    {
+     "quote": "Material information must be disclosed when it arises, even if during trading hours. The Exchange will expect the issuer to request a trading halt",
+     "from": "sgx_appendix_7_1.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "An issuer must announce any information known to the issuer concerning it or any of its subsidiaries or associated companies which",
+     "from": "sgx_rule_703.txt"
+    }
+   ]
+  }
+ ]
+}

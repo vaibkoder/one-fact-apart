@@ -1,0 +1,379 @@
+{
+ "topic": "governance",
+ "title": "Board, management and control functions",
+ "blurb": "Who approves, who decides and who answers to MAS for AI risk.",
+ "questions": [
+  {
+   "id": "masai-governance-01",
+   "pre": "An insurer asks who should approve a new AI paper: its board, or senior management. The paper sets out",
+   "a": "the overall approach to governing AI",
+   "b": "the detailed method for rating AI risk",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The board approves the framework that sets the approach. Operational methods may be approved below it.",
+     "right": true
+    },
+    {
+     "text": "Rating methods need the board, because they fix risk appetite, while broad approach papers can stay below it.",
+     "right": false,
+     "why_not": "It is the other way round. The overall approach is for the board."
+    },
+    {
+     "text": "Senior management owns AI strategy, and the board needs to approve only the technical controls.",
+     "right": false,
+     "why_not": "The board approves the overall approach. Technical documents may be approved below it."
+    }
+   ],
+   "advice_a": "Send it to the board, or a committee the board has delegated, for approval and regular review.",
+   "advice_b": "Senior management or a relevant committee may approve it. Check that it fits the framework the board approved.",
+   "law": "The board or its delegated committee approves and regularly reviews the overall AI governance approach. MAS says it expects board approval only for key frameworks. Operational or technical documents, such as the approach to risk materiality assessment, may be approved by senior management or relevant committees as appropriate.",
+   "takeaway": "Boards set the approach. Management can settle the method.",
+   "note": "It turns on what the paper does. If it sets your overall approach to governing AI, it should go to the board, or a committee the board has delegated, for approval and regular review ({1}). If it only sets out the detailed method for rating AI risk, senior management or a relevant committee may approve it. MAS says it expects board approval only for the key documents that set the overall approach ({2}). Either way, make sure the method fits the framework the board has approved.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 3.4(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 4.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A042",
+    "A043",
+    "A044"
+   ],
+   "support": [
+    {
+     "quote": "approving and regularly reviewing the overall governance approach for AI risk management,",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "MAS only expects the board (or a committee delegated by it) to approve key frameworks, structures, policies and procedures",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "may be approved by senior management or relevant committees as appropriate.",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-governance-02",
+   "pre": "A bank wants firm-wide, coordinated oversight of AI risk across all its functions. The body in charge will be",
+   "a": "a new committee that deals only with AI",
+   "b": "its existing risk committee, with wider terms",
+   "post": ". It asks whether MAS expects something different.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Oversight of AI rests with the board alone, so committees below it are only advisory.",
+     "right": false,
+     "why_not": "The board may use a delegated committee, and senior management has its own responsibilities."
+    },
+    {
+     "text": "MAS looks at AI risk one use case at a time, so firm-wide structures are of no interest to it.",
+     "right": false,
+     "why_not": "MAS expects a consolidated view of AI risk across the organisation."
+    },
+    {
+     "text": "MAS looks for consistent and coordinated management of AI risk, and leaves the choice of structure to the firm.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Either structure is fine. Be ready to show that it gives one consolidated view of AI risk across the bank.",
+   "advice_b": null,
+   "law": "Institutions may create a new central function or use existing ones, if management of AI risk stays consistent and coordinated. MAS first proposed a dedicated committee where AI exposure is material. It now says none is needed solely to meet this expectation, but looks for a consolidated view of AI risk.",
+   "takeaway": "Show the joined-up view, not a new committee.",
+   "note": "Either structure is fine, so choose the one that will work in your bank. The Guidelines accept a new central function or the use of existing risk functions ({1}). MAS first proposed a dedicated committee where AI exposure is material, but it now says you need not set one up solely to meet this expectation ({2|MAS's media release of 7 October 2026}). What you should be able to show is a consolidated view of AI risk across the organisation, managed consistently by all relevant functions ({3|para 5.3 of the Response Paper}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 3.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS media release, 7 October 2026, para 4",
+     "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions",
+     "kind": "other"
+    },
+    {
+     "label": "MAS AI Response Paper, para 5.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A049",
+    "A050",
+    "A051",
+    "A122"
+   ],
+   "support": [
+    {
+     "quote": "approaches to AI risk management, such as creating a new centralised function to manage all risks from",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "FIs need not establish a dedicated AI committee solely to meet this expectation.",
+     "from": "media_release_2026.txt"
+    },
+    {
+     "quote": "the FI should still ensure that there is a consolidated view of risks from AI use across the organisation",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "dedicated cross-functional committee to ensure adequate AI oversight and proactively address potential",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-governance-03",
+   "pre": "A Singapore insurer belongs to a global group. It wants to name one committee to discharge its board's AI oversight duties. The choice is",
+   "a": "the group's regional risk committee",
+   "b": "the insurer's own senior management committee",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A regional body may step in only where the insurer has no board-level committee of its own.",
+     "right": false,
+     "why_not": "Either route is open. One does not depend on the absence of the other."
+    },
+    {
+     "text": "A group body above local management can carry the board's role, but local management cannot replace it.",
+     "right": true
+    },
+    {
+     "text": "Management committees sit inside the insurer, and MAS wants AI oversight to move outside the insurer.",
+     "right": false,
+     "why_not": "A board-level committee inside the insurer is also acceptable."
+    }
+   ],
+   "advice_a": "This can work. Confirm that the committee's role covers oversight of the insurer and its AI risks, and keep local senior management accountable.",
+   "advice_b": "Choose a board-level committee or a group body beyond local management. The management committee may take on certain delegated tasks only.",
+   "law": "In a global group, the board's responsibilities may be discharged by a board-level committee, or by a body beyond local management that is responsible for overseeing the institution in Singapore and its AI risks. A board may delegate certain responsibilities to senior management committees but retains overall accountability.",
+   "takeaway": "A board committee or group body can carry the role. Local management cannot.",
+   "note": "Your group's regional risk committee can take this role, but your own management committee should not. For a firm in a global group, the board's part may be played by a body beyond local management that is responsible for overseeing you, including your AI risks ({1}). A regional committee can fit that description, so confirm that its remit covers you. Your board may still hand certain responsibilities to senior management committees, but it keeps overall accountability ({2}). If you prefer a local body, use a committee of the board.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, footnote 17",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 4.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A045",
+    "A046",
+    "A052"
+   ],
+   "support": [
+    {
+     "quote": "the committee could be a governing body or committee beyond local management",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "A board may delegate certain responsibilities to senior management committees, but it retains overall accountability.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "Local senior management remains accountable for ensuring that group frameworks, if adopted for",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-governance-04",
+   "pre": "No one on a finance company's board has a technical background in AI. The board plans to follow, without question, the views of",
+   "a": "an outside AI expert it will hire",
+   "b": "a data scientist it will appoint as a director",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Expertise can be added in several ways, but the board should still use its own judgement.",
+     "right": true
+    },
+    {
+     "text": "Each director should have hands-on technical skill in AI, so relying on one person falls short.",
+     "right": false,
+     "why_not": "MAS does not expect hands-on technical expertise from the board."
+    },
+    {
+     "text": "A board without technical skill should pass AI oversight entirely to senior management until it has been trained.",
+     "right": false,
+     "why_not": "The board keeps its oversight role. It can add expertise and training."
+    }
+   ],
+   "advice_a": "Bring in the expertise, but change the plan. The board should understand the main AI risks, challenge management and reach its own decisions.",
+   "advice_b": null,
+   "law": "MAS does not expect the board to have hands-on technical expertise to challenge AI use at a granular level. It should understand AI risks well enough to oversee and challenge. It may add expertise on the board, training or independent input, but advice does not replace its own oversight.",
+   "takeaway": "Borrow the expertise, keep the judgement.",
+   "note": "Adding the expertise is sensible, but following it without question is not. MAS does not expect your board to have the hands-on technical skill to challenge AI in fine detail, and it accepts expertise on the board, training or independent advice as ways to fill the gap ({1}). It also says that advice is no substitute for the board's own oversight. The same thinking applies where the expert is one of the directors. The board as a whole should understand the main AI risks, challenge management and reach its own decisions.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 4.10(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=12",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A047",
+    "A048"
+   ],
+   "support": [
+    {
+     "quote": "The board is not expected to possess hands-on technical expertise to challenge AI use at a granular level.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "is not a substitute for the board’s own oversight responsibilities.",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-governance-05",
+   "pre": "At a bank, business units run the first check on whether a new tool counts as AI. The final decision rests with",
+   "a": "the risk management function",
+   "b": "the business unit that wants the tool",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Guidelines name the risk management function as the only body allowed to make this decision.",
+     "right": false,
+     "why_not": "They ask the firm to designate a control function and do not name one."
+    },
+    {
+     "text": "A business unit may have the final say only for low-risk tools, and the risk here is still unknown.",
+     "right": false,
+     "why_not": "There is no low-risk exception. The control function has the final say."
+    },
+    {
+     "text": "Units may do the checking, but the last word on what counts as AI should sit with a designated control function.",
+     "right": true
+    }
+   ],
+   "advice_a": "Keep this structure, with the risk function formally designated for the task. Have it document outcomes, check consistency across units and review the process regularly.",
+   "advice_b": "Change it. Designate a control function with independent oversight and the final say. Units can still run the first check.",
+   "law": "An institution should designate a control function to be responsible for AI identification. Business units may carry out the work, but the control function should keep sufficient and independent oversight and be the final arbiter on whether a use is AI.",
+   "takeaway": "Units can check. A control function decides.",
+   "note": "Your business units can keep doing the first check, but they should not have the last word. The Guidelines expect a designated control function to be the final arbiter on whether something counts as AI ({1}). If your risk management function already plays that part, keep the structure and make sure it documents outcomes and applies the process consistently. If the unit that wants the tool decides, move the decision. MAS accepts units doing the work so long as the control function keeps sufficient and independent oversight ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 4.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 8.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=26",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A054",
+    "A055"
+   ],
+   "support": [
+    {
+     "quote": "also be the final arbiter on whether a given use constitutes AI use.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "so long as the designated control functions retain sufficient and independent oversight",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-governance-06",
+   "pre": "A foreign bank's Singapore branch manages AI risk under",
+   "a": "its head office's AI framework",
+   "b": "an AI framework it wrote itself",
+   "post": ". It asks who should be able to show MAS how AI risk is overseen in Singapore.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Head office answers for both frameworks, because a branch is legally part of the same company.",
+     "right": false,
+     "why_not": "Local senior management remains accountable, even when relying on a group framework."
+    },
+    {
+     "text": "Local senior management stays answerable for AI risk in Singapore, whoever wrote the framework it uses.",
+     "right": true
+    },
+    {
+     "text": "Each business unit head answers for the AI tools used in that unit, without any central role.",
+     "right": false,
+     "why_not": "Senior management is responsible for effective implementation across the institution."
+    }
+   ],
+   "advice_a": "Local senior management. Make sure it sees Singapore reports, has a say in decisions and can escalate local issues. Keep evidence of this.",
+   "advice_b": null,
+   "law": "Senior management is responsible for implementing AI risk frameworks effectively. Where a group framework is adopted, local senior management remains accountable for making sure it deals with Singapore requirements, and should be able to show MAS how it discharges oversight.",
+   "takeaway": "Borrow the framework, not the accountability.",
+   "note": "Your senior management in Singapore should be able to show MAS this, whichever framework you use. You may use head office's framework if it meets the Guidelines, but local senior management remains accountable for making sure it deals with Singapore conditions and rules ({1}). If you wrote your own framework, senior management is responsible for putting it into effect across the branch ({2}). In practice, it needs Singapore reports, a say in decisions and a clear way to escalate local issues.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 3.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 3.5(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A052",
+    "A113",
+    "A053",
+    "A012"
+   ],
+   "support": [
+    {
+     "quote": "Local senior management remains accountable for ensuring that group frameworks, if adopted for",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "ensuring the effective implementation of AI-related risk management frameworks, structures,",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "Local senior management should also be able to demonstrate to MAS how they discharge their",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "may take guidance from or leverage their Group’s AI risk management frameworks, as long as those",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  }
+ ]
+}

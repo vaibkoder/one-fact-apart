@@ -37,9 +37,17 @@ main{padding-top:30px;padding-bottom:48px}
 /* home */
 .intro h1{font-size:34px;max-width:22em}
 .intro p{max-width:38em;margin:10px 0 0}
-.tabs{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:34px;border-bottom:1px solid var(--rule)}
-.tabs button{text-align:left;background:none;border:0;border-bottom:3px solid transparent;padding:10px 0;margin-bottom:-1px;font-size:19px;color:var(--soft)}
-.tabs button[aria-pressed=true]{color:var(--ink);font-weight:600;border-color:var(--accent)}
+.tabs{margin-top:34px;border-bottom:1px solid var(--rule)}
+.tabs .row{display:grid;grid-template-columns:10em minmax(0,1fr);gap:0 24px;border-top:1px solid var(--rule);padding:7px 0}
+.tabs.only .row{display:block}
+.tabs .group{color:var(--soft);padding:6px 0}
+.tabs .names{display:flex;flex-wrap:wrap;gap:0 26px}
+.tabs button{text-align:left;background:none;border:0;border-bottom:3px solid transparent;padding:6px 0 3px;color:var(--ink)}
+.tabs button[aria-pressed=true]{font-weight:600;border-color:var(--accent)}
+.chooser{display:none;margin-top:28px}
+.chooser label{display:block;margin-bottom:6px;color:var(--soft)}
+.chooser select{width:100%;font:inherit;font-weight:600;color:var(--ink);background:var(--page);border:1px solid var(--edge);border-radius:2px;padding:12px 10px}
+@container (max-width:600px){.tabs:not(.only){display:none}.tabs:not(.only) + .chooser{display:block}}
 .go{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;margin:24px 0 10px}
 .topics{list-style:none;margin:16px 0 0;padding:0}
 .topics li{border-top:1px solid var(--rule)}

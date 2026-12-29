@@ -1,0 +1,439 @@
+{
+ "topic": "leavers",
+ "title": "Employees who leave",
+ "blurb": "What a departing employee may take, remember, prepare and tell a new employer.",
+ "questions": [
+  {
+   "id": "confidence-leavers-01",
+   "pre": "A sales executive leaves a kitchen supplier and starts a competing business. Her contract has no restrictions. In her first week she calls some of the supplier's customers. She knows their names",
+   "a": "from years of dealing with them",
+   "b": "from a customer file she printed before leaving",
+   "post": ". Can the supplier complain that she misused confidential information?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "What she remembers from the job is her own experience, but the printed file belongs to the supplier.",
+     "right": true
+    },
+    {
+     "text": "Names recalled from memory may be wrong, so no court could be sure which customers were taken.",
+     "right": false,
+     "why_not": "Accuracy is not the point. Knowledge gained at work is not protected in this way."
+    },
+    {
+     "text": "Customer names become confidential only when written down, so memory can never be misuse.",
+     "right": false,
+     "why_not": "Form does not decide it. A trade secret that is memorised can still be protected."
+    }
+   ],
+   "advice_a": "Probably not. Customer names that she learned in the job form part of her experience, and she may compete.",
+   "advice_b": "Yes. She should stop using the file, return it, and take advice before she calls anyone else.",
+   "law": "Knowledge and experience that an employee acquires at work is not protectable confidential information. The High Court has distinguished what a former employee remembers from lists and documents that he takes with him.",
+   "takeaway": "You may leave with your memory, but not with the file.",
+   "note": "You can probably call customers you simply remember, but not customers you found in a printed file. The High Court has said that the knowledge and experience an employee gains at work is not protectable confidential information ({1|Asia Petworld [2022] SGHC 128 at [43]}). In that case, a claim over supplier information failed because it rested only on what was in the former employee's head ({2|at [46]}). A customer file is different, because it is a compiled record that is valuable to the business ({3|Adinop [2019] SGCA 67 at [57]} and {4|[87]}). If you printed one, stop using it, return it, and take advice before you call anyone else.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Asia Petworld Pte Ltd v Sivabalan s/o Ramasami [2022] SGHC 128 at [43]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_128",
+     "kind": "case"
+    },
+    {
+     "label": "Asia Petworld Pte Ltd v Sivabalan s/o Ramasami [2022] SGHC 128 at [46]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_128",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [57]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [87]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C056",
+    "C057",
+    "C097",
+    "C160",
+    "C058"
+   ],
+   "support": [
+    {
+     "quote": "the knowledge and experience that an employee acquires during his employment is not protectable confidential information",
+     "from": "2022_SGHC_128.txt"
+    },
+    {
+     "quote": "rests solely on information in the first defendant’s head which he acquired through the course of his employment",
+     "from": "2022_SGHC_128.txt"
+    },
+    {
+     "quote": "its list of customers matched against detailed information derived from business dealings with these customers is a core aspect of its business",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "the Customer Information possess the necessary quality of confidence",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "While it would be wrong for him to take with him unpublished price lists, he is not prevented from using his knowledge and recollection of company’s prices in his new business.",
+     "from": "2022_SGHC_128.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-leavers-02",
+   "pre": "A dentist employed by a clinic plans to open his own practice nearby next year. While still employed, he",
+   "a": "signs a lease for his new premises",
+   "b": "books the clinic's patients into his new practice",
+   "post": ". Has he breached his implied duty of loyalty?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Patients belong to the clinic, while a lease is a private matter between him and a landlord.",
+     "right": false,
+     "why_not": "Patients do not belong to a clinic. The issue is whether he was already competing."
+    },
+    {
+     "text": "A dentist's professional duties forbid him from moving any patient during a course of treatment.",
+     "right": false,
+     "why_not": "The implied duty to the employer is the issue, and it is not a rule about treatment."
+    },
+    {
+     "text": "The duty allows an employee to prepare to compete, but not to compete while still employed.",
+     "right": true
+    }
+   ],
+   "advice_a": "No, not by that alone. He should prepare in his own time and check his contract for anything stricter.",
+   "advice_b": "Yes, very probably. He should stop at once, because he is taking business from his employer while employed.",
+   "law": "An employee owes an implied duty of good faith and fidelity while employed. The Court of Appeal has held that preparatory steps to compete do not breach it, but actual competitive activity does. The line depends on the facts.",
+   "takeaway": "Prepare if you like. Do not start competing until you leave.",
+   "note": "Signing the lease does not breach your duty, but booking the clinic's patients very probably does. The Court of Appeal has held that merely taking preparatory steps to compete is not a breach of an employee's duty of good faith ({1|Smile Inc [2012] SGCA 39 at [65]}). Actual competitive activity while still employed is a breach, and the line turns on the facts ({2|at [67]}). Setting up a rival business can count as preparation ({3|GTL Agencies [2026] SGHC(A) 6 at [27]}). Moving patients goes further, because the clinic loses their business while it is still paying you. Check your contract too, since it may be stricter.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Smile Inc Dental Surgeons Pte Ltd v Lui Andrew Stewart [2012] SGCA 39 at [65]",
+     "url": "https://www.elitigation.sg/gd/s/2012_SGCA_39",
+     "kind": "case"
+    },
+    {
+     "label": "Smile Inc Dental Surgeons Pte Ltd v Lui Andrew Stewart [2012] SGCA 39 at [67]",
+     "url": "https://www.elitigation.sg/gd/s/2012_SGCA_39",
+     "kind": "case"
+    },
+    {
+     "label": "GTL Agencies (S) Pte Ltd v Neo Boon Huat [2026] SGHC(A) 6 at [27]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCA_6",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C127",
+    "C141",
+    "C035",
+    "C034"
+   ],
+   "support": [
+    {
+     "quote": "the mere taking of such preparatory steps will not constitute a breach of the implied duty of good faith and fidelity",
+     "from": "2012_SGCA_39.txt"
+    },
+    {
+     "quote": "turns on the facts of each particular case",
+     "from": "2012_SGCA_39.txt"
+    },
+    {
+     "quote": "may be regarded as a “preparatory step” and would not amount to actual competitive conduct",
+     "from": "2026_SGHCA_6.txt"
+    },
+    {
+     "quote": "the key issue is whether Neo had engaged in “actual competitive activity”",
+     "from": "2026_SGHCA_6.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-leavers-03",
+   "pre": "In his last week, an analyst downloads confidential fund documents. He cannot give a work reason, but there is no sign that he sent them anywhere. He saved them only to",
+   "a": "the company laptop, which he has handed back",
+   "b": "his own laptop, which he has kept",
+   "post": ". Is he likely to be treated as having taken them?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Company laptops are backed up daily, so his copy there added nothing that was new.",
+     "right": false,
+     "why_not": "Backups are not the point. What matters is whether he kept the information."
+    },
+    {
+     "text": "Files on a company laptop that he returned never left the company, but files on his own laptop did.",
+     "right": true
+    },
+    {
+     "text": "Personal laptops have weaker security, and it is the weak security that makes him a taker.",
+     "right": false,
+     "why_not": "He is a taker because he took the documents without authority, not because of security settings."
+    }
+   ],
+   "advice_a": "No. He should confirm in writing that he kept no other copies, and explain the downloads if asked.",
+   "advice_b": "Yes. He should preserve the laptop, stop using the files, and take advice on returning them.",
+   "law": "The High Court has held that downloading confidential files for purposes unrelated to work is taking them. It reached the opposite result for files downloaded to a company laptop that was returned when the employment ended.",
+   "takeaway": "Ask where the files are now.",
+   "note": "You are unlikely to be treated as a taker if the files went only onto the company laptop that you returned. The High Court reached that result on similar facts ({1|Hayate [2025] SGHC 41 at [140]}). It treated the same employee as a taker for files on his own laptop, because his authority did not cover downloads unrelated to work ({2|at [136]}). It added that keeping files after leaving can be enough by itself ({3|at [139]}). Other High Court decisions are not fully in line, so expect an argument. If the files are on your own laptop, do not wipe it or use them. Take advice on how to return them.",
+   "position": "cautious",
+   "open_note": "High Court decisions differ on whether an employee who copies files that he was allowed to see is a taker. Hayate treated him as one. Uday Mehra left the burden on the employer. The Court of Appeal has not resolved this.",
+   "cites": [
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [140]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [136]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [139]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C049",
+    "C048",
+    "C140",
+    "C061"
+   ],
+   "support": [
+    {
+     "quote": "the defendant cannot be characterised as a “taker” of the confidential information contained in the 20 December downloads",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "such authority did not extend to the defendant accessing and downloading the information for purposes unrelated to the work",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "he could also be characterised as a “taker” on the basis of such retention alone",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "The burden of proving a breach of the obligation of confidence rests on the LCA Group. This is because the plaintiff first acquired the emails with the LCA Group’s knowledge and consent.",
+     "from": "2022_SGHC_23.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-leavers-04",
+   "pre": "A salesman's contract says that when he leaves he must hand back all company documents and keep no copies. He keeps some old quotations for two months, then deletes them. The quotations",
+   "a": "contain prices that are still confidential",
+   "b": "contain nothing that is still confidential",
+   "post": ". Did he break this term of his contract?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The term covers all company documents, and deleting copies later does not undo the breach.",
+     "right": true
+    },
+    {
+     "text": "Quotations are trade secrets by their nature, so the content of these ones is irrelevant.",
+     "right": false,
+     "why_not": "Quotations are not always trade secrets. The term applies because they are company documents."
+    },
+    {
+     "text": "Two months is longer than the grace period that the law allows for returning documents.",
+     "right": false,
+     "why_not": "The law sets no grace period. His contract required return when he left."
+    }
+   ],
+   "advice_a": "Yes. He should admit that he kept them, confirm the deletion with evidence, and check that no copies remain.",
+   "advice_b": null,
+   "law": "A clause requiring the return of all company materials applies according to its own words. A District Court has held that keeping such documents after leaving was a breach, and that deleting them later did not cure it.",
+   "takeaway": "A return clause can bite even when nothing is confidential.",
+   "note": "You broke this term whether or not the quotations were confidential. It covers all company documents, so you had to hand them back and keep no copies when you left. On a similar clause, a District Court noted that the employee had to surrender all materials ({1|Klerra [2026] SGDC 397 at [245]}). It held that deleting the documents afterwards did not cure the breach ({2|at [55]}). The company may recover only a small sum if it lost nothing. Tell it what you kept, give it proof of the deletion, and check your other devices and accounts for copies.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Klerra Pte Ltd v Chew See Cheong Danny [2026] SGDC 397 at [245]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_397",
+     "kind": "case"
+    },
+    {
+     "label": "Klerra Pte Ltd v Chew See Cheong Danny [2026] SGDC 397 at [55]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_397",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C145",
+    "C038",
+    "C037",
+    "C044"
+   ],
+   "support": [
+    {
+     "quote": "Clause 6.5 requires the employee to surrender all Materials to the Claimant upon termination of the employment relationship and prohibits the retention of copies thereafter.",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "Any subsequent deletion of the documents only affects the period of the breach. It does not retrospectively cure it.",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "neither pleaded nor proved any justification for retaining copies of the Claimant’s quotations, contracts, and invoices post-termination",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "every breach of contract entitles the innocent party to at least nominal damages",
+     "from": "2026_SGDC_397.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-leavers-05",
+   "pre": "A technician leaves a coatings company. His contract says nothing about confidentiality after he goes. He is about to tell his new employer",
+   "a": "the company's secret coating formula",
+   "b": "how the company arranges its weekly shifts",
+   "post": ". Can his former employer stop him?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only information that could be patented is protected once a person has left the job.",
+     "right": false,
+     "why_not": "The test is whether it is a trade secret, not whether it could be patented."
+    },
+    {
+     "text": "Shift arrangements concern other staff, so only those staff members could object to him.",
+     "right": false,
+     "why_not": "The employer's own implied protection is the issue, and it does not reach this far."
+    },
+    {
+     "text": "Without a suitable clause, little more than trade secrets stays protected after the job ends.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. The company should write to him and his new employer at once, and consider an urgent injunction.",
+   "advice_b": "Probably not. Routine working arrangements are unlikely to be a trade secret. A suitable clause might have changed the answer.",
+   "law": "After employment ends, the implied duty protects only trade secrets or information of a similarly high degree of confidentiality. An express clause can protect other confidential information, subject to restraint of trade, but not the employee's own skill and knowledge.",
+   "takeaway": "No clause, narrow protection.",
+   "note": "You can stop him from passing on the formula, but probably not from describing the shifts. The High Court has explained that a former employee's implied duty goes only as far as protecting trade secrets ({1|Clearlab [2014] SGHC 221 at [73]}). Some information that must be kept confidential during the job is free to use afterwards ({2|Asia Petworld [2022] SGHC 128 at [42]}). A secret formula is protected, but ordinary shift arrangements are unlikely to be. For the future, use a confidentiality clause. Subject to restraint of trade, it can protect confidential information that is not a trade secret, though not an employee's own skill and knowledge ({3|Clearlab at [78]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Clearlab SG Pte Ltd v Ting Chong Chai [2014] SGHC 221 at [73]",
+     "url": "https://www.elitigation.sg/gd/s/2014_SGHC_221",
+     "kind": "case"
+    },
+    {
+     "label": "Asia Petworld Pte Ltd v Sivabalan s/o Ramasami [2022] SGHC 128 at [42]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_128",
+     "kind": "case"
+    },
+    {
+     "label": "Clearlab SG Pte Ltd v Ting Chong Chai [2014] SGHC 221 at [78]",
+     "url": "https://www.elitigation.sg/gd/s/2014_SGHC_221",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C101",
+    "C055",
+    "C102"
+   ],
+   "support": [
+    {
+     "quote": "an ex-employee’s implied obligation only goes as far as to protect trade secrets",
+     "from": "2014_SGHC_221.txt"
+    },
+    {
+     "quote": "not all information that an employee is obliged to keep confidential during his employment is information that is protectable as confidential information after he ceases to be employed",
+     "from": "2022_SGHC_128.txt"
+    },
+    {
+     "quote": "if it is merely a question of the degree of confidentiality of the information, there is no bar against parties agreeing to protect their confidential information",
+     "from": "2014_SGHC_221.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-leavers-06",
+   "pre": "A fund analyst downloads 900 confidential client files to his own laptop for personal reasons. He shows them to nobody. His contract forbids staff to",
+   "a": "misuse or disclose confidential information",
+   "b": "misuse, disclose or download confidential information",
+   "post": ". Can his employer claim breach of confidence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Downloading several hundred files at a time is treated in law as disclosing them.",
+     "right": false,
+     "why_not": "No such rule exists. Taking files can be a breach without any disclosure."
+    },
+    {
+     "text": "He was allowed to use the files only for work, even if the contract does not mention downloading.",
+     "right": true
+    },
+    {
+     "text": "An employee who acts for personal reasons has in effect ended his contract already.",
+     "right": false,
+     "why_not": "His contract does not end that way, and the duty does not turn on it."
+    }
+   ],
+   "advice_a": "Yes. Rely on the equitable duty, and on any contract term that he broke, and demand the return of the files.",
+   "advice_b": null,
+   "law": "An express confidentiality clause does not shut out equity. The High Court has held that authority to download information given for work covers that purpose alone, even where the contract is silent on downloading.",
+   "takeaway": "Silence about downloading is not permission.",
+   "note": "You can claim, whichever wording your contract has. The High Court considered a contract that did not expressly forbid downloading ({1|Hayate [2025] SGHC 41 at [55]}). It held that authority to access and download information for work can only be for that purpose ({2|at [57]}). Nor does it matter that he showed the files to nobody, because taking confidential information without authority is presumed to be a breach ({3|I-Admin [2020] SGCA 32 at [61]}). Demand the return of the 900 files now, and add an express ban on personal downloads to your contracts if you lack one.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [55]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [57]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [61]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C154",
+    "C045",
+    "C003",
+    "C095"
+   ],
+   "support": [
+    {
+     "quote": "does not expressly prevent the accessing and downloading of confidential information for non-work-related purposes",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "can only be for that purpose and that purpose alone",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "An obligation of confidence will also be found where confidential information has been accessed or acquired without a plaintiff’s knowledge or consent.",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "the court will not, ordinarily, impose additional or more extensive obligation of confidentiality in equity",
+     "from": "2019_SGCA_67.txt"
+    }
+   ]
+  }
+ ]
+}

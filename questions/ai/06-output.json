@@ -1,0 +1,337 @@
+{
+ "topic": "output",
+ "title": "What AI produces",
+ "blurb": "Who owns AI output, and when it copies someone else's work.",
+ "questions": [
+  {
+   "id": "ai-output-01",
+   "pre": "An advertising agency must promise its client that copyright exists in a new brochure's text. The text was written by",
+   "a": "a copywriter who used AI to fix spelling",
+   "b": "an AI tool working from a one-line prompt",
+   "post": ". What should the agency do?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The maker of the AI tool is the author of whatever text the tool produces.",
+     "right": false,
+     "why_not": "The author must be a person from whom the work originates. Supplying a tool is not enough."
+    },
+    {
+     "text": "Copyright needs a human author, and a one-line prompt may not be enough to supply one.",
+     "right": true
+    },
+    {
+     "text": "Copyright has to be registered first, and only a person's own work can be registered.",
+     "right": false,
+     "why_not": "The Act's conditions are about originality and authorship, not registration."
+    }
+   ],
+   "advice_a": "Give the promise, once you have checked that the text is original and that the copywriter qualifies as an author under the Act.",
+   "advice_b": "Do not promise copyright in this text. Have a person rewrite it and record that work, or tell the client that protection is doubtful.",
+   "law": "Copyright in a text requires an original work and a human author, who usually must be a qualified individual under the Act. The Court of Appeal has said that highly automated processes may produce no original work, because no human author can be identified. No Singapore decision was found on text generated from a prompt.",
+   "takeaway": "Before you promise copyright, name the human author.",
+   "note": "Give the promise only if you can point to a human author. The Court of Appeal has said that copyright cannot subsist without one ({1|Asia Pacific Publishing [81]}). A copywriter who used AI only to fix spelling is the author, so copyright can exist if the text is original and the copywriter is a qualified individual ({2|Copyright Act s 109(1)}). Whether a one-line prompt makes anyone the author is not settled in Singapore. If that is how the text was made, do not promise copyright. Have a person rewrite it and record that work, or tell the client that protection is doubtful.",
+   "position": "cautious",
+   "open_note": "No Singapore decision was found on whether a person who prompts an AI tool is the author of its text. The Court of Appeal's statement that copyright needs a human author came in a 2011 case on compiled tables under the earlier Copyright Act.",
+   "cites": [
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 [81]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 109(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr109-#pr109-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I094",
+    "I092",
+    "I095"
+   ],
+   "support": [
+    {
+     "quote": "it is clear that copyright cannot subsist without a human author",
+     "from": "asia_pacific_2011_SGCA_37.txt"
+    },
+    {
+     "quote": "the author is a qualified individual when the work is made",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "in cases involving a high degree of automation, there will be no original work produced for the simple reason that there are no identifiable human authors.",
+     "from": "asia_pacific_2011_SGCA_37.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-output-02",
+   "pre": "A shipping data company's tables are produced entirely by software, and no person shapes them. To sue a copier for copyright infringement, it wants to name as the author",
+   "a": "the company itself",
+   "b": "the software",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Tables of data can never be protected by copyright, whoever is named as author.",
+     "right": false,
+     "why_not": "The obstacle is the missing human author, not the fact that these are tables."
+    },
+    {
+     "text": "The author is the employee who entered the data, so both names are wrong.",
+     "right": false,
+     "why_not": "Gathering or entering data is not authorship."
+    },
+    {
+     "text": "An author must be a natural person, so neither name will do.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not sue in copyright on either footing. Protect the tables through contract terms and access controls instead.",
+   "advice_b": null,
+   "law": "The Court of Appeal held in Asia Pacific Publishing that an author must be a natural person, that a company cannot be one, and that copyright cannot subsist without a human author. It decided this under the Copyright Act that applied before the 2021 Act.",
+   "takeaway": "Companies can own copyright but cannot be authors.",
+   "note": "Neither name will work. In a case under the earlier Copyright Act, the Court of Appeal held that an author must be a natural person ({1|Asia Pacific Publishing [72]}), so you cannot name the company, and the software fails for the same reason. Nor can you name an employee who only entered the data, because gathering or entering data is not authorship ({2|same case, [80]}). Because no person shaped these tables, do not sue in copyright. Protect the tables through contract terms and access controls instead.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 [72]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    },
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 [80]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "I093",
+    "I139",
+    "I094",
+    "I095"
+   ],
+   "support": [
+    {
+     "quote": "an “author” must be a natural person in copyright law.",
+     "from": "asia_pacific_2011_SGCA_37.txt"
+    },
+    {
+     "quote": "Although it is undeniable that both contributed to the end product, data aggregation or input is not creativity.",
+     "from": "asia_pacific_2011_SGCA_37.txt"
+    },
+    {
+     "quote": "it is clear that copyright cannot subsist without a human author",
+     "from": "asia_pacific_2011_SGCA_37.txt"
+    },
+    {
+     "quote": "in cases involving a high degree of automation, there will be no original work produced for the simple reason that there are no identifiable human authors.",
+     "from": "asia_pacific_2011_SGCA_37.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-output-03",
+   "pre": "An AI study tool shows students long extracts from textbooks without the publishers' permission. Its operator, which wants to rely on fair use, is",
+   "a": "a tuition company that charges fees",
+   "b": "a charity that offers the tool free",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Whether the use is commercial is only one of several matters that have to be weighed up.",
+     "right": true
+    },
+    {
+     "text": "Showing textbook extracts to students is always fair, because the use is educational.",
+     "right": false,
+     "why_not": "Purpose is one matter. The amount used and the market effect count too."
+    },
+    {
+     "text": "Fair use protects the students who read, and never the operator who supplies extracts.",
+     "right": false,
+     "why_not": "The Act does not limit fair use to readers."
+    }
+   ],
+   "advice_a": "Do not decide this on whether the tool is free. Weigh every factor, especially how much is shown and the effect on textbook sales. Get a licence if in doubt.",
+   "advice_b": null,
+   "law": "Under the Copyright Act 2021, all relevant matters must be considered in deciding whether a use is fair. They include the purpose and whether it is commercial, the nature of the work, the amount used and the effect on the work's market or value.",
+   "takeaway": "Free is not the same as fair.",
+   "note": "Do not rely on being a charity, and do not give up only because you charge fees. The Copyright Act requires all relevant matters to be considered in deciding whether a use is fair ({1|section 191}). Whether it is commercial is one of them. Others include how much of the work you use and the effect on its market ({2|section 191(c) and (d)}). Long extracts that replace a textbook purchase are a concern whoever runs the tool. Weigh every factor, consider showing less and get a licence if you are in doubt.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 191",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr191-#pr191-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 191(c) and (d)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr191-#pr191-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I089",
+    "I090",
+    "I088",
+    "I149",
+    "I087"
+   ],
+   "support": [
+    {
+     "quote": "all relevant matters must be considered in deciding whether a work or a protected performance (including a recording of the performance) is fairly used",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "the effect of the use upon the potential market for, or value of, the work or performance.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "the purpose and character of the use, including whether the use is of a commercial nature or is for non‑profit educational purposes",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "the amount and substantiality of the portion used in relation to the whole work or performance",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "It is a permitted use of a work to make a fair use of the work.",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-output-04",
+   "pre": "A media monitoring company lawfully trained its AI model on news articles under the computational data analysis exception. When subscribers ask about a story, the model gives them",
+   "a": "a short answer in new words",
+   "b": "a nearly complete copy of an article",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The training exception says that a model may show short extracts, but never whole articles.",
+     "right": false,
+     "why_not": "The exception does not draw that line. It limits purpose and supply."
+    },
+    {
+     "text": "Permission to copy for analysis cannot safely be treated as permission to republish articles.",
+     "right": true
+    },
+    {
+     "text": "Answers in new words are the company's own copyright works, which ends any claim by publishers.",
+     "right": false,
+     "why_not": "Whether the company owns the answer does not decide whether it copies someone else's work."
+    }
+   ],
+   "advice_a": "Continue, and test regularly for passages copied from the articles.",
+   "advice_b": "Block these outputs or get a licence. Do not rely on the training exception to cover them.",
+   "law": "Copies made for computational data analysis may not be used for any other purpose. The Act also permits communicating the work to the public from such a copy, but only if the copy is not supplied, except to verify results or for joint research. Otherwise a licence or another permitted use is needed.",
+   "takeaway": "Do not treat permission to train as permission to republish.",
+   "note": "Treat training and output as separate questions. If the model gives short answers in new words, continue, but test regularly for copied passages. If it gives subscribers nearly complete articles, block those outputs or get a licence. The exception does not allow copies to be used for another purpose ({1|Copyright Act s 244(2)(b)}). It permits some communication to the public, but not supplying the copy to subscribers ({2|section 244(4)}). How those rules apply to a model's output is not settled in Singapore, so take the safer course.",
+   "position": "cautious",
+   "open_note": "No Singapore decision was found on when an AI model's output infringes copyright in its training material, or on how section 244(4) of the Copyright Act applies to such an output.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 244(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 244(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr244-#pr244-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I073",
+    "I148",
+    "I074",
+    "I089"
+   ],
+   "support": [
+    {
+     "quote": "X does not use the copy for any other purpose; (c) X does not supply (whether by communication or otherwise) the copy to any person other than for the purpose of",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "the communication is made using a copy made in circumstances to which subsection (1) applies; and (b) X does not supply (whether by communication or otherwise) the copy to any person other than for the purpose of",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "collaborative research or study relating to the purpose of the computational data analysis carried out by X",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "all relevant matters must be considered in deciding whether a work or a protected performance (including a recording of the performance) is fairly used",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-output-05",
+   "pre": "With an AI tool's help, a film magazine drafts a critical review that quotes short passages from a film script. It relies on fair use. The review",
+   "a": "names the script and its writer",
+   "b": "does not say where the passages come from",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Naming the writer creates an implied licence, which makes the fair use test unnecessary.",
+     "right": false,
+     "why_not": "Acknowledgement is not permission. The other matters must still be weighed."
+    },
+    {
+     "text": "Unattributed text in an AI draft is presumed to be copied, which rules out fair use.",
+     "right": false,
+     "why_not": "The Act has no such presumption. It requires acknowledgement of the work."
+    },
+    {
+     "text": "Use for criticism or review cannot be fair without sufficient acknowledgement.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go on to weigh the other fair use factors, such as how much is quoted and any effect on the script's market.",
+   "advice_b": "Do not publish yet. Add the acknowledgement first, because without it this use is not fair.",
+   "law": "Where a work is used for criticism or review, the Copyright Act 2021 says that the use is not fair unless the work is sufficiently acknowledged. Acknowledgement alone is not enough, because all the relevant matters must still be considered.",
+   "takeaway": "Have AI drafts checked for missing sources.",
+   "note": "Name your source before you publish. When you use a work for criticism or review, the Copyright Act says that the use is not fair unless the work is sufficiently acknowledged ({1|section 192(2)}). If the review does not say where the passages come from, add that now. AI tools can leave sources out, so check every draft. If the review already names the script and its writer, you are likely to have met that requirement, but you have not finished. You still have to weigh the other relevant matters, such as how much you quote ({2|section 191}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 192(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr192-#pr192-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 191",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr191-#pr191-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I091",
+    "I089",
+    "I090"
+   ],
+   "support": [
+    {
+     "quote": "the use is not fair unless the work or performance is sufficiently acknowledged.",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "all relevant matters must be considered in deciding whether a work or a protected performance (including a recording of the performance) is fairly used",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "the effect of the use upon the potential market for, or value of, the work or performance.",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "topic": "switch",
+ "title": "Making the switch",
+ "blurb": "Old releases, outside code, notices and forks when the licence changes.",
+ "questions": [
+  {
+   "id": "licensing-switch-01",
+   "pre": "Sorrel Labs owns all the code in its tool. It released version 3 under the AGPL and version 4 under a closed licence. A customer who has kept to the AGPL still uses and shares version 3. Sorrel has",
+   "a": "announced that the AGPL no longer applies to version 3",
+   "b": "said nothing about the licence for version 3",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The AGPL calls these rights irrevocable, so an announcement cannot be relied on to end them.",
+     "right": true
+    },
+    {
+     "text": "Version 3 is still open source because Sorrel never registered the change of licence.",
+     "right": false,
+     "why_not": "No registration is involved. The answer lies in the terms of the licence already given."
+    },
+    {
+     "text": "An owner may never offer later versions of its own code on closed terms.",
+     "right": false,
+     "why_not": "It may. Sorrel owns all the code, so version 4 can be closed."
+    }
+   ],
+   "advice_a": "Treat version 3 as still available under the AGPL to anyone who meets its conditions, and rely on the closed licence only for version 4 and later.",
+   "advice_b": null,
+   "law": "Under the AGPL, the rights granted last for the term of copyright and are irrevocable provided the stated conditions are met. An owner may offer its own later versions on other terms.",
+   "takeaway": "Change the next release, and plan on the last one staying open.",
+   "note": "Plan on version 3 staying under the AGPL, whatever you announce. The rights that licence gives last for the term of copyright and are irrevocable if its conditions are met ({1}), and each person who receives a copy gets a licence from you ({2|s 10}). A customer who keeps to those conditions can therefore go on using and sharing it. We found no Singapore decision on whether an owner may withdraw a free licence of this kind, so do not build your business on doing so. What you control is version 4 and later, because you own the code.",
+   "position": "cautious",
+   "open_note": "We found no Singapore decision on whether an owner can withdraw an open source licence that says it is irrevocable. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "AGPL-3.0 s 2",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    },
+    {
+     "label": "AGPL-3.0 s 10",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z094",
+    "Z099"
+   ],
+   "support": [
+    {
+     "quote": "All rights granted under this License are granted for the term of copyright on the Program, and are irrevocable provided the stated conditions are met.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "Each time you convey a covered work, the recipient automatically receives a license from the original licensors, to run, modify and propagate that work, subject to this License.",
+     "from": "agpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-switch-02",
+   "pre": "Every contributor to Bellweather's program has agreed in writing to move it from the AGPL to the MIT licence. The program's source also contains a library written by outsiders, who were not asked. That library is under",
+   "a": "the MIT licence",
+   "b": "the AGPL",
+   "post": ". Bellweather wants the whole program to be MIT.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A copyleft library keeps its terms, whereas a permissive one can be taken without its notices.",
+     "right": false,
+     "why_not": "MIT requires its copyright and permission notices to be kept."
+    },
+    {
+     "text": "AGPL code cannot be combined with other code at all, whereas MIT code can.",
+     "right": false,
+     "why_not": "It can be combined, but the whole work must then go out under the AGPL."
+    },
+    {
+     "text": "The contributors cannot speak for the library, so its own licence decides.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead, and keep the library's own copyright and permission notices with it.",
+   "advice_b": "Remove or replace the library, or get its authors' permission, before you describe the whole program as MIT.",
+   "law": "Contributors can license only what they own. MIT allows copying, modification and sub-licensing if its notices are kept. When copies are passed on, a work based on AGPL code must be licensed as a whole under the AGPL, unless its owners give separate permission.",
+   "takeaway": "Check what you borrowed as well as what you were given.",
+   "note": "Check the outside library before you announce the change. Your contributors can agree only for their own code. If the library is under the MIT licence, you may include it, as long as its copyright and permission notices stay with it ({1}). If it is under the AGPL, a program based on it must be licensed as a whole under the AGPL when you pass on copies ({2}). In that case remove or replace it, or ask its authors for separate permission. Until then, do not tell users that the whole program is MIT.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MIT licence, second paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    },
+    {
+     "label": "AGPL-3.0 s 5",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z124",
+    "Z095",
+    "Z123",
+    "Z096"
+   ],
+   "support": [
+    {
+     "quote": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "This License gives no permission to license the work in any other way, but it does not invalidate such permission if you have separately received it.",
+     "from": "agpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-switch-03",
+   "pre": "A supplier validly moved its library from the AGPL to the MIT licence at version 5. The licence file in each version is correct, but the download page still says AGPL for all of them. Quokka Pay wants to build the library into a closed product. Its copy is",
+   "a": "version 5",
+   "b": "version 4",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The newest version of a library can always be used commercially, but older ones cannot.",
+     "right": false,
+     "why_not": "The AGPL does not forbid commercial use. It sets conditions on what you pass on."
+    },
+    {
+     "text": "The download page governs older versions, whereas a licence file governs only the newest one.",
+     "right": false,
+     "why_not": "Each version carries the terms that its owner gave it, whether it is old or new."
+    },
+    {
+     "text": "The licence that counts is the one the owner gave for that version, not the page.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead under MIT. Keep the licence file with your copy, and ask the supplier to correct its download page.",
+   "advice_b": "Do not build version 4 into the closed product. Move to version 5, or ask the supplier for written permission.",
+   "law": "MIT allows a library to be used in products that are sold, if its notices are kept. A work based on AGPL code must be licensed as a whole under the AGPL when copies are passed on.",
+   "takeaway": "Check the licence for the exact version you hold.",
+   "note": "Look at the licence file in the version you are using. Version 5 came out under the MIT licence, so you may build it into a product that you sell ({1|MIT licence}) if you keep its notices. The old wording on the download page is a mistake by the supplier, so ask for it to be corrected and keep the licence file as your record. Version 4 came out under the AGPL, and a product based on it would have to be licensed as a whole under the AGPL when you pass on copies ({2}). Moving to version 5 is the simple answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MIT licence, first paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    },
+    {
+     "label": "AGPL-3.0 s 5",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z123",
+    "Z095",
+    "Z124"
+   ],
+   "support": [
+    {
+     "quote": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+     "from": "mit.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-switch-04",
+   "pre": "On 10 March, for a fee, a contributor irrevocably agreed in writing that Wren Systems may release her AGPL code under the MIT licence. She has also sold her copyright to another company, which knew of all her dealings with Wren. She signed that assignment on",
+   "a": "2 April",
+   "b": "2 February",
+   "post": ". Wren is about to make the MIT release.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The most recent signed document always decides who may license the work.",
+     "right": false,
+     "why_not": "It does not. A licence given by the owner binds a later buyer who had notice of it."
+    },
+    {
+     "text": "A sale ends any consent the seller gave earlier, but not one that she gives afterwards.",
+     "right": false,
+     "why_not": "An earlier licence binds a buyer with notice, and after the sale she cannot license."
+    },
+    {
+     "text": "Permission counts only if it came from the person who owned the copyright at the time.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead with her code. Keep her written agreement, with proof of its date and of what the buyer knew.",
+   "advice_b": "Ask the company that bought the copyright for its written consent. When she agreed, the copyright was no longer hers.",
+   "law": "An act is licensed only under a licence that binds the copyright owner. A licence granted by the owner binds later owners, except a purchaser in good faith for valuable consideration without actual or constructive notice of it.",
+   "takeaway": "Check who owned the copyright on the day consent was given.",
+   "note": "Compare the two dates. If she sold her copyright on 2 April, she still owned it when she gave you permission on 10 March. That permission binds the buyer, because it knew about her dealings with you and only a good faith buyer without notice is free of it ({1}). Go ahead and keep the documents. If she had already sold it on 2 February, she no longer owned it in March, and you need a licence that binds the owner ({2|s 101}). Ask the company for its written consent.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 143",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr143-#pr143-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 101",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr101-#pr101-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z018",
+    "Z005"
+   ],
+   "support": [
+    {
+     "quote": "a successor in title who purchased the title in good faith for valuable consideration and without actual or constructive notice of the licence",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An act is done with or without the licence of a copyright owner if it is done or not done under a licence that is binding on the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-switch-05",
+   "pre": "Thistle Data released its program under the AGPL. It also runs a modified version as a paid online service and does not offer its users the source. The program contains",
+   "a": "only code that Thistle wrote itself",
+   "b": "patches that volunteers sent in under the AGPL",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Volunteers who send patches become co-owners of the whole program, so their terms govern all of it.",
+     "right": false,
+     "why_not": "A patch does not make them co-owners of Thistle's code. They own what they wrote."
+    },
+    {
+     "text": "An owner needs no licence for its own code, but it does for code written by others.",
+     "right": true
+    },
+    {
+     "text": "The source duty covers only code that arrived through a public repository.",
+     "right": false,
+     "why_not": "The route is not the test. The duty follows modifying a program that you hold under the AGPL."
+    }
+   ],
+   "advice_a": "You need not offer the source of your own service. Keep the program free of outside code if you want that to stay so.",
+   "advice_b": "Offer users the source of the version you run, or get wider permission from the volunteers, or replace their patches.",
+   "law": "The copyright owner needs no licence for its own work. Under the AGPL, someone who modifies the program must offer the source to all users who interact with it remotely through a network.",
+   "takeaway": "Your own licence binds you as soon as others contribute.",
+   "note": "Find out whether any outside code is in the service. If you wrote everything, you own it and need no licence to run it, so the AGPL's duty does not bind you. If volunteers' patches are in it and they sent them in under the AGPL, you use that code only on those terms. Because you modified the program, you must offer the source to all users who interact with it over the network ({1}). The other ways out are wider permission from the volunteers or replacing their patches. This is why many projects ask for a contributor agreement at the start.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AGPL-3.0 s 13",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z100",
+    "Z019",
+    "Z010"
+   ],
+   "support": [
+    {
+     "quote": "if you modify the Program, your modified version must prominently offer all users interacting with it remotely through a computer network (if your version supports such interaction) an opportunity to receive the Corresponding Source",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-switch-06",
+   "pre": "Peregrine Soft has forked an Apache-2.0 program. The original developer has registered the program's name in Singapore as a trade mark for software. Peregrine will keep all the required notices and sell its fork here under",
+   "a": "a new name of its own",
+   "b": "the program's original name",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A new name makes the fork a new program, so the original licence conditions fall away.",
+     "right": false,
+     "why_not": "Renaming does not change who owns the code. The Apache conditions still apply."
+    },
+    {
+     "text": "Copyright protects the name of a program for as long as it protects the code.",
+     "right": false,
+     "why_not": "The obstacle to using the name is the registered trade mark, not copyright."
+    },
+    {
+     "text": "Apache-2.0 licenses the code, but it does not license the developer's trade mark.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead. You may say truthfully that your product is based on the original program.",
+   "advice_b": "Choose another name, or get written permission to use the trade mark, before you start selling.",
+   "law": "Apache-2.0 does not grant permission to use the licensor's trade marks, except for reasonable and customary use in describing the origin of the work. Using an identical sign for identical goods without the proprietor's consent infringes a registered mark.",
+   "takeaway": "Open code does not come with an open brand.",
+   "note": "Sell the fork under a name of your own. The Apache licence lets you use and sell the code, but it gives you no permission to use the developer's trade marks, apart from reasonable and customary use in describing where the work came from ({1}). So you may say that your product is based on the original program. Selling software under the registered name itself, without the owner's consent, is infringement ({2}). If the original name matters to your business, get written permission before you start selling.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Apache-2.0 s 6",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+     "kind": "other"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 27(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z141",
+    "Z142"
+   ],
+   "support": [
+    {
+     "quote": "This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work",
+     "from": "apache-2.0.txt"
+    },
+    {
+     "quote": "without the consent of the proprietor of the trade mark, the person uses in the course of trade a sign which is identical with the trade mark in relation to goods or services which are identical with those for which it is registered.",
+     "from": "trade_marks_act_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-switch-07",
+   "pre": "Outside contributors have sent code to Kingfisher's project under the MIT licence. They signed no other agreement. Kingfisher now wants to release new versions, including their code, under",
+   "a": "the AGPL",
+   "b": "the Business Source License",
+   "post": ", and has not asked them.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "MIT already permits release on other terms, provided its notices are kept.",
+     "right": true
+    },
+    {
+     "text": "Contributors may object only where the new licence is stricter than the old one.",
+     "right": false,
+     "why_not": "Both of these licences are stricter. What matters is that MIT allows it."
+    },
+    {
+     "text": "A project's owner can always change the licence for code sent to it.",
+     "right": false,
+     "why_not": "Only if the contributors' terms allow it. Code sent in under the AGPL, for example, could not be moved in this way."
+    }
+   ],
+   "advice_a": "Go ahead without asking them. Keep their copyright notices and the MIT permission notice with their code, and expect the earlier versions to stay available under MIT.",
+   "advice_b": null,
+   "law": "MIT lets anyone use, modify, distribute and sub-license the software without restriction, on condition that the copyright and permission notices are included in all copies or substantial portions.",
+   "takeaway": "Going from permissive to restrictive is the easy direction.",
+   "note": "You can go ahead under the AGPL or the Business Source License without going back to the contributors. They gave you their code under the MIT licence, which lets anyone modify, distribute and sub-license it ({1}). Its condition is that the copyright and permission notices go with all copies or substantial portions ({2}), so keep their notices with their code. The change affects new versions only. Anyone who holds an earlier version under MIT can carry on using it, so tell your team to expect that. As a matter of good relations, explain the change before you make it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MIT licence, first paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    },
+    {
+     "label": "MIT licence, second paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z123",
+    "Z124"
+   ],
+   "support": [
+    {
+     "quote": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+     "from": "mit.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-switch-08",
+   "pre": "Merlin Metrics owns all the code in its product. Version 2 is public under the MIT licence. On 1 June it announced that version 3 and later would be closed. A competitor sells a fork of version 2 with the MIT notices intact. It copied version 2",
+   "a": "in May, before the announcement",
+   "b": "in July, after the announcement",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A fork is lawful only while the original project remains open source.",
+     "right": false,
+     "why_not": "The fork depends on the licence for version 2, not on what happens to later versions."
+    },
+    {
+     "text": "Copyright in version 2 ended when it was released under the MIT licence.",
+     "right": false,
+     "why_not": "Merlin still owns the copyright. It gave everyone a licence."
+    },
+    {
+     "text": "The announcement did not change the licence on version 2.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not demand that the competitor stop. It has a licence for version 2. Compete on your closed versions, and check that none of your closed code has been copied.",
+   "advice_b": null,
+   "law": "MIT gives permission, free of charge, to any person who obtains a copy to deal in the software without restriction, including to modify and sell copies, if the notices are included.",
+   "takeaway": "Closing the next version leaves the last one open to everyone.",
+   "note": "Leave the fork alone, whenever the competitor took its copy. You released version 2 under the MIT licence, which lets anyone who obtains a copy modify it and sell copies ({1}), as long as your copyright and permission notices are included ({2}). Your announcement closed version 3 and later. It did not change the terms on version 2. What you can object to is copying from the closed versions, because nobody has a licence for those. Compare the fork with version 3, and act if you find code that appears only there.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MIT licence, first paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    },
+    {
+     "label": "MIT licence, second paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z123",
+    "Z124"
+   ],
+   "support": [
+    {
+     "quote": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+     "from": "mit.txt"
+    }
+   ]
+  }
+ ]
+}

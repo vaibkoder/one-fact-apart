@@ -1,0 +1,687 @@
+{
+ "topic": "green",
+ "title": "Energy, water and annual reports",
+ "blurb": "What data centre licensees will owe on sustainability, and what is only announced.",
+ "questions": [
+  {
+   "id": "dia-green-01",
+   "pre": "With the Digital Infrastructure Act in force, a company sells a major cloud service in Singapore. The servers are in",
+   "a": "halls it rents in another operator's data centre",
+   "b": "a 6 MW data centre that it operates itself",
+   "post": ". Does it owe the Act's energy efficiency duty for the site?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The duty falls on whoever pays for electricity, and a tenant pays only through its rent.",
+     "right": false,
+     "why_not": "The Act does not look at who pays the bill."
+    },
+    {
+     "text": "The duty falls on the data centre licensee, who is the operator of the site.",
+     "right": true
+    },
+    {
+     "text": "A cloud provider answers for energy only at sites it rents, because its own site falls under its cloud licence.",
+     "right": false,
+     "why_not": "The efficiency duty is the DC licensee's, and that is the operator of the site."
+    }
+   ],
+   "advice_a": "Not directly. The site's operator owes it. Expect the operator to pass on equipment limits and data requests through your contract.",
+   "advice_b": "Yes. You are the operator, so plan for the DC licence and its efficiency requirements as well as your cloud licence.",
+   "law": "Once in force, section 35 will require a DC licensee to meet prescribed energy and water efficiency requirements for its data centre. A person needs a DC licence if it operates a data centre of 3 MW or more.",
+   "takeaway": "Energy duties attach to the operator of the site, not to its tenants.",
+   "note": "If you rent halls in someone else's data centre, the duty is the operator's. The Act, not yet in force at the end of 2026, puts the efficiency requirements on the holder of the DC licence ({1|Digital Infrastructure Act 2026 s 35(a)}). You may still feel them, because operators must also deal with customers' equipment ({2|s 35(b)}) and are likely to put limits in your contract. If you operate the 6 MW site yourself, you need a DC licence ({3|s 23(1)}) and the duty is yours. Your cloud licence is separate and does not cover it. Ask in either case who measures the energy use and who keeps the records.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 35(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 35(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M097",
+    "M098",
+    "M035",
+    "M040"
+   ],
+   "support": [
+    {
+     "quote": "complies with such minimum facility‑level energy efficiency requirements applicable to the data centre, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "(whether installed by a customer of the licensee or otherwise) complies with such equipment‑level energy efficiency requirements, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-02",
+   "pre": "A co-location operator is planning for a DC licence once the Digital Infrastructure Act starts. In one hall, the old and inefficient servers belong to",
+   "a": "the operator",
+   "b": "a customer that installed them",
+   "post": ". Should it plan for equipment efficiency requirements to reach those servers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Customers' servers count only after three years on site, when they become the operator's fixtures.",
+     "right": false,
+     "why_not": "The Act has no such rule."
+    },
+    {
+     "text": "Requirements for equipment started when the Act was passed, so both must already comply.",
+     "right": false,
+     "why_not": "The Act has not started, and no equipment requirement has been prescribed."
+    },
+    {
+     "text": "The Act lets requirements cover IT equipment in the data centre, whoever installed it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Add contract terms on equipment standards, information and replacement now. No requirement is planned at the outset, so there is time.",
+   "advice_b": null,
+   "law": "Once in force, section 35 will require a DC licensee to ensure that IT equipment in the data centre, whether or not installed by a customer, meets any prescribed efficiency requirements. MDDI has said none will be imposed at the outset.",
+   "takeaway": "A customer's server can become the operator's compliance problem.",
+   "note": "Yes, plan for it. The Act is not yet in force, but it makes the licensed operator responsible for equipment efficiency requirements once they are prescribed, and it says this covers equipment installed by a customer ({1|Digital Infrastructure Act 2026 s 35(b)}). So it does not help that the servers are not yours. There is time, because MDDI has said it will not impose mandatory IT equipment requirements at the outset ({2|MDDI consultation outcome, 8 Sep 2026}). Use it on your contracts. You cannot replace a customer's servers yourself, so you need the right to information, a duty to meet new standards, and an agreed way to remove equipment that fails.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 35(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI consultation outcome (8 Sep 2026)",
+     "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M098",
+    "M100",
+    "M097"
+   ],
+   "support": [
+    {
+     "quote": "(whether installed by a customer of the licensee or otherwise) complies with such equipment‑level energy efficiency requirements, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "will not impose mandatory IT EE requirements at the outset",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "complies with such minimum facility‑level energy efficiency requirements applicable to the data centre, as may be prescribed",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-03",
+   "pre": "A company operates a 5 MW data centre in Singapore. The government has said that every licensed data centre will face baseline energy requirements. The site opened in",
+   "a": "2008",
+   "b": "2026",
+   "post": ". Should the company assume that the baseline will apply to it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The announced baseline covers all licensed data centres, with reasonable time for older ones.",
+     "right": true
+    },
+    {
+     "text": "The baseline depends on size alone, and every site of 5 MW or more is already measured under it.",
+     "right": false,
+     "why_not": "No baseline is in force yet, and it has been announced for all licensed data centres."
+    },
+    {
+     "text": "Every site will be judged by the standards of the year it opened, so each has a baseline of its own.",
+     "right": false,
+     "why_not": "Nothing of that kind has been announced; older sites have been promised reasonable time."
+    }
+   ],
+   "advice_a": "Yes. Measure your energy efficiency now, and budget for improvement. If the site is old, ask IMDA how much time it will have.",
+   "advice_b": null,
+   "law": "Once in force, the Act will require DC licensees to meet prescribed minimum energy efficiency requirements. MDDI has said the baseline will apply to all licensed data centres and that older facilities will get reasonable time to improve.",
+   "takeaway": "An old building may buy time, not an exemption.",
+   "note": "Yes, assume it will apply. The Act is not yet in force, but it will require every DC licensee to meet the minimum energy efficiency requirements that are prescribed ({1|Digital Infrastructure Act 2026 s 35(a)}). MDDI has said the baseline will apply to all licensed data centres ({2|MDDI closing speech, para 48}). It has also said older facilities will be given reasonable time to improve ({3|para 48}), so the year you opened may affect your timetable but should not take you out. The level and the dates have not been set. Start measuring now, because an operator with a year of good data can make a better case for the time it needs.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 35(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 48",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 48",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M097",
+    "M102",
+    "M103",
+    "M195"
+   ],
+   "support": [
+    {
+     "quote": "complies with such minimum facility‑level energy efficiency requirements applicable to the data centre, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "The baseline energy efficiency requirements will apply to all licensed data centres.",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "we will provide them reasonable time to improve",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "This regime will apply to both existing and new data centres.",
+     "from": "mddi_opening.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-04",
+   "pre": "In December 2026 a data centre operator can fund only one project before the Digital Infrastructure Act starts. Its site performs poorly on",
+   "a": "power usage effectiveness (PUE)",
+   "b": "water use",
+   "post": ". Is that the area where the first requirements are expected?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Water is regulated only for sites that use sea water, and every other site is judged on power.",
+     "right": false,
+     "why_not": "The Act allows water efficiency requirements for any licensed data centre."
+    },
+    {
+     "text": "Energy comes first because the Act contains no power to set water requirements.",
+     "right": false,
+     "why_not": "The Act does contain that power."
+    },
+    {
+     "text": "MDDI has said PUE requirements come at the outset, with water considered for the future.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Put this project first. Measure PUE properly and plan the improvements, since the exact level has not been published.",
+   "advice_b": "Not on current plans. Check your PUE first, then keep the water project ready, because the Act allows water requirements later.",
+   "law": "The Act, not yet in force, will allow energy, IT equipment and water efficiency requirements. MDDI has said that at the outset operators must meet facility-level energy requirements measured by PUE, and that it may consider water and IT equipment requirements in future.",
+   "takeaway": "Expect energy efficiency first and water efficiency later.",
+   "note": "If the weak spot is PUE, put the money there. The Act is not yet in force, but MDDI has said licensed operators will have to meet facility-level energy requirements at the outset, measured by PUE ({1|MDDI opening speech, para 58}). If it is water use, that is not expected to come first. MDDI has said only that it may consider water requirements in future ({2|para 60}). The Act does give the power to prescribe them ({3|Digital Infrastructure Act 2026 s 35(c)}), so do not drop the project. These are statements of plans, and no level or date has been set in law. Check the regulations before you commit to a large contract.",
+   "position": "cautious",
+   "open_note": "No efficiency requirement has been prescribed. The order in which they will arrive comes from a ministerial speech, and could change.",
+   "cites": [
+    {
+     "label": "MDDI opening speech (6 Oct 2026) para 58",
+     "url": "https://www.mddi.gov.sg/newsroom/opening-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "MDDI opening speech (6 Oct 2026) para 60",
+     "url": "https://www.mddi.gov.sg/newsroom/opening-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 35(c)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M101",
+    "M215",
+    "M099",
+    "M097"
+   ],
+   "support": [
+    {
+     "quote": "licensed data centre operators will be required to meet facility-level energy-efficiency requirements, measured through Power Usage Effectiveness (PUE)",
+     "from": "mddi_opening.txt"
+    },
+    {
+     "quote": "In the future, we may consider requirements for IT equipment-level energy efficiency and facility-level water efficiency.",
+     "from": "mddi_opening.txt"
+    },
+    {
+     "quote": "complies with such minimum facility‑level water efficiency requirements applicable to the data centre, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "complies with such minimum facility‑level energy efficiency requirements applicable to the data centre, as may be prescribed",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-05",
+   "pre": "With Part 4 in force, a DC licensee is drafting its annual report to IMDA. The only thing it got wrong last year was missing",
+   "a": "a prescribed energy efficiency requirement",
+   "b": "a hiring commitment that is a condition of its licence",
+   "post": ". Must the report deal with it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only failures that led to a penalty go in, and IMDA penalises both kinds.",
+     "right": false,
+     "why_not": "The report is on compliance, whether or not a penalty followed."
+    },
+    {
+     "text": "The report covers licence conditions as well as the Act's requirements.",
+     "right": true
+    },
+    {
+     "text": "Anything told to EDB must be repeated to IMDA, and both would have been told to EDB.",
+     "right": false,
+     "why_not": "The duty to report comes from the Act, and has nothing to do with what EDB was told."
+    }
+   ],
+   "advice_a": "Yes. Report the failure, what caused it and how it is being put right. Consider telling IMDA before the report is due.",
+   "advice_b": null,
+   "law": "Once in force, section 36 will require a DC licensee to report every year, or less often if prescribed, on its compliance with Part 4 and the regulations, and with its licence conditions and any applicable code.",
+   "takeaway": "The annual report covers every promise in the licence, not only energy.",
+   "note": "Yes, put it in. The Act was not yet in force at the end of 2026, but its annual report has two parts. One is compliance with Part 4 and the regulations ({1|Digital Infrastructure Act 2026 s 36(1)}), which covers a missed energy requirement. The other is compliance with the conditions of your licence and any code that applies to you ({2|s 36(1)(b)}), which covers a hiring commitment written into the licence. Do not leave it out. Giving IMDA a statement you know is false, or do not believe is true, is an offence ({3|s 51(1)}). Say what you have done about it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 36(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr36-#pr36-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 36(1)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr36-#pr36-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 51(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M104",
+    "M105",
+    "M158",
+    "M106"
+   ],
+   "support": [
+    {
+     "quote": "must submit to the Authority a report on an annual basis (or such less frequent basis as may be prescribed)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee’s compliance with the conditions of the DC licence, and any code of practice applicable to the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "which the person knows to be false or does not believe to be true",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "The Authority may require the report required under subsection (1) to be audited and accompanied by the report of the auditor.",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-06",
+   "pre": "With Part 4 in force, a DC licence caps how much electricity a data centre may use from a named energy source. The operator went over the cap for three months. Compared with keeping to it, that",
+   "a": "cost less",
+   "b": "cost more",
+   "post": ". Should it expect an order to pay over cost savings?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The payment order is about emissions, and a cheaper supply is always a dirtier one, so cost settles it.",
+     "right": false,
+     "why_not": "The payment is measured by cost saved, and a cheaper source need not emit more."
+    },
+    {
+     "text": "IMDA may order payment only where the operator meant to save money.",
+     "right": false,
+     "why_not": "The Act does not ask about intention."
+    },
+    {
+     "text": "The payment is limited to savings the failure brought about, and here only one failure made any.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Work out the saving and the extra emissions, tell IMDA, and set money aside for both a payment and carbon credits.",
+   "advice_b": "Not a payment for savings. Still work out the extra emissions, since IMDA can order you to transfer carbon credits or take other action.",
+   "law": "Once in force, the Act will let IMDA order a DC licensee that breaches an energy source cap to transfer carbon credits for increased emissions, to pay over cost savings after deducting what it spent on credits, or both, as well as other action.",
+   "takeaway": "No saving means no payment for savings, but other orders remain.",
+   "note": "If going over the cap was cheaper, yes. The Act, not yet in force at the end of 2026, lets a licence cap the electricity you use from a named source ({1|Digital Infrastructure Act 2026 s 27(3)(g)}), and lets IMDA order you to pay over your savings, less what you spend on carbon credits ({2|s 39(3)}). If it cost you more, there is no saving to pay over. IMDA can still order you to transfer carbon credits to offset any increase in emissions ({3|s 39(3)(a)}), and can take its usual enforcement action. Work out both figures now, for the three months, and go to IMDA with them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 27(3)(g)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 39(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 39(3)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M107",
+    "M108",
+    "M109",
+    "M220"
+   ],
+   "support": [
+    {
+     "quote": "not to use more than a specified amount or proportion of electricity generated from any specified energy source",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "pay to the Authority, by a specified date, a monetary amount representing any cost savings by the licensee occasioned by the failure",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a number of eligible international carbon credits to offset any increase in reckonable greenhouse gas emissions occasioned by the failure",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "any monetary amount which the licensee paid or incurred for the purposes of procuring any eligible international carbon credits mentioned in paragraph (a)",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-07",
+   "pre": "A company is preparing for a DC licence for its 9 MW data centre. It asks whether to expect conditions on clean energy and economic contribution. The site",
+   "a": "has run since 2015 on capacity it already had",
+   "b": "won its capacity in 2026 on promises about both",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Promises made to win capacity can come back as conditions, which are not generally meant for existing sites.",
+     "right": true
+    },
+    {
+     "text": "Conditions can be added only to licences granted after 2026, because the Act looks forward.",
+     "right": false,
+     "why_not": "Existing operators need licences as well, and IMDA may impose conditions on any licence."
+    },
+    {
+     "text": "Such conditions apply only at 10 MW, and winning new capacity takes a site over that level.",
+     "right": false,
+     "why_not": "The 10 MW level concerns major services, and winning capacity does not raise this site above 9 MW."
+    }
+   ],
+   "advice_a": "In general, no. Read the draft licence all the same, and plan for the baseline energy requirements.",
+   "advice_b": "Yes. Expect your promises to be written into the licence. List each one now, with an owner, a date and the evidence you will need.",
+   "law": "Once in force, section 27(3) will let IMDA turn economic undertakings in an application into licence conditions, and impose clean energy conditions. MDDI has said these are, in general, not for existing data centres.",
+   "takeaway": "What you promised to win capacity can come back as a licence condition.",
+   "note": "If your site has run since 2015 on capacity you already had, you should not generally expect these conditions. MDDI has said that, in general, they are not applicable to existing data centres ({1|MDDI consultation outcome, 8 Sep 2026}). That is policy, not law. If you won the capacity in 2026 on promises about clean energy and economic contribution, expect to be held to them. The Act is not yet in force, but it allows conditions holding you to economic undertakings in your application ({2|Digital Infrastructure Act 2026 s 27(3)(c)}), and separate clean energy conditions ({3|s 27(3)(d)}). List every promise now, and give each one an owner and a date.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MDDI consultation outcome (8 Sep 2026)",
+     "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 27(3)(c)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 27(3)(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M077",
+    "M076",
+    "M219",
+    "M222"
+   ],
+   "support": [
+    {
+     "quote": "In general, these are not applicable to existing DCs.",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "perform specified tasks or achieve specified goals that the licensee had undertaken to perform or achieve as part of the licensee’s application for the grant or renewal of a licence",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "to identify a suitable low‑carbon energy project to be located in Singapore which is to supply electricity directly or indirectly to the subject data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "which tasks or goals relate to the licensee’s proposed business activities in Singapore",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-08",
+   "pre": "With Part 4 in force, IMDA alleges that a DC licensee broke its licence and is deciding whether to suspend it. The condition in question is about",
+   "a": "the investment and hiring it promised",
+   "b": "the energy efficiency of its cooling system",
+   "post": ". Must IMDA have regard to the Economic Development Board's opinion?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "EDB is consulted on every licence matter worth more than $1 million, and only one of these is.",
+     "right": false,
+     "why_not": "There is no such figure; the duty depends on the kind of condition."
+    },
+    {
+     "text": "That duty applies to conditions about economic undertakings the licensee made in its application.",
+     "right": true
+    },
+    {
+     "text": "EDB decides disputes about cooling systems, and IMDA decides disputes about jobs.",
+     "right": false,
+     "why_not": "IMDA makes the order in both cases; EDB gives an opinion in one."
+    }
+   ],
+   "advice_a": "Yes. Put your case to EDB as well as to IMDA, with evidence of what you delivered and why any part fell short.",
+   "advice_b": "No such duty applies. Put your technical evidence to IMDA, within the time stated in its notice.",
+   "law": "Once in force, section 39(6) will require IMDA to have regard to EDB's opinion before an order under that section, such as suspension, over a condition about economic undertakings made in the application.",
+   "takeaway": "On promised investment, EDB's opinion must be weighed.",
+   "note": "If the allegation is about promised investment and hiring, yes. The Act, not yet in force at the end of 2026, says IMDA must have regard to EDB's opinion before it orders a suspension over a condition of that kind ({1|Digital Infrastructure Act 2026 s 39(6)}), which is one holding you to economic undertakings in your application ({2|s 27(3)(c)}). So make sure EDB has your side of the story, with figures. If the allegation is about the efficiency of your cooling system, there is no such duty, and the case will turn on technical evidence. In both, IMDA makes the decision, so answer its notice in time.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 39(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 27(3)(c)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M112",
+    "M076",
+    "M222"
+   ],
+   "support": [
+    {
+     "quote": "the Authority must have regard to the opinion of the EDB in deciding on the making of an order under this section",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "perform specified tasks or achieve specified goals that the licensee had undertaken to perform or achieve as part of the licensee’s application for the grant or renewal of a licence",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "which tasks or goals relate to the licensee’s proposed business activities in Singapore",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-09",
+   "pre": "A data centre operator is preparing for the Digital Infrastructure Act's energy efficiency requirements. The site",
+   "a": "holds a top Green Mark rating",
+   "b": "has never been rated",
+   "post": ". Can it leave energy efficiency off its compliance plan?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A Green Mark rating lapses when the Act starts, so rated sites are in the same position as others.",
+     "right": false,
+     "why_not": "Nothing says the ratings lapse; they are simply not a substitute."
+    },
+    {
+     "text": "Only sites rated by an overseas body are excused, and neither site has such a rating.",
+     "right": false,
+     "why_not": "No rating of any kind is said to excuse a site."
+    },
+    {
+     "text": "A licensee must meet whatever is prescribed, and no rating has been said to be enough.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Keep it on the plan. If you hold a rating, use its data to show where you stand once the requirement is published.",
+   "advice_b": null,
+   "law": "Once in force, the Act will require a DC licensee to meet the prescribed minimum energy efficiency requirements. MDDI has said the rules will draw on initiatives such as Green Mark. It has not said that a rating will be enough.",
+   "takeaway": "A green rating is good evidence, not a pass.",
+   "note": "No, keep it on the plan. The Act is not yet in force, but a licensed operator will have to meet the minimum energy efficiency requirements that are prescribed ({1|Digital Infrastructure Act 2026 s 35(a)}), and nothing in it says that a rating is enough. MDDI has said the rules will draw on existing schemes, and it named Green Mark ({2|MDDI opening speech, para 55}). A top rating is therefore a good sign, and the measurements behind it will help you. It is not a promise that you will pass. If the site has never been rated, start measuring now, so that you know the size of the gap before the requirement arrives.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 35(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI opening speech (6 Oct 2026) para 55",
+     "url": "https://www.mddi.gov.sg/newsroom/opening-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M097",
+    "M194",
+    "M101"
+   ],
+   "support": [
+    {
+     "quote": "complies with such minimum facility‑level energy efficiency requirements applicable to the data centre, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "we will draw on existing initiatives, such as the Green Data Centre Roadmap, the BCA-IMDA Green Mark for Data Centres, as well as international standards",
+     "from": "mddi_opening.txt"
+    },
+    {
+     "quote": "licensed data centre operators will be required to meet facility-level energy-efficiency requirements, measured through Power Usage Effectiveness (PUE)",
+     "from": "mddi_opening.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-green-10",
+   "pre": "With Part 4 in force, a DC licensee belongs to a listed group. The group's yearly sustainability report, which covers the data centre's energy use, is",
+   "a": "audited and published",
+   "b": "neither audited nor published",
+   "post": ". Must the licensee still send its own annual report to IMDA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act requires a report by the licensee on its own compliance, in the form IMDA sets.",
+     "right": true
+    },
+    {
+     "text": "A group report is accepted in its place only where the group has its headquarters in Singapore.",
+     "right": false,
+     "why_not": "The Act has no provision for accepting a group report in place of the licensee's."
+    },
+    {
+     "text": "IMDA needs it only when the group report shows that energy use has gone up.",
+     "right": false,
+     "why_not": "The report is due every year unless a longer interval is prescribed."
+    }
+   ],
+   "advice_a": "Yes. Prepare a separate report in IMDA's form. Reuse the group's data where it matches, and check that the figures agree.",
+   "advice_b": null,
+   "law": "Once in force, section 36 will require a DC licensee to report to IMDA every year, or less often if prescribed, in the form and manner IMDA determines. IMDA may require the report to be audited.",
+   "takeaway": "A group report does not stand in for the licensee's own.",
+   "note": "Yes, send your own. The Act was not yet in force at the end of 2026, but it requires each DC licensee to report to IMDA every year, or less often if prescribed ({1|Digital Infrastructure Act 2026 s 36(1)}). The report is about your compliance with the Act, the regulations and your licence, which a group sustainability report is not written to show. The group's audit does not change that, although IMDA may ask for your report to be audited too ({2|s 36(2)}). Use the same data where you can. If the two documents give different energy figures for one site, be ready to explain why.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 36(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr36-#pr36-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 36(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr36-#pr36-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M104",
+    "M106",
+    "M105"
+   ],
+   "support": [
+    {
+     "quote": "must submit to the Authority a report on an annual basis (or such less frequent basis as may be prescribed)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "The Authority may require the report required under subsection (1) to be audited and accompanied by the report of the auditor.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee’s compliance with the conditions of the DC licence, and any code of practice applicable to the licensee",
+     "from": "dia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

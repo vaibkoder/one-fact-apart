@@ -1,0 +1,526 @@
+{
+ "topic": "takers",
+ "title": "Who has to prove what",
+ "blurb": "How I-Admin moved the burden of proof, and the later cases that limit it.",
+ "questions": [
+  {
+   "id": "confidence-takers-01",
+   "pre": "A former sales manager of a pet food supplier now runs a rival. The supplier has no proof that he used its prices. He",
+   "a": "downloaded its confidential price file with an old login",
+   "b": "remembers its prices from six years in the job",
+   "post": ". Must he prove that his conscience is clear?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Using an old login shows that his employment never really ended, so he still owes an employee's duties.",
+     "right": false,
+     "why_not": "His employment had ended. What matters is that he had no permission to go in."
+    },
+    {
+     "text": "Six years is long enough for the supplier's consent to his use of the prices to be assumed.",
+     "right": false,
+     "why_not": "No period of service gives consent of that kind."
+    },
+    {
+     "text": "The burden moves only if he took the information, and memories of the job are not taken.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, on a claim over the taking itself. A breach is presumed. He should explain, with evidence, why he took the file and what has happened to it since.",
+   "advice_b": "No. The supplier must prove misuse, and what he simply remembers about its prices may not be protected at all.",
+   "law": "Under I-Admin, in a claim over the taking itself, breach is presumed where confidential information was acquired without the owner's knowledge or consent, and the defendant must prove that his conscience was unaffected. A claim over using the information for gain still follows the traditional test.",
+   "takeaway": "How he got the information decides who must prove what.",
+   "note": "If the claim is over the taking, you must clear yourself if you downloaded the file, but not if you only remember the prices. Where confidential information is acquired without consent, breach is presumed ({1|I-Admin [2020] SGCA 32 at [61]}). Using an old login after leaving is a plain example ({2|at [65]}). What you learned over six years in the job is different, because you did not take it without authority, and the supplier must prove misuse ({3|Asia Petworld [2022] SGHC 128 at [56]}). The High Court there allowed a salesman to use his recollection of ordinary prices, though not to take unpublished price lists ({4|at [53]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [61]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [65]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "Asia Petworld Pte Ltd v Sivabalan s/o Ramasami [2022] SGHC 128 at [56]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_128",
+     "kind": "case"
+    },
+    {
+     "label": "Asia Petworld Pte Ltd v Sivabalan s/o Ramasami [2022] SGHC 128 at [53]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_128",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C003",
+    "C005",
+    "C060",
+    "C058",
+    "C012",
+    "C011"
+   ],
+   "support": [
+    {
+     "quote": "An obligation of confidence will also be found where confidential information has been accessed or acquired without a plaintiff’s knowledge or consent.",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "the first respondent retained and abused confidential log-in credentials to surreptitiously access the Demonstration Platform on multiple occasions",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "an employee who has through his work in the company over the years acquired knowledge of the procurement or sales market has not done so in an unauthorised manner",
+     "from": "2022_SGHC_128.txt"
+    },
+    {
+     "quote": "While it would be wrong for him to take with him unpublished price lists, he is not prevented from using his knowledge and recollection of company’s prices in his new business.",
+     "from": "2022_SGHC_128.txt"
+    },
+    {
+     "quote": "cases involving unauthorised acquisition of the confidential information, that is, the ‘taker’ cases",
+     "from": "2022_SGCA_29.txt"
+    },
+    {
+     "quote": "the burden on the defendant at the third limb of the test is a legal burden",
+     "from": "2022_SGCA_29.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-takers-02",
+   "pre": "Without permission, an engineer copied confidential source code to his own drive just before he left. He has no documents or witnesses to support him, but tells the court that he",
+   "a": "deleted the code the next day",
+   "b": "never once opened the code",
+   "post": ". Is his word likely to be enough to defeat the claim?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Copying without permission is a wrong of strict liability, so nothing he says could matter.",
+     "right": false,
+     "why_not": "He may still prove that his conscience was unaffected."
+    },
+    {
+     "text": "He must prove a clear conscience, and a statement with nothing behind it is unlikely to.",
+     "right": true
+    },
+    {
+     "text": "Only an independent expert may give evidence about what happened to computer files.",
+     "right": false,
+     "why_not": "No such rule exists. The problem is that nothing supports his word."
+    }
+   ],
+   "advice_a": "No. He should look for logs, device records or other evidence, and explain why he copied the code in the first place.",
+   "advice_b": null,
+   "law": "In a claim over the taking itself, the defendant bears the legal burden of showing that his conscience was unaffected. The Appellate Division rejected a bare assertion that files had been deleted, and said that proof of no misuse may not always be enough.",
+   "takeaway": "The burden is on the taker, and a bare denial does not carry it.",
+   "note": "Your word alone is unlikely to be enough. Because you copied the code without permission, in a claim over that taking the legal burden is on you to show that your conscience was unaffected ({1|Lim Oon Kuin [2022] SGCA 29 at [40]}). The Appellate Division gave no weight to an unsupported claim that files had been deleted ({2|Centricore [2025] SGHC(A) 17 at [55]}). It added that even proof of no misuse may not always be sufficient ({3|at [52]}). So saying that you never opened the code does not solve the problem either. Look for logs and device records, and be ready to explain why you copied it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lim Oon Kuin v Rajah & Tann Singapore LLP [2022] SGCA 29 at [40]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_29",
+     "kind": "case"
+    },
+    {
+     "label": "Centricore (S) Pte Ltd v ATT Systems (S'pore) Pte Ltd [2025] SGHC(A) 17 at [55]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHCA_17",
+     "kind": "case"
+    },
+    {
+     "label": "Centricore (S) Pte Ltd v ATT Systems (S'pore) Pte Ltd [2025] SGHC(A) 17 at [52]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHCA_17",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C011",
+    "C032",
+    "C031",
+    "C003",
+    "C067"
+   ],
+   "support": [
+    {
+     "quote": "the burden on the defendant at the third limb of the test is a legal burden",
+     "from": "2022_SGCA_29.txt"
+    },
+    {
+     "quote": "This is a bare assertion. To date, the appellants have not adduced any evidence to support the assertion",
+     "from": "2025_SGHCA_17.txt"
+    },
+    {
+     "quote": "mere proof that there was no misuse of the confidential information may not always be sufficient to show that the defendant’s conscience was unaffected",
+     "from": "2025_SGHCA_17.txt"
+    },
+    {
+     "quote": "An obligation of confidence will also be found where confidential information has been accessed or acquired without a plaintiff’s knowledge or consent.",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "If a defendant wishes to rely on an absence of misuse, that defence is to be proved by him.",
+     "from": "2021_SGHC_168.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-takers-03",
+   "pre": "A studio instructor built her employer's client database. Months after she left, the file turns up in her own cloud account, unused. Her contract is silent on returning files. The evidence shows that she",
+   "a": "overlooked it while deleting her work files",
+   "b": "kept it in case it became useful later",
+   "post": ". Is she likely to be liable for breach of confidence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A genuine oversight can leave her conscience clear, but a decision to keep the file does not.",
+     "right": true
+    },
+    {
+     "text": "A file that she forgot about must be out of date, and old information is never confidential.",
+     "right": false,
+     "why_not": "Age alone does not end confidentiality, and nothing shows that the file was out of date."
+    },
+    {
+     "text": "She built the database herself, so it became the employer's only when she chose to keep it.",
+     "right": false,
+     "why_not": "The information was the employer's from the start, whoever compiled it."
+    }
+   ],
+   "advice_a": "Probably not. She should delete the file now, confirm that in writing, and keep the evidence of how it was missed.",
+   "advice_b": "Probably, even though she never used it. She should stop, return the file, and take advice before saying anything more.",
+   "law": "The presumption of breach may be displaced where information was acquired by accident, and a District Court has applied that to unintentional retention. Keeping confidential information after leaving can by itself make a person a taker.",
+   "takeaway": "Forgetting a file and keeping a file are different things.",
+   "note": "You are probably safe if you overlooked the file, but not if you chose to keep it. The Court of Appeal has said that the presumption of breach may be displaced where a person came across information by accident ({1|I-Admin [2020] SGCA 32 at [61]}). A District Court applied that to a former employee who kept a database unintentionally ({2|The Body Firm [2025] SGDC 267 at [45]}). If you kept the file in case it became useful, that alone can make you a taker ({3|Hayate [2025] SGHC 41 at [139]}), although you never used it. If you overlooked it, delete it and confirm that in writing. If you kept it, stop, return it, and take advice first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [61]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "The Body Firm Pte Ltd v Siow Soon Sin [2025] SGDC 267 at [45]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGDC_267",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [139]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C004",
+    "C120",
+    "C140",
+    "C026"
+   ],
+   "support": [
+    {
+     "quote": "the defendant came across the information by accident or was unaware of its confidential nature or believed there to be a strong public interest in disclosing it",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "retention of the GS Database was unintentional and her conscience was unaffected",
+     "from": "2025_SGDC_267.txt"
+    },
+    {
+     "quote": "he could also be characterised as a “taker” on the basis of such retention alone",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "This also extends to the retention of the documents, which is an act capable of amounting to a breach of confidence",
+     "from": "2024_SGCA_39.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-takers-04",
+   "pre": "On his last day, an analyst copied confidential client files to his own laptop, for reasons that had nothing to do with work. His login",
+   "a": "gave him access to those files",
+   "b": "did not give him access to those files",
+   "post": ". Should he prepare to prove that his conscience is clear?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every employee holds the employer's files on trust and must always account for them.",
+     "right": false,
+     "why_not": "An ordinary employee is not a trustee of the employer's files."
+    },
+    {
+     "text": "The files are about clients, so only the clients' permission could make a difference.",
+     "right": false,
+     "why_not": "The question is whether the employer authorised what he did."
+    },
+    {
+     "text": "Access given for work may be limited to work, so he may carry the burden.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Gather evidence of why he copied the files and what became of them, and do not rely on his access rights.",
+   "advice_b": null,
+   "law": "I-Admin moves the burden where information was acquired without authority. The High Court has held that authority to access files for work did not extend to downloading them for other purposes, but another High Court decision left the burden on the employer.",
+   "takeaway": "Permission to open a file at work is not permission to take it home.",
+   "note": "Prepare to prove your case, even if your login gave you access. The High Court has held that an employee's authority did not cover downloading files for purposes unrelated to work, and that such an employee is a taker who carries the burden ({1|Hayate [2025] SGHC 41 at [136]}). An earlier High Court decision left the burden on the employer, because the employee had first received the emails with its consent ({2|Uday Mehra [2022] SGHC 23 at [256]}). The Court of Appeal has not settled the point, so collect your evidence now. Without access rights, your position is weaker still.",
+   "position": "cautious",
+   "open_note": "High Court decisions differ on who bears the burden when an employee copies out files that he was allowed to see. Hayate treated him as a taker. Uday Mehra left the burden on the employer. The Court of Appeal has not resolved this.",
+   "cites": [
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [136]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "Uday Mehra v L Capital Asia Advisors [2022] SGHC 23 at [256]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_23",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C048",
+    "C061",
+    "C045",
+    "C016",
+    "C012"
+   ],
+   "support": [
+    {
+     "quote": "such authority did not extend to the defendant accessing and downloading the information for purposes unrelated to the work",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "The burden of proving a breach of the obligation of confidence rests on the LCA Group. This is because the plaintiff first acquired the emails with the LCA Group’s knowledge and consent.",
+     "from": "2022_SGHC_23.txt"
+    },
+    {
+     "quote": "can only be for that purpose and that purpose alone",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "Where information is lawfully possessed by an individual, and there is no intention to improperly use or disclose it, there is simply no breach of confidence at all.",
+     "from": "2024_SGCA_16.txt"
+    },
+    {
+     "quote": "cases involving unauthorised acquisition of the confidential information, that is, the ‘taker’ cases",
+     "from": "2022_SGCA_29.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-takers-05",
+   "pre": "A pharmacy group sues a former manager over confidential files. It claims damages for using a file and also damages for merely taking a file. The two claims concern",
+   "a": "one and the same supplier contract",
+   "b": "two different supplier contracts",
+   "post": ". Can both claims succeed?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Pleading both claims over a single document gets the whole case struck out.",
+     "right": false,
+     "why_not": "Both may be pleaded, one as an alternative to the other."
+    },
+    {
+     "text": "One document cannot support both, since the rule on taking only fills a gap.",
+     "right": true
+    },
+    {
+     "text": "Use and taking are unrelated legal wrongs, so each needs its own document.",
+     "right": false,
+     "why_not": "Both are breaches of confidence. They protect different interests of the owner."
+    }
+   ],
+   "advice_a": "Not for the same contract. Plead use of the file as the main claim, and rely on the taking in the alternative.",
+   "advice_b": "Yes, in principle. State clearly which contract each claim is about, and prove each one separately.",
+   "law": "The Court of Appeal has said, on a point it did not need to decide, that wrongful gain and wrongful loss cannot both be claimed for the same information. The Appellate Division has repeated that. They may be pleaded in the alternative.",
+   "takeaway": "One document, one kind of claim.",
+   "note": "You cannot win both claims over the same supplier contract. The Court of Appeal has said that a claimant may recover for both use and taking only if each relates to a different set of documents ({1|Amber Compounding [2024] SGCA 16 at [48]}). It did not need to decide the point, but the Appellate Division has since repeated it ({2|Centricore [2025] SGHC(A) 17 at [31]}). If your two claims concern different contracts, both can succeed. If they concern one contract, plead its use first and the taking in the alternative, which the Court of Appeal accepts ({3|Amber Compounding at [49]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lim Suk Ling Priscilla v Amber Compounding Pharmacy Pte Ltd [2024] SGCA 16 at [48]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGCA_16",
+     "kind": "case"
+    },
+    {
+     "label": "Centricore (S) Pte Ltd v ATT Systems (S'pore) Pte Ltd [2025] SGHC(A) 17 at [31]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHCA_17",
+     "kind": "case"
+    },
+    {
+     "label": "Lim Suk Ling Priscilla v Amber Compounding Pharmacy Pte Ltd [2024] SGCA 16 at [49]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGCA_16",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C017",
+    "C150",
+    "C018",
+    "C149",
+    "C015"
+   ],
+   "support": [
+    {
+     "quote": "only if he is claiming wrongful gain for one set of documents or information and wrongful loss in respect of another",
+     "from": "2024_SGCA_16.txt"
+    },
+    {
+     "quote": "a claimant cannot succeed in both wrongful gain and wrongful loss claims in respect of the same confidential documents or information",
+     "from": "2025_SGHCA_17.txt"
+    },
+    {
+     "quote": "it should be permissible for a plaintiff in a claim for breach of confidence to plead wrongful gain and wrongful loss in the alternative",
+     "from": "2024_SGCA_16.txt"
+    },
+    {
+     "quote": "it had been overtaken by the terms of the consent judgment. Nonetheless, given the importance of this issue, we provide our views.",
+     "from": "2024_SGCA_16.txt"
+    },
+    {
+     "quote": "prevented a plaintiff from obtaining a remedy where a defendant wrongfully accesses or acquires confidential information but does not use or disclose the same",
+     "from": "2024_SGCA_16.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-takers-06",
+   "pre": "A waste company sues a former salesman who secretly copied its confidential quotations. At trial it cannot prove that he used them. Its written claim",
+   "a": "also relied on the taking, as an alternative case",
+   "b": "relied only on his use of the quotations",
+   "post": ". Can it still win its claim in equity?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The taking has to be put forward clearly as its own basis for the claim.",
+     "right": true
+    },
+    {
+     "text": "A claim about use belongs in contract, and only a claim about taking belongs in equity.",
+     "right": false,
+     "why_not": "Equity covers both. The two protect different interests."
+    },
+    {
+     "text": "Relying only on use is treated as admitting that he had the quotations lawfully.",
+     "right": false,
+     "why_not": "No such admission follows. The difficulty is fair notice of a case about taking."
+    }
+   ],
+   "advice_a": "Yes. Rely on the alternative case. He must then prove that his conscience was unaffected.",
+   "advice_b": "Probably not. Seek permission to amend as early as possible, and look at any breach of contract as well.",
+   "law": "Wrongful gain and wrongful loss may be pleaded in the alternative. A District Court has held that alleging copying as part of a case about use is not enough to rely on the copying as a separate ground.",
+   "takeaway": "If taking is your fallback, say so in the claim.",
+   "note": "You can still win if your claim relied on the taking as an alternative. The Court of Appeal has said that a claimant may plead use first and taking in the alternative ({1|Amber Compounding [2024] SGCA 16 at [49]}), and the salesman must then show that his conscience was unaffected ({2|I-Admin [2020] SGCA 32 at [61]}). If you relied only on use, you will probably lose. A District Court recently held that a claimant must clearly state that the taking is a separate ground ({3|Klerra [2026] SGDC 397 at [83]}). In that case, ask about amending at once, and check whether he also broke his contract.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lim Suk Ling Priscilla v Amber Compounding Pharmacy Pte Ltd [2024] SGCA 16 at [49]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGCA_16",
+     "kind": "case"
+    },
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [61]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "Klerra Pte Ltd v Chew See Cheong Danny [2026] SGDC 397 at [83]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_397",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C018",
+    "C003",
+    "C039"
+   ],
+   "support": [
+    {
+     "quote": "it should be permissible for a plaintiff in a claim for breach of confidence to plead wrongful gain and wrongful loss in the alternative",
+     "from": "2024_SGCA_16.txt"
+    },
+    {
+     "quote": "An obligation of confidence will also be found where confidential information has been accessed or acquired without a plaintiff’s knowledge or consent.",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "the Claimant must clearly state that, should the Court find that the requirement of unauthorised use of the confidential information in question and resulting detriment is not made out",
+     "from": "2026_SGDC_397.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-takers-07",
+   "pre": "Two managers took an IT company's confidential files without permission. It sues them over the taking. About those files, the court",
+   "a": "finds that use has not been proved",
+   "b": "is never asked to decide whether they were used",
+   "post": ". Do the managers escape liability for the taking?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Taking files without permission is always a breach, whatever explanation is given.",
+     "right": false,
+     "why_not": "They may still prove that their consciences were unaffected."
+    },
+    {
+     "text": "Two people acting together are liable for whatever they planned, used or not.",
+     "right": false,
+     "why_not": "Their liability here rests on the taking, not on having acted together."
+    },
+    {
+     "text": "A claim for taking does not need proof of use, and they must still show a clear conscience.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. They must prove that their consciences were unaffected, with evidence about how and why they took the files.",
+   "advice_b": null,
+   "law": "In a claim for wrongful loss, the burden is on the defendant to show that his conscience was unaffected. A finding that use was not proved is not a finding that there was no use.",
+   "takeaway": "'Not proved' does not mean 'did not happen'.",
+   "note": "You do not escape just because the company failed to prove use. The Appellate Division has said that a finding of insufficient evidence of use is not the same as proof that there was none ({1|Centricore [2025] SGHC(A) 17 at [50]}). On a claim for taking, you carry the burden of showing that your consciences were unaffected ({2|I-Admin [2020] SGCA 32 at [61]}). Even showing that you did not misuse the files may not always be enough ({3|Centricore at [52]}). So the position is the same if nobody asked the court to decide the point. Focus on how and why you took them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Centricore (S) Pte Ltd v ATT Systems (S'pore) Pte Ltd [2025] SGHC(A) 17 at [50]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHCA_17",
+     "kind": "case"
+    },
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [61]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "Centricore (S) Pte Ltd v ATT Systems (S'pore) Pte Ltd [2025] SGHC(A) 17 at [52]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHCA_17",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C030",
+    "C003",
+    "C031"
+   ],
+   "support": [
+    {
+     "quote": "a finding that there was insufficient evidence of use in a wrongful gain claim is not the same as",
+     "from": "2025_SGHCA_17.txt"
+    },
+    {
+     "quote": "An obligation of confidence will also be found where confidential information has been accessed or acquired without a plaintiff’s knowledge or consent.",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "mere proof that there was no misuse of the confidential information may not always be sufficient to show that the defendant’s conscience was unaffected",
+     "from": "2025_SGHCA_17.txt"
+    }
+   ]
+  }
+ ]
+}

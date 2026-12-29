@@ -1,0 +1,528 @@
+{
+ "topic": "remedies",
+ "title": "What a court can order",
+ "blurb": "Injunctions, search orders, damages and profits, and what must be shown for each.",
+ "questions": [
+  {
+   "id": "confidence-remedies-01",
+   "pre": "The founders of a payroll start-up secretly took a former employer's confidential files. The former employer asks for the start-up's profits. The court finds that the files were",
+   "a": "used to build the start-up's product",
+   "b": "opened and consulted, but not shown to be in the product",
+   "post": ". Is a claim to the profits realistic?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Once any use is shown, all of the start-up's profits are presumed to come from the files.",
+     "right": false,
+     "why_not": "No such presumption applies. The link between the files and the profits must be shown."
+    },
+    {
+     "text": "Profits are hard to claim where nothing shows that the files earned them.",
+     "right": true
+    },
+    {
+     "text": "Consulting files without copying them is not a civil wrong at all.",
+     "right": false,
+     "why_not": "Consulting them can be a breach. The difficulty is choosing a suitable remedy."
+    }
+   ],
+   "advice_a": "Yes, but be ready to show which part of the profits came from the files.",
+   "advice_b": "No. Ask instead for equitable damages, based on what the start-up saved by having the files.",
+   "law": "The Court of Appeal thought an account of profits unsuitable where there was no finding of actual use. It ordered equitable damages, to be assessed by looking at the cost and time saved by having the materials.",
+   "takeaway": "No proven use, no profits, but there may still be damages.",
+   "note": "A claim to the profits is realistic only if the files were used. In a similar case, the Court of Appeal said that the claim did not lend itself to an account of profits because there was no finding of actual use ({1|I-Admin [2020] SGCA 32 at [72]}). Because the files there had been consulted and drawn on, the court still ordered equitable damages, looking at the cost, and possibly the time, that the start-up saved ({2|at [79]}). If your files were used, you must still separate the profits they earned from the rest. Get an expert on development costs in either case.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [72]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [79]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C009",
+    "C010",
+    "C148",
+    "C159"
+   ],
+   "support": [
+    {
+     "quote": "does not lend itself to an account of profits analysis because there was no finding of actual use of the appellant’s materials",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "the additional cost that would have been incurred by the third respondent to create the different elements of its payroll software without any reference to the appellant’s materials",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "We see no basis for an account of profits.",
+     "from": "2024_SGCA_39.txt"
+    },
+    {
+     "quote": "they were able to refer to and even extract content from the appellant’s confidential information",
+     "from": "2020_SGCA_32.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-remedies-02",
+   "pre": "An analyst wrongly took a fund manager's confidential files. The fund manager asks for an order that he must not use them. The evidence shows that he",
+   "a": "has deleted them and has no plans to use them",
+   "b": "still has them and plans to show them to investors",
+   "post": ". Is the court likely to make that order?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An injunction deals with a wrong that is likely to continue.",
+     "right": true
+    },
+    {
+     "text": "Deleting the files wipes out the earlier wrong, so the fund manager has no claim left.",
+     "right": false,
+     "why_not": "The taking remains a wrong, and other relief may be available. An injunction looks forward."
+    },
+    {
+     "text": "Investors are the public, and only a threat to the public justifies an injunction.",
+     "right": false,
+     "why_not": "A threat to the fund manager's own rights is enough."
+    }
+   ],
+   "advice_a": "Probably not. Ask for confirmation of the deletion, an order to delete any remaining copies, and damages.",
+   "advice_b": "Yes. Apply urgently, and ask for an order that he return or delete the files as well.",
+   "law": "A claimant who shows a wrongful interference and an intention to continue it is ordinarily entitled to an injunction. The High Court refused one where the possibility of misuse was remote, but still ordered the deletion of leftover copies.",
+   "takeaway": "An injunction looks forward.",
+   "note": "You are likely to get the order if he still holds the files and plans to show them to investors. A claimant who proves wrongful interference with his rights, and an intention to continue it, is ordinarily entitled to an injunction ({1|I-Admin [2020] SGCA 32 at [69]}). If he has deleted the files and has no plans to use them, the court will probably refuse. The High Court did so where the possibility of misuse was remote ({2|Hayate [2025] SGHC 41 at [181]}). It still ordered him to delete the cache files left on his laptop ({3|at [182]}), so have his devices checked before you decide what to ask for.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [69]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [181]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [182]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C007",
+    "C052",
+    "C053",
+    "C008"
+   ],
+   "support": [
+    {
+     "quote": "the defendant intends to continue this wrong, then, barring any special circumstances, he is prima facie entitled to an injunction",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "as the possibility of misuse of the cache files is remote",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "I therefore grant an order for deletion of the Google Drive cache files retained in the MacBook",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "there would be little benefit in or justification for the grant of an injunction",
+     "from": "2020_SGCA_32.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-remedies-03",
+   "pre": "A factory has an extremely strong case that a former director took its secret drawings, and it faces very serious loss. It wants a surprise search of his home. Since its first letter, he has",
+   "a": "been deleting files from his devices",
+   "b": "given his devices to an agreed neutral expert",
+   "post": ". Is a search order likely?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A neutral expert has the power to search his home without any order from the court.",
+     "right": false,
+     "why_not": "An expert has no such power. The devices are simply already safe."
+    },
+    {
+     "text": "Deleting files is a crime, and a search order is available only against criminals.",
+     "right": false,
+     "why_not": "A search order is a civil remedy and does not need proof of a crime."
+    },
+    {
+     "text": "There must be a real possibility that he will destroy the evidence.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, if the order is proportionate. Gather proof of the deletions and apply without telling him.",
+   "advice_b": "Probably not. Agree on a protocol for the expert to examine the devices, and ask for undertakings.",
+   "law": "A search order needs an extremely strong prima facie case, very serious damage, a real possibility that relevant documents will be destroyed, and an effect proportionate to its object. The risk of destruction may be inferred from conduct.",
+   "takeaway": "A search order is about saving evidence, not punishing the taker.",
+   "note": "You have a good chance of a search order if he is deleting files, but probably not if a neutral expert already holds his devices. The court needs an extremely strong case, very serious damage, a real possibility that he would destroy relevant documents, and a proportionate order ({1|Arfat Selvam [2026] SGHC 56 at [34]}). You do not need direct proof of the risk, because it may be inferred from the evidence ({2|at [41]}). Deletions since your first letter would support that inference. If the devices are safe, the main reason for a surprise search has gone, and you should agree on how the expert will examine them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Arfat Pannir Selvam v Sharad Selvam Ramachandra [2026] SGHC 56 at [34]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_56",
+     "kind": "case"
+    },
+    {
+     "label": "Arfat Pannir Selvam v Sharad Selvam Ramachandra [2026] SGHC 56 at [41]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_56",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C083",
+    "C084"
+   ],
+   "support": [
+    {
+     "quote": "there is a real possibility the defendant would destroy relevant documents",
+     "from": "2026_SGHC_56.txt"
+    },
+    {
+     "quote": "Direct evidence of a real risk of destruction is not necessary so long as the evidence is sufficient to justify such an inference",
+     "from": "2026_SGHC_56.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-remedies-04",
+   "pre": "A factory wants an interim order against two former managers who joined a competitor. Its draft order forbids them to use",
+   "a": "'quotations and cost reductions for each customer'",
+   "b": "'any trade secrets or confidential information'",
+   "post": ". Is the wording specific enough?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Trade secrets can be protected only in a final order, once the trial is over.",
+     "right": false,
+     "why_not": "They can be protected by an interim order, if it is properly worded."
+    },
+    {
+     "text": "They must be able to tell from the order what they may not use.",
+     "right": true
+    },
+    {
+     "text": "Quotations are documents, and only documents can be the subject of an interim order.",
+     "right": false,
+     "why_not": "An order may cover information of any kind. The problem is vague wording."
+    }
+   ],
+   "advice_a": "Probably yes. Support it with evidence that these items are confidential and at risk.",
+   "advice_b": "No. Replace it with a list of the kinds of information, clear enough for them to follow.",
+   "law": "Even at an early stage, a claimant must be able to identify the confidential information. In an interim application, the High Court found that an order over 'any trade secrets or confidential information' was too wide, but allowed listed categories.",
+   "takeaway": "If they cannot tell what is banned, the court will not ban it.",
+   "note": "Your draft is probably specific enough if it lists quotations and cost reductions for each customer, but not if it covers 'any trade secrets or confidential information'. The Court of Appeal has said that even at an early stage a claimant must be able to identify the information, not just a general class of it ({1|Lim Oon Kuin [2022] SGCA 29 at [45]}). In an earlier case, the High Court found the general wording too wide, but accepted an amended order because most of its categories were clear enough to follow ({2|Hi-P [2020] SGHC 128 at [9]}). Redraft any general wording now, and check that your evidence supports each category you list.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lim Oon Kuin v Rajah & Tann Singapore LLP [2022] SGCA 29 at [45]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_29",
+     "kind": "case"
+    },
+    {
+     "label": "Hi-P International Ltd v Tan Chai Hau [2020] SGHC 128 at [9]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGHC_128",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C156",
+    "C124"
+   ],
+   "support": [
+    {
+     "quote": "It does not suffice to point to a general class of information that cannot be specifically identified",
+     "from": "2022_SGCA_29.txt"
+    },
+    {
+     "quote": "was too wide, in that it referred generally to “any trade secrets or confidential information” belonging to the plaintiff",
+     "from": "2020_SGHC_128.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-remedies-05",
+   "pre": "A property fund sues a former employee who took confidential files. It has sorted them into six groups, and explained why each group is confidential. The files number",
+   "a": "40",
+   "b": "4,000",
+   "post": ". Must it also explain why each single file is confidential?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Being specific does not mean arguing over every single file.",
+     "right": true
+    },
+    {
+     "text": "Files taken by an employee are presumed to be confidential unless he proves otherwise.",
+     "right": false,
+     "why_not": "The claimant must still show that the information is confidential."
+    },
+    {
+     "text": "Six is the number of groups that a court expects in a case of this kind.",
+     "right": false,
+     "why_not": "No number is required. What matters is that he can understand the case against him."
+    }
+   ],
+   "advice_a": "No. Describe each group clearly, attach a list of the files, and choose some samples to show the court.",
+   "advice_b": null,
+   "law": "A claimant must identify the information it says is confidential, but there is no strict requirement to identify each document. The High Court has said that a claimant need not explain why every single document is confidential, though some cases may call for more.",
+   "takeaway": "Be specific about the information, not exhaustive about the files.",
+   "note": "You should not have to justify every file, whether there are 40 or 4,000. You must identify the information that you say is confidential, but that does not mean explaining why every single document qualifies ({1|Hayate [2025] SGHC 41 at [65]}). An earlier decision also found no strict requirement to identify each and every document ({2|Jethanand [2021] SGHC 256 at [36]}). The point is strongest where there are thousands of documents, since a stricter rule would reward people for taking more ({3|Hayate at [67]}). Your six groups are a good start. Make sure that each description is precise, and that it covers every file you rely on.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [65]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "Jethanand Harkishindas Bhojwani v Lakshmi Prataprai Bhojwani [2021] SGHC 256 at [36]",
+     "url": "https://www.elitigation.sg/gd/s/2021_SGHC_256",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [67]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C047",
+    "C114",
+    "C046"
+   ],
+   "support": [
+    {
+     "quote": "this does not equate to a requirement that the claimant has to explain why every single document in the action is confidential",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "there is no strict legal requirement that the plaintiff must identify each and every document for which he claims confidence for",
+     "from": "2021_SGHC_256.txt"
+    },
+    {
+     "quote": "It would be highly impractical and extremely burdensome to expect a claimant to particularise and explain why every single document is confidential in nature.",
+     "from": "2025_SGHC_41.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-remedies-06",
+   "pre": "A cleaning company proves that a former salesman used its confidential prices in a rival's first bid for a hotel's contract, which the rival won. It claims the lost contract as its loss. The hotel's messages show that it",
+   "a": "accepted that first bid because of its price",
+   "b": "rejected that first bid, then bargained the price down",
+   "post": ". Is it likely to recover for the lost contract?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A hotel that bargains hard gives up its right to complain about confidential prices.",
+     "right": false,
+     "why_not": "The claim is the cleaning company's, not the hotel's."
+    },
+    {
+     "text": "Once misuse is proved, loss is presumed unless the customer negotiated the price itself.",
+     "right": false,
+     "why_not": "Loss is not presumed. The company must prove that the misuse caused it, on either version."
+    },
+    {
+     "text": "The company must show that his misuse of the prices, and not something else, caused the loss.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, probably. Use the messages to show that the hotel would have stayed but for the misuse.",
+   "advice_b": "Probably not. Consider other claims, such as breach of contract, and a remedy that does not depend on the lost contract.",
+   "law": "In a claim for wrongful gain, misuse is not enough. The misuse must have caused the detriment relied on. A District Court dismissed such a claim where the customer had not accepted the first bid and negotiated further reductions.",
+   "takeaway": "Misuse is half the case. Causation is the other half.",
+   "note": "You are likely to recover if price made the hotel accept the bid built on yours, but probably not if it rejected that bid and switched only after bargaining. In a recent case like the second, a District Court held that the claimant had not proved that the misuse lost it the business, although negotiation does not necessarily cancel the advantage gained ({1|Klerra [2026] SGDC 397 at [198]}). In another case, the High Court awarded lost profits because the business would in all probability have been won ({2|Angliss [2021] SGHC 168 at [128]}). Ask the hotel for its reasons now, while memories are fresh.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Klerra Pte Ltd v Chew See Cheong Danny [2026] SGDC 397 at [198]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_397",
+     "kind": "case"
+    },
+    {
+     "label": "Angliss Singapore Pte Ltd v Yee Heng Khay [2021] SGHC 168 at [128]",
+     "url": "https://www.elitigation.sg/gd/s/2021_SGHC_168",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C043",
+    "C070",
+    "C001",
+    "C147"
+   ],
+   "support": [
+    {
+     "quote": "whether that misuse caused the Claimant to lose Voco’s business for 2025 as it had pleaded",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "Angliss would, in all probability, have secured the distributorship",
+     "from": "2021_SGHC_168.txt"
+    },
+    {
+     "quote": "that it has been used without authorisation and to the detriment of the plaintiff",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "Unauthorised use need not be directly proved; it may be established by inference from the evidence.",
+     "from": "2026_SGDC_397.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-remedies-07",
+   "pre": "Former staff took an IT company's confidential files without permission and set up a rival. The company sued 18 months after finding out, because an unexpected crisis had nearly closed it. The former staff",
+   "a": "say that it sued only to crush a competitor",
+   "b": "say only that the delay was unfair to them",
+   "post": ". Is the delay likely to defeat the claim?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Delay can never defeat a claim about confidential information, however long it lasts.",
+     "right": false,
+     "why_not": "Inordinate delay can lead a court to refuse a remedy. Here it was explained."
+    },
+    {
+     "text": "The company had a good reason for waiting, which is a strong answer to criticism of the delay.",
+     "right": true
+    },
+    {
+     "text": "The law gives every company 24 months to sue after it discovers a breach.",
+     "right": false,
+     "why_not": "No such period applies here. The reason for the delay is what counts."
+    }
+   ],
+   "advice_a": "Probably not. Gather evidence of the crisis, and of when and how the company found out.",
+   "advice_b": null,
+   "law": "A court may refuse equitable relief for inordinate delay or lack of clean hands. The Appellate Division rejected an argument that a delay of about a year and a half showed an improper purpose, because the pandemic's effect on the business explained it.",
+   "takeaway": "Explain the delay before the other side does.",
+   "note": "The delay will probably not defeat your claim if you can prove the crisis. In a recent case, former employees said that a delay of about a year and a half showed an improper purpose. The Appellate Division disagreed, because the company had a convincing explanation: the pandemic had threatened its survival ({1|Centricore [2025] SGHC(A) 17 at [47]}). That case was about an alleged improper purpose, so be ready to answer a separate complaint of unfairness too. Remedies in equity are still discretionary, and you must show that you are entitled to them ({2|Syed Suhail [2024] SGCA 39 at [64]}). Collect board papers and accounts from that time.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Centricore (S) Pte Ltd v ATT Systems (S'pore) Pte Ltd [2025] SGHC(A) 17 at [47]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHCA_17",
+     "kind": "case"
+    },
+    {
+     "label": "Syed Suhail bin Syed Zin v Attorney-General [2024] SGCA 39 at [64]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGCA_39",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C029",
+    "C027"
+   ],
+   "support": [
+    {
+     "quote": "The respondents have cogent justification for the delay.",
+     "from": "2025_SGHCA_17.txt"
+    },
+    {
+     "quote": "only equitable remedies are available, and these are granted at the court’s discretion and not as of right",
+     "from": "2024_SGCA_39.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-remedies-08",
+   "pre": "A consultant's contract requires her to delete all of a company's files when her job ends. She kept one file, which nobody used, and the company lost nothing. She kept it",
+   "a": "by oversight",
+   "b": "on purpose",
+   "post": ". Can the company recover damages for breach of contract?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A broken promise gives a right to nominal damages, even without fault or loss.",
+     "right": true
+    },
+    {
+     "text": "Keeping any file is a breach of confidence, and confidence claims always carry damages.",
+     "right": false,
+     "why_not": "Remedies for breach of confidence are discretionary. This claim is in contract."
+    },
+    {
+     "text": "The company's loss is presumed to be the same whether or not she meant to keep it.",
+     "right": false,
+     "why_not": "No loss is presumed. Nominal damages follow from the breach itself."
+    }
+   ],
+   "advice_a": "Yes, but only a small sum. Ask first for deletion and written confirmation, and weigh the cost of suing.",
+   "advice_b": null,
+   "law": "Liability for breach of contract is strict, and every breach gives at least nominal damages. A District Court held that an inadvertent breach of a clause on returning documents was still a breach, and awarded $1,500.",
+   "takeaway": "In contract, an honest mistake is still a breach.",
+   "note": "You can recover, but only a small sum. A District Court has held that an inadvertent breach of a clause like yours remains a breach ({1|The Body Firm [2025] SGDC 267 at [19]}). It awarded nominal damages of $1,500, although the retention had been accidental ({2|at [67]}). Every breach of contract gives at least nominal damages ({3|Klerra [2026] SGDC 397 at [260]}), so it does not matter here that you lost nothing. Whether she kept the file on purpose matters more to a claim for breach of confidence. The cost of suing may well exceed the award, so ask first for deletion and written confirmation.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "The Body Firm Pte Ltd v Siow Soon Sin [2025] SGDC 267 at [19]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGDC_267",
+     "kind": "case"
+    },
+    {
+     "label": "The Body Firm Pte Ltd v Siow Soon Sin [2025] SGDC 267 at [67]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGDC_267",
+     "kind": "case"
+    },
+    {
+     "label": "Klerra Pte Ltd v Chew See Cheong Danny [2026] SGDC 397 at [260]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_397",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C119",
+    "C121",
+    "C044",
+    "C144",
+    "C120"
+   ],
+   "support": [
+    {
+     "quote": "an inadvertent breach remains a breach",
+     "from": "2025_SGDC_267.txt"
+    },
+    {
+     "quote": "prepared to award TBF nominal damages of $1,500 in respect of Sarah’s breach of the Return of Documents Clause",
+     "from": "2025_SGDC_267.txt"
+    },
+    {
+     "quote": "every breach of contract entitles the innocent party to at least nominal damages",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "It therefore matters not why the plaintiff breached his contractual obligations",
+     "from": "2022_SGHC_23.txt"
+    },
+    {
+     "quote": "retention of the GS Database was unintentional and her conscience was unaffected",
+     "from": "2025_SGDC_267.txt"
+    }
+   ]
+  }
+ ]
+}

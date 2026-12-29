@@ -1,0 +1,466 @@
+{
+ "topic": "start",
+ "title": "What has started, and when",
+ "blurb": "Which parts of the Health Information Act start on 4 January 2027, which have no date, and what already binds you.",
+ "questions": [
+  {
+   "id": "health-start-01",
+   "pre": "A clinic group wants its staff trained before each new duty under the Health Information Act begins. One module covers",
+   "a": "who may open a patient's NEHR record",
+   "b": "what clinics must send to the NEHR",
+   "post": ". The group asks for a deadline.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Contribution starts first, because records must exist before anybody can open them.",
+     "right": false,
+     "why_not": "It is the other way round: access starts first and contribution has no date."
+    },
+    {
+     "text": "The commencement notification starts the access rules but leaves out the duty to contribute.",
+     "right": true
+    },
+    {
+     "text": "Access rules bind only public hospitals at first, so private clinics can train later.",
+     "right": false,
+     "why_not": "The access rules start on one date for all listed users, private clinics included."
+    }
+   ],
+   "advice_a": "Finish this module before 4 January 2027, when the access rules start.",
+   "advice_b": "Plan this module around MOH's target for your type of service, and watch for a commencement notice. The law sets no start date yet.",
+   "law": "The access rules start on 4 January 2027. The duty to contribute, in sections 12 to 15, was left out of the commencement notification and has no start date yet. MOH has published target dates for contribution, which are for planning.",
+   "takeaway": "Access starts on 4 January 2027. Contribution has a target, not a start date.",
+   "note": "Train your staff on opening NEHR records before 4 January 2027, because that is when the access rules start ({1|commencement notification para 2}). Sending information to the NEHR is different. The duty to contribute was left out of that notification, so it has no start date in law yet. For that module, work towards MOH's target for your type of service, which is September 2027, September 2028 or March 2030 ({2|MOH Circular 0018/2026, Table 1}). Those are planning dates, so keep watching for the notice that brings the duty into force.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "HIA Commencement Notification 2026 (S 958) para 2",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S958-2026/Published/20261228?DocDate=20261228",
+     "kind": "regulations"
+    },
+    {
+     "label": "MOH Circular 0018/2026, Table 1",
+     "url": "https://isomer-user-content.by.gov.sg/7/b4959e8f-ca85-469e-b4d5-067581b7ea10/MOH%20MHC%20Cir%200018_2026%20Overview%20and%20Implementation%20of%20the%20Health%20Information%20Act%20(HIA).pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H001",
+    "H103"
+   ],
+   "support": [
+    {
+     "quote": "Part 2, except sections 12 to 15 and 44(1);",
+     "from": "hia_commencement_s958.txt"
+    },
+    {
+     "quote": "By September 2027 By September 2028 By March 2030",
+     "from": "circular_0018_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-start-02",
+   "pre": "A clinic doctor opened the NEHR record of a person applying to be the clinic's receptionist, to check that she was fit for the job. This happened on",
+   "a": "4 December 2026",
+   "b": "6 January 2027",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The offence depends on whether she is hired, so the date matters only if she starts work.",
+     "right": false,
+     "why_not": "The offence lies in the purpose of the access. The outcome does not matter."
+    },
+    {
+     "text": "Hiring checks are allowed until the Act starts, so only the second needs reporting.",
+     "right": false,
+     "why_not": "MOH's Directive already excludes employment use and asks for unauthorised access to be reported."
+    },
+    {
+     "text": "Access for hiring becomes an offence on 4 January 2027. Before then it breaches the NEHR agreement.",
+     "right": true
+    }
+   ],
+   "advice_a": "Report it to Synapxe, which runs the NEHR, and treat it as a breach of your NEHR agreement. The Act's offences had not started on that date.",
+   "advice_b": "Report it to Synapxe as soon as practicable and get criminal law advice. Opening the record for a hiring decision is now an offence.",
+   "law": "Until 4 January 2027 the NEHR agreement and MOH's Directive govern access, and they already exclude employment use. From that date, access to decide fitness for employment is an offence: up to $100,000, 4 years' imprisonment or both for a first conviction.",
+   "takeaway": "Hiring checks on the NEHR are wrong today and an offence from 4 January 2027.",
+   "note": "Report the access to Synapxe whichever date it happened, because it was never a proper use of the NEHR. If it was on 4 December 2026, you are dealing with a breach of your NEHR agreement. MOH's Directive already excludes employment purposes ({1|MOH NEHR Directive para 4}) and asks you to report unauthorised access as soon as you know of it ({2|Directive para 11(g)}). If it was on 6 January 2027, it is also an offence, because the Act was by then in force and treats hiring as an excluded purpose ({3|Health Information Act s 38(5)}). Take criminal law advice at once, because the penalties include imprisonment.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MOH NEHR Directive 2026 para 4",
+     "url": "https://isomer-user-content.by.gov.sg/377/2d3332ac-071d-42fd-82a9-5e60fcc3a624/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf#page=1",
+     "kind": "other"
+    },
+    {
+     "label": "MOH NEHR Directive 2026 para 11(g)",
+     "url": "https://isomer-user-content.by.gov.sg/377/2d3332ac-071d-42fd-82a9-5e60fcc3a624/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf#page=3",
+     "kind": "other"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H086",
+    "H087",
+    "H041"
+   ],
+   "support": [
+    {
+     "quote": "Provision of Healthcare Services EXCEPT where these activities are related to insurance/employment purposes.",
+     "from": "moh_nehr_directive_2026.txt"
+    },
+    {
+     "quote": "They report all unauthorised access and/or use of the NEHR to Synapxe as soon as they are made aware of such unauthorised access and/or use.",
+     "from": "moh_nehr_directive_2026.txt"
+    },
+    {
+     "quote": "by accessing or collecting accessible health information about any individual for an excluded purpose shall be guilty of an offence",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-start-03",
+   "pre": "A licensed",
+   "a": "nursing home",
+   "b": "GP clinic",
+   "post": " finds that every member of staff can open every patient's file on its own system. It wants to wait for the new Act's security duties, which have no start date yet.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Licensing rules and the PDPA already require each of them to protect patient files.",
+     "right": true
+    },
+    {
+     "text": "The new Act's security Part will bind both of them from 4 January 2027.",
+     "right": false,
+     "why_not": "The commencement notification leaves the security Part out."
+    },
+    {
+     "text": "MOH's target date is the same for both, so each has until September 2027.",
+     "right": false,
+     "why_not": "MOH's targets differ by service, and they do not postpone duties that already apply."
+    }
+   ],
+   "advice_a": "Fix the access controls now. Do not wait for the new Act, because your existing duties already cover this.",
+   "advice_b": null,
+   "law": "In force now: a healthcare licensee must have adequate safeguards against unauthorised access to patient health records, and breach is an offence. The PDPA also requires reasonable security arrangements. The new Act's security Part has no start date yet.",
+   "takeaway": "The new security duties are pending. The old ones are not.",
+   "note": "Restrict who can open patient files now, whether you run a nursing home or a GP clinic. The new Act's security Part has no start date, but you do not need it to have a problem today. As a licensee you must already have adequate safeguards against unauthorised access to patient health records ({1|Healthcare Services (General) Regulations reg 38(3)(a)}), and failing to do so is an offence ({2|General Regulations reg 50(1)}). The PDPA separately requires reasonable security arrangements ({3|PDPA s 24}). MOH's later target dates for the new measures differ by service, but they do not suspend any of this.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 38(3)(a)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr38-#pr38-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 50(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr50-#pr50-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H114",
+    "H116",
+    "H128"
+   ],
+   "support": [
+    {
+     "quote": "implement adequate safeguards and appropriate protocols and processes to protect the patient health records against accidental or unlawful loss, modification or destruction, or unauthorised access, disclosure, copying, use or modification",
+     "from": "hcs_general_regs_extracts.txt"
+    },
+    {
+     "quote": "Any person who contravenes regulation 8(2), 24, 25, 26(3)(b), (c) or (d), 27, 28, 30(1), (2) or (3), 31, 32, 33(1), 35, 36, 38, 39(1), 41, 44(1), 45 or 47(1) shall be guilty of an offence.",
+     "from": "hcs_general_regs_extracts.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_current_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-start-04",
+   "pre": "A medical group runs GP clinics and is adding",
+   "a": "a clinical laboratory",
+   "b": "a dental clinic",
+   "post": " under a separate healthcare licence. It asks when MOH wants the new business ready to contribute to the NEHR.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "New businesses have a later target, but laboratories are excluded from contributing.",
+     "right": false,
+     "why_not": "Clinical laboratories are in MOH's first group."
+    },
+    {
+     "text": "MOH's targets follow each type of service, and dental services come later.",
+     "right": true
+    },
+    {
+     "text": "MOH's targets go by the size of the business, and laboratories are usually larger.",
+     "right": false,
+     "why_not": "The targets go by type of service, not by size."
+    }
+   ],
+   "advice_a": "Plan for September 2027, the same target as your GP clinics. It is MOH's planning date and not yet a legal deadline.",
+   "advice_b": "Plan for March 2030 for the dental clinic and keep September 2027 for the GP clinics. These are MOH's planning dates and not yet legal deadlines.",
+   "law": "No start date yet for the duty to contribute. MOH's circular sets targets by type of service: September 2027 for GP clinics and clinical laboratories, and March 2030 for outpatient dental services. A licensee with several services follows each service's own timeline.",
+   "takeaway": "MOH's targets attach to the service, not to the group.",
+   "note": "Work out the target for each service separately. MOH says that a licensee providing several types of service follows the timeline for each one ({1|MOH Circular 0018/2026, Table 1 note}). A clinical laboratory is in the first group with your GP clinics, so plan for both to be ready by September 2027. A dental clinic is in the last group, so its target is March 2030, while your GP clinics keep the earlier one ({2|MOH Circular 0018/2026, Table 1}). None of these is a legal deadline yet, because the duty to contribute has not been given a start date.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MOH Circular 0018/2026, Table 1 note",
+     "url": "https://isomer-user-content.by.gov.sg/7/b4959e8f-ca85-469e-b4d5-067581b7ea10/MOH%20MHC%20Cir%200018_2026%20Overview%20and%20Implementation%20of%20the%20Health%20Information%20Act%20(HIA).pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MOH Circular 0018/2026, Table 1",
+     "url": "https://isomer-user-content.by.gov.sg/7/b4959e8f-ca85-469e-b4d5-067581b7ea10/MOH%20MHC%20Cir%200018_2026%20Overview%20and%20Implementation%20of%20the%20Health%20Information%20Act%20(HIA).pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H104",
+    "H103"
+   ],
+   "support": [
+    {
+     "quote": "For licensees providing multiple service types, NEHR contribution requirements apply according to each service's respective implementation timeline.",
+     "from": "circular_0018_2026.txt"
+    },
+    {
+     "quote": "By September 2027 By September 2028 By March 2030",
+     "from": "circular_0018_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-start-05",
+   "pre": "In 2026 a specialist clinic's doctors copied NEHR results into their notes to treat patients, as the clinic's NEHR agreement allowed. The patients",
+   "a": "had agreed to this",
+   "b": "were never asked",
+   "post": ". Must the clinic delete the copies when the Act starts?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Consent is presumed once a doctor has written the information in the patient's notes.",
+     "right": false,
+     "why_not": "The rule turns on the agreement and the purpose. It does not presume consent."
+    },
+    {
+     "text": "Information collected before the Act starts falls outside health and privacy law altogether.",
+     "right": false,
+     "why_not": "Confidentiality, licensing rules and the PDPA already apply to it."
+    },
+    {
+     "text": "The Act lets the clinic keep earlier information for the purpose it was collected for.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Keep the copies and go on using them for the treatment they were collected for. Do not treat this as permission to use them for something new.",
+   "advice_b": null,
+   "law": "From 4 January 2027: a party to a NEHR access agreement may keep and use information it collected before that date, for the purposes for which it was collected under the agreement, subject to the Act. The rule does not turn on the patient's consent.",
+   "takeaway": "Earlier NEHR information may stay, for its original purpose.",
+   "note": "You do not need to delete these copies when the Act starts on 4 January 2027. If your clinic collected NEHR information earlier under its access agreement, you may keep it and use it, subject to the rest of the Act, for the purposes for which you collected it ({1|Health Information Act s 44(3)}). Here that was treating the patients. It makes no difference whether they agreed or were never asked, because the rule looks at the agreement and the purpose. The purpose is also the limit, so do not rely on this rule to use the results for something new.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 44(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr44-#pr44-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H050"
+   ],
+   "support": [
+    {
+     "quote": "retain and use that health information on or after the relevant date for the purposes for which the health information was accessed and collected under the contract or agreement",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-start-06",
+   "pre": "In February 2027 a clinic is asked to follow an MOH document on protecting patient information. It is",
+   "a": "a set of guidelines on MOH's website",
+   "b": "a code of practice issued under the Act, with published notice",
+   "post": ". The clinic asks if it must comply.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Guidelines bind clinics once they are on the website, while codes bind only hospitals.",
+     "right": false,
+     "why_not": "A code binds whoever it applies to, and publication does not turn guidelines into law."
+    },
+    {
+     "text": "Breach of a code is an offence in itself, but breach of guidelines leads only to a fine.",
+     "right": false,
+     "why_not": "Breach of a code is not in itself an offence, and guidelines carry no fine."
+    },
+    {
+     "text": "The Act requires compliance with an applicable code, and says nothing similar about guidelines.",
+     "right": true
+    }
+   ],
+   "advice_a": "Follow the guidelines as a statement of what MOH expects, but do not describe them to staff or insurers as law.",
+   "advice_b": "Comply with every part that applies to you, unless MOH has waived it. A breach can be used against you in proceedings.",
+   "law": "From 4 January 2027: unless the Minister has waived it, a person must comply with a code of practice that applies to them, once notice of it is published. Breach is not in itself an offence but may be relied on in proceedings. The Act does not give guidelines that effect.",
+   "takeaway": "Check whether it is a code under the Act or only guidance.",
+   "note": "Look first at what the document is. If it is a set of guidelines, follow it as a statement of what MOH expects, but it does not bind you in the way the Act does. If it is a code of practice issued under the Act and applies to you, you must comply with it ({1|Health Information Act s 90(7)}), unless the Minister has waived it ({2|the Act s 90(8)}), from the time notice of it is published ({3|the Act s 90(5)}). Breach of a code is not in itself an offence, but it can be relied on against you in proceedings ({4|the Act s 90(9)}). These rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 90(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr90-#pr90-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 90(8)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr90-#pr90-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 90(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr90-#pr90-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 90(9)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr90-#pr90-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H069",
+    "H155",
+    "H070",
+    "H071"
+   ],
+   "support": [
+    {
+     "quote": "a person must comply with any code of practice that is applicable to that person.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "waive the application of any code of practice, or any part of a code of practice, issued or approved under this section to any person",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "No issued or approved code of practice, no amendment to any code of practice, and no revocation of any code of practice, has any force or effect until the notice mentioned in subsection (4) is published",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "may be relied on by any party to those proceedings as tending to establish or negate any liability which is in question in those proceedings.",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-start-07",
+   "pre": "This week a hacker copied records naming 60 patients and showing that they have HIV. The licensee asks which breach deadline binds it by law. It is",
+   "a": "a hospital, in MOH's first target group",
+   "b": "a dental clinic, in MOH's last target group",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both already have a two-hour legal deadline, but it is not enforced before each target date.",
+     "right": false,
+     "why_not": "Two hours is MOH's planned figure under a Part of the Act that has not started."
+    },
+    {
+     "text": "Neither has a deadline by law until the Act's reporting duty is brought into force.",
+     "right": false,
+     "why_not": "The PDPA's breach rules already apply to both."
+    },
+    {
+     "text": "The Act's own reporting duty has not started for anyone, so the PDPA deadline governs.",
+     "right": true
+    }
+   ],
+   "advice_a": "Work to the PDPA. Assess the breach quickly, tell the PDPC as soon as practicable, at latest 3 calendar days after the day you assess it as notifiable, and tell the patients unless an exception applies. Also alert MOH, as it has asked.",
+   "advice_b": null,
+   "law": "In force now: the PDPA requires notice to the PDPC as soon as practicable and no later than 3 calendar days after the day of assessment, and notice to individuals facing significant harm, unless an exception applies. The Act's duty to notify the Minister has no start date yet. MOH plans a two-hour deadline.",
+   "takeaway": "Until the Act's reporting duty starts, the PDPA sets the legal deadline.",
+   "note": "Use the PDPA timetable, whichever group you are in. Assess the breach quickly and tell the PDPC as soon as you can, and no later than 3 calendar days after the day you assess it as notifiable ({1|PDPA s 26D(1)}). Tell the patients as well, unless an exception applies ({2|PDPA s 26D(2)}), because leaked HIV details with names are treated as causing significant harm ({3|Data Breach Regulations, Schedule, Part 1, para 18}). MOH plans a two-hour first report under the new Act ({4|MOH security Essentials, Table 2}), but that duty has not started. Even so, MOH asked licensees in November 2026 to alert it as well ({5|MOH November 2026 advisory para 7}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021, Schedule, Part 1, para 18",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=Sc-#Sc-",
+     "kind": "regulations"
+    },
+    {
+     "label": "MOH Cyber and Data Security Essentials, Table 2",
+     "url": "https://isomer-user-content.by.gov.sg/377/57d4f255-0798-43fe-9737-0ea708953cf7/CYBERSECURITY_AND_DATA_SECURITY_ESSENTIALS.pdf#page=16",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MOH Security Advisory Nov 2026 para 7",
+     "url": "https://isomer-user-content.by.gov.sg/377/a23c55c0-3dce-4191-b29c-01714e3d23ca/Advisory%20on%20Cybersecurity%20and%20Data%20Security.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H133",
+    "H134",
+    "H137",
+    "H107",
+    "H108"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must notify the Commission as soon as is practicable, but in any case no later than 3 calendar days after the day the organisation makes that assessment.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "the organisation must also notify each affected individual affected by a notifiable data breach mentioned in section 26B(1)(a) in any manner that is reasonable in the circumstances.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "Human Immunodeficiency Virus Infection; (c) schizophrenia or delusional disorder",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "Initial notification to MOH within 2 hours after the HIA entity assesses that",
+     "from": "moh_csds_essentials.txt"
+    },
+    {
+     "quote": "assess whether the incident needs to be reported to the relevant authorities in accordance with prevailing notification requirements",
+     "from": "moh_advisory_csds_nov2026.txt"
+    }
+   ]
+  }
+ ]
+}

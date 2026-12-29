@@ -1,0 +1,548 @@
+{
+ "topic": "reach",
+ "title": "Stolen data, reach and who pays",
+ "blurb": "Handling leaked personal information, offences that cross borders, failed attempts, directors, and compensation.",
+ "questions": [
+  {
+   "id": "cyber-reach-01",
+   "pre": "A hotel's security team finds a stolen guest list posted online. It wants to download and keep a copy, only to work out whom to warn. The list was taken by hackers from",
+   "a": "the hotel's own system",
+   "b": "another hotel's system",
+   "post": ". Would keeping the copy be an offence under the Computer Misuse Act?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Anyone may keep personal information once it has been posted where the public can see it.",
+     "right": false,
+     "why_not": "Being public is no excuse under the Act; the purpose for keeping it is what counts."
+    },
+    {
+     "text": "Keeping stolen personal information is an offence only for a criminal purpose.",
+     "right": true
+    },
+    {
+     "text": "Keeping a stolen list is an offence only after one of the people on it has complained.",
+     "right": false,
+     "why_not": "No complaint is needed; the purpose for keeping it is what counts."
+    }
+   ],
+   "advice_a": "No. Record why the copy was made, limit who can open it, tell the other business if it is theirs, and delete it when done.",
+   "advice_b": null,
+   "law": "It is an offence to obtain or keep personal information known to come from a computer offence (s 9(1)(a)). There is no offence if the purpose is neither to commit or help an offence nor to supply the information for that (s 9(2)).",
+   "takeaway": "Write down why you are holding it.",
+   "note": "No, as long as the purpose stays what it is. Obtaining or keeping personal information that you know, or have reason to believe, was hacked can be an offence ({1|Computer Misuse Act 1993 s 9(1)}). But it is not one where the purpose is something other than committing or helping an offence ({2|s 9(2)}). Finding out whom to warn is such a purpose, whoever's system the list came from. Record the reason and the date before anyone downloads it. Keep the copy with a small team, do not pass it around, and delete it once the work is done.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 9(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 9(2)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y166",
+    "Y167",
+    "Y170",
+    "Y172"
+   ],
+   "support": [
+    {
+     "quote": "knowing or having reason to believe that any personal information about another person (being an individual) was obtained by an act done in contravention of section 3, 4, 5 or 6",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "It is not an offence under subsection (1)(a) if the person obtained or retained the personal information for a purpose other than",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "A retains the list of credit card numbers and transmits it to B for the purpose of informing B of the unauthorised access to B’s server.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "about an individual of a type that is commonly used alone or in combination with other information to identify or purport to identify an individual",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-reach-02",
+   "pre": "A cyber research company has found a stolen list of a bank's customers and wants to send it on. The person who will receive it is",
+   "a": "the bank's security manager, who will use it to investigate",
+   "b": "a stranger who offers money and will not say why",
+   "post": ". May the company send it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Stolen customer lists may be sent only to a business that is regulated in Singapore.",
+     "right": false,
+     "why_not": "The Act looks at purpose and likely use, not at who regulates the recipient."
+    },
+    {
+     "text": "Sending a stolen list is an offence only when the sender is paid for it.",
+     "right": false,
+     "why_not": "Payment is not the test; purpose and likely use are."
+    },
+    {
+     "text": "Sending is excused only if there is no reason to expect the list to be used for crime.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Send it by a secure route to a confirmed contact, and record why.",
+   "advice_b": "No. Do not send it or offer it. Keep the messages and consider telling the police and the bank.",
+   "law": "Supplying personal information known to come from a computer offence is an offence (s 9(1)(b)). It is excused only if the sender's purpose was not criminal and the sender did not know or have reason to believe that criminal use is likely (s 9(3)).",
+   "takeaway": "Before you send it, ask what it will be used for.",
+   "note": "Send it to the bank, and not to the stranger. Passing on personal information that you know, or have reason to believe, was hacked is an offence ({1|Computer Misuse Act 1993 s 9(1)}). You are excused only if your own purpose is innocent and you have no reason to believe that the list is likely to be used for a crime ({2|s 9(3)}). The Act's own example is a person sending a stolen list back to the business it came from ({3|s 9, Example 1}). A buyer who will not say why gives you every reason to worry. Confirm the bank's contact by calling a number that you trust.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 9(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 9(3)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 9, Example 1",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y166",
+    "Y169",
+    "Y170",
+    "Y168",
+    "Y172"
+   ],
+   "support": [
+    {
+     "quote": "knowing or having reason to believe that any personal information about another person (being an individual) was obtained by an act done in contravention of section 3, 4, 5 or 6",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "the person did the act for a purpose other than for the personal information to be used in committing",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "A retains the list of credit card numbers and transmits it to B for the purpose of informing B of the unauthorised access to B’s server.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "the person did not know or have reason to believe that the personal information will be or is likely to be used to commit, or facilitate the commission of, any offence under any written law.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "about an individual of a type that is commonly used alone or in combination with other information to identify or purport to identify an individual",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-reach-03",
+   "pre": "A hacker who has never been to Singapore broke into a Singapore furniture company's customer database. Nobody was hurt and no essential service was affected. The database was kept only on servers in",
+   "a": "Singapore",
+   "b": "Germany",
+   "post": ". Does the Computer Misuse Act apply to the break-in?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "With the hacker abroad, the Act needs another link, such as a computer or data in Singapore.",
+     "right": true
+    },
+    {
+     "text": "A break-in can be dealt with only by the country in which the server stands.",
+     "right": false,
+     "why_not": "Data abroad can still be covered through another link, such as an accused who was here."
+    },
+    {
+     "text": "Data kept abroad is protected only if the company has told CSA where it is kept.",
+     "right": false,
+     "why_not": "The Act has no such notice requirement."
+    }
+   ],
+   "advice_a": "Yes. Report it to the police, and preserve the server logs.",
+   "advice_b": "Probably not on these facts. Report it in Germany too, and ask the police whether any computer or data in Singapore was also reached.",
+   "law": "The Act applies to any person, abroad or here (s 13(1)), if one link exists: the accused was in Singapore; for the main offences, the computer, program or data was in Singapore; or serious harm in Singapore was caused or significantly risked (s 13(3)).",
+   "takeaway": "Ask where the server was before you ask which law.",
+   "note": "Start with where the data was. The Act can reach a hacker of any nationality who acts from abroad ({1|Computer Misuse Act 1993 s 13(1)}), but there has to be a link with Singapore. One link is that the computer, program or data was in Singapore at the time ({2|s 13(3)(b)}). A server here meets that. If everything was in Germany, you would need another link, such as serious harm in Singapore ({3|s 13(3)(c)}), which has a narrow meaning. Ask your IT team whether the hacker also reached a laptop, backup or account here. Being a Singapore company is not enough by itself.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 13(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 13(3)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 13(3)(c)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y173",
+    "Y175",
+    "Y176",
+    "Y174",
+    "Y177"
+   ],
+   "support": [
+    {
+     "quote": "in relation to any person, whatever the person’s nationality or citizenship, outside as well as within Singapore.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "the computer, program or data was in Singapore at the material time",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "the offence causes, or creates a significant risk of, serious harm in Singapore",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "the accused was in Singapore at the material time",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "a disruption of, or a serious diminution of public confidence in, the provision of any essential service in Singapore",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-reach-04",
+   "pre": "While working at a trading company's Singapore office, an employee used a colleague's password, without permission, to read confidential files. The files were stored on a server in",
+   "a": "Singapore",
+   "b": "Ireland",
+   "post": ". Does the Computer Misuse Act apply?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act follows a Singapore company's files wherever in the world they are stored.",
+     "right": false,
+     "why_not": "The Act does not say so; the link here is where the employee was."
+    },
+    {
+     "text": "The Act applies because the employee was in Singapore when it happened.",
+     "right": true
+    },
+    {
+     "text": "The Act applies to any employee whose contract of employment is governed by Singapore law.",
+     "right": false,
+     "why_not": "The employment contract is not one of the links in the Act."
+    }
+   ],
+   "advice_a": "Yes. Preserve the logs of both accounts, wherever they are kept, and consider a police report.",
+   "advice_b": null,
+   "law": "The Act applies if, for the offence in question, the accused was in Singapore at the material time (s 13(3)(a)). That link is enough by itself, so it does not matter that the data was abroad.",
+   "takeaway": "The person at the keyboard can bring the Act with them.",
+   "note": "Yes. The Act applies when the person accused was in Singapore at the time ({1|Computer Misuse Act 1993 s 13(3)(a)}), and your employee was sitting in your office here. That link is enough by itself, so moving the files to a server in Ireland changes nothing. Using a colleague's password to read files without permission can be an offence ({2|s 3(1)}). The practical problem is evidence. Ask your cloud provider now to keep its access logs, because such records are often deleted after a set time. Keep the office records too, since they may show who was at the desk when the password was used.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 13(3)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y174",
+    "Y134",
+    "Y135",
+    "Y175"
+   ],
+   "support": [
+    {
+     "quote": "the accused was in Singapore at the material time",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "the computer, program or data was in Singapore at the material time",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-reach-05",
+   "pre": "A company's staff broke the law, and a director should have noticed but did not. The director took no part and took no steps to stop it. The staff had been",
+   "a": "selling penetration tests without the licence that the company needed",
+   "b": "logging in to a rival's system with a stolen password",
+   "post": ". Can the director be liable for failing to notice?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "One Act makes officers answer for what they should have known, and the other does not.",
+     "right": true
+    },
+    {
+     "text": "Directors answer for staff only where the company made a profit from what the staff did.",
+     "right": false,
+     "why_not": "Neither Act makes profit the test."
+    },
+    {
+     "text": "Directors answer for what staff sell, but never for what staff do on a computer.",
+     "right": false,
+     "why_not": "The wording of the two Acts makes the difference, not a rule about sales."
+    }
+   ],
+   "advice_a": "Yes. Stop the unlicensed work, record the steps taken, and get separate advice for the director.",
+   "advice_b": "Not on that ground alone. Stop the conduct at once, and find out whether the director knew of it or encouraged it.",
+   "law": "Under Cybersecurity Act 2018 s 36(2), an officer who ought reasonably to have known of the company's offence, and failed to take all reasonable steps, is guilty too. The Computer Misuse Act has no such section. It reaches people who abet or attempt an offence (s 12(1)).",
+   "takeaway": "Know which Act punishes looking away.",
+   "note": "It turns on which Act was broken. Unlicensed testing is an offence under the Cybersecurity Act. There, an officer who ought reasonably to have known of the company's offence and failed to take all reasonable steps is liable as well ({1|Cybersecurity Act 2018 s 36(2)(b)(iii)}). Using a stolen password falls under the Computer Misuse Act, which has no matching section. It does punish anyone who abets the offence ({2|Computer Misuse Act 1993 s 12(1)}), so what matters there is whether the director helped or encouraged it, not whether the director should have noticed. Either way, ask what the board was told and when.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 36(2)(b)(iii)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr36-#pr36-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 12(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr12-#pr12-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y186",
+    "Y181",
+    "Y099",
+    "Y134"
+   ],
+   "support": [
+    {
+     "quote": "knew or ought reasonably to have known that the offence by the corporation (or an offence of the same type) would be or is being committed, and failed to take all reasonable steps to prevent or stop the commission of that offence",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Any person who abets the commission of or who attempts to commit or does any act preparatory to or in furtherance of the commission of any offence under this Act shall be guilty of that offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-reach-06",
+   "pre": "Two days after being dismissed, a former employee used a colleague's password, without permission, to try to open the company's customer files. The former employee",
+   "a": "opened three files",
+   "b": "was blocked by the system and opened nothing",
+   "post": ". Has an offence been committed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Using somebody else's password is an offence even where that person has agreed to it.",
+     "right": false,
+     "why_not": "Consent from someone entitled to give it can make access lawful."
+    },
+    {
+     "text": "A dismissed employee commits an offence simply by remembering a colleague's password.",
+     "right": false,
+     "why_not": "Knowing a password is not enough; trying to use it without authority is."
+    },
+    {
+     "text": "Anyone who attempts an offence under the Act is guilty of that offence, successful or not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Preserve the logs of the attempt, change the password, and consider a police report.",
+   "advice_b": null,
+   "law": "Knowingly securing access without authority is an offence (s 3(1)). Anyone who attempts an offence under the Act, or does an act preparatory to it, is guilty of that offence and faces the same punishment (s 12(1)).",
+   "takeaway": "A failed break-in is still worth reporting.",
+   "note": "Yes, whether or not any file was opened. Getting in without authority is an offence ({1|Computer Misuse Act 1993 s 3(1)}), and a person who attempts it is guilty of that same offence ({2|s 12(1)}). So a block by your system is good security, but it does not clear the former employee. Failed attempts are easy to overlook, because nothing seems to be missing. Ask your IT team to keep the records of them, with times and addresses, before they are overwritten. Then find out how the former employee came to have the colleague's password, because others may have it too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 12(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr12-#pr12-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y134",
+    "Y181",
+    "Y135",
+    "Y147"
+   ],
+   "support": [
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "Any person who abets the commission of or who attempts to commit or does any act preparatory to or in furtherance of the commission of any offence under this Act shall be guilty of that offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "once the individual ceases to be employed in the organisation, he is no longer entitled to access those email systems.",
+     "from": "pp_v_razak_2026_sgdc_322.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-reach-07",
+   "pre": "A former contractor was convicted of wiping a design studio's project files. Putting that right cost the studio $80,000. When passing sentence, the court",
+   "a": "ordered the contractor to pay the studio $20,000",
+   "b": "made no order for compensation",
+   "post": ". Can the studio still bring its own claim for what it has not been paid?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The conviction settles the studio's claim against the contractor, including the amount.",
+     "right": false,
+     "why_not": "A conviction may help, but the studio still has to make out its claim and prove its loss."
+    },
+    {
+     "text": "An order in the criminal case leaves the right to claim the rest untouched.",
+     "right": true
+    },
+    {
+     "text": "Money paid under a compensation order is a penalty, so it never counts towards the loss.",
+     "right": false,
+     "why_not": "Money paid under an order does count towards the claim."
+    }
+   ],
+   "advice_a": "Yes. Claim whatever is still unpaid, and give credit for anything received. Check the contract and the time limits first.",
+   "advice_b": null,
+   "law": "The convicting court may order compensation for damage to a person's computer, program or data (s 17(1)). Money paid under the order counts towards the victim's claim, but the order does not affect a civil claim for the rest (s 17(2)).",
+   "takeaway": "A compensation order does not end the claim for the rest.",
+   "note": "Yes. The court that convicts may order the offender to compensate you for damage to your computer, program or data ({1|Computer Misuse Act 1993 s 17(1)}), but it does not have to. If it does, the money you receive counts towards your claim, and you may still sue for the rest ({2|s 17(2)}). If it makes no order, your claim is simply for the whole loss. You will still need a legal basis for it, such as breach of the contract, and proof of what the repair cost. Gather the invoices now. Before spending on a claim, find out whether the contractor can pay.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 17(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 17(2)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y182",
+    "Y183"
+   ],
+   "support": [
+    {
+     "quote": "by way of compensation to any other person for any damage caused to the other person’s computer, program or data by the offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "the order does not affect any right to a civil remedy for the recovery of damages beyond the amount of compensation paid under the order.",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-reach-08",
+   "pre": "Without permission, an employee gave the password for the company's customer database to",
+   "a": "a colleague with the same access, who was locked out",
+   "b": "a rival company, in return for a payment",
+   "post": ". Is it likely that the employee committed the offence of disclosing a password?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Passwords may be shared freely inside a company, whatever the company's rules say.",
+     "right": false,
+     "why_not": "The sharing here broke the rules; what is missing is a wrongful purpose or likely loss."
+    },
+    {
+     "text": "The offence covers only passwords that are given to people outside the company.",
+     "right": false,
+     "why_not": "The section draws no such line; purpose, gain and likely loss are what count."
+    },
+    {
+     "text": "The offence needs a wrongful gain, an unlawful purpose or knowledge of likely loss.",
+     "right": true
+    }
+   ],
+   "advice_a": "Unlikely. Treat it as a breach of the company's rules, change the password, and remind staff not to share.",
+   "advice_b": "Yes. Change the password, preserve the messages and payment records, and take advice on a police report.",
+   "law": "Disclosing a password knowingly and without authority is an offence if done for wrongful gain, for an unlawful purpose, or knowing that it is likely to cause wrongful loss (s 8(1)). Without one of those, this offence is not made out.",
+   "takeaway": "Ask why the password was handed over.",
+   "note": "Look at the reason. Disclosing a password without authority becomes an offence if it is done for wrongful gain, for an unlawful purpose, or knowing that it is likely to cause wrongful loss ({1|Computer Misuse Act 1993 s 8(1)}). Selling it to a rival fits easily. Helping a locked-out colleague who already has the same access does not, though it may break your rules. Take more care where the colleague had no access of their own, because using a login without authority can be a separate offence ({2|s 3(1)}). Change the password in both cases. If people share because they lack the access they need, fix that as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 8(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y184",
+    "Y134",
+    "Y135"
+   ],
+   "support": [
+    {
+     "quote": "discloses any password, access code or any other means of gaining access to any program or data held in any computer shall be guilty of an offence if the person did so",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  }
+ ]
+}

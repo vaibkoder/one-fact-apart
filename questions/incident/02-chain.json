@@ -1,0 +1,429 @@
+{
+ "topic": "chain",
+ "title": "Who has to report",
+ "blurb": "Groups, vendors and suppliers: whose job each notice is.",
+ "questions": [
+  {
+   "id": "incident-chain-01",
+   "pre": "One attack hits a system shared by a Singapore bank and its sister insurer. Customer records of both companies are stolen, and each has a breach it must report. They want to send a single incident report covering both to",
+   "a": "MAS",
+   "b": "the PDPC",
+   "post": ". Is that enough?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS accepts one report for the group. The PDPC needs one from each company.",
+     "right": true
+    },
+    {
+     "text": "MAS wants a report from the bank only, because the bank is the larger institution.",
+     "right": false,
+     "why_not": "Both are regulated by MAS. The single report should identify every affected company."
+    },
+    {
+     "text": "The PDPC accepts joint notices only between a company and its vendor.",
+     "right": false,
+     "why_not": "Whenever a breach is notifiable, each organisation notifies the PDPC for itself."
+    }
+   ],
+   "advice_a": "Tell them yes. Have one company file, name every affected company in the report, and set out the impact on each of them.",
+   "advice_b": "Tell them no. Each company should file its own notice with the PDPC. They can use the same information where it fits.",
+   "law": "MAS Circular TCRS/2025/08 para 11 allows one incident report where a single incident affects several institutions in a group. The PDPC's view is that each organisation must notify it (Key Concepts Guidelines para 20.12).",
+   "takeaway": "One report can cover a group at MAS. At the PDPC, each company files.",
+   "note": "Send one incident report to MAS if you like, but plan on two notices to the PDPC. MAS says a single report may be used where one incident affects several institutions in the same group ({1|Circular TCRS/2025/08 para 11}). Name both companies in it and describe the impact on each. The PDPC takes a different line and expects each organisation to notify it ({2|Key Concepts Guidelines para 20.12}). You can reuse the same facts in both notices. Agree on them first, so that the two companies do not give different numbers or dates.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 11",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.12",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=132",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q026",
+    "Q041",
+    "Q042"
+   ],
+   "support": [
+    {
+     "quote": "Where a single incident affects multiple FIs within the same group, one incident report may be submitted.",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "Where a data breach is notifiable to the Commission, each organisation has to notify the Commission.",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The reporting FI should clearly identify all affected entities",
+     "from": "circular_tcrs_2025_08.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-chain-02",
+   "pre": "A Singapore payroll company finds that a client's staff records were stolen. It handles them only on the client's written instructions. The client is",
+   "a": "a German manufacturer",
+   "b": "a Singapore restaurant group",
+   "post": ". Should it report to the client and leave the regulators to the client?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The vendor's job is to tell its client without undue delay. The client deals with the regulators.",
+     "right": true
+    },
+    {
+     "text": "A vendor always has three days to tell its client about a breach.",
+     "right": false,
+     "why_not": "The PDPA says without undue delay, with no fixed number of days."
+    },
+    {
+     "text": "The law forbids a vendor to speak to any regulator about a client's data.",
+     "right": false,
+     "why_not": "There is no such ban. The law gives the job of notifying the authority to the client."
+    }
+   ],
+   "advice_a": "Tell it yes. Report to the client at once with what is known, and check the contract for a shorter deadline or a duty to help. The client decides which regulators must be told.",
+   "advice_b": null,
+   "law": "PDPA s 26C(3): a data intermediary notifies its client without undue delay. GDPR Article 33(2) says the same of a processor it covers. The client then notifies the authorities.",
+   "takeaway": "The vendor tells the client. The client tells the regulators.",
+   "note": "Tell your client now, and give it what it needs to file its own reports. In Singapore your duty is to notify the client without undue delay ({1}). You do not have to assess whether the breach is notifiable or notify the PDPC yourself ({2|Key Concepts Guidelines para 20.8}). The GDPR sets the same pattern for a processor and its client ({3|GDPR Article 33(2)}), so expect a European client to have written it into your contract. Any client will have deadlines of its own to meet, so do not wait for a full investigation. Check the contract for a shorter time limit too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.8",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=131",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR Article 33(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q001",
+    "Q002",
+    "Q025",
+    "Q077"
+   ],
+   "support": [
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "does not impose a requirement on the data intermediary to assess whether the data breach is notifiable, or to notify affected individuals and/or the Commission",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The processor shall notify the controller without undue delay after becoming aware of a personal data breach.",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "do not impose any obligation on a data intermediary in respect of its processing of personal data on behalf of and for the purposes of another organisation pursuant to a contract which is evidenced or made in writing",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-chain-03",
+   "pre": "Hackers break into the system of a maintenance supplier to a Singapore airport company. They copy 900 staff records that it held for the airport company. The hacked system",
+   "a": "connects to the airport's critical information infrastructure (CII)",
+   "b": "has no link to the airport's CII",
+   "post": ". Must the airport company tell both CSA and the PDPC?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "CSA's interest depends on a link to the CII. The PDPC's does not.",
+     "right": true
+    },
+    {
+     "text": "The airport company reports to CSA only where the supplier has refused to do so.",
+     "right": false,
+     "why_not": "The duty is the CII owner's from the start. What matters is whether the hacked system connects to the CII."
+    },
+    {
+     "text": "A supplier's system counts for CSA only if the airport company controls it.",
+     "right": false,
+     "why_not": "The Act covers a system under the supplier's control if it connects to the CII or communicates with it."
+    }
+   ],
+   "advice_a": "Tell it yes. Report the supplier's hack to CSA within two hours of becoming aware, and notify the PDPC within three calendar days after assessing the breach as notifiable.",
+   "advice_b": "Tell it no, the PDPC only. Notify the PDPC within three calendar days after assessing the breach as notifiable, and record why the supplier's system falls outside the CSA duty.",
+   "law": "Cybersecurity Act s 14(1)(bb) covers a supplier's system that is interconnected with the CII or communicates with it. The PDPA duty turns on the harm to people or the number affected (s 26B).",
+   "takeaway": "For CSA, ask about the connection. For the PDPC, ask about the people.",
+   "note": "Ask the supplier at once whether the hacked system connects to your CII. If it does, the report to CSA is yours to make ({1}), and it is due within two hours of becoming aware ({2}). If there is no link, that duty does not apply to the supplier's system. The staff records are a separate matter. You remain responsible for data that a supplier holds for you, and 900 people is a significant scale ({3}). Assess the breach and notify the PDPC within three calendar days after the day you do so ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 14(1)(bb)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "CII Regulations 2018 reg 5(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q015",
+    "Q025",
+    "Q057",
+    "Q059"
+   ],
+   "support": [
+    {
+     "quote": "under the control of a supplier to the owner that is interconnected with or that communicates with the provider‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "in paragraph (2), within 2 hours after becoming aware of the occurrence",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "does not impose a requirement on the data intermediary to assess whether the data breach is notifiable, or to notify affected individuals and/or the Commission",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-chain-04",
+   "pre": "A German company sends customer data to a Singapore company under the EU standard clauses. The data is stolen from the Singapore company, and the customers are at risk. Under the clauses it uses the data",
+   "a": "for its own purposes (Module One)",
+   "b": "only on the German company's instructions (Module Two)",
+   "post": ". Must it notify an EU authority itself?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only Module One makes the receiving company notify the authority.",
+     "right": true
+    },
+    {
+     "text": "Module Two contains no duty to report a breach to anyone.",
+     "right": false,
+     "why_not": "Module Two requires notice to the exporter without undue delay."
+    },
+    {
+     "text": "Under Module One, the German company has no further interest in the data once it has been sent.",
+     "right": false,
+     "why_not": "Module One requires notice to the German company as well as to the authority."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify the authority named in the clauses and the German company without undue delay. If the risk to the customers is high, the clauses normally require the Singapore company to tell them too. Take German advice.",
+   "advice_b": "Tell it no. Notify the German company without undue delay, with the details the clauses ask for, and help it to file. Take German advice if it wants more from you.",
+   "law": "EU standard clauses, Module One clause 8.5: notice to the exporter and the competent authority where a risk is likely, and to individuals where a high risk is likely. Module Two clause 8.6(c): notice to the exporter.",
+   "takeaway": "Check the module before you decide who files.",
+   "note": "Open the signed clauses and find the module, because it decides who files. Under Module One you notify the EU authority as well as the German company, if the breach is likely to put people at risk ({1|EU standard clauses, Module One clause 8.5(e)}). Under Module Two you notify the German company, and it deals with the authority ({2|Module Two clause 8.6(c)}). Both notices are due without undue delay. Your PDPA duties are separate, so assess those too. Ask a German adviser to check your reading before you file in Europe.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), Module 1 clause 8.5(e)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), Module 2 clause 8.6(c)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q003",
+    "Q093",
+    "Q094"
+   ],
+   "support": [
+    {
+     "quote": "the data importer shall without undue delay notify both the data exporter and the competent supervisory authority pursuant to Clause 13",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "The data importer shall also notify the data exporter without undue delay after having become aware of the breach.",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-chain-05",
+   "pre": "A Singapore software vendor stores customer data for forty companies under forty written contracts. A hacker copies all of it. The vendor wants to tell only its largest client and let the word spread. The forty companies are",
+   "a": "unrelated to each other",
+   "b": "all in the same group",
+   "post": ". Is that enough?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The vendor owes the notice to each organisation whose data it holds.",
+     "right": true
+    },
+    {
+     "text": "The vendor has to notify the PDPC before it tells any client, so one message is too few.",
+     "right": false,
+     "why_not": "The vendor has no duty to notify the PDPC. Its duty is to tell each client."
+    },
+    {
+     "text": "All forty clients must sign the vendor's notice before it goes to the PDPC.",
+     "right": false,
+     "why_not": "The vendor's notice goes to the clients. Each client files its own with the PDPC."
+    }
+   ],
+   "advice_a": "Tell it no. Notify all forty companies without undue delay, using the contact each contract names. Send each one the facts about its own data.",
+   "advice_b": null,
+   "law": "PDPA s 26C(3) requires a data intermediary to notify the organisation for which it processes the data. Each of those organisations then decides whether it must notify the PDPC.",
+   "takeaway": "Forty clients means forty notices, even inside one group.",
+   "note": "Write to all forty, without undue delay. You hold data for each company under its own contract, and the duty is to notify the organisation you process it for ({1}). A shared parent does not merge forty organisations into one. Each of them must carry out its own assessment ({2}) and, if the breach is notifiable, file its own notice ({3|Key Concepts Guidelines para 20.12}). Most of them cannot start until they hear from you. Tell each company which of its own records were copied, and avoid passing on details of the other clients.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26C(3)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.12",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=132",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q001",
+    "Q026",
+    "Q089",
+    "Q119"
+   ],
+   "support": [
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "that other organisation must, upon notification by the data intermediary, conduct an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Where a data breach is notifiable to the Commission, each organisation has to notify the Commission.",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "the processor will have to report details of the incident to each controller",
+     "from": "edpb_guidelines_9_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-chain-06",
+   "pre": "A parent company in Tokyo runs the customer system of its Singapore insurance subsidiary. An attack stops the insurer's service to customers and exposes 3,000 of their records. The parent",
+   "a": "offers to deal with every regulator",
+   "b": "says it will not deal with any regulator",
+   "post": ". Is the insurer still answerable for the reports to MAS and the PDPC?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both duties fall on the insurer, whoever in the group runs its system.",
+     "right": true
+    },
+    {
+     "text": "An attack that comes through a foreign parent is always notifiable, whatever its effect.",
+     "right": false,
+     "why_not": "The route does not decide it. The impact on service and the number of people do."
+    },
+    {
+     "text": "The insurer is answerable only because its parent is outside Singapore.",
+     "right": false,
+     "why_not": "It would be the same with a parent in Singapore. The duties are the insurer's own."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify MAS within one hour of discovering the incident, and the PDPC within three calendar days after assessing the breach. The parent can help with drafting, but the insurer should control the filing.",
+   "advice_b": null,
+   "law": "Notice FSM-N03 para 7 puts the one-hour duty on the insurer. MAS applies its outsourcing expectations to services from group companies. The PDPA duty lies on the organisation whose data was breached.",
+   "takeaway": "A parent can help with the reports. It cannot take over the duty.",
+   "note": "Keep the filings in your own hands, whatever Tokyo offers or refuses. The one-hour notice to MAS is the insurer's duty ({1|Notice FSM-N03 para 7}). MAS also treats a service from your parent as outsourcing, so running the system in Tokyo does not take you out of the picture ({2|Outsourcing Guidelines (non-banks) para 5.11.1}). The 3,000 records are your customers', which makes the PDPC notice yours too ({3}). Ask the parent for the facts at once, and write a fast reporting line into the group agreement for next time.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "Outsourcing Guidelines (non-banks) para 5.11.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=25",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q035",
+    "Q049",
+    "Q050"
+   ],
+   "support": [
+    {
+     "quote": "must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "These Guidelines are applicable to outsourcing arrangements with parties within an institution’s group.",
+     "from": "guidelines_nonbanks.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "An institution should notify MAS as soon as possible of any adverse development arising from its outsourcing arrangements that could impact the institution.",
+     "from": "guidelines_nonbanks.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -5,9 +5,9 @@
  "questions": [
   {
    "id": "pdpa-marketing-01",
-   "pre": "A broadband provider plans to text households whose numbers are on no existing consent list. The text",
+   "pre": "A broadband provider plans to text households that are not its customers and have given no consent. The text",
    "a": "asks only for survey answers",
-   "b": "also pitches an upgrade",
+   "b": "asks for survey answers and pitches its broadband plans",
    "post": ". No register check has been made.",
    "changes": true,
    "reasons": [
@@ -16,21 +16,21 @@
      "right": true
     },
     {
-     "text": "A survey that mentions the sender's products remains research in substance.",
+     "text": "The pitch takes up more of the text than the survey questions do.",
      "right": false,
-     "why_not": "A promotion as one purpose is enough."
+     "why_not": "One promotional purpose is enough, whatever its share of the text."
     },
     {
-     "text": "Both are specified messages, as a commercial firm is sending them.",
+     "text": "A commercial sender loses the research exclusion once its survey could bring it business.",
      "right": false,
-     "why_not": "Sole market research is excluded."
+     "why_not": "The exclusion looks at the sole purpose of the message, not at who sends it."
     }
    ],
-   "advice_a": "The survey exclusion can apply; keep it pure and keep your personal data basis separate.",
+   "advice_a": "The survey exclusion can apply if the text stays a pure survey. Confirm separately that you have a basis for using any personal data.",
    "advice_b": "Treat it as a specified message: check the register first or obtain clear consent.",
    "law": "A message is specified if one of its purposes is promotional. A message whose sole purpose is market research or a survey is excluded.",
    "takeaway": "One pitch turns a survey into marketing.",
-   "note": "If your text only asks households for survey answers, it can fall outside the marketing rules, because a message whose sole purpose is market research or a survey is excluded ({1|PDPA Eighth Schedule}). Keep it pure, and keep your basis for using the personal data as a separate matter. If the same text also pitches an upgrade, treat it as a specified message. One promotional purpose is enough, so check the register first or obtain clear consent before it goes out.",
+   "note": "If your text only asks households for survey answers, it can fall outside the marketing rules, because a message whose sole purpose is market research or a survey is excluded ({1|PDPA Eighth Schedule}). Keep it pure, and confirm separately that you have a basis for using any personal data. If the same text also pitches your broadband plans, treat it as a specified message. One promotional purpose is enough, so check the register first or obtain clear consent before it goes out.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -439,38 +439,43 @@
   },
   {
    "id": "pdpa-marketing-10",
-   "pre": "A roadshow form collects numbers for a draw. It states the numbers are used",
+   "pre": "A roadshow form collects numbers for a draw. Beside an optional box that entrants tick, it says the numbers will be used",
    "a": "for promotional calls and the draw",
    "b": "only to tell winners",
    "post": ". Staff plan sales calls.",
    "changes": true,
    "reasons": [
     {
-     "text": "Handing numbers to a promoter is consent to follow-up about its products.",
+     "text": "The register has not been checked, and a draw form can never replace that check.",
      "right": false,
-     "why_not": "Consent must be clear and unambiguous."
+     "why_not": "Clear consent can replace it. What is missing is consent to these calls."
     },
     {
-     "text": "Consent obtained on misleading information is not validly given.",
+     "text": "People told that their number is for one use have not agreed to another.",
      "right": true
     },
     {
-     "text": "Numbers collected for a draw can never support sales calls.",
+     "text": "Winners may be called about offers, but the other entrants may not.",
      "right": false,
-     "why_not": "Clear informed consent can be taken on a draw form."
+     "why_not": "Agreeing to hear about a prize is not consent to sales calls."
     }
    ],
-   "advice_a": "Call those who clearly consented, within the stated terms, and keep evidence.",
-   "advice_b": "Do not call those listed on that basis; the statement rules out consent.",
-   "law": "Consent obtained by false or misleading information about the sending of the message, or deceptive practices, is not validly given.",
+   "advice_a": "Call only those who ticked the box, within its terms, and keep the forms as evidence.",
+   "advice_b": "Do not make the sales calls. The form ruled them out, so there is no consent to them.",
+   "law": "Consent to a specified message must be clear and unambiguous (s 43(4)). Consent obtained by misleading information about the message is not valid (s 46(2)). Using the number for a new purpose also needs consent or another basis under the Act (s 13).",
    "takeaway": "The stated use is the consented use.",
-   "note": "If the form said the numbers would be used for promotional calls as well as the draw, your staff can call those who clearly consented, within those terms, and you should keep the evidence. If it said they were only for telling winners, do not make sales calls on the strength of it. Consent obtained by false or misleading information about the sending of a message is not validly given ({1|PDPA ss 43(4), 46(2)}). Entering a draw does not supply the missing consent.",
+   "note": "If the box covered promotional calls as well as the draw, your staff can call those who ticked it, within its terms, and you should keep the forms as evidence. If it said the numbers were only for telling winners, do not make the sales calls. Entering a draw is not consent to them, and consent obtained by misleading information is not valid ({1|PDPA ss 43(4), 46(2)}). Checking the register would not solve this, because using the numbers for sales is a new purpose that needs its own consent or another basis ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
     {
      "label": "PDPA ss 43(4), 46(2)",
      "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 13",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr13-",
      "kind": "act"
     }
    ],
@@ -480,6 +485,14 @@
    "support": [
     {
      "quote": "by providing false or misleading information with respect to the sending of the specified message; or",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "gave clear and unambiguous consent to the sending of the specified message to that Singapore telephone number",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "the individual gives, or is deemed to have given, his or her consent under this Act to the collection, use or disclosure",
      "from": "pdpa_whole.txt"
     }
    ]
@@ -605,28 +618,28 @@
   },
   {
    "id": "pdpa-marketing-13",
-   "pre": "A developer wants unchecked promotional texts sent to Singapore numbers. It",
+   "pre": "A property developer wants unchecked promotional texts sent to Singapore numbers. It",
    "a": "sends them itself",
    "b": "hires an agency to send them",
-   "post": ". Neither has consent.",
+   "post": ". No recipient has consented.",
    "changes": false,
    "reasons": [
     {
-     "text": "The register duty passes to the agency that physically sends the texts.",
+     "text": "Only the developer is a sender, even where an agency transmits the texts.",
      "right": false,
-     "why_not": "Authorising makes the developer a sender too."
+     "why_not": "The agency is a sender too."
     },
     {
      "text": "A person who causes or authorises sending is also a sender.",
      "right": true
     },
     {
-     "text": "The developer answers only for messages whose wording it approved.",
+     "text": "The register duty falls on whoever approves the wording of the texts.",
      "right": false,
-     "why_not": "Causing or authorising the sending is enough."
+     "why_not": "It falls on whoever sends, and causing or authorising the sending is enough."
     }
    ],
-   "advice_a": "Do not send: check the register or obtain consent, and control the agency by contract.",
+   "advice_a": "Do not send: check the register or obtain consent first, and control by contract any agency you use.",
    "advice_b": null,
    "law": "\"Send\" includes causing or authorising the sending of a message; a sender is a person who does any of these.",
    "takeaway": "Outsourcing the send does not outsource the duty.",
@@ -794,38 +807,38 @@
   },
   {
    "id": "pdpa-marketing-17",
-   "pre": "A telemarketer's software builds mobile numbers by combining digits and then texts them offers. It",
+   "pre": "A Singapore telemarketer's software builds mobile numbers by combining digits and then texts them offers. It",
    "a": "screens them against the register first",
    "b": "does no screening at all",
    "post": ".",
    "changes": false,
    "reasons": [
     {
-     "text": "A register check cures the problem because listed numbers are removed.",
+     "text": "Generated numbers never appear on the register, so a check finds nothing.",
      "right": false,
-     "why_not": "Part 9A has no register exception."
+     "why_not": "They can be listed. The ban applies whether or not they are."
     },
     {
      "text": "The dictionary attack ban is separate from the register duty.",
      "right": true
     },
     {
-     "text": "The ban bites only if the generated numbers turn out to be real.",
+     "text": "Marketing offers are banned however the numbers were found.",
      "right": false,
-     "why_not": "It does not matter whether numbers exist."
+     "why_not": "This ban turns on how the numbers were obtained. Other numbers can be texted after a check or with consent."
     }
    ],
    "advice_a": "Stop: sending to numbers generated this way is prohibited, screened or not.",
    "advice_b": null,
-   "law": "A person must not send, cause or authorise applicable messages to numbers obtained by dictionary attack or address-harvesting software, where there is a Singapore link.",
+   "law": "A person must not send, cause or authorise any message with a Singapore link to numbers obtained by dictionary attack or address-harvesting software.",
    "takeaway": "Generated lists are out, clean or not.",
-   "note": "Stop these texts, even if you screen the numbers against the register first. Where there is a Singapore link, you must not send, cause or authorise marketing messages to numbers produced by a dictionary attack or address-harvesting software ({1|PDPA ss 48A–48B}). That ban stands apart from the register duty, so removing listed numbers does not cure it. It also does not matter whether the combinations your software builds turn out to be real numbers. The problem is how the list was made.",
+   "note": "Stop these texts, even if you screen the numbers against the register first. Where there is a Singapore link, you must not send, cause or authorise any message to numbers produced by a dictionary attack or address-harvesting software ({1|PDPA ss 48A–48B}). That ban stands apart from the register duty, so removing listed numbers does not cure it. Nor is it limited to offers. It also does not matter whether the combinations your software builds turn out to be real numbers. The problem is how the list was made.",
    "position": "settled",
    "open_note": null,
    "cites": [
     {
      "label": "PDPA ss 48A–48B",
-     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr43-",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr48A-",
      "kind": "act"
     }
    ],
@@ -889,9 +902,9 @@
   },
   {
    "id": "pdpa-marketing-19",
-   "pre": "A tutor wants to send a promotional text to Singapore numbers, with no consent and no register check. The list holds",
-   "a": "a single parent's number",
-   "b": "five thousand parents' numbers",
+   "pre": "A tutor wants to text a promotion to parents who are not clients, with no consent and no register check. The list holds",
+   "a": "one parent's Singapore number",
+   "b": "five thousand parents' Singapore numbers",
    "post": ".",
    "changes": false,
    "reasons": [
@@ -900,12 +913,12 @@
      "right": true
     },
     {
-     "text": "The register duty is aimed at campaigns, not a single individual message.",
+     "text": "Every promotional text needs consent, whether it goes to one person or thousands.",
      "right": false,
-     "why_not": "There is no volume threshold."
+     "why_not": "A valid check showing that the number is not listed can take the place of consent."
     },
     {
-     "text": "A small sender may text first and honour any request to stop.",
+     "text": "Any sender may text first and honour requests to stop, however long the list.",
      "right": false,
      "why_not": "The check must come before sending."
     }

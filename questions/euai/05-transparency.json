@@ -1,0 +1,581 @@
+{
+ "topic": "transparency",
+ "title": "Saying that it is AI",
+ "blurb": "Notices, labels and hidden marks. These duties are already in force.",
+ "questions": [
+  {
+   "id": "euai-transparency-01",
+   "pre": "A Singapore travel company built a chatbot for its customers in Italy. The chat window gives no sign that customers are dealing with AI. The website's terms and conditions",
+   "a": "say that the chatbot is AI",
+   "b": "say nothing about AI",
+   "post": ". Does the company need to add a notice to the chat?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The notice must be clear by the first exchange, and the Commission says that terms alone fall short.",
+     "right": true
+    },
+    {
+     "text": "The Act sets out a form of words, and it has to appear above every message.",
+     "right": false,
+     "why_not": "The Act sets no form of words. The notice has to be clear and given in time."
+    },
+    {
+     "text": "Website terms bind consumers only if they sign or accept them, and people who open a chat sign nothing.",
+     "right": false,
+     "why_not": "Whether the terms bind anyone is not the test. People have to be informed clearly."
+    }
+   ],
+   "advice_a": "Yes. Put a plain notice in the chat window, visible before or at the first message. Keep the line in the terms if there is one, but do not rely on it.",
+   "advice_b": null,
+   "law": "Article 50(1) requires providers to design interactive systems so that people are informed that they are dealing with AI, unless it is obvious. Article 50(5) requires this clearly, at the latest at the first interaction. The Commission's view is that disclosure only in terms and conditions is not enough.",
+   "takeaway": "Say it in the chat, not in the small print.",
+   "note": "Yes, add a short notice in the chat window itself. People must be told that they are dealing with AI unless that is obvious ({1}), and they must be told clearly, by the first exchange at the latest ({2}). The European Commission says that a disclosure found only in the terms and conditions is not enough ({3|Commission Guidelines on Article 50, point 38}). So the line in your terms can stay, but it does not do the job. As you built the chatbot, designing this in is your responsibility. The duty has applied since 2 August 2026.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 50(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 50(5)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 38",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=16",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E079",
+    "E086",
+    "E088",
+    "E125"
+   ],
+   "support": [
+    {
+     "quote": "are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "in a clear and distinguishable manner at the latest at the time of the first interaction or exposure",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Disclosures contained only in terms and conditions, URLs, or documentation (such disclosures may complement, though not replace, in-context disclosure)",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "following that of its publication in the Official Journal of the European Union. It shall apply from 2 August 2026.",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-transparency-02",
+   "pre": "A Singapore bank built an AI assistant for its Paris branch. The assistant does not say that it is AI. The people who use it are",
+   "a": "trained staff who know that it is AI",
+   "b": "customers on the bank's public helpdesk",
+   "post": ". Does the bank need to add a notice?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Customers are consumers, and the duty to give a notice is there to protect consumers, not a bank's own staff.",
+     "right": false,
+     "why_not": "The duty protects natural persons, which includes staff. It falls away only if the AI is obvious."
+    },
+    {
+     "text": "The notice can be left out where it is obvious, as it is to trained staff who know the tool.",
+     "right": true
+    },
+    {
+     "text": "A company cannot be the provider of a tool that only its own staff use.",
+     "right": false,
+     "why_not": "It can be. Putting its own system into service for its own use is enough."
+    }
+   ],
+   "advice_a": "Probably not, while use stays with trained staff who know what the tool is. Record why it is obvious, keep the training up to date, and add a notice if others get access.",
+   "advice_b": "Yes. Show a clear notice at the latest when a customer first uses the helpdesk assistant. Do not rely on customers working it out.",
+   "law": "Article 50(1) requires a notice unless it is obvious, to a reasonably well-informed, observant and circumspect person, that they are dealing with AI. The Commission's guidelines give trained, AI-literate staff using an internal assistant as an obvious case. They say that public helpdesk chatbots are not.",
+   "takeaway": "What is obvious to trained staff is not obvious to the public.",
+   "note": "If customers use the assistant on your public helpdesk, add a clear notice that it is AI. The Act requires this unless it is obvious in that setting to a reasonably well-informed, observant and circumspect person ({1}). The European Commission does not regard a public helpdesk as an obvious case ({2|Commission Guidelines on Article 50, point 45}). If only trained staff use it, and they know that it is AI, the same guidelines accept that no notice is needed ({3|point 45}). Record that reasoning, keep the training current, and look at it again before you open the tool to anyone else.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 50(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 45 examples",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 45 examples",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E079",
+    "E090",
+    "E089",
+    "E022",
+    "E014",
+    "E086"
+   ],
+   "support": [
+    {
+     "quote": "are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "AI chatbots embedded in online platforms or assistance support tools (helpdesks) whereby users directly interact and receive AI outputs",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "An internal employee-facing assistant for properly trained staff who is AI literate and aware that they are using AI systems for internal organisational purposes",
+     "from": "guidelines_transparency.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-transparency-03",
+   "pre": "A Singapore airline built an AI tool that writes replies to its customers in the EU. The replies do not mention AI. Each reply is",
+   "a": "properly reviewed and sent by a staff member",
+   "b": "sent by the tool, though staff can step in",
+   "post": ". Does the airline need to tell customers that they are dealing with AI?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A staff member who signs a reply becomes its author, and an author never needs to mention AI.",
+     "right": false,
+     "why_not": "A name at the foot is not the point. The reply has to be properly reviewed and sent by a person."
+    },
+    {
+     "text": "Automatic replies are decisions about customers, and every automated decision needs a notice under the Act.",
+     "right": false,
+     "why_not": "This duty is about interacting with AI, not about decisions."
+    },
+    {
+     "text": "A customer who deals with a person using AI help is not interacting directly with the AI.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not under this rule, as long as staff really review each reply and are the ones dealing with the customer. Set a standard for that review, and check that it is followed.",
+   "advice_b": "Yes. Tell customers clearly, at the latest in the first reply, that it comes from AI. The chance that staff may step in does not change this.",
+   "law": "Article 50(1) covers systems intended to interact directly with people. In the Commission's view, staff who use AI help fall outside it, and so do AI replies that humans, as the main contacts, properly review and send. It also says that the mere possibility of human intervention does not avoid the duty.",
+   "takeaway": "Being able to step in is not the same as reviewing every reply.",
+   "note": "If your tool sends the replies itself, tell customers that they are dealing with AI, at the latest in the first reply. The duty covers systems that interact directly with people ({1}). The European Commission says that the mere possibility of staff stepping in does not avoid it ({2|Commission Guidelines on Article 50, point 30(iii)}). On the Commission's view, no notice is needed if your staff are the customer's main contact, and properly review and send each reply themselves. The review has to be real, so set a standard for it and test it from time to time.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 50(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 30(iii)",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E079",
+    "E092",
+    "E091",
+    "E086",
+    "E014"
+   ],
+   "support": [
+    {
+     "quote": "are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "unless those AI outputs have been properly reviewed and sent by humans as the main interlocutors with the natural persons",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "if customer service representatives use AI assistance tools to help them communicate with natural persons",
+     "from": "guidelines_transparency.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-transparency-04",
+   "pre": "A Singapore cosmetics brand uses another company's AI tool to make a lifelike video of a real singer praising its cream. The singer has agreed. The brand will run the video as an advert in Spain. The tool's output carries",
+   "a": "a hidden machine-readable mark",
+   "b": "no machine-readable mark at all",
+   "post": ". Does the brand need to add a visible label?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The brand has its own duty to tell viewers, and a hidden mark tells them nothing.",
+     "right": true
+    },
+    {
+     "text": "A real person's face is personal data, and the Act requires a label on all personal data used by AI.",
+     "right": false,
+     "why_not": "The Act has no such rule. The label is needed because the video is a deep fake."
+    },
+    {
+     "text": "Every advert made with help from AI needs a label in the EU.",
+     "right": false,
+     "why_not": "The duty covers deep fakes and certain texts, not every advert made with AI."
+    }
+   ],
+   "advice_a": "Yes. Put a clear label on the video that viewers see at the latest when it first plays. The tool's hidden mark is its provider's job, and does not replace the label.",
+   "advice_b": null,
+   "law": "Article 50(4) requires deployers to disclose that a deep fake is artificial. Article 50(2) separately requires providers to mark outputs in a machine-readable format. The Commission's view is that deployers cannot rely on the provider's machine-readable mark to meet their own duty.",
+   "takeaway": "The hidden mark is for machines. The label is for people.",
+   "note": "Yes, put a visible label on the advert, whether or not the tool adds a hidden mark. The video would look real to viewers, so as the company that uses the tool you must disclose that it was made with AI ({1}). The hidden mark is a separate duty that falls on the company that provides the tool ({2}). The European Commission says that you cannot rely on it, because viewers do not see it ({3|Commission Guidelines on Article 50, point 117}). The singer's agreement does not replace the label. Ask your agency to build the label into the artwork.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 50(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 50(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 117",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=38",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E083",
+    "E080",
+    "E093",
+    "E087",
+    "E086"
+   ],
+   "support": [
+    {
+     "quote": "Deployers of an AI system that generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "readable marking embedded in the content by the provider under Article 50(2) AI Act, since those markings are not immediately clear and distinguishable",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "that resembles existing persons, objects, places, entities or events and would falsely appear to a person to be authentic or truthful",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-transparency-05",
+   "pre": "A listed Singapore company publishes an AI-written investor report on its website for shareholders in the EU. The company takes public editorial responsibility for the report. Before it goes online, a finance manager",
+   "a": "checks the facts and substance in detail",
+   "b": "runs a spelling and grammar check",
+   "post": ". Does the report have to say that AI wrote it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A spelling check is done by software, and no human being has opened the report.",
+     "right": false,
+     "why_not": "Even a spelling check done by a person would not be enough. The review has to go to substance."
+    },
+    {
+     "text": "Only a real review of the substance, with someone answerable for the text, removes the label.",
+     "right": true
+    },
+    {
+     "text": "A manager who checks the facts becomes the author, and the Act covers only texts with no human author.",
+     "right": false,
+     "why_not": "The Act does not ask who the author is. It asks about review and editorial responsibility."
+    }
+   ],
+   "advice_a": "No. A real review of the substance, with editorial responsibility, takes the report outside the duty. Keep a record of who checked what. If AI rewrites the text after that, review it again.",
+   "advice_b": "Yes. Either say clearly that the text was generated by AI, or carry out a proper review of the facts and substance before publication.",
+   "law": "Article 50(4) requires disclosure of AI text published to inform the public on matters of public interest, unless it has had human review or editorial control and someone holds editorial responsibility. The Commission's guidelines include investor reports of listed companies, and do not count spell-checks as review.",
+   "takeaway": "A spelling check is not a human review.",
+   "note": "If all that happens before publication is a spelling check, the report must say that AI wrote it, or you should review it properly first. The duty covers AI text that informs the public on matters of public interest ({1}). The European Commission's examples include investor information on a listed company's website ({2|Commission Guidelines on Article 50, point 131}). The label is not needed after a real human review, if someone also holds editorial responsibility. The Commission says that a superficial check does not count ({3|point 135}). Keep a record of who checked the facts, and when.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 50(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 131 examples",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=43",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 135",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=44",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E084",
+    "E096",
+    "E094",
+    "E085",
+    "E095",
+    "E097"
+   ],
+   "support": [
+    {
+     "quote": "which is published with the purpose of informing the public on matters of public interest shall disclose that the text has been artificially generated or manipulated",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "where the AI-generated content has undergone a process of human review or editorial control and where a natural or legal person holds editorial responsibility for the publication of the content",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "AI-manipulated corporate reports published on a listed company’s website containing investor information",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "Superficial, solely formal or procedural checks (e.g. spell-checking or grammatical correction), the mere existence of an editorial policy, automated review processes or cursory editorial approval without substantive engagement",
+     "from": "guidelines_transparency.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-transparency-06",
+   "pre": "A Singapore shoe brand advertises online to shoppers in Germany. It uses AI to change a photograph of a real shoe, so that",
+   "a": "the shoe appears to stand on a mountain",
+   "b": "the leather looks finer than it really is",
+   "post": ". The picture looks like an ordinary photograph. Does it need an AI label?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A mountain is a place, and only people and products can be the subject of a deep fake.",
+     "right": false,
+     "why_not": "The definition also covers places, entities and events."
+    },
+    {
+     "text": "Changing a background is standard editing, and standard editing is exempt from the deep fake label.",
+     "right": false,
+     "why_not": "That exception belongs to the provider's marking duty. It is not part of the deep fake rule."
+    },
+    {
+     "text": "The Commission looks at whether the picture could mislead people about the product itself.",
+     "right": true
+    }
+   ],
+   "advice_a": "Probably not, as long as the scene does not mislead shoppers about the shoe and its use. Keep the original photograph, and do not suggest that the shoe has been tested on a mountain.",
+   "advice_b": "Yes, treat it as a deep fake and label it. It is better to use a true picture, because a label may not cure a misleading advert under consumer law.",
+   "law": "A deep fake is AI content that resembles existing persons, objects, places, entities or events and would falsely appear authentic or truthful. The Commission's guidelines leave out a real product on an AI background if the advert is unlikely to mislead about the product. They include images that make the product look better than it is.",
+   "takeaway": "Change the scenery if you like, but not the product.",
+   "note": "Show the real leather, and you can probably use the mountain without a label. AI images that resemble real things and would wrongly appear true count as deep fakes ({1}), which advertisers must label ({2}). The European Commission accepts a real product on an AI background, if the advert is unlikely to mislead people about the product. It treats a picture that makes the product look better than it is as a deep fake ({3|Commission Guidelines on Article 50, point 116}). If you use that picture, label it, and take German advice on misleading advertising too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 3(60)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 50(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 116 examples",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=37",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E087",
+    "E083",
+    "E099",
+    "E098",
+    "E014"
+   ],
+   "support": [
+    {
+     "quote": "that resembles existing persons, objects, places, entities or events and would falsely appear to a person to be authentic or truthful",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Deployers of an AI system that generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "against an AI-generated background and surrounding environment as long as the ad is not likely to mislead the audience about the product’s actual representation and its characteristics and use",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "making the product appear not identical to the real product, more appealing or with improved quality than in real life",
+     "from": "guidelines_transparency.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-transparency-07",
+   "pre": "A Singapore software company posts an AI-made video for its customers in France. A lifelike presenter, who looks and sounds human, explains its new products. Nothing says that the video is AI-made. The presenter is",
+   "a": "a copy of its real chief executive",
+   "b": "an invented person who does not exist",
+   "post": ". Should it add a label?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Commission reads 'existing persons' to include invented people who could plausibly be real.",
+     "right": true
+    },
+    {
+     "text": "A company's products must be presented by a real person, so any AI presenter needs a label.",
+     "right": false,
+     "why_not": "The Act has no such rule. The label follows from the definition of a deep fake."
+    },
+    {
+     "text": "An invented face is always built from photographs of real people, so it is a copy of them.",
+     "right": false,
+     "why_not": "The guidelines do not reason in that way. They ask whether the person could plausibly exist."
+    }
+   ],
+   "advice_a": "Yes. Label the video clearly as AI-made, whichever presenter is used. For an invented presenter the point is open, and a label is the prudent course.",
+   "advice_b": null,
+   "law": "Article 3(60) defines a deep fake as AI content that resembles 'existing' persons and would falsely appear authentic or truthful. The Commission's guidelines, which are not binding, include people who can plausibly exist, and realistic AI avatars. Article 50(4) requires deployers to disclose deep fakes.",
+   "takeaway": "Label a lifelike AI presenter, even an invented one.",
+   "note": "Add a clear AI label to the video, even if the presenter was invented. A video that copies your chief executive resembles a real person, so if it would pass as genuine you must label it ({1}). For an invented person the point is not settled. The Act speaks of content that resembles existing persons ({2}). The European Commission reads this to include people who could plausibly exist ({3|Commission Guidelines on Article 50, point 113(ii)}), but its guidelines are not binding. A label costs little, and it keeps you on the safe side while the point is open.",
+   "position": "cautious",
+   "open_note": "The Act's definition says 'existing persons'. The Commission's guidelines extend this to people who can plausibly exist. The guidelines are not binding, and only the Court of Justice can give an authoritative interpretation.",
+   "cites": [
+    {
+     "label": "AI Act art 50(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 3(60)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 113(ii)",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=35",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E083",
+    "E087",
+    "E100",
+    "E101",
+    "E014"
+   ],
+   "support": [
+    {
+     "quote": "Deployers of an AI system that generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "that resembles existing persons, objects, places, entities or events and would falsely appear to a person to be authentic or truthful",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "resemble someone or something that exists, can plausibly exist or could have plausibly existed in reality to be considered a deep fake",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "realistic AI-generated human avatars or personas",
+     "from": "guidelines_transparency.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-transparency-08",
+   "pre": "A Singapore company sells its own AI tool for business documents to customers in the EU. It launched the tool in September 2026. The tool takes a customer's document and produces",
+   "a": "a translation of the whole text",
+   "b": "a short summary of the text",
+   "post": ". Must the company build in a machine-readable AI mark?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exception is for texts that keep the same length as the original.",
+     "right": false,
+     "why_not": "Length is not the test. The question is whether the content or its meaning is substantially altered."
+    },
+    {
+     "text": "A translation keeps the content as it was, while a summary changes its substance.",
+     "right": true
+    },
+    {
+     "text": "Translations are normally checked by a human translator, while nobody checks a summary.",
+     "right": false,
+     "why_not": "Human checking is not part of this exception."
+    }
+   ],
+   "advice_a": "No, not for full translations. Keep a note of why the exception applies, and look again before adding features that rewrite or shorten text.",
+   "advice_b": "Yes. The summaries must be marked in a machine-readable format and be detectable as AI-made. The EU's voluntary code of practice may help.",
+   "law": "Article 50(2) requires providers of systems that generate text to mark outputs in a machine-readable format and make them detectable. It does not apply to assistive standard editing, or where the input or its meaning is not substantially altered. The Commission's guidelines place translations within the exception, and summaries outside it.",
+   "takeaway": "Translating is within the exception. Summarising is not.",
+   "note": "If your tool writes summaries, build in a machine-readable mark, and a way to detect it. The Act requires this from providers of AI that generates text ({1}). It makes an exception where the tool does not substantially change the content or its meaning. The European Commission puts AI translations within that exception ({2|Commission Guidelines on Article 50, point 92}), but says that AI summaries need the mark ({3|point 92}). A tool that only translates the whole document can go without it. Check each new feature against this line before launch, because one tool can do both.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 50(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 92 examples",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=29",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 92 examples",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=30",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E080",
+    "E102",
+    "E103",
+    "E081",
+    "E104",
+    "E105",
+    "E125"
+   ],
+   "support": [
+    {
+     "quote": "shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "perform an assistive function for standard editing or do not substantially alter the input data provided by the deployer or the semantics thereof",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "linguistic and minor stylistic polishing that do not change the substance, meaning, style or messaging of text, AI-generated translations of text",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "AI-generated summaries of text; paraphrasing or rewriting text that changes style, structure and meaning",
+     "from": "guidelines_transparency.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "topic": "disclosure",
+ "title": "Authorities, lawyers and whistleblowers",
+ "blurb": "When confidential information may be passed on, and how much of it.",
+ "questions": [
+  {
+   "id": "confidence-disclosure-01",
+   "pre": "An accountant at a trading firm honestly suspects that a client's payments are the proceeds of crime. Her contract bans her from disclosing client information. She sends her reasons to",
+   "a": "a Suspicious Transaction Reporting Officer",
+   "b": "a friend at another bank that serves the client",
+   "post": ". Does the law protect her against a claim for breach of that ban?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The statutory protection covers a proper report of the suspicion, and not a warning to an outsider.",
+     "right": true
+    },
+    {
+     "text": "Protection is lost only where the listener knows the client, and the friend's bank does.",
+     "right": false,
+     "why_not": "Knowing the client is irrelevant. Protection depends on who receives the report, and how."
+    },
+    {
+     "text": "Contracts cannot stop an employee from speaking to any public officer about anything.",
+     "right": false,
+     "why_not": "The protection is narrower. It covers this kind of report, made in good faith."
+    }
+   ],
+   "advice_a": "Yes. Report as soon as is reasonably practicable, keep to what the suspicion is based on, and tell nobody else about it.",
+   "advice_b": "No. She should stop, tell the firm's compliance officer, and make sure that a proper report is filed.",
+   "law": "A person who has reasonable grounds to suspect, from information met at work, that property is the proceeds of crime must disclose it to a Suspicious Transaction Reporting Officer. A good-faith disclosure to that officer, or one under the employer's procedure, is not a breach of contract.",
+   "takeaway": "The law protects the report, not the rumour.",
+   "note": "You are protected if you report to a Suspicious Transaction Reporting Officer, but not if you warn a friend at a bank. If something at work gives you reasonable grounds to suspect that money is the proceeds of crime, you must report it as soon as is reasonably practicable ({1|CDSA s 45(1)}). A good-faith report to that officer does not breach a contractual ban ({2|s 45(7)}), and nor does a report made under your employer's own procedure ({3|s 45(9)}). Neither covers your friend. If you have already told the friend, speak to your compliance officer today, and make sure that a proper report is made.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 s 45(1)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    },
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 s 45(7)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    },
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 s 45(9)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "C137",
+    "C138",
+    "C139"
+   ],
+   "support": [
+    {
+     "quote": "the person must disclose the knowledge or suspicion or the information or other matter on which that knowledge or suspicion is based to a Suspicious Transaction Reporting Officer",
+     "from": "cdsa_extracts.txt"
+    },
+    {
+     "quote": "the disclosure is not to be treated as a breach of any restriction upon the disclosure imposed by law, contract or rules of professional conduct",
+     "from": "cdsa_extracts.txt"
+    },
+    {
+     "quote": "A disclosure to which subsection (8) applies is not to be treated as a breach of any restriction imposed by law, contract or rules of professional conduct.",
+     "from": "cdsa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-disclosure-02",
+   "pre": "A hospital doctor suspects that a colleague is giving patients unnecessary treatment. Without authority, he opens the records of patients he does not treat, to look for proof. What he finds",
+   "a": "supports his suspicion",
+   "b": "does not support his suspicion",
+   "post": ". Was he entitled to open the records?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Patient records may be opened only with the written consent of each patient.",
+     "right": false,
+     "why_not": "Treating doctors do not need that. He was not treating these patients and had no authority."
+    },
+    {
+     "text": "Suspected overtreatment is a matter for the patient alone, so no doctor may look into it.",
+     "right": false,
+     "why_not": "A doctor may, and may have to, report a concern. He should not have searched alone."
+    },
+    {
+     "text": "He could have reported his concern and left others to investigate it.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. He should stop, report any concern that he reasonably holds through the proper channel, and say honestly that he opened the records.",
+   "advice_b": null,
+   "law": "The High Court has held that a doctor who believes a colleague is harming patients should raise it with the treating doctor or the authorities, who can investigate. It rejected the argument that finding wrongdoing by a third party excuses unauthorised access.",
+   "takeaway": "Being right about the wrongdoing does not make the search right.",
+   "note": "You were not entitled to open the records, whatever they showed. The High Court has rejected the idea that a person may access information in breach of confidence as long as it reveals somebody else's wrongdoing ({1|Tan Eddie [2025] SGHC 10 at [105]}). Even a doctor who believes that a patient is being harmed has no right to open the records without authority ({2|at [111]}). If you hold a reasonable belief, you should report it and leave the investigation to the relevant authority ({3|at [115]}). If you still hold that belief, report it now, stick to what you knew properly, and be open about having looked.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Tan Tung Wee Eddie v Singapore Health Services Pte Ltd [2025] SGHC 10 at [105]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_10",
+     "kind": "case"
+    },
+    {
+     "label": "Tan Tung Wee Eddie v Singapore Health Services Pte Ltd [2025] SGHC 10 at [111]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_10",
+     "kind": "case"
+    },
+    {
+     "label": "Tan Tung Wee Eddie v Singapore Health Services Pte Ltd [2025] SGHC 10 at [115]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_10",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C085",
+    "C087",
+    "C086",
+    "C081"
+   ],
+   "support": [
+    {
+     "quote": "such a broad proposition cannot be supported in principle",
+     "from": "2025_SGHC_10.txt"
+    },
+    {
+     "quote": "he has no right to take it upon himself to access the patient’s records without authorisation",
+     "from": "2025_SGHC_10.txt"
+    },
+    {
+     "quote": "he is required to make a report and to leave it to the relevant authority to investigate the matter",
+     "from": "2025_SGHC_10.txt"
+    },
+    {
+     "quote": "the iniquity exception has not been extended to apply outside the realm of legal professional privilege",
+     "from": "2026_SGHC_56.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-disclosure-03",
+   "pre": "An employee expects to sue his employer. Without asking, he forwards 30 confidential work emails to his private account as evidence. Later he shows them",
+   "a": "to his lawyer and to nobody else",
+   "b": "to his lawyer, and to the court in his case",
+   "post": ". Was forwarding them a safe step for him to take?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Emails that an employee sends or receives at work can never be used in a court case.",
+     "right": false,
+     "why_not": "They can be used, if obtained properly, for example through discovery."
+    },
+    {
+     "text": "The safer route is to ask for the documents through the court's disclosure process.",
+     "right": true
+    },
+    {
+     "text": "Lawyers may not receive any document that their client was not authorised to copy.",
+     "right": false,
+     "why_not": "That is not the reason. The risk comes from his own forwarding of the emails."
+    }
+   ],
+   "advice_a": "No. He should stop copying, make no further use of the emails without advice, and ask his lawyer how to obtain them through discovery.",
+   "advice_b": null,
+   "law": "The High Court held in 2022 that forwarding confidential emails to a private account to support a claim against the employer was a breach. A 2015 High Court decision took a different view. Obtaining documents through discovery avoids the problem.",
+   "takeaway": "Ask for the documents. Do not help yourself.",
+   "note": "It was not a safe step, even if only your lawyer saw them. In 2022, the High Court held that an employee in your position should respect the duty of confidence and use the court's procedures to obtain the documents ({1|Uday Mehra [2022] SGHC 23 at [264]}). Passing them to lawyers and the court did not undo his breach ({2|at [266]}). A 2015 decision had allowed confidential documents to be used to establish a claim ({3|Leong Hin Chuee [2015] SGHC 30 at [228]}), so the point is not settled. In 2022 the employer won only nominal damages ({4|Uday Mehra at [276]}), but do not rely on that. Tell your lawyer exactly what you copied.",
+   "position": "cautious",
+   "open_note": "Two High Court decisions differ. Leong Hin Chuee (2015) accepted the use of confidential documents to establish a claim. Uday Mehra (2022) held that this was a breach. The Court of Appeal has not decided between them.",
+   "cites": [
+    {
+     "label": "Uday Mehra v L Capital Asia Advisors [2022] SGHC 23 at [264]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_23",
+     "kind": "case"
+    },
+    {
+     "label": "Uday Mehra v L Capital Asia Advisors [2022] SGHC 23 at [266]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_23",
+     "kind": "case"
+    },
+    {
+     "label": "Leong Hin Chuee v Citra Group Pte Ltd [2015] SGHC 30 at [228]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGHC_30",
+     "kind": "case"
+    },
+    {
+     "label": "Uday Mehra v L Capital Asia Advisors [2022] SGHC 23 at [276]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_23",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C063",
+    "C064",
+    "C066",
+    "C158",
+    "C065",
+    "C144",
+    "C062",
+    "C044"
+   ],
+   "support": [
+    {
+     "quote": "the proper course for an employee in that position is not to breach his obligation of confidence but to honour the obligation and to use the proper procedural machinery",
+     "from": "2022_SGHC_23.txt"
+    },
+    {
+     "quote": "I therefore do not accept that copying and disclosing the emails to the plaintiff’s solicitors or to the court",
+     "from": "2022_SGHC_23.txt"
+    },
+    {
+     "quote": "the scope of confidence is not so wide such that the confidential information cannot be used for the purposes of establishing one’s claim",
+     "from": "2015_SGHC_30.txt"
+    },
+    {
+     "quote": "is entitled to an award of nominal damages against the plaintiff",
+     "from": "2022_SGHC_23.txt"
+    },
+    {
+     "quote": "the only purpose for which he forwarded these emails to his Hotmail account was to disclose them to his lawyers in order to seek legal advice",
+     "from": "2022_SGHC_23.txt"
+    },
+    {
+     "quote": "It therefore matters not why the plaintiff breached his contractual obligations",
+     "from": "2022_SGHC_23.txt"
+    },
+    {
+     "quote": "He did so when he forwarded the emails from his LVMH email account to his personal Hotmail account",
+     "from": "2022_SGHC_23.txt"
+    },
+    {
+     "quote": "every breach of contract entitles the innocent party to at least nominal damages",
+     "from": "2026_SGDC_397.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-disclosure-04",
+   "pre": "An employee wants to complain to the Ministry of Manpower that he never received payslips. Before leaving, he copies to his own laptop",
+   "a": "only the messages about his payslips",
+   "b": "the company's entire chat archive",
+   "post": ". Could the complaint give him an arguable answer if the company sues him?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The complaint might explain copying the messages that it needs, but cannot explain copying everything else.",
+     "right": true
+    },
+    {
+     "text": "Copying a whole archive counts in law as disclosing everything in it.",
+     "right": false,
+     "why_not": "Copying is not disclosure. The difficulty is that the complaint did not need the archive."
+    },
+    {
+     "text": "A chat archive contains other people's personal data, which the Ministry is not allowed to receive.",
+     "right": false,
+     "why_not": "That is not the reason. Taking the whole archive went beyond the complaint."
+    }
+   ],
+   "advice_a": "It might, though that is not certain. He should keep to those messages, use them only for the complaint, and take advice.",
+   "advice_b": "No. He should stop using the archive, take advice on returning it, and complain using only what is relevant.",
+   "law": "The High Court rejected an employee's reason for downloading a whole chat log, because he already had screenshots of the relevant messages and did not need the rest. It did not decide that taking a few relevant messages is always justified.",
+   "takeaway": "Take no more than the complaint needs, if you take anything.",
+   "note": "Your complaint might explain copying the payslip messages, but it will not excuse taking the entire archive. In a recent case, a former employee said that he downloaded the company's chat log to complain to the Ministry of Manpower. The High Court held that he did not need to ({1|Hayate [2025] SGHC 41 at [158]}), because he already had screenshots ({2|at [159]}). It did not say that copying a few messages is allowed, and it treated as relevant an earlier ruling against an employee who copied emails for his own case ({3|at [156]}). Keep to what the complaint needs, and take advice.",
+   "position": "cautious",
+   "open_note": "No decision reviewed holds that copying a few relevant documents for a complaint to an authority is justified. The court in Hayate decided only that the whole chat log was not needed.",
+   "cites": [
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [158]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [159]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    },
+    {
+     "label": "Hayate Partners Pte Ltd v Rajan Sunil Kumar [2025] SGHC 41 at [156]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_41",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C050",
+    "C051",
+    "C157",
+    "C004"
+   ],
+   "support": [
+    {
+     "quote": "I find that the defendant did not need to download the Skype chat logs in order to make complaints to MOM and ICA.",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "There was thus absolutely no need for him to download the entire Skype chat log in order to lodge complaints with MOM and ICA.",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "I consider the principles in Uday Mehra to be relevant",
+     "from": "2025_SGHC_41.txt"
+    },
+    {
+     "quote": "the defendant came across the information by accident or was unaware of its confidential nature or believed there to be a strong public interest in disclosing it",
+     "from": "2020_SGCA_32.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-disclosure-05",
+   "pre": "A company believes that its former finance manager committed fraud, and it is suing him. It now wants to give the police documents that it obtained",
+   "a": "through a search order in that case",
+   "b": "from its own accounting system",
+   "post": ". Does it need the court's permission first?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Documents taken in a search belong to the court until judgment, and not to either party.",
+     "right": false,
+     "why_not": "Ownership does not pass to the court. The limit is on what the documents may be used for."
+    },
+    {
+     "text": "Search orders are secret, and mentioning them to the police would be contempt of court.",
+     "right": false,
+     "why_not": "The issue is the use of the documents, not the secrecy of the order."
+    },
+    {
+     "text": "Papers obtained by compulsion may be used only for the case, unless the court agrees.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Apply to the court before sending anything, and explain why the police need these documents.",
+   "advice_b": "Not for that reason. Check for other limits, such as privilege or a customer's confidence, and then send what is relevant.",
+   "law": "Documents disclosed under compulsion in civil proceedings, including under a search order, may be used only for those proceedings unless the court gives permission. The Court of Appeal refused to create a general exception for reporting crime.",
+   "takeaway": "How you got the document decides what you may do with it.",
+   "note": "You need permission for the documents from the search order, but not for papers from your own accounting system. Documents that a party is compelled to disclose in a civil case are to be used only for that case ({1|Amber Compounding [2020] SGCA 76 at [1]}), and the same applies to search orders ({2|at [43]}). The Court of Appeal refused to make a general exception for reporting crime, so you would have to show special circumstances ({3|at [57]}). Your own records were never under that restriction. Consider starting with those, and apply to the court if the police need more.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lim Suk Ling Priscilla v Amber Compounding Pharmacy Pte Ltd [2020] SGCA 76 at [1]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_76",
+     "kind": "case"
+    },
+    {
+     "label": "Lim Suk Ling Priscilla v Amber Compounding Pharmacy Pte Ltd [2020] SGCA 76 at [43]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_76",
+     "kind": "case"
+    },
+    {
+     "label": "Lim Suk Ling Priscilla v Amber Compounding Pharmacy Pte Ltd [2020] SGCA 76 at [57]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_76",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C023",
+    "C024",
+    "C025"
+   ],
+   "support": [
+    {
+     "quote": "documents ordered to be disclosed are to be used only for the purposes of the civil proceedings from which the disclosure was made",
+     "from": "2020_SGCA_76.txt"
+    },
+    {
+     "quote": "the same approach has been adopted in the context of search (or Anton Piller) orders",
+     "from": "2020_SGCA_76.txt"
+    },
+    {
+     "quote": "a party ought not to be released from its Riddick undertaking unless “special circumstances” can be shown",
+     "from": "2020_SGCA_76.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-disclosure-06",
+   "pre": "A former account manager copied, without permission, his old firm's confidential client file to win business for himself. For each client it shows special prices and a contact person. The contacts are listed by",
+   "a": "work email address and job title",
+   "b": "home address and personal mobile number",
+   "post": ". Can the firm claim breach of confidence over the file?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The data protection law treats every kind of contact detail in the same way.",
+     "right": false,
+     "why_not": "It does not. Business contact information is largely outside its main obligations."
+    },
+    {
+     "text": "Confidence protects the firm's file, whatever the data protection law covers.",
+     "right": true
+    },
+    {
+     "text": "A client's contact details belong to the client, whose consent therefore decides the matter.",
+     "right": false,
+     "why_not": "The firm's claim is about its own confidential file, not about who owns a name."
+    }
+   ],
+   "advice_a": "Yes. Bring the claim over the whole file, and check separately whether any personal data was misused.",
+   "advice_b": null,
+   "law": "A customer list matched with details from business dealings can be confidential. The PDPA is a separate regime. Its main data protection Parts do not apply to business contact information, except where it is expressly mentioned.",
+   "takeaway": "Confidence and data protection are separate questions.",
+   "note": "You can claim over the file, however the contacts are recorded. A list of customers matched with details from your dealings with them is valuable to your business and can be confidential ({1|Adinop [2019] SGCA 67 at [57]} and {2|[87]}). He copied it without permission, so breach is presumed ({3|I-Admin [2020] SGCA 32 at [61]}). The data protection law is a separate question. Work emails and job titles are business contact information ({4|PDPA s 2(1)}), and the main data protection rules do not generally apply to that ({5|s 4(5)}). Home addresses and personal mobile numbers can bring the Act in as well, so check for a data breach if the file has them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [57]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [87]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [61]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "Personal Data Protection Act 2012 s 2(1), business contact information",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Personal Data Protection Act 2012 s 4(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "C097",
+    "C160",
+    "C003",
+    "C130",
+    "C129",
+    "C040"
+   ],
+   "support": [
+    {
+     "quote": "its list of customers matched against detailed information derived from business dealings with these customers is a core aspect of its business",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "the Customer Information possess the necessary quality of confidence",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "An obligation of confidence will also be found where confidential information has been accessed or acquired without a plaintiff’s knowledge or consent.",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "an individual’s name, position name or title, business telephone number, business address, business electronic mail address",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "Parts 3, 4, 5, 6 and 6A do not apply to business contact information",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "Knowledge of the Claimant’s pricing structures would enable a competitor to undercut its prices",
+     "from": "2026_SGDC_397.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-disclosure-07",
+   "pre": "An engineer finds internal test results which show, she honestly believes, that a baby cot sold by her employer is dangerous. The results are confidential. She sends them only to",
+   "a": "the product safety regulator",
+   "b": "her friends in a parents' chat group",
+   "post": ". Does she have an arguable defence based on the public interest?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A belief in a strong public interest is far easier to rely on for a report to the proper authority.",
+     "right": true
+    },
+    {
+     "text": "A regulator must keep what it receives private, so nothing is really disclosed to it.",
+     "right": false,
+     "why_not": "It is still a disclosure. The question is whether it is justified."
+    },
+    {
+     "text": "Parents could not understand technical results, so the group had no use for them.",
+     "right": false,
+     "why_not": "Their understanding is not the test. The question is whether telling them was justified."
+    }
+   ],
+   "advice_a": "Yes, though it is not certain. She should take advice first if she can, and send only what the regulator needs.",
+   "advice_b": "A much weaker one. She should ask the group to delete the results, report to the regulator, and take advice.",
+   "law": "The Court of Appeal has said that the presumption of breach may be displaced if the defendant believed there was a strong public interest in disclosure. The limits have not been worked out, and High Court decisions have been cautious about excusing whistleblowers.",
+   "takeaway": "Tell those who can fix it, not everyone who might care.",
+   "note": "You have an arguable defence if you go to the regulator, but a much weaker one if you tell a chat group. The Court of Appeal has said that the presumption of breach may be displaced where a person believed there to be a strong public interest in disclosing the information ({1|I-Admin [2020] SGCA 32 at [61]}). It has not yet worked out the limits. The High Court has noted that the exception for iniquity has not been extended beyond legal privilege ({2|Arfat Selvam [2026] SGHC 56 at [26]}), and has said that a doctor with a reasonable concern should report it and leave the investigation to the authority ({3|Tan Eddie [2025] SGHC 10 at [115]}). Take advice before you send anything.",
+   "position": "cautious",
+   "open_note": "The Court of Appeal mentioned belief in a strong public interest as something that may displace the presumption of breach, but has not set its limits. High Court decisions have been cautious about excusing whistleblowers.",
+   "cites": [
+    {
+     "label": "I-Admin (Singapore) Pte Ltd v Hong Ying Ting [2020] SGCA 32 at [61]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_32",
+     "kind": "case"
+    },
+    {
+     "label": "Arfat Pannir Selvam v Sharad Selvam Ramachandra [2026] SGHC 56 at [26]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_56",
+     "kind": "case"
+    },
+    {
+     "label": "Tan Tung Wee Eddie v Singapore Health Services Pte Ltd [2025] SGHC 10 at [115]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_10",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C004",
+    "C081",
+    "C086"
+   ],
+   "support": [
+    {
+     "quote": "the defendant came across the information by accident or was unaware of its confidential nature or believed there to be a strong public interest in disclosing it",
+     "from": "2020_SGCA_32.txt"
+    },
+    {
+     "quote": "the iniquity exception has not been extended to apply outside the realm of legal professional privilege",
+     "from": "2026_SGHC_56.txt"
+    },
+    {
+     "quote": "he is required to make a report and to leave it to the relevant authority to investigate the matter",
+     "from": "2025_SGHC_10.txt"
+    }
+   ]
+  }
+ ]
+}

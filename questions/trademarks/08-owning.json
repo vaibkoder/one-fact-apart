@@ -1,0 +1,380 @@
+{
+ "topic": "owning",
+ "title": "Buying and enforcing",
+ "blurb": "Assignments, warning letters, Customs seizures, the R symbol and disloyal agents.",
+ "questions": [
+  {
+   "id": "trademarks-owning-01",
+   "pre": "A toy company buys a registered trade mark from its owner, a Singapore company. The written assignment is",
+   "a": "signed by the seller only",
+   "b": "signed by the seller and the buyer",
+   "post": ". Is it signed by enough parties to be effective?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act needs writing signed by or for the seller, and the buyer's signature is optional.",
+     "right": true
+    },
+    {
+     "text": "The assignment takes effect when the price is paid in full, so signatures are only a matter of evidence.",
+     "right": false,
+     "why_not": "Payment is not the statutory test. Without writing signed by or for the seller, the assignment is not effective."
+    },
+    {
+     "text": "A sale of a trade mark takes effect when IPOS publishes it, whoever has signed.",
+     "right": false,
+     "why_not": "Recording the assignment matters for other reasons. It is the seller's signed writing that makes it effective."
+    }
+   ],
+   "advice_a": "Yes. Check that the person who signed had authority to sign for the seller, and then apply to record the assignment without delay.",
+   "advice_b": null,
+   "law": "An assignment of a registered trade mark is not effective unless it is in writing signed by or on behalf of the assignor, or a personal representative. Until an application is made to record it, it is ineffective against someone who acquires a conflicting interest unaware of it.",
+   "takeaway": "The seller must sign; the buyer should record.",
+   "note": "The assignment works with the seller's signature alone. The Act asks for writing signed by or on behalf of the person giving up the mark ({1}). It does not ask for the buyer's signature, though you may want both if you have made promises in the same document. Check that whoever signed had authority to bind the seller. Then apply to record the assignment straight away. Until you apply, it is ineffective against someone who acquires a conflicting interest in the mark without knowing about yours ({2|the Act s 39(3)}), so do not leave that gap open.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 38(3)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr38-#pr38-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 39(3)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B109",
+    "B111"
+   ],
+   "support": [
+    {
+     "quote": "is not effective unless it is in writing signed by or on behalf of the assignor",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "the transaction is ineffective as against a person acquiring a conflicting interest in or under the registered trade mark in ignorance of the transaction.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-owning-02",
+   "pre": "A food group bought a registered mark on 1 February. A trader infringed it throughout April and then stopped. The group wants damages for April. It applied to record its purchase",
+   "a": "on 10 March",
+   "b": "on 10 May",
+   "post": ". Can it recover damages for April?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A buyer has three months after the purchase in which to record it without losing anything.",
+     "right": false,
+     "why_not": "The Act gives no such grace. What matters is whether the infringement came before the application to record."
+    },
+    {
+     "text": "A buyer gets no money for infringements that took place before it applied to record the purchase.",
+     "right": true
+    },
+    {
+     "text": "Recording late undoes the assignment, so the group did not own the mark during April.",
+     "right": false,
+     "why_not": "The group did own the mark. Late recording costs it the money remedies for the gap, not the mark itself."
+    }
+   ],
+   "advice_a": "Yes. You had applied to record before the infringement began, so the bar does not apply. Prove the infringement and your loss.",
+   "advice_b": "No. April falls between the purchase and your application to record it. Money remedies are barred for that period, so record future purchases at once.",
+   "law": "A person who becomes owner by assignment is not entitled to damages, an account of profits or statutory damages for infringement after the assignment and before the date of the application to record it.",
+   "takeaway": "Apply to record on the day you complete.",
+   "note": "You can recover for April only if you had already applied to record the purchase. The Act bars a new owner from damages, an account of profits and statutory damages for any infringement between the purchase and the application to record it ({1}). If you applied on 10 March, the infringement in April came later and the bar does not touch it. If you applied on 10 May, all of April falls in the gap and that money is lost. The date that counts is the date of your application. Make it part of the completion checklist for every purchase of a brand.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 39(4)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B110"
+   ],
+   "support": [
+    {
+     "quote": "in respect of any infringement of the registered trade mark occurring after the date of the transaction and before the date of the application for the registration of the prescribed particulars of the transaction.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-owning-03",
+   "pre": "A cutlery brand suspects that a line of knives carries its registered mark without consent, but has not checked. Its letter threatens to sue the recipient for infringement, solely over what it does. The recipient only",
+   "a": "imports the marked knives",
+   "b": "sells the marked knives in its shop",
+   "post": ". Does this letter expose the brand to a groundless threats claim?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a shop can suffer loss from a threat.",
+     "right": false,
+     "why_not": "An importer can lose business too. It is the type of act threatened that takes this case outside the claim."
+    },
+    {
+     "text": "Importing marked goods is always an infringement.",
+     "right": false,
+     "why_not": "It is not, as the goods may be genuine. The Act leaves threats about importing outside this claim in any event."
+    },
+    {
+     "text": "The Act protects traders against threats over selling, but not over importing.",
+     "right": true
+    }
+   ],
+   "advice_a": "No, not if the letter keeps strictly to the import. Even so, check the goods before you write, and say nothing about sales or advertising.",
+   "advice_b": "Yes. If you cannot prove infringement, you may face a claim. Check the goods first, or limit the first letter to giving notice of your registration.",
+   "law": "An aggrieved person may sue over threats of infringement proceedings, unless the threat is about applying the mark to goods or packaging, importing such goods or supplying services. The threatener must show infringement. Mere notice of registration is not a threat.",
+   "takeaway": "Check the goods before you threaten the shop.",
+   "note": "A threat to sue the shop for selling is the risky one. Anyone aggrieved by a threat of infringement proceedings can take you to court, but threats about importing marked goods are left out ({1}). If the shop sues, you have to show that what it did was infringement ({2|the Act s 35(3)}), so have the knives checked before you write. Simply telling the shop that your mark is registered is not a threat ({3|the Act s 35(5)}). A letter to the importer must stay on the import. The High Court found that a letter which went on to marketing and online advertising was not exempt ({4|Triple D at [72]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 35(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 35(3)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 35(5)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "Triple D [2022] SGHC 226 at [72]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_226",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B112",
+    "B113",
+    "B114",
+    "B115"
+   ],
+   "support": [
+    {
+     "quote": "the importation of goods to which, or to the packaging of which, the mark has been applied",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "unless the defendant shows that the acts in respect of which proceedings were threatened constitute (or if done would constitute) an infringement of the registered trade mark concerned.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "The mere notification that a trade mark is registered, or that an application for registration has been made, does not constitute a threat of proceedings for the purposes of this section.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "the plaintiff’s allegations clearly went beyond the mere affixation of the mark to the defendant’s goods.",
+     "from": "case_2022_SGHC_226.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-owning-04",
+   "pre": "At a brand owner's request, Customs seizes imported watches and gives notice of the seizure. The owner has asked for no extra time. Ten working days are almost up, and no court action has been started. The importer has",
+   "a": "offered to settle",
+   "b": "said nothing at all",
+   "post": ". Must the owner sue in time to stop the watches being released?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The period runs from the date in the notice, and settlement talks do not stop it.",
+     "right": true
+    },
+    {
+     "text": "The owner has to sue because Customs will otherwise destroy the watches and bill the owner for it.",
+     "right": false,
+     "why_not": "The watches would be released to the importer, not destroyed. That is why the deadline matters."
+    },
+    {
+     "text": "Settling with an importer of suspected counterfeits is an offence, so only a court action is allowed.",
+     "right": false,
+     "why_not": "Parties may settle. But an offer does not pause the time for starting an action."
+    }
+   ],
+   "advice_a": "Yes. Start the infringement action and give Customs written notice of it before the period ends. Do not rely on a late request for more time, as Customs must grant it before then.",
+   "advice_b": null,
+   "law": "Seized goods are released unless the person who asked for the seizure sues, and tells Customs in writing, within 10 working days after the day specified in the notice. Customs may extend the period if asked, but must decide before it ends.",
+   "takeaway": "Talks do not stop the clock.",
+   "note": "You must start the action in time, even if the importer is offering to settle. Unless you sue for infringement and tell Customs in writing that you have done so, the watches go back to the importer ({1}). The period is 10 working days after the day given in the notice ({2|the Border Rules r 8}). Customs may extend the period if you ask, but it cannot decide after the period has ended ({3|the Act s 85(7)}). A request on the last day may therefore come to nothing. Prepare the court papers now and keep negotiating in parallel.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 85(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr85-#pr85-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks (Border Enforcement Measures) Rules r 8",
+     "url": "https://sso.agc.gov.sg/SL/TMA1998-R2?ProvIds=P12-#pr8-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 85(7)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr85-#pr85-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B116",
+    "B117",
+    "B118",
+    "B119"
+   ],
+   "support": [
+    {
+     "quote": "an infringement action in respect of the goods is instituted by the requestor within a specified period after the day specified in the notice",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "For the purposes of section 85(2)(a) of the Act, the prescribed period is 10 working days after the day specified in the notice mentioned in section 85(1) of the Act.",
+     "from": "tm_border_rules.txt"
+    },
+    {
+     "quote": "such a decision cannot be made after the end of the initial period to which the request relates.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-owning-05",
+   "pre": "A soap company prints the ® symbol beside its brand on packs sold in Singapore. The brand is not registered in any country, and the company knows this. The company",
+   "a": "has filed an application here that is still pending",
+   "b": "has not filed any application",
+   "post": ". Must it stop using the symbol?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The symbol may be used only by companies that have written permission from IPOS to print it.",
+     "right": false,
+     "why_not": "No permission is needed. What the symbol needs behind it is a true registration for the goods."
+    },
+    {
+     "text": "The symbol tells buyers that the mark is registered, and a pending application is not a registration.",
+     "right": true
+    },
+    {
+     "text": "The symbol is reserved for marks registered in Singapore, so a registration abroad would never help.",
+     "right": false,
+     "why_not": "A true registration abroad can be enough, if that is what the symbol refers to. This company has none anywhere."
+    }
+   ],
+   "advice_a": "Yes. Stop using it on new packs and correct the existing ones. Use TM or nothing until the mark is actually registered.",
+   "advice_b": null,
+   "law": "It is an offence to falsely represent that a mark is registered, knowing or having reason to believe that this is false. Using a symbol that implies registration counts as such a claim, unless it refers to a true registration elsewhere.",
+   "takeaway": "No ® until the mark is registered.",
+   "note": "Take the symbol off, even if your application is on its way. The ® tells buyers that the mark is registered, and a pending application is not a registration. Falsely representing that a mark is registered is an offence if you know, or have reason to believe, that it is false ({1}). Using a symbol that suggests registration is treated as making that claim, unless you can show that it refers to a true registration elsewhere ({2|the Act s 51(2)}), and you have none. TM makes no claim to registration, so use that if you like. Correct the packs in stock, not just the next print run.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 51(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 51(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B120",
+    "B121"
+   ],
+   "support": [
+    {
+     "quote": "falsely represents that a mark is a registered trade mark",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "any other word or symbol importing a reference (express or implied) to registration,",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-owning-06",
+   "pre": "A Swiss shoe brand, protected at home in a Convention country, finds that its Singapore agent registered the brand here in its own name without permission. The agent has no justification. The owner learned of the registration",
+   "a": "two years ago",
+   "b": "four years ago",
+   "post": ". Can it still ask to be put on the register in the agent's place?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Every kind of challenge to an agent's registration must be brought within three years.",
+     "right": false,
+     "why_not": "The three years apply to this special remedy. Bad faith is a separate ground of challenge."
+    },
+    {
+     "text": "The owner must first cancel the agency contract, and it has only three years in which to do so.",
+     "right": false,
+     "why_not": "Ending the contract is not a condition. The three years apply to the application against the registration."
+    },
+    {
+     "text": "The special remedy against a disloyal agent must be sought within three years of finding out.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Apply for rectification so that your name replaces the agent's, or for a declaration of invalidity. File before the three years end.",
+   "advice_b": "No, not by this route. It closes three years after you learned of the registration. Look at a separate challenge based on bad faith.",
+   "law": "If an agent or representative registers the mark of an owner in a Convention country without justification, the owner may seek invalidity or substitution as proprietor, within three years of becoming aware of the registration.",
+   "takeaway": "Act within three years of finding out.",
+   "note": "If you found out two years ago, you can still ask for your name to replace the agent's on the register. That remedy exists for an owner whose agent registered the mark without justification ({2|the Act s 59(3)}). The application must be made within three years of your becoming aware of the registration ({1}), so do not let the last year run while you negotiate. If you found out four years ago, that route is closed. A registration applied for in bad faith can still be challenged on that separate ground ({3|the Act s 7(6)}), and an agent who took its principal's brand is an obvious target.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 59(6)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr59-#pr59-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 59(3)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr59-#pr59-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 7(6)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B123",
+    "B122",
+    "B008"
+   ],
+   "support": [
+    {
+     "quote": "must be made within 3 years of the proprietor becoming aware of the registration.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "apply for the rectification of the register so as to substitute the proprietor’s name as the proprietor of the registered trade mark.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "A trade mark must not be registered if or to the extent that the application is made in bad faith.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  }
+ ]
+}

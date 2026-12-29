@@ -1,0 +1,429 @@
+{
+ "topic": "register",
+ "title": "What can be registered",
+ "blurb": "Descriptive names, logos, shapes and patterns: when a sign can be your trade mark.",
+ "questions": [
+  {
+   "id": "trademarks-register-01",
+   "pre": "A homeware maker applies to register FRESH FOLD for laundry bags, and IPOS objects that the name only describes them. The maker can prove that shoppers treat the name as its brand, a recognition built up",
+   "a": "in the years before it applied",
+   "b": "in the months since it applied",
+   "post": ". Can this evidence overcome the objection?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Evidence of recognition through use must cover at least five full years before it can be filed.",
+     "right": false,
+     "why_not": "The Act sets no minimum period. The question is whether the name was distinctive before the application date."
+    },
+    {
+     "text": "Distinctiveness gained through use must exist before the application date.",
+     "right": true
+    },
+    {
+     "text": "Use made while an application is pending is not yet use as a trade mark.",
+     "right": false,
+     "why_not": "A sign can be used as a trade mark before it is registered. The problem is the date, not the kind of use."
+    }
+   ],
+   "advice_a": "Yes. File the evidence and show that shoppers already treated the name as your brand before you applied.",
+   "advice_b": "No. Recognition gained only after filing does not count. Consider a fresh application once you can prove it, after checking for earlier marks.",
+   "law": "A descriptive mark must not be refused registration if, before the date of the application, it had in fact acquired a distinctive character through use.",
+   "takeaway": "Build recognition first, then file.",
+   "note": "The evidence helps only if shoppers already saw the name as your brand before you applied. A name that merely describes the goods is normally refused ({2|Trade Marks Act s 7(1)(c)}), but recognition earned through use can cure that if it came before the application date ({1|the Act s 7(2)}). The test is whether the average consumer treats the name as a guarantee of who made the goods ({3|Nestlé at [48]}). If the recognition came only after you filed, think about a fresh application, and check first whether anyone has filed a similar mark in the meantime.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 7(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 7(1)(c)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Nestlé v Petra Foods [2016] SGCA 64 at [48]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_64",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B006",
+    "B004",
+    "B009"
+   ],
+   "support": [
+    {
+     "quote": "before the date of application for registration, it has in fact acquired a distinctive character as a result of the use made of it.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "trade marks which consist exclusively of signs or indications which may serve, in trade, to designate the kind, quality, quantity, intended purpose",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "does the average consumer treat the sign in issue as a trade mark, that is, as a guarantee of origin?",
+     "from": "case_2016_SGCA_64.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-register-02",
+   "pre": "A new dry cleaner applies to register a logo for laundry services. It shows the words CITY LAUNDRY with",
+   "a": "a cartoon otter balancing a shirt",
+   "b": "a thin plain line underneath",
+   "post": ". It has no sales yet. Can the logo pass as distinctive?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A distinctive picture can carry a logo whose words only describe the service.",
+     "right": true
+    },
+    {
+     "text": "A logo is distinctive only if its picture takes up more space than its words.",
+     "right": false,
+     "why_not": "There is no test of size. What matters is whether the logo as a whole can show who provides the service."
+    },
+    {
+     "text": "Any logo that includes an animal counts as an invented mark, which IPOS cannot refuse.",
+     "right": false,
+     "why_not": "No category of picture passes automatically. The picture must be distinctive for the services in the application."
+    }
+   ],
+   "advice_a": "Yes, it can. File the logo as a whole, and do not expect it to give you control of the words alone.",
+   "advice_b": "Not as it stands. The words describe the service and the line adds nothing. Add a distinctive element or choose another name.",
+   "law": "A mark that is devoid of distinctive character, or consists only of descriptive signs, must not be registered. A distinctive device used with descriptive words can give the whole mark a distinctive character.",
+   "takeaway": "The picture can be registrable even when the words are not.",
+   "note": "With the otter you can go ahead, but with only a line under the words the logo is likely to be refused. The words describe what any city laundry does, and a mark with no distinctive character cannot be registered ({1}). The High Court accepted a supermarket logo with purely descriptive words because its picture gave it a significant degree of distinctiveness ({2|All India Supermart at [86]}). Expect your protection to rest on the logo as a whole. Other laundries may still describe themselves honestly in ordinary words ({3|the Act s 28(1)(b)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 7(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "All India Supermart [2021] SGHC 293 at [86]",
+     "url": "https://www.elitigation.sg/gd/s/2021_SGHC_293",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 28(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B005",
+    "B012",
+    "B080",
+    "B013",
+    "B004"
+   ],
+   "support": [
+    {
+     "quote": "trade marks which are devoid of any distinctive character",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "gave ISPL’s Mark a significant degree of distinctiveness.",
+     "from": "case_2021_SGHC_293.txt"
+    },
+    {
+     "quote": "the kind, quality, quantity, intended purpose, value, geographical origin or other characteristic of goods or services",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "would indeed be purely descriptive and non-distinctive.",
+     "from": "case_2021_SGHC_293.txt"
+    },
+    {
+     "quote": "trade marks which consist exclusively of signs or indications which may serve, in trade, to designate the kind, quality, quantity, intended purpose",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-register-03",
+   "pre": "A biscuit maker applies to register the shape of its star-shaped biscuit, which is not technical and does not give the biscuit its value. Its survey of Singapore shoppers shows that most of them",
+   "a": "rely on the shape alone to tell who made the biscuit",
+   "b": "say the shape reminds them of the maker",
+   "post": ". Is this the evidence it needs?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Being reminded is only a feeling, and a survey may ask shoppers only about facts.",
+     "right": false,
+     "why_not": "A survey may cover either. The difficulty is that being reminded of a trader is association, not reliance."
+    },
+    {
+     "text": "A shape sold beside a brand name can never become distinctive, so shoppers must ignore the name.",
+     "right": false,
+     "why_not": "The Court of Appeal has said there is no absolute rule against marks used beside other marks, though it is hard to prove."
+    },
+    {
+     "text": "Shoppers must treat the shape as a guarantee of origin, not merely link it to the maker.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, this is the right kind of evidence. File it with proof that this reliance existed before the application date.",
+   "advice_b": "No. A link in shoppers' minds is not enough. Look for evidence that they rely on the shape itself to know who made the biscuit.",
+   "law": "Acquired distinctiveness requires that the average consumer treats the sign as a trade mark, that is, as a guarantee of origin. Mere association of the sign with a trader is not enough.",
+   "takeaway": "Recognition is not the same as reliance.",
+   "note": "You need proof that shoppers rely on the shape to tell who made the biscuit. The Court of Appeal asks whether the average consumer treats the sign as a guarantee of origin ({1|Nestlé at [48]}). If shoppers only say that the shape reminds them of you, that is association, and the same court has said that association alone will not do ({2|Nestlé at [38]}). Plan the survey around that difference. The reliance must also have existed before you applied ({3|Trade Marks Act s 7(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Nestlé v Petra Foods [2016] SGCA 64 at [48]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_64",
+     "kind": "case"
+    },
+    {
+     "label": "Nestlé v Petra Foods [2016] SGCA 64 at [38]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_64",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 7(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B009",
+    "B010",
+    "B006"
+   ],
+   "support": [
+    {
+     "quote": "does the average consumer treat the sign in issue as a trade mark, that is, as a guarantee of origin?",
+     "from": "case_2016_SGCA_64.txt"
+    },
+    {
+     "quote": "would not in itself suffice to prove acquired distinctiveness.",
+     "from": "case_2016_SGCA_64.txt"
+    },
+    {
+     "quote": "before the date of application for registration, it has in fact acquired a distinctive character as a result of the use made of it.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-register-04",
+   "pre": "A toy maker applies to register the shape of its building peg for toys. Every essential feature of the shape is there to make the pegs lock together. After years of heavy advertising, shoppers",
+   "a": "recognise the shape as the maker's",
+   "b": "do not connect the shape with anyone",
+   "post": ". Can the shape be registered?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A shape needed for a technical result is barred, and recognition through use cannot cure that.",
+     "right": true
+    },
+    {
+     "text": "Only packaging shapes can be registered, never the shape of the product itself.",
+     "right": false,
+     "why_not": "The Act does not bar product shapes in general. It bars certain kinds of shape, including those needed for a technical result."
+    },
+    {
+     "text": "The maker had to register the shape as a design first, before it could claim it as a trade mark.",
+     "right": false,
+     "why_not": "A design registration is a separate right. It is not a step towards registering a trade mark."
+    }
+   ],
+   "advice_a": "No. Do not spend money on proving recognition. Protect your name and logo instead, and take advice on patent or design protection for any new product.",
+   "advice_b": null,
+   "law": "A sign consisting only of the shape of goods necessary to obtain a technical result must not be registered. The cure for marks that became distinctive through use does not extend to this bar.",
+   "takeaway": "Fame cannot rescue a purely functional shape.",
+   "note": "The shape cannot be registered, however well shoppers know it. The Act bars a shape that is needed to obtain a technical result ({1}). The court looks at whether each essential feature performs a technical function ({3|Nestlé at [81]}), and yours all serve to lock the pegs together. Recognition through use can rescue a descriptive name, but that cure is limited to other objections and does not reach this one ({2|the Act s 7(2)}). Put the effort into your name and logo, and take separate advice on patents or designs for new products.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 7(3)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 7(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Nestlé v Petra Foods [2016] SGCA 64 at [81]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_64",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B007",
+    "B006",
+    "B011"
+   ],
+   "support": [
+    {
+     "quote": "the shape of goods which is necessary to obtain a technical result",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "before the date of application for registration, it has in fact acquired a distinctive character as a result of the use made of it.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "entails determining whether each and every one of the essential characteristics performs a technical function",
+     "from": "case_2016_SGCA_64.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-register-05",
+   "pre": "A luggage brand applies here to register a repeating leaf pattern covering its suitcases. IPOS objects that buyers will see it as decoration. The brand has no evidence of use in Singapore. The same pattern is",
+   "a": "registered in 30 other countries",
+   "b": "not registered anywhere else",
+   "post": ". Does its record abroad settle the objection?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Foreign registrations count only if they were obtained through the Madrid system of international registration.",
+     "right": false,
+     "why_not": "The route does not matter. The IPOS tribunal looks at whether the mark qualifies under Singapore law."
+    },
+    {
+     "text": "Each country applies its own law and evidence, so the pattern must qualify here.",
+     "right": true
+    },
+    {
+     "text": "IPOS never accepts a pattern as a trade mark for any goods.",
+     "right": false,
+     "why_not": "The IPOS tribunal has accepted a pattern for some goods that normally carry no patterns, though it refused the same one for suitcases."
+    }
+   ],
+   "advice_a": "No. Expect the objection to stand for suitcases. You would need proof that buyers here already saw the pattern as your brand before you applied, and you have none yet.",
+   "advice_b": null,
+   "law": "Without evidence of use, a pattern mark is generally not distinctive, because consumers see patterns as decoration. The IPOS tribunal has found foreign registrations unhelpful in specific cases, as laws, practices and evidence may differ.",
+   "takeaway": "Registration abroad does not prove distinctiveness here.",
+   "note": "Registrations abroad will not settle this, and having none does not sink you either. The issue is whether the pattern can show buyers here who made the suitcase ({1}). In a case about a luxury brand's pattern, the IPOS tribunal said that foreign registrations are not helpful in specific cases, because laws, practice and evidence may differ ({2|Louis Vuitton [2023] SGIPOS 10 at [58]}). It said that a pattern without evidence of use is generally not distinctive ({3|the same decision at [60(b)]}), and refused that one for suitcases. Build recognition here before you apply again.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 7(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Louis Vuitton [2023] SGIPOS 10 at [58]",
+     "url": "https://www.ipos.gov.sg/manage-ip/resolveip-disputes-overview/legal-decisions/legal-decision-list/louis-vuitton-malletier--2023--sgipos-10/",
+     "kind": "other"
+    },
+    {
+     "label": "Louis Vuitton [2023] SGIPOS 10 at [60(b)]",
+     "url": "https://www.ipos.gov.sg/manage-ip/resolveip-disputes-overview/legal-decisions/legal-decision-list/louis-vuitton-malletier--2023--sgipos-10/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "B005",
+    "B016",
+    "B014",
+    "B006",
+    "B015"
+   ],
+   "support": [
+    {
+     "quote": "trade marks which are devoid of any distinctive character",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "it is not helpful in specific cases. This is because the relevant laws",
+     "from": "sgipos_2023_10.txt"
+    },
+    {
+     "quote": "in the absence of evidence of use (such as in the present case),",
+     "from": "sgipos_2023_10.txt"
+    },
+    {
+     "quote": "before the date of application for registration, it has in fact acquired a distinctive character as a result of the use made of it.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "distinctive if it is used on goods or services which normally do not bear any patterns",
+     "from": "sgipos_2023_10.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-register-06",
+   "pre": "A tea seller's registered mark, PURE LEAF CUP, was descriptive and should have been refused when it was filed. A rival now applies to have it declared invalid. Shoppers today treat it as the seller's brand, thanks to use that began",
+   "a": "before the mark was registered",
+   "b": "after the mark was registered",
+   "post": ". Does that recognition save the registration?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A registration becomes immune from challenge once it has been on the register for a full year.",
+     "right": false,
+     "why_not": "No such time limit applies to this ground. The registration survives because the mark has become distinctive."
+    },
+    {
+     "text": "Only IPOS, and not a rival, may challenge a descriptive mark.",
+     "right": false,
+     "why_not": "Any person may apply for a declaration of invalidity."
+    },
+    {
+     "text": "A registered mark can be saved by distinctiveness it has gained through use since registration.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Defend the registration with evidence that shoppers now treat the mark as your brand. You may include use from before registration as well as after it.",
+   "advice_b": null,
+   "law": "A mark registered in breach of the rules on distinctiveness must not be declared invalid if, through use, it has after registration acquired a distinctive character. The High Court has accepted that evidence of use may include use before registration.",
+   "takeaway": "Later recognition can save a weak registration.",
+   "note": "The registration can be saved, so collect the evidence now. A mark that was too descriptive when registered must not be declared invalid if use has since made it distinctive ({1}). It does not matter that your use started earlier: the High Court has said that evidence of use before registration may be counted as well ({2|Love & Co at [102]}). What you must show is that shoppers treat the mark as a guarantee of who made the tea ({3|Nestlé at [48]}). General popularity is not enough if they still read the words as a description.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 23(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Love & Co [2008] SGHC 158 at [102]",
+     "url": "https://www.elitigation.sg/gd/s/2008_SGHC_158",
+     "kind": "case"
+    },
+    {
+     "label": "Nestlé v Petra Foods [2016] SGCA 64 at [48]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_64",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B017",
+    "B018",
+    "B009"
+   ],
+   "support": [
+    {
+     "quote": "it has after registration acquired a distinctive character in relation to the goods or services for which it is registered.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "evidence of use is not limited to that after registration. It includes use (if any) prior to registration.",
+     "from": "case_2008_SGHC_158.txt"
+    },
+    {
+     "quote": "does the average consumer treat the sign in issue as a trade mark, that is, as a guarantee of origin?",
+     "from": "case_2016_SGCA_64.txt"
+    }
+   ]
+  }
+ ]
+}

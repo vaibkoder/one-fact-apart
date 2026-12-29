@@ -435,32 +435,32 @@
   },
   {
    "id": "pdpa-scope-08",
-   "pre": "A private IT firm hosts citizen records under written contract for",
+   "pre": "A private IT firm hosts individuals' records under written contract for",
    "a": "a government ministry",
    "b": "a private insurer",
    "post": ". The firm asks whether it owes PDPA security duties for them.",
    "changes": false,
    "reasons": [
     {
-     "text": "Public sector data is excluded from the Act, so only the contract's security terms apply.",
+     "text": "The written contract sets the security duty, so the client's identity is irrelevant.",
      "right": false,
-     "why_not": "The exclusion concerns public agencies, not private firms processing for them."
+     "why_not": "Section 24 applies by law. The contract can add to it."
     },
     {
      "text": "A contractor keeps its own security duty whoever the client is.",
      "right": true
     },
     {
-     "text": "A firm serving a public agency is its agent and shares the agency's exclusion from the Act.",
+     "text": "The firm owes every duty under the Act for these records, whoever the client is.",
      "right": false,
-     "why_not": "The statutory exclusion does not extend to private suppliers."
+     "why_not": "Under a written contract, a data intermediary has only some of them."
     }
    ],
-   "advice_a": "Yes: make reasonable security arrangements under s 24, and escalate any suspected breach to your client without undue delay.",
+   "advice_a": "Yes: make reasonable security arrangements under s 24, and tell your client without undue delay if you have reason to believe a breach has occurred.",
    "advice_b": null,
-   "law": "Public agencies are excluded from the Data Protection Provisions; their contractors are not. A data intermediary remains subject to s 24 and must notify its principal of a suspected breach without undue delay (ss 26C(3), 26E).",
+   "law": "Public agencies are excluded from the Data Protection Provisions; their contractors are not. A data intermediary remains subject to s 24. It must also notify its client of a breach without undue delay, under s 26E for a public agency and s 26C(3)(a) for any other organisation.",
    "takeaway": "The public agency exclusion does not travel down to the vendor.",
-   "note": "Yes, you owe security duties for these records, and it does not matter that your client is a ministry rather than a private insurer. The exclusion covers the public agency itself and does not reach its private contractors ({1}; {3|Key Concepts Guidelines, public agencies}). As a data intermediary you must make reasonable security arrangements. If you suspect a breach, tell your client without undue delay ({2}).",
+   "note": "Yes, you owe security duties for these records, and it does not matter that your client is a ministry rather than a private insurer. The exclusion covers the public agency itself and does not reach its private contractors ({1}; {3|Key Concepts Guidelines, public agencies}). As a data intermediary you must make reasonable security arrangements. If you have reason to believe that a breach has occurred, tell your client without undue delay. That duty comes from section 26E for the ministry and from section 26C(3)(a) for the insurer ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -470,7 +470,7 @@
      "kind": "act"
     },
     {
-     "label": "PDPA s 26E",
+     "label": "PDPA ss 26C(3)(a), 26E",
      "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
      "kind": "act"
     },
@@ -492,6 +492,10 @@
     },
     {
      "quote": "is a data intermediary processing personal data on behalf of and for the purposes of a public agency",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
      "from": "pdpa_whole.txt"
     }
    ]

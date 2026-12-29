@@ -699,27 +699,27 @@
    "changes": true,
    "reasons": [
     {
-     "text": "Transit status is lost once the data is used for more than transportation.",
+     "text": "Once the firm uses the data for itself, transit is no longer safe to rely on.",
      "right": true
     },
     {
-     "text": "Data originating abroad stays outside the Act while it is processed for others here.",
+     "text": "Once opened here, data from abroad needs fresh consent from each person before it leaves.",
      "right": false,
-     "why_not": "Foreign origin alone does not make it transit."
+     "why_not": "Consent is only one way to meet the transfer requirement."
     },
     {
-     "text": "Analysis is compatible with transit if the data leaves the same day.",
+     "text": "Analysis delays the data, and only data that leaves at once is in transit.",
      "right": false,
-     "why_not": "Transit bars access or use beyond transportation."
+     "why_not": "The definition turns on access and use, not on how long the data stays."
     }
    ],
    "advice_a": "Treat it as data in transit; the transfer requirement is met.",
-   "advice_b": "Do not treat it as in transit; analyse the Singapore use and any onward transfer in full.",
-   "law": "Data in transit is transferred through Singapore without being accessed, used or disclosed here by another organisation except for transportation (reg 9); it is deemed compliant (reg 10(2)(d)).",
+   "advice_b": "Do not rely on transit; assess the Singapore use and any onward transfer in full.",
+   "law": "Data in transit passes through Singapore without being accessed or used by, or disclosed to, any organisation, except for transportation. Access or use by the transferring organisation, or its employee acting in that employment, is excepted (reg 9). Data in transit is taken to meet the transfer requirement (reg 10(2)(d)).",
    "takeaway": "Look at what happens in Singapore, not where the data began.",
-   "note": "If the data is only routed through your servers on its way to another country, it is data in transit and the transfer requirement is treated as met ({1|PDP Regulations reg 9}; {2|reg 10(2)(d)}). Once you analyse it here for your own insights, you can no longer treat it that way, because transit does not allow access or use beyond transportation. Then look at both your use in Singapore and any onward transfer in full. Its foreign origin alone does not take it outside the rules.",
-   "position": "settled",
-   "open_note": null,
+   "note": "If the data is only routed through your servers on its way to another country, it is data in transit and the transfer requirement is treated as met ({1|PDP Regulations reg 9}; {2|reg 10(2)(d)}). Once you analyse it for your own insights, do not rely on that. The definition makes an exception for access or use by the transferring organisation, and it is not settled whether that covers a firm in your position. The prudent course is to look at both your use in Singapore and any onward transfer in full. Foreign origin alone does not take the data outside the rules.",
+   "position": "cautious",
+   "open_note": "The definition of data in transit makes an exception for access or use by the transferring organisation. A firm that passes data through its own servers can argue that it is that organisation, so that its own analysis does not end the transit. The regulation does not settle the point.",
    "cites": [
     {
      "label": "PDP Regulations reg 9",
@@ -740,6 +740,10 @@
    "support": [
     {
      "quote": "in the course of onward transportation to a country or territory outside Singapore, without the personal data being accessed or used by, or disclosed to, any organisation",
+     "from": "regulations_current.txt"
+    },
+    {
+     "quote": "(other than the transferring organisation or an employee of the transferring organisation acting in the course of the employee’s employment with the transferring organisation)",
      "from": "regulations_current.txt"
     }
    ]

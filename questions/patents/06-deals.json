@@ -1,0 +1,379 @@
+{
+ "topic": "deals",
+ "title": "Buying, licensing and registering",
+ "blurb": "Signatures, the patent register and who may sue.",
+ "questions": [
+  {
+   "id": "patents-deals-01",
+   "pre": "A company has bought a Singapore patent. The assignment is in writing, and an authorised director of the seller signed it. The buyer",
+   "a": "signed it too",
+   "b": "never signed it",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Payment of the price takes the place of the buyer's missing signature.",
+     "right": false,
+     "why_not": "Payment does not replace writing or signature. Here the seller signed, and that is what the Act requires."
+    },
+    {
+     "text": "Once a transfer is on the register, defects in how it was signed no longer matter.",
+     "right": false,
+     "why_not": "Nothing in the Act says that registration cures a void assignment. This one is not void."
+    },
+    {
+     "text": "Only the party giving up the patent has to sign.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell the buyer that the assignment is not void for lack of its own signature. Apply to register it now, so that it is registered within six months of its date.",
+   "advice_b": null,
+   "law": "An assignment of a patent is void unless it is in writing and signed by or on behalf of the assignor, or sealed by the assignor if it is a company. The Act does not require the buyer's signature. Late registration can cost a new owner damages for infringement before registration.",
+   "takeaway": "It is the seller's signature that matters.",
+   "note": "Your assignment is not void just because you did not sign it. What the law requires is writing, signed by or on behalf of the seller ({1|Patents Act s 41(6)}). Apply to register the transfer now. If you register more than six months after its date, you may lose damages or profits for infringement before registration, unless it was not practicable to register in time and you did so as soon as you could ({2|s 75}). A later buyer who does not know of your purchase could also prevail over you while it is unregistered ({3|s 43(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 41(6)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr41-#pr41-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 75",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr75-#pr75-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 43(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr43-#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V091",
+    "V097",
+    "V093",
+    "V098"
+   ],
+   "support": [
+    {
+     "quote": "shall be void unless it is in writing and is signed by or on behalf of the assignor or mortgagor",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the court is not to award the person damages or order that the person be given an account of the profits in respect of such a subsequent infringement occurring before the transaction, instrument or event is registered unless",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the person claiming under the later transaction, instrument or event did not know of the earlier transaction, instrument or event.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the transaction, instrument or event is registered within the period of 6 months beginning with its date; or",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-deals-02",
+   "pre": "A company has bought a granted Singapore patent and registered the purchase. It turns out that the seller had already sold the patent to someone else, who has never applied to register. When the company bought, it",
+   "a": "knew nothing of the earlier sale",
+   "b": "had been told of the earlier sale",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Knowing of an earlier sale matters only if the later buyer paid less than the patent was worth.",
+     "right": false,
+     "why_not": "Price is not part of the test. Knowledge counts, whatever was paid."
+    },
+    {
+     "text": "A later buyer prevails over an unregistered earlier one only if it did not know of the earlier sale.",
+     "right": true
+    },
+    {
+     "text": "A buyer who knows of an earlier sale commits an offence, so its purchase is void.",
+     "right": false,
+     "why_not": "The Act creates no such offence. The later buyer simply loses its priority."
+    }
+   ],
+   "advice_a": "Tell it that its title should prevail over the earlier buyer's. Keep evidence that it did not know of the earlier sale.",
+   "advice_b": "Tell it that registration does not help it against the earlier buyer. Negotiate with that buyer, and pursue the seller for the price.",
+   "law": "A person who acquires a patent prevails over someone who acquired it earlier if, at the time of the later transaction, the earlier one was not registered and the later buyer did not know of it.",
+   "takeaway": "The register protects a later buyer who did not know, not one who did.",
+   "note": "What you knew when you bought decides this. If you knew nothing of the earlier sale, and it was not registered, your title should prevail over the earlier buyer's ({1|Patents Act s 43(1)}). Keep your due diligence file as proof. If you had been told of the earlier sale, being first on the register does not help you against that buyer. You would need to reach terms with it, or recover your money from the seller. For your next purchase, search the register, ask the seller about earlier dealings and apply to register on the day you complete.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 43(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr43-#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V093"
+   ],
+   "support": [
+    {
+     "quote": "the person claiming under the later transaction, instrument or event did not know of the earlier transaction, instrument or event.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-deals-03",
+   "pre": "A company took an exclusive licence of a Singapore patent nine months ago. A rival has been infringing since the second month. The licence was registered",
+   "a": "in the fourth month",
+   "b": "last week",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Registering after six months normally costs an exclusive licensee its damages for the time before registration.",
+     "right": true
+    },
+    {
+     "text": "An exclusive licence is void until it is registered, so the licensee had no rights before then.",
+     "right": false,
+     "why_not": "The licence is not void. The Act limits the money that can be recovered for that period."
+    },
+    {
+     "text": "An exclusive licensee that registers after six months loses the right to sue altogether.",
+     "right": false,
+     "why_not": "It can still sue. The Act limits the money that it can recover for the time before registration."
+    }
+   ],
+   "advice_a": "Tell it that it can claim damages from the second month. The licence was registered within six months, so registration does not stand in the way.",
+   "advice_b": "Tell it that money for the period before registration is probably lost, unless it was not practicable to register in time and it did so as soon as it could. It can still claim for later infringement.",
+   "law": "The court is not to award an exclusive licensee damages or an account of profits for infringement before the licence was registered, unless it was registered within six months of its date, or that was not practicable and it was registered as soon as practicable afterwards.",
+   "takeaway": "Register an exclusive licence within six months.",
+   "note": "The date of registration decides how much you can recover. As an exclusive licensee you may sue for infringement after the date of your licence ({1|Patents Act s 74(1)}). If you registered in the fourth month, you were within the six months allowed, and you can claim damages from the second month. If you registered only last week, the court is not to award damages or profits for infringement before that ({2|s 75}). The exception is where it was not practicable to register within six months and you did so as soon as you could. You can still claim for infringement after registration.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 74(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr74-#pr74-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 75",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr75-#pr75-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V099",
+    "V097",
+    "V098"
+   ],
+   "support": [
+    {
+     "quote": "has the same right as the proprietor of the patent to bring proceedings in respect of any infringement of the patent committed after the date of the licence;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the court is not to award the person damages or order that the person be given an account of the profits in respect of such a subsequent infringement occurring before the transaction, instrument or event is registered unless",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the transaction, instrument or event is registered within the period of 6 months beginning with its date; or",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-deals-04",
+   "pre": "A distributor holds a licence headed \"Exclusive Patent Licence\" for Singapore. It wants to sue an infringer in its own name, without the patent owner. Under the licence, the owner",
+   "a": "may no longer sell the product here",
+   "b": "may go on selling the product here itself",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An owner that still sells here has first claim on the damages, and only one party may recover them.",
+     "right": false,
+     "why_not": "The Act does not rank them in this way. The question is whether the licensee may sue at all."
+    },
+    {
+     "text": "To be exclusive under the Act, a licence has to shut out the patent owner as well.",
+     "right": true
+    },
+    {
+     "text": "A licensee can bring a claim only if the owner has never sold the product in Singapore.",
+     "right": false,
+     "why_not": "Past sales are not the test. What matters is whether the licence now excludes the owner."
+    }
+   ],
+   "advice_a": "Tell it that it may sue in its own name. Make sure that the licence is registered, and have the signed licence ready as evidence.",
+   "advice_b": "Do not sue alone. The licence does not shut out the owner, so it is not exclusive as the Act defines it. Ask the owner to sue.",
+   "law": "An exclusive licensee may sue for infringement in its own right. The Act defines an exclusive licence as one that gives a right to the licensee to the exclusion of everyone else, including the patent owner.",
+   "takeaway": "A licence is exclusive only if it shuts out the owner too.",
+   "note": "Read what the licence says about the owner, not its heading. An exclusive licensee may sue in its own right ({1|Patents Act s 74(1)}), but the Act counts a licence as exclusive only if it shuts out everyone else, including the patent owner ({2|s 2(1)}). If the owner may no longer sell here, you can sue, and you should have the signed licence ready, because one claimant failed when it did not produce the agreements ({3|Millennium v Zyfas [2023] SGHC 360 at [119]}). If the owner may go on selling, do not sue alone. Ask the owner to bring the claim, or change the licence for the future.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 74(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr74-#pr74-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994, s 2(1), exclusive licence",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Millennium v Zyfas [2023] SGHC 360 at [119]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_360",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V099",
+    "V035",
+    "V100"
+   ],
+   "support": [
+    {
+     "quote": "has the same right as the proprietor of the patent to bring proceedings in respect of any infringement of the patent committed after the date of the licence;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "to the exclusion of all other persons (including the proprietor or applicant), any right in respect of the invention",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "there is no evidence to prove the nature and content of the rights that Janssen allegedly holds in respect of the Patents",
+     "from": "2023_SGHC_360.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-deals-05",
+   "pre": "A lender is taking security over a borrower's Singapore patent. The borrower has signed the document, which creates",
+   "a": "a mortgage",
+   "b": "a fixed charge",
+   "post": ". The lender asks whether to do anything at IPOS.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The register records only who owns a patent, so security of any kind cannot be entered on it.",
+     "right": false,
+     "why_not": "Security can be registered. The Act lists mortgages and other security interests."
+    },
+    {
+     "text": "Security over a patent does not exist until IPOS has registered it, whatever form it takes.",
+     "right": false,
+     "why_not": "The Act does not say so. Registration affects who prevails against a later interest."
+    },
+    {
+     "text": "The priority rules cover a mortgage and any other security interest in a patent.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell the lender to apply at once to register its security at IPOS. Until it does, a later buyer or lender who does not know of it could prevail.",
+   "advice_b": null,
+   "law": "The Act's rules on priority between competing interests cover a mortgage of a patent and the grant of any other security interest in one. An earlier interest that is not registered can lose to a later one taken without knowledge of it.",
+   "takeaway": "Register any security over a patent, whatever it is called.",
+   "note": "Apply to register your security at IPOS now, whether it is a mortgage or a fixed charge. The rules on priority cover the mortgage of a patent and any other security interest in one ({1|Patents Act s 43(3)}). If you do not register, someone who later buys the patent or lends against it without knowing of your interest could prevail over you ({2|s 43(1)}). An application to register counts as registration for this purpose ({3|s 43(4)}), so apply on the day you complete. The label on the document does not matter here.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 43(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr43-#pr43-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 43(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr43-#pr43-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 43(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr43-#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V094",
+    "V093",
+    "V095"
+   ],
+   "support": [
+    {
+     "quote": "the mortgage of, or grant of any other security interest in, a patent or application;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the person claiming under the later transaction, instrument or event did not know of the earlier transaction, instrument or event.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "registration of the application is treated as registration of the transaction, instrument or event.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-deals-06",
+   "pre": "A company bought a granted Singapore patent in May. In June the seller sold it again, to a buyer who did not know of the May sale. On the day of the second sale, the company's application to register",
+   "a": "had been processed and entered",
+   "b": "had been filed but not yet processed",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "For this purpose an application to register counts as registration, even before it is processed.",
+     "right": true
+    },
+    {
+     "text": "The first buyer always prevails, whether or not it has applied to register its purchase.",
+     "right": false,
+     "why_not": "It does not always prevail. If nothing had been filed, the second buyer could have won."
+    },
+    {
+     "text": "A seller cannot sell the same patent twice, so the second sale has no effect.",
+     "right": false,
+     "why_not": "The Act does let a later buyer prevail in some cases. That is why registration matters."
+    }
+   ],
+   "advice_a": "Tell it that its title should prevail over the second buyer's. Keep proof of the date on which its application to register was filed.",
+   "advice_b": null,
+   "law": "A later buyer prevails over an earlier one only if the earlier transaction was not registered at the time and the later buyer did not know of it. Where an application to register has been made, it is treated as registration for this purpose.",
+   "takeaway": "For priority, filing the application to register is enough.",
+   "note": "You should prevail over the second buyer, even if your registration was still being processed. A later buyer who does not know of an earlier sale can win only if that sale was not registered at the time ({1|Patents Act s 43(1)}). For this purpose an application to register is treated as registration ({2|s 43(4)}). Keep proof of the day on which you filed. Do not think that being first in time was enough by itself. If you had not applied before the June sale, the second buyer could have taken the patent ahead of you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 43(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr43-#pr43-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 43(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr43-#pr43-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V093",
+    "V095"
+   ],
+   "support": [
+    {
+     "quote": "the person claiming under the later transaction, instrument or event did not know of the earlier transaction, instrument or event.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "registration of the application is treated as registration of the transaction, instrument or event.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  }
+ ]
+}

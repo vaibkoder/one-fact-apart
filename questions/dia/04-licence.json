@@ -1,0 +1,647 @@
+{
+ "topic": "licence",
+ "title": "Getting and keeping a licence",
+ "blurb": "Who can hold one, when to renew, and what happens when the business or the site changes.",
+ "questions": [
+  {
+   "id": "dia-licence-01",
+   "pre": "A Singapore data centre above the licence threshold is operated by a business set up as",
+   "a": "a private limited company",
+   "b": "a limited liability partnership",
+   "post": ". Can that business be granted the DC licence it will need?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A licence can be granted only to a company, a foreign corporation or a business trust's trustee-manager.",
+     "right": true
+    },
+    {
+     "text": "A partnership may apply only if every partner is a Singapore citizen or permanent resident.",
+     "right": false,
+     "why_not": "The residence condition is about officers, and it does not open the list of eligible applicants."
+    },
+    {
+     "text": "A limited liability partnership is exempt from licensing, so there is nothing to grant.",
+     "right": false,
+     "why_not": "Anyone who operates a data centre needs the licence; the form of business gives no exemption."
+    }
+   ],
+   "advice_a": "Yes, if the other conditions are met. Check the registered office, the officer condition, and any financial and operational requirements.",
+   "advice_b": "Not in that form, on the wording. Move the operation into a company before you apply, and allow time for contracts and consents.",
+   "law": "Once in force, the Act will bar IMDA from granting a DC licence unless the applicant is a company, a corporation formed or incorporated outside Singapore, or the trustee-manager of a business trust, and meets the other conditions.",
+   "takeaway": "Check the form of the operator before the form of the application.",
+   "note": "If the operator is a private limited company, its form is no obstacle. If it is a limited liability partnership, plan to move the operation into a company first. The Act is not yet in force, but it will not let IMDA grant a DC licence unless the applicant is a company, a corporation formed outside Singapore, or the trustee-manager of a business trust ({1|Digital Infrastructure Act 2026 s 25(6)}). A limited liability partnership is not on that list. You will still need the licence to operate ({2|s 23(1)}), so start early. Moving customer contracts, leases and staff takes time, and the applicant should be the operator when it applies.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 25(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr25-#pr25-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M056",
+    "M035",
+    "M049"
+   ],
+   "support": [
+    {
+     "quote": "In addition, the Authority must not grant or renew a DC licence unless",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a corporation formed or incorporated outside Singapore; or",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-02",
+   "pre": "An overseas cloud provider has a small office in Singapore but is itself located abroad. No one here is authorised to accept legal notices for it. Under Part 3 of the Digital Infrastructure Act, now in force, it",
+   "a": "is applying for a licence",
+   "b": "has just been granted a licence",
+   "post": ". Must it appoint someone in Singapore to accept service?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An applicant cannot appoint anyone, because only IMDA can choose who accepts service.",
+     "right": false,
+     "why_not": "An applicant may appoint a person; the choice is its own."
+    },
+    {
+     "text": "The office here already serves an applicant, but a licensee must also register a second address.",
+     "right": false,
+     "why_not": "The Act asks an overseas licensee to appoint a person to accept service, not to register an address."
+    },
+    {
+     "text": "For an overseas applicant it is optional, and for an overseas licensee it is compulsory.",
+     "right": true
+    }
+   ],
+   "advice_a": "It is optional at this stage. Appoint someone now anyway, because the appointment will be required as soon as the licence is granted.",
+   "advice_b": "Yes. Appoint a person in Singapore at once to accept notices, directions and orders, and make sure they are passed on the same day.",
+   "law": "Once the Act is in force, an applicant located outside Singapore may appoint a person here to accept service of notices. A licensee located outside Singapore must do so.",
+   "takeaway": "The option to appoint an agent becomes a duty on the day of the grant.",
+   "note": "While you are only applying, the choice is yours. An applicant located outside Singapore may appoint someone here to accept service ({1|Digital Infrastructure Act 2026 s 8(8)}). Once you hold the licence it is no longer a choice, and a licensee located outside Singapore must appoint one ({2|s 10(4)}). Settle on the right person now, and appoint them with the application. Some deadlines run from the day a notice is served, so what matters most is that your agent sends everything on to you the same day.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 8(8)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 10(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M054",
+    "M053",
+    "M055"
+   ],
+   "support": [
+    {
+     "quote": "An applicant which is located outside Singapore may appoint a person in Singapore to accept service of notices and other documents under this Act.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A licensee which is located outside Singapore must appoint a person in Singapore to accept service of notices, directions, orders and other documents under this Act.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Overseas providers must also appoint a person in Singapore to accept service of notices, directions and other documents under the Bill.",
+     "from": "mddi_closing.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-03",
+   "pre": "The Digital Infrastructure Act is in force and no other renewal period has been prescribed. It is 1 March 2031. A company's licence expires on 31 December 2031. The licence is",
+   "a": "a major provider licence",
+   "b": "a data centre licence",
+   "post": ". Is it still in time to apply for renewal?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Major provider licences renew automatically, while data centre licences never do.",
+     "right": false,
+     "why_not": "Neither renews automatically; each needs an application."
+    },
+    {
+     "text": "Renewal is due six months before expiry for one licence and a year before for the other.",
+     "right": true
+    },
+    {
+     "text": "Both are due a year before expiry, but major providers are given a longer grace period.",
+     "right": false,
+     "why_not": "The periods are different; there is no grace period of that kind."
+    }
+   ],
+   "advice_a": "Yes. Apply by the end of June 2031 at the latest, so the licence stays in force while IMDA decides.",
+   "advice_b": "No, the date passed at the end of 2030. Apply now and ask IMDA to shorten the renewal period for you.",
+   "law": "Once in force, the Act will require renewal applications at least 6 months before a major FDI licence expires and at least one year before a DC licence expires, unless another period is prescribed. IMDA may shorten the DC renewal period on application.",
+   "takeaway": "Six months for the major licence, a full year for the data centre licence.",
+   "note": "For a major provider licence you are in time. The Act, not yet in force in 2026, asks for the renewal application at least 6 months before expiry ({1|Digital Infrastructure Act 2026 s 8(2)(d)}), so file before the end of June. For a data centre licence the period is one year ({2|s 24(3)(d)}), and you have missed it. Apply now and ask IMDA to shorten the period, which it may do on terms ({3|s 24(12)}). It matters because only an application made in time keeps the old licence alive until IMDA decides. If you hold both, put two separate dates in the calendar.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 8(2)(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 24(3)(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 24(12)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M059",
+    "M061",
+    "M062",
+    "M060"
+   ],
+   "support": [
+    {
+     "quote": "made not later than 6 months or such other period before the expiry of the licence as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "made not later than one year or such other period before the expiry of the licence as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "by notice abridge the renewal period mentioned in subsection (3)(d)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licence continues in force beyond the expiry date until the date on which the licence is renewed or the application for its renewal is refused",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-04",
+   "pre": "With Part 4 of the Digital Infrastructure Act in force, a licensed company wants to move its data centre business, and the DC licence with it, to",
+   "a": "a sister company in the same group",
+   "b": "an outside buyer",
+   "post": ". Does it need IMDA's written approval to transfer the licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Approval is needed because every sale of a data centre is also a change of its critical IT load.",
+     "right": false,
+     "why_not": "A transfer does not change the load, and that is not why approval is needed."
+    },
+    {
+     "text": "Approval is needed only if the receiving company has never operated a data centre before.",
+     "right": false,
+     "why_not": "The rule applies to any transfer; experience goes to whether IMDA will agree."
+    },
+    {
+     "text": "A licence cannot be transferred to anyone else without approval, and a sister company is someone else.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Get the approval first and make completion conditional on it. The new holder must also be eligible to hold a licence.",
+   "advice_b": null,
+   "law": "Once in force, the Act will make a DC licence non-transferable without IMDA's written approval, and a purported transfer without it void. The licence can go only to a person eligible to be granted one.",
+   "takeaway": "A group reorganisation needs approval just as a sale does.",
+   "note": "Yes, and get it before you complete. Under the Act, which was not yet in force at the end of 2026, a DC licence cannot be transferred to any other person without IMDA's written approval ({1|Digital Infrastructure Act 2026 s 28(1)}). A sister company is another person, so keeping the business in the group does not help. A transfer without approval is void ({2|s 28(2)}), which would leave the new company operating without a licence. The new holder must itself be eligible for one ({3|s 28(4)}). Make approval a condition of the transfer agreement, and move the business and the licence on the same day.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 28(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 28(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 28(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M065",
+    "M066",
+    "M067",
+    "M063",
+    "M064"
+   ],
+   "support": [
+    {
+     "quote": "A DC licence is not transferable to any other person without the written approval of the Authority.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Any purported transfer of a DC licence without the written approval of the Authority is void.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A DC licence may only be transferred to a person which",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A major FDI licence is not transferable to any other person without the written approval of the Authority.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Any purported transfer of a major FDI licence without the written approval of the Authority is void.",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-05",
+   "pre": "With the Digital Infrastructure Act in force, a licensed operator is closing its data centre. It gave IMDA written notice of surrender more than six months ago. IMDA",
+   "a": "has consented to the surrender",
+   "b": "has not replied",
+   "post": ". Can the operator treat the licence as ended?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A surrender takes effect only if IMDA consents to it.",
+     "right": true
+    },
+    {
+     "text": "Silence counts as refusal, and a refused surrender renews the licence for a further year.",
+     "right": false,
+     "why_not": "The Act says neither; it simply requires consent."
+    },
+    {
+     "text": "Notice must be served again every month until the regulator acknowledges it.",
+     "right": false,
+     "why_not": "There is no such step; one notice of the right length is what the Act asks for."
+    }
+   ],
+   "advice_a": "Yes, once any conditions of the consent are met, or from the date IMDA specifies. Keep the consent, and check that no enforcement proceedings are pending.",
+   "advice_b": "No. Keep complying with the licence, including reports and conditions, and press IMDA for its written consent.",
+   "law": "Once in force, the Act will let a licensee surrender a licence by written notice of at least 6 months, or another prescribed period. The surrender takes effect only if IMDA consents, and the consent may carry conditions.",
+   "takeaway": "Notice starts a surrender; consent completes it.",
+   "note": "Giving notice is only half of it. Under the Act, not yet in force at the end of 2026, you surrender a DC licence by written notice of at least 6 months ({1|Digital Infrastructure Act 2026 s 29(1)}), but the surrender takes effect only if IMDA consents ({2|s 29(2)}). If you have the consent, check for conditions, and treat the licence as ended once they are met or on the date IMDA gives. If IMDA has not replied, you are still a licensee. Go on meeting the conditions and filing reports, even if the halls are empty, and press for an answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 29(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 29(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M212",
+    "M213"
+   ],
+   "support": [
+    {
+     "quote": "A licensee may surrender its DC licence by giving to the Authority a written notice of at least 6 months or such other period as may be prescribed.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "(2)  The surrender takes effect only if the Authority consents to the surrender.",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-06",
+   "pre": "With Part 4 in force, a DC licence allows a data centre to operate at a critical IT load of 8 MW. The site is designed for 6 MW, and the operator plans new power equipment that will raise the design to",
+   "a": "8 MW",
+   "b": "9 MW",
+   "post": ". Does it need a change to the licence before it operates at the new level?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any new power equipment needs approval, but IMDA waives it for rises of up to a third.",
+     "right": false,
+     "why_not": "The Act has no such percentage; the licence states the load that is allowed."
+    },
+    {
+     "text": "A licence must be replaced once a site passes 8 MW, because a different Part then applies.",
+     "right": false,
+     "why_not": "The major service threshold is 10 MW, and it does not replace the DC licence."
+    },
+    {
+     "text": "The licence states the critical IT load at which the data centre may be operated.",
+     "right": true
+    }
+   ],
+   "advice_a": "No change to the stated load is needed. Check the other licence conditions, and keep the design records for your annual report.",
+   "advice_b": "Yes. Ask IMDA to raise the stated load first, and do not operate above 8 MW until it has agreed in writing.",
+   "law": "Once in force, the Act will require a DC licence to state the critical IT load at which the data centre may be operated. IMDA may modify licence conditions on application, but the Act does not say how the stated load is raised.",
+   "takeaway": "The megawatts in the licence are a ceiling, not a description.",
+   "note": "Check the licence before you order the equipment. The Act, not yet in force at the end of 2026, requires every DC licence to state the critical IT load at which the data centre may be operated ({1|Digital Infrastructure Act 2026 s 26(2)}). If the new design is 8 MW you stay within it, and no change to that figure is needed. At 9 MW you would exceed it. Ask IMDA to raise the figure first, and do not run higher until it agrees. It can modify licence conditions on your application ({2|s 27(4)}), but whether that covers the stated load is not settled.",
+   "position": "cautious",
+   "open_note": "The Act does not say how the critical IT load stated in a licence is increased. The power to modify covers licence conditions, and the stated load is a separate item.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 26(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr26-#pr26-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 27(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M071",
+    "M072",
+    "M027"
+   ],
+   "support": [
+    {
+     "quote": "must specify the critical IT load at which the data centre may be operated under the licence",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "The Authority may at any time, on the Authority’s own initiative or on the application of a licensee, modify any condition of a DC licence",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means the maximum electrical power capacity for which the data centre is designed to supply electrical power to any information technology and network telecommunications equipment",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-07",
+   "pre": "Part 4 of the Digital Infrastructure Act is in force. A consortium has IMDA's written in-principle support for a DC licence for a company it will form. That company",
+   "a": "has not been formed yet",
+   "b": "has been formed and has adopted the application",
+   "post": ", and no licence has been issued. May it start operating a new data centre?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "In-principle support lasts for six months, and operation may start only in the last of them.",
+     "right": false,
+     "why_not": "The Act gives no such window."
+    },
+    {
+     "text": "In-principle support is not a licence, and only a licence allows operation.",
+     "right": true
+    },
+    {
+     "text": "Only a consortium member that already holds a licence may operate until the company takes over.",
+     "right": false,
+     "why_not": "A licence entitles its holder to operate its own data centre, not the consortium's."
+    }
+   ],
+   "advice_a": "No. Finish forming the company, have it adopt the application and meet any other requirement, and wait for the licence itself.",
+   "advice_b": null,
+   "law": "Once in force, the Act will let IMDA give a consortium in-principle support on conditions, including that the company is formed and adopts the application. The company then becomes the applicant. Operating a data centre still requires a DC licence.",
+   "takeaway": "In-principle support is a promise with conditions, not permission.",
+   "note": "No, not in either case. Under the Act, which was not yet in force at the end of 2026, IMDA can give a consortium in-principle support on condition that the company is formed and takes on the statements made in the application ({1|Digital Infrastructure Act 2026 s 24(6)(b)}). When it has done that, the company becomes the applicant, and it still has no licence. No one may operate a data centre in Singapore without one ({2|s 23(1)}). So forming the company is progress, but it is not permission. Meet every condition in IMDA's letter, wait for the licence, and tie your opening date and customer contracts to the grant.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 24(6)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M058",
+    "M035",
+    "M057"
+   ],
+   "support": [
+    {
+     "quote": "give the applicants written notice of the Authority’s in‑principle support for the grant of a DC licence to the proposed corporation on the condition that",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A consortium of persons that wishes to form a corporation to operate a data centre in Singapore may apply to the Authority for the grant of a DC licence to the proposed corporation",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-08",
+   "pre": "Both Parts of the Digital Infrastructure Act are in force. IMDA finds a fault so serious that it harms the integrity of a company's operations, and wants to change a licence condition the same day. The company holds",
+   "a": "a data centre licence",
+   "b": "only a major provider licence",
+   "post": ". Can IMDA change the condition at once, without waiting for representations?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "IMDA can act at once only against providers of cloud services, because users are at immediate risk.",
+     "right": false,
+     "why_not": "It is the data centre licence that has the power, not the major provider licence."
+    },
+    {
+     "text": "A change on the same day always needs the Minister's certificate, which exists only for data centres.",
+     "right": false,
+     "why_not": "The Minister's emergency certificate is a different power, and it concerns major services."
+    },
+    {
+     "text": "The Act gives a same-day power for data centre licences and has none for major provider licences.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, if it considers prior notice impracticable or undesirable because of the fault. Comply at once, and prepare your response and any request to reconsider.",
+   "advice_b": "Not under that power. Expect a notice and time to respond, but fix the fault now, since IMDA may use a written direction instead.",
+   "law": "Once in force, the Act will let IMDA modify a DC licence condition with immediate effect where it considers prior notice impracticable or undesirable because something so serious harms the integrity of the data centre's operation. Otherwise, acting on its own initiative, it must allow time for representations.",
+   "takeaway": "Only the data centre licence can be changed on the spot.",
+   "note": "If you hold a data centre licence, yes. The Act, not yet in force at the end of 2026, lets IMDA change a condition immediately if it considers prior notice impracticable or undesirable because something so serious harms the integrity of the data centre's operation ({1|Digital Infrastructure Act 2026 s 27(10)}). If you hold only a major provider licence, that power is missing, and IMDA must give notice and time to respond before it changes a condition on its own initiative ({2|s 11(5)}). IMDA can also issue a written direction to secure compliance ({3|s 17(1)}), so put the fault right now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 27(10)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 11(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 17(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M074",
+    "M075",
+    "M143",
+    "M073"
+   ],
+   "support": [
+    {
+     "quote": "because of any act, omission or thing that is of such a serious nature that it adversely affects the integrity of the operation of the data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Before making any modification under subsection (4) on the Authority’s own initiative, the Authority must give notice to the licensee and any other licensee likely to be affected by the modification",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "it is necessary or expedient for ensuring compliance with requirements under this Part relating to the security and resilience of a major foundational digital infrastructure service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "(being not less than 28 days after the date of service of the notice) within which written representations with respect to the proposed modification may be made",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-09",
+   "pre": "A company preparing for a licence under the Digital Infrastructure Act has only one director with any link to Singapore. That director is a Singapore citizen who lives in",
+   "a": "Singapore",
+   "b": "London",
+   "post": ". Does the company meet the condition about its officers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "One officer who is a citizen or permanent resident is enough, wherever that officer lives.",
+     "right": true
+    },
+    {
+     "text": "Every company must already have a resident director, so the licence adds no condition.",
+     "right": false,
+     "why_not": "The Act sets its own condition, and it can be met in more than one way."
+    },
+    {
+     "text": "The condition is met by the company's registered office, not by any person.",
+     "right": false,
+     "why_not": "The registered office is a separate condition; both must be met."
+    }
+   ],
+   "advice_a": "Yes. Name that director in the application, and appoint a second qualifying officer so the condition does not hang on one person.",
+   "advice_b": null,
+   "law": "Once in force, the Act will require at least one officer of the applicant to be a citizen or permanent resident, or ordinarily resident in Singapore, or in a prescribed class. An officer is a director or other person responsible for management.",
+   "takeaway": "Citizenship, permanent residence or ordinary residence: any one will do.",
+   "note": "Yes, that director is enough for this condition. The Act is not yet in force, but it will require at least one of your officers to be a citizen or permanent resident of Singapore, or to be ordinarily resident here ({1|Digital Infrastructure Act 2026 s 9(3)(c)}). These are alternatives, so a citizen who lives in London qualifies. The same rule applies to a DC licence ({2|s 25(6)}). You do depend on one person, though, and a resignation could leave you short at renewal, so appoint a second officer who qualifies.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 9(3)(c)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 25(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr25-#pr25-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M052",
+    "M056",
+    "M050"
+   ],
+   "support": [
+    {
+     "quote": "is a citizen of Singapore or permanent resident of Singapore;",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "In addition, the Authority must not grant or renew a DC licence unless",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "In addition, the Authority must not grant or renew a major FDI licence unless",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-licence-10",
+   "pre": "With Part 4 in force, IMDA approves the transfer of a DC licence to a buyer. It then looks into breaches from before the transfer. The sale agreement",
+   "a": "says the buyer takes on all past liabilities",
+   "b": "says nothing about past liabilities",
+   "post": ". Does the seller remain exposed to IMDA for its own breaches?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "IMDA's approval of a transfer always lists the breaches it reserves, so the agreement adds nothing.",
+     "right": false,
+     "why_not": "The Act does not require such a list; the liability remains by the Act itself."
+    },
+    {
+     "text": "The seller is exposed only until the buyer files its first annual report.",
+     "right": false,
+     "why_not": "There is no such cut-off."
+    },
+    {
+     "text": "The Act keeps the original licensee's liability in place, whatever the parties agree between themselves.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Keep your records, deal with IMDA yourself, and treat any recovery from the buyer as a separate matter between the two of you.",
+   "advice_b": null,
+   "law": "Once in force, the Act will provide that the transfer of a DC licence does not affect any criminal or civil liability incurred by the original licensee.",
+   "takeaway": "You can sell the licence; you cannot sell your past breaches.",
+   "note": "Yes, you remain exposed. The Act, not yet in force at the end of 2026, says that transferring a DC licence does not affect any criminal or civil liability the original licensee has already incurred ({1|Digital Infrastructure Act 2026 s 28(7)}). A clause in which the buyer takes on past liabilities works between the two of you. It may let you recover money from the buyer, but it does not bind IMDA. So keep the compliance records for the period you ran the site, do not hand over the only copies, and make sure the agreement gives you access to people and documents if IMDA asks questions later.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 28(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M068",
+    "M065"
+   ],
+   "support": [
+    {
+     "quote": "The transfer of a DC licence does not affect any criminal or civil liability incurred by the original licensee.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A DC licence is not transferable to any other person without the written approval of the Authority.",
+     "from": "dia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

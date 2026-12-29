@@ -1,0 +1,516 @@
+{
+ "topic": "ownership",
+ "title": "Who owns it first",
+ "blurb": "Staff, freelancers and commissioned work, on either side of 21 November 2021.",
+ "questions": [
+  {
+   "id": "copyright-ownership-01",
+   "pre": "In 2025 a start-up hired a freelance designer to create its logo. The contract does not mention copyright. The designer has handed over the source files, and the start-up, which believes that it owns the copyright, has paid",
+   "a": "half of the agreed fee",
+   "b": "the whole of the agreed fee",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Paying for a freelancer's work, even in full, does not give the client the copyright.",
+     "right": true
+    },
+    {
+     "text": "Freelancers always keep the copyright in what they create, and no contract can change that.",
+     "right": false,
+     "why_not": "A written agreement can make the client the first owner, and a signed assignment can transfer the copyright."
+    },
+    {
+     "text": "The client would own the logo only if the contract had called it a work made for hire.",
+     "right": false,
+     "why_not": "The Act does not use that label. A written agreement or signed assignment that gives the client the copyright is what counts."
+    }
+   ],
+   "advice_a": "Get a written assignment of the copyright, signed by the designer, before you build the brand on the logo.",
+   "advice_b": null,
+   "law": "The author is the first owner of copyright in a work that is not made by an employee. For agreements made on or after 21 November 2021, only a written agreement can show a contrary intention. An assignment is valid only if it is written and signed by or on behalf of the assignor.",
+   "takeaway": "Paying for a logo does not transfer its copyright. A signed assignment does.",
+   "note": "You do not own the copyright yet, even if you have paid in full. The person who creates a work owns the copyright first ({1|section 133(1)}), and your designer is a freelancer, not your employee. Since 21 November 2021 only a written agreement can change that starting point ({2|section 133(3)}), and yours does not mention copyright. Ask the designer to sign a written assignment now ({3|section 138}). Do it before you spend money on signs, packaging and advertising.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 133(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P008",
+    "P009",
+    "P019"
+   ],
+   "support": [
+    {
+     "quote": "in the case of an authorial work — subject to subsection (2), the author",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any written agreement made on or after 21 November 2021 by the person who would otherwise be the first owner",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-ownership-02",
+   "pre": "A hotel paid a freelance photographer to take photos of its rooms in January 2022. No document mentions copyright. The hotel now wants to license the photos to a travel site. It had made the agreement with the photographer on",
+   "a": "1 November 2021",
+   "b": "1 December 2021",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The old law did not allow a photographer to own copyright, and the new law does.",
+     "right": false,
+     "why_not": "A photographer could own copyright under the old law too, for example if the parties agreed to that."
+    },
+    {
+     "text": "The rule that a client owns commissioned photos covers only agreements made before 21 November 2021.",
+     "right": true
+    },
+    {
+     "text": "Since the law changed, a client has had no right to use photos that it paid for.",
+     "right": false,
+     "why_not": "The client may have permission to use them, and a written agreement can give it the copyright."
+    }
+   ],
+   "advice_a": "License the photos yourself, because the hotel owns the copyright. First check whether you told the photographer of a particular purpose. If you did, the photographer can object to other uses.",
+   "advice_b": "Do not license the photos yet. The photographer owns the copyright, so get a signed assignment or a licence that covers the travel site.",
+   "law": "A client is the first owner of commissioned photographs if it agreed to pay for them before 21 November 2021, whenever they are taken, unless the parties agreed otherwise. For later agreements the photographer is the first owner, unless a written agreement shows a contrary intention.",
+   "takeaway": "For commissioned photos, look for the date of the agreement.",
+   "note": "The answer turns on when you made the agreement, not on when the photos were taken. For an agreement made before 21 November 2021, the paying client is the first owner of commissioned photos ({1|section 135(1)} and {2|section 135(3)}). If you agreed on 1 November 2021, you can license them. If you had told the photographer of a particular purpose, though, the photographer can object to other uses ({3|section 135(4)}). If you agreed on 1 December 2021, the photographer owns the copyright ({4|section 133(1)}). In that case, get a signed assignment or a licence that covers the travel site first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 135(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 135(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 135(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P014",
+    "P016",
+    "P017",
+    "P008",
+    "P015",
+    "P009"
+   ],
+   "support": [
+    {
+     "quote": "pursuant to the agreement, X does any of the following (whether before, on or after 21 November 2021): (i) takes a photograph; (ii) paints or draws a portrait; (iii) makes an engraving",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Y is the first owner of any copyright in the commissioned work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "that purpose must be communicated to X and X is entitled to restrain the doing, otherwise than for that particular purpose, of any act comprised in the copyright in the commissioned work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "in the case of an authorial work — subject to subsection (2), the author",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "one party (X) entered into an agreement with another party (Y) before 21 November 2021",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any written agreement made on or after 21 November 2021 by the person who would otherwise be the first owner",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-ownership-03",
+   "pre": "In 2020 a restaurant hired a freelance photographer, for a fee, to photograph its new outlet. As part of the deal, they agreed that the photographer would keep the copyright. They agreed on that point",
+   "a": "over the telephone",
+   "b": "in a signed letter",
+   "post": ". The restaurant now wants to license the photos to a food delivery app.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Before 21 November 2021, an agreement about who first owns the copyright did not need writing.",
+     "right": true
+    },
+    {
+     "text": "The photographer owns the photographs only because delivery took place after the fee was agreed.",
+     "right": false,
+     "why_not": "Neither the fee nor delivery decides this. Their agreement about copyright does."
+    },
+    {
+     "text": "A photographer always keeps the copyright in photographs that are taken for a client.",
+     "right": false,
+     "why_not": "For agreements made before 21 November 2021, the client is the first owner unless the parties agreed otherwise."
+    }
+   ],
+   "advice_a": "Do not license the photos. The photographer owns the copyright, so ask for a licence that covers the delivery app, or for a signed assignment.",
+   "advice_b": null,
+   "law": "Where an agreement to pay for photographs was made before 21 November 2021, the client is the first owner of the copyright, unless the parties intended otherwise. Any agreement between them made before that date can show this. Only for later agreements must it be in writing.",
+   "takeaway": "Before 21 November 2021, a spoken agreement could settle who owned the copyright first.",
+   "note": "You cannot license the photos, because the photographer owns the copyright. For a commission agreed before 21 November 2021, the paying client would normally be the first owner ({1|section 135(3)}). That gives way if the two of you agreed otherwise. For an agreement made before that date, any agreement is enough ({2|section 135(6)}), so a telephone conversation counts as much as a signed letter. A call may be harder to prove, but it is still an agreement. Ask the photographer for a licence that covers the delivery app, or for a signed assignment ({3|section 138}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 135(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 135(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P016",
+    "P018",
+    "P019",
+    "P015"
+   ],
+   "support": [
+    {
+     "quote": "Y is the first owner of any copyright in the commissioned work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any agreement made between X and Y before 21 November 2021.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "one party (X) entered into an agreement with another party (Y) before 21 November 2021",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-ownership-04",
+   "pre": "In 2020 a restaurant paid a freelance artist, under a one-page contract that does not mention copyright, to produce pictures of its dishes. The restaurant now wants to sell the copyright in the pictures. They are",
+   "a": "photographs",
+   "b": "pencil drawings",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The restaurant owns the photographs because a photographer adds nothing creative to a dish.",
+     "right": false,
+     "why_not": "Ownership follows the Act's rule for commissioned photographs, not a view about creativity."
+    },
+    {
+     "text": "The old commission rule covers all photographs, but among drawings only portraits.",
+     "right": true
+    },
+    {
+     "text": "Drawings have weaker protection than photographs, so nobody owns copyright in them that can be sold.",
+     "right": false,
+     "why_not": "Drawings are artistic works, and their copyright can be assigned like any other."
+    }
+   ],
+   "advice_a": "Sign the assignment to the buyer yourself, because the restaurant is the first owner. Tell the buyer of any particular purpose that you gave the artist, who can object to other uses.",
+   "advice_b": "Do not sell the copyright yet. Treat the artist as the owner and get a signed assignment first.",
+   "law": "A client who agreed to pay before 21 November 2021 first owns commissioned photographs, portraits, engravings, sound recordings and films. For the first three, the maker can object to uses outside a purpose that the client communicated. Other commissioned works belong to their author. Both rules give way to contrary agreement.",
+   "takeaway": "The old commission rule has a short list. Most drawings are not on it.",
+   "note": "You can sell the copyright in the photographs, but not yet in the drawings. For a commission agreed before 21 November 2021, the client is the first owner of photographs ({1|section 135(1)}). The same rule covers a drawing only if it is a portrait. The Court of Appeal's provisional view is that a portrait means a likeness of a person ({2|Singsung at [103]}). That is not settled, so treat the artist as owner of the drawings ({3|section 133(1)}) and get a signed assignment before you sell. For the photographs, tell the buyer of any particular purpose that you gave the artist, who can object to other uses ({4|section 135(4)}).",
+   "position": "cautious",
+   "open_note": "The Court of Appeal has given only a provisional view, under the earlier Act, that a portrait means a likeness of a person.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 135(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    },
+    {
+     "label": "Singsung [2016] SGCA 33 at [103]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 135(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P014",
+    "P148",
+    "P008",
+    "P017",
+    "P016",
+    "P019"
+   ],
+   "support": [
+    {
+     "quote": "pursuant to the agreement, X does any of the following (whether before, on or after 21 November 2021): (i) takes a photograph; (ii) paints or draws a portrait; (iii) makes an engraving",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the word “portrait” is generally understood to mean a likeness of a person, especially of a face",
+     "from": "2016_SGCA_33.txt"
+    },
+    {
+     "quote": "in the case of an authorial work — subject to subsection (2), the author",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "that purpose must be communicated to X and X is entitled to restrain the doing, otherwise than for that particular purpose, of any act comprised in the copyright in the commissioned work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Y is the first owner of any copyright in the commissioned work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-ownership-05",
+   "pre": "An engineer will write a training manual as part of her job. In 2025, before she began writing, she and her employer agreed that she would own the copyright. The company now wants to license the manual to a customer. The agreement was made",
+   "a": "on a video call",
+   "b": "in a letter that both signed",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An agreement made on a call is never binding, because every contract needs a signature.",
+     "right": false,
+     "why_not": "Many contracts need no signature. The Act requires writing for this particular purpose."
+    },
+    {
+     "text": "The letter meant that she wrote the manual outside her employment, and the call did not.",
+     "right": false,
+     "why_not": "She wrote it as part of her job either way. The written agreement about ownership is what matters."
+    },
+    {
+     "text": "Only a written agreement can now displace the employer as first owner.",
+     "right": true
+    }
+   ],
+   "advice_a": "The company is still the first owner. Before it licenses the manual, settle the spoken promise with the engineer and record in writing what you both now intend.",
+   "advice_b": "Do not license the manual without the engineer's permission. The letter makes her the first owner of the copyright.",
+   "law": "The employer is the first owner of copyright in a work that an employee makes in the course of a contract of service. A contrary intention counts only if it is in a written agreement between them, where the agreement was made on or after 21 November 2021.",
+   "takeaway": "Between employer and employee, only writing changes who owns copyright first.",
+   "note": "Whether you need her permission turns on whether the agreement was in writing. The Act makes an employer the first owner of what its staff create in the course of their employment ({1|section 134(3)}). For an agreement made on or after 21 November 2021, only a written one can change that ({2|section 134(5)}). If you agreed only on a video call, the company is still the first owner. You did make her a promise, though, so settle it with her in writing before you license the manual. If you both signed a letter, she owns the copyright, so ask her for permission.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 134(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 134(5)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P010",
+    "P013"
+   ],
+   "support": [
+    {
+     "quote": "the employer is the first owner of any copyright in the relevant work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any written agreement made between the employer and the employee on or after 21 November 2021",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-ownership-06",
+   "pre": "A publisher wants to include a staff writer's work in a book that it will sell. She wrote it as an employee, and no agreement deals with copyright. She wrote it for",
+   "a": "the publisher's monthly magazine",
+   "b": "the publisher's customer service handbook",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Creative writing belongs to the employee who wrote it, while business documents belong to the employer.",
+     "right": false,
+     "why_not": "The test is whether the work was made in the course of employment, with a special rule for periodicals."
+    },
+    {
+     "text": "Magazine articles always belong to the writer, so the publisher had no rights in them.",
+     "right": false,
+     "why_not": "The employer does first own the copyright so far as it relates to publishing the work in a periodical."
+    },
+    {
+     "text": "For work written for a magazine, the employer first owns only the right to publish it in periodicals.",
+     "right": true
+    }
+   ],
+   "advice_a": "Get the writer's written permission or a signed assignment before you put the article in the book.",
+   "advice_b": "Go ahead without the writer's permission. The publisher is the first owner of the whole copyright in the handbook.",
+   "law": "An employer first owns copyright in works made in the course of a contract of service. If the employer owns a periodical and a literary, dramatic or artistic work is made for a periodical, it first owns only the right to publish the work in periodicals and copy it for that. A written agreement can change this.",
+   "takeaway": "Magazine staff keep the book rights unless a written agreement says otherwise.",
+   "note": "You need the writer's permission for the magazine article, but not for the handbook. An employer normally owns the copyright in what its staff write for work ({1|section 134(3)}). There is a special rule for work written for a newspaper, magazine or similar periodical. The employer first owns the copyright only for publishing the work in a periodical ({2|section 134(4)}), and the employee owns the rest ({3|section 134(4)(d)(ii)}). A book is outside your share. If you often reuse articles, put a written agreement in place with your staff writers.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 134(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 134(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 134(4)(d)(ii)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P010",
+    "P011",
+    "P012",
+    "P013"
+   ],
+   "support": [
+    {
+     "quote": "the employer is the first owner of any copyright in the relevant work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the employer is the first owner of any copyright in the work only to the extent that the copyright relates to — (A) publishing the work in any periodical",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the employee is otherwise the first owner of any copyright in the work",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any written agreement made between the employer and the employee on or after 21 November 2021",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-ownership-07",
+   "pre": "A founder wrote an app before setting up the company that now sells it. No document deals with copyright in the code. An investor asks the company whether it owns the code. The founder is now the company's",
+   "a": "sole director and only shareholder",
+   "b": "part-time adviser, with no shares",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A company never owns software that was written by one of its own directors, advisers or shareholders.",
+     "right": false,
+     "why_not": "It can own the software, if the person wrote it as an employee in the course of work or has assigned it."
+    },
+    {
+     "text": "Code written before the company existed belongs to its author until there is a signed transfer.",
+     "right": true
+    },
+    {
+     "text": "The company owns only what it has recorded as an asset in its accounts.",
+     "right": false,
+     "why_not": "An accounting entry does not transfer copyright. A signed written assignment does."
+    }
+   ],
+   "advice_a": "Tell the investor that the company does not own the code yet, and have the founder sign a written assignment to the company.",
+   "advice_b": null,
+   "law": "The author is the first owner of copyright in a work, unless it was made in the course of a contract of service. An assignment of copyright is valid only if it is written and signed by or on behalf of the assignor. A computer program is a literary work.",
+   "takeaway": "Owning the company is not the same as the company owning the code.",
+   "note": "Tell the investor that the company does not own the code yet. The founder wrote it before the company existed, so it was not work done as the company's employee. The author is the first owner ({1|section 133(1)}), and nothing has transferred the copyright since. It makes no difference whether the founder owns every share or none, because the company does not own something just because its shareholder does. The fix is simple. Have the founder sign a written assignment to the company ({2|section 138}) before the investment completes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P008",
+    "P019",
+    "P010",
+    "P002"
+   ],
+   "support": [
+    {
+     "quote": "in the case of an authorial work — subject to subsection (2), the author",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the employer is the first owner of any copyright in the relevant work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A “literary work” includes — (a) a compilation in any form; and (b) a computer program.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  }
+ ]
+}

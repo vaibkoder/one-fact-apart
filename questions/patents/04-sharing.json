@@ -1,0 +1,374 @@
+{
+ "topic": "sharing",
+ "title": "Sharing a patent",
+ "blurb": "What each co-owner may do alone, and what needs everyone's consent.",
+ "questions": [
+  {
+   "id": "patents-sharing-01",
+   "pre": "Two companies own a Singapore patent jointly, with no agreement about its use. One of them, without asking the other, wants to",
+   "a": "make and sell the product itself",
+   "b": "license a manufacturer to make and sell the product",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Each owner may work the invention itself, but may license it only with the other's consent.",
+     "right": true
+    },
+    {
+     "text": "A licence has to be registered before it is granted, while an owner's own use does not.",
+     "right": false,
+     "why_not": "Registration comes after the grant. What is missing here is the other owner's consent."
+    },
+    {
+     "text": "A licence gives away part of the other owner's half, while making the product uses only one's own half.",
+     "right": false,
+     "why_not": "Neither act divides the patent. The Act requires consent for any licence."
+    }
+   ],
+   "advice_a": "Tell it that it may go ahead. It needs no consent and need not account to the other owner for what it earns.",
+   "advice_b": "Get the other owner's consent, in writing, before granting the licence. Without it the licence should not be granted.",
+   "law": "Unless they have agreed otherwise, each co-owner may work the invention for its own benefit, without the consent of the others and without accounting to them. A co-owner may not grant a licence without the others' consent.",
+   "takeaway": "Use it yourself freely. Let others use it only with consent.",
+   "note": "You may make and sell the product yourself without asking the other owner. Unless you have agreed otherwise, each co-owner may work the invention for its own benefit and need not account to the others ({1|Patents Act s 46(2)}). Licensing a manufacturer is different. You may not grant a licence under the patent without the other owner's consent ({2|s 46(3)}), so get that in writing first. A short agreement between the two of you would be better still, because these rules apply only where you have not agreed something else.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 46(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr46-#pr46-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 46(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr46-#pr46-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V060",
+    "V061"
+   ],
+   "support": [
+    {
+     "quote": "for the person’s own benefit and without the consent of or the need to account to the other or others",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "one of them may not without the consent of the other or others grant a licence under the patent or assign or mortgage a share in the patent.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-sharing-02",
+   "pre": "Two companies own a Singapore patent jointly, with no agreement about its use. Only one of them has made and sold the product. Its profit so far is",
+   "a": "$20,000",
+   "b": "$12 million",
+   "post": ", and the other owner is asking for half. The seller asks for advice.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The other owner gave up its share of the patent by not using the invention.",
+     "right": false,
+     "why_not": "It still owns its share. It simply has no right to an account of the seller's profit."
+    },
+    {
+     "text": "Profits are shared only between co-owners who hold unequal shares.",
+     "right": false,
+     "why_not": "The Act contains no such rule. Without an agreement, no co-owner has to account, whatever the shares."
+    },
+    {
+     "text": "Without an agreement, a co-owner need not account.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell the seller that it does not have to share the profit. If the two want a different arrangement for the future, record it in a written agreement.",
+   "advice_b": null,
+   "law": "Unless they have agreed otherwise, each co-owner may do acts that would otherwise infringe the patent, for its own benefit, without the consent of the others and without needing to account to them.",
+   "takeaway": "Without an agreement, a co-owner keeps what it earns.",
+   "note": "You can keep the profit, whether it is $20,000 or $12 million. Where co-owners have made no agreement, each may work the invention for its own benefit, without the other's consent and without accounting to it ({1|Patents Act s 46(2)}). The size of the profit does not change that. The other owner has the same freedom to make and sell the product. If you want to share profits, or to divide markets or costs in some other way, write it down, because the rule gives way to an agreement between you. Settle this before one of you invests more.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 46(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr46-#pr46-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V060"
+   ],
+   "support": [
+    {
+     "quote": "for the person’s own benefit and without the consent of or the need to account to the other or others",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-sharing-03",
+   "pre": "Two companies own a Singapore patent jointly, with no agreement about disputes. One of them wants to sue an infringer now. The other does not want to be involved, and",
+   "a": "has said so in writing",
+   "b": "has not answered any message",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An owner who will not take part gives up its rights for the purposes of the claim.",
+     "right": false,
+     "why_not": "It keeps its rights, and it must still be made a party."
+    },
+    {
+     "text": "One owner may sue if it makes the other a party.",
+     "right": true
+    },
+    {
+     "text": "The right to sue belongs only to the owner that made the application.",
+     "right": false,
+     "why_not": "Any joint owner may sue, whichever of them applied."
+    }
+   ],
+   "advice_a": "Tell it that it may sue without the other owner's agreement, but that it must make the other owner a party. If necessary, name it as a defendant.",
+   "advice_b": null,
+   "law": "One joint owner may bring infringement proceedings without the agreement of the others, but only if the others are made parties. A co-owner joined as a defendant is not liable for costs unless it gives notice and takes part in the proceedings.",
+   "takeaway": "You do not need your co-owner's consent to sue, but you do need it in the case.",
+   "note": "You can sue now, but you cannot leave the other owner out of the case. One joint owner may bring a claim without the agreement of the other, provided that the other is made a party ({1|Patents Act s 73(2)}). So neither a written refusal nor silence stops you. If it will not join you as a claimant, name it as a defendant. Tell it why you are doing so. As a defendant it is not liable for costs, unless it files notice that it will or will not contest and takes part in the proceedings.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 73(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr73-#pr73-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V064",
+    "V076"
+   ],
+   "support": [
+    {
+     "quote": "may without the concurrence of the others bring proceedings in respect of an act alleged to infringe the patent, but must not do so unless the others are made parties to the proceedings;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "but any of the others if made a defendant shall not be liable for any costs or expenses unless the defendant files and serves a notice of intention to contest or not contest and takes part in the proceedings.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-sharing-04",
+   "pre": "A retailer stocks a patented lamp. The patent has two owners, with no agreement between them. One owner now objects to the sales. The retailer bought its stock from",
+   "a": "the other owner",
+   "b": "a factory that the other owner licensed without asking",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A retailer is protected only when it buys from someone named on the patent register.",
+     "right": false,
+     "why_not": "The register is not the test. The question is whether an owner sold the goods, or both owners agreed to the licence."
+    },
+    {
+     "text": "Goods sold by either owner may be resold, but a licence granted without the other's consent does not protect the factory's customers.",
+     "right": true
+    },
+    {
+     "text": "An objection comes too late against an owner's goods but in time against a factory's.",
+     "right": false,
+     "why_not": "Timing is not the point. An owner's sale frees the goods from the start."
+    }
+   ],
+   "advice_a": "Tell the retailer that it may go on selling. Goods sold by one co-owner may be resold as if a sole owner had sold them. Keep the invoices.",
+   "advice_b": "Tell the retailer to stop selling the factory's lamps, and to buy no more unless the objecting owner consents. Check the purchase terms for a claim against the factory.",
+   "law": "A buyer from one co-owner may deal with the product as if a sole registered owner had sold it. Unless they have agreed otherwise, a co-owner may not grant a licence without the consent of the others.",
+   "takeaway": "Buying from one owner is safe. Buying from its lone licensee may not be.",
+   "note": "Look at who sold you the lamps. If it was the other owner, you can carry on, because goods sold by one co-owner may be resold as if a sole owner had sold them ({1|Patents Act s 46(5)}). Keep your invoices as proof. If it was the factory, stop. One owner could not license it without the other's consent, unless the two had agreed otherwise ({2|s 46(3)}), and nobody asked. The owner who objects may treat your sales as infringement ({3|s 66(1)}). Buy no more unless that owner consents, and check whether you can claim against the factory.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 46(5)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr46-#pr46-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 46(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr46-#pr46-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 66(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr66-#pr66-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V063",
+    "V061",
+    "V101"
+   ],
+   "support": [
+    {
+     "quote": "are entitled to deal with the product in the same way as if it had been disposed of by a sole registered proprietor.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "one of them may not without the consent of the other or others grant a licence under the patent or assign or mortgage a share in the patent.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the person makes, disposes of, offers to dispose of, uses or imports the product or keeps it whether for disposal or otherwise;",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-sharing-05",
+   "pre": "Two companies jointly own a Singapore patent application, with no agreement about transfers. One of them wants to transfer its share to",
+   "a": "an unrelated buyer",
+   "b": "its own wholly owned subsidiary",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The need for consent has no exception for group companies.",
+     "right": true
+    },
+    {
+     "text": "The other owner has the right to buy any share before it is transferred.",
+     "right": false,
+     "why_not": "The Act lets the other owner withhold consent. It gives no right to buy."
+    },
+    {
+     "text": "Consent is needed only while the application is pending, as it is here.",
+     "right": false,
+     "why_not": "The same rule applies after grant."
+    }
+   ],
+   "advice_a": "Get the other owner's consent before the transfer. Then use a written assignment signed by the company giving up its share.",
+   "advice_b": null,
+   "law": "Unless they have agreed otherwise, a co-owner may not assign or mortgage its share without the others' consent. The rule applies to a pending application as well as to a granted patent. It has no exception for group companies.",
+   "takeaway": "A transfer inside the group still needs the co-owner's consent.",
+   "note": "You need the other owner's consent, even to move your share to your own subsidiary. Unless you have agreed otherwise, one co-owner may not assign or mortgage its share without the consent of the others ({1|Patents Act s 46(3)}). Group companies are not treated differently, and the rule covers an application that is still pending ({2|s 46(7)}). Once you have consent, put the transfer in writing and have your company sign or seal it, because otherwise it is void ({3|s 41(6)}). If you expect to reorganise the group again, ask for a standing consent now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 46(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr46-#pr46-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 46(7)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr46-#pr46-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 41(6)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr41-#pr41-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V061",
+    "V062",
+    "V091"
+   ],
+   "support": [
+    {
+     "quote": "one of them may not without the consent of the other or others grant a licence under the patent or assign or mortgage a share in the patent.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "This section has effect in relation to an application for a patent which is filed as it has effect in relation to a patent",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "shall be void unless it is in writing and is signed by or on behalf of the assignor or mortgagor",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-sharing-06",
+   "pre": "A Singapore patent was granted to one company alone, 30 months ago. A former partner can now prove that its own engineer supplied half of the core idea. When the patent was granted, the company",
+   "a": "honestly believed that it alone was entitled",
+   "b": "knew that the engineer was a joint inventor and said nothing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "After two years, a claim to share a patent can be made only against an owner that lied to IPOS about who the inventor was.",
+     "right": false,
+     "why_not": "The test is what the registered owner knew, not what it told IPOS."
+    },
+    {
+     "text": "Keeping quiet about a joint inventor makes the patent void, so nothing is left to be claimed.",
+     "right": false,
+     "why_not": "The patent is not automatically void. The partner may claim to be a joint owner."
+    },
+    {
+     "text": "After two years, the claim survives only if the registered owner knew at grant that it was not solely entitled.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell the partner that a claim to a share in the patent is probably out of time. More than two years have passed since grant, and the owner did not know of the problem.",
+   "advice_b": "Tell the partner that it can still claim. Collect evidence of what the company knew when the patent was granted, and start entitlement proceedings promptly.",
+   "law": "More than two years after grant, the court may not decide whether a patent went to someone not entitled, unless a registered owner knew, at grant or when it acquired the patent, that it was not entitled alone. The Court of Appeal requires actual knowledge, which includes wilful blindness. That the owner ought to have known is not enough.",
+   "takeaway": "After two years, a claim to ownership turns on what the owner actually knew.",
+   "note": "More than two years have passed since grant, so your claim depends on what the company knew then. After two years, the court may decide the point only if a registered owner knew at grant that it was not entitled ({1|Patents Act s 47(9)}). It must actually have known, or deliberately shut its eyes, and it is not enough that it ought to have known ({2|Cicada Cube v NUH [2018] SGCA 52 at [55]}; {4|at [56]}). Knowing that it was not solely entitled is sufficient ({3|at [57]}). So if it knew that your engineer was a joint inventor, collect the evidence and start now. If it honestly believed that it alone was entitled, you are probably too late.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 47(9)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr47-#pr47-",
+     "kind": "act"
+    },
+    {
+     "label": "Cicada Cube v NUH [2018] SGCA 52 at [55]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGCA_52",
+     "kind": "case"
+    },
+    {
+     "label": "Cicada Cube v NUH [2018] SGCA 52 at [57]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGCA_52",
+     "kind": "case"
+    },
+    {
+     "label": "Cicada Cube v NUH [2018] SGCA 52 at [56]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGCA_52",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V059",
+    "V054",
+    "V056",
+    "V055"
+   ],
+   "support": [
+    {
+     "quote": "commenced or made after the end of the period of 2 years beginning with the date of the grant of the patent, unless it is shown that any person registered as a proprietor of the patent knew at the time of the grant",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the proprietor must have actually known that it was not entitled to the patent and it is not enough that it ought to have known",
+     "from": "2018_SGCA_52.txt"
+    },
+    {
+     "quote": "it suffices if the applicant can prove that the proprietor knew that it was not solely entitled to the patent.",
+     "from": "2018_SGCA_52.txt"
+    },
+    {
+     "quote": "One exception is where the proprietor was wilfully blind, which would be deemed to constitute actual knowledge of his non-entitlement",
+     "from": "2018_SGCA_52.txt"
+    }
+   ]
+  }
+ ]
+}

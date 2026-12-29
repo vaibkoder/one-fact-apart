@@ -1,0 +1,409 @@
+{
+ "topic": "credit",
+ "title": "Naming the author",
+ "blurb": "The author's right to be identified, and what does and does not switch it off.",
+ "questions": [
+  {
+   "id": "copyright-credit-01",
+   "pre": "A restaurant shows an artist's 2024 drawing on its website without naming the artist. The two have never discussed whether the artist would be named. In their signed contract of 2025, the artist",
+   "a": "licensed the drawing to the restaurant",
+   "b": "assigned the copyright in the drawing to the restaurant",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The artist can insist on being named only if the contract gives that right.",
+     "right": false,
+     "why_not": "The right comes from the Act. The contract matters only if the artist consented or waived the right."
+    },
+    {
+     "text": "The right to be named is personal to the artist and stays with the artist, whoever holds the copyright.",
+     "right": true
+    },
+    {
+     "text": "Artists must be named only where the work is offered for sale, and a website is not a sale.",
+     "right": false,
+     "why_not": "An artistic work also calls for the artist's name when it is published or shown to the public online."
+    }
+   ],
+   "advice_a": "Name the artist clearly beside the drawing, unless the artist agrees otherwise.",
+   "advice_b": null,
+   "law": "The author of an artistic work must be identified when it is published or communicated to the public. The identification must be clear and reasonably prominent. This moral right is separate from copyright and cannot be assigned. The author may consent to its not being followed, or may waive it.",
+   "takeaway": "Buying the copyright does not buy the right to leave out the name.",
+   "note": "Put the artist's name beside the drawing, even if you now own the copyright. Whoever publishes a drawing or shows it to the public online must identify the artist ({1|section 372(3)}). The name must be clear and reasonably prominent ({2|section 373(4)}). This right is personal to the artist and cannot be assigned ({3|section 386}), so it did not pass to you with the copyright. If you want to leave the name out, ask the artist to agree.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 372(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr372-#pr372-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 373(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr373-#pr373-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 386",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr386-#pr386-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P083",
+    "P085",
+    "P093",
+    "P082",
+    "P090"
+   ],
+   "support": [
+    {
+     "quote": "A person must identify the author of an artistic work whenever the person — (a) publishes the work",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "In every case, the identification must be clear and reasonably prominent.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An author’s moral rights are — (a) personal to him or her; and (b) not assignable.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the author of an authorial work has the moral right to be so identified",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the moral rights of an author are not infringed by any act or omission to which the author consented (whether in writing or otherwise).",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-credit-02",
+   "pre": "A company will publish an illustrator's new drawing in its 2026 annual report. Its designer wants to leave out her name. She agreed that this report could omit it",
+   "a": "on a telephone call, which the company noted",
+   "b": "in a letter that she signed",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Illustrators have a right to be named only on the original drawing, not on printed copies.",
+     "right": false,
+     "why_not": "The right applies when the drawing is published."
+    },
+    {
+     "text": "An author's consent to being left out counts, whether or not it is in writing.",
+     "right": true
+    },
+    {
+     "text": "An annual report is a business document, so the pictures in it need no credit.",
+     "right": false,
+     "why_not": "There is no exception for business documents. Her consent is what matters."
+    }
+   ],
+   "advice_a": "Go ahead without her name in this report. Keep the record of what she agreed to, and ask again before any other use.",
+   "advice_b": null,
+   "law": "Moral rights are not infringed by an act to which the author consented, whether in writing or otherwise. A formal waiver is different. It must be written and signed by the author, and it can cover future works and all her moral rights.",
+   "takeaway": "Consent can be spoken. A formal waiver must be written and signed.",
+   "note": "You can leave her name out of this report. An author's moral rights are not infringed by something that she consented to, whether in writing or otherwise ({1|section 382(1)}). Her agreement on the telephone is therefore enough for this use, as long as you can show what she said. It covers only what she agreed to. If you expect to use her work more widely without her name, ask for a formal waiver, which must be written and signed ({2|section 382(3)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 382(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr382-#pr382-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 382(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr382-#pr382-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P090",
+    "P091",
+    "P083"
+   ],
+   "support": [
+    {
+     "quote": "the moral rights of an author are not infringed by any act or omission to which the author consented (whether in writing or otherwise).",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A formal waiver is valid only if it is — (a) made in writing; and (b) signed by the author.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A person must identify the author of an artistic work whenever the person — (a) publishes the work",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-credit-03",
+   "pre": "A gallery shop sells prints of a painter's work under a licence that allows it to change the image. Its staff removed two figures from one painting without the painter's involvement. The prints, which name the painter, describe the image as",
+   "a": "'altered by the gallery'",
+   "b": "the painter's original image",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Moral rights attach only to originals, so a print that is labelled as altered has none.",
+     "right": false,
+     "why_not": "The right covers altered copies as well as the original."
+    },
+    {
+     "text": "An author can object to an altered copy being passed off as unaltered, even if the alteration itself was allowed.",
+     "right": true
+    },
+    {
+     "text": "Calling the image altered makes it a new work by the gallery, in which the painter has no rights.",
+     "right": false,
+     "why_not": "The label does not change who painted the original. It matters because it tells buyers the truth."
+    }
+   ],
+   "advice_a": "Keep selling the prints with that description. It tells buyers that the image has been changed.",
+   "advice_b": "Stop selling the prints until they are relabelled to say that the image was altered and not by the painter.",
+   "law": "An author has the moral right not to have an altered copy represented as unaltered. A person infringes by publishing, dealing commercially in or distributing the copy as unaltered, knowing that it was altered and that the author did not alter it. A licence to alter does not remove this right.",
+   "takeaway": "Permission to change a picture is not permission to hide the change.",
+   "note": "You may sell the altered prints only if you do not present them as unaltered. A painter has the right not to have an altered copy represented as being unaltered ({1|section 380(1)}). The right is infringed if the seller knows that the copy was altered and that the painter did not do it ({2|section 380(2)(b)}), and your staff know both. Your licence to change the image does not remove this right. If the label says 'altered by the gallery', carry on. If it calls the image the painter's original, stop selling until it is relabelled.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 380(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr380-#pr380-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 380(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr380-#pr380-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P088",
+    "P089"
+   ],
+   "support": [
+    {
+     "quote": "The author of an authorial work has the moral right not to have an altered copy of the work represented as being unaltered.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the copy is an altered copy; and (ii) the alteration is not made by the author.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-credit-04",
+   "pre": "In 2024 a software company hired a freelancer, whose contract does not mention being named. She now complains that the company published her work in 2025 without her name. She had written",
+   "a": "the source code of the company's app",
+   "b": "the illustrated user guide for the app",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A user guide with pictures is an artistic work, and only artists have the right to be named.",
+     "right": false,
+     "why_not": "Authors of literary works have the right as well."
+    },
+    {
+     "text": "Nobody can be the author of code, because copyright does not protect computer programs.",
+     "right": false,
+     "why_not": "A computer program is protected as a literary work. It is excluded only from this right."
+    },
+    {
+     "text": "The right to be named covers written works, but not computer programs.",
+     "right": true
+    }
+   ],
+   "advice_a": "You need not name her for the code. Explain that the right to be identified does not cover computer programs.",
+   "advice_b": "Add her name clearly to the guide, unless she agrees otherwise.",
+   "law": "The author of a literary work must be identified when it is published or communicated to the public. That right does not apply to a computer program. Nor does it apply to work made in the course of employment where the employer first owned the copyright.",
+   "takeaway": "The author's right to be named excludes code but includes the manual.",
+   "note": "The answer turns on what she wrote. The author of a written work has the right to be named when it is published ({1|section 372(1)}), but the Act excludes computer programs ({2|section 375(a)}). If she wrote the source code, you do not have to name her. If she wrote the user guide, that is a written work of its own, even though it goes with the app. In that case, add her name clearly to the guide. You can leave it out if she agrees ({3|section 382(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 372(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr372-#pr372-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 375(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr375-#pr375-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 382(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr382-#pr382-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P084",
+    "P086",
+    "P090",
+    "P082"
+   ],
+   "support": [
+    {
+     "quote": "whenever the person — (a) publishes the work; (b) performs the work in public; (c) communicates the work to the public",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Section 371 does not apply in relation to the following authorial works: (a) a computer program",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the moral rights of an author are not infringed by any act or omission to which the author consented (whether in writing or otherwise).",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the author of an authorial work has the moral right to be so identified",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-credit-05",
+   "pre": "A publisher wants to run a freelance writer's articles without a byline. She has not been asked about this. Her signed contract of 2025, which was drafted by the publisher, says that she",
+   "a": "assigns all her moral rights to the publisher",
+   "b": "waives all her moral rights in the articles",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Moral rights cannot be assigned, but the author can waive them in a signed document.",
+     "right": true
+    },
+    {
+     "text": "An assignment of moral rights works only if the publisher pays a separate fee for them.",
+     "right": false,
+     "why_not": "No payment makes moral rights assignable."
+    },
+    {
+     "text": "An assignment of moral rights needs a witness, while a waiver needs only the writer's signature.",
+     "right": false,
+     "why_not": "No witness would help, because moral rights cannot be assigned at all."
+    }
+   ],
+   "advice_a": "Do not rely on the clause. Get a written waiver signed by the writer, or at least her clear consent. Otherwise keep her byline.",
+   "advice_b": "Run the articles without a byline. The signed waiver covers her right to be named.",
+   "law": "An author's moral rights are personal and not assignable. The author may consent to an omission, in writing or not, or may formally waive the rights. A formal waiver is valid only if it is written and signed by the author. It may cover existing or future works.",
+   "takeaway": "Ask for a waiver of moral rights, never an assignment.",
+   "note": "Do not drop the byline on the strength of an 'assignment' of moral rights. A writer's moral rights are personal to her and cannot be assigned ({1|section 386}). The Act does not say whether such a clause can count as her consent, so do not rely on it. Ask her to sign a written waiver, or get her clear consent ({2|section 382(1)}). Otherwise, keep her name. If the contract says that she waives them, her signature makes the waiver valid ({3|section 382(3)}), and you can run the articles without a byline.",
+   "position": "cautious",
+   "open_note": "The Act does not say whether a purported assignment of moral rights can count as the author's consent.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 386",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr386-#pr386-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 382(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr382-#pr382-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 382(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr382-#pr382-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P093",
+    "P090",
+    "P091",
+    "P092"
+   ],
+   "support": [
+    {
+     "quote": "An author’s moral rights are — (a) personal to him or her; and (b) not assignable.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the moral rights of an author are not infringed by any act or omission to which the author consented (whether in writing or otherwise).",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A formal waiver is valid only if it is — (a) made in writing; and (b) signed by the author.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "is presumed to extend to the person’s licensees and successors in title.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-credit-06",
+   "pre": "In 2025 a company took a licence from a living illustrator to publish one of her drawings online. She has always owned the copyright, this is her first dealing with the drawing, and nothing was said about naming her. She made the drawing in",
+   "a": "2019",
+   "b": "2024",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Where the author owned an older work, the exception needs an assignment or licence given before 21 November 2021.",
+     "right": true
+    },
+    {
+     "text": "The right to be named begins when a drawing is first published, never earlier.",
+     "right": false,
+     "why_not": "The rule for older works looks at when the work was made and when the author assigned or licensed it."
+    },
+    {
+     "text": "Every publisher of a drawing must name the artist, whenever it was made or licensed.",
+     "right": false,
+     "why_not": "An older work may be published without the name if the author assigned or licensed it before 21 November 2021."
+    }
+   ],
+   "advice_a": "Name her clearly beside the drawing, unless she agrees otherwise.",
+   "advice_b": null,
+   "law": "The author's right to be identified started on 21 November 2021. For a work made before then, it does not apply to acts covered by an assignment or licence that the author, as first owner, granted before that date. Where the author owned an older work, a licence that she grants later carries the duty.",
+   "takeaway": "For an older work that the author owned, ask when she licensed it, not only when she made it.",
+   "note": "Name her beside the drawing, whichever year she made it. The person who publishes an artistic work must identify the artist ({1|section 372(3)}). There is an exception for older works, but it is narrower than it looks. Where the artist owned the copyright, it covers only acts under an assignment or licence that the artist granted before 21 November 2021 ({2|section 377(2)(a)}). Your licence is dated 2025, so an earlier drawing gives you no way out. If you would like to leave her name out, ask for her agreement.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 372(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr372-#pr372-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 377(2)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr377-#pr377-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P083",
+    "P087",
+    "P090"
+   ],
+   "support": [
+    {
+     "quote": "A person must identify the author of an artistic work whenever the person — (a) publishes the work",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "by virtue of an assignment of that copyright made or a licence granted by the author before 21 November 2021, does not infringe that copyright",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the moral rights of an author are not infringed by any act or omission to which the author consented (whether in writing or otherwise).",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  }
+ ]
+}

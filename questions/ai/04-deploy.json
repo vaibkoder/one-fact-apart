@@ -1,0 +1,429 @@
+{
+ "topic": "deploy",
+ "title": "Running an AI system",
+ "blurb": "Who answers for personal data once an AI system is in use.",
+ "questions": [
+  {
+   "id": "ai-deploy-01",
+   "pre": "Under a written contract, an AI model company runs the model behind a hotel group's booking assistant. It uses guests' messages to",
+   "a": "generate the assistant's replies",
+   "b": "improve its next AI model",
+   "post": ". The model company asks which PDPA duties it has.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Improving the model falls outside the contract, so the hotel group alone answers for it.",
+     "right": false,
+     "why_not": "The model company answers for data it uses for its own purposes."
+    },
+    {
+     "text": "Working for the client is different from using the messages for the company's own ends.",
+     "right": true
+    },
+    {
+     "text": "Once a model company trains on guests' messages, they become its own property.",
+     "right": false,
+     "why_not": "The PDPA turns on whose purposes the processing serves, not on ownership."
+    }
+   ],
+   "advice_a": "Act as the hotel group's data intermediary. Secure the messages, stop keeping them once no longer needed, and tell the group of any breach without undue delay.",
+   "advice_b": "Treat yourself as an organisation for this use. You need consent or an exception, and all the PDPA's data protection duties apply.",
+   "law": "A data intermediary processing for another organisation under a written contract has limited PDPA duties: security, retention and breach reporting to that organisation. The PDPC says a model provider that uses downstream prompts to develop its models is an organisation with all the obligations.",
+   "takeaway": "The same messages can put you in two roles.",
+   "note": "Your duties follow what you do with the messages. If you only use them to generate replies for the hotel group under a written contract, you are its data intermediary. You must secure the messages, limit how long you keep them ({1}) and report a breach to the group without undue delay ({2}). If you use them to improve your next model, the PDPC treats you as an organisation with all the obligations for that use ({3|Generative AI Guidelines, para 7.1}). You then need consent or an exception of your own.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26C(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 7.1",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=12",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I056",
+    "I069",
+    "I053",
+    "I054",
+    "I136"
+   ],
+   "support": [
+    {
+     "quote": "do not impose any obligation on a data intermediary in respect of its processing of personal data on behalf of and for the purposes of another organisation pursuant to a contract which is evidenced or made in writing.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "This extends to situations where Model Providers collect and use personal data from downstream systems (e.g. end-user prompts, inputs) for model development.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "Model Providers may run inference18 to deliver real-time outputs to user inputs or host data on their infrastructure.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "Data intermediaries are also subject to the Retention Limitation Obligation.",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-deploy-02",
+   "pre": "A gym chain is launching a generative AI coaching app that will handle members' health details. The chain",
+   "a": "builds the app itself",
+   "b": "buys the app as an online subscription service",
+   "post": ". Who is primarily responsible for making sure that the app can meet the chain's PDPA duties?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Members' health details are involved, and health details always make the deployer responsible.",
+     "right": false,
+     "why_not": "The responsibility is the same for any personal data."
+    },
+    {
+     "text": "The contract decides who is responsible, and suppliers' contracts always place it on the buyer.",
+     "right": false,
+     "why_not": "The PDPA places the duty on the organisation, whatever the contract says."
+    },
+    {
+     "text": "The organisation that chooses to use the system bears that responsibility, however it came by the system.",
+     "right": true
+    }
+   ],
+   "advice_a": "Take that responsibility in either case. Before launch, satisfy yourself that you know enough about the safeguards to judge whether the app can meet your duties.",
+   "advice_b": null,
+   "law": "The PDPA makes an organisation answerable for data processed for it by a data intermediary as if it had done so itself. The PDPC says that deployers bear primary responsibility whether they build a system or buy it, and need enough information on upstream safeguards.",
+   "takeaway": "Buying the system does not pass on the responsibility.",
+   "note": "The responsibility is yours whether you build the app or buy it. The PDPC says that the organisation deploying a system bears primary responsibility for ensuring that it can meet its PDPA obligations ({1|Generative AI Guidelines, para 9.1}). The Act also makes you answerable for data that a vendor processes for you, as if you had processed it yourself ({2}). If you buy the app, ask the vendor for enough information about its safeguards to make a proper assessment before launch.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Generative AI Guidelines, para 9.1",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=14",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 4(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I058",
+    "I057",
+    "I059"
+   ],
+   "support": [
+    {
+     "quote": "System Deployers bear primary responsibility for ensuring that the Generative AI Systems they have chosen to use can meet their obligations under the PDPA.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "as if the personal data were processed by the organisation itself.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "they must therefore ensure that they have sufficient information on upstream safeguards to conduct a holistic assessment.",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-deploy-03",
+   "pre": "A developer releases an open-weight AI model. Under a written contract, it supports a clinic that uses the model to summarise patient notes. The clinic runs the model on",
+   "a": "the developer's servers",
+   "b": "its own servers, which the developer cannot access",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The developer handles the notes only if it hosts them or can reach them.",
+     "right": true
+    },
+    {
+     "text": "Hosting makes the developer the main organisation, and the clinic becomes its data intermediary.",
+     "right": false,
+     "why_not": "The roles are reversed. The clinic decides why the notes are used."
+    },
+    {
+     "text": "Open-weight developers are exempt from the PDPA until they charge for hosting the model.",
+     "right": false,
+     "why_not": "There is no such exemption. What matters is access to the data."
+    }
+   ],
+   "advice_a": "The developer is the clinic's data intermediary. It must secure the notes, limit how long it keeps them and report breaches to the clinic.",
+   "advice_b": "The developer has no PDPA duties for those notes, as it has no access to them. Duties for its own training data remain.",
+   "law": "A data intermediary must protect personal data, limit retention and report breaches to its client. The PDPC says that providers of open-weight models without access to personal data in downstream systems have no PDPA obligations for that data.",
+   "takeaway": "An open-weight developer without access has no PDPA duties for that data.",
+   "note": "What matters is whether the developer can reach the patient notes. If the clinic runs the model on the developer's servers, the developer is processing the notes for the clinic. It must protect them with reasonable security arrangements ({1}), limit how long it keeps them and report breaches to the clinic. If the clinic runs the model on its own servers, out of the developer's reach, the PDPC says that the developer has no PDPA obligations for those notes ({2|Generative AI Guidelines, footnote 19}). Its duties for its own training data remain.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, footnote 19",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=12",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I061",
+    "I055",
+    "I056",
+    "I054",
+    "I069",
+    "I136"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "In such instances where Model Providers do not have access to personal data in downstream systems built on their models, they are not subject to PDPA obligations in respect of that data.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "do not impose any obligation on a data intermediary in respect of its processing of personal data on behalf of and for the purposes of another organisation pursuant to a contract which is evidenced or made in writing.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "Model Providers may run inference18 to deliver real-time outputs to user inputs or host data on their infrastructure.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "Data intermediaries are also subject to the Retention Limitation Obligation.",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-deploy-04",
+   "pre": "A recruitment firm's AI assistant keeps giving the wrong job title for a candidate, who asks for a correction. The error sits in",
+   "a": "a document database that the assistant searches",
+   "b": "the trained model itself",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An error inside a trained model is only an opinion, which nobody has to correct.",
+     "right": false,
+     "why_not": "A job title is a fact, so the rule that opinions need not be corrected does not help."
+    },
+    {
+     "text": "A database entry can be fixed now, while a trained model may not allow a correction.",
+     "right": true
+    },
+    {
+     "text": "Requests about a trained model go to its developer, never to the firm using it.",
+     "right": false,
+     "why_not": "The firm must deal with data in its possession or under its control."
+    }
+   ],
+   "advice_a": "Correct the entry as soon as practicable, unless there are reasonable grounds not to. Send the correction to organisations given the data in the past year, unless they do not need it.",
+   "advice_b": "Correct every record you can and take the error out of data for future training. Meanwhile use output filters, and note the requested correction against the candidate's data.",
+   "law": "On request, an organisation must correct personal data and pass on the correction, unless satisfied on reasonable grounds that it should not. If it does not correct, it must annotate the data. The PDPC expects reasonable requests to be granted, such as for a retrieval database, and suggests output filters for models.",
+   "takeaway": "Fix the source you can reach, and filter what you cannot.",
+   "note": "Correct the job title wherever you can reach it. If it sits in a database that the assistant searches, you must correct it as soon as practicable unless you have reasonable grounds not to ({1}). The PDPC gives such a database as an example of a reasonable request ({2|Generative AI Guidelines, para 10.5(b)}). Send the correction to organisations given the data in the past year that still need it. If the error is in the trained model itself, how the duty applies is not settled. Clean the data for future training, use output filters meanwhile ({3|Generative AI Guidelines, para 10.5(c)}) and note the requested correction.",
+   "position": "cautious",
+   "open_note": "No Singapore decision was found on how the PDPA's correction duty applies to personal data reflected in a trained model. The PDPC recognises the technical limits and suggests interim safeguards.",
+   "cites": [
+    {
+     "label": "PDPA s 22",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 10.5(b)",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=17",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 10.5(c)",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I062",
+    "I064",
+    "I065",
+    "I063",
+    "I066",
+    "I067",
+    "I137",
+    "I138",
+    "I147"
+   ],
+   "support": [
+    {
+     "quote": "Unless the organisation is satisfied on reasonable grounds that a correction should not be made, the organisation must",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "where the request refers to personal data stored in a Retrieval- Augmented Generation database",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "organisations can consider output filters and other safeguards to minimise the likelihood of models or systems producing inaccurate data as outputs.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "the Access and Correction Obligations apply to personal data which has been collected, used or disclosed for model or system development or deployment.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "other technical limitations (e.g. difficulty in removing specific information from models).",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "ensure that personal data, including inaccurate data, is removed from training datasets before they undertake future AI training runs",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "Nothing in this section requires an organisation to correct or otherwise alter an opinion, including a professional or an expert opinion.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "the organisation must annotate the personal data in its possession or under its control with the correction that was requested but not made.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "send the corrected personal data to every other organisation to which the personal data was disclosed by the organisation within a year before the date the correction was made",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-deploy-05",
+   "pre": "Staff at a travel agency type customers' passport details into its AI assistant. A copy of those details sits in",
+   "a": "the assistant's prompt logs",
+   "b": "the agency's customer database",
+   "post": ". Does the PDPA's security duty cover that copy?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Passport details have their own security law, which applies in place of the PDPA.",
+     "right": false,
+     "why_not": "The PDPA's security duty covers all personal data the agency holds or controls."
+    },
+    {
+     "text": "The staff agreed to follow the agency's policy, which passes the duty to them.",
+     "right": false,
+     "why_not": "The duty stays with the agency, which acts through its staff."
+    },
+    {
+     "text": "The duty covers personal data the agency holds or controls, wherever it sits.",
+     "right": true
+    }
+   ],
+   "advice_a": "Protect the copy in either place. Limit who can open it, decide how long to keep it and tell staff what they may type in.",
+   "advice_b": null,
+   "law": "Section 24 of the PDPA requires reasonable security arrangements for personal data in an organisation's possession or control. The PDPC says that this includes prompts, inputs and generated outputs, and that users should be told what personal data to put in.",
+   "takeaway": "Prompt logs are a data store. Protect them like one.",
+   "note": "Yes, protect the copy wherever it sits. You must make reasonable security arrangements for all personal data in your possession or under your control ({1}). It is easy to secure the customer database and forget the assistant's prompt logs. The PDPC says that prompts, inputs and outputs are new sources of data that you must also safeguard ({2|Generative AI Guidelines, para 9.3}). Limit who can open the logs, decide how long to keep them, and tell staff which details they may type into the assistant.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 9.3",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=15",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I061",
+    "I060"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "This includes new categories of data sources that are collected through their systems (e.g. end-user prompts, inputs and generated outputs, agent or tool activity data, internal enterprise data).",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-deploy-06",
+   "pre": "An AI vendor processes customers' personal data for a ticketing company under a written contract. It has reason to believe that the data leaked through",
+   "a": "a prompt injection attack",
+   "b": "a stolen staff password",
+   "post": ". What must the vendor do first under the PDPA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The vendor's duty arises once it has reason to believe there was a breach, whatever the cause.",
+     "right": true
+    },
+    {
+     "text": "Both leaks come from a crime, so the vendor reports to the police instead.",
+     "right": false,
+     "why_not": "A police report does not replace the duty to tell the client."
+    },
+    {
+     "text": "Both leaks are the client's to discover, so the vendor waits to be asked.",
+     "right": false,
+     "why_not": "The vendor must come forward without undue delay."
+    }
+   ],
+   "advice_a": "Tell the ticketing company without undue delay, and check whether the contract asks for more. The company must then assess whether the breach is one that must be notified.",
+   "advice_b": null,
+   "law": "Under section 26C(3) of the PDPA, a data intermediary with reason to believe that a data breach has occurred must notify the organisation it processes for without undue delay. That organisation must then assess whether the breach is notifiable.",
+   "takeaway": "A novel attack does not change who must be told.",
+   "note": "Tell the ticketing company without undue delay. As its data intermediary, you owe that duty once you have reason to believe that a breach has occurred ({1}), and it does not matter how the attacker got in. A prompt injection attack may feel like a new kind of problem, but the duty is the same as for a stolen password. The ticketing company must then assess whether the breach is notifiable. Your written contract may ask for more, such as a deadline or a report, so check that as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I069",
+    "I056"
+   ],
+   "support": [
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "do not impose any obligation on a data intermediary in respect of its processing of personal data on behalf of and for the purposes of another organisation pursuant to a contract which is evidenced or made in writing.",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  }
+ ]
+}

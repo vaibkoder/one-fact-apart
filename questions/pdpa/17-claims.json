@@ -1,0 +1,667 @@
+{
+ "topic": "claims",
+ "title": "Going to court over personal data",
+ "blurb": "When a person can sue under the Act, and what has to be proved.",
+ "questions": [
+  {
+   "id": "pdpa-claims-01",
+   "pre": "A clinic sends a patient's therapy notes to her employer without consent. She loses no money. She sues, and her evidence is of",
+   "a": "weeks of anxiety that needed medical treatment",
+   "b": "annoyance at losing control of her information",
+   "post": ". Has she suffered the kind of loss that lets her sue under the Act?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only distress that needed medical treatment can count as loss under the Act.",
+     "right": false,
+     "why_not": "The Court of Appeal did not make treatment a condition."
+    },
+    {
+     "text": "Real distress counts as loss, but losing control of data does not.",
+     "right": true
+    },
+    {
+     "text": "Therapy notes are health data, so distress about them is presumed once there is medical evidence.",
+     "right": false,
+     "why_not": "Nothing is presumed. The distress and its cause have to be proved."
+    }
+   ],
+   "advice_a": "Yes. Gather the medical records and messages from the time, and show that the disclosure itself caused the distress.",
+   "advice_b": "No. Complain to the PDPC instead, or ask the clinic to put things right, unless she has other loss to show.",
+   "law": "Section 48O gives a right of action for loss or damage suffered directly from a contravention. The Court of Appeal, applying the earlier s 32, held that this includes emotional distress but not loss of control.",
+   "takeaway": "Distress can be enough. Losing control of data is not.",
+   "note": "Sue only if you can show real distress or some other loss. The Court of Appeal has held that emotional distress can support a claim ({1|Reed v Bellingham [2022] SGCA 60 at [68]}), so anxiety that needed treatment is the right kind of loss, though you must still link it directly to the disclosure. Annoyance will not do, because trivial negative feelings are not actionable ({2|at [93]}). Nor will the loss of control over your information, which the court held is not loss or damage ({3|at [108]}). If you have nothing more than these, a complaint to the PDPC is the better course.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [68]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    },
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [93]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    },
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [108]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D075",
+    "D076",
+    "D077",
+    "D015"
+   ],
+   "support": [
+    {
+     "quote": "it is plain that emotional distress can found the s 32 action",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "trivial annoyance or negative emotions which form part of the vicissitudes of life will not be actionable",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "we agree with the Judge that loss of control of personal data does not constitute “loss or damage” under the section",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "by an organisation of any provision of Part 4, 5, 6, 6A or 6B",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-02",
+   "pre": "An insurer wrongly sends a customer's mental health report to his colleagues. Medical evidence shows that he suffered serious distress as a direct result. He",
+   "a": "also lost $4,000 in pay",
+   "b": "did not lose any money",
+   "post": ". Can he sue the insurer under the Act?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Health data is protected by a separate right to sue that needs no proof of loss.",
+     "right": false,
+     "why_not": "The Act has no such separate right."
+    },
+    {
+     "text": "Serious distress caused directly by the breach is itself loss.",
+     "right": true
+    },
+    {
+     "text": "A claim is always allowed where an insurer is the party at fault.",
+     "right": false,
+     "why_not": "The right does not turn on who the defendant is."
+    }
+   ],
+   "advice_a": "Yes. Prove the breach, the distress and the link between them, and claim any lost pay as a separate item.",
+   "advice_b": null,
+   "law": "A person who suffers loss or damage directly from a contravention of the listed parts of the Act may sue (s 48O(1)). Emotional distress can be loss or damage.",
+   "takeaway": "No financial loss is needed if the distress is real.",
+   "note": "You can sue whether or not you lost money, because the distress is enough if you prove it. The Act gives a right of action to a person who suffers loss or damage directly as a result of a contravention ({1|PDPA s 48O(1)}), and the Court of Appeal has held that emotional distress can be that loss ({2|Reed v Bellingham [2022] SGCA 60 at [68]}). Lost pay of $4,000 would be a further item to claim. Keep medical evidence that shows how you were affected. The High Court has rejected a claim in which, among other weaknesses, the actual impact was not proved ({3|Piper [2025] SGHC 173 at [98]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48O(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48O-",
+     "kind": "act"
+    },
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [68]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    },
+    {
+     "label": "Piper, Martin v Singapore Kindness Movement [2025] SGHC 173 at [98]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_173",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D015",
+    "D075",
+    "D087"
+   ],
+   "support": [
+    {
+     "quote": "by an organisation of any provision of Part 4, 5, 6, 6A or 6B",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "it is plain that emotional distress can found the s 32 action",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "has not adduced sufficient evidence to prove the actual impact",
+     "from": "case_sghc_173_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-03",
+   "pre": "A former adviser uses a client's investment details to pitch to him. The client is worried and asks for a written promise that the details will not be used again. The adviser",
+   "a": "refuses, and says only that he will stop calling",
+   "b": "gives the promise and deletes the details at once",
+   "post": ". Does the adviser's reply strengthen a claim for distress?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An unreasonable refusal leaves the client with good cause to fear that the data will be misused again.",
+     "right": true
+    },
+    {
+     "text": "Refusing to give a written promise is itself a breach of the Act.",
+     "right": false,
+     "why_not": "No provision requires the promise. It bears on distress."
+    },
+    {
+     "text": "Once the adviser promises and deletes the details, the client can no longer sue.",
+     "right": false,
+     "why_not": "The promise does not end a claim for distress already caused."
+    }
+   ],
+   "advice_a": "Yes. Keep the exchange, and ask the court to order him not to use the details again as well as for damages.",
+   "advice_b": "No. The claim now depends on the distress already caused, so weigh its strength before suing.",
+   "law": "In deciding whether distress is proved, courts look at the defendant's conduct and the risk of future breaches. An unreasonable refusal to give an undertaking weighed heavily in Reed v Bellingham.",
+   "takeaway": "A simple promise not to misuse the data can end a dispute.",
+   "note": "Look closely at how the adviser answers. The Court of Appeal found distress proved where the defendant unreasonably refused to undertake not to use the data in future, although the claimant's emails were restrained ({1|Reed v Bellingham [2022] SGCA 60 at [118]}). A promise only to stop calling would leave you with the same worry, so ask for an order against further use, which the court upheld in that case ({2|at [133]}). If he gives the promise and deletes the details, that support is gone. The High Court held that even a somewhat evasive reply did not tip the balance where nothing suggested any future misuse ({3|Piper [2025] SGHC 173 at [97]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [118]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    },
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [133]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    },
+    {
+     "label": "Piper, Martin v Singapore Kindness Movement [2025] SGHC 173 at [97]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_173",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D082",
+    "D083",
+    "D088",
+    "D017"
+   ],
+   "support": [
+    {
+     "quote": "what tips the scales in the appellant’s favour is the respondent’s unreasonable refusal to give the appellant an undertaking not to use the Personal Data in the future",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "monetary damages would have been inadequate in light of the risk of further misuse of the Personal Data",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "there is no evidence to suggest that Mr Piper faced any prospect of future misuse of his personal data",
+     "from": "case_sghc_173_2025.txt"
+    },
+    {
+     "quote": "relief by way of injunction or declaration",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-04",
+   "pre": "An association wrongly gives a complainant's name to the man she complained about. He then posts abuse about her online. She sues the association, and her evidence of distress is about",
+   "a": "learning that her name had been revealed",
+   "b": "the abuse that the man posted",
+   "post": ". Is the association likely to be liable for that distress?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A person can claim for a disclosure, but never for anything that a third party goes on to do.",
+     "right": false,
+     "why_not": "A third party's act can count if it was likely or obvious."
+    },
+    {
+     "text": "What a third party chooses to do can break the link to the breach.",
+     "right": true
+    },
+    {
+     "text": "Distress about the disclosure of a name is presumed, but distress about abuse has to be proved.",
+     "right": false,
+     "why_not": "Both have to be proved, and so does the direct link."
+    }
+   ],
+   "advice_a": "Possibly. Show that the disclosure itself caused real distress, more than offence or indignation, with evidence from the time.",
+   "advice_b": "Probably not. Consider a claim against the man, and sue the association only if his reaction was likely or obvious.",
+   "law": "Section 48O requires loss suffered directly from the contravention. The High Court has held that a third party's retaliation broke the chain, as it was neither likely nor glaringly obvious.",
+   "takeaway": "Show that the breach itself caused the distress.",
+   "note": "Tie your distress to the disclosure itself, because the loss must result directly from the association's breach ({1|PDPA s 48O(1)}). Distress at learning that your name was revealed can qualify if it goes beyond offence or indignation and is proved. Distress at the man's abuse is harder. The High Court held that a third party's reaction can break the chain unless it was likely or glaringly obvious, and it rejected the claim ({2|Piper [2025] SGHC 173 at [78]}). It is not settled what would make retaliation likely enough, so gather any sign that the association knew he might react badly.",
+   "position": "cautious",
+   "open_note": "The one High Court decision found on this turned on its own facts. How likely or obvious the reaction must be in other cases is not settled.",
+   "cites": [
+    {
+     "label": "PDPA s 48O(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48O-",
+     "kind": "act"
+    },
+    {
+     "label": "Piper, Martin v Singapore Kindness Movement [2025] SGHC 173 at [78]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_173",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D015",
+    "D086"
+   ],
+   "support": [
+    {
+     "quote": "by an organisation of any provision of Part 4, 5, 6, 6A or 6B",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "it is relevant to consider the likelihood of the third party’s act occurring",
+     "from": "case_sghc_173_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-05",
+   "pre": "A member is deeply distressed by the way her gym has treated her personal data, and she wants to sue it under the Act. Her complaint is that the gym",
+   "a": "showed her health form to other members",
+   "b": "never appointed a data protection officer",
+   "post": ". Does the Act let her sue for that breach?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A member can sue only where sensitive data, such as health data, is involved.",
+     "right": false,
+     "why_not": "The right turns on which Part of the Act was broken."
+    },
+    {
+     "text": "Appointing an officer is only a recommendation, so no claim can arise from not doing it.",
+     "right": false,
+     "why_not": "It is a duty under s 11(3), which is in Part 3."
+    },
+    {
+     "text": "The right to sue covers misuse of personal data, but not a failure to appoint an officer.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, if the disclosure directly caused her distress. Gather evidence of both before she files.",
+   "advice_b": "No. She can complain to the PDPC, which can order the gym to appoint an officer.",
+   "law": "The right to sue covers contraventions of Parts 4, 5, 6, 6A and 6B (s 48O(1)). The duty to appoint a person responsible for compliance is in Part 3 (s 11(3)).",
+   "takeaway": "Not every breach of the Act can be taken to court.",
+   "note": "Check which duty the gym broke before you think about suing. You may sue for loss that results directly from a breach of Parts 4, 5, 6, 6A or 6B ({1|PDPA s 48O(1)}). Showing your health form to other members without consent falls within Part 4, so a claim is open if you can prove that it caused your distress. The duty to appoint someone responsible for compliance is in Part 3 ({2|s 11(3)}), which is not on the list, so you cannot sue for that failure however upset you are. Take it to the PDPC, which can direct the gym to comply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48O(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48O-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 11(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr11-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "D015",
+    "D004",
+    "D075"
+   ],
+   "support": [
+    {
+     "quote": "by an organisation of any provision of Part 4, 5, 6, 6A or 6B",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "An organisation must designate one or more individuals to be responsible for ensuring that the organisation complies with this Act.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "it is plain that emotional distress can found the s 32 action",
+     "from": "case_sgca_60_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-06",
+   "pre": "A customer has lost money because an online shop leaked his details, and he wants to sue the shop. The PDPC",
+   "a": "is still investigating and has not decided anything",
+   "b": "found a breach last week, and the shop can still appeal",
+   "post": ". Can he start his court claim now?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A claim has to be filed before the PDPC decides, or the right to sue is lost.",
+     "right": false,
+     "why_not": "The Act postpones the claim. It does not remove it."
+    },
+    {
+     "text": "Once the PDPC has decided, a claim waits until no appeal is possible.",
+     "right": true
+    },
+    {
+     "text": "A finding of breach fixes the customer's compensation, so there is nothing left to sue for.",
+     "right": false,
+     "why_not": "The PDPC cannot award compensation."
+    }
+   ],
+   "advice_a": "Yes. Bear in mind that the PDPC may stop its investigation once he sues, so decide whether its findings would help him first.",
+   "advice_b": "No. Use the time to collect proof of loss, and file once the decision is final and can no longer be appealed.",
+   "law": "Where the PDPC has made a decision on a contravention, no action may be brought over it until the decision is final, with no further right of appeal (s 48O(2)).",
+   "takeaway": "No decision, no wait. A decision means waiting until it is final.",
+   "note": "Find out where the PDPC case stands before you file. If there is no decision yet, nothing in the Act makes you wait, though the PDPC may stop its investigation once you start legal proceedings over the same breach ({1|PDPA s 50(3)(c)}). If it has made a decision, you may not bring a claim over that breach until the decision is final and there is no further right of appeal ({2|s 48O(2)}). A finding made last week is not final while the shop can still appeal. Use the waiting time to put together proof of the money you lost.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 50(3)(c)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 48O(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48O-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "D094",
+    "D016"
+   ],
+   "support": [
+    {
+     "quote": "any party involved in the matter has commenced legal proceedings against another party in respect of any contravention or alleged contravention of this Act",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "may not be brought in respect of that contravention until after the decision has become final as a result of there being no further right of appeal",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-07",
+   "pre": "A bank's wealth manager copies client details and uses them to win customers for a business of his own. A client sues him personally. He sent the messages",
+   "a": "while the bank still employed him",
+   "b": "after he had left the bank",
+   "post": ". Is he protected because the data came to him as an employee?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An employee is always personally liable for any misuse of data, whoever told him to do it.",
+     "right": false,
+     "why_not": "Acts done in the course of employment are excluded."
+    },
+    {
+     "text": "The bank's own liability means that the client cannot sue anyone else.",
+     "right": false,
+     "why_not": "Liability of one does not rule out the other."
+    },
+    {
+     "text": "He was acting for himself, not in the course of his employment.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. He should stop using the details, offer a written promise not to use them again, and take his own legal advice.",
+   "advice_b": null,
+   "law": "The Act's data protection duties do not apply to an employee acting in the course of employment (s 4(1)(b)). A person who relies on this has to prove it.",
+   "takeaway": "The employee exclusion covers work for the employer, not for yourself.",
+   "note": "Do not rely on having been an employee. The Act excludes a person who acts in the course of employment ({1|PDPA s 4(1)(b)}), but you would have to prove that you did ({2|Reed v Bellingham [2022] SGCA 60 at [45]}), and you were winning customers for a business of your own. Being on the bank's payroll when you sent the messages is not enough on its own to show it ({3|at [54]}). If you had already left, you have even less to rely on. Stop using the details, and offer the client a written promise not to use them again.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [45]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    },
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [54]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D001",
+    "D078",
+    "D095",
+    "D079",
+    "D080"
+   ],
+   "support": [
+    {
+     "quote": "any employee acting in the course of his or her employment with an organisation",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "for s 4(1)(b) to exempt him from liability, the burden was always on the respondent",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "this temporal connection between employment and the breaches of the PDPA per se is insufficient to prove that the breaches occurred in the course of employment",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "Such misuse took place after the respondent joined QIP.",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "the employer’s liability under the PDPA is, in our judgment, fault based",
+     "from": "case_sgca_60_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-08",
+   "pre": "A resident complains that a building manager leaked her details. The PDPC finds a breach. It",
+   "a": "orders the manager to pay a $20,000 penalty",
+   "b": "gives directions but imposes no penalty",
+   "post": ". Does the PDPC's decision give her any compensation?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPC enforces the Act, but compensation has to come from an agreement or a court.",
+     "right": true
+    },
+    {
+     "text": "The PDPC awards compensation only to people who asked for it in their complaint.",
+     "right": false,
+     "why_not": "It has no power to award damages, asked for or not."
+    },
+    {
+     "text": "A resident who complains to the PDPC gives up any claim to compensation.",
+     "right": false,
+     "why_not": "A complaint does not end her right to sue."
+    }
+   ],
+   "advice_a": "No. If she has suffered real loss, she can seek a settlement or sue once the decision is final.",
+   "advice_b": null,
+   "law": "The PDPC has no power to award damages. A person who suffers loss or damage directly from a contravention may sue under s 48O, which allows damages or an injunction.",
+   "takeaway": "The PDPC can penalise. Only a court can award damages.",
+   "note": "Do not expect money from the PDPC's decision, whatever it orders. The PDPC has no power to award damages to a person who complains ({1|Enforcement Guidelines, para 37.3}). A $20,000 penalty punishes the breach and does not go to you, and directions tell the manager what to fix. If you have suffered loss as a direct result, ask the manager to settle, or start a court claim once the PDPC's decision is final ({2|PDPA s 48O(2)}). The PDPC sees its own enforcement and the right to sue as working alongside each other ({3|Singapore Kindness Movement [2026] SGPDPC 4 at [11]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Advisory Guidelines on Enforcement of the Data Protection Provisions, para 37.3",
+     "url": "https://www.pdpc.gov.sg/assets/95a3adea-1b5d-474f-b683-6f0a4b65bca5#page=52",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 48O(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48O-",
+     "kind": "act"
+    },
+    {
+     "label": "Singapore Kindness Movement [2026] SGPDPC 4 at [11]",
+     "url": "https://www.pdpc.gov.sg/assets/8d64f32b-a1ac-4306-a1ac-f5b1e87a1aab.pdf#page=7",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D030",
+    "D016",
+    "D089",
+    "D017"
+   ],
+   "support": [
+    {
+     "quote": "As the Commission is not empowered to award damages or other relief noted above",
+     "from": "ag_enforcement_2022.txt"
+    },
+    {
+     "quote": "may not be brought in respect of that contravention until after the decision has become final as a result of there being no further right of appeal",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "the PDPA’s regulatory enforcement regime complements the courts’ civil jurisdiction under section 48O",
+     "from": "skm_2026_sgpdpc_4.txt"
+    },
+    {
+     "quote": "relief by way of injunction or declaration",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-09",
+   "pre": "A client's financial details were misused. He proves that he slept badly for weeks, moved his accounts and saw a doctor about the stress. His emails at the time were",
+   "a": "angry and full of threats",
+   "b": "polite and restrained",
+   "post": ". Can a court accept that he was truly distressed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A court has to accept that there was distress whenever financial details are involved.",
+     "right": false,
+     "why_not": "Sensitive data helps, but distress has to be proved."
+    },
+    {
+     "text": "A court asks only how a reasonable person in his place would have felt.",
+     "right": false,
+     "why_not": "The question is whether he himself was distressed."
+    },
+    {
+     "text": "The court looks at all the evidence of how he was affected, not only his tone.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Put forward the doctor's notes and the account changes, and explain the tone of the emails if it is raised.",
+   "advice_b": null,
+   "law": "The test is whether the claimant was in fact distressed. Courts consider many factors, and will often give more weight to objective signs than to bare statements.",
+   "takeaway": "Proof of distress is in what happened, not in the tone.",
+   "note": "Build your claim on what you did and what your doctor recorded, not on the tone of your emails. The court asks whether you yourself suffered distress, and will often give more weight to objective signs than to bare statements ({1|Reed v Bellingham [2022] SGCA 60 at [114]}). Polite emails are not fatal. In that case the claimant's language was restrained and he still succeeded. What tipped the scales was the other side's unreasonable refusal to promise not to use his data, and other factors pointed the same way ({2|at [118]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [114]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    },
+    {
+     "label": "Reed, Michael v Bellingham, Alex [2022] SGCA 60 at [118]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_60",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D081",
+    "D082"
+   ],
+   "support": [
+    {
+     "quote": "The inquiry must be anchored in whether the very individual before the court subjectively suffered emotional distress",
+     "from": "case_sgca_60_2022.txt"
+    },
+    {
+     "quote": "what tips the scales in the appellant’s favour is the respondent’s unreasonable refusal to give the appellant an undertaking not to use the Personal Data in the future",
+     "from": "case_sgca_60_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-claims-10",
+   "pre": "A sports club is looking into a complaint about a coach. It wants to tell him who complained, without asking the complainant. The complaint is that the coach",
+   "a": "has not repaid a loan from the complainant",
+   "b": "swore at a referee while the complainant watched",
+   "post": ". Is the club free to name the complainant?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Someone who complains about conduct in public has no expectation of staying unnamed.",
+     "right": false,
+     "why_not": "What matters is whether the inquiry needs the name."
+    },
+    {
+     "text": "A complainant may be named only where money is claimed from the person complained about.",
+     "right": false,
+     "why_not": "A claim for money is not the test. The inquiry's needs are."
+    },
+    {
+     "text": "The name may be given only where the inquiry requires it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Probably yes, because he cannot answer the complaint without knowing whose loan it is. Record why the name was needed.",
+   "advice_b": "No. Put the facts of the incident to him without the name, or ask the complainant for consent first.",
+   "law": "Unless an exception applies, naming a complainant to the person complained about is reasonable only if required or necessary for the investigation, the High Court has held. A wrong done to the complainant personally may be such a case.",
+   "takeaway": "Name the complainant only if the inquiry needs it.",
+   "note": "Ask whether the coach needs the name in order to answer. The High Court has held that, without consent or an exception, you may name the complainant to him only if your investigation requires it, as it may where the complainant was personally wronged ({1|Piper [2025] SGHC 173 at [69]}). An unpaid loan is likely to fit. Swearing at a referee can be put to him without a name, so get consent before naming anyone. After that court case, which was not about sport, the PDPC said that the organisation should have sought consent first, as it also hoped to reconcile the two sides ({2|Singapore Kindness Movement [2026] SGPDPC 4 at [19]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Piper, Martin v Singapore Kindness Movement [2025] SGHC 173 at [69]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_173",
+     "kind": "case"
+    },
+    {
+     "label": "Singapore Kindness Movement [2026] SGPDPC 4 at [19]",
+     "url": "https://www.pdpc.gov.sg/assets/8d64f32b-a1ac-4306-a1ac-f5b1e87a1aab.pdf#page=12",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D084",
+    "D096",
+    "D085",
+    "D005"
+   ],
+   "support": [
+    {
+     "quote": "only if it is required or necessary for the purpose of investigating the matter",
+     "from": "case_sghc_173_2025.txt"
+    },
+    {
+     "quote": "it should have obtained the Complainant’s consent first before making the Disclosure",
+     "from": "skm_2026_sgpdpc_4.txt"
+    },
+    {
+     "quote": "if the complainant alleges wrongdoing specifically committed against himself or herself",
+     "from": "case_sghc_173_2025.txt"
+    },
+    {
+     "quote": "communicate to its staff information about the organisation’s policies and practices mentioned in paragraph (a)",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  }
+ ]
+}

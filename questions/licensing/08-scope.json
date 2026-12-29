@@ -1,0 +1,327 @@
+{
+ "topic": "scope",
+ "title": "How far the licence goes",
+ "blurb": "Implied licences, affiliates, sub-licences and use beyond the permission.",
+ "questions": [
+  {
+   "id": "licensing-scope-01",
+   "pre": "Saffron Cola registered its trade mark for soft drinks and for beer. It licensed Basil Drinks to use the mark on sparkling water only. Basil now sells beer under the mark. The licence for sparkling water",
+   "a": "is still running",
+   "b": "expired last month",
+   "post": ". Saffron wants to claim trade mark infringement over the beer.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A licence of a trade mark covers all the goods for which the mark is registered.",
+     "right": false,
+     "why_not": "The licence covers only what it says. This one says sparkling water."
+    },
+    {
+     "text": "Trade mark owners may sue only on contract terms, both during a licence and after it.",
+     "right": false,
+     "why_not": "The Court of Appeal has said that an owner can sue someone who is still its licensee."
+    },
+    {
+     "text": "A licensee that goes beyond its licence uses the mark without the owner's authority.",
+     "right": true
+    }
+   ],
+   "advice_a": "Demand that Basil stop using the mark on beer, and prepare a claim for infringement. Check the contract as well for any further claim.",
+   "advice_b": null,
+   "law": "A trade mark licensee who operates beyond the ambit of the licence is without the owner's authority, and a prima facie case of infringement is made out. The owner can bring that claim against someone who is still its licensee.",
+   "takeaway": "Being a licensee is no answer to use outside the licence.",
+   "note": "Write to Basil now and require it to stop using the mark on beer. A licensee who goes beyond its licence acts without your authority, and there is then a prima facie case of infringement ({1}). It makes no difference whether the licence for sparkling water has expired, because the Court of Appeal has said that an owner can claim even against someone who is still its licensee ({2|[23]}). Using the registered mark on beer without your consent is infringement ({3}). Check the contract for further claims too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Kickapoo [2009] SGCA 63 [21]",
+     "url": "https://www.elitigation.sg/gd/s/2009_SGCA_63",
+     "kind": "case"
+    },
+    {
+     "label": "Kickapoo [2009] SGCA 63 [23]",
+     "url": "https://www.elitigation.sg/gd/s/2009_SGCA_63",
+     "kind": "case"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 27(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z073",
+    "Z074",
+    "Z142"
+   ],
+   "support": [
+    {
+     "quote": "as long as a licensee operates beyond the ambit of the licence agreement, it is without the licensor’s authorisation and a prima facie case of infringement is made out.",
+     "from": "case_2009_SGCA_63.txt"
+    },
+    {
+     "quote": "a trade mark proprietor can mount a legal claim against a party who is still his licensee.",
+     "from": "case_2009_SGCA_63.txt"
+    },
+    {
+     "quote": "without the consent of the proprietor of the trade mark, the person uses in the course of trade a sign which is identical with the trade mark in relation to goods or services which are identical with those for which it is registered.",
+     "from": "trade_marks_act_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-scope-02",
+   "pre": "Paprika Logistics paid a contractor to write software to run its own warehouses. The contract said that this was the purpose and did not deal with copyright. The software is finished and paid for. Paprika now wants to",
+   "a": "run it in its own warehouses",
+   "b": "sell copies of it to other companies",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Payment covers use of the software, and resale needs only a further fee afterwards.",
+     "right": false,
+     "why_not": "A fee afterwards is not enough. Sale to others needs an assignment or a licence that covers it."
+    },
+    {
+     "text": "An implied licence covers what both sides had in mind and not a new line of business.",
+     "right": true
+    },
+    {
+     "text": "Selling software is a new use of copyright, while running it involves no copying.",
+     "right": false,
+     "why_not": "Running it can involve copying too. An implied licence covers the use that both sides intended."
+    }
+   ],
+   "advice_a": "Go ahead and use it. A licence for that purpose can be implied, but ask the contractor to confirm it in writing.",
+   "advice_b": "Get a signed assignment, or a licence that covers sale to others, before you offer the software to anyone.",
+   "law": "A contractor keeps copyright unless a term says otherwise. An implied licence is the minimum needed to give the client what the parties must have intended. It does not let the client take a new and unexpected profitable opportunity.",
+   "takeaway": "Paying for your own use does not pay for resale.",
+   "note": "You can use the software in your warehouses, but do not sell it yet. The contractor keeps the copyright unless an express or implied term says otherwise ({1}). Since you paid for software to run your own warehouses, a licence to do that can be implied, though it is the minimum needed for that purpose. It is limited to what you both had in mind at the date of the contract, and it does not cover a new and unexpected way to make money ({1}). Selling copies is just that. Get a signed assignment or a wider licence first, and agree a price for it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Wave Studio [2022] SGHC 142 [119]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_142",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z062",
+    "Z064",
+    "Z063",
+    "Z065"
+   ],
+   "support": [
+    {
+     "quote": "is entitled to retain the copyright in default of some express or implied term to the contrary effect",
+     "from": "case_2022_SGHC_142.txt"
+    },
+    {
+     "quote": "limited to what is in the joint contemplation of the parties at the date of the contract, and does not exist to enable the Client to take advantage of a new and unexpected profitable opportunity.",
+     "from": "case_2022_SGHC_142.txt"
+    },
+    {
+     "quote": "If necessity requires only the grant of a licence, the ambit of the licence must be the minimum which is required to secure to the Client the entitlement which the parties to the contract must have intended to confer upon him.",
+     "from": "case_2022_SGHC_142.txt"
+    },
+    {
+     "quote": "the need could be satisfied by the grant of a licence or an assignment of the copyright, the implication will be of the grant of a licence only",
+     "from": "case_2022_SGHC_142.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-scope-03",
+   "pre": "Cumin Beauty resells a brand's creams. For two years it has used the brand owner's product photographs in its online listings without asking. Throughout, the brand owner went on supplying the creams and never objected. The brand owner",
+   "a": "knew about the photographs",
+   "b": "did not know about the photographs",
+   "post": ". It now claims infringement for the past use.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Silence is good evidence of consent only where the owner knew of the use.",
+     "right": true
+    },
+    {
+     "text": "A reseller needs no consent only where the brand owner has seen the listings.",
+     "right": false,
+     "why_not": "There is no such exemption. The question is whether the owner's words and conduct showed consent."
+    },
+    {
+     "text": "An owner that knows of a use must sue within two years or lose the claim.",
+     "right": false,
+     "why_not": "The Act allows six years. The question here is whether conduct showed consent."
+    }
+   ],
+   "advice_a": "Defend the past use as licensed by conduct, and gather proof that the owner knew. Get written permission for the future.",
+   "advice_b": "Do not rely on an implied licence. Take the photographs down now, and try to settle the claim for past use.",
+   "law": "Whether conduct gives a licence depends on whether the owner's words and conduct, as known to the user, objectively showed consent. The High Court found one where the owner knew of the use, kept supplying and did not object. Each case turns on its facts.",
+   "takeaway": "An owner's silence about a use it did not know of is weak evidence of consent.",
+   "note": "Look for proof that the brand owner knew about the photographs. Consent can be shown by conduct if, objectively, the owner's words and conduct indicated that it agreed ({1}). In a recent case the High Court found an implied licence where the owner knew of the use, kept supplying the goods and did not object ({2|[75]}). If your brand owner knew, you have a similar defence for the past, although each case turns on its facts ({3|[47]}). If it did not know, do not rely on its silence. Take the photographs down and try to settle. Either way, get written permission for any future use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Beauty Nation [2026] SGHC 77 [43]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    },
+    {
+     "label": "Beauty Nation [2026] SGHC 77 [75]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    },
+    {
+     "label": "Beauty Nation [2026] SGHC 77 [47]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z058",
+    "Z060",
+    "Z059",
+    "Z061",
+    "Z156"
+   ],
+   "support": [
+    {
+     "quote": "whether the words and conduct of the alleged licensor, as made known to the alleged licensee, objectively indicated that the licensor consented to what the licensee was doing",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "viewed in tandem with the lack of objections to the aforesaid use, is telling. I find that implied consent to the use of the aforesaid materials had arisen by conduct",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "whether an implied licence to use a copyright work arises from the copyright owner’s conduct is an inquiry that turns on the specific factual matrix.",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "RKPL continued to supply the Products to Herbs Health, without raising any objections, notwithstanding the Defendants’ Uses.",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "An action may not be brought for an infringement of copyright more than 6 years after the infringement takes place.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-scope-04",
+   "pre": "Sesame Engineering holds a signed licence to make a patented valve in Singapore. The licence says nothing about sub-licensing. Sesame wants to let another business make the valve for that business's own customers. The business is",
+   "a": "its sister company",
+   "b": "an unrelated manufacturer",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A patent licence can be sub-licensed only to the extent that it says so.",
+     "right": true
+    },
+    {
+     "text": "A licence to make a product always includes the right to have others make it.",
+     "right": false,
+     "why_not": "The Patents Act looks for a provision in the licence. This one has none."
+    },
+    {
+     "text": "Patent sub-licences must be granted by the Registrar, whoever receives them.",
+     "right": false,
+     "why_not": "The Registrar does not grant them. They depend on the licence and the patent owner."
+    }
+   ],
+   "advice_a": "Get the patent owner's written agreement before anyone else starts making the valve. Ask for a sub-licensing right that names the companies you need.",
+   "advice_b": null,
+   "law": "Under the Patents Act 1994, a sub-licence may be granted under a patent licence, and the licence may be assigned, to the extent that the licence so provides. The section makes no exception for related companies.",
+   "takeaway": "Silence on sub-licensing means that you need to ask.",
+   "note": "Ask the patent owner before anyone else makes the valve, even your sister company. A sub-licence may be granted under a patent licence to the extent that the licence provides for it ({1}), and yours does not mention it. The section has no exception for companies in the same group. Your sister company is a separate business making valves for customers of its own, so it needs permission as much as an outside manufacturer does. Ask the owner for a written right to sub-license, and have it name the companies that you expect to use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 41(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr41-#pr41-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z025"
+   ],
+   "support": [
+    {
+     "quote": "to the extent that the licence so provides, a sub-licence may be granted under any such licence and any such licence or sub-licence may be assigned or mortgaged",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-scope-05",
+   "pre": "A software licence governed by Singapore law says that Anise Retail “and each of its affiliates” may use the program. Only Anise and the software owner signed it. The owner has wrongly cut off one affiliate, which wants to sue in its own name. The licence",
+   "a": "does not mention third party rights",
+   "b": "says that only the signatories may enforce it",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An outsider can sue only where the contract says in terms that it may.",
+     "right": false,
+     "why_not": "A term that purports to confer a benefit on it can be enough under the Act."
+    },
+    {
+     "text": "A class of outsiders can enforce a term made for its benefit, unless excluded.",
+     "right": true
+    },
+    {
+     "text": "Affiliates share their group's contracts unless the owner has objected to them.",
+     "right": false,
+     "why_not": "Being in the same group is not enough. The right comes from a term that benefits the affiliate."
+    }
+   ],
+   "advice_a": "The affiliate can claim in its own name, as a member of a class that the term is meant to benefit.",
+   "advice_b": "Have Anise bring the claim. The affiliate cannot enforce a contract that reserves enforcement to the signatories.",
+   "law": "A third party may enforce a term that purports to confer a benefit on it, if the contract identifies it by name, class or description. That does not apply if, on a proper construction, the parties did not intend it to be enforceable by the third party.",
+   "takeaway": "Naming affiliates lets them sue only if no other clause takes that right away.",
+   "note": "Check what the licence says about third parties before you decide who sues. A company that did not sign may enforce a term that purports to give it a benefit ({1|Third Parties Act s 2(1)}), provided that the contract identifies it by name or as a member of a class ({2|s 2(3)}). “Each of its affiliates” does that. So if the licence does not mention third party rights, the affiliate can claim in its own name. It cannot if the parties did not intend the term to be enforceable by it ({3|s 2(2)}), and a clause reserving enforcement to the signatories shows that. Anise would then have to bring the claim.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Contracts (Rights of Third Parties) Act 2001 s 2(1)",
+     "url": "https://sso.agc.gov.sg/Act/CRTPA2001?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Contracts (Rights of Third Parties) Act 2001 s 2(3)",
+     "url": "https://sso.agc.gov.sg/Act/CRTPA2001?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Contracts (Rights of Third Parties) Act 2001 s 2(2)",
+     "url": "https://sso.agc.gov.sg/Act/CRTPA2001?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z046",
+    "Z048",
+    "Z047"
+   ],
+   "support": [
+    {
+     "quote": "enforce a term of the contract if — (a) the contract expressly provides that the third party may; or (b) subject to subsection (2), the term purports to confer a benefit on the third party.",
+     "from": "crtpa_2001.txt"
+    },
+    {
+     "quote": "The third party must be expressly identified in the contract by name, as a member of a class or as answering a particular description",
+     "from": "crtpa_2001.txt"
+    },
+    {
+     "quote": "it appears that the parties did not intend the term to be enforceable by the third party.",
+     "from": "crtpa_2001.txt"
+    }
+   ]
+  }
+ ]
+}

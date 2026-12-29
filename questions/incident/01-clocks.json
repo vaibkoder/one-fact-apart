@@ -1,0 +1,494 @@
+{
+ "topic": "clocks",
+ "title": "Which clock starts first",
+ "blurb": "One event can start several deadlines, each from its own moment.",
+ "questions": [
+  {
+   "id": "incident-clocks-01",
+   "pre": "An attack stops payments at a Singapore bank. By 10 am the bank has confirmed that customers are widely affected. Checking whether personal data was also taken will need",
+   "a": "two days",
+   "b": "three weeks",
+   "post": ". When must it notify MAS?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The MAS deadline runs from confirming the outage.",
+     "right": true
+    },
+    {
+     "text": "Every attack on a bank has to be reported to MAS within an hour, whatever it affects.",
+     "right": false,
+     "why_not": "The attack must also have the impact that the Notice describes. Here the outage does."
+    },
+    {
+     "text": "MAS carries out the data check itself once it has been told of the outage.",
+     "right": false,
+     "why_not": "The bank does that check, because it has to decide whether the PDPC must be told."
+    }
+   ],
+   "advice_a": "Notify MAS as soon as possible and by 11 am. Run the data check separately, and keep it reasonably quick so that you can decide whether the PDPC must be told.",
+   "advice_b": null,
+   "law": "Notice FSM-N05 requires a bank to notify MAS within one hour of discovering a relevant incident. The PDPA separately requires a reasonable and quick assessment of a suspected data breach (s 26C(2)).",
+   "takeaway": "Report the outage on its own clock. The data question has another.",
+   "note": "Tell MAS now, and by 11 am at the latest. You have already confirmed a wide impact on customers, and that is discovery of a relevant incident ({1|MAS FAQ A12}). The bank must notify within one hour of that moment ({2|Notice FSM-N05 para 7}). Say that the data check is still under way. That check answers a different question, whether you have a breach to report to the PDPC, and the PDPA asks you to do it reasonably and quickly ({3}). Its length has no effect on the MAS deadline.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice A12",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q003",
+    "Q034",
+    "Q037",
+    "Q038"
+   ],
+   "support": [
+    {
+     "quote": "after they have ascertained that the nature and magnitude of an IT incident meets the criteria set out in the Notice",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "even if no customer information was compromised",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-clocks-02",
+   "pre": "On Monday morning a Singapore online shop that sells to people in Germany is sure that a hacker took its customers' card details. It will finish its PDPA assessment",
+   "a": "on Tuesday",
+   "b": "in two weeks",
+   "post": ". When is its notice to the German authority due?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The EU clock started when the shop became sure of the theft.",
+     "right": true
+    },
+    {
+     "text": "The EU deadline is a fixed 72 hours from the moment the hacker struck.",
+     "right": false,
+     "why_not": "It runs from when the shop became aware of the breach, not from the attack."
+    },
+    {
+     "text": "Stolen card details have to be reported within 72 hours in both countries.",
+     "right": false,
+     "why_not": "The PDPA sets three calendar days after the day of the assessment."
+    }
+   ],
+   "advice_a": "Plan to notify the German authority within 72 hours of Monday morning, and take German advice now. Send what you know and add the rest later. Finish the PDPA assessment on its own timetable.",
+   "advice_b": null,
+   "law": "GDPR Article 33(1) sets 72 hours from becoming aware of the breach, where feasible. The PDPA deadline for the PDPC runs from the day the company assesses the breach as notifiable (s 26D(1)).",
+   "takeaway": "The EU counts from awareness. Singapore counts from the assessment.",
+   "note": "Work to Thursday morning for the German authority, whichever date you finish in Singapore. The GDPR reaches a Singapore shop that offers goods to people in the EU ({1|GDPR Article 3(2)}). Its deadline is 72 hours from becoming aware of the breach ({2|Article 33(1)}). EU regulators treat you as aware once you are reasonably certain that personal data was compromised ({3|EDPB Guidelines 9/2022 para 31}). You reached that point on Monday. The PDPA deadline starts later, on the day you assess the breach as notifiable ({4}). Ask a German adviser to confirm the filing route.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR Article 3(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "GDPR Article 33(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 9/2022 para 31",
+     "url": "https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf#page=11",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q075",
+    "Q082",
+    "Q086"
+   ],
+   "support": [
+    {
+     "quote": "the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "has a reasonable degree of certainty that a security incident has occurred that has led to",
+     "from": "edpb_guidelines_9_2022.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-clocks-03",
+   "pre": "In April, hackers copy 800 customers' records from a power company that owns critical information infrastructure (CII). The power supply is unaffected. The records came from",
+   "a": "the CII itself",
+   "b": "a separate marketing system with no link to the CII",
+   "post": ". Is its first report due within hours?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The two-hour report covers the CII and systems linked to it. An unlinked system normally goes in a quarterly report.",
+     "right": true
+    },
+    {
+     "text": "The Cybersecurity Act does not reach a system outside the CII, so only the PDPC is told.",
+     "right": false,
+     "why_not": "Since 2025 the owner must also report incidents on its other systems."
+    },
+    {
+     "text": "Marketing records are not sensitive enough for any report to a regulator.",
+     "right": false,
+     "why_not": "800 people is a significant scale, so the PDPC must be told whatever the records contain."
+    }
+   ],
+   "advice_a": "Tell it yes. Call the Cyber Security Agency within two hours of becoming aware. Assess the data breach too, and notify the PDPC within three calendar days after the day of assessment.",
+   "advice_b": "Tell it no. Assess the breach and notify the PDPC within three calendar days after the day of assessment. Put the attack in the next quarterly report to the Cyber Security Agency, unless a trigger for a two-hour report appears.",
+   "law": "CII Regulations reg 5: two hours for an incident on the CII. For a system with no link to the CII and no disruption to the essential service, a quarterly report. Special circumstances, such as publicly observable effects, bring back the two hours.",
+   "takeaway": "Ask which system was hit before deciding which regulator hears first.",
+   "note": "Find out first which system was hit. If it was the CII, call the Cyber Security Agency within two hours of becoming aware ({1}). If it was only a marketing system with no link to the CII, the attack goes in your next quarterly report ({2|reg 5(2B)}). An effect the public can observe brings the two-hour report back ({3|reg 5(2D)(a)}). The PDPC must be told in both cases, because 800 people is a significant scale ({4}). That notice is due within three calendar days after the day you assess the breach ({5}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CII Regulations 2018 reg 5(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "CII Regulations 2018 reg 5(2B)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "CII Regulations 2018 reg 5(2D)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q015",
+    "Q056",
+    "Q059",
+    "Q060",
+    "Q061",
+    "Q062"
+   ],
+   "support": [
+    {
+     "quote": "in paragraph (2), within 2 hours after becoming aware of the occurrence",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "no later than the end of the third working day following the end of the quarter in which the owner became aware",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "the owner becomes aware that the cybersecurity incident has any effect which is observable by any member of the public",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "a prescribed cybersecurity incident in respect of any other computer or computer system under the owner’s control that does not fall within paragraph (b)",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "within 2 hours after the occurrence of the circumstance",
+     "from": "cii_regs_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-clocks-04",
+   "pre": "A Singapore retailer with customers in France gets an email saying that its customer files have been stolen and demanding money. After checking its systems, the retailer",
+   "a": "confirms the theft",
+   "b": "has found no sign of a break-in so far",
+   "post": ". Has the EU 72-hour clock started?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The EU clock needs reasonable certainty, and a bare claim is not enough.",
+     "right": true
+    },
+    {
+     "text": "The clock runs from the date of the theft, and that is known only once it is confirmed.",
+     "right": false,
+     "why_not": "The clock runs from when the retailer becomes aware, not from the theft."
+    },
+    {
+     "text": "An unproven threat does not have to be looked into at all.",
+     "right": false,
+     "why_not": "It must be checked promptly. The clock can start as soon as the check turns something up."
+    }
+   ],
+   "advice_a": "Treat the clock as running. Take French advice, and notify the French authority within 72 hours unless a risk to people is unlikely. Assess the breach under the PDPA, and report the demand to the Singapore police at once.",
+   "advice_b": "Treat the clock as not yet running, but keep checking without a pause and record each step. Be ready to notify within 72 hours of finding clear evidence. Report the demand to the Singapore police at once.",
+   "law": "GDPR Article 33(1) runs from awareness. The EDPB's view is that a company is aware after a ransom demand once it has checked and has clear evidence. The PDPC expects an assessment once there are credible grounds.",
+   "takeaway": "A threat starts your checks. Evidence starts the EU clock.",
+   "note": "Check the claim at once, because the answer decides whether your 72 hours have begun. In the EU regulators' own example, a company that receives a ransom demand is aware once it has checked its system and has clear evidence of a breach ({1|EDPB Guidelines 9/2022 para 33}). They allow a short period of investigation before that ({2|para 34}). They do not allow you to put the email aside. If you confirm the theft, the 72 hours run from that point ({3}). The PDPC likewise expects you to assess once there are credible grounds ({4|Key Concepts Guidelines para 20.2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EDPB Guidelines 9/2022 para 33, example 4",
+     "url": "https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "EDPB Guidelines 9/2022 para 34",
+     "url": "https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR Article 33(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.2",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=130",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q003",
+    "Q022",
+    "Q075",
+    "Q086",
+    "Q087",
+    "Q088"
+   ],
+   "support": [
+    {
+     "quote": "after checking its system to confirm it has been attacked the controller has clear evidence that a breach has occurred",
+     "from": "edpb_guidelines_9_2022.txt"
+    },
+    {
+     "quote": "may undertake a short period of investigation in order to establish whether or not a breach has in fact occurred",
+     "from": "edpb_guidelines_9_2022.txt"
+    },
+    {
+     "quote": "not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "Once an organisation has credible grounds to believe that a data breach has occurred",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "has a reasonable degree of certainty that a security incident has occurred that has led to",
+     "from": "edpb_guidelines_9_2022.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-clocks-05",
+   "pre": "An attack shuts down an insurer's claims service and exposes 2,000 customers' records. On Monday the insurer assesses the breach as notifiable to the PDPC. For its root cause report, MAS",
+   "a": "allows an extra two weeks",
+   "b": "holds it to 14 days",
+   "post": ". When must the PDPC be told?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An extension from MAS moves only the report owed to MAS.",
+     "right": true
+    },
+    {
+     "text": "Three days is only a target for the PDPC, so nothing MAS says can move it.",
+     "right": false,
+     "why_not": "It is a limit set by statute: no later than three calendar days after the day of the assessment."
+    },
+    {
+     "text": "MAS passes the insurer's reports to the PDPC, which meets the PDPA duty in time.",
+     "right": false,
+     "why_not": "Notice to another regulator does not satisfy the PDPA. The insurer must notify the PDPC itself."
+    }
+   ],
+   "advice_a": "Notify the PDPC as soon as practicable and by Thursday, using what you know. Give MAS its root cause report by the date MAS has set.",
+   "advice_b": null,
+   "law": "PDPA s 26D(1): notify as soon as practicable and within three calendar days after the day of assessment. Notice FSM-N03 para 8 separately requires a root cause report to MAS within 14 days or a longer period that MAS allows.",
+   "takeaway": "Extra time from one regulator does not carry over to another.",
+   "note": "Notify the PDPC by Thursday, whatever MAS says about its own report. The PDPA gives you three calendar days after the day of your assessment, and Monday was that day ({1}). MAS can lengthen the 14 days for the root cause report under its own Notice ({2|Notice FSM-N03 para 8}). That power does not touch the PDPA, whose duties run alongside those under other written laws ({3}). You do not need a finished root cause for the PDPC. Your notice gives what you know and believe at the time ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "PDPA s 26D(9)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26D(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q007",
+    "Q011",
+    "Q030",
+    "Q036"
+   ],
+   "support": [
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "within 14 days or such longer period as the Authority may allow, from the discovery of the relevant incident",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "apply concurrently with any obligation of the organisation under any other written law to notify any other person (including any public agency) of the occurrence of a data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "must contain, to the best of the knowledge and belief of the organisation at the time it notifies the Commission or affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "An organisation is not regarded to have fulfilled the DBN Obligation under the PDPA just by fulfilling any other breach notification requirements set out under other written laws.",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-clocks-06",
+   "pre": "At 9 am on Monday a Singapore company with customers in Germany is sure that their medical records were stolen, and decides that the breach is notifiable. Its first report reaches",
+   "a": "the PDPC",
+   "b": "the German data protection authority",
+   "post": " at 5 pm on Thursday. Is it within the time limit?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Singapore counts whole days after the day of assessment. The EU counts 72 hours from awareness.",
+     "right": true
+    },
+    {
+     "text": "The EU clock ran from the theft itself, which was before Monday.",
+     "right": false,
+     "why_not": "It ran from when the company became aware."
+    },
+    {
+     "text": "The PDPC counts working days, while the German authority counts calendar days.",
+     "right": false,
+     "why_not": "The PDPC counts calendar days. The difference is between days and hours."
+    }
+   ],
+   "advice_a": "Tell it yes, the notice is within the three-day limit. Check that it could not practicably have gone sooner, because the duty is to notify as soon as practicable.",
+   "advice_b": "Tell it no, the 72 hours ended on Thursday morning. Make sure the report gives the reasons for the delay, send them at once if it does not, and take German advice.",
+   "law": "PDPA s 26D(1): three calendar days after the day of assessment. GDPR Article 33(1): where feasible, 72 hours after becoming aware, and a later notice must give reasons.",
+   "takeaway": "Three days in Singapore can be longer than 72 hours in the EU.",
+   "note": "Put the EU deadline in your diary first, because it falls earlier. The PDPC counts from the day after your assessment, so a Monday assessment gives you until the end of Thursday ({1|Key Concepts Guidelines para 20.22}). The PDPA still asks you to notify as soon as practicable ({2}). The GDPR gives you 72 hours from becoming aware, and those ended on Thursday morning ({3}). A notice that comes later than that must give the reasons for the delay.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.22",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=143",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "GDPR Article 33(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q028",
+    "Q075",
+    "Q076"
+   ],
+   "support": [
+    {
+     "quote": "The first day of the three days starts on the day after the organisation makes the determination",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "Where the notification to the supervisory authority is not made within 72 hours, it shall be accompanied by reasons for the delay.",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  }
+ ]
+}

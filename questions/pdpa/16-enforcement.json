@@ -1,0 +1,876 @@
+{
+ "topic": "enforcement",
+ "title": "Penalties and how cases are resolved",
+ "blurb": "What raises or lowers a penalty, and the routes a PDPC case can take.",
+ "questions": [
+  {
+   "id": "pdpa-enforcement-01",
+   "pre": "A retailer with $200 million in annual turnover in Singapore failed to protect its customers' data. The failure took place in",
+   "a": "August 2022",
+   "b": "November 2022",
+   "post": ". What is the most the PDPC can require it to pay?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Failures before 1 October 2022 can be met only with directions, not with a financial penalty.",
+     "right": false,
+     "why_not": "A penalty of up to $1 million was already available."
+    },
+    {
+     "text": "From 1 October 2022, the limit for a large company is 10% of its worldwide turnover.",
+     "right": false,
+     "why_not": "The percentage applies to annual turnover in Singapore."
+    },
+    {
+     "text": "The higher limit covers only failures on or after 1 October 2022.",
+     "right": true
+    }
+   ],
+   "advice_a": "Up to $1 million. Establish exactly when the failure began and ended, because the date fixes the limit.",
+   "advice_b": "Up to $20 million, which is 10% of its Singapore turnover. Prepare evidence on harm, culpability and what you did to put it right.",
+   "law": "Where annual Singapore turnover exceeds $10 million, the maximum for contraventions on or after 1 October 2022 is 10% of that turnover. In any other case it is $1 million (s 48J(3)).",
+   "takeaway": "Date the failure first. The limit follows from it.",
+   "note": "Work out when the failure took place before you estimate the exposure. A failure in August 2022 carries a maximum of $1 million, however large your turnover, because the higher limit covers only contraventions on or after 1 October 2022 ({1|PDPA s 48J(3)}). The PDPC applied the lower limit for that reason in a decision given in 2026 ({2|Courts [2026] SGPDPC 2 at [32]}). A failure in November 2022 has a maximum of 10% of your annual turnover in Singapore, which here is $20 million. These are limits, and the actual figure turns on harm and culpability.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48J(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48J-",
+     "kind": "act"
+    },
+    {
+     "label": "Courts (Singapore) Pte Ltd [2026] SGPDPC 2 at [32]",
+     "url": "https://www.pdpc.gov.sg/assets/212d471b-723f-4ba2-b7ce-ce0754e71b85.pdf#page=14",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D008",
+    "D066",
+    "D020",
+    "D063"
+   ],
+   "support": [
+    {
+     "quote": "by an organisation whose annual turnover in Singapore exceeds $10 million — 10% of the annual turnover in Singapore of the organisation",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "The statutory maximum financial penalty that may be imposed is thus $1 million.",
+     "from": "courts_2026_sgpdpc_2.txt"
+    },
+    {
+     "quote": "in the case of a contravention on or after 1 October 2022 by an organisation whose annual turnover in Singapore exceeds $10 million",
+     "from": "enforcement_regs_2021_extract.txt"
+    },
+    {
+     "quote": "including contraventions by organisations in the High Turnover Class which occur before 1 October 2022",
+     "from": "marina_bay_sands_2025_sgpdpc_6.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-02",
+   "pre": "In 2025 a software company failed to protect its users' data. Its worldwide turnover is $300 million a year. According to its latest audited accounts, its annual turnover in Singapore is",
+   "a": "$250 million",
+   "b": "$8 million",
+   "post": ". What is the highest penalty it faces?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The percentage applies only to Singapore turnover of more than $10 million.",
+     "right": true
+    },
+    {
+     "text": "Once Singapore turnover passes $10 million, the limit becomes 10% of worldwide turnover.",
+     "right": false,
+     "why_not": "The percentage applies to turnover in Singapore."
+    },
+    {
+     "text": "A company with Singapore turnover of $10 million or less cannot be made to pay a penalty.",
+     "right": false,
+     "why_not": "It can be, up to $1 million."
+    }
+   ],
+   "advice_a": "Up to $25 million. Check the figure in the latest audited accounts, because the PDPC will use the accounts available when it imposes the penalty.",
+   "advice_b": "Up to $1 million. Have the audited accounts ready to show that Singapore turnover is not above $10 million.",
+   "law": "The maximum is 10% of annual turnover in Singapore where that exceeds $10 million, and otherwise $1 million (s 48J(3)). Turnover comes from the latest audited accounts (s 48J(5A)).",
+   "takeaway": "Only Singapore turnover sets the limit.",
+   "note": "Look at turnover in Singapore, not worldwide turnover, to find the maximum. If your Singapore turnover is $250 million, the limit is 10% of it, which is $25 million ({1|PDPA s 48J(3)}). If it is $8 million, you are below the $10 million threshold and the limit is $1 million, although the worldwide figure is $300 million. The PDPC takes the figure from your most recent audited accounts available when it imposes the penalty ({2|s 48J(5A)}). Check that those accounts separate Singapore turnover clearly, because the difference between the two limits is large.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48J(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48J-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 48J(5A)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48J-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "D008",
+    "D009",
+    "D020"
+   ],
+   "support": [
+    {
+     "quote": "by an organisation whose annual turnover in Singapore exceeds $10 million — 10% of the annual turnover in Singapore of the organisation",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "is the amount ascertained from the most recent audited accounts of the organisation or person available at the time the financial penalty is imposed",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "in the case of a contravention on or after 1 October 2022 by an organisation whose annual turnover in Singapore exceeds $10 million",
+     "from": "enforcement_regs_2021_extract.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-03",
+   "pre": "A hotel faces a penalty because weak passwords exposed its guests' data. Three years ago the PDPC found it in breach of the Act for",
+   "a": "another password failure",
+   "b": "marketing to guests without consent",
+   "post": ". Will the earlier breach count against it when the penalty is set?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A second breach of any kind doubles the penalty that would otherwise apply to the new one.",
+     "right": false,
+     "why_not": "No rule doubles the penalty."
+    },
+    {
+     "text": "A second breach means that the hotel is treated as having acted deliberately.",
+     "right": false,
+     "why_not": "Intention or negligence has to be found in the new case."
+    },
+    {
+     "text": "The Act asks about earlier failures to comply, not about similar ones.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Deal with it openly, and show the PDPC what changed after the earlier breach.",
+   "advice_b": null,
+   "law": "The PDPC must have regard to whether an organisation had previously failed to comply with the Act (s 48J(6)(f)). It has said that the failure need not be similar, and that dissimilar ones showing a poor approach to compliance will be considered.",
+   "takeaway": "An earlier breach can count, similar or not.",
+   "note": "Expect the earlier breach to count against you, and show the PDPC what you changed after it. The PDPC must consider whether you previously failed to comply with the Act ({1|PDPA s 48J(6)(f)}). It does not help that the earlier case was about marketing. The PDPC has said that the breaches need not be similar or related, and that dissimilar ones showing a poor approach to compliance will be considered ({2|Courts [2026] SGPDPC 2 at [50]}). A clean record would not have earned a reduction either, because the PDPC has treated a first breach as neutral ({3|Marina Bay Sands [2025] SGPDPC 6 at [116]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48J(6)(f)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48J-",
+     "kind": "act"
+    },
+    {
+     "label": "Courts (Singapore) Pte Ltd [2026] SGPDPC 2 at [50]",
+     "url": "https://www.pdpc.gov.sg/assets/212d471b-723f-4ba2-b7ce-ce0754e71b85.pdf#page=25",
+     "kind": "case"
+    },
+    {
+     "label": "Marina Bay Sands Pte Ltd [2025] SGPDPC 6 at [116]",
+     "url": "https://www.pdpc.gov.sg/assets/25ee3edf-acd0-4172-afdc-f3e5bf1071e3#page=87",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D010",
+    "D067",
+    "D065",
+    "D099"
+   ],
+   "support": [
+    {
+     "quote": "had previously failed to comply with this Act",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "The plain wording of the statute does not require that the previous non-compliances must be similar or related to the present contravention.",
+     "from": "courts_2026_sgpdpc_2.txt"
+    },
+    {
+     "quote": "the fact that this was the Organisation’s first non-compliance with the PDPA is merely a neutral factor",
+     "from": "marina_bay_sands_2025_sgpdpc_6.txt"
+    },
+    {
+     "quote": "Dissimilar antecedents that demonstrate a proclivity towards a poor data protection compliance posture will be considered by the Commission.",
+     "from": "courts_2026_sgpdpc_2.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-04",
+   "pre": "A company with sound privacy practices finds that customer data has leaked. Within days it asks the PDPC to accept a voluntary undertaking. Its letter",
+   "a": "encloses a full plan to fix the cause",
+   "b": "asks for three months to draw up a plan",
+   "post": ". Is the PDPC likely to agree?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A request for more time counts as a denial that the company is responsible.",
+     "right": false,
+     "why_not": "The guide lists these as separate reasons for refusing."
+    },
+    {
+     "text": "The company has to be ready with its plan when it makes the request.",
+     "right": true
+    },
+    {
+     "text": "The PDPC has to accept any undertaking that arrives with a full plan.",
+     "right": false,
+     "why_not": "Acceptance is always at the PDPC's discretion."
+    }
+   ],
+   "advice_a": "It has a realistic prospect, though the decision is the PDPC's. Be ready to start the work at once and to report on progress.",
+   "advice_b": "No. Finish the plan first, covering the cause, the steps and the completion dates, and send the request with it quickly.",
+   "law": "Under s 48L the PDPC may accept a written undertaking. Its Guide on Active Enforcement says that the request needs a remediation plan and that no extra time is given to produce one.",
+   "takeaway": "Bring the repair plan with the request.",
+   "note": "Send your plan with the request. The PDPC's guide expects the request soon after the incident is known ({1|Guide on Active Enforcement}), and says that you will not be given additional time to produce a remediation plan ({2|same guide, remediation plan}). Asking for three months is therefore likely to end in a refusal. A plan should explain the cause, the steps you will take and when they will be finished. Even a complete plan does not guarantee acceptance, because the decision is the PDPC's alone. This is guidance, and not a rule in the Act.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Guide on Active Enforcement, voluntary undertakings",
+     "url": "https://www.pdpc.gov.sg/assets/6bb655ef-0ae0-4db4-bc8c-2f0fcbb578ce#page=18",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Guide on Active Enforcement, voluntary undertakings, remediation plan",
+     "url": "https://www.pdpc.gov.sg/assets/6bb655ef-0ae0-4db4-bc8c-2f0fcbb578ce#page=19",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "D022",
+    "D023",
+    "D024",
+    "D025"
+   ],
+   "support": [
+    {
+     "quote": "invoke the voluntary undertaking process must be made soon after the incident",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "The organisation will not be given additional time to produce the remediation plan.",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "The organisation requests for extended time to produce a remediation",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "The organisation’s execution of a voluntary undertaking does not amount to",
+     "from": "guide_active_enforcement_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-05",
+   "pre": "A company reports a data leak and quickly writes to the PDPC asking for a particular way of dealing with the case. The PDPC agrees. The request was for",
+   "a": "a voluntary undertaking",
+   "b": "the expedited decision procedure",
+   "post": ". Will the case end with a finding that the company broke the law?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An undertaking records a finding of breach, while the expedited procedure is a way to avoid one.",
+     "right": false,
+     "why_not": "It is the other way round."
+    },
+    {
+     "text": "The expedited procedure ends in a finding because it always leads to a financial penalty.",
+     "right": false,
+     "why_not": "It can also end in a warning or directions."
+    },
+    {
+     "text": "One route rests on a promise, the other on an admission of breach.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not normally, if it keeps its promises. Finish each step on time and keep proof, because a broken undertaking can bring the investigation back.",
+   "advice_b": "Yes. Weigh that before you ask, and prepare the admission, the facts and your willingness to accept directions or a penalty.",
+   "law": "The PDPC may discontinue its investigation when it accepts an undertaking (s 50(3)(ca)). Its guide says that giving one is not an admission, and that under the expedited procedure it finds a breach on the company's voluntary admission. The guide also says that the undertaking or the final decision will be published.",
+   "takeaway": "An undertaking makes no admission. The expedited route starts with one.",
+   "note": "Choose the route with the final record in mind. An undertaking is not an admission that you broke the law ({1|Guide on Active Enforcement, effect of an undertaking}), and the PDPC may discontinue its investigation when it accepts one ({2|PDPA s 50(3)(ca)}). If you break your promise, it may resume ({3|s 50(3A)}). Under the expedited procedure you admit liability at the start, and the PDPC then finds a breach ({4|same guide, expedited decision procedure}). A penalty can follow, although an early admission counts in your favour unless you are a repeat offender. The guide says that the undertaking or the final decision will be published.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Guide on Active Enforcement, effect of an undertaking",
+     "url": "https://www.pdpc.gov.sg/assets/6bb655ef-0ae0-4db4-bc8c-2f0fcbb578ce#page=18",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 50(3)(ca)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 50(3A)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Guide on Active Enforcement, expedited decision procedure",
+     "url": "https://www.pdpc.gov.sg/assets/6bb655ef-0ae0-4db4-bc8c-2f0fcbb578ce#page=23",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "D025",
+    "D098",
+    "D019",
+    "D026",
+    "D027",
+    "D028",
+    "D013"
+   ],
+   "support": [
+    {
+     "quote": "The organisation’s execution of a voluntary undertaking does not amount to",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "the Commission accepts a voluntary undertaking given by an organisation or a person under section 48L(1) in relation to the matter",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "the Commission may conduct or resume an investigation under this section at any time if an organisation or a person fails to comply with a voluntary undertaking",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "The PDPC will then proceed to find the organisation in breach of the PDPA",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "Save where an organisation is a repeat offender, an",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "(ii) instituting or resuming a full investigation",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "the Commission may give the organisation or person concerned any direction that the Commission thinks fit in the circumstances to ensure the compliance of the organisation or person with that undertaking",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "The voluntary undertaking will be published by the PDPC",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "The Final Decision will be published by the PDPC.",
+     "from": "guide_active_enforcement_2022.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-06",
+   "pre": "After a data breach, a company rebuilds its security. It asks the PDPC to lower the proposed penalty because of what the work cost, which was",
+   "a": "$80,000",
+   "b": "$8 million",
+   "post": ". Does the amount spent earn a reduction?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The money pays for security the company should already have had.",
+     "right": true
+    },
+    {
+     "text": "Spending can only count if the PDPC approved it in advance.",
+     "right": false,
+     "why_not": "No prior approval is required."
+    },
+    {
+     "text": "Nothing that a company does after a breach has happened can affect the penalty it receives.",
+     "right": false,
+     "why_not": "Prompt and effective action has to be considered."
+    }
+   ],
+   "advice_a": "No. Point to how quickly you acted and how well it worked, and leave the cost out of the centre of your argument.",
+   "advice_b": null,
+   "law": "The PDPC must consider action taken to mitigate, and how timely and effective it was (s 48J(6)(d)). It has refused extra credit for the amount of money spent.",
+   "takeaway": "Speed and results count. The bill does not.",
+   "note": "Do not build your case on the cost of the work, whether it was $80,000 or $8 million. The PDPC has refused extra credit for a large sum spent on repairs, because the spending followed from the company's own extensive failure ({1|Courts [2026] SGPDPC 2 at [52]}). It has also described such spending as a necessary part of the existing security duty ({2|Ezynetic [2025] SGPDPCS 2 at [21(a)]}). Show how quickly you acted and what it achieved, because the PDPC must consider whether your action was timely and effective ({3|PDPA s 48J(6)(d)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Courts (Singapore) Pte Ltd [2026] SGPDPC 2 at [52]",
+     "url": "https://www.pdpc.gov.sg/assets/212d471b-723f-4ba2-b7ce-ce0754e71b85.pdf#page=26",
+     "kind": "case"
+    },
+    {
+     "label": "Ezynetic Pte Ltd [2025] SGPDPCS 2 at [21(a)]",
+     "url": "https://www.pdpc.gov.sg/assets/e41fbd73-1183-4a11-bf30-129103f68b12#page=7",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 48J(6)(d)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48J-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "D068",
+    "D070",
+    "D092"
+   ],
+   "support": [
+    {
+     "quote": "should not be accorded additional mitigatory weight",
+     "from": "courts_2026_sgpdpc_2.txt"
+    },
+    {
+     "quote": "does not warrant a further reduction, as it is a necessary part of its obligation to implement reasonable security arrangements",
+     "from": "ezynetic_2025_sgpdpcs_2.txt"
+    },
+    {
+     "quote": "took any action to mitigate the effects and consequences of the non‑compliance, and the timeliness and effectiveness of that action",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-07",
+   "pre": "The PDPC proposes a $60,000 penalty against a small company. Its audited accounts show that paying the sum in one go would",
+   "a": "force it to stop trading",
+   "b": "strain its cash flow for a few months",
+   "post": ". Should it ask for a lower penalty?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A penalty that would close a company cannot lawfully be imposed at all.",
+     "right": false,
+     "why_not": "The effect on the business has to be weighed, but it is not a bar."
+    },
+    {
+     "text": "Instalments are open only to a company that would otherwise have to stop trading.",
+     "right": false,
+     "why_not": "The Act sets no such condition."
+    },
+    {
+     "text": "A penalty should not crush the business, but a passing cash problem can be met with time to pay.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Send the accounts and explain why the business would not survive, and ask for instalments as a fallback.",
+   "advice_b": "Not on this ground, because the request is likely to fail. Say now that it will need instalments, and apply in writing once the penalty is imposed.",
+   "law": "The PDPC must consider the likely impact on the organisation's ability to continue its usual activities (s 48J(6)(i)). It may extend time or allow instalments (s 48K(9)).",
+   "takeaway": "Hardship may cut the sum. A cash squeeze usually earns time.",
+   "note": "Match the request to what the accounts show. The PDPC has said that penalties should not be crushing or cause undue hardship, and it reduced one on that basis, while calling the case exceptional ({1|Jigyasa [2021] SGPDPCR 1 at [10] to [11]}). If paying would force you to stop trading, ask for a reduction and prove it. If the difficulty is a few months of strained cash flow, ask for instalments, in writing once the penalty is imposed ({2|PDPA s 48K(9)}). The PDPC refused to waive a penalty for a company that was still profitable, but let it pay monthly ({3|People Central [2025] SGPDPCS 4 at [18(c)]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Jigyasa [2021] SGPDPCR 1 at [10] to [11]",
+     "url": "https://www.pdpc.gov.sg/assets/763d3467-da8a-4844-a7a0-ce7a1cdafa78#page=10",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 48K(9)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48K-",
+     "kind": "act"
+    },
+    {
+     "label": "People Central Pte Ltd [2025] SGPDPCS 4 at [18(c)]",
+     "url": "https://www.pdpc.gov.sg/assets/f9fdd00e-2e3d-4e69-a017-4da0db04d1ad#page=10",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D073",
+    "D012",
+    "D072",
+    "D011",
+    "D064"
+   ],
+   "support": [
+    {
+     "quote": "financial penalties imposed should not be crushing or cause undue hardship on organisations",
+     "from": "jigyasa_2021_sgpdpcr_1.txt"
+    },
+    {
+     "quote": "allow the financial penalty to be paid by instalments",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "The financial situation described by the Organisation did not justify a waiver of the financial penalty.",
+     "from": "people_central_2025_sgpdpcs_4.txt"
+    },
+    {
+     "quote": "the likely impact of the imposition of the financial penalty on the organisation or person (as the case may be), including the ability of the organisation or person to continue the usual activities",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "reduce the amount of the financial penalty",
+     "from": "marina_bay_sands_2025_sgpdpc_6.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-08",
+   "pre": "A company that answers a helpline left thousands of callers' health details open to anyone online. It is",
+   "a": "a social enterprise that trains people leaving prison",
+   "b": "a commercial call centre owned by investors",
+   "post": ". Is it held to a lower standard of security because of what it is?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every organisation that runs a helpline has to meet the same fixed technical standard.",
+     "right": false,
+     "why_not": "There is no fixed standard. Reasonable security depends on the data held."
+    },
+    {
+     "text": "The standard follows the data held, not the organisation's purpose.",
+     "right": true
+    },
+    {
+     "text": "The PDPC never considers the kind of organisation it is dealing with, even when it sets a penalty.",
+     "right": false,
+     "why_not": "It can consider the organisation's turnover and finances for the penalty."
+    }
+   ],
+   "advice_a": "No. Match your security to the health details you hold, and do not rely on your status when the PDPC sets a penalty.",
+   "advice_b": null,
+   "law": "Section 24 requires reasonable security arrangements. The PDPC has said that the standard is set by the volume and nature of the data, whether the organisation is a business, a charity or a social enterprise.",
+   "takeaway": "The data sets the standard, not the mission.",
+   "note": "Plan your security around the data, because your status will not lower the standard. The PDPC placed no weight on a vendor's status as a social enterprise when it set the penalty, and said that the standard comes from the volume and nature of the personal data held ({1|Fullerton Healthcare and Agape [2023] SGPDPC 5 at [41]}). Health details of thousands of callers call for strong protection, whoever holds them. The duty to make reasonable security arrangements applies in the same way to a commercial call centre and to a social enterprise ({2|PDPA s 24}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Fullerton Healthcare Group Pte Limited and Agape CP Holdings Pte Ltd [2023] SGPDPC 5 at [41]",
+     "url": "https://www.pdpc.gov.sg/assets/644651a2-d1a9-4cca-9a81-873e48f341bd#page=17",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "D037",
+    "D006"
+   ],
+   "support": [
+    {
+     "quote": "In quantifying the financial penalties imposed, no weight was placed on Agape’s status as a social enterprise.",
+     "from": "fullerton_agape_2023_sgpdpc_5.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-09",
+   "pre": "Attackers copy a claims handler's archive. The stolen files include medical reports on 900 people. Those reports make up",
+   "a": "half of everything taken",
+   "b": "one in every hundred files taken",
+   "post": ". Does that share decide how serious the PDPC will consider the harm?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every stolen file is given the same weight, whatever it contains.",
+     "right": false,
+     "why_not": "The type and nature of the data has to be considered."
+    },
+    {
+     "text": "Harm is measured by its effect on people, and the same 900 people are at risk either way.",
+     "right": true
+    },
+    {
+     "text": "The PDPC looks only at files that the attackers later published or sold.",
+     "right": false,
+     "why_not": "It also considers data that was taken but not published."
+    }
+   ],
+   "advice_a": "No. Tell the PDPC how many people had medical reports taken, and what you have done to reduce the risk to them.",
+   "advice_b": null,
+   "law": "The PDPC must consider the type and nature of the data affected (s 48J(6)(b)). It has rejected the argument that a small proportion of sensitive data makes the harm less severe.",
+   "takeaway": "Count the people at risk, not the percentage.",
+   "note": "Report the number of people whose medical reports were taken, and do not lean on percentages. The PDPC has rejected the argument that harm is less severe because sensitive data was only a small part of what was stolen, since a large amount of other data would then dilute it ({1|Rajah & Tann [2026] SGPDPC 3 at [48]}). The 900 people face the same risk whether their reports were half of the files or one in a hundred. The PDPC must also consider the type and nature of the data affected ({2|PDPA s 48J(6)(b)}), and medical data is likely to be treated as sensitive.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Rajah & Tann Singapore LLP [2026] SGPDPC 3 at [48]",
+     "url": "https://www.pdpc.gov.sg/assets/0a3cecfc-a61c-4966-a369-d31ae5d066a7.pdf#page=25",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 48J(6)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48J-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "D071",
+    "D093"
+   ],
+   "support": [
+    {
+     "quote": "This representation makes the erroneous assumption that the severity of harm is assessed based on the proportion of sensitive personal data",
+     "from": "rajah_tann_2026_sgpdpc_3.txt"
+    },
+    {
+     "quote": "the type and nature of the personal data affected by the non‑compliance",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-10",
+   "pre": "The PDPC sends a company its preliminary decision and proposed penalty. The company replies with a new expert report on how many people were affected. The report",
+   "a": "was finished a year ago but held back",
+   "b": "could not be finished sooner because of the data's size",
+   "post": ". Is the PDPC likely to accept it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act bars any report that was held back, whatever explanation the company gives.",
+     "right": false,
+     "why_not": "This is the PDPC's stated approach, not a bar in the Act."
+    },
+    {
+     "text": "Late evidence needs a strong reason for the delay.",
+     "right": true
+    },
+    {
+     "text": "The PDPC has to accept any evidence that could not have been finished sooner.",
+     "right": false,
+     "why_not": "It said what it will generally do, and kept its discretion."
+    }
+   ],
+   "advice_a": "Probably not. Send it with your representations and explain the delay candidly, but plan on the PDPC deciding without it.",
+   "advice_b": "It may well do so. Explain why the work took so long, and send the report within the time given for representations.",
+   "law": "The company has at least 14 days to make written representations (s 48K(2)). The PDPC has said it will generally not accept fresh evidence at that stage without strong reasons for the delay.",
+   "takeaway": "Send your evidence before the preliminary decision, not after it.",
+   "note": "Send evidence as early as you can, because the PDPC does not generally accept fresh evidence after a preliminary decision unless there are strong reasons why it could not have come earlier ({1|Courts [2026] SGPDPC 2 at [47]}). In that case it did accept new figures, because the dataset was very large and the company needed more time. If your report was delayed by the size of the data, say so and give details. If it was held back for a year, expect it to be refused. You must be given at least 14 days to make written representations on a proposed penalty ({2|PDPA s 48K(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Courts (Singapore) Pte Ltd [2026] SGPDPC 2 at [47]",
+     "url": "https://www.pdpc.gov.sg/assets/212d471b-723f-4ba2-b7ce-ce0754e71b85.pdf#page=23",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 48K(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48K-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "D069",
+    "D090"
+   ],
+   "support": [
+    {
+     "quote": "it will not generally accept any fresh evidence after a preliminary decision is issued, in the absence of any strong reasons as to why that evidence could not be submitted earlier",
+     "from": "courts_2026_sgpdpc_2.txt"
+    },
+    {
+     "quote": "must be at least 14 days after the date the notice is served on that organisation or person",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-11",
+   "pre": "A company moves to a new system without checking that every connection is still protected. Data is stolen through one that is not. A reasonable company would have foreseen this. Its managers",
+   "a": "were warned of the risk beforehand",
+   "b": "never thought about the risk",
+   "post": ". Can the PDPC treat the failure as negligent?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any theft of personal data is automatically treated as negligence by the company that held the data.",
+     "right": false,
+     "why_not": "Negligence needs a failure to meet a reasonable standard."
+    },
+    {
+     "text": "Negligence is only relevant if customers go on to sue the company.",
+     "right": false,
+     "why_not": "The Act requires intention or negligence for a penalty."
+    },
+    {
+     "text": "The test is what a reasonable company would have done, not what managers knew.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Show what checks you did have, and assess the risks of a move like this in writing before the next one.",
+   "advice_b": null,
+   "law": "A penalty needs an intentional or negligent contravention (s 48J(1)). The PDPC applies an objective test of what risks were reasonably foreseeable and what safeguards were reasonable.",
+   "takeaway": "Not having thought about a risk is no defence.",
+   "note": "Prepare for a finding of negligence, even if nobody in the company thought about the risk. The PDPC may impose a penalty only for an intentional or negligent contravention ({1|PDPA s 48J(1)}). It tests negligence objectively, by asking which risks were reasonably foreseeable and which safeguards should have been in place ({2|Marina Bay Sands [2025] SGPDPC 6 at [45]}). If your safeguards fell below that standard for a foreseeable risk, the breach is negligent ({3|at [47]}). So it does not clear you that nobody warned the managers or that they never considered it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48J(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48J-",
+     "kind": "act"
+    },
+    {
+     "label": "Marina Bay Sands Pte Ltd [2025] SGPDPC 6 at [45]",
+     "url": "https://www.pdpc.gov.sg/assets/25ee3edf-acd0-4172-afdc-f3e5bf1071e3#page=28",
+     "kind": "case"
+    },
+    {
+     "label": "Marina Bay Sands Pte Ltd [2025] SGPDPC 6 at [47]",
+     "url": "https://www.pdpc.gov.sg/assets/25ee3edf-acd0-4172-afdc-f3e5bf1071e3#page=29",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "D007",
+    "D062",
+    "D061"
+   ],
+   "support": [
+    {
+     "quote": "an organisation has intentionally or negligently contravened any provision of Part 3, 4, 5, 6, 6A or 6B",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "both evaluated on an objective standard",
+     "from": "marina_bay_sands_2025_sgpdpc_6.txt"
+    },
+    {
+     "quote": "fell below the standard expected of a reasonable organisation, the breach would necessarily be negligent",
+     "from": "marina_bay_sands_2025_sgpdpc_6.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-12",
+   "pre": "A company asks the PDPC to reconsider a decision against it, and files the request in time. The decision requires the company",
+   "a": "to pay a $50,000 penalty",
+   "b": "to repair its access controls within 60 days",
+   "post": ". Must it comply before the PDPC has reconsidered?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A request suspends a penalty, but not, as a rule, a direction.",
+     "right": true
+    },
+    {
+     "text": "A request suspends a direction to do work, but any money has to be paid in the meantime.",
+     "right": false,
+     "why_not": "The Act does it the other way round."
+    },
+    {
+     "text": "Only a penalty can be reconsidered, so a direction to do work has to stand.",
+     "right": false,
+     "why_not": "Directions can be reconsidered too."
+    }
+   ],
+   "advice_a": "No. Payment is on hold until the PDPC decides, but set the money aside in case the penalty is confirmed.",
+   "advice_b": "Yes, unless the PDPC decides otherwise. Carry on with the repairs, and ask the PDPC in writing if you need more time.",
+   "law": "An application for reconsideration does not suspend the effect of the decision unless the PDPC decides otherwise, except for a financial penalty (s 48N(3)). The PDPC may extend the time to apply in exceptional circumstances (s 48N(5)).",
+   "takeaway": "A request for reconsideration puts a penalty on hold, but not usually a direction.",
+   "note": "Separate the money from the work. If the decision requires you to pay $50,000, a request for reconsideration suspends the penalty while the PDPC looks at it again. If it requires repairs within 60 days, the direction stays in force and you must keep to it, unless the PDPC decides otherwise in your case ({1|PDPA s 48N(3)}). Do not treat the request as a reason to stop work. The request itself must reach the PDPC no later than 28 days after the decision is served on you, unless the PDPC extends the time ({2|Enforcement Regulations, reg 11(1)(d)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48N(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P19C-#pr48N-",
+     "kind": "act"
+    },
+    {
+     "label": "Personal Data Protection (Enforcement) Regulations 2021 reg 11(1)(d)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S62-2021?ProvIds=P13-#pr11-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "D014",
+    "D021",
+    "D097"
+   ],
+   "support": [
+    {
+     "quote": "an application for reconsideration does not suspend the effect of the direction or decision to be reconsidered except in the case of an application for reconsideration under subsection (2)",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "no later than 28 days after the contestable decision to be reconsidered is served on the applicant",
+     "from": "enforcement_regs_2021_extract.txt"
+    },
+    {
+     "quote": "extend the time for the organisation or person to make the application for reconsideration if the Commission is satisfied that the extension should be granted by reason of exceptional circumstances in the particular case",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-enforcement-13",
+   "pre": "The PDPC is investigating a leak at a clinic after a patient complained. The patient has since",
+   "a": "settled with the clinic and withdrawn the complaint",
+   "b": "turned down the clinic's offer to settle",
+   "post": ". Can the PDPC carry on with the investigation?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPC has to finish every investigation it opens, whatever the parties to it agree.",
+     "right": false,
+     "why_not": "It may suspend or stop an investigation."
+    },
+    {
+     "text": "A settlement between the parties is void while the PDPC is investigating.",
+     "right": false,
+     "why_not": "Nothing in the Act makes it void."
+    },
+    {
+     "text": "The PDPC may investigate on its own initiative, and a settlement only gives it the option to stop.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Tell the PDPC about any settlement and ask it to stop, but keep cooperating and go on fixing the cause.",
+   "advice_b": null,
+   "law": "The PDPC may investigate on a complaint or of its own motion (s 50(1)). It may suspend or discontinue an investigation where the parties have agreed to settle (s 50(3)).",
+   "takeaway": "Settling with the patient does not settle with the PDPC.",
+   "note": "Keep cooperating with the PDPC, whether or not the patient settles. The PDPC may investigate on a complaint or of its own motion, so it does not need the complaint to continue ({1|PDPA s 50(1)}). A settlement helps, because it is one of the listed reasons for which the PDPC may suspend or stop an investigation ({2|s 50(3)}). The choice is still the PDPC's, so do not treat the settlement as the end of the matter. Tell it about the settlement, and show that you have fixed the cause of the leak.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 50(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 50(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr50-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "D091",
+    "D018"
+   ],
+   "support": [
+    {
+     "quote": "The Commission may, upon complaint or of its own motion, conduct an investigation under this section",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "the parties involved in the matter have mutually agreed to settle the matter",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  }
+ ]
+}

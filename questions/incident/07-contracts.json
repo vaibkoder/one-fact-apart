@@ -1,0 +1,384 @@
+{
+ "topic": "contracts",
+ "title": "Insurers and contracts",
+ "blurb": "Notices owed under policies and agreements, beside those owed by law.",
+ "questions": [
+  {
+   "id": "incident-contracts-01",
+   "pre": "A Singapore retailer has told the PDPC about a data breach. Its cyber policy requires prompt notice of any occurrence that may give rise to a claim, as a condition of cover. So far",
+   "a": "one customer has demanded compensation",
+   "b": "nobody has claimed or complained",
+   "post": ". Should it notify its insurer now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The policy asks for notice of an event that may lead to a claim, and the breach is one.",
+     "right": true
+    },
+    {
+     "text": "The PDPC does not close a case until the insurer has been notified.",
+     "right": false,
+     "why_not": "The PDPA makes no such link. The policy is what requires this notice."
+    },
+    {
+     "text": "Every insurance policy must be notified within three days of a breach.",
+     "right": false,
+     "why_not": "That is close to the PDPA rule. For the insurer, the policy wording sets the time."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify the insurer today, in the way the policy lays down, with the facts known so far. Check whether the policy needs its consent before experts are hired, but do not let that hold up urgent work to contain the breach.",
+   "advice_b": null,
+   "law": "In Stork Technology v First Capital Insurance [2006] SGHC 101, notice was a condition of cover, and the court refused to let the insured decide whether an occurrence that may lead to a claim was worth reporting.",
+   "takeaway": "Notify the insurer about the event. Do not wait for a claim.",
+   "note": "Notify the insurer today, claim or no claim. Your policy asks about an occurrence that may give rise to a claim, and a breach you have reported to the PDPC is hard to describe any other way. The High Court has rejected the idea that the insured decides whether such an occurrence is worth reporting ({1|Stork Technology v First Capital Insurance [2006] SGHC 101}). In that case the insurer could refuse to pay because notice was a condition of cover ({2|same case at [77] and [95]}). Follow the policy on form and address, and keep proof of sending.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Stork Technology v First Capital Insurance [2006] SGHC 101 at [91]",
+     "url": "https://www.elitigation.sg/gd/s/2006_SGHC_101",
+     "kind": "case"
+    },
+    {
+     "label": "Stork Technology v First Capital Insurance [2006] SGHC 101 at [77] and [95]",
+     "url": "https://www.elitigation.sg/gd/s/2006_SGHC_101",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Q114",
+    "Q116"
+   ],
+   "support": [
+    {
+     "quote": "had made the startling proposition that it was for the insured, viz the plaintiff, to decide whether it should give notice of an occurrence that may give rise to a claim. I do not accept this submission",
+     "from": "case_2006_sghc_101.txt"
+    },
+    {
+     "quote": "For the plaintiff’s breach of the notice provision which was clearly a condition precedent to liability attaching on the defendant under the Policy",
+     "from": "case_2006_sghc_101.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-contracts-02",
+   "pre": "A Singapore company told the PDPC of a breach on time but its cyber insurer three months late. The policy makes notice within 30 days a condition precedent, meaning no notice, no cover. The delay",
+   "a": "made no difference to the insurer",
+   "b": "stopped the insurer from investigating",
+   "post": ". Can the insurer refuse to pay on that ground?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Where notice is a condition precedent, the insurer need not prove harm.",
+     "right": true
+    },
+    {
+     "text": "An insurer may refuse to pay whenever a regulator was told before it was.",
+     "right": false,
+     "why_not": "The order does not matter. The company missed the 30 days in the policy."
+    },
+    {
+     "text": "The insurer may refuse to pay any claim about personal data.",
+     "right": false,
+     "why_not": "The refusal rests on the broken notice condition."
+    }
+   ],
+   "advice_a": "Tell it yes, the insurer can probably refuse. Have the exact wording checked, and look at whether the insurer said or did anything that gave up the point.",
+   "advice_b": null,
+   "law": "Stork Technology v First Capital Insurance [2006] SGHC 101 at [90]: an insurer need not prove prejudice before relying on the breach of a condition precedent in the policy.",
+   "takeaway": "Meeting the regulator's deadline does not save a missed policy deadline.",
+   "note": "Expect a refusal, and don't rely on the delay having been harmless. In Singapore an insurer need not prove that it suffered from late notice where the policy makes notice a condition precedent ({1|Stork Technology v First Capital Insurance [2006] SGHC 101 at [90]}). The Court of Appeal has also described a failure to meet such a clause as a complete defence ({2|QBE Insurance v Relax Beach [2023] SGCA 45}). Have the wording checked, because not every notice clause is a condition precedent. Then put the insurer's 30 days in your response plan, next to the PDPC's three calendar days after the day of assessment ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Stork Technology v First Capital Insurance [2006] SGHC 101 at [90]",
+     "url": "https://www.elitigation.sg/gd/s/2006_SGHC_101",
+     "kind": "case"
+    },
+    {
+     "label": "QBE Insurance v Relax Beach [2023] SGCA 45 at [48]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGCA_45",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q115",
+    "Q118"
+   ],
+   "support": [
+    {
+     "quote": "the common law position does not require that an insurer must prove prejudice before he can rely on a breach of a condition precedent in a policy",
+     "from": "case_2006_sghc_101.txt"
+    },
+    {
+     "quote": "If the obligation under the Notification Clause is not fulfilled, then this provides a complete defence to liability under the Policy",
+     "from": "case_2023_sgca_45.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-contracts-03",
+   "pre": "A Singapore supplier's contract says it must tell its customer of any 'actual or suspected' security incident within 24 hours. It stores the customer's client data. This morning, unusual downloads were seen. By this evening its team has",
+   "a": "confirmed a theft of data",
+   "b": "a strong suspicion but no proof",
+   "post": ". Must it tell the customer within the 24 hours?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The contract starts the clock on suspicion.",
+     "right": true
+    },
+    {
+     "text": "Unusual downloads are proof of theft, so the incident was confirmed from the morning.",
+     "right": false,
+     "why_not": "They raise a suspicion. Under this clause that is enough."
+    },
+    {
+     "text": "The PDPA itself gives suppliers 24 hours to report to a customer.",
+     "right": false,
+     "why_not": "The PDPA says without undue delay. The 24 hours come from the contract."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify the customer now and do not use up the 24 hours. Say plainly what is confirmed and what is only suspected, and promise an update at a set time.",
+   "advice_b": null,
+   "law": "The contract sets 24 hours from an actual or suspected incident. PDPA s 26C(3) separately requires notice without undue delay once the supplier has reason to believe that a breach has occurred.",
+   "takeaway": "Read the contract's trigger word before its number of hours.",
+   "note": "Tell your customer now, and in any event before tomorrow morning. Your contract covers a suspected incident as well as a confirmed one, so a strong suspicion is enough to start the 24 hours. The PDPA has its own duty for a company holding data for someone else, which is to notify without undue delay once there is reason to believe that a breach has occurred ({1}). You will usually meet both with one message. Your customer needs it early, because it has to assess the breach once you tell it ({2}). Label the unproven parts as unproven, and don't guess at the cause.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26C(3)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q001",
+    "Q119"
+   ],
+   "support": [
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "that other organisation must, upon notification by the data intermediary, conduct an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-contracts-04",
+   "pre": "A Singapore software company's contract with a customer forbids it to tell anyone about a security incident. A breach of its own user data is notifiable under the PDPA. Does the PDPA protect it from a claim under that clause if it tells",
+   "a": "the PDPC",
+   "b": "its cyber insurer",
+   "post": "?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPA protects only the notices it requires.",
+     "right": true
+    },
+    {
+     "text": "The insurance policy came after the contract, so the older clause wins.",
+     "right": false,
+     "why_not": "The dates do not decide this. The PDPA protects its own notices, and an insurer's is not one."
+    },
+    {
+     "text": "The PDPA protects any notice to a public body, whatever law asks for it.",
+     "right": false,
+     "why_not": "It protects only notices under the PDPA, to the PDPC and to affected individuals."
+    }
+   ],
+   "advice_a": "Tell it yes. It can notify the PDPC as the PDPA requires. Doing so is not by itself a breach of the clause.",
+   "advice_b": "Tell it no. Ask the customer for written consent today, and take advice on how far the clause reaches. Watch the policy deadline. If consent does not come in time, get advice before choosing which obligation to risk.",
+   "law": "PDPA s 26D(8): an organisation does not breach a contractual or other restriction on disclosure merely by notifying the Commission or an affected individual under s 26D.",
+   "takeaway": "The law protects legal notices. For the insurer, put an exception in the contract.",
+   "note": "Go ahead with the PDPC, and stop to think before you write to the insurer. Notifying the PDPC or the affected people as the PDPA requires does not by itself break a duty of secrecy ({1}). That protection does not mention insurers. You may be caught between a clause that forbids disclosure and a policy that needs prompt notice, and a late notice can cost you the cover ({2|QBE Insurance v Relax Beach [2023] SGCA 45}). Ask the customer for consent today, and get advice before the policy deadline if none comes. In future contracts, allow disclosure to regulators, insurers and advisers.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(8)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "QBE Insurance v Relax Beach [2023] SGCA 45 at [48]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGCA_45",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Q010",
+    "Q115",
+    "Q118"
+   ],
+   "support": [
+    {
+     "quote": "is not, by reason only of notifying the Commission under subsection (1) or an affected individual under subsection (2), to be regarded as being in breach of",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "If the obligation under the Notification Clause is not fulfilled, then this provides a complete defence to liability under the Policy",
+     "from": "case_2023_sgca_45.txt"
+    },
+    {
+     "quote": "the common law position does not require that an insurer must prove prejudice before he can rely on a breach of a condition precedent in a policy",
+     "from": "case_2006_sghc_101.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-contracts-05",
+   "pre": "Criminals steal 300 customers' account details from a Singapore bank. Without asking those customers, the bank wants to give their names and account details to",
+   "a": "the police, as a necessary part of its crime report",
+   "b": "its cyber insurer, to support a claim",
+   "post": ". Does the Banking Act allow it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Banking secrecy has an exception for reporting crime. It names none for the bank's own insurer.",
+     "right": true
+    },
+    {
+     "text": "A bank may never share customer information with a private company.",
+     "right": false,
+     "why_not": "It may in some cases, for example where the customer agrees in writing."
+    },
+    {
+     "text": "The police can be told anything about a customer at any time.",
+     "right": false,
+     "why_not": "The exception covers what is necessary for the report, under the laws that the Act names."
+    }
+   ],
+   "advice_a": "Tell it yes, for what is necessary to make the report. Give the details to an authorised officer and keep a record of what was handed over.",
+   "advice_b": "Tell it no, not as things stand. Send the insurer the facts and numbers without anything that identifies a customer. Get written consent, or specific advice, before going further.",
+   "law": "Banking Act s 47(1) bars disclosure of customer information unless the Act allows it. The Third Schedule allows it where necessary to report an offence under a specified written law, and with the customer's written permission.",
+   "takeaway": "The insurer needs the story. It seldom needs the names.",
+   "note": "Give the police what the report needs, and give the insurer the story without the names. A bank may not disclose customer information unless the Banking Act allows it ({1}). One exception covers what is necessary to report an offence ({2|Third Schedule, Part 1, item 5(b)}). Another covers customers who agree in writing ({3|item 1}). No item mentions the bank's own insurer, so it is safest to assume that none applies without advice. Still notify the insurer on time. A claim can usually start with the number of customers and the type of data.",
+   "position": "cautious",
+   "open_note": "The Third Schedule has no item that names a bank's own insurer. Whether a general item could cover a particular disclosure has not been tested in the sources used here. The prudent course is to leave out customers' identities.",
+   "cites": [
+    {
+     "label": "Banking Act 1970 s 47(1)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=pr47-#pr47-",
+     "kind": "act"
+    },
+    {
+     "label": "Banking Act 1970, Third Schedule, Part 1, item 5(b)",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=Sc3-#Sc3-",
+     "kind": "act"
+    },
+    {
+     "label": "Banking Act 1970, Third Schedule, Part 1, item 1",
+     "url": "https://sso.agc.gov.sg/Act/BA1970?ProvIds=Sc3-#Sc3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q051",
+    "Q052",
+    "Q053",
+    "Q054"
+   ],
+   "support": [
+    {
+     "quote": "Customer information must not, in any way, be disclosed by a bank in Singapore or any of its officers to any other person except as expressly provided in this Act.",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "the making of a complaint or report under any specified written law for an offence alleged or suspected to have been committed under any written law",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "Disclosure is permitted in writing by the customer",
+     "from": "banking_act_extracts.txt"
+    },
+    {
+     "quote": "“specified written law” means the Companies Act 1967, the Criminal Procedure Code 2010",
+     "from": "banking_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-contracts-06",
+   "pre": "A Singapore broker's insurance covers loss caused by hacking. Notice is a condition of cover. The broker knows that hackers caused its outage. It uses the same text for MAS and the insurer, and the text says",
+   "a": "only 'our trading system is down'",
+   "b": "'hackers have shut down our trading system'",
+   "post": ". Is that a good notice to the insurer?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The insurer should be told of the event that the policy covers, and that is the hacking.",
+     "right": true
+    },
+    {
+     "text": "An insurer accepts a notice only if its wording differs from what MAS received.",
+     "right": false,
+     "why_not": "The same text can serve both if it states the insured event."
+    },
+    {
+     "text": "An outage has to be reported to MAS only once hackers have been named as the cause.",
+     "right": false,
+     "why_not": "MAS looks at the impact. A plain malfunction can be reportable too."
+    }
+   ],
+   "advice_a": "Tell it not to rely on that. Send a further notice today that says hackers caused the outage, when it happened and what is known so far. Tell MAS the same.",
+   "advice_b": "Tell it yes. Check that it also gives the policy number, the date and anything else the policy asks for, and add details as they come in.",
+   "law": "In QBE Insurance v Relax Beach [2023] SGCA 45 at [49], the Court of Appeal's preliminary view was that notice ought to extend to the facts said to give rise to the insured risk.",
+   "takeaway": "Tell the insurer about the insured event, not only about its effects.",
+   "note": "Write the insurer's notice for the insurer. MAS asks what happened and how services and customers are affected ({1|MAS Circular TCRS/2025/08 para 6}), so tell it about the hackers too. Your insurer needs to see that something it covers has happened. The Court of Appeal's preliminary view is that a notice ought to extend to the facts said to give rise to the insured risk ({2|QBE Insurance v Relax Beach [2023] SGCA 45 at [49]}). Here that is the hacking, and you already know about it. Say so in the first notice, or correct it today.",
+   "position": "cautious",
+   "open_note": "The Court of Appeal gave only a preliminary view, when deciding costs. The prudent course is to state the facts that bring the event within the cover.",
+   "cites": [
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 6",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "QBE Insurance v Relax Beach [2023] SGCA 45 at [49]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGCA_45",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Q045",
+    "Q117",
+    "Q118"
+   ],
+   "support": [
+    {
+     "quote": "Impact of the incident on the FI’s services and customers.",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "Our preliminary view is that the notification ought to have extended to the facts said to give rise to the underlying insured risk.",
+     "from": "case_2023_sgca_45.txt"
+    },
+    {
+     "quote": "If the obligation under the Notification Clause is not fulfilled, then this provides a complete defence to liability under the Policy",
+     "from": "case_2023_sgca_45.txt"
+    }
+   ]
+  }
+ ]
+}

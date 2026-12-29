@@ -1,0 +1,416 @@
+{
+ "topic": "passingoff",
+ "title": "Passing off and names",
+ "blurb": "Protecting a name you never registered, company names and .sg addresses.",
+ "questions": [
+  {
+   "id": "trademarks-passingoff-01",
+   "pre": "A luxury lodge in New Zealand has no trade mark and no office here. It is admired by travel writers in Singapore. A local spa takes the lodge's name. For years, Singapore residents have",
+   "a": "booked and paid for stays while in Singapore",
+   "b": "followed the lodge online, but none has booked",
+   "post": ". Can the lodge show goodwill in Singapore?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Goodwill needs an office here, and taking bookings from Singapore counts as having one.",
+     "right": false,
+     "why_not": "Bookings are not an office. They help because they show custom from people in Singapore."
+    },
+    {
+     "text": "Goodwill needs customers here, and admirers who have never bought are not customers.",
+     "right": true
+    },
+    {
+     "text": "A business that has only online followers in Singapore cannot have any reputation here.",
+     "right": false,
+     "why_not": "It may well have a reputation here. Goodwill is different, because it needs custom from people in Singapore."
+    }
+   ],
+   "advice_a": "Yes, it has a good basis. Collect booking and payment records from Singapore customers, then show how the spa's name misleads them.",
+   "advice_b": "Probably not. Fame without custom is reputation, not goodwill. File a trade mark application here before promoting the lodge further.",
+   "law": "Passing off needs goodwill in Singapore, misrepresentation and damage. The Court of Appeal separates goodwill from reputation, and has found goodwill here for a hotel abroad that took bookings from Singapore-based customers through its reservations offices here.",
+   "takeaway": "Fans are not customers.",
+   "note": "It comes down to whether people here have actually been your customers. The Court of Appeal found goodwill for a hotel in Bali because Singapore-based customers booked at its reservations offices here ({1|Staywell at [153]}). You have no office, so prove that the bookings were made from Singapore. If people only admire you, that is reputation. Wanting to be a customer, without being able to be one, is not ordinarily enough ({2|Novelty v Amanresorts at [62]}). Goodwill is only the first step: you must also show misrepresentation and damage ({3|Singsung at [28]}). Either way, apply to register the name.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Staywell [2013] SGCA 65 at [153]",
+     "url": "https://www.elitigation.sg/gd/s/2013_SGCA_65",
+     "kind": "case"
+    },
+    {
+     "label": "Novelty v Amanresorts [2009] SGCA 13 at [62]",
+     "url": "https://www.elitigation.sg/gd/s/2009_SGCA_13",
+     "kind": "case"
+    },
+    {
+     "label": "Singsung [2016] SGCA 33 at [28]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B099",
+    "B098",
+    "B097"
+   ],
+   "support": [
+    {
+     "quote": "This was sufficient to establish the requisite local custom and business necessary to show that there was goodwill in Singapore attached to the respondents’ Balinese resort.",
+     "from": "case_2013_SGCA_65.txt"
+    },
+    {
+     "quote": "A desire to become a customer of the plaintiff, without the ability to actually be one, cannot ordinarily form the basis of goodwill.",
+     "from": "case_2009_SGCA_13.txt"
+    },
+    {
+     "quote": "the classical trinity of goodwill, misrepresentation and damage",
+     "from": "case_2016_SGCA_33.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-passingoff-02",
+   "pre": "A new cinema has not opened in Singapore yet, but clearly intends to. A nearby bar copies its unregistered name. Before the bar did so, the cinema had",
+   "a": "signed its lease and hired its staff",
+   "b": "run a public campaign that brought 6,000 people to its waiting list",
+   "post": ". Does the cinema have goodwill to protect?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Steps taken before opening build goodwill only if they reached the public and made people want to come.",
+     "right": true
+    },
+    {
+     "text": "A waiting list is goodwill by itself, however the names were collected.",
+     "right": false,
+     "why_not": "A list alone proves little. It helps here because a public campaign created the demand behind it."
+    },
+    {
+     "text": "A lease shows only where a business will be, whereas a waiting list is a binding contract with customers.",
+     "right": false,
+     "why_not": "A waiting list need not be a contract. It matters because it shows public demand for the cinema."
+    }
+   ],
+   "advice_a": "Probably not yet. A lease and staff show your plans, not public demand. File a trade mark application now and begin promoting.",
+   "advice_b": "Yes, it has a good case for goodwill. Keep the campaign material and the dated waiting list as proof of demand.",
+   "law": "A business not yet trading here can have goodwill if it clearly intends to trade and its activities have created demand. The Court of Appeal has said that securing premises or staff without reaching the public is not enough.",
+   "takeaway": "Before opening, show demand and not just preparation.",
+   "note": "The campaign is likely to give you goodwill to protect, but the lease and the staff do not. The Court of Appeal accepts that a business can have goodwill before it opens, as long as it clearly intends to trade here and has already created demand. Taking premises or hiring people shows the intention. If the public has not heard of you, though, there is nothing yet to draw customers in ({1|Staywell at [145]}). A waiting list of 6,000 people is just the kind of demand to prove. Whatever you have done so far, file a trade mark application before the next announcement.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Staywell [2013] SGCA 65 at [145]",
+     "url": "https://www.elitigation.sg/gd/s/2013_SGCA_65",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B100",
+    "B097"
+   ],
+   "support": [
+    {
+     "quote": "but has done nothing to put the business in the awareness of the public so as to create demand, then there clearly is no Singapore goodwill to be protected.",
+     "from": "case_2013_SGCA_65.txt"
+    },
+    {
+     "quote": "the classical trinity of goodwill, misrepresentation and damage",
+     "from": "case_2016_SGCA_33.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-passingoff-03",
+   "pre": "A Singapore exporter sells torches in distinctive packaging from its shop here. Its buyers know the packaging as the exporter's. A local rival copies it. Almost all of the exporter's buyers are",
+   "a": "Singapore companies",
+   "b": "foreign traders who fly in to buy",
+   "post": ". Does the exporter have goodwill in Singapore?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Goodwill follows the nationality of the company selling the goods, and this seller is a local one.",
+     "right": false,
+     "why_not": "The seller's nationality does not decide it. What matters is that the business is carried on with customers here."
+    },
+    {
+     "text": "Exporters are protected by a separate rule that does not require them to have any goodwill at all.",
+     "right": false,
+     "why_not": "The usual elements still apply. The exporter has goodwill because its goods are offered and bought here."
+    },
+    {
+     "text": "Goodwill exists where goods are offered and bought here, whoever the buyers are.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Collect sales records from the shop, and evidence that buyers link the packaging with you. Then deal with misrepresentation and damage.",
+   "advice_b": null,
+   "law": "The Court of Appeal has held that goodwill exists in Singapore when a business offers a product for sale here and a customer buys it here. Customers need not be nationals of, or permanently in, Singapore.",
+   "takeaway": "Goodwill is where you trade, not where your buyers live.",
+   "note": "You have goodwill in Singapore, even if nearly all of your buyers fly in from abroad. The Court of Appeal has said that goodwill clearly exists here when a business offers a product for sale in Singapore and a customer buys it here ({1|Singsung at [67]}). That case was about an exporter whose buyers were mostly foreign traders. Goodwill is only the first of three things you need. You must also show that the copied packaging misleads people into linking the rival's torches with you, and that this damages your business ({2|the same case at [28]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Singsung [2016] SGCA 33 at [67]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    },
+    {
+     "label": "Singsung [2016] SGCA 33 at [28]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B101",
+    "B097"
+   ],
+   "support": [
+    {
+     "quote": "goodwill clearly exists in Singapore when a business offers a product or service for sale in this jurisdiction, and a customer purchases the product or consumes the service here.",
+     "from": "case_2016_SGCA_33.txt"
+    },
+    {
+     "quote": "the classical trinity of goodwill, misrepresentation and damage",
+     "from": "case_2016_SGCA_33.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-passingoff-04",
+   "pre": "A tea house owns a well-used name. A former partner holds the matching .sg address and has no legitimate interest in it. He now uses it to mislead the tea house's customers. When he registered the address, he was acting",
+   "a": "in good faith, for the partnership",
+   "b": "in bad faith, against the partnership",
+   "post": ". Can the tea house win under the .sg dispute policy?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A former partner is always treated as having registered every address in bad faith.",
+     "right": false,
+     "why_not": "No one is presumed to have acted in bad faith. The tea house must prove it, here through the misleading use."
+    },
+    {
+     "text": "Under the .sg policy, bad faith in either registering or using the address is enough.",
+     "right": true
+    },
+    {
+     "text": "The policy protects the older business, whatever the other side's reasons were.",
+     "right": false,
+     "why_not": "Age does not decide the case. The policy requires three things to be proved, including bad faith."
+    }
+   ],
+   "advice_a": "Yes. File a complaint for transfer of the address, and prove your name, his lack of any legitimate interest and his misleading use.",
+   "advice_b": null,
+   "law": "A complainant under the .sg policy must prove that the address is identical or confusingly similar to a name in which it has rights, that the holder has no rights or legitimate interests, and that it was registered or is being used in bad faith. A panel can only cancel or transfer it.",
+   "takeaway": "For .sg, bad use later is enough.",
+   "note": "You can succeed even if he registered the address honestly at the start. The .sg dispute policy asks for proof that the address was registered in bad faith or is being used in bad faith, so his misleading use today is enough on that point ({1|the .sg policy para 4(a)}). You must also prove that the address matches your name and that he has no legitimate interest in it. Keep copies of the pages that mislead your customers. The panel can only cancel the address or transfer it to you ({2|the .sg policy para 4(i)}), so ask for a transfer. Claims for money belong in court.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SGNIC domain name dispute policy para 4(a)",
+     "url": "https://sgnic.sg/docs/default-source/policies-and-agreements/sdrp-policy.pdf?sfvrsn=a309ca25_6#page=2",
+     "kind": "other"
+    },
+    {
+     "label": "SGNIC domain name dispute policy para 4(i)",
+     "url": "https://sgnic.sg/docs/default-source/policies-and-agreements/sdrp-policy.pdf?sfvrsn=a309ca25_6#page=4",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "B105",
+    "B106"
+   ],
+   "support": [
+    {
+     "quote": "the Registrant's domain name has been registered or is being used in bad faith.",
+     "from": "sdrp_policy.txt"
+    },
+    {
+     "quote": "shall be limited to requiring the cancellation of the Registrant's domain name or the transfer of the Registrant's domain name registration to the Complainant.",
+     "from": "sdrp_policy.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-passingoff-05",
+   "pre": "Orchid Freight Pte Ltd finds a new company named Orchid Freight Line Pte Ltd, close enough to be mistaken for it. It asks the Registrar of Companies to direct a change of name, only on the ground of that similarity. The new company was incorporated",
+   "a": "ten months ago",
+   "b": "fourteen months ago",
+   "post": ". Will the Registrar consider the request?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A request based on a similar name must arrive within 12 months of incorporation.",
+     "right": true
+    },
+    {
+     "text": "The Registrar can act against a company only before it files its first annual return.",
+     "right": false,
+     "why_not": "Annual returns are not the test. The Act counts 12 months from the date of incorporation."
+    },
+    {
+     "text": "Once a company has traded for a year, its name becomes its own trade mark.",
+     "right": false,
+     "why_not": "Time alone does not turn a company name into a trade mark. The limit applies only to this kind of request."
+    }
+   ],
+   "advice_a": "Yes, it can be considered. File it now, before the 12 months end, and explain why the names are likely to be mistaken.",
+   "advice_b": "No, it is out of time on this ground. Look at trade mark infringement or passing off. An injunction under the Trade Marks Act would open another route.",
+   "law": "On an application that a company name is likely to be mistaken for another, the Registrar must not consider it unless it is received within 12 months from the company's incorporation. An injunction under the Trade Marks Act is a separate ground.",
+   "takeaway": "Watch for new company names: this window is 12 months from incorporation.",
+   "note": "Move quickly, because this route closes 12 months after the other company was incorporated. At ten months you are in time, and you can ask the Registrar to direct a change of name because the two are likely to be mistaken for each other. At fourteen months the Registrar must not consider a request on that ground ({1}). That does not end the matter. You may still have a claim for trade mark infringement or passing off. If a court restrains the name by an injunction under the Trade Marks Act, that is a separate ground for a direction ({2|the Companies Act s 27(2)(c)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act 1967 s 27(2A)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    },
+    {
+     "label": "Companies Act 1967 s 27(2)(c)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr27-#pr27-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B107",
+    "B108"
+   ],
+   "support": [
+    {
+     "quote": "unless the Registrar receives the application within 12 months from the date of incorporation of the company.",
+     "from": "companies_act_s27.txt"
+    },
+    {
+     "quote": "the use of which has been restrained by an injunction granted under the Trade Marks Act 1998",
+     "from": "companies_act_s27.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-passingoff-06",
+   "pre": "A Singapore wholesaler supplies local shops with rice cookers in boxes that are bound to make shoppers think that they come from a well-known local maker. The shops buying from the wholesaler",
+   "a": "know that the cookers are copies",
+   "b": "think that the cookers are the maker's",
+   "post": ". Can the maker sue the wholesaler for passing off?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A wholesaler answers for whatever its customers later say to the public about the goods they bought.",
+     "right": false,
+     "why_not": "The claim does not rest on what the shops say. It rests on the wholesaler supplying goods that deceive by themselves."
+    },
+    {
+     "text": "A supplier of goods bound to deceive shoppers is liable, even if its own buyers know the truth.",
+     "right": true
+    },
+    {
+     "text": "Selling a copy of another maker's product is always passing off.",
+     "right": false,
+     "why_not": "Copying is not enough by itself. The goods must misrepresent where they come from."
+    }
+   ],
+   "advice_a": "Yes. Claim against the wholesaler for supplying the boxes, with proof of your goodwill, the likely deception of shoppers and the damage.",
+   "advice_b": null,
+   "law": "The Court of Appeal has said that a supplier of inherently deceptive goods is liable for passing off even if its direct trade customers are not deceived, because the goods are prone to deceive end users. Goodwill, misrepresentation and damage are needed.",
+   "takeaway": "Judge the goods by the shopper, not the middleman.",
+   "note": "You can sue the wholesaler even if every shop knew that the cookers were copies. The Court of Appeal has said that someone who supplies goods that are deceptive by their nature is liable even though the trade buyers are not deceived, because the goods are likely to deceive the end users ({1|Singsung at [45]}). So the shops' knowledge gives the wholesaler no way out. You still have to prove goodwill, misrepresentation and damage ({2|the same case at [28]}). Buy samples from several shops, keep the receipts, and show the boxes next to yours. The wholesaler's invoices will help to show the scale.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Singsung [2016] SGCA 33 at [45]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    },
+    {
+     "label": "Singsung [2016] SGCA 33 at [28]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B102",
+    "B097"
+   ],
+   "support": [
+    {
+     "quote": "the supplier will be liable for passing off notwithstanding the fact that his direct customers (as middlemen) are not deceived",
+     "from": "case_2016_SGCA_33.txt"
+    },
+    {
+     "quote": "the classical trinity of goodwill, misrepresentation and damage",
+     "from": "case_2016_SGCA_33.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-passingoff-07",
+   "pre": "A cleaning business has traded for a year under an unregistered name that few people link to it. A rival starts up nearby as Kleenora Office Services. The first business is called",
+   "a": "Kleenora Office Cleaners",
+   "b": "Office Cleaning Services",
+   "post": ". Does that name help it to show confusion?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An invented word is protected automatically, without any proof of goodwill.",
+     "right": false,
+     "why_not": "Goodwill must still be proved. The invented word helps on confusion, which is only part of the claim."
+    },
+    {
+     "text": "Descriptive words can never be protected in passing off, however well known they are.",
+     "right": false,
+     "why_not": "They can be, if the public strongly links them with one business. Few people make that link here."
+    },
+    {
+     "text": "An invented name gets wider protection than words that only describe the trade.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, it helps. The rival took the invented word. Collect proof of your goodwill first, because few people know the name yet.",
+   "advice_b": "Not much. The shared words only describe the work, and the added word may be enough. Build a distinctive name and register it.",
+   "law": "In passing off, the more inventive the name, the more likely confusion is. Where purely descriptive words are used and the association with the trader is not strong, small differences may be enough to avoid liability.",
+   "takeaway": "Descriptive names are cheap to choose and hard to defend.",
+   "note": "You are much better placed if your name is Kleenora, because that is an invented word and the rival has taken it. The Court of Appeal has said that the more inventive the name, the more likely people are to be confused. For purely descriptive words that people do not strongly link with one business, small differences may be enough ({1|Singapore PGA at [55]}). Office Cleaning Services is that kind of name, and the rival's extra word may well be enough. Even with the invented name you must prove goodwill, misrepresentation and damage ({2|Singsung at [28]}). One year of trading that few people noticed will make goodwill the hard part.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Singapore PGA [2013] SGCA 18 at [55]",
+     "url": "https://www.elitigation.sg/gd/s/2013_SGCA_18",
+     "kind": "case"
+    },
+    {
+     "label": "Singsung [2016] SGCA 33 at [28]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B103",
+    "B097",
+    "B104"
+   ],
+   "support": [
+    {
+     "quote": "if purely descriptive words are used and the association is not demonstrably strong, the degree of protection will be less and small differences may then be sufficient to enable a defendant to avoid liability",
+     "from": "case_2013_SGCA_18.txt"
+    },
+    {
+     "quote": "the classical trinity of goodwill, misrepresentation and damage",
+     "from": "case_2016_SGCA_33.txt"
+    },
+    {
+     "quote": "the more distinctive or inventive a sign or name, then the more likely it will be that the relevant segment of the public",
+     "from": "case_2013_SGCA_18.txt"
+    }
+   ]
+  }
+ ]
+}

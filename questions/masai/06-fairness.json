@@ -1,0 +1,390 @@
+{
+ "topic": "fairness",
+ "title": "Fairness, explanation and human review",
+ "blurb": "What the people affected by AI should be able to expect.",
+ "questions": [
+  {
+   "id": "masai-fairness-01",
+   "pre": "A bank uses an AI model to suggest loan refusals. A loan officer reads each one. An officer who disagrees can",
+   "a": "overturn the refusal",
+   "b": "only add a comment to the file",
+   "post": ". The bank describes this as human oversight.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Guidelines require a person to make every credit decision, and a comment is not a decision.",
+     "right": false,
+     "why_not": "There is no such requirement. Oversight should be proportionate to risk."
+    },
+    {
+     "text": "Oversight needs people who have both the authority and the ability to step in and change the outcome.",
+     "right": true
+    },
+    {
+     "text": "A power to overturn is enough by itself, however rarely officers use it or think about it.",
+     "right": false,
+     "why_not": "Institutions should also review interventions and take account of automation bias."
+    }
+   ],
+   "advice_a": "Keep the design. Check that officers use the power in practice and are not simply agreeing with the model.",
+   "advice_b": "Change the design. Give officers, or someone they can escalate to in time, power to stop or reverse a refusal.",
+   "law": "Human oversight should be proportionate to risk. Institutions should consider equipping the people assigned to it with the necessary capabilities, including authority and ability to intervene. They should also take account of automation bias and decision fatigue as AI use grows.",
+   "takeaway": "A reviewer who cannot say no is not oversight.",
+   "note": "The key point is whether your officers can change the outcome. If they can overturn a refusal, keep the design, but check that they really use the power. The Guidelines ask you to take account of automation bias and decision fatigue, which can turn review into routine agreement ({1}). If they can only add a comment, change the design. The Guidelines look for people with the authority and ability to intervene ({2|para 5.9(b)}), so give that power to the officer or to someone the officer can reach in time.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=20",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.9(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=20",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A082",
+    "A083"
+   ],
+   "support": [
+    {
+     "quote": "An FI should put in place and regularly review controls to ensure appropriate human oversight over",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "capabilities, including the necessary authority and ability to intervene.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-fairness-02",
+   "pre": "An insurer treats nationality as a protected attribute. Its tests show that applicants' first language closely tracks nationality. Its AI pricing model uses",
+   "a": "nationality",
+   "b": "first language",
+   "post": ". Should its fairness assessment examine this factor?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A factor that is highly correlated with a protected attribute should be considered as well as the attribute itself.",
+     "right": true
+    },
+    {
+     "text": "Neither factor is protected unless a law or MAS names it, so the insurer can leave both out.",
+     "right": false,
+     "why_not": "The institution defines the relevant protected attributes for its own use."
+    },
+    {
+     "text": "Both factors should be removed, because the Guidelines ban personal attributes from pricing models.",
+     "right": false,
+     "why_not": "There is no such ban. The Guidelines ask for assessment and mitigation."
+    }
+   ],
+   "advice_a": "Yes. Test whether the factor systematically disadvantages particular groups, and record the results and any steps taken to reduce harm.",
+   "advice_b": null,
+   "law": "Where fairness is relevant, an institution should assess it. This may involve defining protected attributes, testing for systematic disadvantage to groups, and documenting results and mitigation. Attributes that substitute for, or are highly correlated with, protected attributes should also be considered.",
+   "takeaway": "Swapping in a close proxy does not remove the question of bias.",
+   "note": "Yes, examine it in both cases. You have chosen to treat nationality as a protected attribute, so using it directly calls for a fairness assessment ({1}). Switching to first language does not avoid that, because the Guidelines say you should also consider factors that are highly correlated with a protected attribute ({2|footnote 36}). Your own tests show that link. Check whether the factor systematically disadvantages particular groups, and record what you found and what you did about it. The Guidelines do not ban the factor outright.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=20",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, footnote 36",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=20",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A092",
+    "A091"
+   ],
+   "support": [
+    {
+     "quote": "involve defining relevant protected attributes",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "Attributes that are substitutes for or highly correlated to the protected attributes should also be considered.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-fairness-03",
+   "pre": "A bank wants to use a complex AI model to decide loan applications. After trying suitable methods, it",
+   "a": "can explain what mainly drives each decision",
+   "b": "cannot explain what drives the decisions",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A model that cannot be explained is banned, and one that can be explained is cleared for use.",
+     "right": false,
+     "why_not": "There is no ban and no automatic clearance. The bank reassesses suitability and applies its other controls."
+    },
+    {
+     "text": "Only the decision letters differ, since explanation is owed to customers who complain and to nobody else.",
+     "right": false,
+     "why_not": "Explanation also matters before launch, for oversight, validation and the choice of model."
+    },
+    {
+     "text": "If an appropriate level of explanation cannot be reached, the choice of model should be looked at again.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go on to your other pre-launch checks. Record the methods used, their limits, and what customers and staff will be told.",
+   "advice_b": "Pause. Reassess whether this model is right for loan decisions, and consider a simpler one or a narrower role.",
+   "law": "AI heavily relied on for credit decisions calls for higher transparency and explainability than low-risk internal use. Institutions may choose their methods. MAS says that if an appropriate degree cannot be achieved with a particular model, the institution should reassess whether that model is appropriate for the use.",
+   "takeaway": "No explanation, then rethink the model.",
+   "note": "Your next step depends on whether you can explain the decisions well enough. AI relied on heavily for credit decisions needs more transparency and explainability than a low-risk internal tool ({1}). If you can explain what mainly drives each decision, move on to your other checks and record the methods and their limits. If you cannot, pause. MAS says you should reassess whether the model is appropriate for that use ({2}). A simpler model, or a narrower role for this one, may be the better answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.15",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=34",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A085",
+    "A084"
+   ],
+   "support": [
+    {
+     "quote": "of transparency and explainability than AI used solely to assist internal users in low-risk tasks.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "the FI should re-assess whether such a model is appropriate for that use case.",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-fairness-04",
+   "pre": "A bank is deciding how much to tell customers about an AI system that",
+   "a": "flags suspected card fraud to investigators",
+   "b": "answers customers' telephone calls",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Callers are owed a full explanation of the model, and fraud tools fall wholly outside transparency.",
+     "right": false,
+     "why_not": "The extent of disclosure turns on use, audience and risk. Fraud tools are not wholly outside."
+    },
+    {
+     "text": "Telling people they are dealing with AI helps them, but explaining fraud controls can help fraudsters.",
+     "right": true
+    },
+    {
+     "text": "Disclosure is needed only where customers deal with the AI directly, so fraud tools raise no question at all.",
+     "right": false,
+     "why_not": "FEAT also favours general disclosure of AI use. The question is how much detail to give."
+    }
+   ],
+   "advice_a": "You may hold back details of the model that would help fraudsters. Record why, and refer to AI use in general terms.",
+   "advice_b": "Plan to tell callers at the start that they are speaking to an AI system.",
+   "law": "Institutions decide what to disclose, and to whom, by the use, audience and risk. MAS's FEAT principles illustrate a firm withholding fraud model details because of manipulation concerns, and telling callers they are speaking to AI. FEAT also favours general disclosure of AI use.",
+   "takeaway": "Tell callers it is AI. Do not brief the fraudsters.",
+   "note": "Match what you say to what the system does. If it answers calls, plan to tell callers at the start that they are speaking to AI. If it flags fraud, you may decide not to explain the model, because the details could help people get round it. MAS's FEAT principles use both situations as illustrations ({1}). They also favour telling people in general terms that you use AI ({2|Principle 12}). MAS leaves the detail to your judgement, based on the use, the audience and the risk ({3}), so record your reasons.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FEAT Principles, para 8.4",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/monographs-and-information-papers/feat-principles-updated-7-feb-19.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FEAT Principles, Principle 12",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/monographs-and-information-papers/feat-principles-updated-7-feb-19.pdf#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.12",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=33",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A088",
+    "A090",
+    "A086",
+    "A089",
+    "A039"
+   ],
+   "support": [
+    {
+     "quote": "begin the conversation by informing the data subject that they are interacting with an AI",
+     "from": "feat_principles.txt"
+    },
+    {
+     "quote": "To increase public confidence, use of AIDA is proactively disclosed to data subjects as",
+     "from": "feat_principles.txt"
+    },
+    {
+     "quote": "An FI is therefore expected to determine what, and to whom, information should be disclosed",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "Firm decides not to share about the AIDA model used, or provide explanations relating to",
+     "from": "feat_principles.txt"
+    },
+    {
+     "quote": "continue to apply for guiding the use of AI in the financial sector.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-fairness-05",
+   "pre": "A bank has defined what fair outcomes mean for its AI lending. It can show how it reduces bias. It took the definition from",
+   "a": "MAS's FEAT principles",
+   "b": "its global group's fairness framework",
+   "post": ". It asks whether MAS will accept that source.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "FEAT is a relevant reference, but the bank may use another framework if it can show how it reduces bias.",
+     "right": true
+    },
+    {
+     "text": "Adopting any published set of fairness principles settles the matter, whichever set the bank picks.",
+     "right": false,
+     "why_not": "The bank should still show how it reduces bias and check that the principles suit the use."
+    },
+    {
+     "text": "Neither source is enough, because each AI use needs a definition written from scratch.",
+     "right": false,
+     "why_not": "Principles can be set at group level and then checked for relevance to each use."
+    }
+   ],
+   "advice_a": "Yes. Keep the evidence of how you reduce bias, and check that the definition suits this use. If you use a group framework, local senior management should make sure it addresses Singapore considerations.",
+   "advice_b": null,
+   "law": "An institution should define fair outcomes and may refer to frameworks such as FEAT. MAS says other frameworks may be used if it can show how it mitigates harmful bias and discriminatory outcomes. Group principles should be assessed use by use, and should adequately address Singapore considerations.",
+   "takeaway": "Any sound framework, with proof that it works.",
+   "note": "Either source is acceptable, so spend your effort on the evidence. MAS calls FEAT a relevant reference, and says you may use other frameworks if you can show how you reduce harmful bias and discrimination ({1}). Check that group principles suit each use ({2|para 10.21}). Your local senior management also remains accountable for making sure a group framework deals with Singapore considerations ({3|MAS AI Guidelines, para 3.6}). FEAT itself continues to apply as guidance on AI in the financial sector ({4|para 1.2}), so keep it in view.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 10.18",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=35",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.21",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=35",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 3.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 1.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A093",
+    "A119",
+    "A052",
+    "A039"
+   ],
+   "support": [
+    {
+     "quote": "An FI has the flexibility to reference other frameworks or principles, provided that the FI can demonstrate",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "should assess their relevance and application at the level of individual AI use cases.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "Local senior management remains accountable for ensuring that group frameworks, if adopted for",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "continue to apply for guiding the use of AI in the financial sector.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-fairness-06",
+   "pre": "An insurer wants to use customers' medical records with an AI tool. The records will be used to",
+   "a": "train a new AI model",
+   "b": "get answers from a finished AI model",
+   "post": ". Should it check first whether customers' consent is needed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "No check is needed for either use while the records stay inside the insurer's secured systems.",
+     "right": false,
+     "why_not": "Keeping data secure does not settle whether consent is needed."
+    },
+    {
+     "text": "The Guidelines set their own consent rule for AI, which replaces data protection law for financial firms.",
+     "right": false,
+     "why_not": "MAS says existing data protection requirements continue to govern consent."
+    },
+    {
+     "text": "Consent questions arise when AI processes personal data as well as when it learns from it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Check the data protection requirements first, including whether consent is needed or already covers this use.",
+   "advice_b": null,
+   "law": "Privacy measures should follow existing requirements. The Guidelines give the example of needing consent when using sensitive personal data to train AI models or processing it with AI. MAS says whether consent is required continues to be governed by existing rules, including the PDPC's.",
+   "takeaway": "No training does not mean no consent question.",
+   "note": "Yes, check before you use the records in either way. The Guidelines give both situations as examples where consent may be needed, namely training a model on sensitive personal data and processing that data with AI ({1}). So the fact that the model is finished and learns nothing does not settle the point. The Guidelines do not set their own consent rule. MAS says whether consent is required is still governed by existing requirements, including those of the Personal Data Protection Commission ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.4(f)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=18",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=32",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A114",
+    "A094",
+    "A095"
+   ],
+   "support": [
+    {
+     "quote": "personal data of customers or employees to train the AI models, or processing such data using AI.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "These requirements apply irrespective of whether data processing or model training is conducted in Singapore or cross-border.",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  }
+ ]
+}

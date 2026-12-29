@@ -1,0 +1,693 @@
+{
+ "topic": "scope",
+ "title": "Who is covered, and the lighter track",
+ "blurb": "Which firms and tools the Guidelines reach, and when basic AI policies are enough.",
+ "questions": [
+  {
+   "id": "masai-scope-01",
+   "pre": "A firm advises clients in Singapore on investments and uses AI to help choose funds for them. It",
+   "a": "holds a financial adviser's licence",
+   "b": "is exempt from holding a financial adviser's licence",
+   "post": ". It asks whether MAS's AI Guidelines cover it.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any business in Singapore that uses AI to deal with consumers falls within the Guidelines, licensed or not.",
+     "right": false,
+     "why_not": "They are addressed to financial institutions, not to every business."
+    },
+    {
+     "text": "A firm exempted from licensing under a MAS Act is still a financial institution here.",
+     "right": true
+    },
+    {
+     "text": "Using AI to choose funds is itself an activity that needs its own MAS licence.",
+     "right": false,
+     "why_not": "The Guidelines create no such licence. Coverage follows from being a financial institution."
+    }
+   ],
+   "advice_a": "Yes. Plan for the Guidelines, starting with what AI you use and whether basic policies would be enough.",
+   "advice_b": null,
+   "law": "The Guidelines apply to all financial institutions as defined in section 2 of the Financial Services and Markets Act 2022. That includes persons exempted from licensing under a MAS Act, unless regulations say otherwise. MAS lists exempt financial advisers.",
+   "takeaway": "Exempt from a licence is not exempt from the Guidelines.",
+   "note": "Yes, you should plan for these Guidelines, whether you are licensed or exempt. They apply to all financial institutions, using the definition in the Financial Services and Markets Act 2022 ({1}). That definition takes in firms exempted from licensing under a MAS Act, unless regulations say otherwise ({2|section 2 of that Act}), and MAS's own list names exempt financial advisers ({3|MAS's web page for the Guidelines}). Start by listing the AI you use, then ask whether basic policies would be enough for you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, footnote 1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Financial Services and Markets Act 2022, s 2",
+     "url": "https://sso.agc.gov.sg/Act/FSMA2022?ProvIds=P11-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS AI Guidelines web page, list of institutions",
+     "url": "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A003",
+    "A002",
+    "A004",
+    "A005"
+   ],
+   "support": [
+    {
+     "quote": "As defined in Section 2 of the Financial Services and Markets Act 2022.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "including any person who is exempted under this Act or any other MAS scheduled Act from being licensed, approved, authorised, designated, recognised, registered or regulated",
+     "from": "fsma_s2_extract.txt"
+    },
+    {
+     "quote": "The MAS Guidelines apply to all financial institutions (FIs) and all forms of AI technologies.",
+     "from": "mas_page_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-02",
+   "pre": "An insurer's claims tool applies fixed rules written by staff, and then a final scoring step. That step",
+   "a": "also follows a fixed formula set by staff",
+   "b": "is learned from past claims data",
+   "post": ". The insurer asks if the tool counts as AI under MAS's Guidelines.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS's scope takes in hybrid tools, so one learned component is enough.",
+     "right": true
+    },
+    {
+     "text": "Only tools that keep adapting after launch are AI, and a learned step always does that.",
+     "right": false,
+     "why_not": "AI tools vary in how far they adapt after launch. The test is whether outputs come from learned premises."
+    },
+    {
+     "text": "A learned scoring step makes the tool high risk, and high-risk tools are what the Guidelines call AI.",
+     "right": false,
+     "why_not": "Risk rating comes after identification. It does not decide what is AI."
+    }
+   ],
+   "advice_a": "Treat it as outside the definition. Record why, and check again if a learned component is added.",
+   "advice_b": "Treat the tool as AI. Bring it into your identification process, inventory and risk rating.",
+   "law": "AI means systems or models that derive outputs through learned premises, such as data. Tools based solely on predefined logic or rules are not AI. MAS's response paper says any element of AI brings a use case, system or model within scope, including hybrid systems.",
+   "takeaway": "One learned step can bring a rules engine into scope.",
+   "note": "Look at how the final score is produced. If it follows a fixed formula your staff set, the tool runs solely on predefined rules and is not AI for these Guidelines ({1}). Record that conclusion and check it again if a learned component is added. If the score is learned from past claims, treat the whole tool as AI, because MAS says its scope covers hybrid systems with any element of AI ({2}). It then belongs in your identification process, your inventory and your risk rating.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 1.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 2.9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A006",
+    "A008",
+    "A007"
+   ],
+   "support": [
+    {
+     "quote": "Calculators or tools whose outputs are solely based on predefined programming logic or rules would",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "This includes hybrid systems, and AI that is partially deployed (i.e. in pilot or proof-of-concept stage).",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "instructions without learning or adaptation would not ordinarily be considered AI for the purpose of these Guidelines.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-03",
+   "pre": "An insurer licenses software that routes claims by fixed rules, which the insurer's staff wrote. Nothing in it learns from data. The vendor's brochure",
+   "a": "calls it an AI-powered claims engine",
+   "b": "calls it a rules-based claims engine",
+   "post": ". The insurer asks if it counts as AI under MAS's Guidelines.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Claims routing never has enough effect on customers for the Guidelines to matter.",
+     "right": false,
+     "why_not": "Effect on customers goes to risk rating. It does not decide what is AI."
+    },
+    {
+     "text": "Third-party software falls outside the Guidelines unless the insurer has modified the vendor's code.",
+     "right": false,
+     "why_not": "Third-party AI is within scope. This tool is outside because it is not AI."
+    },
+    {
+     "text": "The definition turns on how outputs are derived, whatever name the product carries.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as outside the definition. Record how the tool works, and ask the vendor to tell you if a learned component is added.",
+   "advice_b": null,
+   "law": "Tools whose outputs are based solely on predefined programming logic or rules are not AI for the Guidelines. Systems following fixed instructions without learning or adaptation would not ordinarily be AI either.",
+   "takeaway": "Read the mechanism, not the brochure.",
+   "note": "You can treat this software as outside the AI Guidelines, whatever the brochure says. The test is how the tool reaches its output, and one that works solely on predefined rules is not regarded as AI ({1}). Automation that follows fixed instructions without learning would not ordinarily count either ({2|footnote 6}). Keep a short record of how the tool works. Ask the vendor to tell you if a learned component is added, because that would change the answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 1.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, footnote 6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A006",
+    "A007"
+   ],
+   "support": [
+    {
+     "quote": "Calculators or tools whose outputs are solely based on predefined programming logic or rules would",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "instructions without learning or adaptation would not ordinarily be considered AI for the purpose of these Guidelines.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-04",
+   "pre": "A broker's only AI is a tool that drafts routine emails to customers. Each email",
+   "a": "is checked by a staff member before it goes",
+   "b": "goes out automatically with nobody checking it",
+   "post": ". The broker plans to rely on basic AI policies alone.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Once nobody reviews the emails, the broker moves automatically to the full set of expectations.",
+     "right": false,
+     "why_not": "There is no automatic switch. The test is still whether a material adverse impact is unlikely."
+    },
+    {
+     "text": "MAS's examples of light AI use assume that a person checks the output first.",
+     "right": true
+    },
+    {
+     "text": "A draft that a person has checked is that person's own work, so it is no longer AI use.",
+     "right": false,
+     "why_not": "It is still AI use. The check affects how the test for basic policies applies."
+    }
+   ],
+   "advice_a": "The plan generally fits. Record why poor performance is unlikely to cause material harm, and write the review step into your policy.",
+   "advice_b": "Do not rely on MAS's email example. Assess whether bad or missing emails could cause material harm, or bring back a human check.",
+   "law": "Basic policies are enough where poor performance or unavailability of the AI is unlikely to have a material adverse impact on the firm, customers or other stakeholders. Assisting with customer emails generally qualifies, but MAS's examples assume people review and check outputs before use.",
+   "takeaway": "The light-touch examples come with a human check built in.",
+   "note": "The human check is what makes your plan comfortable. If a staff member checks each email before it goes, this is one of MAS's own examples of AI use that generally suits basic policies ({1}). If the emails go out unchecked, do not rely on that example, because MAS assumes people review the output before using it ({2|footnote 13}). You would then need to assess whether poor performance or an outage is unlikely to cause material harm to you, your customers or others ({3|para 2.3}). Bringing back the check is the simpler course.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 2.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, footnote 13",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 2.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A015",
+    "A017",
+    "A014"
+   ],
+   "support": [
+    {
+     "quote": "Using AI to assist in drafting, proofreading or rephrasing emails to customers;",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "Humans involved in these AI use cases should be reviewing and checking the outputs before using them.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "performance or unavailability of the AI services or tools used by the FI is unlikely to have a material",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-05",
+   "pre": "An insurer's only AI is a chatbot that helps staff find internal policies. Staff check its answers before using them. If it failed,",
+   "a": "the IT helpdesk would be swamped with queries",
+   "b": "hardly anyone at the insurer would notice",
+   "post": ". The insurer asks whether basic AI policies are enough.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The final test asks about material harm, and disruption to a workflow is not the measure.",
+     "right": true
+    },
+    {
+     "text": "Internal tools always qualify for basic policies, however much the firm's work depends on them.",
+     "right": false,
+     "why_not": "Internal tools can still cause material harm if they fail. Each needs the test applied."
+    },
+    {
+     "text": "A chatbot is generative AI, which can never be handled under basic policies.",
+     "right": false,
+     "why_not": "MAS gives this kind of internal chatbot as an example for basic policies."
+    }
+   ],
+   "advice_a": "Yes, generally. Record why a failure is unlikely to cause material harm, put the basic policies in place, and review the position periodically.",
+   "advice_b": null,
+   "law": "The test is whether poor performance or unavailability is unlikely to have a material adverse impact. Chatbots helping staff find internal resources generally qualify. MAS dropped its consulted workflow test because it could catch firms using only assistive tools.",
+   "takeaway": "Busy helpdesk, yes. Material harm, no.",
+   "note": "Basic policies should generally be enough for you. An AI chatbot that helps staff find internal policies is one of MAS's own examples ({1}). A swamped helpdesk is inconvenient, but the test is whether a failure is unlikely to cause material harm to you, your customers or others ({2|para 2.3}). MAS first proposed a test based on disrupted workflows and then dropped it, because it could catch firms that only use assistive tools ({3}). Record your reasoning and review it periodically.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 2.4(f)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 2.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 3.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=7",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A016",
+    "A014",
+    "A021",
+    "A017",
+    "A019"
+   ],
+   "support": [
+    {
+     "quote": "Using AI-powered chatbots to assist personnel in locating relevant internal resources, such as",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "performance or unavailability of the AI services or tools used by the FI is unlikely to have a material",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "may unintentionally capture FIs whose AI use is limited to only assistive AI tools",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "Humans involved in these AI use cases should be reviewing and checking the outputs before using them.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "periodic and trigger-based review of whether the FI’s AI use continues to meet the criteria in",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-06",
+   "pre": "A finance company relies on basic AI policies because staff use AI only to summarise internal notes. It now plans to add an AI tool that",
+   "a": "makes charts for internal slides",
+   "b": "decides which borrowers get loans",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "AI that touches customers at all, however slightly, takes a firm off basic policies.",
+     "right": false,
+     "why_not": "The test is material adverse impact. MAS's examples include drafting emails to customers."
+    },
+    {
+     "text": "The lighter track is limited to the uses MAS lists, and lending is not on that list.",
+     "right": false,
+     "why_not": "The list gives examples only. The test in paragraph 2.3 decides."
+    },
+    {
+     "text": "Basic policies last only while the firm's AI use stays unlikely to cause material harm.",
+     "right": true
+    }
+   ],
+   "advice_a": "Stay on basic policies. Put the tool through your approval process, have staff check its output, and record that the test is still met.",
+   "advice_b": "Plan to move to the full set of expectations. Rate the loan tool now and, if it is high risk, apply appropriate life cycle controls as soon as possible.",
+   "law": "Basic policies should include periodic and trigger-based reviews of whether AI use still meets the test: that poor performance or unavailability is unlikely to have a material adverse impact. If not, the full set in Sections 3 to 6 applies, proportionately, with controls for high-risk uses as soon as possible.",
+   "takeaway": "The lighter track has to be re-earned with each new use.",
+   "note": "Check your position again before you add any tool. The test is whether poor performance or an outage is unlikely to cause material harm ({1}). If the new tool only makes charts for internal slides, you can generally stay on basic policies, with staff checking the output. If it decides who gets a loan, it could materially harm borrowers and you. You should then plan for the full set of expectations in Sections 3 to 6 ({2}), and put controls on a high-risk use as soon as possible. Your basic policies should themselves require this kind of trigger-based review ({3|MAS AI Guidelines, para 2.5(f)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 2.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 3.7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 2.5(f)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A014",
+    "A022",
+    "A019",
+    "A015",
+    "A027"
+   ],
+   "support": [
+    {
+     "quote": "performance or unavailability of the AI services or tools used by the FI is unlikely to have a material",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "Otherwise, the FI should implement the full set of expectations set out in Sections 3 to 6 of the Guidelines.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "periodic and trigger-based review of whether the FI’s AI use continues to meet the criteria in",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "Using AI to assist in drafting, proofreading or rephrasing emails to customers;",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "an FI should apply appropriate lifecycle controls for its high risk use cases as soon as possible, and not delay",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-07",
+   "pre": "A fund manager lets an AI model trade client portfolios with no human review. A failure could cost clients heavily. The manager has",
+   "a": "12 staff",
+   "b": "1,200 staff",
+   "post": ". It asks whether basic AI policies are enough.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "MAS sets a staff threshold, and both of these firms are above it.",
+     "right": false,
+     "why_not": "The Guidelines set no staff threshold."
+    },
+    {
+     "text": "The lighter track depends on the harm a failure could cause, not on headcount.",
+     "right": true
+    },
+    {
+     "text": "Fund managers look after client money, so they are always on the full track.",
+     "right": false,
+     "why_not": "A fund manager using AI only for low-impact help can use basic policies."
+    }
+   ],
+   "advice_a": "No. Plan for the full set of expectations, scaled to the size and risk of your business.",
+   "advice_b": null,
+   "law": "Basic policies are enough only if poor performance or unavailability is unlikely to have a material adverse impact on the firm, customers or others. Otherwise Sections 3 to 6 apply, in a manner proportionate to the firm's size and risk profile.",
+   "takeaway": "Small firm, big risk: full set, sensibly scaled.",
+   "note": "Basic policies are not enough here, whatever your headcount. They are for firms whose AI is unlikely to cause material harm if it performs badly or stops ({1}), and unreviewed trading could cost your clients heavily. You should plan for the full set of expectations in Sections 3 to 6 ({2}). Size still matters to how you do it, because the Guidelines apply proportionately to a firm's size and risk profile ({3|MAS AI Guidelines, para 2.1}). A small team can have simpler structures, but it should still cover the ground.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 2.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 3.7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A014",
+    "A022",
+    "A013"
+   ],
+   "support": [
+    {
+     "quote": "performance or unavailability of the AI services or tools used by the FI is unlikely to have a material",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "Otherwise, the FI should implement the full set of expectations set out in Sections 3 to 6 of the Guidelines.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "The Guidelines apply to all FIs in a proportionate manner, according to their size and risk profile.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-08",
+   "pre": "A Singapore-incorporated bank under MAS consolidated supervision has a foreign parent. A Jakarta lender that scores borrowers with AI is",
+   "a": "the bank's own subsidiary",
+   "b": "the foreign parent's subsidiary, outside the bank's group",
+   "post": ". Should the bank extend the Guidelines to the lender?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The group basis runs down to entities under the Singapore bank, not across to sister companies.",
+     "right": true
+    },
+    {
+     "text": "The group basis covers any overseas company in which the bank holds shares, however few they are.",
+     "right": false,
+     "why_not": "MAS describes it as reaching a branch or subsidiary under the institution."
+    },
+    {
+     "text": "A sister company counts as an outside vendor, so the bank can ignore any AI it supplies.",
+     "right": false,
+     "why_not": "Third-party AI that the bank uses or relies on is within scope."
+    }
+   ],
+   "advice_a": "Yes. Include the Jakarta subsidiary in the bank's AI risk framework and plan for the Guidelines on a group basis.",
+   "advice_b": "Not on a group basis. Keep to AI used by the bank and the entities under it, including any AI services the lender supplies to them.",
+   "law": "The Guidelines apply on a group basis to locally incorporated institutions that are under MAS consolidated supervision or own critical information infrastructure. MAS's response paper describes this as reaching a branch or subsidiary under the institution.",
+   "takeaway": "Group basis looks down the chain, not sideways.",
+   "note": "The answer turns on where the Jakarta lender sits. If it is your subsidiary, include it, because the Guidelines apply on a group basis to a locally incorporated bank under MAS consolidated supervision ({1}). MAS describes that as covering an institution with a branch or subsidiary under it ({2}). If the lender belongs to your foreign parent and sits outside your own group, the group basis does not bring it in. You should still cover any AI service it supplies to you or the entities under you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 1.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 2.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A009",
+    "A010",
+    "A024"
+   ],
+   "support": [
+    {
+     "quote": "The Guidelines apply on a group basis for locally",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "The Guidelines apply on a group basis for an FI with a branch or subsidiary under it",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "accesses or otherwise relies upon in support of its business activities.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-09",
+   "pre": "A licensed trust company is planning for October 2027. It",
+   "a": "has not adopted any AI tools",
+   "b": "uses AI only to tidy up internal notes",
+   "post": ". It asks whether it needs an AI policy at all.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every licensed firm should have a full AI inventory and validation team in place.",
+     "right": false,
+     "why_not": "A firm meeting the lighter test can use basic policies instead of the full set."
+    },
+    {
+     "text": "Trust companies hold client assets, so they get a special AI rule of their own.",
+     "right": false,
+     "why_not": "The Guidelines contain no special rule for trust companies."
+    },
+    {
+     "text": "MAS expects basic policies even before a firm adopts AI.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Adopt basic AI policies by 7 October 2027, starting with whether and how staff may use AI. Use paragraph 2.5 of the Guidelines as the checklist.",
+   "advice_b": null,
+   "law": "MAS expects an institution that has yet to adopt AI to set basic AI-related policies, including whether and how staff may use AI, to manage unauthorised use. Firms meeting the lighter test should complete their basic policies within 12 months of issue.",
+   "takeaway": "No AI still calls for an AI policy.",
+   "note": "Yes, you should have a basic AI policy by 7 October 2027. If you have not adopted AI, MAS still expects a policy on whether and how staff may use it, because people may use tools you never approved ({1}). If you only use AI to tidy up internal notes, that is light use of the kind that generally suits basic policies ({2}). Either way, firms on basic policies should finish within 12 months of the Guidelines being issued ({3|para 13.6 of the Response Paper}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 3.14",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 2.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 13.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=51",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A023",
+    "A015",
+    "A028",
+    "A018",
+    "A025"
+   ],
+   "support": [
+    {
+     "quote": "For an FI that has yet to adopt AI, MAS expects the establishment of basic AI-related policies",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "Using AI to assist in drafting, proofreading or rephrasing emails to customers;",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "should complete implementation by 12 months.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "Basic AI governance policies and procedures should minimally include the following:",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "These Guidelines take effect on 7 October 2027. FIs may meet the expectations set out in Sections 3 to",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-scope-10",
+   "pre": "A Singapore online marketplace runs its own AI model to screen payments for fraud, and also sells the model to banks. The marketplace",
+   "a": "holds a payment licence",
+   "b": "is not regulated by MAS",
+   "post": ". It asks whether MAS's AI Guidelines apply to it.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Guidelines cover only banks and payment firms, and an unlicensed company is neither of those.",
+     "right": false,
+     "why_not": "They cover all financial institutions, which is a much wider group."
+    },
+    {
+     "text": "The Guidelines are addressed to financial institutions, who then look to vendors for assurance.",
+     "right": true
+    },
+    {
+     "text": "A licence would make the marketplace answerable for how its bank customers use the model.",
+     "right": false,
+     "why_not": "Each bank keeps primary accountability for its own use of third-party AI, whoever sells it."
+    }
+   ],
+   "advice_a": "Yes. Plan for the Guidelines as a financial institution, and rate the risk of your own use of the model.",
+   "advice_b": "Not directly. Expect bank customers to ask about testing, changes and contract terms, and prepare your answers.",
+   "law": "The Guidelines apply to financial institutions as defined in the Financial Services and Markets Act 2022, which includes payment licensees. An institution keeps primary accountability for third-party AI, and its contracts should give it a risk-appropriate degree of visibility.",
+   "takeaway": "Vendors meet these Guidelines through their customers' contracts.",
+   "note": "If you hold a payment licence, the Guidelines apply to you, because licensed payment firms are financial institutions ({1|section 2 of the Financial Services and Markets Act 2022}). Plan for them and rate the risk of your own use of the model. If you are not regulated by MAS, they are not addressed to you. Your bank customers will still raise them, since a bank keeps primary accountability for the third-party AI it uses ({2}). Expect them to ask for contract terms that let them see when AI is introduced or changed ({3|para 5.10}), and prepare your answers.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Financial Services and Markets Act 2022, s 2",
+     "url": "https://sso.agc.gov.sg/Act/FSMA2022?ProvIds=P11-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.11",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=21",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.10",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=21",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A002",
+    "A096",
+    "A099",
+    "A005"
+   ],
+   "support": [
+    {
+     "quote": "including any person who is exempted under this Act or any other MAS scheduled Act from being licensed, approved, authorised, designated, recognised, registered or regulated",
+     "from": "fsma_s2_extract.txt"
+    },
+    {
+     "quote": "The decision to onboard and use third-party AI is ultimately a decision of the FI, and the FI retains",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "that contractual agreements with third-party providers allow the FI to have a risk-appropriate degree",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "The MAS Guidelines apply to all financial institutions (FIs) and all forms of AI technologies.",
+     "from": "mas_page_guidelines.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "topic": "transfers",
+ "title": "Transfers and licences",
+ "blurb": "What passes copyright, what only permits use, and who can sue.",
+ "questions": [
+  {
+   "id": "copyright-transfers-01",
+   "pre": "A factory's staff drew the artwork for a retailer's packaging. The factory's director later signed a letter to the retailer. It says that the artwork is the retailer's alone and that the factory will let nobody else use it. The letter",
+   "a": "says that the factory 'assigns' the artwork",
+   "b": "never uses the word 'assign' or 'transfer'",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A client owns the copyright in packaging artwork as soon as it pays the factory for the goods.",
+     "right": false,
+     "why_not": "Payment does not transfer copyright. The factory first owned what its staff drew."
+    },
+    {
+     "text": "Copyright can pass without any signature, so long as both sides behave as if it had been transferred.",
+     "right": false,
+     "why_not": "An assignment is valid only if it is written and signed by or on behalf of the assignor."
+    },
+    {
+     "text": "A signed statement can transfer copyright if that is its clear effect, whatever words it uses.",
+     "right": true
+    }
+   ],
+   "advice_a": "Rely on the letter as an assignment for now and keep the signed original. Ask the factory to sign a short confirmatory assignment as well.",
+   "advice_b": null,
+   "law": "An assignment is valid only if it is written and signed by or on behalf of the assignor. The Act sets no special words. Under the earlier Act, the Court of Appeal treated a factory's signed statement as an assignment, although it did not use the language of assignment, because its intended effect was clear.",
+   "takeaway": "For an assignment, look for a signature and a clear intention, not a magic word.",
+   "note": "The letter can be a transfer of the copyright, even if it never says 'assign'. The law requires writing and a signature by or for the party giving up the copyright ({1|section 138}). It does not require particular words. In a similar case, the Court of Appeal held that a factory's signed statement was an assignment. The language of assignment was not expressly used, but the intention was clear ({2|Singsung at [98]}). Each document turns on its own wording and context, however, so the point is not certain. Keep the signed original, and ask the factory to sign a short confirmatory assignment now.",
+   "position": "cautious",
+   "open_note": "Whether a document that does not mention assignment transfers copyright turns on its whole wording and context.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    },
+    {
+     "label": "Singsung [2016] SGCA 33 at [98]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P019",
+    "P145",
+    "P146",
+    "P010"
+   ],
+   "support": [
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "While the language of assignment was not expressly used in the Statement, it is clear that the Yinke Factory intended",
+     "from": "2016_SGCA_33.txt"
+    },
+    {
+     "quote": "The Statement is signed by a representative from the Yinke Factory and a corresponding seal is affixed thus satisfying the formal requirements",
+     "from": "2016_SGCA_33.txt"
+    },
+    {
+     "quote": "the employer is the first owner of any copyright in the relevant work.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-transfers-02",
+   "pre": "In 2019 a resort hired a freelance photographer to photograph its villas. The only contract is the photographer's cost estimate, which the resort's manager signed. A hotel group now wants to buy the copyright from the resort. The estimate",
+   "a": "does not mention copyright",
+   "b": "says that the photographer keeps the copyright",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "By signing that estimate, the resort gave up any right to use the photos itself.",
+     "right": false,
+     "why_not": "The clause deals with who owns the copyright. The resort may still have permission to use the photos."
+    },
+    {
+     "text": "The photographer's clause asks for a further fee, and the resort can sell once it has paid.",
+     "right": false,
+     "why_not": "The clause keeps the copyright with the photographer. A further payment would not move it without a signed assignment."
+    },
+    {
+     "text": "A term in an accepted estimate can displace the rule that clients own commissioned photos.",
+     "right": true
+    }
+   ],
+   "advice_a": "The resort can sign the assignment, as first owner. Tell the hotel group of any particular purpose given to the photographer, who can object to other uses.",
+   "advice_b": "Do not sign an assignment. The photographer owns the copyright, so the hotel group must buy it from the photographer.",
+   "law": "Under an agreement made before 21 November 2021, the client is the first owner of commissioned photographs, unless an agreement made before that date shows a contrary intention. The Appellate Division held, under the earlier Act, that a clause in accepted estimates reserving copyright had that effect. The photographer can object to uses outside a communicated purpose.",
+   "takeaway": "Read the small print on the quotation before you sell the photos.",
+   "note": "For a commission agreed before 21 November 2021, the paying client is the first owner of the photos ({1|section 135(3)}), unless the parties agreed otherwise ({2|section 135(6)}). In a case about hotel photos, accepted estimates became the contract, including their clause reserving copyright ({3|Wave Studio at [42]}). If your estimate says nothing about copyright, the resort can sell. Tell the buyer, though, that the photographer can object to uses outside any particular purpose that you gave ({4|section 135(4)}). If it says that the photographer keeps the copyright, the hotel group must buy from the photographer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 135(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 135(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    },
+    {
+     "label": "Wave Studio [2023] SGHC(A) 11 at [42]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHCA_11",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 135(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr135-#pr135-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P016",
+    "P018",
+    "P125",
+    "P017",
+    "P124"
+   ],
+   "support": [
+    {
+     "quote": "Y is the first owner of any copyright in the commissioned work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any agreement made between X and Y before 21 November 2021.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the Production Estimate was an offer by the respondents which, once accepted by the appellants, formed an agreement subject to the terms set out therein.",
+     "from": "2023_SGHCA_11.txt"
+    },
+    {
+     "quote": "that purpose must be communicated to X and X is entitled to restrain the doing, otherwise than for that particular purpose, of any act comprised in the copyright in the commissioned work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "that the respondents own the works that they were commissioned to create.",
+     "from": "2023_SGHCA_11.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-transfers-03",
+   "pre": "For years a skincare brand has supplied a shop, knowing that the shop uses the brand's product photos in its online listings. Nothing was put in writing. The brand still supplies the shop, but now wants to sue over the listings. It",
+   "a": "wrote last month telling the shop to stop, but the photos are still up",
+   "b": "has never told the shop to stop using the photos",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The law always gives a shop one written warning before any use of a photo can infringe.",
+     "right": false,
+     "why_not": "There is no such rule. The warning mattered here because the shop had permission until then."
+    },
+    {
+     "text": "Copyright lapses if the owner does not object in writing within a few years of learning about a use.",
+     "right": false,
+     "why_not": "Silence does not end copyright. The letter matters because it ended the shop's permission."
+    },
+    {
+     "text": "Conduct can give a licence that lasts until the owner withdraws it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Claim for use of the photos after your letter. Do not claim for the years before it.",
+   "advice_b": "Do not sue yet. Write to the shop first, withdrawing permission and asking it to remove the photos.",
+   "law": "A licence need not be written or signed, unless it is an exclusive licence. The High Court found a licence by conduct where a brand owner knew of a retailer's use of its photos for years and supplies continued without objection. It covered the shop's role as an authorised retailer, and lasted until the cease and desist letter.",
+   "takeaway": "Withdraw any permission before you allege infringement.",
+   "note": "Whether you can sue now turns on whether you have told the shop to stop. Permission to use copyright material does not have to be in writing ({1|Beauty Nation at [40]}). In a similar case, a brand knew of a retailer's use for years and supplies went on without objection. The High Court found an implied licence for the shop's work as an authorised retailer ({2|at [50]}), which lasted until the cease and desist letter ({3|at [51]}). If you wrote last month, claim only for use after the letter. If you have never objected, write first to withdraw permission, and sue only if the photos stay up.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Beauty Nation [2026] SGHC 77 at [40]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    },
+    {
+     "label": "Beauty Nation [2026] SGHC 77 at [50]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    },
+    {
+     "label": "Beauty Nation [2026] SGHC 77 at [51]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P114",
+    "P115",
+    "P116",
+    "P021",
+    "P023"
+   ],
+   "support": [
+    {
+     "quote": "There is no requirement that a licence, to have legal effect, must be in writing or signed by the copyright owner.",
+     "from": "2026_SGHC_77.txt"
+    },
+    {
+     "quote": "an implied licence arose by conduct permitting the Defendants’ Uses for the purpose of executing Herbs Health’s role as an authorised retailer of the Products.",
+     "from": "2026_SGHC_77.txt"
+    },
+    {
+     "quote": "an implied licence for the Defendants’ Uses arose for the aforesaid period of use, up until the issuance of the Cease and Desist Letter.",
+     "from": "2026_SGHC_77.txt"
+    },
+    {
+     "quote": "An exclusive licence of a copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the owner or prospective owner of the copyright.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-transfers-04",
+   "pre": "A distributor holds a signed exclusive licence to show a film in Singapore. A cinema has shown the film without permission, and the distributor wants to sue the cinema in its own name. The licence was granted to the distributor by",
+   "a": "the owner of the copyright",
+   "b": "the owner's exclusive licensee for Asia",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a licence granted by or for the owner makes someone an exclusive licensee who can sue.",
+     "right": true
+    },
+    {
+     "text": "A distributor that deals with the owner directly has paid more, so it alone has suffered a loss.",
+     "right": false,
+     "why_not": "Price and loss do not decide who may sue. The Act looks at who granted the licence."
+    },
+    {
+     "text": "Exclusive rights for Asia cannot be divided by country, so the second licence has no effect at all.",
+     "right": false,
+     "why_not": "It can still take effect as a contract. The difficulty is who granted it, not the territory."
+    }
+   ],
+   "advice_a": "Sue in the distributor's own name. It is an exclusive licensee under the Act.",
+   "advice_b": "Do not sue in the distributor's name. Ask the copyright owner or its exclusive licensee to bring the claim.",
+   "law": "The copyright owner or an exclusive licensee may sue for infringement. An exclusive licence must be granted by the owner or prospective owner. The High Court has held that an exclusive licensee cannot itself grant such a licence. Its sub-licensee has only a contractual sub-licence.",
+   "takeaway": "Trace the licence to the owner before you put your name on the claim.",
+   "note": "Check who signed your licence before you start a claim. Besides the owner, only an exclusive licensee can sue ({1|section 153(1)}), and that licence must be granted by the copyright owner ({2|section 103(1)}). If the owner granted yours, you can sue in your own name. If the owner's exclusive licensee for Asia granted it, you have a contractual sub-licence only. The High Court has held that an exclusive licensee cannot itself grant an exclusive licence of the kind the Act recognises ({3|Tiger Pictures at [27]}). In that case, ask the owner or that licensee to bring the claim.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 153(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr153-#pr153-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 103(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr103-#pr103-",
+     "kind": "act"
+    },
+    {
+     "label": "Tiger Pictures [2023] SGHC 255 at [27]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_255",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P030",
+    "P006",
+    "P123",
+    "P021"
+   ],
+   "support": [
+    {
+     "quote": "if an exclusive licence of the copyright is in force at the time of the infringement — the exclusive licensee.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "granted by the owner or prospective owner of the copyright; and (b) authorising the licensee, to the exclusion of any other person",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A statutory exclusive licensee cannot himself grant a statutory exclusive licence by way of sub-licence.",
+     "from": "2023_SGHC_255.txt"
+    },
+    {
+     "quote": "An exclusive licence of a copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the owner or prospective owner of the copyright.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-transfers-05",
+   "pre": "A film owner and a cinema chain discussed a release by text message. They never agreed on the licence period or on which rights were included. The chain has now booked screens. Last week the owner sent the chain",
+   "a": "a draft contract for comments",
+   "b": "the film file and key, so that it could prepare subtitles",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "With essential terms still open there is no agreed licence, and a file sent for subtitles gives none.",
+     "right": true
+    },
+    {
+     "text": "A film licence is never binding unless both sides have signed a formal document.",
+     "right": false,
+     "why_not": "A licence can be informal, unless it is exclusive. Here the essential terms were never agreed."
+    },
+    {
+     "text": "Text messages can never form part of a contract to license copyright.",
+     "right": false,
+     "why_not": "Agreement can be reached by message. These messages left the essential terms open."
+    }
+   ],
+   "advice_a": "Do not show the film. Agree the licence period, rights and other key terms and sign the licence first.",
+   "advice_b": null,
+   "law": "Showing a film in public without the owner's licence infringes. The High Court has held that the claimant must prove that there was no licence. It found none where essential terms were not agreed, and was not persuaded that sending the screening key showed that the owner believed there was a deal.",
+   "takeaway": "Holding the film file is not the same as holding a licence.",
+   "note": "Do not show the film yet. You need the owner's licence ({1|section 146(1)}), and you have not agreed key points such as the licence period and the rights. In a case about a film release, the High Court found no agreement where such essential terms were still open ({2|Tiger Pictures at [119]}). It was not persuaded that sending the screening key showed that the owner believed there was a deal ({3|at [95]}). So having the file and key does not help you. Settle the open terms and sign the licence before the first screening.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 146(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr146-#pr146-",
+     "kind": "act"
+    },
+    {
+     "label": "Tiger Pictures [2024] SGHC 39 at [119]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGHC_39",
+     "kind": "case"
+    },
+    {
+     "label": "Tiger Pictures [2024] SGHC 39 at [95]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGHC_39",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P023",
+    "P122",
+    "P121",
+    "P120"
+   ],
+   "support": [
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "there was no agreement on the “essential core terms” of the Alleged Agreement.",
+     "from": "2024_SGHC_39.txt"
+    },
+    {
+     "quote": "I am unpersuaded that the claimant’s provision of the DKDM proves that it believed a distribution agreement existed between the parties.",
+     "from": "2024_SGHC_39.txt"
+    },
+    {
+     "quote": "the claimant bears the legal burden of proving that the defendant does not have the licence of the copyright owner",
+     "from": "2024_SGHC_39.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-transfers-06",
+   "pre": "Two photographers jointly own the copyright in a photo. An advertiser has used it without permission. One of them wants to sue the advertiser now. The other",
+   "a": "supports the claim, but does not want to join it",
+   "b": "has not replied to any messages",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "One co-owner can do alone anything that a sole owner could do, including granting an exclusive licence.",
+     "right": false,
+     "why_not": "An exclusive licence needs the consent of every co-owner."
+    },
+    {
+     "text": "Any co-owner may sue an outsider for infringement without joining the others, or getting their agreement.",
+     "right": true
+    },
+    {
+     "text": "Each of the photographers owns half of the photo, and can sue only over the use of that half.",
+     "right": false,
+     "why_not": "A co-owner can sue over the infringement. The claim is not split by parts of the photo."
+    }
+   ],
+   "advice_a": "Go ahead and sue. You do not need the other owner to join the claim.",
+   "advice_b": null,
+   "law": "A copyright owner may sue for infringement. The High Court has held that any co-owner may sue a third party without joining the others. It also quoted English authority that one joint owner cannot grant an exclusive licence without the consent of the rest.",
+   "takeaway": "One co-owner can sue alone, but cannot grant an exclusive licence alone.",
+   "note": "You can sue without waiting for the other photographer. The Act lets a copyright owner bring the claim ({1|section 153(1)}), and the High Court has held that any co-owner may sue an outsider without joining the others ({2}). It therefore does not matter whether your co-owner supports you or is silent. Be careful if the advertiser offers to settle by taking an exclusive licence, though. The court quoted English authority that this needs every owner's consent ({3|at [32]}), so you could not grant it on your own.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 153(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr153-#pr153-",
+     "kind": "act"
+    },
+    {
+     "label": "Wang Choong Li [2015] SGHC 128 at [34]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGHC_128",
+     "kind": "case"
+    },
+    {
+     "label": "Wang Choong Li [2015] SGHC 128 at [32]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGHC_128",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P030",
+    "P151",
+    "P152"
+   ],
+   "support": [
+    {
+     "quote": "if an exclusive licence of the copyright is in force at the time of the infringement — the exclusive licensee.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any of the co-owners of copyright must be able to sue without having to join the other co-owners.",
+     "from": "2015_SGHC_128.txt"
+    },
+    {
+     "quote": "one joint owner cannot grant an exclusive licence without the consent of the other owner or owners.",
+     "from": "2015_SGHC_128.txt"
+    }
+   ]
+  }
+ ]
+}

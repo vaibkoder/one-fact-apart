@@ -1,0 +1,488 @@
+{
+ "topic": "reach",
+ "title": "GDPR reach",
+ "blurb": "When the GDPR applies to a Singapore company, and when it then needs a representative in the EU.",
+ "questions": [
+  {
+   "id": "crossborder-reach-01",
+   "pre": "A private clinic operates only in Singapore and advertises only here. It asks whether the GDPR covers its records of patients who live in Singapore and are",
+   "a": "German citizens",
+   "b": "Singapore citizens",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The GDPR looks at where people are and whom the business targets, not at passports.",
+     "right": true
+    },
+    {
+     "text": "EU citizens carry the GDPR with them, so any business that serves one must comply with it.",
+     "right": false,
+     "why_not": "Citizenship is not a test in article 3."
+    },
+    {
+     "text": "Health data is covered by the GDPR wherever it is held, because it is a special category.",
+     "right": false,
+     "why_not": "The type of data does not decide whether the GDPR applies."
+    }
+   ],
+   "advice_a": "Treat the GDPR as not applying. Handle all these records under the PDPA, and look again if the clinic starts to target people in the EU.",
+   "advice_b": null,
+   "law": "Article 3(2) covers companies outside the EU that offer goods or services to people in the Union or monitor behaviour there. The EDPB says a bank active only in Taiwan is not caught by having German customers there.",
+   "takeaway": "A European passport does not bring the GDPR with it.",
+   "note": "Treat the GDPR as not applying to these records, whatever passport the patient holds. A business with no EU establishment is caught when it offers goods or services to people who are in the Union, or monitors what they do there ({1|GDPR art 3(2)}). Your patients are in Singapore, and so is your marketing. The EU regulators give the parallel example of a bank active only in Taiwan with German customers who live there ({2|EDPB Guidelines 3/2018, example 11}). Keep handling the records under the PDPA. Look at this again if you begin to target people in the EU.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 3(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 3/2018, example 11",
+     "url": "https://edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf#page=16",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X046",
+    "X052"
+   ],
+   "support": [
+    {
+     "quote": "the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "A bank in Taiwan has customers that are residing in Taiwan but hold German citizenship",
+     "from": "edpb_guidelines_3_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-reach-02",
+   "pre": "A Singapore furniture maker with no office in Europe sells through its website. Shoppers in France",
+   "a": "can open the site, which sells only within Singapore",
+   "b": "are offered prices in euro and delivery to Paris",
+   "post": ". Does the GDPR apply to its handling of their data?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any website that can be opened in the EU is offering its services to people there, and is caught.",
+     "right": false,
+     "why_not": "Mere accessibility is not enough to show that intention."
+    },
+    {
+     "text": "What counts is a visible intention to sell to people in the Union, not that the site opens there.",
+     "right": true
+    },
+    {
+     "text": "A company with no office in the EU is outside the GDPR, however it chooses to sell.",
+     "right": false,
+     "why_not": "Article 3(2) was written for companies without an EU establishment."
+    }
+   ],
+   "advice_a": "Treat it as not applying on these facts. Keep a short note of why, and review it if the sales plan changes.",
+   "advice_b": "Assume that it does. Take EU advice on compliance and on appointing a representative.",
+   "law": "Article 3(2) covers offers of goods or services to people in the Union. Recital 23 says mere accessibility of a website is insufficient, while an EU currency or language with the possibility of ordering may show the intention.",
+   "takeaway": "Euro prices and EU delivery bring the GDPR in. A visible website does not.",
+   "note": "Assume the GDPR applies if you quote prices in euro and deliver to Paris. Take EU advice on compliance and on appointing a representative there. A company without an EU office is caught when it offers goods to people in the Union ({1|GDPR art 3(2)}), and the EU regulators treat euro payment and delivery to EU states as signs of that intention ({2|EDPB Guidelines 3/2018, section 2(b)}). If shoppers in France can only look at a site that sells within Singapore, that alone is not enough ({3}). Note your reasons, and review them if your sales plan changes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 3(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 3/2018, section 2(b) and example 14",
+     "url": "https://edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf#page=18",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR recital 23",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#rct_23",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X046",
+    "X138",
+    "X047"
+   ],
+   "support": [
+    {
+     "quote": "the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "demonstrates that there is an intention on the part of the Turkish website to offer its services to individuals in the Union",
+     "from": "edpb_guidelines_3_2018.txt"
+    },
+    {
+     "quote": "Whereas the mere accessibility of the controller's, processor's or an intermediary's website in the Union, of an email address or of other contact details, or the use of a language generally used in the third country where the controller is established, is insufficient",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-reach-03",
+   "pre": "A Swedish drug company runs all its trial data processing through its branch in Singapore. The patients in the trial are in",
+   "a": "Sweden",
+   "b": "Thailand",
+   "post": ". Does the GDPR apply to the branch's processing?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The GDPR protects people in the Union, so a trial with Asian patients falls outside it.",
+     "right": false,
+     "why_not": "That test is for companies without an EU establishment."
+    },
+    {
+     "text": "Processing done in Singapore is governed by the PDPA, which shuts out the GDPR here.",
+     "right": false,
+     "why_not": "Both can apply; the GDPR covers processing that takes place outside the Union too."
+    },
+    {
+     "text": "The branch works as part of a Swedish company, so where patients live does not matter.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Run the branch's work to GDPR standards, with the Swedish head office's advice, and meet the PDPA in Singapore as well.",
+   "advice_b": null,
+   "law": "Article 3(1) covers processing in the context of an EU establishment's activities, wherever it takes place. The EDPB gives this very example of a Stockholm company with its trial data in a Singapore branch.",
+   "takeaway": "A branch of an EU company carries the GDPR with it.",
+   "note": "Run the branch's trial work to GDPR standards, whether the patients are in Sweden or Thailand. The GDPR covers processing in the context of the activities of an establishment in the Union, regardless of where the processing takes place ({1}). The EU regulators use a Stockholm company with a Singapore branch as their own example ({2|EDPB Guidelines 3/2018, example 5}). The patients' location matters only for companies that have no EU establishment. Take your lead from the Swedish head office on GDPR points, and meet the PDPA in Singapore as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 3(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 3/2018, example 5",
+     "url": "https://edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X045",
+    "X051"
+   ],
+   "support": [
+    {
+     "quote": "in the context of the activities of an establishment of a controller or a processor in the Union, regardless of whether the processing takes place in the Union or not",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "that processing is carried out in the context of the activities of the pharmaceutical company in Stockholm",
+     "from": "edpb_guidelines_3_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-reach-04",
+   "pre": "A Singapore tour operator sells to travellers in France and in Malaysia. It hires a Singapore call centre to ring past customers with new offers. This campaign's customers are in",
+   "a": "France",
+   "b": "Malaysia",
+   "post": ". Is the call centre itself caught by the GDPR for it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Once a client is under the GDPR, everything its processors do for it is covered.",
+     "right": false,
+     "why_not": "The test looks at each processing activity, not at the client as a whole."
+    },
+    {
+     "text": "A processor is caught when its own work is related to targeting people in the Union.",
+     "right": true
+    },
+    {
+     "text": "Only controllers can be caught from outside the EU, so a call centre that acts for others never is.",
+     "right": false,
+     "why_not": "Article 3(2) covers processors as well as controllers."
+    }
+   ],
+   "advice_a": "Yes, on the EDPB's view. Take EU advice, and agree GDPR processor terms with the operator.",
+   "advice_b": "No, not for this campaign. Follow the PDPA, and check Malaysian law before calling.",
+   "law": "Article 3(2) covers controllers and processors outside the Union whose processing relates to offering goods or services to people there. The EDPB treats a call centre contacting a tour company's EU customers as caught.",
+   "takeaway": "A processor can be under the GDPR in its own right.",
+   "note": "Assume the call centre is caught for the French campaign. The GDPR reaches processors outside the Union, as well as controllers, when their work is related to offering services to people there ({1|GDPR art 3(2)}). The EU regulators give the example of a call centre in Tunisia promoting a Turkish tour company to customers in France and other EU states ({2|EDPB Guidelines 3/2018, example 21}). Take EU advice and agree GDPR processor terms with the operator. A campaign aimed at customers in Malaysia is different work. Follow the PDPA for that, and check Malaysian law before calling.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 3(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 3/2018, example 21",
+     "url": "https://edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf#page=22",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X046",
+    "X054",
+    "X055"
+   ],
+   "support": [
+    {
+     "quote": "the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "contact former customers in Ireland, France, Belgium and Spain in order to get feedback on their previous travels",
+     "from": "edpb_guidelines_3_2018.txt"
+    },
+    {
+     "quote": "Processing activities which are “related” to the targeting activity which triggered the application of Article 3(2) fall within the territorial scope of the GDPR",
+     "from": "edpb_guidelines_3_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-reach-05",
+   "pre": "A Singapore software company sells subscriptions to consumers in Germany. In the EU it has",
+   "a": "a staffed Berlin office that promotes those sales",
+   "b": "no office or staff",
+   "post": ". Must it appoint an EU representative?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A representative is needed only by companies that hold sensitive data about people in the EU.",
+     "right": false,
+     "why_not": "Sensitive data matters to the exemption; it is not what triggers the duty."
+    },
+    {
+     "text": "Every company that has its head office outside the EU must appoint one, whether or not it has an office there.",
+     "right": false,
+     "why_not": "The duty applies only where article 3(2) applies."
+    },
+    {
+     "text": "Representatives are for companies caught without an EU establishment, and a sales office can be one.",
+     "right": true
+    }
+   ],
+   "advice_a": "Probably not. The GDPR is likely to apply through the Berlin office instead, so confirm that with German counsel.",
+   "advice_b": "Yes, unless the narrow exemption applies. Appoint one in writing in Germany and name it in the privacy notice.",
+   "law": "The duty to appoint a representative arises where article 3(2) applies, which is for companies not established in the Union. The EDPB says a Berlin marketing office can bring a foreign website's processing under article 3(1).",
+   "takeaway": "An EU office does not take you outside the GDPR, but it can remove the need for a representative.",
+   "note": "Appoint a representative in Germany, in writing, if you have no office or staff in the EU. That duty falls on companies caught because they sell to people in the Union without being established there ({1}), and its exemption is narrow. If your Berlin office promotes the sales, you probably do not need one. The EU regulators consider that a local marketing office can be inextricably linked to a foreign website's processing ({2|EDPB Guidelines 3/2018, example 2}), and the GDPR then applies directly. You must still comply with it. Ask German counsel to confirm which route fits.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 27(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_27",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 3/2018, example 2",
+     "url": "https://edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X048",
+    "X059",
+    "X045"
+   ],
+   "support": [
+    {
+     "quote": "Where Article 3(2) applies, the controller or the processor shall designate in writing a representative in the Union",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "it can be considered that the activities of the European office in Berlin are inextricably linked to the processing of personal data carried out by the Chinese e-commerce website",
+     "from": "edpb_guidelines_3_2018.txt"
+    },
+    {
+     "quote": "in the context of the activities of an establishment of a controller or a processor in the Union, regardless of whether the processing takes place in the Union or not",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-reach-06",
+   "pre": "A Singapore games company with no EU office must appoint a representative in the EU. The consultant it has in mind already",
+   "a": "acts as its external data protection officer",
+   "b": "advises it on EU tax",
+   "post": ". Can it appoint the consultant?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The EDPB sees the representative as acting on instructions, and the officer as independent.",
+     "right": true
+    },
+    {
+     "text": "Only a lawyer admitted in an EU state may be appointed, whatever else that person does.",
+     "right": false,
+     "why_not": "Individuals and companies of many kinds may act, if established in the Union."
+    },
+    {
+     "text": "One person should hold both posts, so that regulators have a single point of contact.",
+     "right": false,
+     "why_not": "The EDPB considers the two roles incompatible."
+    }
+   ],
+   "advice_a": "Choose someone else. In the EDPB's view the two roles do not go together.",
+   "advice_b": "Yes, if the consultant is established in a Member State where its players are. Give a written mandate and name the consultant in the privacy notice.",
+   "law": "A representative acts under a mandate from the company it represents. The EDPB does not consider that role compatible with that of an external data protection officer, who must act independently.",
+   "takeaway": "Keep the EU representative and the external data protection officer apart.",
+   "note": "Choose someone else if the consultant is your external data protection officer. In the EU regulators' view the two roles are not compatible ({1|EDPB Guidelines 3/2018, section 4(a)}). The representative acts on your instructions, while the officer must be able to act independently. Advising you on EU tax raises no such conflict. In that case you can appoint the consultant, provided it is established in a Member State where your players are ({2}). Put the mandate in writing, and give the representative's name in your privacy notice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EDPB Guidelines 3/2018, section 4(a)",
+     "url": "https://edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf#page=24",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR art 27(3)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_27",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X056",
+    "X050"
+   ],
+   "support": [
+    {
+     "quote": "function of representative in the Union as compatible with the role of an external data protection officer",
+     "from": "edpb_guidelines_3_2018.txt"
+    },
+    {
+     "quote": "The representative shall be established in one of the Member States where the data subjects, whose personal data are processed in relation to the offering of goods or services to them, or whose behaviour is monitored, are",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-reach-07",
+   "pre": "A Singapore jewellery brand has no office in the EU and sells online there to customers in Portugal only. It proposes to appoint as its EU representative a firm based in",
+   "a": "Lisbon",
+   "b": "Dublin",
+   "post": ". Is that acceptable?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any Member State will do, because the GDPR is one single law that applies across the whole Union.",
+     "right": false,
+     "why_not": "Article 27(3) ties the location to where the data subjects are."
+    },
+    {
+     "text": "The representative must be where the company's EU data is stored or processed.",
+     "right": false,
+     "why_not": "The place of processing is not the test; the customers' location is."
+    },
+    {
+     "text": "The representative must be in a Member State where the customers concerned are.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Sign a written mandate, and give the firm's details in the privacy notice.",
+   "advice_b": "No. Appoint a representative in Portugal, where the customers are.",
+   "law": "The representative must be established in one of the Member States where the data subjects are whose data is processed in relation to the offer. It is designated in writing.",
+   "takeaway": "Put the representative where the customers are.",
+   "note": "Appoint the Lisbon firm, not the Dublin one. The representative has to be established in one of the Member States where the people whose data you process in making your offers are ({1}), and all your EU customers are in Portugal. A firm in Ireland would not meet that, however experienced it is. Sign a written mandate ({2}), and give the firm's details in your privacy notice. If you later sell to customers in other Member States as well, the choice of country widens, so look at the appointment again then.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 27(3)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_27",
+     "kind": "regulations"
+    },
+    {
+     "label": "GDPR art 27(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_27",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X050",
+    "X048"
+   ],
+   "support": [
+    {
+     "quote": "The representative shall be established in one of the Member States where the data subjects, whose personal data are processed in relation to the offering of goods or services to them, or whose behaviour is monitored, are",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "Where Article 3(2) applies, the controller or the processor shall designate in writing a representative in the Union",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-reach-08",
+   "pre": "A Singapore tea company with no EU office ships orders to customers in the Netherlands every week as part of its normal trade. It sends about",
+   "a": "20 orders a week",
+   "b": "2,000 orders a week",
+   "post": ". Can it skip appointing an EU representative because its EU processing is occasional?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Processing that is a regular part of the business is not occasional, however small it is.",
+     "right": true
+    },
+    {
+     "text": "A company is exempt until its EU sales pass a threshold set by each Member State.",
+     "right": false,
+     "why_not": "The GDPR sets no sales threshold for this duty."
+    },
+    {
+     "text": "Shipping goods abroad is always occasional, because each order is a separate event.",
+     "right": false,
+     "why_not": "The EDPB asks whether the activity is regular and within the normal course of business."
+    }
+   ],
+   "advice_a": "No. Appoint a representative in the Netherlands, in writing.",
+   "advice_b": null,
+   "law": "The exemption needs processing that is occasional, involves no large-scale sensitive or criminal offence data and is unlikely to result in a risk. The EDPB says occasional means not carried out regularly and outside the regular course of business.",
+   "takeaway": "Small but regular is not occasional.",
+   "note": "Appoint a representative in the Netherlands, whether you ship 20 orders a week or 2,000. The exemption is for processing that is occasional, involves no large-scale use of sensitive or criminal offence data and is unlikely to result in a risk to people ({1}). All of those must be met. In the EU regulators' view, processing is occasional only if it is not carried out regularly and falls outside the regular course of your business ({2|EDPB Guidelines 3/2018, section 4(b)}). Weekly orders in your normal trade fail that test at any volume.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 27(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_27",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 3/2018, section 4(b)",
+     "url": "https://edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf#page=25",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X049",
+    "X058",
+    "X048"
+   ],
+   "support": [
+    {
+     "quote": "processing which is occasional, does not include, on a large scale, processing of special categories of data",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "can only be considered as “occasional” if it is not carried out regularly, and occurs outside the regular course of business or activity",
+     "from": "edpb_guidelines_3_2018.txt"
+    },
+    {
+     "quote": "Where Article 3(2) applies, the controller or the processor shall designate in writing a representative in the Union",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  }
+ ]
+}

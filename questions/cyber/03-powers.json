@@ -1,0 +1,444 @@
+{
+ "topic": "powers",
+ "title": "Temporary designations and CSA's powers",
+ "blurb": "Short-term designations, and what a company must hand over when CSA investigates.",
+ "questions": [
+  {
+   "id": "cyber-powers-01",
+   "pre": "For two months around an international summit, a computer system in Singapore is at high risk of attack, and losing it would seriously harm national security. CSA has not designated it as critical information infrastructure. Its owner provides",
+   "a": "event ticketing",
+   "b": "mobile telephony",
+   "post": ". Can CSA designate it as a system of temporary cybersecurity concern?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The owner of any system may be designated once it agrees in its contract to protect a public event.",
+     "right": false,
+     "why_not": "The owner's agreement is not part of the test."
+    },
+    {
+     "text": "A temporary designation turns on risk and national harm, not on the list of essential services.",
+     "right": true
+    },
+    {
+     "text": "Every service becomes an essential service while a national event is taking place.",
+     "right": false,
+     "why_not": "The list of essential services does not change with events; this power simply does not depend on it."
+    }
+   ],
+   "advice_a": "Yes. Plan now for incident reports, information requests and written directions during the event, and name one contact for CSA.",
+   "advice_b": null,
+   "law": "The Commissioner may designate a system wholly or partly in Singapore if, for a limited period, it is at high risk of a threat or incident and its loss would have a serious detrimental effect on national security or another listed interest (s 17(1)). Systems already designated as critical are outside this regime (s 3(2D)).",
+   "takeaway": "You can be caught for a season without being an essential service.",
+   "note": "Yes, in either line of business. This designation exists for systems that matter for a short time. CSA's Commissioner has to be satisfied that there is a high risk of attack for a limited period ({1|Cybersecurity Act 2018 s 17(1)(a)(i)}), that losing the system would seriously harm national security or another listed interest ({2|s 17(1)(a)}), and that the system is at least partly in Singapore ({3|s 17(1)(b)}). Providing an essential service is not a condition. If you are taking on work for a major event, plan for a designation of up to one year ({4|s 17(2)(d)}), which can be extended ({5|s 17C(2)}). Agree now who will deal with CSA.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 17(1)(a)(i)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 17(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 17(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 17(2)(d)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 17C(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17C-#pr17C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y070",
+    "Y069",
+    "Y071",
+    "Y072",
+    "Y075",
+    "Y076"
+   ],
+   "support": [
+    {
+     "quote": "there is a high risk that a cybersecurity threat or cybersecurity incident may be carried out",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the loss or compromise of the computer or computer system will have a serious detrimental effect on the national security, defence, foreign relations, economy, public health, public safety or public order of Singapore",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the computer or computer system is located wholly or partly in Singapore.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "specify the first and last day of the period of designation, which must not exceed one year",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "which must not exceed one year for each extension",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Part 3B does not apply to any computer or computer system which is a provider‑owned critical information infrastructure or a third‑party‑owned critical information infrastructure.",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-powers-02",
+   "pre": "CSA is satisfied that a vaccine booking platform meets the risk and harm tests for a system of temporary cybersecurity concern. The platform is a virtual system on a cloud service. The physical servers that run it are",
+   "a": "all in Tokyo",
+   "b": "in Tokyo, except for one in Singapore",
+   "post": ". Is it also in the right place to be designated?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "One physical server here is enough to place a virtual system partly in Singapore.",
+     "right": true
+    },
+    {
+     "text": "A cloud system is in Singapore only if its main server is here.",
+     "right": false,
+     "why_not": "One physical machine is enough, whatever its role."
+    },
+    {
+     "text": "A local server means that the cloud provider needs a CSA licence, which gives CSA its power.",
+     "right": false,
+     "why_not": "Licensing has nothing to do with where a virtual system is located."
+    }
+   ],
+   "advice_a": "No, not for this designation, because no part of the system is in Singapore. Check again if the cloud provider adds capacity here.",
+   "advice_b": "Yes. The one server places the system partly in Singapore, so prepare for the designation.",
+   "law": "This designation needs a system located wholly or partly in Singapore (s 17(1)(b)). A virtual system is wholly or partly here if one or more of the physical computing resources it runs on is located here (s 2(3)(f)).",
+   "takeaway": "One local server can bring a cloud system within reach.",
+   "note": "Ask your cloud provider where the physical servers are. For a temporary designation the system has to be wholly or partly in Singapore ({1|Cybersecurity Act 2018 s 17(1)(b)}). A virtual system meets that if just one of the physical machines it runs on is here ({2|s 2(3)(f)}). So with every server in Tokyo, CSA cannot use this power, but one server in Singapore is enough. Your cloud provider may be able to move workloads without telling you. If location matters to you, fix it in the contract and ask for notice of any change.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 17(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 2(3)(f)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y071",
+    "Y019"
+   ],
+   "support": [
+    {
+     "quote": "the computer or computer system is located wholly or partly in Singapore.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "is wholly or partly in Singapore if one or more of the physical computing resources deployed for the simulation of the virtual computer or virtual computer system (as the case may be) is located in Singapore.",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-powers-03",
+   "pre": "A logistics company's system was designated as a system of temporary cybersecurity concern until 31 March 2027. It is now February, and the vaccine campaign behind the designation",
+   "a": "ended last month",
+   "b": "is still running",
+   "post": ". Must the company still report prescribed incidents on the system to CSA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The duties continue for one full year in every case, whatever date the notice gives.",
+     "right": false,
+     "why_not": "They last for the period stated in the notice, which may not be more than one year."
+    },
+    {
+     "text": "A designation ends only when the owner asks CSA to remove it.",
+     "right": false,
+     "why_not": "It ends on the stated date or on withdrawal by the Commissioner; no request is needed."
+    },
+    {
+     "text": "The designation lasts until the date in the notice unless the Commissioner withdraws it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, until 31 March, unless it is withdrawn earlier or extended. If the reason for the designation has gone, write and ask the Commissioner to withdraw it.",
+   "advice_b": null,
+   "law": "The designation has effect until the end of the period stated in the notice, unless withdrawn earlier (s 17(3)). The Commissioner may withdraw it once the criteria are no longer met (s 17B). Until then the owner must report prescribed incidents (s 17F(1)).",
+   "takeaway": "The date in the notice decides, not the end of the event.",
+   "note": "Yes, keep reporting. The designation runs to the last day stated in the notice, unless CSA's Commissioner withdraws it earlier ({1|Cybersecurity Act 2018 s 17(3)}) or extends it ({4|s 17C(2)}). It does not fall away by itself when the campaign ends, so your duty to report prescribed incidents continues until then ({2|s 17F(1)}). What the end of the campaign does give you is a reason to write to CSA. The Commissioner may withdraw the designation if the system no longer meets the criteria ({3|s 17B}). Ask for that in writing, and keep your reporting team in place until you have the answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 17(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 17F(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17F-#pr17F-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 17B",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17B-#pr17B-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 17C(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr17C-#pr17C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y073",
+    "Y077",
+    "Y074",
+    "Y075"
+   ],
+   "support": [
+    {
+     "quote": "has effect until the end of the period of designation specified in the notice, unless it is withdrawn by the Commissioner before the expiry of the period.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "The owner of a system of temporary cybersecurity concern must notify the Commissioner of the occurrence of any of the following in the prescribed form and manner, within the prescribed period",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "withdraw the designation of a system of temporary cybersecurity concern at any time if the Commissioner is of the opinion that the computer or computer system no longer fulfils the criteria",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "which must not exceed one year for each extension",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-powers-04",
+   "pre": "CSA is investigating an attack on a bank. It sends a written notice asking an online retailer for its server logs. The retailer has no designated system, and its own servers",
+   "a": "were used by the attackers",
+   "b": "were not affected at all",
+   "post": ". Must it answer?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Receiving the notice makes the retailer a designated company until the investigation ends.",
+     "right": false,
+     "why_not": "A notice under this power does not designate anyone."
+    },
+    {
+     "text": "CSA may ask any person for information it considers relevant to the investigation.",
+     "right": true
+    },
+    {
+     "text": "Retailers are named in the Act as a group that has to help with bank investigations.",
+     "right": false,
+     "why_not": "The Act names no such group; the power covers any person."
+    }
+   ],
+   "advice_a": "Yes. Preserve the logs, check for anything legally protected, and reply by the time stated in the notice.",
+   "advice_b": null,
+   "law": "Where the Commissioner has received information about a threat or incident (s 19(1)), an officer may by written notice require any person to produce records or give information considered related to the investigation (s 19(2)(b)). Refusing without reasonable excuse is an offence (s 19(8)).",
+   "takeaway": "CSA's questions are not only for designated companies.",
+   "note": "Yes, answer it, even if nobody touched your servers. When CSA has received information about a cyber threat or incident ({1|Cybersecurity Act 2018 s 19(1)}), its officers can require any person, by written notice, to produce records or give information that they consider relevant ({2|s 19(2)(b)}). You do not need to be designated, and you do not need to be a victim. Refusing without a reasonable excuse is an offence, and so is giving a statement you know to be wrong ({3|s 19(8)(a)}). Stop any automatic deletion of the logs today. Then check whether any of them are legally protected before you reply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 19(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 19(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 19(8)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y082",
+    "Y081",
+    "Y085"
+   ],
+   "support": [
+    {
+     "quote": "Where information regarding a cybersecurity threat or incident has been received by the Commissioner",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "require, by written notice, any person to produce to the incident response officer any physical or electronic record, or document, or a copy of the record or document, that is in the possession of that person",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "wilfully misstates or without reasonable excuse refuses to give any information, provide any statement or produce any record, document or copy required of the person",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-powers-05",
+   "pre": "While investigating a cyber attack, CSA requires a software company by written notice to produce a report on it. The company would rather not, because the report is",
+   "a": "covered by a confidentiality agreement with a customer",
+   "b": "legally privileged advice from its lawyers",
+   "post": ". May it withhold the report?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A customer agreement counts as an excuse only where the customer is itself a public body.",
+     "right": false,
+     "why_not": "A contractual duty is no excuse, whoever the other party is."
+    },
+    {
+     "text": "Reports by lawyers belong to the lawyers, so the company has nothing to produce.",
+     "right": false,
+     "why_not": "Ownership is not the point; the law protects privileged information."
+    },
+    {
+     "text": "The Act protects legal rights such as privilege but does not accept a contract as an excuse.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Produce it. If you act with reasonable care and in good faith to comply, you are not treated as breaking the agreement.",
+   "advice_b": "Yes. Tell CSA that you are claiming privilege, identify the document, and give the facts that are not privileged.",
+   "law": "A person who receives a notice need not disclose information protected by a legal right or privilege, or by professional conduct rules. A contractual obligation is no excuse (s 19(6)). A person who complies with reasonable care and in good faith is not treated as breaking the contract (s 19(7)).",
+   "takeaway": "Privilege stands up to a CSA notice; a confidentiality agreement does not.",
+   "note": "Work out what kind of protection the report has. A confidentiality agreement with your customer is no excuse, so you must produce the report ({1|Cybersecurity Act 2018 s 19(6)}). You are not treated as breaking the agreement if you act with reasonable care and in good faith to comply with the notice ({2|s 19(7)}). Legal privilege is different. If the report is privileged advice from your lawyers, you need not hand it over. Say clearly that you are claiming privilege and which document it covers, and still give CSA the facts that are not privileged. For future incidents, keep legal advice separate from the technical report.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 19(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 19(7)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y083",
+    "Y084",
+    "Y081"
+   ],
+   "support": [
+    {
+     "quote": "conferred, or obligation or limitation imposed, by or under any law or rules of professional conduct in relation to the disclosure of such information, except that the performance of a contractual obligation is not an excuse",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "for the purpose of answering any question asked during the examination or complying with the notice or order.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "require, by written notice, any person to produce to the incident response officer any physical or electronic record, or document, or a copy of the record or document, that is in the possession of that person",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-powers-06",
+   "pre": "A company holds information that a statute requires it to keep secret. The information would help to stop a cyber attack on Singapore's banks. The company is told to hand it over",
+   "a": "in an investigator's written notice under section 19",
+   "b": "in a certificate from the Minister for an emergency",
+   "post": ". May it rely on the statutory secrecy duty?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A CSA investigator may see secret information only after the attack is over.",
+     "right": false,
+     "why_not": "Timing is not the rule; the Act excuses information that another law protects."
+    },
+    {
+     "text": "Emergency measures override secrecy laws, but an ordinary investigation does not.",
+     "right": true
+    },
+    {
+     "text": "The Minister's certificate cancels the secrecy statute for as long as the attack lasts.",
+     "right": false,
+     "why_not": "It cancels nothing; the requirement simply has effect despite the duty."
+    }
+   ],
+   "advice_a": "Yes. Tell the investigator which law prevents disclosure, and give whatever is not covered by it.",
+   "advice_b": "No. Comply, holding back only what is legally privileged, and do so in good faith so that you are protected.",
+   "law": "In an investigation, a person need not disclose information that another law protects (s 19(6)). Measures under the Minister's emergency certificate (s 23(1)) have effect despite any duty of secrecy imposed by law, contract or professional rules, but do not reach legally privileged information (s 23(3)). Good faith compliance is protected (s 23(7)).",
+   "takeaway": "In an emergency, only privilege survives.",
+   "note": "Check which power is being used. In an ordinary investigation you need not disclose information that another law requires you to protect ({1|Cybersecurity Act 2018 s 19(6)}). Tell the investigator which law that is, and give the rest. A certificate from the Minister, issued to deal with a serious and imminent threat ({2|s 23(1)}), is much stronger. What it requires has effect despite secrecy duties under any law, contract or professional rules ({3|s 23(3)(b)}). The one thing it does not reach is legally privileged information ({4|s 23(3)(a)}). Keep a copy of the certificate with your record of what you gave and when.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 19(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 23(3)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 23(3)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y083",
+    "Y091",
+    "Y092",
+    "Y093",
+    "Y094"
+   ],
+   "support": [
+    {
+     "quote": "conferred, or obligation or limitation imposed, by or under any law or rules of professional conduct in relation to the disclosure of such information, except that the performance of a contractual obligation is not an excuse",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "authorise or direct any person or organisation specified in the certificate (called in this section the specified person) to take such measures or comply with such requirements",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "has effect despite any obligation or limitation imposed or right, privilege or immunity conferred by or under any law, contract or rules of professional conduct",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "does not confer any right to the production of, or of access to, information subject to legal privilege",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "discloses any information to a specified person, in compliance with a direction given by the specified person",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "topic": "contracts",
+ "title": "Confidentiality agreements",
+ "blurb": "What a signed agreement adds to the general law, and what it can take away.",
+ "questions": [
+  {
+   "id": "confidence-contracts-01",
+   "pre": "Under a confidentiality agreement, a brand owner receives its distributor's customer list 'for the purpose of the distributorship arrangement'. It uses the list to",
+   "a": "plan a joint promotion with the distributor",
+   "b": "tell customers that it is replacing the distributor",
+   "post": ". Is this use allowed?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Telling customers about a change breaks the agreement because it reveals that a contract exists.",
+     "right": false,
+     "why_not": "The fault is using the list for a different purpose, not revealing a contract."
+    },
+    {
+     "text": "A joint promotion is allowed because both companies then become owners of the list.",
+     "right": false,
+     "why_not": "Working together does not make them joint owners. The use fits the agreed purpose."
+    },
+    {
+     "text": "The list was shared to support the distributorship, not to help end it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Keep the list within the promotion team, and use it for nothing else.",
+   "advice_b": "No. Do not use the list for this. Announce the change through channels that do not draw on it.",
+   "law": "The Court of Appeal read a similar purpose clause as covering only uses that would advance the distributorship. Using the lists to tell customers that it was ending breached the agreement and the equitable duty.",
+   "takeaway": "Read the purpose clause before you use the list.",
+   "note": "You may use the list for the joint promotion, but not to announce that you are replacing the distributor. On a similar clause, the Court of Appeal held that notifying customers that the distributorship was ending was not a purpose for which the lists had been disclosed ({1|Adinop [2019] SGCA 67 at [83]}). That use also breached the duty in equity, because information given for one purpose may not be used for another ({2|at [89]}). The Court accepted that the supplier could tell the market of its decision, but not by using the lists before the notice period ended ({3|at [98]}). Announce the change without the list.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [83]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [89]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [98]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C142",
+    "C099",
+    "C155"
+   ],
+   "support": [
+    {
+     "quote": "was not a Purpose for which Confidential Information was disclosed pursuant to the Confidentiality Agreement",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "it could not use the Customer Information for purposes other than the stated purpose for which it was requested in the first place",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "there is no legitimate interest to do so using the Customer Information before the expiry of the one-month notice period",
+     "from": "2019_SGCA_67.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-contracts-02",
+   "pre": "An agent leaves an insurance brokerage with a list of underwriters that anyone could compile from public sources. The brokerage wants it back. Her contract",
+   "a": "says that contact lists are confidential and must be returned",
+   "b": "says nothing about confidentiality or returning documents",
+   "post": ". Does keeping the list put her in breach?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A contract can require documents to be returned only if equity already treats them as confidential.",
+     "right": false,
+     "why_not": "Parties may agree to protect information even where equity would not."
+    },
+    {
+     "text": "Parties may agree to protect information that the general law would leave unprotected.",
+     "right": true
+    },
+    {
+     "text": "A contact list becomes a trade secret once a contract calls it confidential.",
+     "right": false,
+     "why_not": "The label does not make it a trade secret. The contract itself creates the duty."
+    }
+   ],
+   "advice_a": "Yes. She should return the list, keep no copies, and check what else the contract covers.",
+   "advice_b": "Probably not. A list that anyone could easily compile is unlikely to be confidential under the general law.",
+   "law": "Parties may agree to treat information as confidential even if equity would not. The High Court found a list compiled from public sources outside the equitable duty, but within the contract's definition of confidential information.",
+   "takeaway": "A contract can protect what the general law does not.",
+   "note": "You must return the list if your contract covers it, but probably not otherwise. The Court of Appeal has said that parties may agree to treat information as confidential even though equity would not protect it ({1|Adinop [2019] SGCA 67 at [40]}). The High Court reached that result for a list like yours. It lacked the quality of confidence, because it came from public sources ({2|Guy Carpenter [2025] SGHC 241 at [103]}), but it still fell within the contract's definition ({3|at [113]}). So read the contract first. If it says nothing about confidentiality or returning documents, the brokerage has little to rely on for this list.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [40]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [103]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    },
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [113]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C094",
+    "C073",
+    "C075"
+   ],
+   "support": [
+    {
+     "quote": "the parties would have agreed to treat that information as confidential even though, on an analysis of equitable principles, the information may not have the necessary quality of confidentiality",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "one compiled based on easily accessible information in the public domain without requiring any skill or experience",
+     "from": "2025_SGHC_241.txt"
+    },
+    {
+     "quote": "this finding, which is in relation to the First Defendant’s contractual obligation of confidence and is premised on principles of contractual interpretation, is not inconsistent with my finding",
+     "from": "2025_SGHC_241.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-contracts-03",
+   "pre": "Two software companies are discussing a merger under a confidentiality agreement. One shows the other an unmarked slide deck about its costs. The agreement protects",
+   "a": "only documents marked 'confidential'",
+   "b": "all documents shared in the discussions",
+   "post": ". Can the company count on the deck being protected?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Where the parties have agreed how far protection goes, a court will not ordinarily add more.",
+     "right": true
+    },
+    {
+     "text": "An unmarked document is treated in law as a public document unless a contract says otherwise.",
+     "right": false,
+     "why_not": "Lack of marking does not make a document public. The agreement's limits are the problem."
+    },
+    {
+     "text": "A clause limited to marked documents is void, so only a clause covering all documents has effect.",
+     "right": false,
+     "why_not": "Nothing makes a marking clause void. It is read on its own words."
+    }
+   ],
+   "advice_a": "No. Mark the deck now, send it again, and ask the other side to confirm in writing that it is covered.",
+   "advice_b": "Yes, under the agreement. Keep a record of what was shown, when, and to whom.",
+   "law": "A confidentiality agreement is read on its own words. The Court of Appeal has said that where a contract states the duty, equity will not ordinarily impose a more extensive one, although it may where conscience requires.",
+   "takeaway": "A narrow agreement can leave you worse off than you expect.",
+   "note": "Do not count on protection if your agreement covers only marked documents. The Court of Appeal has said that where a contract sets out the duty of confidence, a court will not ordinarily impose a more extensive duty in equity ({1|Adinop [2019] SGCA 67 at [40]}). There are exceptions, but you should not plan on one. Mark the deck now and ask the other side to confirm that it is covered. If your agreement covers all documents shared in the discussions, the deck is protected by its words. Parties are free to agree on wide protection ({1|at [40]}), so ask for that wording next time.",
+   "position": "cautious",
+   "open_note": "It is not settled when equity will add to an agreement that is narrower than the general law. The Court of Appeal has said that it ordinarily will not, but that it may do so where the contract does not satisfy the demands of conscience.",
+   "cites": [
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [40]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C095",
+    "C094"
+   ],
+   "support": [
+    {
+     "quote": "the court will not, ordinarily, impose additional or more extensive obligation of confidentiality in equity",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "the parties would have agreed to treat that information as confidential even though, on an analysis of equitable principles, the information may not have the necessary quality of confidentiality",
+     "from": "2019_SGCA_67.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-contracts-04",
+   "pre": "A food scientist meets an investor to discuss funding. She tells him that her process is unpublished and secret, and then explains it. Before the meeting, a confidentiality agreement was",
+   "a": "signed by both of them",
+   "b": "sent to him but never signed",
+   "post": ". May he use the process in his own factory?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An unsigned agreement binds a person who has received it and does not object.",
+     "right": false,
+     "why_not": "Silence is not the reason. The duty arises from the way in which he got the information."
+    },
+    {
+     "text": "Investors owe fiduciary duties to everyone who asks them for funding.",
+     "right": false,
+     "why_not": "An investor does not owe such duties just because somebody asks for money."
+    },
+    {
+     "text": "He knew that the process was secret and was told it only so that he could consider funding.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. He should use the information only to decide about funding, or agree terms with her first.",
+   "advice_b": null,
+   "law": "A duty of confidence can arise without a contract where a reasonable recipient would have known that the information was confidential and given in confidence. The information may be used only for the purpose for which it was given.",
+   "takeaway": "The duty does not wait for a signature.",
+   "note": "Do not use her process, even though you never signed the agreement. The Court of Appeal has confirmed that a duty of confidence can arise without any contract ({1|Adinop [2019] SGCA 67 at [41]}). The test is whether a reasonable person in your position would have known that the information was confidential and given in confidence ({2|at [88]}). She told you that it was secret, and she explained it only so that you could consider funding, so you may not use it for another purpose ({3|at [89]}). If you did sign, the agreement says the same more clearly. Offer her a licence if you want the process.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [41]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [88]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [89]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C096",
+    "C100",
+    "C099"
+   ],
+   "support": [
+    {
+     "quote": "a duty of confidence can also arise in the absence of a contractual relationship or if there is no express contractual stipulation of confidentiality",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "would have known on reasonable grounds that the information was confidential and given to him in confidence",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "it could not use the Customer Information for purposes other than the stated purpose for which it was requested in the first place",
+     "from": "2019_SGCA_67.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-contracts-05",
+   "pre": "While still employed by a logistics firm, an accountant sends its unpublished customer rates to a competitor. Nobody asked the firm for permission. His employment contract",
+   "a": "contains a detailed confidentiality clause",
+   "b": "does not mention confidentiality",
+   "post": ". Is he in breach of a duty to the firm?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Accountants are bound by professional rules that become part of every employment contract.",
+     "right": false,
+     "why_not": "His duty here comes from being an employee, not from his profession."
+    },
+    {
+     "text": "The employment relationship itself imposes a duty of confidence, with or without a clause.",
+     "right": true
+    },
+    {
+     "text": "Rates that a firm charges its customers are protected by statute until they are published.",
+     "right": false,
+     "why_not": "No statute does this. The duty comes from the employment and from equity."
+    }
+   ],
+   "advice_a": "Yes. The firm should preserve his emails, limit his access, and write to the competitor at once.",
+   "advice_b": null,
+   "law": "The High Court has said that the relationship of employer and employee establishes the circumstances that create a duty of confidence. During employment, the duty covers more information than it does afterwards.",
+   "takeaway": "Loyalty at work does not need to be written down.",
+   "note": "He is in breach whether or not his contract has a confidentiality clause. The High Court has said that the relationship of employer and employee, which involves good faith and loyalty, establishes the circumstances that create a duty of confidence ({1|Asia Petworld [2022] SGHC 128 at [38]}). While he works for you, that duty covers information that he might be free to use after leaving ({2|at [42]}). Unpublished rates matter, because a competitor could use them to undercut you ({3|Klerra [2026] SGDC 397 at [108]}). Preserve his emails, limit his access, and tell the competitor that the rates are confidential.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Asia Petworld Pte Ltd v Sivabalan s/o Ramasami [2022] SGHC 128 at [38]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_128",
+     "kind": "case"
+    },
+    {
+     "label": "Asia Petworld Pte Ltd v Sivabalan s/o Ramasami [2022] SGHC 128 at [42]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_128",
+     "kind": "case"
+    },
+    {
+     "label": "Klerra Pte Ltd v Chew See Cheong Danny [2026] SGDC 397 at [108]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_397",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C054",
+    "C055",
+    "C040",
+    "C072"
+   ],
+   "support": [
+    {
+     "quote": "The relationship of employer and employee, which entails good faith, loyalty and fidelity, establishes the circumstances required by the second element",
+     "from": "2022_SGHC_128.txt"
+    },
+    {
+     "quote": "not all information that an employee is obliged to keep confidential during his employment is information that is protectable as confidential information after he ceases to be employed",
+     "from": "2022_SGHC_128.txt"
+    },
+    {
+     "quote": "Knowledge of the Claimant’s pricing structures would enable a competitor to undercut its prices",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "would still allow a competitor to obtain a sensing of the Claimant’s terms and risks competitors undercutting the Claimant’s prices",
+     "from": "2025_SGHC_241.txt"
+    }
+   ]
+  }
+ ]
+}

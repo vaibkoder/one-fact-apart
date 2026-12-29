@@ -486,25 +486,25 @@
   },
   {
    "id": "pdpa-handoffs-10",
-   "pre": "A landlord collects a reference about an applicant from her former landlord. It does so",
+   "pre": "A property company collects a reference about a rental applicant from the company that was her last landlord. It does so",
    "a": "with the applicant's consent",
    "b": "without consent, under an exception",
    "post": ". What should the former landlord be told?",
    "changes": false,
    "reasons": [
     {
-     "text": "Without consent the landlord owes no purpose statement, as the exception removes notification.",
+     "text": "A statement of purpose is good practice on either route, though nothing calls for it.",
      "right": false,
-     "why_not": "Section 20(2) preserves the duty to the source."
+     "why_not": "Section 20(2) requires it without consent, and the PDPC expects it with consent."
     },
     {
      "text": "In both cases the source needs to know why the data is wanted.",
      "right": true
     },
     {
-     "text": "With her consent the source needs nothing, since the applicant has already been notified.",
+     "text": "The former landlord becomes responsible for how the reference is used.",
      "right": false,
-     "why_not": "The source must still be told the purpose so it can decide whether to disclose."
+     "why_not": "The collector answers for its own use. The source needs the purpose to judge whether to disclose."
     }
    ],
    "advice_a": "Tell the former landlord the purpose of collection, in enough detail for it to decide whether to disclose.",

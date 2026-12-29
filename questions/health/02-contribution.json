@@ -1,0 +1,456 @@
+{
+ "topic": "contribution",
+ "title": "Sending information to the NEHR",
+ "blurb": "Who will have to contribute, about whom and what, once the duty to contribute is brought into force.",
+ "questions": [
+  {
+   "id": "health-contribution-01",
+   "pre": "Once the duty to contribute starts, a GP clinic will send listed visit details to the NEHR. One patient",
+   "a": "says nothing about it",
+   "b": "objects in writing",
+   "post": ". Can the clinic leave her visits out?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A written objection counts only if she also withdraws her PDPA consent.",
+     "right": false,
+     "why_not": "PDPA consent is not the basis for contributing, so withdrawing it changes nothing here."
+    },
+    {
+     "text": "The clinic may leave out only visits about sensitive conditions, whoever objects.",
+     "right": false,
+     "why_not": "The duty has no such exception for the patient's choice or the condition."
+    },
+    {
+     "text": "Contribution needs no consent, and a restriction limits only who may look.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Send the listed information. Tell her that she can ask for an access restriction, which limits who may open her record but does not stop contribution.",
+   "advice_b": null,
+   "law": "No start date yet: a listed licensee must contribute the listed types of information about its patients. The patient's consent is not required, and an access restriction does not stop contribution.",
+   "takeaway": "Patients can limit who looks, not what is sent.",
+   "note": "Once the duty starts, send the listed information even if the patient objects. A clinic that must contribute has to do so for its patients ({1|Health Information Act s 12(2)}), and the Act says that their consent is not required ({2|the Act s 11(1)}). Her written objection does not change that. What she can do is ask Synapxe, which runs the NEHR, for a restriction on who may open her record, though even that does not stop you contributing ({3|the Act s 30(7)}). The duty has no start date yet, so use the time to prepare a short explanation for patients.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 12(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr12-#pr12-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 11(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 30(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr30-#pr30-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H012",
+    "H010",
+    "H035"
+   ],
+   "support": [
+    {
+     "quote": "An HCSA licensee mentioned in subsection (1)(a) must contribute the types of health information specified opposite the HCSA licensee in the second column of Part 1 of the First Schedule about any individual who is a patient of the HCSA licensee.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "the consent of an individual (P) is not required for any of the following that is done in accordance with and for the purposes of this Part",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "the contribution of health information about P by a contributor in accordance with this Part",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-contribution-02",
+   "pre": "Once the duty to contribute starts, a licensed retail pharmacy will send some sales to the NEHR. It sells medicine to a Singapore citizen it can identify. The sale is made by",
+   "a": "its pharmacist",
+   "b": "a cashier, with no pharmacist involved",
+   "post": ". Must this sale be sent?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The pharmacy's duty covers only sales or dispensing by a qualified pharmacist.",
+     "right": true
+    },
+    {
+     "text": "Every sale counts, but a cashier's sales are reported in a yearly summary.",
+     "right": false,
+     "why_not": "There is no summary report. Sales without a qualified pharmacist are outside the duty."
+    },
+    {
+     "text": "The duty covers only prescription medicine, which a cashier is never allowed to sell.",
+     "right": false,
+     "why_not": "The test is who sells or dispenses the health product, not whether it needed a prescription."
+    }
+   ],
+   "advice_a": "Yes. Send the listed types of information about this customer.",
+   "advice_b": "No. This sale is outside the duty, so set up the system to tell the two kinds of sale apart.",
+   "law": "No start date yet: a retail pharmacy licensee must contribute the listed information about any individual to whom a qualified pharmacist, employed or engaged by it, sells or dispenses a health product.",
+   "takeaway": "For pharmacies, look at who sold it.",
+   "note": "What matters for your pharmacy is who made the sale. If your pharmacist sold or dispensed the medicine, you will have to send the listed information about that customer once the duty starts ({1|Health Information Act s 12(3)}). If a cashier sold it with no pharmacist involved, the duty does not cover it. Your system therefore needs to record which kind of sale it was. There is no start date for this duty yet, and MOH's target for retail pharmacies is March 2030 ({2|MOH Circular 0018/2026, Table 1}), so you have time to build that in.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 12(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr12-#pr12-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH Circular 0018/2026, Table 1",
+     "url": "https://isomer-user-content.by.gov.sg/7/b4959e8f-ca85-469e-b4d5-067581b7ea10/MOH%20MHC%20Cir%200018_2026%20Overview%20and%20Implementation%20of%20the%20Health%20Information%20Act%20(HIA).pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H013",
+    "H103"
+   ],
+   "support": [
+    {
+     "quote": "about any individual to whom a qualified pharmacist employed or engaged by the retail pharmacy licensee sells or dispenses any health product",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "By September 2027 By September 2028 By March 2030",
+     "from": "circular_0018_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-contribution-03",
+   "pre": "Once the duty to contribute starts, a private hospital will send discharge summaries to the NEHR. A foreign patient is in Singapore",
+   "a": "on a work pass, with a FIN",
+   "b": "on a short holiday, with no FIN",
+   "post": ". Must her summary be sent?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The rules cover anybody treated here, but visitors can opt out before discharge.",
+     "right": false,
+     "why_not": "Visitors without a FIN are outside the rules, so there is nothing to opt out of."
+    },
+    {
+     "text": "The rules cover holders of a foreign identification number, not short-term visitors.",
+     "right": true
+    },
+    {
+     "text": "The rules cover only citizens and permanent residents, unless an employer pays.",
+     "right": false,
+     "why_not": "FIN holders are covered as well, and who pays is irrelevant."
+    }
+   ],
+   "advice_a": "Yes. Send the summary as you would for a citizen or permanent resident.",
+   "advice_b": "No. Keep it in your own records only. She is outside the classes the Act covers.",
+   "law": "No start date yet for contribution. This part of the Act covers health information about citizens, permanent residents, holders of a foreign identification number (FIN) and any other class that may be prescribed. MOH says that information on short-term foreign visitors need not be contributed.",
+   "takeaway": "Check for a FIN, not for a passport.",
+   "note": "The test is whether she holds a foreign identification number. If she is here on a work pass with a FIN, treat her like a citizen or permanent resident and send the discharge summary once the duty starts ({1|Health Information Act s 10(1)}). If she is a holidaymaker with no FIN, do not send it. MOH says that you need not contribute information on short-term foreign visitors ({2|MOH HIA FAQs, FAQ 3}). You must still keep a proper health record of her in your own system, because that licensing duty already applies to every patient ({3|Healthcare Services (General) Regulations reg 37(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 10(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH HIA FAQs, FAQ 3",
+     "url": "https://isomer-user-content.by.gov.sg/377/07102790-f49d-4e08-a457-24d1fd9d5312/FAQs%20for%20Healthcare%20Providers%20on%20the%20Health%20Information%20Act%20(HIA)%20v1.2%20(27%20Aug%202026).pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 37(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr37-#pr37-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H009",
+    "H098",
+    "H111"
+   ],
+   "support": [
+    {
+     "quote": "is a citizen or permanent resident of Singapore; (b) is issued with a foreign identification number",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "You are not required to contribute health information (e.g. laboratory test results) of short-term foreign visitors to NEHR.",
+     "from": "moh_faqs_v1_2.txt"
+    },
+    {
+     "quote": "A licensee must keep and maintain, for such period and in such manner as the Director‑General may specify, an accurate, complete and up‑to‑date patient health record of every patient",
+     "from": "hcs_general_regs_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-contribution-04",
+   "pre": "Once the duty to contribute starts, a clinic's system fails and some visits never reach the NEHR. The clinic",
+   "a": "has not heard from the Ministry",
+   "b": "has ignored the Minister's written direction to send them",
+   "post": ". It asks if it can be prosecuted for not contributing.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The offence is failing to comply with a direction without reasonable excuse.",
+     "right": true
+    },
+    {
+     "text": "Missing visits are an offence at once, though a direction doubles the maximum fine.",
+     "right": false,
+     "why_not": "Missing the visits is not in itself an offence. The direction comes first."
+    },
+    {
+     "text": "Ignoring a direction is an offence even if the clinic has a reasonable excuse for the gap.",
+     "right": false,
+     "why_not": "A reasonable excuse takes the failure outside the offence."
+    }
+   ],
+   "advice_a": "Not at this stage. Fix the fault and send the missing visits, because a direction may follow if you do not.",
+   "advice_b": "Yes, unless you have a reasonable excuse. Comply at once and get advice on your explanation for the delay.",
+   "law": "No start date yet: if a listed contributor fails to contribute, the Minister may direct it in writing to do so. Failing to comply with the direction without reasonable excuse is an offence: up to $20,000, 12 months' imprisonment or both, plus daily fines if it continues after conviction.",
+   "takeaway": "The direction is what turns a gap into an offence.",
+   "note": "Fix the fault and send the missing visits either way. Failing to contribute is not an offence in the first instance, as MOH has confirmed ({1|MOH Circular 0018/2026 para 13}). What the Minister can do is direct you in writing to contribute ({2|Health Information Act s 15(1)}). If you have already ignored a direction, you are exposed, because failing to comply without reasonable excuse is an offence ({3|the Act s 15(4)}). The maximum is $20,000, 12 months' imprisonment or both, with daily fines if it continues after conviction. This part of the Act has no start date yet, but it shows why letters from the Ministry need a named owner.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MOH Circular 0018/2026 para 13",
+     "url": "https://isomer-user-content.by.gov.sg/7/b4959e8f-ca85-469e-b4d5-067581b7ea10/MOH%20MHC%20Cir%200018_2026%20Overview%20and%20Implementation%20of%20the%20Health%20Information%20Act%20(HIA).pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Health Information Act 2026 s 15(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 15(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr15-#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H105",
+    "H014",
+    "H015"
+   ],
+   "support": [
+    {
+     "quote": "non-compliance with contribution requirements is not an offence in the first instance",
+     "from": "circular_0018_2026.txt"
+    },
+    {
+     "quote": "the Minister may, by written notice, direct the specified contributor to contribute the health information about that individual or those individuals within the time and in the form and manner specified by the Minister.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "A person who, without reasonable excuse, fails to comply with the Minister’s direction under subsection (1), (2) or (3) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $20,000",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-contribution-05",
+   "pre": "A clinic holds an outpatient medical service licence. It asks if it will be outside the duty to contribute when that starts. Its doctors do",
+   "a": "general practice work",
+   "b": "only cosmetic treatments",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The duty follows the type of licence, and both clinics hold the same one.",
+     "right": true
+    },
+    {
+     "text": "Both are covered only if they already have a voluntary NEHR access agreement.",
+     "right": false,
+     "why_not": "The duty does not depend on having joined the NEHR voluntarily."
+    },
+    {
+     "text": "Cosmetic work counts because clinics must report every procedure that uses a laser.",
+     "right": false,
+     "why_not": "There is no rule about lasers. The licence brings the clinic in."
+    }
+   ],
+   "advice_a": "No, it will be covered. Plan to contribute the listed types of information about your patients.",
+   "advice_b": null,
+   "law": "No start date yet: the duty falls on licensees listed by type of licence, and an outpatient medical service licence is on the list. MOH says that aesthetic clinics hold this licence and are therefore required to contribute the relevant information.",
+   "takeaway": "The licence decides, not the kind of medicine.",
+   "note": "Plan to contribute, even if your doctors do nothing but cosmetic work. The duty falls on licensees that are listed by type of licence ({1|Health Information Act s 12(2)}), and your outpatient medical service licence is on that list ({2|the Act, First Schedule, Part 1, item 10}). MOH has said in terms that aesthetic clinics hold this licence and are therefore required to contribute the relevant information ({3|MOH HIA FAQs, FAQ 4}). You will not have to send your whole file, only the listed types of information. The duty has no start date yet, so confirm which of MOH's target dates applies to your clinic.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 12(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr12-#pr12-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026, First Schedule, Part 1, item 10",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH HIA FAQs, FAQ 4",
+     "url": "https://isomer-user-content.by.gov.sg/377/07102790-f49d-4e08-a457-24d1fd9d5312/FAQs%20for%20Healthcare%20Providers%20on%20the%20Health%20Information%20Act%20(HIA)%20v1.2%20(27%20Aug%202026).pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H012",
+    "H151",
+    "H099"
+   ],
+   "support": [
+    {
+     "quote": "An HCSA licensee mentioned in subsection (1)(a) must contribute the types of health information specified opposite the HCSA licensee in the second column of Part 1 of the First Schedule about any individual who is a patient of the HCSA licensee.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "An HCSA licensee licensed to provide an outpatient medical service (a) Visit event",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Aesthetic clinics hold an Outpatient Medical Service (OMS) licence under the Healthcare Services Act (HCSA) and are therefore required to contribute the relevant health information",
+     "from": "moh_faqs_v1_2.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-contribution-06",
+   "pre": "Once the duty to contribute starts, a GP orders a blood test from an outside licensed laboratory. The laboratory's report arrives",
+   "a": "by post, and is filed on paper",
+   "b": "directly in the GP's own clinic system",
+   "post": ". Must the GP send the report to the NEHR?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The GP need send only abnormal results, because normal ones have no clinical value.",
+     "right": false,
+     "why_not": "MOH's guidance draws no such line. The laboratory sends its reports."
+    },
+    {
+     "text": "The GP is excused only if the patient has asked for the result to stay private.",
+     "right": false,
+     "why_not": "The patient's wishes do not decide who contributes."
+    },
+    {
+     "text": "The laboratory produced the report, so the laboratory is the one to send it.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Leave the report to the laboratory. Send only the information you generate yourself, such as the visit details.",
+   "advice_b": null,
+   "law": "No start date yet for contribution. The Act lists laboratory test reports for clinical laboratories. MOH says that licensees submit what they generate, so clinics and other ordering providers are not required to submit laboratory reports.",
+   "takeaway": "Whoever generates the information sends it.",
+   "note": "You will not have to send the laboratory's report, even if it lands in your own system. MOH's position is that each licensee submits the information it generates, so the laboratory sends its reports ({1|Health Information Act, First Schedule, Part 1, item 4}) and the clinic that ordered the test does not ({2|MOH HIA FAQs, FAQ 2}). How the report reached you makes no difference. You will still have to contribute the listed types of information about your own patients, such as the visit details ({3|the Act s 12(2)}). None of this has a start date yet, but settle it with your system vendor so that reports are not sent twice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026, First Schedule, Part 1, item 4",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH HIA FAQs, FAQ 2",
+     "url": "https://isomer-user-content.by.gov.sg/377/07102790-f49d-4e08-a457-24d1fd9d5312/FAQs%20for%20Healthcare%20Providers%20on%20the%20Health%20Information%20Act%20(HIA)%20v1.2%20(27%20Aug%202026).pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Health Information Act 2026 s 12(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr12-#pr12-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H150",
+    "H097",
+    "H012"
+   ],
+   "support": [
+    {
+     "quote": "An HCSA licensee licensed to provide a clinical laboratory service (a) Laboratory test reports",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "As laboratory reports are generated by the clinical laboratories, clinics and other ordering providers are not required to submit the laboratory reports.",
+     "from": "moh_faqs_v1_2.txt"
+    },
+    {
+     "quote": "An HCSA licensee mentioned in subsection (1)(a) must contribute the types of health information specified opposite the HCSA licensee in the second column of Part 1 of the First Schedule about any individual who is a patient of the HCSA licensee.",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-contribution-07",
+   "pre": "A GP sees a drug allergy in a patient's NEHR record. The patient says that it is wrong. The entry was made by",
+   "a": "the GP's own clinic",
+   "b": "a hospital that treated the patient last year",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Hospital entries are final once made, but a clinic may change its own.",
+     "right": false,
+     "why_not": "MOH looks to the original provider for corrections."
+    },
+    {
+     "text": "MOH expects the provider that made the entry to correct it.",
+     "right": true
+    },
+    {
+     "text": "The patient must ask for the change herself, except at the clinic that she uses now.",
+     "right": false,
+     "why_not": "MOH tells providers who find an error to raise it with whoever made the entry."
+    }
+   ],
+   "advice_a": "Check the facts, then correct your own record and make sure that the correction reaches the NEHR.",
+   "advice_b": "Tell the hospital, so that it can check and correct its entry. Record what the patient told you in your own notes.",
+   "law": "MOH's guidance is that the original contributing provider is responsible for correcting errors in its entries, and that a provider who discovers an error should notify the one who made the entry. In force now: a licensee must keep its own patient records accurate, complete and up to date.",
+   "takeaway": "Whoever wrote it corrects it.",
+   "note": "Find out who made the entry, because MOH expects that provider to correct it ({1|MOH HIA FAQs, FAQ 5}). If it was your own clinic, check the facts, correct your record and see that the correction reaches the NEHR. If it was the hospital, tell the hospital so that it can check and correct its entry. In both cases write down in your own notes what the patient told you. As a licensee you must already keep your own patient records accurate, complete and up to date ({2|Healthcare Services (General) Regulations reg 37(1)}), so do not leave the point only in the NEHR.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MOH HIA FAQs, FAQ 5",
+     "url": "https://isomer-user-content.by.gov.sg/377/07102790-f49d-4e08-a457-24d1fd9d5312/FAQs%20for%20Healthcare%20Providers%20on%20the%20Health%20Information%20Act%20(HIA)%20v1.2%20(27%20Aug%202026).pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 37(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr37-#pr37-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H100",
+    "H111"
+   ],
+   "support": [
+    {
+     "quote": "When errors are discovered by healthcare providers, they should notify the original provider who made the entry to facilitate the necessary corrections.",
+     "from": "moh_faqs_v1_2.txt"
+    },
+    {
+     "quote": "A licensee must keep and maintain, for such period and in such manner as the Director‑General may specify, an accurate, complete and up‑to‑date patient health record of every patient",
+     "from": "hcs_general_regs_extracts.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "topic": "webdata",
+ "title": "Training on web data",
+ "blurb": "When online personal data is public, and what else still applies.",
+ "questions": [
+  {
+   "id": "ai-webdata-01",
+   "pre": "Without consent, a developer scrapes a news website, including its profiles of named people, to train a language model. The profiles appear nowhere else. The site lets",
+   "a": "anyone read three articles a month before paying",
+   "b": "only registered members of one profession sign in",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A password always makes the data behind it private, while a payment wall never does.",
+     "right": false,
+     "why_not": "No barrier decides the point by default. Its purpose and effect matter."
+    },
+    {
+     "text": "A wall that only sells access differs from a sign-in that keeps the general public out.",
+     "right": true
+    },
+    {
+     "text": "A free article allowance counts as the named people's consent, while a members' sign-in does not.",
+     "right": false,
+     "why_not": "The people named consented in neither case. The route is the publicly available exception."
+    }
+   ],
+   "advice_a": "Rely on the publicly available exception if the training purpose is reasonable. Check the site's terms and copyright separately.",
+   "advice_b": "Do not rely on the publicly available exception, because this data is likely not public. Get consent, find another legal basis or use another source.",
+   "law": "Publicly available personal data may be collected without consent. In the PDPC's view a digital barrier does not by default prevent that. Relevant factors are its purpose, its effect, the steps needed and whether the data is freely available elsewhere.",
+   "takeaway": "Ask whether the barrier sells access or excludes the public.",
+   "note": "Look at what the barrier is for. If anyone can read three articles before paying, the PDPC treats the site as publicly available, because the paywall is there to make money ({1|Generative AI Guidelines, para 3.6(b)}). You can then rely on the exception for publicly available data ({2}), for a reasonable purpose, but check the site's terms and copyright separately. If only registered members of one profession can sign in and the profiles appear nowhere else, the data is likely not public ({3|Generative AI Guidelines, para 3.5}). Get consent, find another legal basis or use another source.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Generative AI Guidelines, para 3.6(b)",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA First Schedule Pt 2 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 3.5",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I029",
+    "I021",
+    "I026",
+    "I025",
+    "I027"
+   ],
+   "support": [
+    {
+     "quote": "News or media websites that allow access to a limited number of articles before requiring payment or a subscription",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "The collection, use or disclosure (as the case may be) of personal data about an individual that is publicly available.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "It concludes that the personal data on the database is likely not publicly available.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "The existence of a digital barrier does not, by default, prevent personal data from being publicly available",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "the registration requirements are intended to confine data access to a specific group of persons",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-webdata-02",
+   "pre": "To train an AI model, a start-up collects names from a public agency's register that is meant to be open to everyone. Each search is",
+   "a": "free",
+   "b": "charged a fee",
+   "post": ". The start-up wants to rely on the publicly available exception.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Being named in a public register counts as consent to any later use of the name.",
+     "right": false,
+     "why_not": "A register entry is not consent. The route here is the exception."
+    },
+    {
+     "text": "Data held by a public agency is outside the PDPA, whoever later collects it.",
+     "right": false,
+     "why_not": "The start-up is an organisation with its own PDPA duties."
+    },
+    {
+     "text": "Anyone who pays can still obtain the data, so it remains generally available.",
+     "right": true
+    }
+   ],
+   "advice_a": "Rely on the exception in either case, after confirming that the training purpose is reasonable. Check the register's terms of use as well.",
+   "advice_b": null,
+   "law": "The PDPA allows collection without consent of publicly available personal data. The PDPC treats registers that public agencies intend to be generally available as public, including where a fee is payable, because any member of the public can still obtain the data.",
+   "takeaway": "A fee does not make a public register private.",
+   "note": "You can rely on the publicly available exception whether the search is free or charged ({1}). The PDPC's view is that a register meant to be generally available stays public when a fee is payable, because any member of the public can still obtain the data ({2|Generative AI Guidelines, para 3.6(a)}). The fee is therefore not the point. What you still need is a training purpose that a reasonable person would consider appropriate ({3}). Check the register's terms of use too, because they apply separately from the PDPA.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 2 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 3.6(a)",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 18",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I021",
+    "I028",
+    "I022",
+    "I024",
+    "I034"
+   ],
+   "support": [
+    {
+     "quote": "The collection, use or disclosure (as the case may be) of personal data about an individual that is publicly available.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "includes registers where the data is provided only after the payment of a fee as it is still obtainable by any member of the public",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "that a reasonable person would consider appropriate in the circumstances; and",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "This remains subject to the test of a reasonable person considering the use of personal data to develop the Generative AI Model appropriate in the circumstances.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "compliance with the PDPA are distinct from organisations’ contractual obligation(s) to respect online terms of use or licensing agreements",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-webdata-03",
+   "pre": "A large online forum is open to anyone who signs up, and its posts count as publicly available personal data. A model developer wants to scrape them. The forum's terms",
+   "a": "say nothing about scraping",
+   "b": "ban scraping and offer an official data feed",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exception removes the need for consent but leaves contract obligations standing.",
+     "right": true
+    },
+    {
+     "text": "A ban in the terms makes the posts private, so the exception no longer applies.",
+     "right": false,
+     "why_not": "The posts are still public. The ban matters as a contract term, not under the exception."
+    },
+    {
+     "text": "A forum with an official data feed has given that feed's operator the copyright in all its posts.",
+     "right": false,
+     "why_not": "Offering a feed does not transfer copyright. The point is the contract terms."
+    }
+   ],
+   "advice_a": "Proceed on the publicly available exception if the purpose is reasonable. Check copyright and any other restrictions first.",
+   "advice_b": "Do not scrape. Apply for the official feed and follow its terms, even though the PDPA exception is available.",
+   "law": "The PDPC says the publicly available exception is separate from contract, intellectual property and criminal law. In its example, a developer facing a scraping ban should use the forum's official feed although the data is public.",
+   "takeaway": "Clearing the PDPA does not clear the website's terms.",
+   "note": "Check the forum's terms as well as the PDPA. If they say nothing about scraping, you can rely on the publicly available exception ({1}) for a reasonable purpose, after checking copyright. If they ban scraping and offer an official feed, use the feed, because the PDPC says you should still keep to your contract although the data is public ({2|Generative AI Guidelines, para 3.9}). Copyright law makes terms void so far as they exclude or restrict computational data analysis ({3|Copyright Act s 187(1)}). How far that reaches a scraping ban is not settled, so do not rely on it.",
+   "position": "cautious",
+   "open_note": "Section 187 of the Copyright Act 2021 makes a contract term void to the extent that it excludes or restricts computational data analysis. No Singapore decision was found on how far that affects a scraping ban in a website's terms.",
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 2 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 3.9",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Copyright Act 2021 s 187(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr187-#pr187-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I021",
+    "I035",
+    "I081",
+    "I030",
+    "I034",
+    "I082"
+   ],
+   "support": [
+    {
+     "quote": "The collection, use or disclosure (as the case may be) of personal data about an individual that is publicly available.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "although the personal data is publicly available, the company should still abide by its contractual obligations.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "Any contract term is void to the extent that it purports, directly or indirectly, to exclude or restrict any permitted use under any provision in",
+     "from": "copyright_act_extracts.txt"
+    },
+    {
+     "quote": "Large online forums that are open to anyone to join but require users to provide registration details as a condition of access and participation.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "compliance with the PDPA are distinct from organisations’ contractual obligation(s) to respect online terms of use or licensing agreements",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "Division 7 (computer programs); (c) Division 8 (computational data analysis)",
+     "from": "copyright_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-webdata-04",
+   "pre": "A developer has scraped profiles to train its AI model, relying on the publicly available exception. Whether the profiles are really public is",
+   "a": "clear, because the pages are open to everyone",
+   "b": "arguable, because visitors must first verify a work email",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any profile behind a sign-in is private, so the developer needs both consent and a written record.",
+     "right": false,
+     "why_not": "A sign-in does not by default stop data being publicly available."
+    },
+    {
+     "text": "The PDPC expects written reasons once it is reasonably arguable that the data is not public.",
+     "right": true
+    },
+    {
+     "text": "Written assessments are needed only when an organisation collects contact details for use in marketing.",
+     "right": false,
+     "why_not": "The trigger is doubt about public availability, whatever the details are."
+    }
+   ],
+   "advice_a": "Rely on the exception for a reasonable purpose. The PDPC's guidelines do not call for a formal written assessment here.",
+   "advice_b": "Write down why you consider the profiles public, in a data protection impact assessment or similar record. Be ready to produce it to the PDPC.",
+   "law": "Where it is reasonably arguable that personal data behind a digital barrier is not publicly available, the PDPC's guidelines call for the organisation's reasoning in a data protection impact assessment or other written record, to be produced if the PDPC requires it.",
+   "takeaway": "If public status is arguable, write down your reasoning.",
+   "note": "Put your reasoning in writing if it is arguable whether the profiles are public. Where visitors must first verify a work email, the PDPC expects a data protection impact assessment or other written record explaining why you relied on the exception, and expects you to produce it on request ({1|Generative AI Guidelines, para 3.7}). If the pages are open to everyone, its guidelines do not call for that record. You can rely on the exception ({2}), as long as a reasonable person would consider the purpose appropriate ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Generative AI Guidelines, para 3.7",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA First Schedule Pt 2 para 1",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 18",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I031",
+    "I021",
+    "I022",
+    "I032",
+    "I023",
+    "I025"
+   ],
+   "support": [
+    {
+     "quote": "it must explain its assessment and reasoning by way of a Data Protection Impact Assessment",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "The collection, use or disclosure (as the case may be) of personal data about an individual that is publicly available.",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "that a reasonable person would consider appropriate in the circumstances; and",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "If the Commission requires the organisation to justify its reliance on the Publicly Available Exception, it must produce this documentation.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "organisations can rely on the Publicly Available Exception to collect the data to develop a Generative AI Model.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "The existence of a digital barrier does not, by default, prevent personal data from being publicly available",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-webdata-05",
+   "pre": "A developer will use named individuals' personal data to train a generative AI model. It may do so without breaching the consent rules because",
+   "a": "the individuals agreed after proper notice",
+   "b": "the data was openly available online",
+   "post": ". Must the purpose also be one that a reasonable person would consider appropriate?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Training a model is always a reasonable purpose, so the test is met either way.",
+     "right": false,
+     "why_not": "The PDPC gives an example where training was not an appropriate use."
+    },
+    {
+     "text": "The test applies because the model is generative, whatever the source of the data.",
+     "right": false,
+     "why_not": "The limit covers any collection, use or disclosure, with or without AI."
+    },
+    {
+     "text": "The reasonable purpose limit applies to personal data however it was lawfully obtained.",
+     "right": true
+    }
+   ],
+   "advice_a": "Test the purpose in either case. Ask whether a reasonable person would consider this training appropriate, and record why.",
+   "advice_b": null,
+   "law": "Section 18 of the PDPA limits collection, use and disclosure to purposes that a reasonable person would consider appropriate in the circumstances. The PDPC says reliance on the publicly available exception to develop a generative AI model remains subject to that test.",
+   "takeaway": "Consent or public data is only the first step.",
+   "note": "Yes, test the purpose in both cases. You may use personal data only for purposes that a reasonable person would consider appropriate in the circumstances ({1}), and that limit sits on top of the consent rules. Agreement after proper notice therefore does not end the inquiry. Nor does the fact that the data was openly available online, because the PDPC says that the test still applies when you use such data to develop a model ({2|Generative AI Guidelines, para 3.3}). Record why this training is appropriate.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 18",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 3.3",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I022",
+    "I024",
+    "I041"
+   ],
+   "support": [
+    {
+     "quote": "that a reasonable person would consider appropriate in the circumstances; and",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "This remains subject to the test of a reasonable person considering the use of personal data to develop the Generative AI Model appropriate in the circumstances.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "so significant a departure from past commercial activities that a reasonable person would not consider the use to be appropriate.",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  }
+ ]
+}

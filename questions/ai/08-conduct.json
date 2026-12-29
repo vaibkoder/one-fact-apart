@@ -1,0 +1,595 @@
+{
+ "topic": "conduct",
+ "title": "Contracts, courts and claims",
+ "blurb": "What follows when AI contracts, drafts, campaigns or talks to customers.",
+ "questions": [
+  {
+   "id": "ai-conduct-01",
+   "pre": "A trading firm's program follows fixed rules. When a buyer's system failed, the program sold it tokens at 250 times the market price. Its programmer had chosen that price",
+   "a": "as a harmless placeholder",
+   "b": "to profit from traders acting by mistake",
+   "post": ". The buyer now challenges the sale.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A price chosen for profit is an offer, while a placeholder is only an invitation to trade.",
+     "right": false,
+     "why_not": "Either price can form a contract. The question is knowledge of the mistake."
+    },
+    {
+     "text": "What the programmer knew and intended in setting the price can decide whether the sale stands.",
+     "right": true
+    },
+    {
+     "text": "A price chosen for profit is dishonest in itself, so any sale made at it can be undone.",
+     "right": false,
+     "why_not": "Seeking profit is not enough. The question is about exploiting a known mistake."
+    }
+   ],
+   "advice_a": "Defend the sale. Gather records showing what the programmer knew or ought to have known, and whether anyone running the program learned of the mistake before the sale.",
+   "advice_b": "Expect a serious challenge. Preserve the design records and consider settling, because the sale may be set aside.",
+   "law": "In Quoine v B2C2, the Court of Appeal judged mistake in contracts made by deterministic programs by the programmer's state of mind, up to when the contract was made. It asked whether the programmer had actual or constructive knowledge that the offer would only be accepted by mistake, and was acting to exploit that.",
+   "takeaway": "Design records may decide whether an automated bargain stands.",
+   "note": "Start with what your programmer knew and intended. For programs that follow fixed rules, the Court of Appeal looks at the programmer's state of mind ({1|Quoine v B2C2 [97]–[98]}), up to the time of the contract ({2|same case, [99]}). Did the programmer know, or ought they to have known, that the offer would be accepted only by mistake, and were they acting to exploit that ({3|same case, [103]})? If the price was a harmless placeholder, defend the sale. If it was set to profit from mistakes, the sale may be set aside, so preserve your records and consider settling.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Quoine v B2C2 [2020] SGCA(I) 02 [97]–[98]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+     "kind": "case"
+    },
+    {
+     "label": "Quoine v B2C2 [2020] SGCA(I) 02 [99]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+     "kind": "case"
+    },
+    {
+     "label": "Quoine v B2C2 [2020] SGCA(I) 02 [103]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "I114",
+    "I116",
+    "I113",
+    "I117"
+   ],
+   "support": [
+    {
+     "quote": "in cases where contracts are made by way of deterministic algorithms, any analysis concerning knowledge of a mistake or unconscionably taking advantage of one must be done by reference to the state of mind of the programmers",
+     "from": "quoine_2020_SGCAI_02.txt"
+    },
+    {
+     "quote": "would be from the point of programming up to the point that the relevant contract is formed.",
+     "from": "quoine_2020_SGCAI_02.txt"
+    },
+    {
+     "quote": "was the programmer doing so with actual or constructive knowledge of the fact that the relevant offer would only ever be accepted by a party operating under a mistake and was the programmer acting to take advantage of such a mistake?",
+     "from": "quoine_2020_SGCAI_02.txt"
+    },
+    {
+     "quote": "for unilateral mistake at common law, the non-mistaken party must have had actual knowledge of the mistaken party’s mistake, and if this is established, the contract will be rendered void",
+     "from": "quoine_2020_SGCAI_02.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-conduct-02",
+   "pre": "Two companies' systems conclude a sale with no human involved. The buyer alleges a mistake about the price. The seller's system",
+   "a": "follows fixed rules that its programmer wrote",
+   "b": "learns from experience and sets its own prices",
+   "post": ". The seller asks whose knowledge matters.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A learning system is treated in law as an employee, so what it knows is what the company knows.",
+     "right": false,
+     "why_not": "No authority was found that treats software as an employee."
+    },
+    {
+     "text": "A sale concluded by a learning system is invalid, because no person ever approved its terms.",
+     "right": false,
+     "why_not": "A contract is not invalid solely because no person reviewed what the systems did."
+    },
+    {
+     "text": "The court's approach was built on programs that only do what they were programmed to do.",
+     "right": true
+    }
+   ],
+   "advice_a": "Look at what the programmer, or the person running the program, knew up to when the contract was made.",
+   "advice_b": "Treat the question as open. Keep records of design, instructions and monitoring, set price limits, and agree in contracts how pricing errors will be handled.",
+   "law": "The Court of Appeal's approach in Quoine v B2C2 concerned deterministic programs, which give the same output for the same input, and looked to the programmer's knowledge. No Singapore decision was found on systems that learn. A contract is not invalid solely because no person reviewed the automated steps.",
+   "takeaway": "With systems that learn, settle the error rules in advance.",
+   "note": "If your system follows fixed rules, look at what its programmer, or the person running it, knew up to the time of the contract ({1|Quoine v B2C2 [99]}). If it learns and sets its own prices, whose knowledge counts is not settled. The court's reasoning rests on programs that always give the same output for the same input ({2|same case, [98]}). The sale is not invalid solely because no person reviewed it ({3|Electronic Transactions Act s 15}). Protect yourself with price limits, records of design and monitoring, and contract terms on pricing errors.",
+   "position": "cautious",
+   "open_note": "Quoine v B2C2 dealt with deterministic programs. No Singapore decision was found on whose knowledge counts when a self-learning system makes a contract.",
+   "cites": [
+    {
+     "label": "Quoine v B2C2 [2020] SGCA(I) 02 [99]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+     "kind": "case"
+    },
+    {
+     "label": "Quoine v B2C2 [2020] SGCA(I) 02 [98]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+     "kind": "case"
+    },
+    {
+     "label": "Electronic Transactions Act s 15",
+     "url": "https://sso.agc.gov.sg/Act/ETA2010?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I116",
+    "I115",
+    "I140",
+    "I114"
+   ],
+   "support": [
+    {
+     "quote": "would be from the point of programming up to the point that the relevant contract is formed.",
+     "from": "quoine_2020_SGCAI_02.txt"
+    },
+    {
+     "quote": "Given a particular input, it will produce a particular output; on each occasion, the output should and will be the same if the former does not change.",
+     "from": "quoine_2020_SGCAI_02.txt"
+    },
+    {
+     "quote": "is not to be denied validity or enforceability solely on the ground that no natural person reviewed or intervened in each of the individual actions carried out by the automated message systems or the resulting contract.",
+     "from": "electronic_transactions_act_extracts.txt"
+    },
+    {
+     "quote": "in cases where contracts are made by way of deterministic algorithms, any analysis concerning knowledge of a mistake or unconscionably taking advantage of one must be done by reference to the state of mind of the programmers",
+     "from": "quoine_2020_SGCAI_02.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-conduct-03",
+   "pre": "A company's lawyers use a generative AI tool to find cases for a court submission. They confirm that each case exists by",
+   "a": "looking it up in an official database",
+   "b": "asking a second AI tool",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The courts' guide does not accept one AI tool as a check on the work of another AI tool.",
+     "right": true
+    },
+    {
+     "text": "A second AI tool may be used only if the court has approved that tool in advance.",
+     "right": false,
+     "why_not": "The guide has no approval process. It rejects this kind of check altogether."
+    },
+    {
+     "text": "An official database contains only binding cases, and the court accepts no other kind.",
+     "right": false,
+     "why_not": "The point is that the source is accurate, not that every case in it is binding."
+    }
+   ],
+   "advice_a": "Go on to read each case and confirm that it supports the point and is quoted accurately. Then file.",
+   "advice_b": "Do not file yet. Look up every case in a reliable source, because asking another AI tool is not verification.",
+   "law": "The courts' guide on generative AI calls for checking that authorities exist, support the point and are quoted accurately, using a source known to be accurate. It says that one generative AI tool cannot confirm another's content. Lawyers have a non-delegable duty to check.",
+   "takeaway": "Check AI research against the source, never against more AI.",
+   "note": "Make sure that your lawyers look up every case in a source known to be accurate before they file. The courts' guide says that one generative AI tool cannot be used to confirm what another has produced ({1|Generative AI Guide, para 5(3)(e)}). If a second tool is the only check so far, the submission is not ready. If they used an official database, they still need to read each case and confirm that it supports the point and is quoted accurately. That duty is a professional one that they cannot delegate ({2|Tajudin [52]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Courts' Generative AI Guide, para 5(3)(e)",
+     "url": "https://judiciary.gov.sg/docs/default-source/circulars/2024/registrar's_circular_no_1_2024_supreme_court#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Tajudin [2025] SGHCR 33 [52]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHCR_33",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "I121",
+    "I127",
+    "I122"
+   ],
+   "support": [
+    {
+     "quote": "you cannot use one Generative AI tool to confirm the content generated from another Generative AI tool.",
+     "from": "registrars_circular_1_2024.txt"
+    },
+    {
+     "quote": "advocates and solicitors have a professional, non-delegable duty to ensure that all materials placed before the court exist and are accurate.",
+     "from": "tajudin_2025_SGHCR_33.txt"
+    },
+    {
+     "quote": "you should use a source that is known to have accurate content.",
+     "from": "registrars_circular_1_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-conduct-04",
+   "pre": "A company's lawyer used generative AI to help draft court submissions and checked everything properly. The court",
+   "a": "has not asked about AI use",
+   "b": "has asked whether AI was used",
+   "post": ". Does the lawyer need to say so?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "AI use must always be declared, though the time for doing so runs from the court's request.",
+     "right": false,
+     "why_not": "The guide says that no declaration is needed unless the court asks for one."
+    },
+    {
+     "text": "There is no need to volunteer it, but the court is entitled to ask.",
+     "right": true
+    },
+    {
+     "text": "The court asks only after it has found a false citation, so an apology is what is needed.",
+     "right": false,
+     "why_not": "The court may ask whenever it has grounds to believe that AI was used."
+    }
+   ],
+   "advice_a": "No declaration is needed. Keep a record of which parts used AI and how they were checked.",
+   "advice_b": "Yes. Answer fully, identify the parts that used AI and explain the checks. The court may require an affidavit.",
+   "law": "The courts' guide says that AI use need not be declared unless the court specifically asks. If it has grounds to believe that AI was used, the court may ask, and may require an affidavit. Court users must be ready to identify AI content and explain how it was verified.",
+   "takeaway": "No need to volunteer AI use, but be ready to explain it.",
+   "note": "You do not need to volunteer that AI was used. The courts' guide says that no declaration is required unless the court specifically asks for one ({1|Generative AI Guide, para 3(3)}). If the court has asked, answer fully. It may want to know whether AI was used and may require an affidavit ({2|Generative AI Guide, para 5(8)}). Be prepared to identify the parts that used AI and to explain how you checked them. So keep that record from the start, even if nobody has asked yet, because it is hard to reconstruct later.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Courts' Generative AI Guide, para 3(3)",
+     "url": "https://judiciary.gov.sg/docs/default-source/circulars/2024/registrar's_circular_no_1_2024_supreme_court#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Courts' Generative AI Guide, para 5(8)",
+     "url": "https://judiciary.gov.sg/docs/default-source/circulars/2024/registrar's_circular_no_1_2024_supreme_court#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I118",
+    "I119",
+    "I120"
+   ],
+   "support": [
+    {
+     "quote": "Unless specifically asked for by the Court, pre-emptive declaration of the use of Generative AI is not required",
+     "from": "registrars_circular_1_2024.txt"
+    },
+    {
+     "quote": "inform the Court whether or not you used Generative AI tools in the preparation of your Court Documents.",
+     "from": "registrars_circular_1_2024.txt"
+    },
+    {
+     "quote": "You must be prepared to identify the specific portions of the Court Documents which used AI-generated content, and explain to the Court how you have verified the output",
+     "from": "registrars_circular_1_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-conduct-05",
+   "pre": "A logistics company's manager will give evidence in court about damaged cargo that nobody photographed. The company's lawyer wants generative AI to",
+   "a": "prepare a first draft of her affidavit",
+   "b": "create a picture of the damage for her to exhibit",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Pictures always need an expert's report, while an affidavit can be filed without one.",
+     "right": false,
+     "why_not": "The objection is that AI made the evidence, not that an expert is missing."
+    },
+    {
+     "text": "A draft affidavit is only words, so it may say anything, while an exhibit may not.",
+     "right": false,
+     "why_not": "The draft must still be corrected until it is accurate and is her own evidence."
+    },
+    {
+     "text": "AI may help to draft a statement but should not create the evidence itself.",
+     "right": true
+    }
+   ],
+   "advice_a": "This may be done if the courts' guide is followed. She should correct the draft until it is accurate and is her own evidence.",
+   "advice_b": "Do not do this. Have her describe the damage in words, and look for genuine records of it.",
+   "law": "The courts' guide says that generative AI should not be used to generate evidence to be relied on in court. It may prepare a first-cut draft of an affidavit if the guide is followed, but it is not acceptable to ask it to fabricate or tamper with evidence.",
+   "takeaway": "AI can help with the words, not with the facts.",
+   "note": "AI may help to draft the affidavit, but it should not create evidence. The courts' guide allows a first-cut draft of an affidavit if the rest of the guide is followed ({1|Generative AI Guide, para 5(1)(c)}). Your manager should then correct the draft until it is accurate and is her own evidence, because court users are responsible for what they file. Do not ask AI for a picture of the damage. Nobody photographed it, so the picture would be made-up evidence. Have her describe what she saw, and look for genuine records.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Courts' Generative AI Guide, para 5(1)(c)",
+     "url": "https://judiciary.gov.sg/docs/default-source/circulars/2024/registrar's_circular_no_1_2024_supreme_court#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I124",
+    "I123"
+   ],
+   "support": [
+    {
+     "quote": "Asking a Generative AI tool to generate a first-cut draft of an affidavit/statement can be done (provided that this Guide is complied with)",
+     "from": "registrars_circular_1_2024.txt"
+    },
+    {
+     "quote": "Generative AI tools should not be used to generate any evidence that you wish to rely upon in Court.",
+     "from": "registrars_circular_1_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-conduct-06",
+   "pre": "A company's lawyer files submissions citing a case that does not exist. It got into the draft through",
+   "a": "an AI tool's invented answer",
+   "b": "a colleague's careless note",
+   "post": ". The lawyer did not check it before filing.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The duty is to check every authority before relying on it, whatever the source of the mistake.",
+     "right": true
+    },
+    {
+     "text": "Both are honest mistakes, and the court does not order costs for honest mistakes.",
+     "right": false,
+     "why_not": "The High Court has ordered lawyers to pay costs personally for failing to check."
+    },
+    {
+     "text": "The company is the party to the case, so it alone bears the consequences in both versions.",
+     "right": false,
+     "why_not": "The lawyer's duty is personal and cannot be passed to the client."
+    }
+   ],
+   "advice_a": "Correct the submissions at once and remove the case. The lawyer should be open with the court and may be ordered to pay costs personally.",
+   "advice_b": null,
+   "law": "In Tan Hai Peng, the High Court said it is immaterial whether fictitious authorities came from an AI tool or any other means, because lawyers must verify everything they put before the court. It ordered two lawyers to pay $5,000 each personally.",
+   "takeaway": "The failure is not checking, whoever or whatever made the mistake.",
+   "note": "Correct the submissions at once and take the case out. The High Court has said that it is immaterial whether a fictitious authority came from an AI tool or by any other means ({1|Tan Hai Peng [32]}), because the lawyer has to verify everything put before the court. Blaming a colleague's note is therefore no better than blaming AI. In that case two lawyers were each ordered to pay $5,000 personally ({2|same case, [66]}). Your lawyer should be open with the court, and you should ask how the rest of the submissions were checked.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Tan Hai Peng [2026] SGHC 49 [32]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_49",
+     "kind": "case"
+    },
+    {
+     "label": "Tan Hai Peng [2026] SGHC 49 [66]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_49",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "I125",
+    "I126",
+    "I144",
+    "I127"
+   ],
+   "support": [
+    {
+     "quote": "it is immaterial whether the fictitious authorities were generated by an AI tool or by any other means.",
+     "from": "tan_hai_peng_2026_SGHC_49.txt"
+    },
+    {
+     "quote": "Mr Goh and Mr Sidhu should each personally pay costs to the Claimants in the sum of $5,000, making it a total of $10,000",
+     "from": "tan_hai_peng_2026_SGHC_49.txt"
+    },
+    {
+     "quote": "If the missing authorities could not be found, Mr Goh should have removed all references to them from the submissions altogether",
+     "from": "tan_hai_peng_2026_SGHC_49.txt"
+    },
+    {
+     "quote": "advocates and solicitors have a professional, non-delegable duty to ensure that all materials placed before the court exist and are accurate.",
+     "from": "tajudin_2025_SGHCR_33.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-conduct-07",
+   "pre": "During a parliamentary election period, a company posts a realistic AI video on its public page to support a candidate. It shows her making a promise she never made. The video was made by",
+   "a": "the company's own staff",
+   "b": "a stranger who first posted it elsewhere",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The ban covers attacks on candidates, and this post supports one, so it is exempt either way.",
+     "right": false,
+     "why_not": "The ban covers false representations of a candidate, whether they help or harm."
+    },
+    {
+     "text": "Sharing such a video counts as publishing it, so it does not matter who made it first.",
+     "right": true
+    },
+    {
+     "text": "Only the candidate can object to the video, and she has not complained in either version.",
+     "right": false,
+     "why_not": "Publishing it is an offence. It does not require a complaint from the candidate."
+    }
+   ],
+   "advice_a": "Take the post down at once and do not share it again. Keep a record of what the company knew and when, and take advice.",
+   "advice_b": null,
+   "law": "Under the Parliamentary Elections Act, it is an offence to publish in an election period what one knows or ought to know is online election advertising, with a realistic, digitally made representation of a candidate saying something she did not say. Sharing is publishing. It is a defence to prove no knowledge or reason to believe it was false.",
+   "takeaway": "Reposting a fake candidate video is publishing it.",
+   "note": "Take the post down at once. In an election period, it is an offence to publish online election advertising that realistically shows a candidate saying something she never said, if it was made or altered digitally ({1|Parliamentary Elections Act s 61MA(1)}). It does not matter that a stranger made the video, because sharing content counts as publishing it ({2|section 2(6)(b)}). Nor does it help that your post supports her. It is a defence to prove that you did not know, and had no reason to believe, that it was false ({3|section 61MA(3)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Parliamentary Elections Act s 61MA(1)",
+     "url": "https://sso.agc.gov.sg/Act/PEA1954?ProvIds=pr61MA-#pr61MA-",
+     "kind": "act"
+    },
+    {
+     "label": "Parliamentary Elections Act s 2(6)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PEA1954?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Parliamentary Elections Act s 61MA(3)",
+     "url": "https://sso.agc.gov.sg/Act/PEA1954?ProvIds=pr61MA-#pr61MA-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I129",
+    "I132",
+    "I131",
+    "I130",
+    "I145"
+   ],
+   "support": [
+    {
+     "quote": "the candidate did not in fact say or do that thing, but the representation is realistic enough such that it is likely that some members of the general public would, if they heard or saw the representation, reasonably believe that the candidate said or did that thing",
+     "from": "parliamentary_elections_act_extracts.txt"
+    },
+    {
+     "quote": "if the end-user causes the content to be accessible to, or forwards the content to, or shares the content with, any other end-user or end-users of the electronic service",
+     "from": "parliamentary_elections_act_extracts.txt"
+    },
+    {
+     "quote": "that the person did not know and had no reason to believe that the candidate did not in fact say or do the thing",
+     "from": "parliamentary_elections_act_extracts.txt"
+    },
+    {
+     "quote": "the representation was created wholly or partly with content that was generated or manipulated using digital means.",
+     "from": "parliamentary_elections_act_extracts.txt"
+    },
+    {
+     "quote": "any information or material that can reasonably be regarded as intended",
+     "from": "parliamentary_elections_act_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-conduct-08",
+   "pre": "On a hotel's website, the chat window tells a guest that her booking is fully refundable. That is wrong, and she books because of it. The message was written by",
+   "a": "the hotel's AI chatbot",
+   "b": "a member of the hotel's staff",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A refund promise binds a hotel whenever it is in writing, and chat messages are always writing.",
+     "right": false,
+     "why_not": "Writing is not the test. The concern is a misleading statement to a consumer."
+    },
+    {
+     "text": "An AI chatbot is the hotel's agent in law, just as a member of its staff is.",
+     "right": false,
+     "why_not": "No Singapore decision was found that treats a chatbot as an agent."
+    },
+    {
+     "text": "The prudent course treats words in the hotel's own chat window as the hotel's.",
+     "right": true
+    }
+   ],
+   "advice_a": "Deal with the complaint as if the hotel had made the statement. Put the guest right, correct whatever produced the message and check whether others were misled.",
+   "advice_b": null,
+   "law": "Under the Consumer Protection (Fair Trading) Act, it is an unfair practice for a supplier, in a consumer transaction, to say or do anything that might reasonably mislead a consumer. Acts of employees and agents in their role are deemed the supplier's, and the reasonableness of the supplier's actions is considered.",
+   "takeaway": "Stand behind what your chatbot tells customers.",
+   "note": "Treat the message as the hotel's own, whoever or whatever wrote it. A supplier commits an unfair practice if it says or does anything that might reasonably mislead a consumer in a consumer transaction ({1|Fair Trading Act s 4}). If a member of staff wrote it in the course of employment, the Act treats it as the hotel's act ({2|section 5(3)(b)}). Whether a chatbot's message counts in the same way is not settled in Singapore, so do not build your answer on that. Put the guest right, correct whatever produced the message and check whether others were misled.",
+   "position": "cautious",
+   "open_note": "No Singapore decision was found on whether a chatbot's words are its operator's own statement. The Government has said that existing tort and contract principles can be applied to the output of AI systems.",
+   "cites": [
+    {
+     "label": "Consumer Protection (Fair Trading) Act s 4",
+     "url": "https://sso.agc.gov.sg/Act/CPFTA2003?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Consumer Protection (Fair Trading) Act s 5(3)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CPFTA2003?ProvIds=pr5-#pr5-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I011",
+    "I133",
+    "I134",
+    "I020"
+   ],
+   "support": [
+    {
+     "quote": "to do or say anything, or omit to do or say anything, if as a result a consumer might reasonably be deceived or misled; (b) to make a false claim",
+     "from": "cpfta_extracts.txt"
+    },
+    {
+     "quote": "an act or omission by an employee or agent of a person is deemed also to be an act or omission of the person if the act or omission occurred in the course of",
+     "from": "cpfta_extracts.txt"
+    },
+    {
+     "quote": "the reasonableness of the actions of that person in those circumstances is to be considered",
+     "from": "cpfta_extracts.txt"
+    },
+    {
+     "quote": "existing legal principles, such as under tort and contract law, can be applied by our courts to assess and determine liability in appropriate cases.",
+     "from": "mddi_pq_llm_liability.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-conduct-09",
+   "pre": "In a court case, a company's lawyer wants to save time by pasting documents into a free public AI chatbot. They are",
+   "a": "documents the opponent produced under a court order",
+   "b": "the company's own confidential contracts",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Anything typed into a public chatbot may become public, and duties of confidentiality still apply.",
+     "right": true
+    },
+    {
+     "text": "The courts forbid the use of generative AI to review documents in any litigation.",
+     "right": false,
+     "why_not": "The courts do not ban generative AI. They set conditions on its use."
+    },
+    {
+     "text": "Documents in a case may go into a chatbot only after the court has read them.",
+     "right": false,
+     "why_not": "No such timing rule exists. The concern is unauthorised disclosure."
+    }
+   ],
+   "advice_a": "Do not paste either set into a public chatbot. Use a tool whose terms and security keep the documents confidential, and check that you are allowed to use it.",
+   "advice_b": null,
+   "law": "The courts' guide says that information given to generative AI chatbots may potentially be disclosed publicly, and that court users should ensure there is no unauthorised disclosure of confidential information. Documents obtained under a court order for production may be used only for that case.",
+   "takeaway": "Treat a public chatbot as a public place.",
+   "note": "Do not let either set go into a public chatbot. The courts' guide warns that everything you give such a tool may potentially be disclosed publicly, and says that you should ensure there is no unauthorised disclosure of confidential information ({1|Generative AI Guide, para 5(6)}). That covers your own contracts. Documents that your opponent produced under a court order carry a further limit, because you may use them only for that case ({2|Generative AI Guide, para 5(7)}). If AI would help, use a tool whose terms and security keep the documents confidential.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Courts' Generative AI Guide, para 5(6)",
+     "url": "https://judiciary.gov.sg/docs/default-source/circulars/2024/registrar's_circular_no_1_2024_supreme_court#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Courts' Generative AI Guide, para 5(7)",
+     "url": "https://judiciary.gov.sg/docs/default-source/circulars/2024/registrar's_circular_no_1_2024_supreme_court#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I141",
+    "I142"
+   ],
+   "support": [
+    {
+     "quote": "All information you provide to Generative AI chatbots may potentially be disclosed publicly.",
+     "from": "registrars_circular_1_2024.txt"
+    },
+    {
+     "quote": "you are not to use the document for any purpose other than the Court proceedings for which the Court Order was granted.",
+     "from": "registrars_circular_1_2024.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "topic": "hygiene",
+ "title": "Cyber hygiene measures",
+ "blurb": "Six binding measures, and the few places where they bend.",
+ "questions": [
+  {
+   "id": "mastech-hygiene-01",
+   "pre": "A merchant bank runs a specialised server that has no malware protection. For that server's platform, suitable protection",
+   "a": "is sold by several vendors",
+   "b": "is not available from anyone",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Protection is required only where more than one vendor sells it, so that the bank has a choice.",
+     "right": false,
+     "why_not": "No number of vendors is required. The test is whether protection is available and can be implemented."
+    },
+    {
+     "text": "Malware protection is required only where it is available and can be implemented.",
+     "right": true
+    },
+    {
+     "text": "A server with no product on sale is treated as being outside the bank's control.",
+     "right": false,
+     "why_not": "That is a separate exception. This measure has its own condition about availability."
+    }
+   ],
+   "advice_a": "Tell it to install suitable malware protection on the server now. Until then it is in breach of the notice.",
+   "advice_b": "Tell it that the notice does not require it on this server while none is available. Record the search and check again from time to time.",
+   "law": "Notice FSM-N12 requires malware protection on every system, where such measures are available and can be implemented. MAS said in 2019, of the earlier notice, that where none is available for a platform, it need not be implemented there.",
+   "takeaway": "Malware protection is for every system, wherever it is available and can be implemented.",
+   "note": "Find out whether protection for this server exists. The notice requires malware protection on every system, but only where the measures are available and can be implemented ({1|Notice FSM-N12 para 4.5}). If several vendors sell something suitable, you have no reason to leave the server without it, so install it now. If nobody offers protection for the platform, you need not implement it there, as MAS said in 2019 of the earlier notice ({2|MAS 2019 response para 9.4}). Keep a record of your search, and look again from time to time, because the answer changes as soon as a product appears. The other measures still apply to that server.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N12 (Cyber Hygiene, merchant banks) para 4.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n12/mas-notice-fsm-n12.pdf#page=4",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 9.4",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T093",
+    "T094"
+   ],
+   "support": [
+    {
+     "quote": "to mitigate the risk of malware infection, where such malware protection measures are available and can be implemented.",
+     "from": "ch_fsm_n12.txt"
+    },
+    {
+     "quote": "In circumstances where malware protection solutions are not available for a particular platform, relevant entities do not need to implement anti-malware protection measures.",
+     "from": "response_cyber_hygiene_2019.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-hygiene-02",
+   "pre": "A licensed trust company relies on a provider's system that it cannot control. The provider refuses to apply security patches. Finding another provider that would agree to apply them is",
+   "a": "reasonably possible",
+   "b": "not reasonably possible",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The company is excused only once two other providers have refused as well.",
+     "right": false,
+     "why_not": "The number of refusals is not the test. It is whether another provider could reasonably be procured."
+    },
+    {
+     "text": "The exception protects those who depend on the only provider in the market.",
+     "right": false,
+     "why_not": "It asks what is reasonable, not whether there is only one provider."
+    },
+    {
+     "text": "The exception for systems outside its control fails if it could reasonably move to a provider that agrees.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that the exception is not available. Press the provider to apply patches, or move to one that will.",
+   "advice_b": "Tell it that it need not comply with the patching requirement, to the extent that it has no control. Document why each limb is met, because MAS has viewed third-party systems as within an institution's control.",
+   "law": "Notice FSM-N26 excuses a requirement only to the extent that the trust company has no direct control over the system, cannot get compliance by requiring it of the provider, and cannot reasonably procure another provider over whom it could. MAS said in 2019, of the earlier notice, that it views third-party systems as within the institution's control.",
+   "takeaway": "A provider's refusal is not enough. Ask whether you could reasonably go elsewhere.",
+   "note": "The refusal alone does not excuse you from patching ({3|Notice FSM-N26 para 4.2(a)}). There is an exception for systems outside your control, but only if you lack control in all of the ways that the notice lists ({1|para 3.1}). One is that you could not reasonably get another provider over whom you would have control ({2|para 3.1(c)}). If you could find one that agrees, press this provider or move. If you could not, the patching requirement does not apply to that extent. Document why, because MAS said in 2019, of the earlier notice, that contracts put third-party systems within your control ({4|MAS 2019 response para 3.5}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N26 (Cyber Hygiene, licensed trust companies) para 3.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n26/mas-notice-fsm-n26.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N26 (Cyber Hygiene, licensed trust companies) para 3.1(c)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n26/mas-notice-fsm-n26.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N26 (Cyber Hygiene, licensed trust companies) para 4.2(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n26/mas-notice-fsm-n26.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 3.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T079",
+    "T080",
+    "T153",
+    "T156"
+   ],
+   "support": [
+    {
+     "quote": "unable to exercise control over a system to ensure compliance with that requirement, in all of the following ways:",
+     "from": "ch_fsm_n26.txt"
+    },
+    {
+     "quote": "it is not reasonable for the relevant entity to procure an alternative system provider over whom the relevant entity is able to exercise such indirect control",
+     "from": "ch_fsm_n26.txt"
+    },
+    {
+     "quote": "A relevant entity must ensure that security patches are applied to address vulnerabilities to every system",
+     "from": "ch_fsm_n26.txt"
+    },
+    {
+     "quote": "because relevant entities are able to impose terms and conditions in their contractual agreements with the third parties",
+     "from": "response_cyber_hygiene_2019.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-hygiene-03",
+   "pre": "An insurance broker finds that an old system falls short of the broker's written security standards. The system",
+   "a": "can be changed to meet them",
+   "b": "cannot be made to meet them",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A system must conform if it can. Only one that cannot may rely on controls that reduce the risk.",
+     "right": true
+    },
+    {
+     "text": "A system that can be changed must conform, and one that cannot is outside the notice.",
+     "right": false,
+     "why_not": "It stays inside the notice, with controls to reduce the risk."
+    },
+    {
+     "text": "An old system that cannot be changed may simply fall short, with nothing more needed until it is replaced.",
+     "right": false,
+     "why_not": "The risk must still be reduced by controls in the meantime."
+    }
+   ],
+   "advice_a": "Tell it to bring the system into line with the standards. Extra controls are not a substitute when the system can conform.",
+   "advice_b": "Tell it to put controls in place that reduce the risk. MAS also expects a process for senior management to approve the departure.",
+   "law": "Notice FSM-N20 requires every system to conform to written security standards. Where a system is unable to conform, controls must reduce the risk. MAS's FAQ adds that there should be a process for dispensation from senior management.",
+   "takeaway": "Extra controls are for systems that cannot conform, not for those that have not.",
+   "note": "Ask your technology team whether the system can be fixed. Every system must conform to your written security standards ({1|Notice FSM-N20 para 4.3(b)}). If this one can be changed to meet them, change it, because extra controls do not excuse a system that could conform. If it cannot be made to meet them, the notice allows it to stay in use, but you must have controls that reduce the risk ({2|para 4.3(c)}). MAS also expects a process for obtaining dispensation from your senior management ({3|MAS FAQ, A4}). Either way, the fact that the system is old is not an answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N20 (Cyber Hygiene, insurance brokers) para 4.3(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n20/mas-notice-fsm-n20-2.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N20 (Cyber Hygiene, insurance brokers) para 4.3(c)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n20/mas-notice-fsm-n20-2.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Cyber Hygiene Notice, A4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-cyber-hygiene/faq---notice-on-cyber-hygiene.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T088",
+    "T089",
+    "T090"
+   ],
+   "support": [
+    {
+     "quote": "a relevant entity must ensure that every system conforms to the set of security standards.",
+     "from": "ch_fsm_n20.txt"
+    },
+    {
+     "quote": "Where the system is unable to conform to the set of security standards, the relevant entity must ensure that controls are instituted to reduce any risk posed by such non-",
+     "from": "ch_fsm_n20.txt"
+    },
+    {
+     "quote": "institute appropriate risk mitigating controls and have a process to seek dispensation from its senior management.",
+     "from": "faq_cyber_hygiene.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-hygiene-04",
+   "pre": "A licensed financial adviser asks whether it must control the traffic at the edge of its office network. It has",
+   "a": "four computers",
+   "b": "four hundred computers",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any firm with a network must install a firewall, because the notice names that device.",
+     "right": false,
+     "why_not": "The notice asks for controls and names no device. MAS gave a router or a firewall as possible solutions."
+    },
+    {
+     "text": "The duty has no exception for size, although the controls may match the scale of the network.",
+     "right": true
+    },
+    {
+     "text": "The number of computers never matters, so a small firm needs the same controls as a large one.",
+     "right": false,
+     "why_not": "Size affects how much is needed, though not whether it is."
+    }
+   ],
+   "advice_a": "Tell it yes. It must have controls at its network perimeter that restrict all unauthorised traffic. A network router or firewall sized to the network is a possible solution.",
+   "advice_b": null,
+   "law": "Notice FSM-N24 requires controls at the network perimeter to restrict all unauthorised network traffic. Asked in 2019 about the earlier notice and an entity with fewer than five computers, MAS said that the measures should match the scale and complexity of the networks.",
+   "takeaway": "A small network needs smaller controls, not none.",
+   "note": "Yes, you need controls whatever the number of computers. The notice binds every licensed financial adviser ({1|Notice FSM-N24 para 1.1}), and requires controls at the network perimeter that restrict all unauthorised traffic ({2|para 4.4}). On the earlier notice, MAS was asked about an entity with fewer than five computers and did not exempt it. It said instead that the measures should match the scale and complexity of the network, and gave a network router or firewall as possible solutions ({3|MAS 2019 response para 8.5}). So size affects how much you need, not whether you need it. With four computers the answer may be simple, but it cannot be nothing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N24 (Cyber Hygiene, licensed financial advisers) para 1.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n24/mas-notice-fsm-n24.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N24 (Cyber Hygiene, licensed financial advisers) para 4.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n24/mas-notice-fsm-n24.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 8.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T020",
+    "T091",
+    "T092"
+   ],
+   "support": [
+    {
+     "quote": "applies to all financial advisers licensed under the Financial Advisers Act 2001 (each a “relevant entity”).",
+     "from": "ch_fsm_n24.txt"
+    },
+    {
+     "quote": "must implement controls at its network perimeter to restrict all unauthorised network traffic.",
+     "from": "ch_fsm_n24.txt"
+    },
+    {
+     "quote": "a relevant entity is required to implement measures that are commensurate with the scale and complexity of its networks.",
+     "from": "response_cyber_hygiene_2019.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-hygiene-05",
+   "pre": "A fund manager with a capital markets services licence is writing its security standards. It plans to leave out the systems in its",
+   "a": "online client portal",
+   "b": "back office",
+   "post": ". Is that acceptable?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every system that is connected to the internet needs standards, and both of these are.",
+     "right": false,
+     "why_not": "The notice covers every system, connected or not."
+    },
+    {
+     "text": "MAS must approve the standards for each system, so none of them can be left out.",
+     "right": false,
+     "why_not": "The notice asks for written standards, not for approval."
+    },
+    {
+     "text": "Written security standards are required for every system, not just the exposed or critical ones.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it no. Every system it uses needs written security standards. They can differ from one kind of system to another, but none may be left out.",
+   "advice_b": null,
+   "law": "Notice FSM-N22 requires a written set of security standards for every system, and defines a system as any hardware or software that the institution uses.",
+   "takeaway": "Cyber hygiene covers every system, not just the important ones.",
+   "note": "No, you cannot leave either group out. There must be a written set of security standards for every system ({1|Notice FSM-N22 para 4.3(a)}), and a system means any hardware or software that you use ({2|para 2.1}). The client portal looks more exposed and the back office less important, but the notice makes no such distinction. You can write different standards for different kinds of system. Check your inventory against them, so that no system is left without one.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N22 (Cyber Hygiene, capital markets) para 4.3(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n22/notice-fsm-n22_20-aug-2024-1.pdf#page=5",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N22 (Cyber Hygiene, capital markets) para 2.1, system",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n22/notice-fsm-n22_20-aug-2024-1.pdf#page=4",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T087",
+    "T078"
+   ],
+   "support": [
+    {
+     "quote": "A relevant entity must ensure that there is a written set of security standards for every system.",
+     "from": "ch_fsm_n22.txt"
+    },
+    {
+     "quote": "means any hardware or software that is used by the relevant entity;",
+     "from": "ch_fsm_n22.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-hygiene-06",
+   "pre": "A serious vulnerability has been found in a bank's system. The bank cannot apply the vendor's patch, because the patch",
+   "a": "has not been released yet",
+   "b": "is incompatible and would crash the system",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Where the patch cannot be used, the bank should assess the risk and put controls in place instead.",
+     "right": true
+    },
+    {
+     "text": "Without a usable patch the bank must take the system out of service until one arrives.",
+     "right": false,
+     "why_not": "The notice calls for controls that reduce the risk."
+    },
+    {
+     "text": "Without a usable patch the bank has no duty until the vendor provides one.",
+     "right": false,
+     "why_not": "The bank must still act to reduce the risk."
+    }
+   ],
+   "advice_a": "Tell it to assess the risk and put controls in place now to reduce it, such as blocking traffic that exploits the weakness. Keep working with the vendor on a patch it can apply.",
+   "advice_b": null,
+   "law": "Notice FSM-N06 requires controls to reduce the risk where no security patch is available. MAS's 2019 response on the earlier notice says that where a patch cannot be applied or is not available, institutions shall assess the risk and consider mitigating measures.",
+   "takeaway": "No usable patch means controls instead, not a free pass.",
+   "note": "Put controls in place now to reduce the risk, whichever problem you have. If no patch has been released, the notice says so directly ({1|Notice FSM-N06 para 4.2(b)}). If a patch exists but would crash the system, the notice does not deal with that outright. But it defines a patch as an update that can be applied ({3|para 2.1}), which suggests the same duty, and MAS said in 2019 that when a patch cannot be applied you should assess the risk and consider measures to reduce it ({2|MAS 2019 response para 6.5}). That is the prudent course. Document it, and keep pressing the vendor for a version that works.",
+   "position": "cautious",
+   "open_note": "The Notice speaks of no patch being available. It defines a security patch as an update that can be applied, which suggests that an incompatible one does not count, and MAS's 2019 response on the earlier notice treats the two cases alike. The prudent course is to put controls in place and keep working towards a usable patch.",
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N06 (Cyber Hygiene, banks) para 4.2(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n06/mas-notice-fsm-n06.pdf#page=4",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 6.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N06 (Cyber Hygiene, banks) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n06/mas-notice-fsm-n06.pdf#page=2",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T084",
+    "T086",
+    "T157"
+   ],
+   "support": [
+    {
+     "quote": "Where no security patch is available to address a vulnerability, the relevant entity must ensure that controls are instituted to reduce any risk posed by such vulnerability",
+     "from": "ch_fsm_n06.txt"
+    },
+    {
+     "quote": "In the event that a patch cannot be applied or is not available, relevant entities shall perform a risk assessment and consider appropriate risk mitigating measures",
+     "from": "response_cyber_hygiene_2019.txt"
+    },
+    {
+     "quote": "means an update that can be applied to the system to address a vulnerability",
+     "from": "ch_fsm_n06.txt"
+    }
+   ]
+  }
+ ]
+}

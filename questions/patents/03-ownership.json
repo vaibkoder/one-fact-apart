@@ -1,0 +1,429 @@
+{
+ "topic": "ownership",
+ "title": "Who owns the invention",
+ "blurb": "Employees, contractors, partners and founders: who may apply for the patent.",
+ "questions": [
+  {
+   "id": "patents-ownership-01",
+   "pre": "A company hired a freelance engineer to cure a design fault, and she invented a new hinge. The contract does not mention inventions. The company has paid",
+   "a": "half of her fee",
+   "b": "all of her fee",
+   "post": ". May it apply for a patent as the owner?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The company owns the invention because it commissioned the work.",
+     "right": false,
+     "why_not": "The Act does not give an invention to whoever commissioned it."
+    },
+    {
+     "text": "The invention belongs to both of them in equal shares until the contract says otherwise.",
+     "right": false,
+     "why_not": "Nothing in the Act splits an invention between a customer and a contractor."
+    },
+    {
+     "text": "Payment does not transfer an invention from a freelancer.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it not to assume that it owns the invention. Get a written assignment signed by the engineer before filing.",
+   "advice_b": null,
+   "law": "A patent may be granted only to the inventor, to someone entitled by law or under an agreement made with the inventor before the invention, or to their successor in title. The Act's rule giving inventions to an employer covers employees. An assignment of a patent application is void unless in writing and signed by the assignor.",
+   "takeaway": "Paying for the work does not buy the invention.",
+   "note": "Do not file as owner yet, even if you have paid in full. A patent goes first to the inventor. Anyone else needs a right given by law, an earlier agreement or a transfer ({1|Patents Act s 19(2)}). The rule that gives an invention to an employer applies only to employees ({2|s 49(1)}), and she was a freelancer. Ask her to sign a written assignment before you file. Once there is an application, an assignment of it is void unless it is in writing and signed by or for her ({3|s 41(6)}). For the next project, settle ownership in the contract before the work starts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 19(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 49(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 41(6)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr41-#pr41-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V036",
+    "V044",
+    "V091",
+    "V037"
+   ],
+   "support": [
+    {
+     "quote": "by virtue of an enforceable term of any agreement entered into with the inventor before the making of the invention",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the circumstances in either case were such that an invention might reasonably be expected to result from the carrying out of the employee’s duties;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "shall be void unless it is in writing and is signed by or on behalf of the assignor or mortgagor",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "any person so mentioned and the successor or successors in title of another person so mentioned, and to no other person.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-ownership-02",
+   "pre": "A product engineer employed in Singapore was told to make her employer's air purifier quieter. Her contract does not mention inventions. She worked out a new fan design",
+   "a": "at her desk during office hours",
+   "b": "at home on a Sunday, on her own computer",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act looks at the duties she was carrying out, not at the place, the hour or the equipment.",
+     "right": true
+    },
+    {
+     "text": "Every invention made by an employee during the employment belongs to the employer.",
+     "right": false,
+     "why_not": "Not every one. An invention outside the two cases in the Act belongs to the employee."
+    },
+    {
+     "text": "An employer owns any invention that concerns a product it sells.",
+     "right": false,
+     "why_not": "The subject of the invention is not the test. The Act looks at the employee's duties."
+    }
+   ],
+   "advice_a": "Treat the invention as the employer's. Keep a record of the task she was given and of when she was given it, and name her as the inventor.",
+   "advice_b": null,
+   "law": "An employee's invention belongs to the employer if it was made in the course of her normal duties, or of duties specifically assigned to her, and an invention might reasonably be expected to result. So does one made in the course of duties that gave her a special obligation to further its interests.",
+   "takeaway": "Ask what she was employed to do, not where she was sitting.",
+   "note": "The fan design belongs to you, even though she worked it out at home on a Sunday. An employee's invention is yours if she made it in the course of her normal duties, or a task given to her, and an invention might reasonably be expected ({1|Patents Act s 49(1)}). You asked her to make the purifier quieter. The rule says nothing about office hours or whose computer was used. The Act has one other rule, for duties that carry a special obligation to further your interests ({2|s 49(1)(b)}). An invention outside both belongs to the employee ({3|s 49(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 49(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 49(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 49(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V044",
+    "V045",
+    "V046"
+   ],
+   "support": [
+    {
+     "quote": "the circumstances in either case were such that an invention might reasonably be expected to result from the carrying out of the employee’s duties;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the employee had a special obligation to further the interests of the employer’s undertaking.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "Any other invention made by an employee, as between the employee and his or her employer, is taken for those purposes to belong to the employee.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-ownership-03",
+   "pre": "An employee of a Singapore company invented a new filter while doing her normal job as a filter designer. Her contract does not mention inventions. She was employed",
+   "a": "mainly in Singapore",
+   "b": "mainly in Vietnam, at the group's plant there",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act treats the overseas plant where she works as her employer.",
+     "right": false,
+     "why_not": "The employer is whoever employs her. What takes her outside the Act's rule is where she mainly worked."
+    },
+    {
+     "text": "The Act's rule does not reach someone mainly employed abroad.",
+     "right": true
+    },
+    {
+     "text": "The Act gives an invention made overseas to the employee.",
+     "right": false,
+     "why_not": "It does not say so. Its employee rules do not apply, so another law or a contract decides."
+    }
+   ],
+   "advice_a": "Tell the company that the invention is likely to be its own, because it came from her normal design duties. Name her as the inventor in the patent application.",
+   "advice_b": "Do not rely on the Singapore rule about employees. Take Vietnamese advice on who owns the invention, and get a written assignment signed by her before filing.",
+   "law": "The Act gives an employer an invention made in the course of the employee's normal duties, where an invention might reasonably be expected. That rule applies only to someone mainly employed in Singapore, or with no main or ascertainable place of work but attached to the employer's Singapore business.",
+   "takeaway": "Check where the inventor mainly worked before relying on the Singapore rule.",
+   "note": "Find out where she mainly worked before you treat the filter as yours. If she was mainly employed in Singapore, the invention is likely to be yours, because it came from her normal job as a designer ({1|Patents Act s 49(1)}). If she was mainly employed in Vietnam, that rule does not apply ({2|s 50(1)}), and it does not matter that her employer is a Singapore company. Take Vietnamese advice on who owns it, and ask her to sign a written assignment before you file. To avoid the point in future, deal with inventions in the contract, which the Act allows ({3|s 50(4)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 49(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 50(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr50-#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 50(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr50-#pr50-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V044",
+    "V047",
+    "V048"
+   ],
+   "support": [
+    {
+     "quote": "the circumstances in either case were such that an invention might reasonably be expected to result from the carrying out of the employee’s duties;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the employee was mainly employed in Singapore;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "precluding the operation of an agreement or a contract in relation to the right to an invention.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-ownership-04",
+   "pre": "A buyer is about to pay an inventor for his patent application. His contract with a former employer gave it every invention in its field that he made while employed. This invention is in that field, and he conceived it",
+   "a": "two months before he resigned",
+   "b": "a year after he left",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act gives an employer every invention that a member of its staff makes.",
+     "right": false,
+     "why_not": "It does not. Here the contract gives the employer the invention."
+    },
+    {
+     "text": "His contract gave the employer what he invented while employed, so he may have nothing to sell.",
+     "right": true
+    },
+    {
+     "text": "An employee must wait a year after leaving before he can patent anything in the same field.",
+     "right": false,
+     "why_not": "There is no waiting period. The contract covers inventions made while he was employed."
+    }
+   ],
+   "advice_a": "Do not pay yet. The former employer probably owns the invention. Get an assignment signed by the former employer, or walk away.",
+   "advice_b": "Go ahead with the usual checks. Ask for dated records showing that none of the work was done during that employment, and for a promise in the contract that he owns the invention.",
+   "law": "The Act's rules on employees do not displace a contract about the right to an invention. In Nguyen, a seller lacked full title to an invention and application that he had sold, because his service agreement gave his former company inventions made during his employment.",
+   "takeaway": "Ask where the inventor was working when the idea took shape.",
+   "note": "Before you pay, find out when he had the idea. If it was before he resigned, his contract probably gave the invention to his former employer, and the Patents Act lets such a contract operate ({1|Patents Act s 50(4)}). In one Singapore case the seller did not have full title to the invention he had sold, because of his service agreement with his former company ({2|Nguyen v Serial System [2004] SGHC 264 at [66]}). You would then need an assignment signed by that employer. If he conceived it a year after leaving, go ahead, but ask for dated records and a contractual promise that he owns it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 50(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr50-#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "Nguyen v Serial System [2004] SGHC 264 at [66]",
+     "url": "https://www.elitigation.sg/gd/s/2004_SGHC_264",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V048",
+    "V057",
+    "V058"
+   ],
+   "support": [
+    {
+     "quote": "precluding the operation of an agreement or a contract in relation to the right to an invention.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "by the terms of his service agreement with Omni, the plaintiff did not have the full title to the Invention or the Patent Application that he purported to assign to the defendant.",
+     "from": "2004_SGHC_264.txt"
+    },
+    {
+     "quote": "when he was employed by Omni, belonged to the company.",
+     "from": "2004_SGHC_264.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-ownership-05",
+   "pre": "Two companies worked together on a new water sensor, with no agreement about inventions. One of them wants to file a patent application alone. The other company's part was",
+   "a": "to pay for the work and lend its laboratory",
+   "b": "to supply the key idea that solved the problem",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Paying for research earns a licence, while supplying the key idea earns the whole patent.",
+     "right": false,
+     "why_not": "Payment is not an inventive contribution, and a joint inventor does not take the whole patent."
+    },
+    {
+     "text": "Whoever supplies the key idea is the only inventor, so the company filing would own nothing.",
+     "right": false,
+     "why_not": "More than one person can contribute to the core idea. Each is then a joint inventor."
+    },
+    {
+     "text": "A joint inventor is someone who adds to the core idea.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that money and a laboratory do not make the other company an inventor. Before filing alone, confirm that none of the other company's people added to the core idea.",
+   "advice_b": "Do not file alone. Name the other company's inventor and apply jointly, or first obtain a signed assignment of the other company's rights.",
+   "law": "The inventor is whoever contributed to the inventive concept, which is the core of the invention. The Court of Appeal has said that helping to solve the problem in a new way generally counts, and that providing money, facilities or materials does not. A patent goes primarily to the inventor or joint inventors.",
+   "takeaway": "Ideas make inventors. Money and laboratories do not.",
+   "note": "What the other company brought to the project decides this. Paying for the work and lending a laboratory do not make anyone an inventor, as the Court of Appeal has said ({1|Cicada Cube v NUH [2018] SGCA 52 at [64]}). If that is all it did, you can file alone, once you have confirmed that none of its people added to the core idea. If it supplied the idea that solved the problem, its inventor is a joint inventor, and a patent goes first to the inventors together ({2|Patents Act s 19(2)}). Apply jointly, or get a signed assignment first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cicada Cube v NUH [2018] SGCA 52 at [64]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGCA_52",
+     "kind": "case"
+    },
+    {
+     "label": "Patents Act 1994 s 19(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr19-#pr19-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V052",
+    "V036",
+    "V053",
+    "V034"
+   ],
+   "support": [
+    {
+     "quote": "managerial and entrepreneurial contributions such as the provision of money, facilities, materials and the like will not be regarded as inventive contributions",
+     "from": "2018_SGCA_52.txt"
+    },
+    {
+     "quote": "by virtue of an enforceable term of any agreement entered into with the inventor before the making of the invention",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "where something in the Invention helps to solve a particular problem or answer a particular question in a new way, this will generally be regarded as an inventive contribution.",
+     "from": "2018_SGCA_52.txt"
+    },
+    {
+     "quote": "means the actual deviser of the invention and “joint inventor” is to be construed accordingly;",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-ownership-06",
+   "pre": "A specialist runs a department at a Singapore hospital, which directs his work, pays his CPF contributions and can dismiss him. While doing that job he devised a new way of labelling samples. His letter from the hospital is headed",
+   "a": "\"Employment\"",
+   "b": "\"Appointment\"",
+   "post": ". Does the hospital own the invention?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The facts of the relationship show employment, and the heading on the letter does not decide it.",
+     "right": true
+    },
+    {
+     "text": "A hospital owns whatever is devised by those who work on its premises.",
+     "right": false,
+     "why_not": "The premises are not the test. The Act looks at the duties of an employee."
+    },
+    {
+     "text": "A specialist of that rank is an independent professional, whatever his letter may say.",
+     "right": false,
+     "why_not": "Rank does not decide it. In the decided case, a head of department was an employee."
+    }
+   ],
+   "advice_a": "Treat him as the hospital's employee. Then check whether an invention might reasonably be expected from his duties, or they gave him a special obligation to further its interests, and whether any contract deals with ownership.",
+   "advice_b": null,
+   "law": "An invention belongs to the employer if made in the course of the employee's duties, where one might reasonably be expected or he had a special obligation to further its interests. In NUH v Cicada Cube the High Court held that a letter of \"appointment\" did not rule out employment. Control and CPF contributions pointed to it.",
+   "takeaway": "Look at how he worked, not at the heading on his letter.",
+   "note": "Do not be put off by the word \"Appointment\". The High Court has held that it did not rule out employment ({1|NUH v Cicada Cube [2017] SGHC 53 at [88]}), and it treated the hospital's CPF contributions as a significant sign of employment ({2|at [91]}). You direct his work and can dismiss him, so treat him as your employee. The invention is yours if he made it in the course of his duties, and either an invention might reasonably be expected from them or they gave him a special obligation to further your interests ({3|Patents Act s 49(1)}). Check his other contracts too, because an agreement about inventions can still apply ({4|s 50(4)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "NUH v Cicada Cube [2017] SGHC 53 at [88]",
+     "url": "https://www.elitigation.sg/gd/gd/2017_SGHC_53/pdf#page=48",
+     "kind": "case"
+    },
+    {
+     "label": "NUH v Cicada Cube [2017] SGHC 53 at [91]",
+     "url": "https://www.elitigation.sg/gd/gd/2017_SGHC_53/pdf#page=49",
+     "kind": "case"
+    },
+    {
+     "label": "Patents Act 1994 s 49(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr49-#pr49-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 50(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr50-#pr50-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V049",
+    "V050",
+    "V044",
+    "V048",
+    "V051",
+    "V045"
+   ],
+   "support": [
+    {
+     "quote": "the use of the term “appointment” instead of “employment” in the letters mentioned at [85] above was not conclusive",
+     "from": "2017_SGHC_53.txt"
+    },
+    {
+     "quote": "NUH made monthly contributions to Dr Sethi’s CPF account at the material time",
+     "from": "2017_SGHC_53.txt"
+    },
+    {
+     "quote": "the circumstances in either case were such that an invention might reasonably be expected to result from the carrying out of the employee’s duties;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "precluding the operation of an agreement or a contract in relation to the right to an invention.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "It did not matter that at that time, concurrent with his contract of employment with NUH, there was also an employment contract between him and NUS.",
+     "from": "2017_SGHC_53.txt"
+    },
+    {
+     "quote": "the employee had a special obligation to further the interests of the employer’s undertaking.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  }
+ ]
+}

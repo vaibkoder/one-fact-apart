@@ -1,0 +1,265 @@
+{
+ "topic": "uk",
+ "title": "The UK is separate",
+ "blurb": "Where the UK's version of the GDPR asks for something the EU documents do not supply.",
+ "questions": [
+  {
+   "id": "crossborder-uk-01",
+   "pre": "A Singapore design agency will receive customer data from a new client. The client offers to sign the EU standard clauses, with nothing added. The client and its data are in",
+   "a": "France",
+   "b": "the United Kingdom",
+   "post": ". Is that the right document?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The UK has no rules on sending data abroad, so a client there needs no document at all.",
+     "right": false,
+     "why_not": "The UK GDPR restricts transfers to third countries."
+    },
+    {
+     "text": "The UK has its own standard documents, and the EU clauses there need an official addendum.",
+     "right": true
+    },
+    {
+     "text": "The UK kept the GDPR when it left the EU, so the EU clauses still work there unchanged.",
+     "right": false,
+     "why_not": "The UK now has its own standard data protection clauses."
+    }
+   ],
+   "advice_a": "Yes, for an agency whose use of the data is outside the GDPR. Pick the module and complete the transfer assessment first.",
+   "advice_b": "No. Ask for the UK Addendum to the EU clauses or the UK's International Data Transfer Agreement, and have UK counsel confirm.",
+   "law": "The UK GDPR recognises standard clauses issued under the Data Protection Act 2018. A UK government page names them as the International Data Transfer Agreement and the Addendum to the EU clauses, replacing the previous EU clauses.",
+   "takeaway": "A UK exporter needs UK paper.",
+   "note": "Accept the EU standard clauses from a French client, if your use of the data is outside the GDPR, after choosing the module and completing the transfer assessment ({1|EU standard clauses, art 1(1)}). From a UK client, ask for a UK document. The UK recognises standard clauses issued under its own legislation ({2|UK GDPR art 46(2)(d)}). The UK government names two, the International Data Transfer Agreement and an Addendum that adapts the EU clauses ({3|UK government evaluation page}). If you already have the EU clauses with other clients, the Addendum may be simpler. Have UK counsel confirm the choice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914) art 1(1)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#art_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "UK GDPR art 46(2)(d)",
+     "url": "https://www.legislation.gov.uk/eur/2016/679/article/46",
+     "kind": "regulations"
+    },
+    {
+     "label": "UK government evaluation of the IDTA, summary",
+     "url": "https://www.gov.uk/government/publications/evaluation-of-the-international-data-transfer-agreement",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "X074",
+    "X119",
+    "X120",
+    "X134"
+   ],
+   "support": [
+    {
+     "quote": "to a controller or (sub-)processor whose processing of the data is not subject to that Regulation (data importer)",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "standard data protection clauses specified in a document issued (and not withdrawn) by the Commission for the purposes of this Article under section 119A of the 2018 Act",
+     "from": "uk_legislation_extracts.txt"
+    },
+    {
+     "quote": "the International Data Transfer Agreement (IDTA) and Addendum to the European Commission’s Standard Contractual Clauses (SCCs) for international transfers",
+     "from": "uk_dsit_idta_evaluation.txt"
+    },
+    {
+     "quote": "which replace the previous EU SCCs for international transfers",
+     "from": "uk_dsit_idta_evaluation.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-uk-02",
+   "pre": "A British publisher will send subscriber data to a Singapore printer. The parties have signed",
+   "a": "the International Data Transfer Agreement",
+   "b": "the EU standard clauses with the UK Addendum",
+   "post": ". Does signing complete the publisher's work under UK transfer law?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The agreement was written for the UK, so signing it settles every question by itself.",
+     "right": false,
+     "why_not": "The exporter must also consider that the data protection test is met."
+    },
+    {
+     "text": "UK law asks the exporter to judge the resulting protection as well as to sign a document.",
+     "right": true
+    },
+    {
+     "text": "The Addendum brings in the EU's assessment, so nothing is left to consider under UK law.",
+     "right": false,
+     "why_not": "UK law sets its own test, which the exporter must consider."
+    }
+   ],
+   "advice_a": "No. The publisher must also consider, reasonably and proportionately, whether the UK's data protection test is met. Be ready to supply information.",
+   "advice_b": null,
+   "law": "Under article 46(1A) of the UK GDPR, the exporter must also consider, acting reasonably and proportionately, that the data protection test is met. The test is protection not materially lower than under UK law.",
+   "takeaway": "UK transfers need a document and a judgement.",
+   "note": "Expect questions from the publisher even after signing, whichever document you used. UK law requires more than the safeguards themselves. The exporter must also consider, acting reasonably and proportionately, that the data protection test is met ({1}). That test asks whether protection for the subscribers after the transfer would be materially lower than under UK law ({2}). Be ready to explain how you store the data, who can reach it and what Singapore law requires. The judgement is the publisher's to make, with UK advice where needed, but it will rely on what you supply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "UK GDPR art 46(1A)",
+     "url": "https://www.legislation.gov.uk/eur/2016/679/article/46",
+     "kind": "regulations"
+    },
+    {
+     "label": "UK GDPR art 46(6)",
+     "url": "https://www.legislation.gov.uk/eur/2016/679/article/46",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X117",
+    "X118",
+    "X119"
+   ],
+   "support": [
+    {
+     "quote": "acting reasonably and proportionately, considers that the data protection test is met in relation to the transfer or that type of transfer",
+     "from": "uk_legislation_extracts.txt"
+    },
+    {
+     "quote": "would not be materially lower than the standard of the protection provided for the data subject",
+     "from": "uk_legislation_extracts.txt"
+    },
+    {
+     "quote": "standard data protection clauses specified in a document issued (and not withdrawn) by the Commission for the purposes of this Article under section 119A of the 2018 Act",
+     "from": "uk_legislation_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-uk-03",
+   "pre": "A Singapore toy seller has no office in Europe. It targets shoppers in the United Kingdom only, and sells to them every day. It has appointed a representative in",
+   "a": "London",
+   "b": "Paris",
+   "post": ". Does that meet its duty to have a local representative?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The UK has its own representative rule, and it asks for someone in the United Kingdom.",
+     "right": true
+    },
+    {
+     "text": "The UK dropped the representative rule, so neither appointment has any purpose at all.",
+     "right": false,
+     "why_not": "Article 27 of the UK GDPR still contains the duty."
+    },
+    {
+     "text": "A representative anywhere in Europe will do, because the UK and EU rules are one system.",
+     "right": false,
+     "why_not": "They have been separate rules since the UK adopted its own version."
+    }
+   ],
+   "advice_a": "Yes, if the appointment is in writing. Ask UK counsel to confirm the details and what customers must be told.",
+   "advice_b": "No. Appoint a representative in the United Kingdom, in writing.",
+   "law": "A company outside the UK that is caught by article 3(2) of the UK GDPR must designate in writing a representative in the United Kingdom, unless a narrow exemption applies.",
+   "takeaway": "EU and UK representatives are separate appointments.",
+   "note": "Appoint a representative in the United Kingdom, because one in Paris does not meet the UK rule. The UK's version of the GDPR reaches companies elsewhere that offer goods to people in the UK ({1|UK GDPR art 3(2)}). A company caught that way has to designate a representative in the United Kingdom, in writing, unless a narrow exemption applies ({2}). Daily sales make it hard to say that your processing is occasional. If your London representative is appointed in writing, ask UK counsel to confirm the details and what your customers must be told.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "UK GDPR art 3(2)",
+     "url": "https://www.legislation.gov.uk/eur/2016/679/article/3",
+     "kind": "regulations"
+    },
+    {
+     "label": "UK GDPR art 27(1)",
+     "url": "https://www.legislation.gov.uk/eur/2016/679/article/27",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X115",
+    "X116"
+   ],
+   "support": [
+    {
+     "quote": "the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the United Kingdom",
+     "from": "uk_legislation_extracts.txt"
+    },
+    {
+     "quote": "Where Article 3(2) applies, the controller or the processor shall designate in writing a representative in the United Kingdom",
+     "from": "uk_legislation_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-uk-04",
+   "pre": "A Singapore bicycle maker has no office outside Asia. Its website quotes prices in the buyers' own currency and delivers to buyers in",
+   "a": "Manchester",
+   "b": "Madrid",
+   "post": ". Should it plan for a European data protection law to apply to those sales?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both rules stop at the border, so a seller with no local office is outside each of them.",
+     "right": false,
+     "why_not": "Both cover sellers with no local establishment."
+    },
+    {
+     "text": "The UK and the EU each keep a rule that reaches foreign sellers who target people there.",
+     "right": true
+    },
+    {
+     "text": "Only the EU rule reaches foreign sellers, because the UK's version covers UK companies only.",
+     "right": false,
+     "why_not": "The UK GDPR contains the same kind of rule for people in the UK."
+    }
+   ],
+   "advice_a": "Yes. Identify which law applies, take local advice on complying with it, and appoint a representative in that place if required.",
+   "advice_b": null,
+   "law": "The UK GDPR covers foreign companies offering goods to people in the United Kingdom. The EU GDPR does the same for people in the Union. Each has its own duty to appoint a representative.",
+   "takeaway": "Two similar laws, and you may meet either or both.",
+   "note": "Plan for a local data protection law to apply, whether the buyers are in Manchester or Madrid. The UK's version of the GDPR reaches foreign companies that offer goods to people in the United Kingdom ({1|UK GDPR art 3(2)}), and the EU's does the same for people in the Union ({2|GDPR art 3(2)}). Prices in their currency and delivery there point to that intention. The two laws look alike but are separate, so take advice in the right place. If you sell in both, expect to deal with each, including the duty to appoint a representative unless an exemption applies.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "UK GDPR art 3(2)",
+     "url": "https://www.legislation.gov.uk/eur/2016/679/article/3",
+     "kind": "regulations"
+    },
+    {
+     "label": "GDPR art 3(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_3",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X115",
+    "X046",
+    "X116",
+    "X048"
+   ],
+   "support": [
+    {
+     "quote": "the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the United Kingdom",
+     "from": "uk_legislation_extracts.txt"
+    },
+    {
+     "quote": "the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "Where Article 3(2) applies, the controller or the processor shall designate in writing a representative in the United Kingdom",
+     "from": "uk_legislation_extracts.txt"
+    },
+    {
+     "quote": "Where Article 3(2) applies, the controller or the processor shall designate in writing a representative in the Union",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  }
+ ]
+}

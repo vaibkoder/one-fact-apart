@@ -1,0 +1,536 @@
+{
+ "topic": "disclosure",
+ "title": "Keeping the invention new",
+ "blurb": "What counts as making an invention public, and how far the grace period helps.",
+ "questions": [
+  {
+   "id": "patents-disclosure-01",
+   "pre": "Before filing any patent application, a start-up showed one possible distributor its new pump and explained how it works. The distributor",
+   "a": "had first agreed in writing to keep it secret",
+   "b": "had refused to keep anything it saw secret",
+   "post": ". Does that meeting count against a patent?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "One person who is free to use what they saw is enough to make an invention public.",
+     "right": true
+    },
+    {
+     "text": "Without the agreement the start-up has lost the invention for good and can no longer file.",
+     "right": false,
+     "why_not": "It can still file in Singapore within 12 months and rely on the grace period."
+    },
+    {
+     "text": "A showing to the trade is always public, unless both sides sign a deed.",
+     "right": false,
+     "why_not": "The guidelines ask whether the viewer was bound by confidence. They do not call for a deed."
+    }
+   ],
+   "advice_a": "Tell it no. A disclosure in confidence does not make the pump public. Keep the signed agreement, and file before anyone else sees the pump.",
+   "advice_b": "Tell it to treat the pump as public since the meeting. File in Singapore within 12 months of it, with evidence for the grace period, and check other countries' rules separately.",
+   "law": "An invention is not new if information about how it works was made available to the public anywhere before the priority date. IPOS's guidelines say that one member of the public is enough, unless bound by confidence. The inventor's own disclosure is disregarded if made within 12 months before the filing date.",
+   "takeaway": "One listener who is free to talk can make an invention public.",
+   "note": "What the distributor was free to do with what it saw decides this. If it had agreed to keep the pump secret, the meeting does not count against you, because IPOS treats a viewer bound by confidence as outside the public ({2|IPOS Examination Guidelines para 3.73}). If it had refused, assume the pump has been public since that day, since even one person is enough ({1|para 3.32}). You can still file in Singapore within 12 months, because your own disclosure in that time is disregarded ({3|Patents Act s 14(4)}). Check other countries separately.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 3.32",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=60",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 3.73",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=76",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Patents Act 1994 s 14(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V015",
+    "V016",
+    "V006",
+    "V004",
+    "V008",
+    "V017"
+   ],
+   "support": [
+    {
+     "quote": "Even availability to a single member of the public will suffice.",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "if the viewer is bound by confidentiality then it will not be taken to disclose the invention",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "if occurring later than the beginning of the period of 12 months immediately preceding the date of filing the application for the patent",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "been made available to the public (whether in Singapore or elsewhere) by written or oral description, by use or in any other way.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the disclosure was made to the public by the inventor, or by a person who obtained the matter directly or indirectly from the inventor, in any circumstances not described in paragraphs (a) to (d).",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "it was highly improbable that the visitors would or could have ascertained the features of the claimed invention.",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-disclosure-02",
+   "pre": "A Japanese company showed its new sensor openly at a trade show on 1 March 2026. It filed a patent application in Japan on 1 August 2026. It will file in Singapore, claiming priority from Japan, on",
+   "a": "15 February 2027",
+   "b": "15 July 2027",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The grace period is counted back from the Singapore filing date, even when an earlier priority date is claimed.",
+     "right": true
+    },
+    {
+     "text": "Priority lasts 12 months from the first public showing, so it has expired by July.",
+     "right": false,
+     "why_not": "Priority runs from the first filing, in August 2026, so a filing in July 2027 is in time."
+    },
+    {
+     "text": "By July the Japanese application will have been published, and that publication defeats the Singapore one.",
+     "right": false,
+     "why_not": "A valid priority claim protects against that. The trouble is the show, which came before the first filing."
+    }
+   ],
+   "advice_a": "File as planned. The show falls within the 12 months before the Singapore filing date, so it can be disregarded. Prepare a statutory declaration or affidavit about the show.",
+   "advice_b": "Bring the filing forward to well before the end of February 2027. In July the priority claim would still be in time, but the grace period would not, and the show would count against the patent.",
+   "law": "The grace period covers the 12 months immediately before the date of filing the application. IPOS's guidelines say that this means the Singapore filing date, not the date of the priority application. Priority may be claimed within 12 months of the first filing.",
+   "takeaway": "Count the grace period back from the Singapore filing, not from the priority date.",
+   "note": "File well before the end of February 2027. Two clocks are running, and the shorter one is easy to miss. You may claim priority within 12 months of your filing in Japan ({1|Patents Act s 17(3)}), so a July date looks safe. The grace period for the show is different: it covers only the 12 months before the application is filed ({2|s 14(4)}), and IPOS counts that from the Singapore filing, not the Japanese one ({3|IPOS Examination Guidelines para 3.112}). A filing on 15 February is within it. A filing on 15 July is not, and your own show would then count against you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 17(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 14(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 3.112",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=93",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V072",
+    "V006",
+    "V019",
+    "V008",
+    "V011",
+    "V014"
+   ],
+   "support": [
+    {
+     "quote": "the period of 12 months immediately following the date of filing of the specified earlier relevant application",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "if occurring later than the beginning of the period of 12 months immediately preceding the date of filing the application for the patent",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "This means the date of filing the application in Singapore and not the date of filing the priority document",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "the disclosure was made to the public by the inventor, or by a person who obtained the matter directly or indirectly from the inventor, in any circumstances not described in paragraphs (a) to (d).",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "references to the inventor include references to any proprietor of the invention for the time being.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the written evidence must be by statutory declaration or affidavit, and must enclose all supporting documents;",
+     "from": "patents_rules.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-disclosure-03",
+   "pre": "Fourteen months ago a company openly demonstrated its new valve, and explained how it works, at a trade fair in",
+   "a": "Singapore",
+   "b": "a small town in Brazil",
+   "post": ". Nobody was asked to keep it secret. The company now wants to file its first patent application, in Singapore.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A trade fair counts as an international exhibition, and protection for those ends after six months.",
+     "right": false,
+     "why_not": "Only an officially recognised exhibition qualifies, and the period is 12 months, not six."
+    },
+    {
+     "text": "An open demonstration destroys novelty at once, so there was never any grace period to use.",
+     "right": false,
+     "why_not": "A filing here within 12 months of the fair could have relied on the grace period."
+    },
+    {
+     "text": "Public anywhere counts, and 14 months is outside the grace period.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that the valve as shown is no longer new and that the grace period has passed. Ask whether it has any improvement that has never been disclosed, and consider filing for that if it is also inventive.",
+   "advice_b": null,
+   "law": "The state of the art is everything made available to the public before the priority date, in Singapore or elsewhere, by any means. The inventor's own disclosure is disregarded only if made in the 12 months before the application is filed.",
+   "takeaway": "Public anywhere is public here.",
+   "note": "The valve you showed can no longer be patented here, wherever the fair was. The law asks whether an invention has been made available to the public in Singapore or elsewhere ({1|Patents Act s 14(2)}), so a small fair in Brazil counts as much as one at home. The grace period would have helped you, but only for a disclosure in the 12 months before you file ({2|s 14(4)}), and the fair was 14 months ago. Look instead at what you have improved since then. If an improvement has never been disclosed, and is not obvious from what you showed, keep it secret until you have filed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 14(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 14(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V004",
+    "V006",
+    "V008"
+   ],
+   "support": [
+    {
+     "quote": "been made available to the public (whether in Singapore or elsewhere) by written or oral description, by use or in any other way.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "if occurring later than the beginning of the period of 12 months immediately preceding the date of filing the application for the patent",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the disclosure was made to the public by the inventor, or by a person who obtained the matter directly or indirectly from the inventor, in any circumstances not described in paragraphs (a) to (d).",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-disclosure-04",
+   "pre": "Eight months ago, the details of a company's new battery became public when",
+   "a": "a patent office published the company's own earlier application",
+   "b": "the company put them on its own website",
+   "post": ". It now wants a Singapore patent for the same battery and can no longer claim priority from anything.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A website is not a publication until someone is shown to have read it.",
+     "right": false,
+     "why_not": "It is enough that the public could see it. IPOS says nobody need have looked."
+    },
+    {
+     "text": "The grace period normally does not cover a patent office's publication of its application.",
+     "right": true
+    },
+    {
+     "text": "The grace period covers only disclosures on the internet, and not those in official journals.",
+     "right": false,
+     "why_not": "The Act covers disclosure in any circumstances. It then carves out publication of intellectual property applications."
+    }
+   ],
+   "advice_a": "Tell it not to rely on the grace period. Its own published application will normally count against it. Look for something new and inventive that goes beyond that text before filing.",
+   "advice_b": "Tell it to file in Singapore within the next four months. Prepare a statutory declaration or affidavit showing that the company itself made the disclosure.",
+   "law": "The grace period covers a disclosure to the public by the inventor or owner within 12 months before filing. It does not cover publication of an intellectual property application by a patent office, unless that application was filed without the inventor's consent, or was published by mistake after it had been withdrawn, refused or abandoned.",
+   "takeaway": "Your own website may be forgiven. Your own published application normally is not.",
+   "note": "How the details became public decides whether you can still file. If you put them on your own website, the grace period can cover that ({1|Patents Act s 14(4)(e)}), so file within 12 months of the posting, which leaves four months, with a statutory declaration or affidavit as evidence ({3|Patents Rules r 8(1)}). If a patent office published your own earlier application, the grace period applies only in narrow cases, such as publication by mistake after the application had been withdrawn ({2|s 14(6)}). IPOS says that your own earlier applications will normally count against you ({4|IPOS Examination Guidelines para 3.119}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 14(4)(e)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 14(6)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Rules r 8(1)",
+     "url": "https://sso.agc.gov.sg/SL/PA1994-R1?ProvIds=pr8-#pr8-",
+     "kind": "regulations"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 3.119",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=95",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V008",
+    "V009",
+    "V014",
+    "V020",
+    "V006",
+    "V011",
+    "V015"
+   ],
+   "support": [
+    {
+     "quote": "the disclosure was made to the public by the inventor, or by a person who obtained the matter directly or indirectly from the inventor, in any circumstances not described in paragraphs (a) to (d).",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the publication by an intellectual property administrator (being a person who obtained the matter directly or indirectly from the inventor) of an application for an intellectual property right",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the written evidence must be by statutory declaration or affidavit, and must enclose all supporting documents;",
+     "from": "patents_rules.txt"
+    },
+    {
+     "quote": "own earlier patent applications would normally form part of the state of the art",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "if occurring later than the beginning of the period of 12 months immediately preceding the date of filing the application for the patent",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "references to the inventor include references to any proprietor of the invention for the time being.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "Even availability to a single member of the public will suffice.",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-disclosure-05",
+   "pre": "For 14 months a company has hired out a new floor cleaner to hotels, which are free to open it up. It has filed nothing. The part that makes the machine new is plain once the cover is off, and",
+   "a": "a hotel's engineer is known to have studied it",
+   "b": "nobody is known to have looked at it",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Hiring out is commercial use, and every commercial use makes an invention public.",
+     "right": false,
+     "why_not": "Secret commercial use does not. What matters is whether the information was made available."
+    },
+    {
+     "text": "The hotels were free to inspect the machine, and that is enough.",
+     "right": true
+    },
+    {
+     "text": "What a customer's engineer learns belongs to the customer, so it is never public.",
+     "right": false,
+     "why_not": "A customer who is free to inspect and to use what it learns is a member of the public."
+    }
+   ],
+   "advice_a": "Tell it that the machine is already public and that the grace period no longer covers the first hirings. Do not file for the machine as hired out. Keep any unreleased improvement secret and file for that.",
+   "advice_b": null,
+   "law": "An invention is made available to the public by use if the public was free to inspect it. IPOS's guidelines say that it is irrelevant whether anyone did. The grace period covers only the 12 months before filing.",
+   "takeaway": "The question is whether they could look, not whether they did.",
+   "note": "It is too late to patent the machine as you have been hiring it out. An invention becomes public through use when people are free to examine it ({1|Patents Act s 14(2)}), and IPOS says it does not matter whether anyone actually did ({2|IPOS Examination Guidelines para 3.32}). Its guidelines give the example of hired mats whose key feature could be found only by inspection ({3|para 3.76}). So it does not help that no hotel is known to have opened the cover. The grace period reaches back only 12 months, and you began 14 months ago. File only for something you have not yet let out.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 14(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 3.32",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=60",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IPOS Examination Guidelines for Patent Applications para 3.76",
+     "url": "https://isomer-user-content.by.gov.sg/61/7ccd1e87-dc59-49c9-8406-33e02a2d46c3/ipos-examination-guidelines-for-patent-applications-nov-2026-edition.pdf#page=77",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V004",
+    "V015",
+    "V018",
+    "V006",
+    "V016"
+   ],
+   "support": [
+    {
+     "quote": "been made available to the public (whether in Singapore or elsewhere) by written or oral description, by use or in any other way.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "Even availability to a single member of the public will suffice.",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "the hiring of mats to customers who were free to inspect them amounted to anticipatory prior use",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    },
+    {
+     "quote": "if occurring later than the beginning of the period of 12 months immediately preceding the date of filing the application for the patent",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "if the viewer is bound by confidentiality then it will not be taken to disclose the invention",
+     "from": "ipos_examination_guidelines_nov2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-disclosure-06",
+   "pre": "Full details of a company's invention appeared on a public website seven months ago. The company had not filed. They were posted by",
+   "a": "a contractor, in breach of a confidentiality agreement",
+   "b": "the company's own founder, who had made the invention",
+   "post": ". Can it still get a Singapore patent?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A post on a website is too informal to make an invention public.",
+     "right": false,
+     "why_not": "An invention can be made public in any way, including on a website."
+    },
+    {
+     "text": "Under the grace period the application is treated as filed on the day before the post.",
+     "right": false,
+     "why_not": "The grace period only disregards the disclosure. It does not move the filing date."
+    },
+    {
+     "text": "The grace period covers both of these kinds of disclosure.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes, if it files in Singapore within 12 months of the post. Prepare a statutory declaration or affidavit, with documents, showing how the details came to be published. Check other countries separately.",
+   "advice_b": null,
+   "law": "A disclosure in the 12 months before filing is disregarded if it was made in breach of confidence, or if it was made to the public by the inventor or by someone who obtained the matter from the inventor. The applicant must file written evidence.",
+   "takeaway": "The grace period covers both a leak and your own post, for 12 months.",
+   "note": "Yes, you can still file, but do it within 12 months of the post. The law disregards a disclosure made in breach of confidence ({1|Patents Act s 14(4)(b)}) and also one made to the public by the inventor ({2|s 14(4)(e)}), so it makes no difference here whether a contractor leaked it or your founder posted it. You must support this with a statutory declaration or affidavit that encloses the documents ({3|Patents Rules r 8(1)}). Do not wait, because the grace period does not move your filing date. Other countries have their own rules, so check each one that matters to you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 14(4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 14(4)(e)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Rules r 8(1)",
+     "url": "https://sso.agc.gov.sg/SL/PA1994-R1?ProvIds=pr8-#pr8-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "V007",
+    "V008",
+    "V014",
+    "V006",
+    "V010"
+   ],
+   "support": [
+    {
+     "quote": "the disclosure was made in breach of confidence by any person who obtained the matter in confidence from the inventor",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the disclosure was made to the public by the inventor, or by a person who obtained the matter directly or indirectly from the inventor, in any circumstances not described in paragraphs (a) to (d).",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the written evidence must be by statutory declaration or affidavit, and must enclose all supporting documents;",
+     "from": "patents_rules.txt"
+    },
+    {
+     "quote": "if occurring later than the beginning of the period of 12 months immediately preceding the date of filing the application for the patent",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the applicant must file written evidence complying with the prescribed requirements in support of the applicant’s reliance on those circumstances.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-disclosure-07",
+   "pre": "Shortly before a company made its first filing, a rival had filed its own Singapore patent application. That application was published only afterwards. It discloses",
+   "a": "the very product the company claims",
+   "b": "a different product, from which the company's is an obvious step",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An earlier application published later counts against novelty but is ignored in judging whether the invention is obvious.",
+     "right": true
+    },
+    {
+     "text": "An unpublished application counts only against what the rival claims, not against everything it describes.",
+     "right": false,
+     "why_not": "The Act looks at the matter in the application, as filed and as published, not only at its claims."
+    },
+    {
+     "text": "The company might have copied the same product but not a different one, and copying is what defeats novelty.",
+     "right": false,
+     "why_not": "Copying is not the test. The company could not have seen the application, and novelty is lost all the same."
+    }
+   ],
+   "advice_a": "Tell it that its claim is not new over the rival's application, although it could not have seen it. Narrow the claims to something the rival did not disclose, or drop the application.",
+   "advice_b": "Tell it to continue. An application that was unpublished at the time is left out when judging inventive step. Check that it does not disclose the claimed product itself.",
+   "law": "For novelty, the state of the art includes an earlier patent application that is published on or after the priority date, for matter disclosed both as filed and as published. For inventive step, that earlier application is disregarded.",
+   "takeaway": "An unseen earlier application can defeat novelty, but it cannot make your invention obvious.",
+   "note": "What the rival's application actually discloses decides this. If it already sets out the product you claim, your product is not new, even though you could not have seen the application when you filed ({1|Patents Act s 14(3)}). You must then narrow your claims or drop them. If it discloses something different, and yours would merely have been an obvious step from it, you can continue. An earlier application that was still unpublished is left out when asking whether your invention was obvious ({2|s 15}). Have someone compare the two documents closely before you spend more.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 14(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 15",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V005",
+    "V012"
+   ],
+   "support": [
+    {
+     "quote": "comprise matter contained in an application for another patent which was published on or after the priority date of that invention",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "having regard to any matter which forms part of the state of the art by virtue only of section 14(2) and without having regard to section 14(3).",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  }
+ ]
+}

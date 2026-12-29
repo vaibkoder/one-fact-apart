@@ -1,0 +1,469 @@
+{
+ "topic": "payout",
+ "title": "Bank, telco or customer: who pays first?",
+ "blurb": "How the Shared Responsibility Framework orders the loss once a phishing scam is inside it.",
+ "questions": [
+  {
+   "id": "scams-payout-01",
+   "pre": "A link in an SMS led a customer to a fake bank website, and she lost S$30,000. Her bank sent no alert when the scammer activated a digital token, and the loss followed from that. Her telco",
+   "a": "had met all of its own duties",
+   "b": "had let through a link already listed as malicious",
+   "post": ". The bank asks how much it should pay.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Telcos answer to IMDA alone for their failures and never pay customers under the framework.",
+     "right": false,
+     "why_not": "A telco is expected to pay where the bank met its duties and the telco's breach caused the loss."
+    },
+    {
+     "text": "The bank comes first and bears the loss from its own breach, whatever the telco did.",
+     "right": true
+    },
+    {
+     "text": "The bank always pays the customer in full, and no breach by anyone is needed.",
+     "right": false,
+     "why_not": "A bank that met its listed duties is not expected to pay. Here it pays because its own breach caused the loss."
+    }
+   ],
+   "advice_a": "Plan to credit the full S$30,000. Do not hold back a share for the telco.",
+   "advice_b": null,
+   "law": "The financial institution is expected to bear any loss arising from its failure to meet a listed duty. It does so even if the telco also failed to meet its duties.",
+   "takeaway": "The bank's own breach comes first, and it covers the whole loss.",
+   "note": "Plan to pay her the full S$30,000, whether or not the telco was also at fault. Under the Shared Responsibility Framework you are expected to alert a customer when a digital token is activated ({1|SRF Guidelines para 4.2.2}), and to bear any loss that arises from missing a listed duty ({2|SRF Guidelines para 6.2}). A telco's failure does not reduce that. The Guidelines say in terms that the bank pays even if the telco also fell short ({3|SRF Guidelines para 6.5}). The telco comes into the picture only where the bank has met all its listed duties ({4|SRF Guidelines para 6.4}). So credit her account and do not wait for the telco.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 4.2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L017",
+    "L018",
+    "L019",
+    "L125"
+   ],
+   "support": [
+    {
+     "quote": "provide notification alerts on a real-time basis to the account holder of a protected account, when (i) his digital security token is activated",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "The responsible FI is expected to bear any loss arising from a seemingly authorised transaction if the loss arises from any non-compliance by the responsible FI",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the responsible FI will do so notwithstanding that the responsible Telco may have also failed to comply with its duties",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the loss arises from the responsible Telco’s non-compliance with any duty set out in paragraph 5.2",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-payout-02",
+   "pre": "A fake bank message containing a link on the telco's list of known malicious links reaches a customer by",
+   "a": "SMS",
+   "b": "RCS chat",
+   "post": ". She types her login into the fake website and loses S$18,000. Her bank met every one of its listed duties. The telco asks whether it is expected to pay under the Shared Responsibility Framework.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The telco's listed duties cover SMS, and RCS messages do not travel by that channel.",
+     "right": true
+    },
+    {
+     "text": "Customers accept the risk of scams when they switch on RCS chat in their telephone settings.",
+     "right": false,
+     "why_not": "The framework contains no such acceptance. RCS is simply outside the telco's listed duties."
+    },
+    {
+     "text": "Scams that do not begin with an SMS are outside the framework for banks and telcos alike.",
+     "right": false,
+     "why_not": "Scams by email, WhatsApp or RCS are inside the framework for banks. Only the telco's part is limited to SMS."
+    }
+   ],
+   "advice_a": "Yes. Your filter should have stopped a listed link. Plan to credit the verified loss, and agree with her how you will pay.",
+   "advice_b": "No. Confirm that the message came by RCS and not SMS, and tell the bank so in writing.",
+   "law": "A telco is expected to bear the loss only if the scam was carried out through SMS, the bank met all its listed duties, and the loss arose from the telco's breach. SMS excludes WhatsApp, iMessage and RCS messages.",
+   "takeaway": "The telco's part begins and ends with SMS.",
+   "note": "If the message came by SMS, plan to pay. Under the Shared Responsibility Framework your filter should catch a link that matches one on the list of known malicious links ({1|SRF Guidelines para 5.2.3}). You are expected to bear the loss where the bank met its duties and your breach caused it ({2|SRF Guidelines para 6.4}). If it came by RCS chat, you are not expected to pay. The definition of SMS leaves RCS out ({3|SRF Guidelines para 2.1}), and MAS and IMDA have explained that RCS runs over the internet and not over your SMS channel ({4|MAS and IMDA response paper para 8.3}). Confirm the channel, then answer the bank in writing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 5.2.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS and IMDA response to feedback on the Shared Responsibility Framework (October 2024) para 8.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/srf/mas-imda-response-to-consultation-on-shared-responsibility-framework.pdf#page=22",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "L015",
+    "L016",
+    "L018",
+    "L027"
+   ],
+   "support": [
+    {
+     "quote": "to determine if it contains any URL that matches that of a known malicious URL in a designated database",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the loss arises from the responsible Telco’s non-compliance with any duty set out in paragraph 5.2",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "excludes text messages sent over social media platforms and those that rely on Over-The-Top",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "SRF duties do not apply to messages delivered by RCS because RCS is a service provided by Google",
+     "from": "srf_response_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-payout-03",
+   "pre": "Using a login phished by email through a fake bank website, a scammer moves 70% of a customer's balance out within two hours. The bank meets its other listed duties but neither blocks nor holds the payments. Before the first one, the account held",
+   "a": "S$62,000",
+   "b": "S$41,000",
+   "post": ". The bank asks whether it should pay under the Shared Responsibility Framework.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Losses below S$30,000 are left with the customer as a kind of excess.",
+     "right": false,
+     "why_not": "The framework has no excess. It asks whether a listed duty was breached and caused the loss."
+    },
+    {
+     "text": "The listed duty to stop a rapid drain begins at a balance of S$50,000.",
+     "right": true
+    },
+    {
+     "text": "The duty applies only where more than S$40,000 leaves an account within a single day.",
+     "right": false,
+     "why_not": "The test is more than half of the balance, once the balance is at least S$50,000. No fixed sum must leave."
+    }
+   ],
+   "advice_a": "Yes. Plan to credit the loss that a block or a 24-hour hold would have prevented.",
+   "advice_b": "Not for a missed block. Check that no other failing by the bank caused the loss. If none did, explain in writing that she is expected to bear it, and list her options for redress.",
+   "law": "A bank should block the payment, or notify the customer and hold it for at least 24 hours, when an account with S$50,000 or more loses over half its balance to a scammer within 24 hours. This duty started on 16 June 2025.",
+   "takeaway": "Two numbers matter: S$50,000 in the account and more than half gone.",
+   "note": "If the account held S$62,000, plan to pay the loss that a block or hold would have prevented. The draining duty applies where the balance was S$50,000 or more ({1|SRF Guidelines para 4.2.5}) and over half of it left within 24 hours. If the account held S$41,000, that duty did not arise. Check whether your negligence or breach of another MAS requirement caused the loss, because you would then be responsible ({2|SRF Guidelines para 6.3}). If not, and no telco was at fault, the loss stays with her ({3|SRF Guidelines para 6.7}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 4.2.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L012",
+    "L013",
+    "L014",
+    "L020",
+    "L021",
+    "L146",
+    "L147"
+   ],
+   "support": [
+    {
+     "quote": "account balance of S$50,000 or more immediately prior to the seemingly authorised transaction",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "will be responsible for losses arising from a seemingly authorised transaction if the loss arises from any action or omission by the responsible FI",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the account holder of a protected account should bear any loss arising from a seemingly authorised transaction",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "Block the online banking payment transaction that would result in the crossing of the threshold set out in footnote 8",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "than 50% of such account balance is transferred out within the last 24 hours",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "Paragraph 4.2.5 will take effect 6 months from the date these Guidelines are effective.",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the account holder may seek alternative channels for redress as explained in Section 7",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-payout-04",
+   "pre": "A link in an email led a customer to a fake bank website, where she typed her login. The bank's alert system failed when a scammer activated a digital token, and she lost S$25,000 as a result. At the fake website, the customer had",
+   "a": "no reason to doubt it",
+   "b": "clicked past her browser's warning that it was unsafe",
+   "post": ". The bank asks whether it may pay her less.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Customers owe no duty of care to their bank when they use online banking.",
+     "right": false,
+     "why_not": "Customers do have duties to protect their login details. Those duties do not decide this payout."
+    },
+    {
+     "text": "Only a warning sent by the bank itself can reduce what it pays, and a browser is not the bank.",
+     "right": false,
+     "why_not": "No warning reduces the payout once a listed duty was breached and caused the loss."
+    },
+    {
+     "text": "The payout turns on the bank's breach, and her carelessness is not weighed against it.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Plan to credit the full loss that arose from the missing alert, and leave her behaviour out of the calculation.",
+   "advice_b": null,
+   "law": "The institution is expected to bear any loss arising from its failure to meet a listed duty. The framework does not reduce the sum for the customer's own fault. MAS and IMDA say payouts are due only if a listed duty was not met.",
+   "takeaway": "Once the bank's breach caused the loss, her carelessness does not cut the payout.",
+   "note": "No, plan to credit her in full, even if she clicked past the warning. Under the Shared Responsibility Framework you are expected to alert a customer as soon as a digital token is activated ({1|SRF Guidelines para 4.2.2}), and to bear any loss that arises from missing that duty ({2|SRF Guidelines para 6.2}). Nothing in the Guidelines reduces the sum because she was careless. So look only at what the missing alert caused, credit the account, and repair the alert system.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 4.2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L017",
+    "L020",
+    "L031",
+    "L125"
+   ],
+   "support": [
+    {
+     "quote": "provide notification alerts on a real-time basis to the account holder of a protected account, when (i) his digital security token is activated",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "The responsible FI is expected to bear any loss arising from a seemingly authorised transaction if the loss arises from any non-compliance by the responsible FI",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "to provide payouts under the SRF only if there is failure to discharge their specified duties",
+     "from": "srf_response_2024.txt"
+    },
+    {
+     "quote": "the account holder of a protected account should bear any loss arising from a seemingly authorised transaction",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-payout-05",
+   "pre": "Using a login phished by email through a fake website, a scammer took S$4,000 from a customer's account in eight transfers of S$500. Her bank sent no alerts because",
+   "a": "its alert system was down for planned maintenance",
+   "b": "she had chosen to be alerted only above S$1,000",
+   "post": ". It met its other duties. The bank asks whether it should pay under the Shared Responsibility Framework.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Transfers of S$500 or less need no alert, except where the bank's own system has failed.",
+     "right": false,
+     "why_not": "The framework has no such exception. Alerts follow the industry default or the customer's own setting."
+    },
+    {
+     "text": "Alerts follow the level the customer chose, while planned downtime does not suspend the duty.",
+     "right": true
+    },
+    {
+     "text": "A customer who sets her own alert level gives up any later claim against the bank.",
+     "right": false,
+     "why_not": "Her choice affects only which alerts were due. The bank's other listed duties still apply."
+    }
+   ],
+   "advice_a": "Yes. Plan to credit the loss that prompt alerts would have prevented, and add a fallback for future maintenance.",
+   "advice_b": "Not on this ground, because no alert was due. Give her a written outcome and explain her options for redress.",
+   "law": "The bank should send real-time alerts for outgoing payments, in line with the industry default or the threshold the customer set. The listed duties continue to apply during scheduled system downtime.",
+   "takeaway": "Her settings limit the alerts due. Your maintenance does not.",
+   "note": "If planned maintenance stopped the alerts, plan to pay what prompt alerts would have prevented. The Shared Responsibility Framework says its listed duties apply during scheduled downtime too ({1|SRF Guidelines para 4.3}), so you needed another way to reach her. If she had asked for alerts only above S$1,000, eight transfers of S$500 called for none. The duty follows the threshold the customer has set ({2|SRF Guidelines para 4.2.3}). If no other failing of yours caused the loss ({3|SRF Guidelines para 6.3}), it stays with her ({4|SRF Guidelines para 6.7}). Explain that in writing, and tell her where she can take the matter next.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 4.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 4.2.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L010",
+    "L011",
+    "L017",
+    "L020",
+    "L021",
+    "L147"
+   ],
+   "support": [
+    {
+     "quote": "paragraph 4.2 of these Guidelines applies during a scheduled system downtime",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "In line with the default industry-baseline transaction notification threshold or threshold for transaction alerts set by the account holder.",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "will be responsible for losses arising from a seemingly authorised transaction if the loss arises from any action or omission by the responsible FI",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the account holder of a protected account should bear any loss arising from a seemingly authorised transaction",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "The responsible FI is expected to bear any loss arising from a seemingly authorised transaction if the loss arises from any non-compliance by the responsible FI",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the account holder may seek alternative channels for redress as explained in Section 7",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-payout-06",
+   "pre": "At 9 am, using a login phished by email through a fake website, a scammer activates a digital token. At 1 pm, the bank lets him",
+   "a": "add a new payee",
+   "b": "raise the daily transfer limit",
+   "post": ". By 2 pm, S$22,000 has gone, which was possible only because of that change. The bank asks whether it should pay under the Shared Responsibility Framework.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The bank should have telephoned the customer before it allowed either change.",
+     "right": false,
+     "why_not": "The listed duties here are a waiting period and alerts. None of them calls for a telephone call."
+    },
+    {
+     "text": "No payment of any kind should leave an account for 12 hours after a new token.",
+     "right": false,
+     "why_not": "The waiting period applies to listed high-risk activities, not to every payment."
+    },
+    {
+     "text": "Each is a high-risk activity that should wait until 12 hours have passed.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Plan to credit the loss that followed. Then change the system so that neither step is possible within 12 hours of a new token.",
+   "advice_b": null,
+   "law": "When a digital token is activated, the bank should impose a cooling off period of at least 12 hours in which high-risk activities cannot be performed. These include adding payees, raising transfer limits, turning off alerts and changing contact details.",
+   "takeaway": "For 12 hours after a new token, high-risk changes should wait.",
+   "note": "Yes, plan to pay for the loss that followed, whichever change you allowed. The Shared Responsibility Framework expects at least 12 hours of cooling off after a digital token is activated ({1|SRF Guidelines para 4.2.1}). During that time nobody should be able to carry out a high-risk activity. Raising a transfer limit is on that list in the same way as adding a payee ({2|SRF Guidelines para 2.1, definition of high-risk activities}). You allowed the change after four hours, so the loss that came from it is yours to bear ({3|SRF Guidelines para 6.2}). Then fix the system so that every listed change waits.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 4.2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L008",
+    "L009",
+    "L017"
+   ],
+   "support": [
+    {
+     "quote": "the responsible FI must impose a cooling off period of at least 12 hours",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "increasing the transaction limits for outgoing payment transactions from the payment account",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "The responsible FI is expected to bear any loss arising from a seemingly authorised transaction if the loss arises from any non-compliance by the responsible FI",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  }
+ ]
+}

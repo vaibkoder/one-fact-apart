@@ -1,0 +1,453 @@
+{
+ "topic": "police",
+ "title": "Police reports and requests to wait",
+ "blurb": "When the police must be told, and what a request for silence covers.",
+ "questions": [
+  {
+   "id": "incident-police-01",
+   "pre": "Hackers copy customer data from a Singapore shop without damaging anything. The shop is assessing the breach under the PDPA. So far, the hackers have",
+   "a": "demanded money and threatened to publish the data",
+   "b": "said nothing at all",
+   "post": ". Does the law require the shop to tell the police immediately?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Extortion must be reported at once. Hacking alone need not be.",
+     "right": true
+    },
+    {
+     "text": "The PDPA makes a police report compulsory once a hacker makes contact.",
+     "right": false,
+     "why_not": "The PDPA requires notice to the PDPC. The police duty comes from the Criminal Procedure Code."
+    },
+    {
+     "text": "Copying data is not a crime unless money is demanded.",
+     "right": false,
+     "why_not": "Unauthorised access is an offence too. It is just not on the list that makes reporting compulsory."
+    }
+   ],
+   "advice_a": "Tell it yes. Report to the police immediately and keep the demand and all messages. Carry on with the PDPA assessment at the same time.",
+   "advice_b": "Tell it no, but report anyway. The PDPC suggests alerting the police where a crime is suspected. Carry on with the PDPA assessment at the same time.",
+   "law": "Criminal Procedure Code s 424: a person aware of a listed offence must tell the police immediately unless there is a reasonable excuse. The list includes extortion (Penal Code ss 384 and 385).",
+   "takeaway": "A ransom demand turns a sensible police report into a compulsory one.",
+   "note": "Report to the police in either case, and do it at once if there is a demand. A person who knows of certain listed crimes must tell the police immediately unless there is a reasonable excuse ({1}). Extortion is on that list, and it covers trying to put someone in fear of harm to get money out of them ({2}). Copying data without a demand is not on the list. The PDPC still suggests alerting the police when you suspect a crime ({3|PDPC breach guide}). None of this replaces your PDPA assessment, which should go on alongside it ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Criminal Procedure Code 2010 s 424",
+     "url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=pr424-#pr424-",
+     "kind": "act"
+    },
+    {
+     "label": "Penal Code 1871 s 385",
+     "url": "https://sso.agc.gov.sg/Act/PC1871?ProvIds=pr385-#pr385-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, Contain section",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=16",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q003",
+    "Q031",
+    "Q109",
+    "Q110",
+    "Q111"
+   ],
+   "support": [
+    {
+     "quote": "must, in the absence of reasonable excuse, the burden of proving which lies upon the person so aware, immediately give information to the officer in charge of the nearest police station or to a police officer",
+     "from": "cpc_2010_extracts.txt"
+    },
+    {
+     "quote": "Whoever, in order to commit extortion, puts or attempts to put any person in fear of any harm to that person or to any other person, in body, mind, reputation or property",
+     "from": "penal_code_extracts.txt"
+    },
+    {
+     "quote": "Organisations should consider alerting the following bodies if they suspect that criminal acts have been perpetrated",
+     "from": "pdpc_breach_guide_2021.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-police-02",
+   "pre": "Criminals steal 5,000 customers' readable records from a Singapore travel company and demand money to delete them. The company",
+   "a": "plans to pay today",
+   "b": "refuses to pay",
+   "post": ". Must it still tell the police and the PDPC?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both duties come from what has already happened, whatever the company decides about the money.",
+     "right": true
+    },
+    {
+     "text": "The police must approve any payment, and the PDPC must approve any refusal.",
+     "right": false,
+     "why_not": "Neither gives approvals like that. Each needs to be told about the event."
+    },
+    {
+     "text": "Paying and refusing to pay are both offences under the PDPA, so each must be reported.",
+     "right": false,
+     "why_not": "The PDPA does not deal with the payment. The breach and the extortion are what must be reported."
+    }
+   ],
+   "advice_a": "Tell it yes. Report the demand to the police immediately, and notify the PDPC within three calendar days after assessing the breach. Take advice before any payment, which the police advise against.",
+   "advice_b": null,
+   "law": "Criminal Procedure Code s 424 requires an immediate police report of extortion. PDPA s 26D(1) requires notice to the PDPC. 5,000 people is a significant scale, whether or not the thieves promise to delete the data.",
+   "takeaway": "Paying does not make the crime or the breach go away.",
+   "note": "Tell both, whatever you decide about the money. Extortion is one of the crimes that must be reported to the police immediately ({1}). The breach is notifiable because 5,000 people are affected ({2}), and a criminal's promise to delete the data does not change that number. The PDPC must hear within three calendar days after the day of assessment ({3}). The police advise against paying, partly because payment doesn't guarantee that the data will stay unpublished ({4|police ransomware page}). Take legal advice before anyone sends money, and tell your insurer too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Criminal Procedure Code 2010 s 424",
+     "url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=pr424-#pr424-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "Singapore Police Force ransomware page, Paying a ransom",
+     "url": "https://www.police.gov.sg/Advisories/Cybercrime/Ransomware",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q015",
+    "Q109",
+    "Q110",
+    "Q113"
+   ],
+   "support": [
+    {
+     "quote": "must, in the absence of reasonable excuse, the burden of proving which lies upon the person so aware, immediately give information to the officer in charge of the nearest police station or to a police officer",
+     "from": "cpc_2010_extracts.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Paying the ransom demanded is not advised",
+     "from": "spf_ransomware_page.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-police-03",
+   "pre": "The Singapore Police Force has instructed a Singapore company in writing not to tell affected customers about a data theft while it makes arrests. The theft puts the customers at high risk. They all live in",
+   "a": "Singapore",
+   "b": "Germany, where the GDPR applies to the company",
+   "post": ". Does the instruction settle whether it must stay silent?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPA requires silence on such an instruction. The GDPR has no matching rule for the Singapore police.",
+     "right": true
+    },
+    {
+     "text": "The Singapore police have no power over a case that involves foreigners.",
+     "right": false,
+     "why_not": "The instruction still counts in Singapore. The issue is what EU law makes of it."
+    },
+    {
+     "text": "Under the GDPR, a court has to hear every police request before a company may follow it.",
+     "right": false,
+     "why_not": "The GDPR has no such rule. It does not say what to do about police outside the EU."
+    }
+   ],
+   "advice_a": "Tell it yes. It must not tell the affected customers while the instruction stands. Keep the instruction on file, have the letters ready, and ask the police regularly whether the need has passed.",
+   "advice_b": "Tell it no. The PDPA still bars the notice while the instruction stands, but the GDPR expects these customers to be told. Take German advice today, explain the instruction to the German authority, and ask the police urgently to lift it or agree timing.",
+   "law": "PDPA s 26D(6): no notice to affected individuals, wherever they live, if a prescribed law enforcement agency so instructs. GDPR Article 34 has no such exception, though recital 88 says breach rules should respect police interests in an investigation.",
+   "takeaway": "One instruction can leave you between two laws. Get it lifted or agreed.",
+   "note": "Follow the instruction in Singapore, but do not assume that it answers EU law. The PDPA says you must not notify affected individuals if a prescribed law enforcement agency so instructs ({1}), and that covers customers wherever they live. For customers in Germany, the GDPR pulls the other way and expects people at high risk to be told without undue delay ({2|GDPR Article 34(1)}). Its recitals recognise that early disclosure can hamper an investigation ({3|GDPR recital 88}), but give no clear rule for police outside the EU. Ask the police today to lift the instruction or agree timing, and explain the position to the German authority.",
+   "position": "cautious",
+   "open_note": "The GDPR does not say what effect an instruction from police outside the EU has. The prudent course is to take German advice at once and speak to both the German authority and the police.",
+   "cites": [
+    {
+     "label": "PDPA s 26D(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "GDPR Article 34(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_34",
+     "kind": "regulations"
+    },
+    {
+     "label": "GDPR, Recital 88",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#rct_88",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q008",
+    "Q013",
+    "Q014",
+    "Q080",
+    "Q085"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must not notify any affected individual in accordance with subsection (2) if",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall communicate the personal data breach to the data subject without undue delay",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "should take into account the legitimate interests of law-enforcement authorities where early disclosure could unnecessarily hamper the investigation",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "means an authority charged with the duty of investigating offences or charging offenders under written law, prescribed for the purposes of sections 21(4) and 26D(6)",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-police-04",
+   "pre": "A Singapore company has notified the PDPC of a serious breach and must now tell its customers in Singapore. This morning it was instructed in writing to say nothing to them for two weeks. The instruction came from",
+   "a": "the Singapore Police Force",
+   "b": "a police force in another country",
+   "post": ". Does the PDPA require it to hold back the customers' notice?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only agencies prescribed in Singapore have this effect.",
+     "right": true
+    },
+    {
+     "text": "A foreign police force may give instructions only through its embassy.",
+     "right": false,
+     "why_not": "The route makes no difference. Only agencies on Singapore's list have this effect."
+    },
+    {
+     "text": "The PDPC must confirm every police instruction before it counts, and it has confirmed only the local one.",
+     "right": false,
+     "why_not": "An instruction from a prescribed agency is enough. The PDPC can also give a direction itself."
+    }
+   ],
+   "advice_a": "Tell it yes. Hold the notice while the instruction stands, and be ready to send it as soon as it is lifted.",
+   "advice_b": "Tell it no. The duty to notify customers still stands. Contact the PDPC today, pass on the request, and ask whether it will direct a delay or grant a waiver.",
+   "law": "PDPA s 26D(6): no notice to individuals if a prescribed law enforcement agency so instructs or the PDPC so directs. The Singapore Police Force is prescribed. The list contains only Singapore agencies.",
+   "takeaway": "Ask who is giving the instruction before you go silent.",
+   "note": "Check who has written to you. If it is the Singapore Police Force, the PDPA tells you not to notify the customers while the instruction stands ({1}). That force is on the short list of prescribed agencies ({2|Prescribed Law Enforcement Agencies Notification 2014}). A foreign police force is not, so its letter does not suspend your duty. Don't ignore it, though, because there may be a real investigation at stake. Take it to the PDPC today. The PDPC can direct you not to notify, or waive the notice if you apply in writing ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA (Prescribed Law Enforcement Agencies) Notification 2014, Schedule",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S368-2014?ProvIds=Sc-#Sc-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(7)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q008",
+    "Q009",
+    "Q013",
+    "Q014"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must not notify any affected individual in accordance with subsection (2) if",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "The Commission may, on the written application of an organisation, waive the requirement to notify an affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "means an authority charged with the duty of investigating offences or charging offenders under written law, prescribed for the purposes of sections 21(4) and 26D(6)",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-police-05",
+   "pre": "A company listed on SGX has suffered a data theft that will move its share price. It has been told in writing not to tell the affected customers for now. That came from",
+   "a": "the Singapore Police Force, as an instruction",
+   "b": "the PDPC, as a direction",
+   "post": ". Can it treat the SGXNET announcement as on hold too?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Either one stops the notice to individuals. Neither says anything about the market.",
+     "right": true
+    },
+    {
+     "text": "SGX has to approve any instruction to a listed company before it takes effect.",
+     "right": false,
+     "why_not": "SGX has no such role. The instruction is effective, but only for the customers' notice."
+    },
+    {
+     "text": "SGX rules never give way to any other law.",
+     "right": false,
+     "why_not": "They do not require disclosure that would be a breach of law. That has to be checked here."
+    }
+   ],
+   "advice_a": "Tell it no, not automatically. Contact SGX and the police or the PDPC at once. Ask whether an announcement can be worded to protect the investigation, and take advice on a trading halt or suspension meanwhile.",
+   "advice_b": null,
+   "law": "PDPA s 26D(6) concerns notice to affected individuals. SGX Rule 703 has its own exceptions, including where disclosure would be a breach of law.",
+   "takeaway": "Silence to customers does not mean silence to the market.",
+   "note": "Don't let one instruction decide two questions. What you have been given stops the notice to affected individuals under the PDPA ({1}). The duty to inform the market comes from SGX's rules, which do not require disclosure that would be a breach of law ({2|SGX Rule 703(2)}). Whether that applies depends on what you have been told and what you would publish. Speak to the authority that wrote to you and to SGX today, since SGX encourages companies in doubt to consult it ({3|SGX Practice Note 7.1 para 1.2}). A short, careful statement may satisfy everyone.",
+   "position": "cautious",
+   "open_note": "Whether an announcement would defeat the instruction, or be a breach of law, depends on its wording and the investigation. The prudent course is to raise it with SGX and the authority before announcing or staying silent.",
+   "cites": [
+    {
+     "label": "PDPA s 26D(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "SGX Mainboard Rule 703(2)",
+     "url": "https://rulebook.sgx.com/rulebook/703-0",
+     "kind": "other"
+    },
+    {
+     "label": "SGX Practice Note 7.1 para 1.2",
+     "url": "https://rulebook.sgx.com/rulebook/practice-note-71-continuing-disclosure",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q008",
+    "Q095",
+    "Q096",
+    "Q103"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must not notify any affected individual in accordance with subsection (2) if",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "does not apply to information which it would be a breach of law to disclose",
+     "from": "sgx_rule_703.txt"
+    },
+    {
+     "quote": "In case of doubt, issuers are encouraged to consult the Exchange",
+     "from": "sgx_practice_note_7_1.txt"
+    },
+    {
+     "quote": "An issuer must announce any information known to the issuer concerning it or any of its subsidiaries or associated companies which",
+     "from": "sgx_rule_703.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-police-06",
+   "pre": "An attack has crippled a Singapore bank's payment services and exposed its customers' data. The police instruct the bank in writing not to tell customers about the data theft yet. It has not yet notified",
+   "a": "MAS",
+   "b": "the PDPC",
+   "post": ". Can it hold that notice back as well?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The police instruction covers notice to customers only. Notices to regulators still go in.",
+     "right": true
+    },
+    {
+     "text": "The police pass details of every cyberattack on a bank to MAS and the PDPC.",
+     "right": false,
+     "why_not": "The bank cannot count on that. Each duty to notify is its own."
+    },
+    {
+     "text": "Only a court order can pause a notice to a regulator, and the police have not obtained one.",
+     "right": false,
+     "why_not": "These rules contain no such route. The police can stop only the notice to individuals."
+    }
+   ],
+   "advice_a": "Tell it no. Notify now, within the regulator's own time limit, and say in the notice that the police have asked for silence towards customers.",
+   "advice_b": null,
+   "law": "PDPA s 26D(6) stops notice to affected individuals. It leaves the notice to the PDPC in place (s 26D(1)). Notice FSM-N05 para 7 has no exception for a police instruction.",
+   "takeaway": "Silence towards customers is not silence towards regulators.",
+   "note": "Send both regulators their notices on time. The police instruction works on one thing only, the notice to affected individuals ({1}). MAS must still hear within one hour of discovery ({2|Notice FSM-N05 para 7}), and the PDPC within three calendar days after the day of assessment ({3}). Tell each of them about the instruction, so that neither publishes something or presses you to write to customers. The PDPC notice must also give your grounds for not telling people yet ({4|Data Breach Regulations reg 5(3)}). State the instruction there, and attach a copy if the police agree.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 5(3)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q008",
+    "Q019",
+    "Q034"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must not notify any affected individual in accordance with subsection (2) if",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "must additionally specify the grounds (whether under the Act or other written law) for not notifying the affected individual",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  }
+ ]
+}

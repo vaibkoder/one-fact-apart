@@ -1,0 +1,568 @@
+{
+ "topic": "enabling",
+ "title": "Selling, hosting and enabling",
+ "blurb": "Imports, streaming boxes, online services and take-down notices.",
+ "questions": [
+  {
+   "id": "copyright-enabling-01",
+   "pre": "An importer brings in bottled perfume to sell in Singapore. A brand owner writes to object. It owns copyright in the drawing on the box, and never agreed to its use here. The boxes contain",
+   "a": "the brand's own genuine perfume, bought overseas",
+   "b": "another maker's perfume, in boxes that copy the drawing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An importer may sell any goods bought overseas, unless their quality is lower than buyers would expect.",
+     "right": false,
+     "why_not": "Quality is irrelevant to copyright. What matters is whether the box itself was copied without consent."
+    },
+    {
+     "text": "Only the company that made the perfume can own copyright in the box that it is sold in.",
+     "right": false,
+     "why_not": "The brand owns copyright in its drawing, whoever filled the bottles."
+    },
+    {
+     "text": "The rule for packaging protects genuine goods, not copied packaging.",
+     "right": true
+    }
+   ],
+   "advice_a": "Carry on selling as far as copyright in the box is concerned. Check separately for any trade mark objection.",
+   "advice_b": "Stop importing and selling the perfume in those boxes. The brand owner's letter puts you on notice that they may have been made without its consent.",
+   "law": "Copyright in a label or packaging is not infringed by importing or selling the article if the article itself, apart from the packaging, is not an infringing copy. The High Court has said, under the earlier Act, that this protects parallel imports, not packaging that copies another's artwork.",
+   "takeaway": "Copyright in the box does not block genuine goods. Do not count on that for lookalikes.",
+   "note": "Copyright in packaging does not stop you from importing goods ({1|section 149(2)}) or selling them ({2|section 149(3)}), as long as the goods themselves are not infringing copies. If the perfume is the brand's own, carry on, but check for trade mark objections. If another maker's boxes copy the drawing, do not rely on that rule. The High Court has said that the box is then the article that matters ({3|Nestlé at [298]}), although that was not needed for the result and the point is not settled. You now know of the objection ({4|section 147(1)}), so stop.",
+   "position": "cautious",
+   "open_note": "The High Court's remarks on copied packaging were made under the earlier Act and were not needed for the result, so the point is not settled.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 149(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr149-#pr149-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 149(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr149-#pr149-",
+     "kind": "act"
+    },
+    {
+     "label": "Nestlé [2014] SGHC 252 at [298]",
+     "url": "https://www.elitigation.sg/gd/s/2014_SGHC_252",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 147(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr147-#pr147-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P026",
+    "P027",
+    "P153",
+    "P024",
+    "P025"
+   ],
+   "support": [
+    {
+     "quote": "the copyright in the material is not infringed by the importation of the article.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the copyright in the material is not infringed by any commercial dealing in, or distribution of, the imported article.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the relevant article is the packaging itself, in which case s 40A of the Copyright Act is simply not applicable.",
+     "from": "2014_SGHC_252.txt"
+    },
+    {
+     "quote": "the person knows or ought reasonably to know that the article was made without the consent of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the article (considered apart from the accessory) is not an infringing copy.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enabling-02",
+   "pre": "An online service lets each user record free television programmes that the user is already allowed to watch and record. Users choose what to record, and the terms forbid any other use. A broadcaster says that the service authorises infringement. The service",
+   "a": "is free to use",
+   "b": "charges a monthly fee",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Charging for a recording tool does not grant anyone the right to copy.",
+     "right": true
+    },
+    {
+     "text": "Recording a television programme is lawful for everyone, whatever they do with the recording.",
+     "right": false,
+     "why_not": "The exception covers recordings for private and domestic use only."
+    },
+    {
+     "text": "A provider is never responsible for its users, whatever it knows and whatever it tells them.",
+     "right": false,
+     "why_not": "Control, relationship, reasonable steps and knowledge are all relevant to authorisation."
+    }
+   ],
+   "advice_a": "Do not concede the claim. Keep the terms that limit users to lawful recording, keep each user's choice in place, and act on misuse that you learn of.",
+   "advice_b": null,
+   "law": "To authorise is to grant, or purport to grant, the right to do the infringing act. Merely enabling, assisting or encouraging is not enough. The court looks at control over the means of infringement, the relationship, reasonable steps and knowledge. The burden is on the copyright owner.",
+   "takeaway": "Providing the tool is not granting permission.",
+   "note": "Do not concede the claim, whether or not you charge. The Court of Appeal has held that a person does not authorise an act by merely enabling, assisting or even encouraging it ({1|RecordTV at [43]}). Terms that limited users to lawful recording helped the provider in that case ({2|at [49]}). The court was also not moved by the prospect that the service might later earn money ({3|at [70]}). It was not dealing with a monthly fee, though, so that exact point is open. Keep your terms, leave the choice of programme with each user, and act on any misuse.",
+   "position": "cautious",
+   "open_note": "The Court of Appeal's decision was under the earlier Act, and concerned a service that had not yet begun to earn from advertisements.",
+   "cites": [
+    {
+     "label": "RecordTV [2010] SGCA 43 at [43]",
+     "url": "https://www.elitigation.sg/gd/s/2010_SGCA_43",
+     "kind": "case"
+    },
+    {
+     "label": "RecordTV [2010] SGCA 43 at [49]",
+     "url": "https://www.elitigation.sg/gd/s/2010_SGCA_43",
+     "kind": "case"
+    },
+    {
+     "label": "RecordTV [2010] SGCA 43 at [70]",
+     "url": "https://www.elitigation.sg/gd/s/2010_SGCA_43",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P158",
+    "P161",
+    "P162",
+    "P159",
+    "P160",
+    "P060"
+   ],
+   "support": [
+    {
+     "quote": "an act was not authorised by a person who merely enabled, possibly assisted or even encouraged another to do that act",
+     "from": "2010_SGCA_43.txt"
+    },
+    {
+     "quote": "shows that the right which RecordTV granted to the Registered Users was limited to the right to use the iDVR for non-infringing purposes.",
+     "from": "2010_SGCA_43.txt"
+    },
+    {
+     "quote": "able to exploit this relationship between MediaCorp and the aforesaid members of the public does not make RecordTV’s actions unlawful or tortious",
+     "from": "2010_SGCA_43.txt"
+    },
+    {
+     "quote": "whether the alleged authoriser had control over the means by which copyright infringement was committed and, hence, a power to prevent such infringement",
+     "from": "2010_SGCA_43.txt"
+    },
+    {
+     "quote": "the burden is on the copyright owner (ie, MediaCorp in the present instance) to prove that RecordTV had authorised the Registered Users to infringe",
+     "from": "2010_SGCA_43.txt"
+    },
+    {
+     "quote": "make a copy of any of the following material: (i) a broadcast; (ii) a cable programme; (iii) a recording of a protected performance",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enabling-03",
+   "pre": "A shop sells television boxes loaded with apps. As the shop knows, the only real use of the boxes is to stream films that have been put online without the owners' permission. The films are stored on servers that the shop does not control. The servers are",
+   "a": "in Singapore",
+   "b": "overseas",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Selling such a box is itself an infringement, wherever the films are stored.",
+     "right": true
+    },
+    {
+     "text": "The shop is safe as long as customers are the ones who choose what to watch.",
+     "right": false,
+     "why_not": "The customers' choice does not matter. The shop knowingly sells a device for reaching unauthorised films."
+    },
+    {
+     "text": "The shop itself copies every film that a customer watches on one of its boxes.",
+     "right": false,
+     "why_not": "The infringement here is dealing in the device. It does not require the shop to copy anything."
+    }
+   ],
+   "advice_a": "Stop selling the boxes and withdraw the remaining stock. Do not offer the apps as a separate download or service either.",
+   "advice_b": null,
+   "law": "Copyright is infringed by dealing commercially in a device capable of facilitating access to works put online without authority. The dealer must know, or ought reasonably to know, that the device can do this and has only a limited commercially significant purpose otherwise. Paid services are covered too.",
+   "takeaway": "Selling the device can infringe even if you store no films.",
+   "note": "Stop selling the boxes, wherever the films are stored. The Act treats dealing commercially in a device like this as an infringement in its own right. Two things must be shown. The device must be capable of facilitating access to works put online without authority. You must also know, or ought reasonably to know, both that it can do this and that it has only a limited commercially significant purpose otherwise ({1|section 150(1)}). You know both. The same rule covers offering such a service for payment or with the sale of a device ({2|section 150(1)(b)}), so do not move the apps to a paid download instead.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 150(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr150-#pr150-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 150(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr150-#pr150-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P028",
+    "P029"
+   ],
+   "support": [
+    {
+     "quote": "is capable of facilitating access to works communicated to the public without the authority of their copyright owners; and (ii) has only a limited commercially significant purpose or use other than that capability.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "offers to the public, or provides, a service — (A) in exchange for payment; or (B) together with the sale of a device",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enabling-04",
+   "pre": "A platform that stores users' files has received an email from a film company. It says that one named file infringes copyright, and asks for its removal. The platform has no other information about the file. The email",
+   "a": "follows the prescribed form and is signed",
+   "b": "is unsigned and leaves out most of the prescribed statements",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a notice that meets the prescribed requirements triggers the duty to remove the file.",
+     "right": true
+    },
+    {
+     "text": "A signature shows that the film company is about to sue, and only a likely lawsuit requires action.",
+     "right": false,
+     "why_not": "A valid notice calls for prompt action, whether or not a lawsuit is likely."
+    },
+    {
+     "text": "An unsigned email is not evidence, so the platform never has to look into what it says.",
+     "right": false,
+     "why_not": "Evidence is not the test. The platform must still act if it learns from elsewhere that the file infringes."
+    }
+   ],
+   "advice_a": "Take prompt, reasonable steps to remove or block the file. Then notify the user promptly and send a copy of the notice.",
+   "advice_b": "Ask the film company to send a proper take-down notice. This email does not require removal, but act promptly if you learn from elsewhere that the file infringes.",
+   "law": "To keep its protection, a provider that stores users' files must act expeditiously when served with a take-down notice. The notice must be substantially in the prescribed form, state the prescribed matters and be signed. A rights owner's notice that falls short is ignored in deciding what the provider knows.",
+   "takeaway": "Check the form of the notice before you act on it.",
+   "note": "Check whether the email is a proper take-down notice. A notice must be in or substantially in the prescribed form and state the prescribed matters ({1|section 323}), and the complainant must sign it ({2|regulation 78(3)}). If this one does, remove or block the file promptly, tell the user and pass on a copy. If it is unsigned and leaves out most of the statements, it does not count. A rights owner's defective notice is also ignored in deciding what you know ({3|section 318(4)(a)}). Reply by asking for a proper notice. Other clear signs that the file infringes would still require you to act ({4|section 318(2)(b)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 323",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr323-#pr323-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Regulations 2021 reg 78(3)",
+     "url": "https://sso.agc.gov.sg/SL/CA2021-RG3?ProvIds=pr78-#pr78-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Copyright Act 2021 s 318(4)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr318-#pr318-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 318(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr318-#pr318-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P081",
+    "P110",
+    "P074",
+    "P069",
+    "P078",
+    "P071"
+   ],
+   "support": [
+    {
+     "quote": "be in or substantially in the prescribed form; and (c) state the prescribed matters.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "in or substantially in the specified form; and (b) signed by the complainant.",
+     "from": "copyright_regulations_2021.txt"
+    },
+    {
+     "quote": "a notice that purports to be given by or on behalf of the rights owner of the stored copy (other than a take-down notice under subsection (2)(b)(iii))",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the NSP knows about facts or circumstances that would inevitably lead to the conclusion that rights infringements have been committed in relation to the stored copy",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "means a take-down notice that complies with the requirements prescribed under section 323.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "notify the person (Y) who made the electronic copy available on the relevant network of the removal or disabling; and (ii) provide Y with a copy of the take-down notice",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enabling-05",
+   "pre": "A platform that stores users' files wants the Copyright Act's protection against claims over what users upload. It has appointed a person to receive take-down notices. It has published all the required contact details on its public website and",
+   "a": "done nothing more",
+   "b": "given them to IPOS, with the prescribed fee",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "IPOS has to approve the person appointed, and it can do so only once it has the details.",
+     "right": false,
+     "why_not": "The rule is to publish the details and provide them to IPOS with the fee. It does not mention approval."
+    },
+    {
+     "text": "The fee works like insurance, and a platform that has not paid it cannot be covered.",
+     "right": false,
+     "why_not": "The fee goes with giving the details to IPOS. Protection comes from meeting the Act's conditions."
+    },
+    {
+     "text": "The regulations require the details to be published on the website and also given to IPOS.",
+     "right": true
+    }
+   ],
+   "advice_a": "Give the details to IPOS in the form that it specifies, and pay the fee. Until then, one of the conditions for protection is not met.",
+   "advice_b": "Nothing more is needed on this condition. Update both the website and IPOS whenever the details change, and check that you meet the other conditions.",
+   "law": "A provider that stores users' files must designate a representative to receive take-down notices and publish the prescribed details in the prescribed manner. That means on its public website and by providing them to IPOS, with a fee. Changes must be published too. The other conditions must also be met.",
+   "takeaway": "Publish the representative's details on your website and give them to IPOS.",
+   "note": "Publishing the details on your website is not enough. To be protected for files that users store, you must publish your representative's details in the prescribed manner ({1|section 318(2)(c)}). The regulations require two things, which are placing the details on your public website and providing them to IPOS ({2|regulation 76(3)}). If you have done only the first, send them to IPOS now and pay the fee. If you have done both, keep both up to date. This is only one of the conditions. You must also act promptly on take-down notices, for example.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 318(2)(c)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr318-#pr318-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Regulations 2021 reg 76(3)",
+     "url": "https://sso.agc.gov.sg/SL/CA2021-RG3?ProvIds=pr76-#pr76-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "P070",
+    "P109",
+    "P079",
+    "P069"
+   ],
+   "support": [
+    {
+     "quote": "published, in the prescribed manner, the prescribed information about the designated representative",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "placing the information on its Internet website, which must be accessible to the public; and (b) providing the information to IPOS in the form and manner specified by IPOS.",
+     "from": "copyright_regulations_2021.txt"
+    },
+    {
+     "quote": "the Court must not grant any remedy (including a monetary remedy) against the NSP in respect of the rights infringement.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the NSP knows about facts or circumstances that would inevitably lead to the conclusion that rights infringements have been committed in relation to the stored copy",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enabling-06",
+   "pre": "After a valid take-down notice, a platform removed a user's video. The user served a valid restoration notice in time. The platform passed it on, telling the complainant that it would restore the video. Restoring it is feasible. Ten working days later, the complainant has",
+   "a": "not replied",
+   "b": "told the platform in writing that it has sued to stop the restoration",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The platform should restore the video, unless it is told in writing of proceedings within ten working days.",
+     "right": true
+    },
+    {
+     "text": "A complainant who does not reply in time has given up its copyright in the video.",
+     "right": false,
+     "why_not": "Silence does not end the copyright. It means only that the platform should restore the video."
+    },
+    {
+     "text": "A complainant who sues is more likely to be right, and the platform must follow the stronger case.",
+     "right": false,
+     "why_not": "The platform does not weigh the claims. The procedure turns on written notice of proceedings."
+    }
+   ],
+   "advice_a": "Restore the video. Do it between 10 and 14 working days after you told the complainant that you would.",
+   "advice_b": "Leave the video down while the proceedings continue, and tell the user why.",
+   "law": "To keep its protection for removing material, a provider served with a restoration notice must restore it, if feasible, 10 to 14 working days after telling the complainant. That does not apply if, within 10 working days, proceedings are brought to prevent this and the provider is told in writing.",
+   "takeaway": "No written notice of a lawsuit within ten working days means that the video goes back.",
+   "note": "Your next step turns on whether you have been told of a lawsuit. To stay protected against a claim over the removal, you must restore the video after a restoration notice, if that is feasible. The exception is where, within 10 working days, proceedings are brought to stop you and you are informed of them in writing ({1|section 322(3)(c)(ii)}). If the complainant has said nothing, restore the video. Do it not less than 10 and not more than 14 working days after you told the complainant that you would ({2|section 322(3)(e)}). If you have been told in writing of a lawsuit, leave the video down.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 322(3)(c)(ii)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr322-#pr322-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 322(3)(e)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr322-#pr322-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P076",
+    "P077",
+    "P111",
+    "P073"
+   ],
+   "support": [
+    {
+     "quote": "the NSP is not informed in writing of the proceedings",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "not less than 10 and not more than 14 working days after the date of the notification in paragraph (c)(ii)",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A restoration notice must be served on the NSP concerned within 6 weeks after the day on which the NSP notifies Y",
+     "from": "copyright_regulations_2021.txt"
+    },
+    {
+     "quote": "liable under any rule of law for acting to — (a) remove an electronic copy from its primary network",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enabling-07",
+   "pre": "A moderator at a platform that stores users' files has opened a public folder. It holds a full copy of a film still showing in cinemas, and the user's note says that it is pirated. The platform has",
+   "a": "received no complaint about the folder",
+   "b": "received a valid take-down notice about it",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A platform must remove any file about which one of its own staff has doubts.",
+     "right": false,
+     "why_not": "Doubt is not the test. The known facts must inevitably lead to the conclusion that there is infringement."
+    },
+    {
+     "text": "Facts that inevitably point to infringement also call for prompt removal.",
+     "right": true
+    },
+    {
+     "text": "A platform must remove any film that it finds, because users can never have permission to share one.",
+     "right": false,
+     "why_not": "Some users do have permission. The facts known about this file are what matter."
+    }
+   ],
+   "advice_a": "Remove or block access to the folder promptly, tell the user promptly, and keep a record of what you saw and did.",
+   "advice_b": null,
+   "law": "A provider that stores users' files keeps its protection only if it acts expeditiously in three cases. They are where it knows of the infringement, where it knows facts that would inevitably lead to that conclusion, and where it is served with a take-down notice.",
+   "takeaway": "Do not wait for a notice when the facts leave no real doubt.",
+   "note": "Remove or block the folder now, even if nobody has complained. You must act promptly not only on a take-down notice, but also if you know of facts that would inevitably lead to the conclusion that copyright has been infringed ({1|section 318(2)(b)}). A complete copy of a film still in cinemas, which the user calls pirated, is hard to read in any other way. If you leave it up, you put at risk the protection against money claims that the Act gives you ({2|section 315(3)}). Tell the user promptly, send a copy of any take-down notice that you received, and keep a record.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 318(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr318-#pr318-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 315(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr315-#pr315-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P069",
+    "P079",
+    "P072"
+   ],
+   "support": [
+    {
+     "quote": "the NSP knows about facts or circumstances that would inevitably lead to the conclusion that rights infringements have been committed in relation to the stored copy",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the Court must not grant any remedy (including a monetary remedy) against the NSP in respect of the rights infringement.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the NSP expeditiously takes reasonable steps to notify the person (Y) who made the electronic copy available on the relevant network of the removal or disabling; (c) the NSP takes reasonable steps to restore",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enabling-08",
+   "pre": "A platform that stores users' files does not check uploads for infringement. It acts promptly on take-down notices, and meets the other conditions for protection under the Copyright Act. No standard technical measure applies to its service. Its registered users number",
+   "a": "2,000",
+   "b": "two million",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Checking uploads would itself make a platform liable, so no platform should ever do it.",
+     "right": false,
+     "why_not": "The Act does not say that. It says only that the protection does not depend on monitoring."
+    },
+    {
+     "text": "Every platform must check uploads once it has the means to do so, whatever its size.",
+     "right": false,
+     "why_not": "The Act says that the protection does not depend on monitoring, beyond standard technical measures."
+    },
+    {
+     "text": "The protection does not depend on the platform looking for infringement.",
+     "right": true
+    }
+   ],
+   "advice_a": "You need not start checking uploads to keep this protection. Keep acting promptly on notices and on infringement that you know about.",
+   "advice_b": null,
+   "law": "A provider's protection does not depend on monitoring its service or looking for facts that indicate infringement, except so far as is consistent with a standard technical measure. It must still act expeditiously on take-down notices and on knowledge of infringement, and meet the other conditions.",
+   "takeaway": "You need not go looking, but you must act on what you know.",
+   "note": "You do not have to start checking uploads to keep this protection, however many users you have. The Act says that the protection does not depend on a provider monitoring its service or looking for signs of infringement ({1|section 320(1)(a)}). The exception concerns standard technical measures, and none applies to you. Size does not change the rule. What matters is how you act on what you know. Remove files promptly when you receive a take-down notice, or when you know of facts that inevitably point to infringement ({2|section 318(2)(b)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 320(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr320-#pr320-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 318(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr318-#pr318-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P075",
+    "P069"
+   ],
+   "support": [
+    {
+     "quote": "a NSP monitoring its service or affirmatively seeking facts indicating a rights infringement, except to the extent consistent with any standard technical measure",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the NSP knows about facts or circumstances that would inevitably lead to the conclusion that rights infringements have been committed in relation to the stored copy",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  }
+ ]
+}

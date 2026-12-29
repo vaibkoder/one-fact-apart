@@ -1,0 +1,342 @@
+{
+ "topic": "bridge",
+ "title": "One regime or two",
+ "blurb": "Why meeting one country's transfer rules does not by itself meet another's.",
+ "questions": [
+  {
+   "id": "crossborder-bridge-01",
+   "pre": "A Singapore skincare company wants to receive shopper data from a business partner. The partner offers to sign the ASEAN model clauses and nothing else. It is based in",
+   "a": "Thailand",
+   "b": "France",
+   "post": ". Are those clauses the right tool?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The ASEAN and EU clauses are recognised as equal, so a partner may use the set it prefers.",
+     "right": false,
+     "why_not": "The Joint Guide compares them; it does not make one stand in for the other."
+    },
+    {
+     "text": "The importer's law decides the tool, and the importer here is always in Singapore.",
+     "right": false,
+     "why_not": "Export rules bind the party sending data out of its own country."
+    },
+    {
+     "text": "The exporter's own law decides the tool, and the GDPR does not list the ASEAN clauses.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, as a starting point. Ask the partner to confirm with Thai counsel that they meet Thai law.",
+   "advice_b": "No. Ask for the EU standard clauses, or another tool the GDPR accepts, and have the partner's counsel confirm the choice.",
+   "law": "Without an adequacy decision, the GDPR requires appropriate safeguards, apart from narrow exceptions. The Joint Guide links the ASEAN clauses to ASEAN states' laws and the EU clauses to the GDPR. Singapore has no adequacy decision.",
+   "takeaway": "Look first at the law of the place the data leaves.",
+   "note": "Accept the ASEAN clauses as a starting point if the partner is in Thailand, and ask it to confirm with Thai counsel that they meet Thai law. If the partner is in France, ask for the EU standard clauses or another tool the GDPR accepts. Singapore has no EU adequacy decision, so apart from narrow exceptions a French exporter needs safeguards of a kind the GDPR recognises ({1}). The official Joint Guide ties the ASEAN clauses to ASEAN states' laws and the EU clauses to the GDPR ({2|ASEAN and EU Joint Guide, Introduction}). Have the partner's counsel confirm the choice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 46(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_46",
+     "kind": "regulations"
+    },
+    {
+     "label": "ASEAN and EU Joint Guide, Introduction",
+     "url": "https://commission.europa.eu/system/files/2023-05/%28Final%29%20Joint_Guide_to_ASEAN_MCC_and_EU_SCC.pdf#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X063",
+    "X034",
+    "X031"
+   ],
+   "support": [
+    {
+     "quote": "may transfer personal data to a third country or an international organisation only if the controller or processor has provided appropriate safeguards",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "requirements following the ASEAN Member States’ legal frameworks and the General Data Protection Regulation (GDPR) for the ASEAN MCCs and EU SCCs respectively",
+     "from": "joint_guide_asean_eu.txt"
+    },
+    {
+     "quote": "companies may decide to put in place the EU SCCs to receive data from their EU",
+     "from": "joint_guide_asean_eu.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-bridge-02",
+   "pre": "A Singapore hotel group exports guest data to a booking vendor in Peru. Because it targets European travellers, it has signed the EU standard clauses. The files hold",
+   "a": "European guests only",
+   "b": "European and Singapore guests",
+   "post": ". Do those clauses alone settle the PDPA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPA covers all data leaving Singapore and asks for its own contract content.",
+     "right": true
+    },
+    {
+     "text": "The EU clauses are stricter, and stricter foreign terms are deemed to satisfy the PDPA.",
+     "right": false,
+     "why_not": "There is no such deeming rule; the contract must meet the regulations."
+    },
+    {
+     "text": "The PDPA gives way to the GDPR whenever a file includes the data of people in Europe.",
+     "right": false,
+     "why_not": "Nothing in the PDPA's transfer rules gives way to foreign law."
+    }
+   ],
+   "advice_a": "Do not assume so. Add a short PDPA schedule naming Peru and requiring comparable protection, without altering the EU text.",
+   "advice_b": null,
+   "law": "A PDPA transfer contract must require comparable protection and specify the countries. The PDPC mentions the EU clauses only as a guide when preparing your own contract for transfers outside ASEAN.",
+   "takeaway": "EU clauses answer an EU question. Check the PDPA separately.",
+   "note": "Add a short PDPA schedule to the contract, whoever the guests are. The PDPA's transfer rules apply to any personal data you send out of Singapore. A contract you rely on under them must require comparable protection and specify the countries ({1}). The PDPC mentions the EU clauses as a guide when you prepare your own contract ({2|PDPC Guide to Cross-Border Data Transfers}), and does not say that signing them is enough. That point is not settled, so the schedule is the prudent course. Keep it separate, so that the EU text itself is not altered ({3|EU standard clauses, clause 2(a)}).",
+   "position": "cautious",
+   "open_note": "No official text says whether the unaltered EU clauses satisfy regulation 11(2). The PDPC calls them a guide for your own contract. A short added schedule avoids the doubt.",
+   "cites": [
+    {
+     "label": "PDP Regulations 2021 reg 11(2)(b)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr11-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Guide to Cross-Border Data Transfers, Data transfers outside ASEAN",
+     "url": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/guide-to-cross-border-data-transfers",
+     "kind": "guidelines"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 2(a)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X004",
+    "X020",
+    "X076",
+    "X005"
+   ],
+   "support": [
+    {
+     "quote": "specify the countries and territories to which the personal data may be transferred under the contract",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "you can refer to relevant contract templates from other jurisdictions as a guide when preparing your own contract",
+     "from": "pdpc_crossborder_guide_2026.txt"
+    },
+    {
+     "quote": "provided that they do not contradict, directly or indirectly, these Clauses or prejudice the fundamental rights or freedoms of data subjects",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "require the recipient to provide a standard of protection for the personal data transferred to the recipient that is at least comparable to the protection under the Act",
+     "from": "pdp_regulations_part3.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-bridge-03",
+   "pre": "A Singapore laboratory group shares test results between its Singapore and Bangkok companies. The results move from",
+   "a": "Singapore to Bangkok",
+   "b": "Bangkok to Singapore",
+   "post": ". Do the PDPA's transfer rules govern the move?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Sister companies are one organisation, so neither movement is a transfer that any rule covers.",
+     "right": false,
+     "why_not": "Each company is a separate organisation, even within a group."
+    },
+    {
+     "text": "The PDPA's transfer rules cover any movement of data that a Singapore company takes part in.",
+     "right": false,
+     "why_not": "They apply to transfers to a place outside Singapore."
+    },
+    {
+     "text": "The PDPA's transfer rules look only at data leaving Singapore, not at data arriving.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Before sending, make sure the Bangkok company is bound to comparable protection, for example by contract or group rules.",
+   "advice_b": "No. Ask Thai counsel what Thai law requires of the export, and apply the PDPA to the results once they are held in Singapore.",
+   "law": "Section 26 restricts transfers of personal data to a place outside Singapore. The transferring organisation is the one that transfers the data from Singapore.",
+   "takeaway": "The PDPA's transfer rules face outward.",
+   "note": "Before results go from Singapore to Bangkok, make sure the Bangkok company is bound to comparable protection, for example by contract or group rules. The PDPA restricts transfers to any place outside Singapore ({1}). The duty falls on the organisation that sends the data from here ({2|PDP Regulations 2021 reg 9}). When results come from Bangkok to Singapore, those rules do not govern the move. Ask Thai counsel what Thai law requires of the Bangkok company as exporter. Once the results are held in Singapore, the PDPA applies to the way the Singapore company looks after them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26-",
+     "kind": "act"
+    },
+    {
+     "label": "PDP Regulations 2021 reg 9",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr9-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X001",
+    "X009",
+    "X002"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must not transfer any personal data to a country or territory outside Singapore except in accordance with requirements prescribed under this Act",
+     "from": "pdpa_s26.txt"
+    },
+    {
+     "quote": "means the organisation that transfers the personal data from Singapore to the country or territory outside Singapore",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "is bound by legally enforceable obligations (in accordance with regulation 11) to provide to the transferred personal data a standard of protection that is at least comparable to the protection under the Act",
+     "from": "pdp_regulations_part3.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-bridge-04",
+   "pre": "A Singapore online seller targets French shoppers, so the GDPR applies to it. It sends their orders to a vendor in Taiwan and has met the PDPA through",
+   "a": "a contract naming Taiwan",
+   "b": "the vendor's Global CBPR certificate",
+   "post": ". Is anything more needed for those orders?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A Global CBPR certificate is recognised by EU regulators, while a private contract is not.",
+     "right": false,
+     "why_not": "Certification counts only under a mechanism approved under the GDPR, and this one is not."
+    },
+    {
+     "text": "The seller is in Singapore, so EU transfer rules cannot apply to what it sends to Taiwan.",
+     "right": false,
+     "why_not": "A non-EU company caught by the GDPR must follow its transfer rules as well."
+    },
+    {
+     "text": "Neither step, as it stands, is a GDPR safeguard, and the GDPR applies here too.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Put a GDPR transfer tool in place with the vendor, with EU counsel's help. The EU standard clauses fit only if the vendor's processing is outside the GDPR.",
+   "advice_b": null,
+   "law": "The EDPB says companies caught by article 3(2) must follow the GDPR's transfer rules. A certificate counts only under an approved GDPR mechanism with binding commitments. The 2021 standard clauses are for importers whose processing is outside the GDPR.",
+   "takeaway": "Meeting the PDPA leaves the GDPR question open.",
+   "note": "Put a GDPR transfer tool in place with the vendor as well. The contract or the certificate meets the PDPA only. In the EU regulators' view, a company outside the EU whose sales bring it under the GDPR must follow its transfer rules when it passes the data to a third country ({1|EDPB Guidelines 05/2021, section 2.1}). A certificate helps there only under an approved GDPR mechanism with binding commitments ({2}). The EU standard clauses are one option, but the 2021 set is for importers whose own processing is outside the GDPR ({3|EU standard clauses, art 1(1)}). Take EU advice on whether this vendor's is.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EDPB Guidelines 05/2021, section 2.1",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR art 46(2)(f)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_46",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914) art 1(1)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#art_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X070",
+    "X064",
+    "X074",
+    "X145"
+   ],
+   "support": [
+    {
+     "quote": "when transferring personal data to a controller or processor in the same or another third country",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "an approved certification mechanism pursuant to Article 42 together with binding and enforceable commitments of the controller or processor in the third country",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "to a controller or (sub-)processor whose processing of the data is not subject to that Regulation (data importer)",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "standard data protection clauses adopted by the Commission in accordance with the examination procedure referred to in Article 93(2)",
+     "from": "gdpr_2016_679.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-bridge-05",
+   "pre": "A German manufacturer wants to send staff data to its Singapore sister company under the group's binding corporate rules. Those rules",
+   "a": "were approved by the competent EU data protection authority",
+   "b": "were drafted to meet the PDPA only",
+   "post": ". Can the group rely on them for this transfer?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Group rules never work between sister companies, only between a parent and a subsidiary.",
+     "right": false,
+     "why_not": "They can cover every member of the group concerned."
+    },
+    {
+     "text": "Group rules need no approval anywhere, because a group may regulate its own affairs.",
+     "right": false,
+     "why_not": "That is right under the PDPA, but the GDPR requires approval."
+    },
+    {
+     "text": "For exports from the EU, group rules count only once an EU authority has approved them.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, once you have checked that they cover this company and data, and Singapore law has been assessed.",
+   "advice_b": "No. Use the EU standard clauses, or seek approval of the rules, before the data moves.",
+   "law": "Under the GDPR, binding corporate rules must be approved by the competent supervisory authority. The PDPA regulations say what group rules must contain but do not require approval. The EDPB expects an assessment of destination law for group rules too.",
+   "takeaway": "PDPA group rules are self-made. GDPR group rules need approval.",
+   "note": "Rely on the group rules if the competent EU authority approved them, after checking that they cover your Singapore company and this staff data. In the EU regulators' view, the effect of Singapore law on them still has to be assessed ({2|EDPB Recommendations 01/2020 paras 62 and 63}). If they were written only for the PDPA, do not use them for a transfer out of Germany. The GDPR requires approval by the supervisory authority ({1}), while the PDPA regulations only prescribe what group rules must say ({3}). In that case, sign the EU standard clauses or seek approval first. Your German colleagues should confirm the position with local counsel.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 47(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_47",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Recommendations 01/2020 paras 62 and 63",
+     "url": "https://www.edpb.europa.eu/system/files/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf#page=24",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDP Regulations 2021 reg 11(3)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr11-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X065",
+    "X114",
+    "X006"
+   ],
+   "support": [
+    {
+     "quote": "The competent supervisory authority shall approve binding corporate rules in accordance with the consistency mechanism",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "The reasoning put forward by the Schrems II judgment also applies to other transfer instruments",
+     "from": "edpb_recommendations_01_2020.txt"
+    },
+    {
+     "quote": "the recipients of the transferred personal data to which the binding corporate rules apply",
+     "from": "pdp_regulations_part3.txt"
+    }
+   ]
+  }
+ ]
+}

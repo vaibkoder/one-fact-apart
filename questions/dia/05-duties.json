@@ -1,0 +1,657 @@
+{
+ "topic": "duties",
+ "title": "Security, resilience and incidents",
+ "blurb": "What a licensed provider must do, whose duty it is, and what a code of practice can require.",
+ "questions": [
+  {
+   "id": "dia-duties-01",
+   "pre": "With Part 3 of the Digital Infrastructure Act in force, a licensed co-location provider's main site goes dark for hours. The regulations prescribe such disruptions for reporting. The cause was",
+   "a": "a cyberattack",
+   "b": "a contractor cutting a power cable",
+   "post": ". Must it notify IMDA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every loss of power is treated as a cyberattack until the provider proves otherwise.",
+     "right": false,
+     "why_not": "There is no such presumption; the duty simply covers both kinds of event."
+    },
+    {
+     "text": "The duty covers prescribed service disruptions as well as prescribed cyber incidents.",
+     "right": true
+    },
+    {
+     "text": "The contractor's mistake becomes a cyber incident once customers' servers stop.",
+     "right": false,
+     "why_not": "A cybersecurity incident involves an act without lawful authority on or through a computer."
+    }
+   ],
+   "advice_a": "Yes. Notify IMDA in the prescribed form and manner, and check your other reporting duties and customer contracts at the same time.",
+   "advice_b": null,
+   "law": "Once in force, section 15 will require a major provider licensee to notify IMDA of prescribed cybersecurity incidents and prescribed service delivery disruptions. The regulations that will prescribe them had not been made by 29 December 2026.",
+   "takeaway": "A cut cable can be as reportable as a hack.",
+   "note": "Yes, notify IMDA whichever it was. The Act was not yet in force at the end of 2026, but it will require a licensed major provider to report prescribed cybersecurity incidents and prescribed service delivery disruptions ({1|Digital Infrastructure Act 2026 s 15(d)}). A cut power cable is not a cybersecurity incident, because that means an act without lawful authority on or through a computer ({2|Cybersecurity Act 2018 s 2(1)}). It is still a disruption to your service, and on these facts the regulations cover it. So write one incident plan that starts from the loss of service and leaves the cause until later, and check your customer contracts for shorter deadlines.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 15(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 2(1), cybersecurity incident",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M080",
+    "M081",
+    "M082"
+   ],
+   "support": [
+    {
+     "quote": "notify the Authority, in the prescribed form and manner, of the occurrence of such cybersecurity incident, or service delivery disruption, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means an act or activity carried out without lawful authority on or through a computer or computer system that jeopardises or adversely affects its cybersecurity",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "have the meanings given by section 2(1) of the Cybersecurity Act 2018",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-02",
+   "pre": "With Part 3 in force, a licensed cloud provider has not run a test that IMDA's published code of practice requires. Its engineers say that a code has \"no legislative effect\". IMDA has",
+   "a": "given it no waiver",
+   "b": "waived that clause for it until next year",
+   "post": ". Must it run the test now?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Licensees must comply with an applicable code, except where IMDA has waived it.",
+     "right": true
+    },
+    {
+     "text": "A code binds only after a licensee signs it, and a waiver cancels the signature.",
+     "right": false,
+     "why_not": "There is no signing step; compliance is a duty under the Act."
+    },
+    {
+     "text": "A code has no legislative effect, so the test is owed only under customer contracts, unless IMDA waives them.",
+     "right": false,
+     "why_not": "IMDA cannot waive customer contracts, and the duty to comply comes from the Act."
+    }
+   ],
+   "advice_a": "Yes. Run the test and record why it was missed. If you cannot do it safely, ask IMDA for a waiver before the next one is due.",
+   "advice_b": "Not until the waiver ends. Keep the waiver on file, meet any terms attached to it, and set a date to be ready.",
+   "law": "Once in force, the Act will say that a code of practice has no legislative effect, and also that every licensee must comply with a code that applies to it. IMDA may waive a code or part of it, generally or for a stated time.",
+   "takeaway": "\"No legislative effect\" does not mean optional.",
+   "note": "Unless IMDA has waived the clause, run the test. Your engineers are quoting the Act correctly, which says a code of practice has no legislative effect ({1|Digital Infrastructure Act 2026 s 16(7)}). The next line says every licensee must comply with a code that applies to it ({2|s 16(8)}). The Act was not yet in force at the end of 2026, but MDDI has said IMDA will be able to take enforcement action against licensees that do not comply ({3|MDDI closing speech, para 16}). If IMDA has waived the clause until next year, you need not run the test before then ({4|s 16(9)}). Keep the waiver and prepare for the date it ends.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(8)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 16",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(9)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M083",
+    "M084",
+    "M088",
+    "M085"
+   ],
+   "support": [
+    {
+     "quote": "A code of practice has no legislative effect.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "every licensee must comply with any code of practice that applies to the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "licensees will be required to comply with the Codes and IMDA can take enforcement action if they do not",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "waive the application to a licensee of any code of practice, or any part of it",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-03",
+   "pre": "Part 3 of the Digital Infrastructure Act is in force. IMDA has finished a code of practice on resilience, and has",
+   "a": "sent it to licensees by email as a final draft",
+   "b": "issued it and published the notice of its issue",
+   "post": ". Must a licensee comply with it yet?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An emailed code binds only the licensees that reply to accept it.",
+     "right": false,
+     "why_not": "Acceptance by reply is not part of the process."
+    },
+    {
+     "text": "A code binds licensees only when it is passed by Parliament, and publication shows that this was done.",
+     "right": false,
+     "why_not": "IMDA issues codes; Parliament does not pass them."
+    },
+    {
+     "text": "A code has no effect until the notice of its issue has been published.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not yet. Use the draft to find gaps and cost the work, but do not report against it as if it were binding.",
+   "advice_b": "Yes, from the date it takes effect. Read any transitional dates in it, and ask for a waiver early if you cannot meet a clause.",
+   "law": "Once in force, the Act will give a code of practice no effect until IMDA publishes a notice of its issue. After that, licensees to which it applies must comply unless IMDA waives it.",
+   "takeaway": "Look for the notice before you treat a code as binding.",
+   "note": "If all you have is a final draft sent by email, it does not bind you yet. The Act, which was not in force at the end of 2026, says a code of practice has no effect until the notice of its issue is published ({1|Digital Infrastructure Act 2026 s 16(6)}). Use the time to find the gaps. Once the code is issued and the notice is published, you must comply with it if it applies to you ({2|s 16(8)}). Look for any later start dates in the code itself, and if a clause cannot be met in time, ask IMDA early whether it will waive it ({3|s 16(9)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(8)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 16(9)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M086",
+    "M084",
+    "M085"
+   ],
+   "support": [
+    {
+     "quote": "None of the following has any effect until the notice relating to it is published in accordance with subsection (5)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "every licensee must comply with any code of practice that applies to the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "waive the application to a licensee of any code of practice, or any part of it",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-04",
+   "pre": "Part 3 is in force, and a licensed co-location provider is planning for a security code. One customer keeps its own servers in a rented cage. The provider",
+   "a": "has the passwords and patches those servers under contract",
+   "b": "has no access to those servers at all",
+   "post": ". Should it plan for the code to cover them?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Customers' equipment is always outside the Act, so only a contract could bring it in.",
+     "right": false,
+     "why_not": "The Act is not that clear-cut; the policy statement turns on the operator's control."
+    },
+    {
+     "text": "The stated policy leaves out customer equipment that is beyond the operator's control.",
+     "right": true
+    },
+    {
+     "text": "The code reaches a customer's server only where the provider charges a separate fee for looking after it.",
+     "right": false,
+     "why_not": "The stated policy turns on control, not on what is charged."
+    }
+   ],
+   "advice_a": "Yes. Plan on the basis that they may be covered, because you control them, and write security tasks into the customer contract.",
+   "advice_b": "Probably not, on the stated policy. Check the published code when it arrives, and keep a clear record of where your control ends.",
+   "law": "Security measures will be set by regulations and codes, none issued by 29 December 2026. The Act had not started then. MDDI has said that, for co-location data centres, customer-owned equipment beyond the operator's control will not be covered.",
+   "takeaway": "Know where your control ends, and write it down.",
+   "note": "Plan according to how much control you have. At the end of 2026 the Act was not yet in force and the security measures were still to be prescribed ({1|Digital Infrastructure Act 2026 s 15}). MDDI has said that, for co-location, customers' equipment beyond the operator's control will not be covered ({2|MDDI consultation outcome, 8 Sep 2026}). If you cannot reach the servers in the cage, that statement fits you. If you hold the passwords and patch them, it does not, so assume they may be covered. That is policy and not law, and the point is not settled until the code is published. Record in each contract who does what.",
+   "position": "cautious",
+   "open_note": "How far a provider's security duties reach into customer equipment will be set by regulations and codes that have not been issued. The only guide is a policy statement.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 15",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI consultation outcome (8 Sep 2026)",
+     "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M078",
+    "M090",
+    "M089"
+   ],
+   "support": [
+    {
+     "quote": "implement such processes and measures to ensure the security (including the physical security and cybersecurity) of the service, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for Co-Location DCs, customer-owned equipment beyond the DC operator’s control will not be covered",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "We also intend to have separate Codes of Practice for the security and resilience of Cloud DCs versus Co-Location DCs",
+     "from": "mddi_outcome.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-05",
+   "pre": "With Part 3 in force, a licensed cloud provider suffers a prescribed cybersecurity incident and reports it to IMDA. Users in Singapore may be affected. On telling those users, IMDA",
+   "a": "has issued a written direction to notify them",
+   "b": "has said nothing",
+   "post": ". Does the Digital Infrastructure Act require it to notify them?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only IMDA may speak to users, so a licensee needs a direction before it may tell them anything.",
+     "right": false,
+     "why_not": "The Act does not stop a licensee from telling its users without a direction."
+    },
+    {
+     "text": "Users must be told only if they ask, and a direction is how IMDA passes on their requests.",
+     "right": false,
+     "why_not": "The Act says nothing about requests from users; IMDA may give a direction without one."
+    },
+    {
+     "text": "The Act lets IMDA direct a licensee to notify users, and has no general duty to do so.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Tell the affected users what the direction requires, by its deadline, and keep proof that you did.",
+   "advice_b": "Not under this Act. Check your contracts, data protection duties and any code, and decide whether to tell users anyway.",
+   "law": "Once in force, the Act will let IMDA direct a licensee in writing to notify affected users in Singapore of measures they can take. MDDI has said it could explore adding notification requirements in regulations or codes, if necessary.",
+   "takeaway": "Reporting to the regulator does not settle what you tell users.",
+   "note": "If IMDA has directed you in writing, yes. The Act, not yet in force at the end of 2026, lets IMDA direct a licensee to notify users in Singapore who are or may be affected of the steps they can take ({1|Digital Infrastructure Act 2026 s 17(3)}). If IMDA has said nothing, this Act does not itself oblige you to tell them, although MDDI has said it could explore such duties in regulations or codes, if necessary ({2|MDDI closing speech, para 119}). That is not the end of the matter. Your contracts and data protection duties may require notice, and telling users early is often wise.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 17(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 119",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M091",
+    "M092"
+   ],
+   "support": [
+    {
+     "quote": "direct a licensee in writing to notify its users in Singapore, who are affected or may potentially be affected by a prescribed cybersecurity threat or cybersecurity incident",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "we could explore including such user notification requirements in subsequent regulations or Codes of Practice, if necessary",
+     "from": "mddi_closing.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-06",
+   "pre": "With Part 3 in force, a serious and imminent threat to a major cloud service endangers the economy. The Minister's certificate directs a software company to hand over technical information. The company",
+   "a": "holds a major provider licence",
+   "b": "holds no licence under the Act",
+   "post": ". Must it comply?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Minister may direct any person or organisation named in the certificate.",
+     "right": true
+    },
+    {
+     "text": "The company must comply only if it supplies software to the affected service under contract.",
+     "right": false,
+     "why_not": "The power does not depend on a contract with the affected provider."
+    },
+    {
+     "text": "Receiving the certificate makes the company a licensee, and licensees must comply.",
+     "right": false,
+     "why_not": "The certificate does not grant a licence, and the power is not limited to licensees."
+    }
+   ],
+   "advice_a": "Yes. Comply within the time given, protect legally privileged material, and get advice the same day.",
+   "advice_b": null,
+   "law": "Once in force, section 18 will let the Minister, in a serious and imminent threat of the listed kinds, direct any person or organisation named in a certificate. Failing to comply without reasonable excuse will be an offence.",
+   "takeaway": "Emergency directions can reach companies with no licence.",
+   "note": "Yes, whether or not you hold a licence. The Act was not yet in force at the end of 2026, but in a serious and imminent threat to a major service it will let the Minister direct any person or organisation named in a certificate to take measures or give information ({1|Digital Infrastructure Act 2026 s 18(1)}). Being an unlicensed supplier is no answer, and failing to comply without reasonable excuse is an offence. Such a direction gives no right to information protected by legal privilege ({2|s 18(3)}), so separate that material before you hand anything over. Decide now who in the company would receive a direction outside office hours.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 18(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 18(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M093",
+    "M094",
+    "M214"
+   ],
+   "support": [
+    {
+     "quote": "authorise or direct any person or organisation specified in the certificate",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "does not confer any right to the production of, or of access to, information subject to legal privilege",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "fails to take any measure or comply with any requirement directed by the Minister under subsection (1) shall be guilty of an offence",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-07",
+   "pre": "With Part 3 in force, a company receives a Minister's certificate in a serious and imminent threat to a major cloud service. It is told to hand over documents. Some of them are",
+   "a": "covered by legal privilege",
+   "b": "covered by a customer's confidentiality clause",
+   "post": ". Can it hold those documents back?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Privilege and confidentiality both yield, but privileged papers may be handed over a week later.",
+     "right": false,
+     "why_not": "The Act does not set a later date for privileged papers; it gives no right to them."
+    },
+    {
+     "text": "The Act protects legal privilege here, and overrides duties of confidence in contracts.",
+     "right": true
+    },
+    {
+     "text": "A customer's clause protects documents only if the customer is itself named in the certificate.",
+     "right": false,
+     "why_not": "The clause is overridden whoever is named."
+    }
+   ],
+   "advice_a": "Yes. Hold back the privileged documents, say that you are doing so and why, and hand over the rest on time.",
+   "advice_b": "No. The clause is not a ground to refuse. Hand them over, and tell the customer if the direction allows it.",
+   "law": "Once in force, a measure under section 18 will have effect despite any duty of confidence under law, contract or professional rules. It gives no right to information that is subject to legal privilege.",
+   "takeaway": "In an emergency, privilege survives and confidentiality clauses do not.",
+   "note": "Sort the documents into two piles. Under the Act, not yet in force at the end of 2026, an emergency direction gives no right to information that is subject to legal privilege ({1|Digital Infrastructure Act 2026 s 18(3)}). You can hold that back, but say so openly and list what you are withholding. A customer's confidentiality clause is different. The direction has effect despite any restriction in a contract ({2|s 18(3)(b)}), so the clause is not a reason to refuse. Hand those documents over on time, and tell the customer if you are allowed to. It is sensible to add wording to new contracts now that recognises disclosure required by law.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 18(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 18(3)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M094",
+    "M095",
+    "M093"
+   ],
+   "support": [
+    {
+     "quote": "does not confer any right to the production of, or of access to, information subject to legal privilege",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "has effect despite any obligation or limitation imposed or right, privilege or immunity conferred by or under any law, contract or rules of professional conduct",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "authorise or direct any person or organisation specified in the certificate",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-08",
+   "pre": "Both Parts of the Digital Infrastructure Act are in force. A co-location operator holds every licence it needs for its one site in Singapore, which serves hundreds of businesses. The site's critical IT load is",
+   "a": "8 MW",
+   "b": "12 MW",
+   "post": ". Do the Act's security and business continuity duties for major services apply to it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The duties apply at either size, but only a site above 10 MW must report how it meets them.",
+     "right": false,
+     "why_not": "Below the major threshold, those duties do not apply at all."
+    },
+    {
+     "text": "They apply once a site needs a DC licence, and only sites above 10 MW need one.",
+     "right": false,
+     "why_not": "A DC licence is needed from 3 MW."
+    },
+    {
+     "text": "Those duties fall on major provider licensees, and a data centre service can be major only from 10 MW.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not under Part 3. Meet the DC licence's own duties, use IMDA's guidelines as good practice, and check what your customers' contracts promise.",
+   "advice_b": "Yes. Put in place the prescribed security, continuity and recovery measures, on top of the DC licence duties.",
+   "law": "Once in force, section 15 will impose the prescribed security, continuity and recovery duties on major provider licensees. A data centre service is major where the load is at least 10 MW and its loss is likely to disrupt many businesses. The DC licence, from 3 MW, carries sustainability and reporting duties.",
+   "takeaway": "Sustainability duties start at 3 MW; security duties start at 10 MW.",
+   "note": "At 8 MW, no. The Act was not yet in force at the end of 2026, but its security and continuity duties fall on holders of a major provider licence ({1|Digital Infrastructure Act 2026 s 15}), and a data centre service can be major only from 10 MW ({2|Sch para 3}). Your DC licence brings energy efficiency requirements instead ({3|s 35(a)}). IMDA's voluntary guidelines are still a good guide, and your customers may demand more. At 12 MW with hundreds of businesses relying on you, expect both sets to apply. If you plan to expand past 10 MW, build to the higher standard from the start.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 15",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 35(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M078",
+    "M017",
+    "M097",
+    "M079",
+    "M040"
+   ],
+   "support": [
+    {
+     "quote": "implement such processes and measures to ensure the security (including the physical security and cybersecurity) of the service, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means a data centre facility service delivered in a data centre which carries a critical IT load of at least 10 megawatts (MW)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "complies with such minimum facility‑level energy efficiency requirements applicable to the data centre, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "implement such business continuity and disaster recovery plans to ensure timely resumption of the service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-09",
+   "pre": "With Part 3 in force, a licensed cloud provider has a disruption of a kind the regulations prescribe for reporting. During it,",
+   "a": "dozens of customers complained",
+   "b": "no customer noticed or complained",
+   "post": ". Must it notify IMDA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Silence from customers shows the backup worked, but IMDA must still be told of every use of a backup.",
+     "right": false,
+     "why_not": "The duty is not about using a backup; it is about prescribed incidents and disruptions."
+    },
+    {
+     "text": "The trigger is what the regulations prescribe, not whether customers noticed.",
+     "right": true
+    },
+    {
+     "text": "Every interruption is reportable, so there is no need to check the regulations or the complaints.",
+     "right": false,
+     "why_not": "Only prescribed incidents and disruptions must be notified."
+    }
+   ],
+   "advice_a": "Yes. Notify IMDA in the prescribed form and manner, and record how the disruption was found and handled.",
+   "advice_b": null,
+   "law": "Once in force, section 15 will require a major provider licensee to notify IMDA of prescribed cybersecurity incidents and prescribed service delivery disruptions. The Act does not mention complaints. The regulations had not been made by 29 December 2026.",
+   "takeaway": "Test the event against the regulations, not against the complaints log.",
+   "note": "Yes. Under the Act, which was not yet in force at the end of 2026, a licensed major provider must notify IMDA of the incidents and service disruptions that regulations prescribe ({1|Digital Infrastructure Act 2026 s 15(d)}). On these facts yours is one of them. Whether customers complained is not part of that test, though it may matter to how you handle them. When the regulations are published, turn each trigger into something your monitoring can detect, such as a length of time or a number of users. If your team waits for complaints, it will miss the quiet incidents and lose time on the loud ones.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 15(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M080",
+    "M078"
+   ],
+   "support": [
+    {
+     "quote": "notify the Authority, in the prescribed form and manner, of the occurrence of such cybersecurity incident, or service delivery disruption, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "implement such processes and measures to ensure the security (including the physical security and cybersecurity) of the service, as may be prescribed",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-duties-10",
+   "pre": "With Part 3 in force, a company holds a major provider licence for a cloud service used by thousands of businesses in Singapore. The engineers who run the service are in",
+   "a": "Singapore",
+   "b": "Dublin, under Irish security rules",
+   "post": ". Must the service meet the Act's security and resilience requirements?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A licensed service must meet them only for the hours when its users in Singapore are awake.",
+     "right": false,
+     "why_not": "The duties attach to the service, with no limit by time of day."
+    },
+    {
+     "text": "Overseas security rules count as compliance only if the Minister has approved them in the Schedule.",
+     "right": false,
+     "why_not": "The Schedule lists services and thresholds; it has no list of approved foreign rules."
+    },
+    {
+     "text": "The duties follow the licence, wherever the service is run from.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Map the Act's requirements against what the operations team already does, and close any gaps now.",
+   "advice_b": null,
+   "law": "Once in force, Part 3 will apply to a major service provided to users in Singapore from within or outside Singapore, and section 15 will bind every licensee. MDDI has said overseas providers are held to the same requirements as local ones.",
+   "takeaway": "Run it from anywhere; the Singapore duties come with it.",
+   "note": "Yes. The Act was not yet in force at the end of 2026, but Part 3 will cover a major service provided to users in Singapore from within or outside the country ({1|Digital Infrastructure Act 2026 s 3(1)(a)}), and every major licensee must take the prescribed security and continuity measures ({2|s 15}). MDDI has said that licensed overseas providers are held to the same requirements as local ones ({3|MDDI closing speech, para 135}). Following Irish rules does not replace the Singapore requirements. Compare the two sets when the regulations are published, and make sure the team in Dublin knows whom to call in Singapore during an incident.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 3(1)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 15",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 135",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M016",
+    "M078",
+    "M096",
+    "M079"
+   ],
+   "support": [
+    {
+     "quote": "provides the service, whether from within or outside Singapore, to users in Singapore, as described in section 7",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "implement such processes and measures to ensure the security (including the physical security and cybersecurity) of the service, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "therefore held to the same security and resilience requirements as local ones",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "implement such business continuity and disaster recovery plans to ensure timely resumption of the service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

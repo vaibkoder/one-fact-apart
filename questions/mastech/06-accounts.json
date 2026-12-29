@@ -1,0 +1,486 @@
+{
+ "topic": "accounts",
+ "title": "Administrators and log-ins",
+ "blurb": "Where multi-factor authentication is mandatory, expected, or not required.",
+ "questions": [
+  {
+   "id": "mastech-accounts-01",
+   "pre": "A finance company's system administrator logs in with a password alone, from the office network. The account has full privileges over a system that is",
+   "a": "critical",
+   "b": "not critical",
+   "post": ". Does this breach MAS's Cyber Hygiene Notice?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Critical systems may be managed only from a secure room, not from the office network.",
+     "right": false,
+     "why_not": "The notice has no rule about the room. It requires multi-factor authentication."
+    },
+    {
+     "text": "For administrative accounts, the notice makes multi-factor authentication mandatory on critical systems.",
+     "right": true
+    },
+    {
+     "text": "The notice covers critical systems only, so nothing in it applies to the other account.",
+     "right": false,
+     "why_not": "Many of its measures cover every system, including the duty to secure administrative accounts."
+    }
+   ],
+   "advice_a": "Tell it yes. Add multi-factor authentication to every administrative account on the critical system now.",
+   "advice_b": "Tell it that this rule is not breached. It should still plan to add a second factor, because the account must be secured, and MAS's Guidelines expect one for sensitive functions, which could include using administrative accounts.",
+   "law": "Notice FSM-N10 requires multi-factor authentication for all administrative accounts on critical systems, and requires every administrative account to be secured. The Technology Risk Management Guidelines say it should be used for sensitive system functions, which could include using administrative accounts.",
+   "takeaway": "Administrators need a second factor by law on critical systems, and usually by guidance elsewhere.",
+   "note": "It turns on whether the system is critical. If it is, a password alone is a breach, because every administrative account on a critical system must have multi-factor authentication ({1|Notice FSM-N10 para 4.6(a)}). Add it now. If the system is not critical, that rule is not breached, but every administrative account must still be secured ({2|para 4.1}). MAS's guidelines also expect multi-factor authentication for sensitive system functions ({3|Technology Risk Management Guidelines para 9.1.5}), which could include using administrative accounts ({4|footnote 18}). So plan to add it there too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N10 (Cyber Hygiene, finance companies) para 4.6(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n10/mas-notice-fsm-n10.pdf#page=4",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N10 (Cyber Hygiene, finance companies) para 4.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n10/mas-notice-fsm-n10.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 9.1.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=34",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 9.1.1, footnote 18",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=33",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T095",
+    "T082",
+    "T143",
+    "T155"
+   ],
+   "support": [
+    {
+     "quote": "all administrative accounts in respect of any operating system, database, application, security appliance or network device that is a critical system;",
+     "from": "ch_fsm_n10.txt"
+    },
+    {
+     "quote": "is secured to prevent any unauthorised access to or use of such account.",
+     "from": "ch_fsm_n10.txt"
+    },
+    {
+     "quote": "should be implemented for users with access to sensitive system functions to safeguard the systems and data from unauthorised access.",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "This could include system functions that are of a sensitive nature, such as system initialisation, PIN generation, creation of cryptographic keys and the use of administrative accounts.",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-accounts-02",
+   "pre": "A licensed fund manager's staff open customer files with a password alone. The system is not critical, and the accounts are ordinary user accounts. Staff open the files",
+   "a": "only on the office's internal network",
+   "b": "through the internet when working from home",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Home computers are outside the manager's control, so only staff at home need a stronger log-in.",
+     "right": false,
+     "why_not": "The rule turns on access through the internet, not on whose computer it is."
+    },
+    {
+     "text": "The rule is about remote working, so any log-in from outside the office needs a second factor.",
+     "right": false,
+     "why_not": "The rule turns on reaching customer information through the internet, not on remote working."
+    },
+    {
+     "text": "Reaching customer information through the internet makes multi-factor authentication mandatory on any system.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that the notice does not require multi-factor authentication for this access. It must still have controls that protect customer information.",
+   "advice_b": "Tell it to require multi-factor authentication before staff can reach the files from home. It can be applied at the remote access gateway or in the application.",
+   "law": "Notice FSM-N22 requires multi-factor authentication for all accounts on any system used to access customer information through the internet. Notice FSM-N21 separately requires IT controls to protect customer information.",
+   "takeaway": "Customer information over the internet needs a second factor, even on a minor system.",
+   "note": "What matters is the route your staff take to the files. If they reach customer information through the internet, all accounts on any system used for that access must have multi-factor authentication, critical or not ({1|Notice FSM-N22 para 4.6(b)}). MAS said in 2019, of the earlier notice, that you decide where to apply it, such as the remote access server ({3|MAS 2019 response para 10.5}). If they open the files only on the office's internal network, that rule does not apply. You must still have IT controls that protect customer information from unauthorised access ({2|Notice FSM-N21 para 9}), so check that a password alone is enough.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N22 (Cyber Hygiene, capital markets) para 4.6(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n22/notice-fsm-n22_20-aug-2024-1.pdf#page=5",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 10.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=12",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T099",
+    "T031",
+    "T154"
+   ],
+   "support": [
+    {
+     "quote": "all accounts on any system used by the relevant entity to access customer information through the internet.",
+     "from": "ch_fsm_n22.txt"
+    },
+    {
+     "quote": "A specified financial institution must implement IT controls to protect customer information from unauthorised access or disclosure.",
+     "from": "trm_fsm_n21.txt"
+    },
+    {
+     "quote": "For accessing customer information over the internet, relevant entities should determine how to implement MFA e.g. at the VPN server or at the application to authenticate the users.",
+     "from": "response_cyber_hygiene_2019.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-accounts-03",
+   "pre": "An account with full privileges on a payment institution's critical system has no multi-factor authentication. The account is used by",
+   "a": "one of the institution's engineers",
+   "b": "the operating system, to run its services",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The rule is for accounts that people log in to, not for service accounts.",
+     "right": true
+    },
+    {
+     "text": "A service account can do no harm, because there is no person behind it.",
+     "right": false,
+     "why_not": "It can be misused, so MAS's Guidelines expect it to be managed and monitored."
+    },
+    {
+     "text": "A service account has no password, so there is nothing for a second factor to add to.",
+     "right": false,
+     "why_not": "That is not the reason. The notice defines an administrative account as a user account."
+    }
+   ],
+   "advice_a": "Tell it to add multi-factor authentication to the account now. The notice requires it.",
+   "advice_b": "Tell it that the notice does not require multi-factor authentication for this account. MAS's Guidelines still expect it to manage and monitor the account for suspicious activity.",
+   "law": "Notice FSM-N14 requires multi-factor authentication for all administrative accounts on critical systems, meaning user accounts with full privileges. MAS said in 2019, of the earlier notice, that service and system accounts were excluded. Its Guidelines expect them to be managed and monitored.",
+   "takeaway": "People need a second factor. Service accounts need watching.",
+   "note": "Who or what uses the account decides this. If an engineer logs in to it, it is an administrative account on a critical system, and multi-factor authentication is mandatory ({1|Notice FSM-N14 para 4.6(a)}). If only the operating system uses it, it is not a user account as the notice requires ({2|para 2.1}), and MAS said in 2019 of the earlier notice that service and system accounts were excluded ({3|MAS 2019 response para 5.3}). Even so, MAS's guidelines say that you should manage and monitor such accounts for suspicious use ({4|Technology Risk Management Guidelines para 9.2.2}). Check also that no engineer can log in with it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N14 (Cyber Hygiene, payment services licensees) para 4.6(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n14/mas-notice-fsm-n14.pdf#page=4",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N14 (Cyber Hygiene, payment services licensees) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n14/mas-notice-fsm-n14.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 5.3",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 9.2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=35",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T098",
+    "T159",
+    "T105",
+    "T106"
+   ],
+   "support": [
+    {
+     "quote": "all administrative accounts in respect of any operating system, database, application, security appliance or network device that is a critical system;",
+     "from": "ch_fsm_n14.txt"
+    },
+    {
+     "quote": "means any user account, that has full privileges and unrestricted access",
+     "from": "ch_fsm_n14.txt"
+    },
+    {
+     "quote": "such as service accounts or system accounts, used by operating systems to run services are excluded from the Notice.",
+     "from": "response_cyber_hygiene_2019.txt"
+    },
+    {
+     "quote": "The FI should establish a process to manage and monitor the use of system and service accounts for suspicious or unauthorised activities.",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-accounts-04",
+   "pre": "An insurance broker protects the administrative accounts on its critical system with two log-in steps. After a password, the user must give",
+   "a": "the answer to a secret question",
+   "b": "a code from a hardware token",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The second step must use a device that the broker has issued to the user.",
+     "right": false,
+     "why_not": "The factors must be independent. The notice does not ask for a device from the broker."
+    },
+    {
+     "text": "Two secrets that the user knows do not make two independent factors.",
+     "right": true
+    },
+    {
+     "text": "A secret answer is weaker than a password, while a code is stronger than one.",
+     "right": false,
+     "why_not": "Strength is not the test. The factors must be unique and independent."
+    }
+   ],
+   "advice_a": "Tell it to replace the secret question with a second kind of factor, such as a token or a fingerprint. As it stands, the log-in does not meet the notice.",
+   "advice_b": "Tell it that this meets the notice. Make sure that every administrative account on the critical system uses it.",
+   "law": "Notice FSM-N20 requires multi-factor authentication for administrative accounts on critical systems. It means two or more factors, such as something the user knows, has or is. MAS said in 2019, of the earlier notice, that they must be unique and independent.",
+   "takeaway": "Two passwords are still one factor.",
+   "note": "Look at the kinds of proof, not the number of steps. Administrative accounts on a critical system need multi-factor authentication ({1|Notice FSM-N20 para 4.6(a)}). That means two or more factors, such as something the user knows, something the user has or something the user is ({2|para 2.1}), and MAS said in 2019, of the earlier notice, that they must be unique and independent ({3|MAS 2019 response para 10.7}). A password and a secret answer are both things the user knows, so replace the secret answer. A password with a code from a hardware token is something known and something held, which meets the rule.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N20 (Cyber Hygiene, insurance brokers) para 4.6(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n20/mas-notice-fsm-n20-2.pdf#page=4",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N20 (Cyber Hygiene, insurance brokers) para 2.1, multi-factor authentication",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n20/mas-notice-fsm-n20-2.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 10.7",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T102",
+    "T101",
+    "T103"
+   ],
+   "support": [
+    {
+     "quote": "all administrative accounts in respect of any operating system, database, application, security appliance or network device that is a critical system;",
+     "from": "ch_fsm_n20.txt"
+    },
+    {
+     "quote": "means the use of two or more factors to verify an account holder’s claimed identity.",
+     "from": "ch_fsm_n20.txt"
+    },
+    {
+     "quote": "To fulfil the MFA requirement, two or more unique and independent authentication factors must be implemented.",
+     "from": "response_cyber_hygiene_2019.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-accounts-05",
+   "pre": "A bank's administrators manage a critical system using a password alone. Their accounts can be reached",
+   "a": "from the internet",
+   "b": "only from the bank's internal network",
+   "post": ". Must the bank add a second factor?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every account on a critical system needs a second factor, including those of ordinary users.",
+     "right": false,
+     "why_not": "This rule is for administrative accounts."
+    },
+    {
+     "text": "A password alone is not allowed for any system that a bank runs.",
+     "right": false,
+     "why_not": "The notice requires a second factor only in the cases that it names."
+    },
+    {
+     "text": "The rule for administrators of critical systems applies on every route, internal ones included.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes. Every administrative account on a critical system must have multi-factor authentication, whichever network it is reached from.",
+   "advice_b": null,
+   "law": "Notice FSM-N06 requires multi-factor authentication for all administrative accounts on critical systems. MAS's FAQ says that this holds even where access is restricted to the internal network, because passwords can be compromised from inside.",
+   "takeaway": "An internal network is not a second factor.",
+   "note": "Yes, add it whichever way the accounts are reached. The notice requires multi-factor authentication for all administrative accounts on a critical system ({1|Notice FSM-N06 para 4.6(a)}), and it does not mention how the administrator connects. MAS was asked about accounts limited to the internal network and did not accept that as a reason to do without. Its answer was that a password can be compromised by an insider, or by an intruder who has already gained a foothold inside ({2|MAS FAQ, A7}). The rule that mentions the internet is a different one, about access to customer information. Do not read that limit into this rule.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N06 (Cyber Hygiene, banks) para 4.6(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n06/mas-notice-fsm-n06.pdf#page=4",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Cyber Hygiene Notice, A7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-cyber-hygiene/faq---notice-on-cyber-hygiene.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T096",
+    "T104"
+   ],
+   "support": [
+    {
+     "quote": "all administrative accounts in respect of any operating system, database, application, security appliance or network device that is a critical system;",
+     "from": "ch_fsm_n06.txt"
+    },
+    {
+     "quote": "Passwords can be compromised by an insider or an external intruder who had gained a foothold in the internal network.",
+     "from": "faq_cyber_hygiene.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-accounts-06",
+   "pre": "An insurer is launching a portal on the public internet that shows customers' policy details. It asks whether to build in multi-factor authentication. The log-ins are for",
+   "a": "its own staff",
+   "b": "its customers",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "It is required by the notice for staff and expected by the Guidelines for customers, so build it in.",
+     "right": true
+    },
+    {
+     "text": "Customers' log-ins are also accounts on the insurer's system, so the notice covers both.",
+     "right": false,
+     "why_not": "MAS said in 2019, of the earlier notice, that customers' own accounts were outside it."
+    },
+    {
+     "text": "Any website that shows personal details must by law have multi-factor authentication.",
+     "right": false,
+     "why_not": "The notice covers certain accounts of the institution, not every website."
+    }
+   ],
+   "advice_a": "Tell it yes. For staff who reach customer information through the internet it is a legal requirement. For customers logging in, it is what MAS's Guidelines expect.",
+   "advice_b": null,
+   "law": "Notice FSM-N04 requires multi-factor authentication for accounts used to access customer information through the internet. MAS said in 2019 that customers' own accounts were outside the earlier notice. The Technology Risk Management Guidelines say it should be deployed at login for online financial services.",
+   "takeaway": "Must for staff, should for customers. Build it in for both.",
+   "note": "Yes, build it in, whoever the log-ins are for. If your staff will use the portal to reach customer information through the internet, multi-factor authentication is a legal requirement ({1|Notice FSM-N04 para 4.6(b)}). If your customers will use it, MAS said in 2019 that their own accounts were outside the earlier notice ({2|MAS 2019 response para 10.4}). But MAS's guidelines say that multi-factor authentication should be deployed at login for online financial services ({3|Technology Risk Management Guidelines para 14.2.1}), which include insurance ({4|para 14.1.1}). The source of the rule is different, but the design is the same.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N04 (Cyber Hygiene, insurers and insurance agents) para 4.6(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n04/mas-notice-fsm-n04.pdf#page=4",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 10.4",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 14.2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=50",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 14.1.1",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=49",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T100",
+    "T107",
+    "T108",
+    "T160"
+   ],
+   "support": [
+    {
+     "quote": "all accounts on any system used by the relevant entity to access customer information through the internet.",
+     "from": "ch_fsm_n04.txt"
+    },
+    {
+     "quote": "User accounts held or used by the relevant entities’ customers, such as internet or online banking, are not in the scope of the Notice.",
+     "from": "response_cyber_hygiene_2019.txt"
+    },
+    {
+     "quote": "Multi-factor authentication should be deployed at login for online financial services to secure the customer authentication process.",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "Online financial services include banking, trading, insurance, or other financial",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-accounts-07",
+   "pre": "A card issuer's critical system has administrative accounts without multi-factor authentication. The system is",
+   "a": "a modern platform with the feature built in",
+   "b": "a legacy platform without the feature",
+   "post": ". Can the accounts be left as they are?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every administrative account on every system needs a second factor, so the platform makes no difference.",
+     "right": false,
+     "why_not": "The rule for administrative accounts covers critical systems, not every system."
+    },
+    {
+     "text": "An old system that lacks the feature still needs it, for example through a third-party tool.",
+     "right": true
+    },
+    {
+     "text": "A second factor is required only where a platform can support it, and with outside tools every platform can.",
+     "right": false,
+     "why_not": "The duty has no such condition. It applies to every administrative account on a critical system."
+    }
+   ],
+   "advice_a": "Tell it no. Put multi-factor authentication in front of every administrative account on the system. If it is not built in, use a third-party application or appliance.",
+   "advice_b": null,
+   "law": "Notice FSM-N08 requires multi-factor authentication for all administrative accounts on critical systems. In 2019 MAS recognised the difficulty with legacy systems under the earlier notice, and said that a third-party application or appliance could control access to them.",
+   "takeaway": "Old systems get a tool in front of them, not an exemption.",
+   "note": "No, neither system can stay as it is. Multi-factor authentication is mandatory for every administrative account on a critical system ({1|Notice FSM-N08 para 4.6(a)}), and that paragraph has no exception for old technology. On a modern platform, switch the feature on. On a legacy platform it can be harder, as MAS recognised in 2019 under the earlier notice, but its answer was that you could use a third-party application or appliance to add it at the point of access ({2|MAS 2019 response para 10.11}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N08 (Cyber Hygiene, card issuers) para 4.6(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n08/mas-notices-fsm-n08.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 10.11",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T097",
+    "T109"
+   ],
+   "support": [
+    {
+     "quote": "all administrative accounts in respect of any operating system, database, application, security appliance or network device that is a critical system;",
+     "from": "ch_fsm_n08.txt"
+    },
+    {
+     "quote": "Relevant entities could utilise a third-party software application or appliance to implement MFA to control access to their legacy systems.",
+     "from": "response_cyber_hygiene_2019.txt"
+    }
+   ]
+  }
+ ]
+}

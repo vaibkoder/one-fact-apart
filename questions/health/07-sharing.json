@@ -1,0 +1,506 @@
+{
+ "topic": "sharing",
+ "title": "Sharing outside the NEHR",
+ "blurb": "Outreach, referrals, research and messages to patients: what the new sharing rules will allow, and what the PDPA and licensing rules already require.",
+ "questions": [
+  {
+   "id": "health-sharing-01",
+   "pre": "A public hospital and the Agency for Integrated Care (AIC) have signed a data sharing agreement under the new Act. AIC now asks for patients' contact details for Healthier SG outreach, without the patients' consent. The Act's sharing rules",
+   "a": "have not started",
+   "b": "have started",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Once started, the Act removes the need for consent, except for patients under 21.",
+     "right": false,
+     "why_not": "The sharing rules make no such exception for age."
+    },
+    {
+     "text": "Once started, the Act lets AIC collect the details from any provider, listed or not.",
+     "right": false,
+     "why_not": "Only listed bodies may share, and only under a written agreement."
+    },
+    {
+     "text": "The Act removes the need for consent only once its sharing rules are in force.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not rely on the Act yet. Get consent or identify another legal basis, and check your duty to keep patient records confidential.",
+   "advice_b": "Go ahead, through the staff the agreement authorises, with no more than the outreach needs.",
+   "law": "No start date yet: once in force, the sharing rules allow listed bodies to share listed information for listed uses under a written agreement, without consent. In force now: disclosure of personal data needs consent or another legal basis, and patient health records must be kept confidential.",
+   "takeaway": "Until the sharing rules start, find another basis.",
+   "note": "Check whether the sharing rules have started before you rely on them. Once they do, you may share with AIC for listed outreach, on its request under your agreement ({1|Health Information Act s 53(1)}), and the patients' consent will not be needed ({2|the Act s 50(1)}). They were not among the parts that start on 4 January 2027 ({3|commencement notification para 2}), so for now the agreement alone gives you nothing. Until they start, you need consent or another legal basis under the PDPA ({4|PDPA s 13}), and you must keep patient health records confidential ({5|Healthcare Services (General) Regulations reg 38(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 53(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr53-#pr53-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 50(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr50-#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "HIA Commencement Notification 2026 (S 958) para 2",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S958-2026/Published/20261228?DocDate=20261228",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 13",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 38(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr38-#pr38-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H157",
+    "H053",
+    "H156",
+    "H122",
+    "H112"
+   ],
+   "support": [
+    {
+     "quote": "B makes a data request to A pursuant to a data sharing agreement",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "the consent of an individual (P) is not required for the disclosure by a discloser of relevant information about P to a recipient in accordance with this Part.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "come into operation on 4 January 2027: (a) Parts 1, 6, 7 and 8; (b) Part 2, except sections 12 to 15 and 44(1); (c) Part 9, except sections 98, 101(3)(c), 102, 103 and 113;",
+     "from": "hia_commencement_s958.txt"
+    },
+    {
+     "quote": "the collection, use or disclosure (as the case may be) without the individual’s consent is required or authorised under this Act or any other written law.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "A licensee must keep every patient health record confidential and ensure that — (a) the confidentiality, integrity and security of every patient health record is maintained at all times",
+     "from": "hcs_general_regs_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-sharing-02",
+   "pre": "Once the Act's sharing rules start, a provider wants to rely on them to send AIC a list of its patients for Healthier SG outreach, without consent. The provider is",
+   "a": "a public hospital",
+   "b": "a private GP chain in the Healthier SG programme",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act covers private clinics only for patients over sixty years old.",
+     "right": false,
+     "why_not": "Age matters to a different listed use. Private clinics are not listed as senders."
+    },
+    {
+     "text": "The Act lists who may share, and private clinics are not on the list.",
+     "right": true
+    },
+    {
+     "text": "The Act covers every Healthier SG provider, but private ones need MOH's written approval.",
+     "right": false,
+     "why_not": "There is no approval route in these rules. The list decides."
+    }
+   ],
+   "advice_a": "Sign a data sharing agreement with AIC first. Then send, on AIC's request, only what the listed use needs.",
+   "advice_b": "Do not rely on these rules. Ask patients for consent or find another legal basis under the PDPA, and respect your confidentiality duties.",
+   "law": "No start date yet: only bodies listed opposite each other in the Fourth Schedule may share for a listed use. For patient outreach to AIC, these are public healthcare institutions, their three cluster headquarters and public agencies. Other lawful sharing is not restricted.",
+   "takeaway": "Check the list of senders before you count on the exception from consent.",
+   "note": "Being part of Healthier SG does not put a private clinic on the list. The Act lets a body share without consent only if it is listed opposite the recipient for that use ({1|Health Information Act s 51(1)}). A public hospital is a public healthcare institution ({2|the Act, Fourth Schedule, Part 2}), so it may share with AIC for this outreach once the rules start ({3|the Act, Fourth Schedule, Part 1, item 1}) and AIC asks under a written agreement. A private GP chain is not listed. It can still share in other lawful ways, which these rules do not restrict ({4|the Act s 48(2)}), such as with consent under the PDPA ({5|PDPA s 13}). These rules have no start date yet.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 51(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr51-#pr51-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026, Fourth Schedule, Part 2",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=Sc4-#Sc4-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026, Fourth Schedule, Part 1, item 1",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=Sc4-#Sc4-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 48(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr48-#pr48-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 13",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H054",
+    "H062",
+    "H061",
+    "H052",
+    "H122"
+   ],
+   "support": [
+    {
+     "quote": "is a person that is specified (by name or description), or belongs to a class of persons that is specified, in the first column of Part 1 of the Fourth Schedule opposite B and that use case",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "is or is controlled by a cluster HQ or its subsidiary; and (b) is licensed under the Healthcare Services Act 2020 to provide any licensable healthcare service.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "contacting and engaging the individuals mentioned in paragraph (a), as part of the Healthier SG programme or the Age Well SG programme established by the Government",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "This Part does not prevent or restrict the disclosure, collection or use of relevant information about any individual in accordance with any other provision of this Act or any other written law or rule of law",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "the collection, use or disclosure (as the case may be) without the individual’s consent is required or authorised under this Act or any other written law.",
+     "from": "pdpa_current_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-sharing-03",
+   "pre": "Two listed bodies are drafting a data sharing agreement for when the Act's sharing rules start. It must say which of the recipient's staff may use the information. The draft identifies them",
+   "a": "by name",
+   "b": "as 'care coordinators in the outreach team'",
+   "post": ". Is that enough on this point?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act accepts either named individuals or a class of staff set out in the agreement.",
+     "right": true
+    },
+    {
+     "text": "The Act leaves staff to each party's own policy, so the draft need not mention them.",
+     "right": false,
+     "why_not": "The agreement must specify the authorised personnel."
+    },
+    {
+     "text": "Either wording is enough only because both parties are public bodies.",
+     "right": false,
+     "why_not": "The rule is the same for every agreement, whoever the parties are."
+    }
+   ],
+   "advice_a": "Yes. Make sure that the class is clear enough to test, and check the rest of the required contents, especially the types of information.",
+   "advice_b": null,
+   "law": "No start date yet: the agreement must be in writing and specify the parties, the use, the types of information and the authorised personnel on each side. Staff may be specified by name or description, or by class. The types of information must be no more than the minimum necessary.",
+   "takeaway": "Name them or class them, but do put them in.",
+   "note": "Both ways work. The agreement has to be in writing and must cover a list of points, including who may use the information ({1|Health Information Act s 52(3)}). For that point the Act accepts people specified by name or description, or by belonging to a class set out in the agreement ({2|the Act s 52(6)}). A class avoids an amendment each time someone joins or leaves, but word it so that you can tell who is in it. Spend more effort on the types of information, which must be no more than the minimum necessary for the use ({3|the Act s 52(4)}). These rules have no start date yet, so you are preparing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 52(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr52-#pr52-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 52(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr52-#pr52-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 52(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr52-#pr52-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H055",
+    "H056",
+    "H057"
+   ],
+   "support": [
+    {
+     "quote": "The agreement mentioned in subsection (2) must be in writing and must specify all of the following",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "who is specified by name or description in the agreement; or (b) who belongs to a class of individuals specified in the agreement.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "must be no more than the minimum necessary to implement or facilitate the use case",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-sharing-04",
+   "pre": "Once the Act's sharing rules start, AIC receives the names of residents from a public hospital for outreach. A private gym chain asks for the list, to offer discounts. The residents",
+   "a": "have not been asked",
+   "b": "have all agreed",
+   "post": ". Can AIC pass it on?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Consent under the PDPA does not permit a recipient to pass the information on.",
+     "right": true
+    },
+    {
+     "text": "Passing it on is barred only because a gym is not a healthcare provider.",
+     "right": false,
+     "why_not": "The bar covers any other person, unless law, a court order or regulations allow it."
+    },
+    {
+     "text": "Consent would be enough, but only if each resident gave it to the hospital first.",
+     "right": false,
+     "why_not": "It makes no difference to whom they gave consent."
+    }
+   ],
+   "advice_a": "No. Do not pass on the list. AIC can tell residents about the offer, if that falls within the agreed use, and they can contact the gym themselves.",
+   "advice_b": null,
+   "law": "No start date yet: a recipient may use the information only for the use in the agreement. It must not pass it on unless written law, a court order or regulations allow it, and PDPA consent does not count as permission under written law.",
+   "takeaway": "Consent does not unlock onward sharing.",
+   "note": "AIC should not hand over the list, even if every resident has agreed. A body that receives information under these rules may use it only for the use set out in the agreement ({1|Health Information Act s 56(2)}). It may not pass it on unless written law, a court order or regulations allow that ({2|the Act s 57(1)}). The Act adds that consent under the PDPA is not permission for this purpose ({3|the Act s 57(2)}), which is where people are likely to slip. If telling residents about the offer falls within the agreed use, AIC can do that and let them contact the gym. These rules have no start date yet.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 56(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr56-#pr56-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 57(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr57-#pr57-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 57(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr57-#pr57-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H058",
+    "H059",
+    "H060"
+   ],
+   "support": [
+    {
+     "quote": "The following persons must not use relevant information about P except to implement or facilitate a use case specified in the data sharing agreement between A and B",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "must not disclose that relevant information to any other person unless — (a) the disclosure of the relevant information is required or permitted by or under this Act or any other written law, or by an order of court",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "the disclosure of relevant information about an individual is not considered to be required or permitted under any written law merely because the individual has consented",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-sharing-05",
+   "pre": "A GP refers a patient, who has agreed to the referral, to a specialist and sends a letter from her own records. The specialist works for",
+   "a": "another company in the GP's group",
+   "b": "an unrelated clinic",
+   "post": ". Do the clinics need a data sharing agreement under the new Act?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An ordinary referral does not rely on the new sharing rules at all.",
+     "right": true
+    },
+    {
+     "text": "The agreement is needed only once the patient has seen the specialist.",
+     "right": false,
+     "why_not": "The new rules do not apply to this referral before or after the visit."
+    },
+    {
+     "text": "Every clinic needs one, but a group can use a single agreement for all its companies.",
+     "right": false,
+     "why_not": "The new rules cover listed bodies and uses, not ordinary referrals."
+    }
+   ],
+   "advice_a": "No. Send what the specialist needs for the referral, check that it is accurate and complete, and note on the file that the patient agreed.",
+   "advice_b": null,
+   "law": "In force now: the PDPC's view is that a patient who agrees to a referral consents to the disclosure required for it. The new Act's sharing rules have no start date yet, cover only listed bodies and uses, and do not restrict sharing that is lawful in other ways.",
+   "takeaway": "Referrals carry on as before.",
+   "note": "You do not need one, whether or not the specialist is in your group. The new sharing rules are for listed bodies and listed uses, and they do not restrict sharing that is lawful in other ways ({1|Health Information Act s 48(2)}). A referral already has its own footing. The PDPC's view is that a patient who agrees to be referred has consented to the disclosure required for that referral ({2|PDPC healthcare guidelines p 12}). So send what the specialist needs from your own records, make sure that it is accurate and complete, and note the patient's agreement. This is the position now, and the new rules have no start date yet.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 48(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr48-#pr48-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Healthcare Guidelines p 12",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-the-healthcare-sector-sep-2023.pdf#page=12",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H052",
+    "H140"
+   ],
+   "support": [
+    {
+     "quote": "This Part does not prevent or restrict the disclosure, collection or use of relevant information about any individual in accordance with any other provision of this Act or any other written law or rule of law",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Since each patient agreed to the recommendation by the primary doctor, the patient would have consented to the doctor disclosing his personal data as required for the referral",
+     "from": "pdpc_healthcare_guidelines_2023.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-sharing-06",
+   "pre": "A clinic treats a patient for migraine. It wants to send a text about a new drug to his Singapore mobile number, without checking the Do Not Call Registry or asking him first. The drug is for",
+   "a": "migraine",
+   "b": "asthma, for which he has never sought its help",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "He is a patient, so either text is excluded, but the asthma one needs an opt-out line.",
+     "right": false,
+     "why_not": "Being a patient does not cover an unrelated condition, and an opt-out line is not consent."
+    },
+    {
+     "text": "The exclusion is for messages about the condition the clinic is already treating.",
+     "right": true
+    },
+    {
+     "text": "The asthma text is barred outright, even if he clearly consents to receive it.",
+     "right": false,
+     "why_not": "With clear consent to this marketing, it can be sent."
+    }
+   ],
+   "advice_a": "You can send this without the check, if the message is only about treating his migraine.",
+   "advice_b": "Do not send it yet. Get his express consent to this marketing first, clearly and in written or other accessible form. A Registry check alone is not enough.",
+   "law": "In force now: the PDPC's view is that a message solely about a condition the clinic is treating can fall outside the Do Not Call rules. Marketing about an unrelated condition does not, and using patient data for it needs express consent as well. Clear consent in written or other accessible form covers both.",
+   "takeaway": "The exclusion follows the condition, not the patient.",
+   "note": "You can text him about the migraine drug without a Registry check. The PDPC's view is that a message about effective treatment for a condition you are already treating can be excluded from the Do Not Call rules ({1|PDPC healthcare guidelines, para 6.8, example 1}). The asthma drug is different. He has never come to you for asthma, so the PDPC treats marketing about it as subject to those rules ({2|PDPC healthcare guidelines, para 6.8, example 2}). It also says that you should get express consent before using patient data to market unrelated products ({3|PDPC healthcare guidelines p 10}). So ask him first, and do not rely on a Registry check alone. These rules already apply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Healthcare Guidelines, para 6.8, example 1",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-the-healthcare-sector-sep-2023.pdf#page=30",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Healthcare Guidelines, para 6.8, example 2",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-the-healthcare-sector-sep-2023.pdf#page=30",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Healthcare Guidelines p 10",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-the-healthcare-sector-sep-2023.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H143",
+    "H144",
+    "H163"
+   ],
+   "support": [
+    {
+     "quote": "Clinic ABC’s message can be excluded from the meaning of “specified message” in the Eighth Schedule to the PDPA and is not subject to the DNC provisions.",
+     "from": "pdpc_healthcare_guidelines_2023.txt"
+    },
+    {
+     "quote": "Clinic ABC must comply with the DNC provisions when it sends a marketing message to Sarah about an unrelated condition",
+     "from": "pdpc_healthcare_guidelines_2023.txt"
+    },
+    {
+     "quote": "Therefore, Hospital ABC should notify John of such purposes and actively obtain his express consent.",
+     "from": "pdpc_healthcare_guidelines_2023.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-sharing-07",
+   "pre": "A university asks a private hospital for personal data for a study. The hospital is satisfied that it meets every condition of the PDPA's exception for research. The data comes from",
+   "a": "a survey of its own staff about commuting",
+   "b": "its patients' health records",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Staff data may be shared freely, because employees agree to it by taking the job.",
+     "right": false,
+     "why_not": "Employment is not general consent. Here it is the research exception that helps."
+    },
+    {
+     "text": "Patient records fall outside the PDPA, so its exception cannot apply to them.",
+     "right": false,
+     "why_not": "The PDPA does cover them. Other duties apply on top."
+    },
+    {
+     "text": "Patient records carry a separate duty of confidentiality that the exception does not remove.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead under the exception, record how each condition is met, and send no more than the study needs.",
+   "advice_b": "Do not rely on the PDPA exception alone. First deal with your licensing duty and your doctors' professional duty of confidentiality, for example by getting the patients' consent.",
+   "law": "In force now: a PDPA exception removes the need for consent under the PDPA only. It does not affect duties under other law. A licensee must keep patient health records confidential, and the PDPC says that organisations must still meet duties such as protecting confidential information.",
+   "takeaway": "A PDPA exception is not a release from medical confidentiality.",
+   "note": "The exception may be enough for the staff survey, but do not stop there for patient records. The PDPA's exceptions deal with consent under the PDPA and leave duties under other laws in place ({1|PDPA s 4(6)(a)}). As a licensee you must keep every patient health record confidential ({2|Healthcare Services (General) Regulations reg 38(1)}), and the PDPC says in its healthcare guidelines that you still have to protect confidential information even if an exception applies ({3|PDPC healthcare guidelines p 5}). Your doctors have professional duties of confidentiality as well. So get the patients' consent, or satisfy yourself that those duties allow the disclosure, before anything is sent. These rules already apply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(6)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 38(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr38-#pr38-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Healthcare Guidelines p 5",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-the-healthcare-sector-sep-2023.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H121",
+    "H112",
+    "H141"
+   ],
+   "support": [
+    {
+     "quote": "affects any authority, right, privilege or immunity conferred, or obligation or limitation imposed, by or under the law, including legal privilege",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "A licensee must keep every patient health record confidential and ensure that — (a) the confidentiality, integrity and security of every patient health record is maintained at all times",
+     "from": "hcs_general_regs_extracts.txt"
+    },
+    {
+     "quote": "even if an exception applies under the PDPA, organisations are required to comply with their other legal obligations, for example, to protect confidential information or other contractual obligations.",
+     "from": "pdpc_healthcare_guidelines_2023.txt"
+    }
+   ]
+  }
+ ]
+}

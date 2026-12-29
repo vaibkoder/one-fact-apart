@@ -1,0 +1,399 @@
+{
+ "topic": "flow",
+ "title": "Is there an EU transfer?",
+ "blurb": "Spotting a transfer under the GDPR and working out which tool, if any, it needs.",
+ "questions": [
+  {
+   "id": "crossborder-flow-01",
+   "pre": "A Singapore hotel does not target guests in Europe. It receives the name and passport details of a guest in Paris from",
+   "a": "the guest, who books on the hotel's own website",
+   "b": "a French travel agency that took the booking",
+   "post": ". Is that step a transfer under the GDPR?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Hotel bookings are contracts with the guest, so they are exempt however they arrive.",
+     "right": false,
+     "why_not": "An exception may allow a necessary transfer, but the agency's disclosure is still a transfer."
+    },
+    {
+     "text": "A transfer needs a sender that is itself under the GDPR, and a guest is not one.",
+     "right": true
+    },
+    {
+     "text": "Personal data leaving France is always a transfer, whoever happens to press the button.",
+     "right": false,
+     "why_not": "Data given directly by the individual is not a transfer in the EDPB's view."
+    }
+   ],
+   "advice_a": "No. The guest gives the data directly, and on these facts the GDPR does not reach the hotel. Apply the PDPA.",
+   "advice_b": "Yes. Ask the agency what it relies on. For regular bookings, expect a tool such as Module 1 of the EU standard clauses.",
+   "law": "The EDPB says a transfer needs an exporter subject to the GDPR, so data given directly by the individual is not one. An EU agency passing guest data to a foreign hotel makes one. Article 49 has narrow exceptions for transfers necessary for certain contracts.",
+   "takeaway": "No exporter, no transfer.",
+   "note": "Treat it as a transfer if the booking comes from the French agency. In the EU regulators' view, an agency in the Union that passes a guest's details to a foreign hotel makes one ({1|EDPB Guidelines 05/2021, example 4}). The GDPR has an exception for transfers necessary for certain contracts ({2}), but exceptions of this kind are meant to stay narrow. For regular bookings, expect the agency to ask for a tool such as Module 1 of the EU standard clauses. If the guest books on your own website, there is no transfer, and on these facts the GDPR does not reach the hotel ({3|example 3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EDPB Guidelines 05/2021, example 4",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "GDPR art 49(1)(b)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_49",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Guidelines 05/2021, example 3",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X069",
+    "X140",
+    "X126",
+    "X068",
+    "X144"
+   ],
+   "support": [
+    {
+     "quote": "While passing the personal data to the third country hotel, the EEA travel agency carries out a transfer of personal data and Chapter V GDPR applies",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "the transfer is necessary for the performance of a contract between the data subject and the controller or the implementation of pre-contractual measures taken at the data subject's request",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "Personal data are collected directly by the hotel which does not target/monitor individuals in the EEA",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "This does not constitute a transfer of personal data since the data are not passed by an exporter",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "Derogations cannot become “the rule” in practice, but need to be restricted to specific situations",
+     "from": "edpb_recommendations_01_2020.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-flow-02",
+   "pre": "A Singapore company gives technical support to a French retailer as its processor. To fix faults, its engineers in Singapore work on customer data that is",
+   "a": "copied to a server in Singapore",
+   "b": "kept in Frankfurt and viewed on screen from Singapore",
+   "post": ". Is there a transfer under the GDPR?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Data that never leaves a server in the Union has not been transferred to anyone abroad.",
+     "right": false,
+     "why_not": "The EDPB counts remote access from a third country."
+    },
+    {
+     "text": "Viewing data from Singapore makes it available there, which the EDPB treats as a transfer.",
+     "right": true
+    },
+    {
+     "text": "Support work is a technical matter and falls outside the rules on international transfers.",
+     "right": false,
+     "why_not": "The EDPB gives remote support as an example of a transfer."
+    }
+   ],
+   "advice_a": "Yes. Agree a transfer tool with the retailer before access is given, usually Module 2 of the EU standard clauses.",
+   "advice_b": null,
+   "law": "A transfer includes making personal data available to a processor in a third country. The EDPB says remote access from a third country counts, even if the data is only displayed on a screen, for example for support.",
+   "takeaway": "Looking at EU data from Singapore is a transfer.",
+   "note": "Agree a transfer tool with the retailer before your engineers get access, usually Module 2 of the EU standard clauses. You need one whether the data is copied here or stays in Frankfurt. The EU regulators say that remote access from a third country is a transfer even if the data is only displayed on a screen ({1|EDPB Guidelines 05/2021, section 2.2}). Their own example is a company outside the Union giving support to EU clients as a processor ({2|example 11}). Limiting access to what each fault needs will reduce the risk, but it does not remove the need for a tool.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EDPB Guidelines 05/2021, section 2.2",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "EDPB Guidelines 05/2021, example 11",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=12",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X071",
+    "X072"
+   ],
+   "support": [
+    {
+     "quote": "remote access from a third country (even if it takes place only by means of displaying personal data on a screen",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "such remote access results in transfers of data from the EU controllers to their processor",
+     "from": "edpb_guidelines_05_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-flow-03",
+   "pre": "A French fashion house will share customer data with a Singapore retailer, which will use it for its own sales. The retailer's use of the data",
+   "a": "concerns shoppers in Asia only and is outside the GDPR",
+   "b": "targets shoppers in France and is itself under the GDPR",
+   "post": ". Can they sign the EU's 2021 standard clauses?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The clauses may be used for every transfer out of the EU, whatever law binds the importer.",
+     "right": false,
+     "why_not": "The Commission says they do not work for importers under the GDPR."
+    },
+    {
+     "text": "The 2021 clauses were adopted for importers whose processing is outside the GDPR.",
+     "right": true
+    },
+    {
+     "text": "An importer that is under the GDPR is treated as being in the EU, so no tool is needed.",
+     "right": false,
+     "why_not": "The EDPB still sees a transfer, because the importer is in a third country."
+    }
+   ],
+   "advice_a": "Yes. Use Module 1, and complete the transfer assessment first.",
+   "advice_b": "Not as the answer on their own. Ask the French side's counsel to settle another tool, and watch for the Commission's new set.",
+   "law": "Decision 2021/914 covers importers whose processing is not subject to the GDPR. The Commission says the clauses do not work for others and is developing a further set. The EDPB still treats the disclosure as a transfer.",
+   "takeaway": "Ask whether the importer is under the GDPR before reaching for the clauses.",
+   "note": "Sign Module 1 of the 2021 clauses if your use of the data is outside the GDPR, once the transfer assessment is done. If your use targets shoppers in France, those clauses were not adopted for you ({1|EU standard clauses, art 1(1)}). The Commission says they do not work for such importers and that a further set is being developed ({2|Commission Q&A, question 24}). The EU regulators still regard the disclosure as a transfer ({3|EDPB Guidelines 05/2021 para 9}). What to use meanwhile is not settled, so ask the French side's counsel to choose and document another tool.",
+   "position": "cautious",
+   "open_note": "The Commission's further set of clauses for importers under the GDPR has not been adopted. Until then, which tool to use for such an importer is unsettled and needs EU advice.",
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914) art 1(1)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#art_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 24",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    },
+    {
+     "label": "EDPB Guidelines 05/2021 para 9",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=7",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X074",
+    "X101",
+    "X067",
+    "X102"
+   ],
+   "support": [
+    {
+     "quote": "to a controller or (sub-)processor whose processing of the data is not subject to that Regulation (data importer)",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "They do not work for importers whose processing operations are subject to the GDPR pursuant to Article 3",
+     "from": "commission_scc_faq.txt"
+    },
+    {
+     "quote": "The importer is in a third country, irrespective of whether or not this importer is subject to the GDPR for the given processing",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "in the process of developing an additional set of SCCs for this scenario",
+     "from": "commission_scc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-flow-04",
+   "pre": "A Singapore retailer uses a French company to clean up its customer database. The French company then sends the retailer's own records back to Singapore. The retailer sells to shoppers in",
+   "a": "Asia only",
+   "b": "the EU",
+   "post": ". Does the French company need a transfer tool to send them back?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The GDPR protects EU shoppers only, so records about shoppers in Asia are free to leave.",
+     "right": false,
+     "why_not": "A processor established in the EU must follow the transfer rules for them as well."
+    },
+    {
+     "text": "The records belong to the retailer, and returning data to its owner is never a transfer.",
+     "right": false,
+     "why_not": "The EDPB treats a return to a controller in a third country as a transfer."
+    },
+    {
+     "text": "The French processor is under the GDPR and is handing data to a company outside the EU.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Ask it which tool it proposes, and have EU counsel confirm that the tool suits the retailer's own position.",
+   "advice_b": null,
+   "law": "The EDPB treats a processor in the EU that sends data back to its controller in a third country as making a transfer. That holds whether or not the GDPR also applies to the controller.",
+   "takeaway": "Even your own data needs a tool on the way home from the EU.",
+   "note": "Expect the French company to need a transfer tool, wherever your shoppers are. It is a processor established in the EU, and in the EU regulators' view sending records back to a client in a third country is a transfer ({1|EDPB Guidelines 05/2021, example 6}). They say the same where the client sells to the EU market and is itself under the GDPR ({2|example 10}). Which tool fits may differ between those two cases, so ask what the company proposes and have EU counsel confirm it. Settle this before the work starts, so that the return is not held up.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EDPB Guidelines 05/2021, example 6",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "EDPB Guidelines 05/2021, example 10",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=12",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X127",
+    "X128"
+   ],
+   "support": [
+    {
+     "quote": "the disclosure of data from ABC to XYZ is regarded as a transfer of personal data and therefore Chapter V applies",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "since A is in a third country, the disclosure of data from B to A is regarded as a transfer to a third country",
+     "from": "edpb_guidelines_05_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-flow-05",
+   "pre": "A Singapore tour operator targets travellers in Spain, so the GDPR applies to it. It passes their names and dietary needs to a local hotel, which is not under the GDPR, in",
+   "a": "Singapore",
+   "b": "Thailand",
+   "post": ". Do the GDPR's transfer rules apply to that step?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only companies established in the EU can be exporters, so the operator never is one.",
+     "right": false,
+     "why_not": "A company caught by article 3(2) must also follow the transfer rules."
+    },
+    {
+     "text": "Data that stays inside Singapore has not crossed a border, so it has not been transferred.",
+     "right": false,
+     "why_not": "The EDPB covers recipients in the same third country."
+    },
+    {
+     "text": "A non-EU company under the GDPR can make a transfer even to a recipient in its own country.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. For a regular arrangement, put a transfer tool in place with the hotel, for example Module 1 of the EU standard clauses.",
+   "advice_b": null,
+   "law": "The EDPB says companies caught by article 3(2) must comply with the transfer rules when passing data to a controller or processor in the same or another third country. The Commission's example is a Thai agency and a local hotel.",
+   "takeaway": "Under the GDPR, a transfer can happen without leaving Singapore.",
+   "note": "Follow the GDPR's transfer rules, whether the hotel is in Singapore or Thailand. For a regular arrangement, that means putting a transfer tool in place. In the EU regulators' view, a company outside the EU that is caught by the GDPR must follow the transfer rules when it passes data to a business in the same third country or another one ({1|EDPB Guidelines 05/2021, section 2.1}). The Commission's own example is a travel agency in Thailand using Module 1 of the EU standard clauses with a local hotel ({2|Commission Q&A, question 23}). For Thailand, meet the PDPA's transfer rules as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EDPB Guidelines 05/2021, section 2.1",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 23",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X070",
+    "X100"
+   ],
+   "support": [
+    {
+     "quote": "when transferring personal data to a controller or processor in the same or another third country",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "The travel agency may use the SCCs (Module 1) to share the personal data of European tourists with the hotel",
+     "from": "commission_scc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-flow-06",
+   "pre": "A Dutch company wants to move staff records from Amsterdam to its regional subsidiary in",
+   "a": "the Republic of Korea",
+   "b": "Singapore",
+   "post": ". Nobody has signed any transfer terms. Can the records go now?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any country with a general data protection law counts as adequate once the EU has trade ties with it.",
+     "right": false,
+     "why_not": "Adequacy needs a decision by the European Commission."
+    },
+    {
+     "text": "Transfers inside one corporate group are internal, so no tool is needed for any country.",
+     "right": false,
+     "why_not": "Group companies can be separate controllers or processors, so sharing can be a transfer."
+    },
+    {
+     "text": "Korea is on the Commission's adequacy list and Singapore is not, so only Korea needs no tool.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, if the records fall within the Korean adequacy decision. Have Dutch counsel confirm its scope first.",
+   "advice_b": "No. Put the EU standard clauses in place first, or use approved group rules, with a transfer assessment.",
+   "law": "A transfer may take place without specific authorisation where the Commission has decided that the country ensures adequate protection. Its list includes the Republic of Korea but not Singapore. Otherwise the exporter must provide appropriate safeguards.",
+   "takeaway": "Singapore has no EU adequacy decision, so a tool is needed.",
+   "note": "Hold the records back from Singapore until a transfer tool is in place, such as the EU standard clauses or approved group rules, together with a transfer assessment. Singapore is not on the European Commission's adequacy list, so the exporter has to provide appropriate safeguards ({1}). Korea is on that list, and data may flow to an adequate country without any further safeguard ({2|Commission adequacy page}). Before relying on that, have Dutch counsel confirm that these staff records fall within the decision. Being in one group does not take the move outside these rules, since sister companies may be separate controllers or processors ({3|EDPB Guidelines 05/2021, section 2.2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GDPR art 46(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_46",
+     "kind": "regulations"
+    },
+    {
+     "label": "European Commission adequacy page, effect of a decision",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+     "kind": "other"
+    },
+    {
+     "label": "EDPB Guidelines 05/2021, section 2.2",
+     "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X063",
+    "X066",
+    "X073",
+    "X129"
+   ],
+   "support": [
+    {
+     "quote": "may transfer personal data to a third country or an international organisation only if the controller or processor has provided appropriate safeguards",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "personal data can flow from the EU (and Norway, Liechtenstein and Iceland) to that third country without any further safeguard being necessary",
+     "from": "commission_adequacy.txt"
+    },
+    {
+     "quote": "data disclosures between entities belonging to the same corporate group (intra-group data disclosures) may constitute transfers of personal data",
+     "from": "edpb_guidelines_05_2021.txt"
+    },
+    {
+     "quote": "The European Commission has so far recognised",
+     "from": "commission_adequacy.txt"
+    }
+   ]
+  }
+ ]
+}

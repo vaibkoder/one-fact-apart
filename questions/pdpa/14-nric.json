@@ -1,0 +1,1142 @@
+{
+ "topic": "nric",
+ "title": "NRIC and identity numbers",
+ "blurb": "When you may take the number, and why it never proves who someone is.",
+ "questions": [
+  {
+   "id": "pdpa-nric-01",
+   "pre": "A self-storage company issues new door codes at its front desk to customers who have lost theirs. Staff release a code once the customer",
+   "a": "shows their NRIC, which matches the file and their face",
+   "b": "recites the NRIC number and it matches the file",
+   "post": ". Can this continue?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Seeing the card avoids collecting the number, which is the real objection to a recited one.",
+     "right": false,
+     "why_not": "The company already has the number on file. The trouble is treating it as proof of identity."
+    },
+    {
+     "text": "The card can be matched to the person holding it, while other people may know the number.",
+     "right": true
+    },
+    {
+     "text": "Only the card is accurate enough to find the right customer among those on file.",
+     "right": false,
+     "why_not": "A full number finds the right record. It does not prove that the person speaking is that customer."
+    }
+   ],
+   "advice_a": "Carry on. Comparing the photograph with the person holding the card is an accepted way to prove identity.",
+   "advice_b": "Stop releasing codes on a recited number. Ask for the card, check it against the file and compare the photograph, or use another method that proves identity.",
+   "law": "Authentication means proving that a person is who they claim to be before giving access. The PDPC accepts the physical NRIC for this, because its photograph can be matched to the holder. The number must be assumed known to at least a few others. Each organisation decides whether and how to authenticate.",
+   "takeaway": "The card can prove identity; the number on it cannot.",
+   "note": "You can carry on giving codes to customers whose card matches your file and their face, but stop doing so for customers who only recite the number. The PDPC accepts the physical card as proof of identity, because the photograph can be compared with the person holding it ({1}). The number is different. In the PDPC's view it has to be assumed that a few other people already know it, so being able to state it does not show who is speaking ({2|the PDPC and CSA joint advisory}). For someone without the card, use another method that proves identity.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC FAQs on NRIC numbers",
+     "url": "https://www.pdpc.gov.sg/organisations/faqs?topic=NRIC+Numbers",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC and CSA Joint Advisory on NRIC numbers",
+     "url": "https://www.pdpc.gov.sg/media-events/joint-advisory-against-using-nric-numbers-for-authentication-by-the-personal-data-protection-commission-pdpc-and-cyber-security-agency-of-singapore-csa",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N033",
+    "N041",
+    "N038",
+    "N039"
+   ],
+   "support": [
+    {
+     "quote": "allows organisations to check if the information on the card matches the holder, thus proving that the holder is who he/she claims to be.",
+     "from": "pdpc_faqs_nric.txt"
+    },
+    {
+     "quote": "a person may not be who he claims to be just because he is able to state that person's NRIC number.",
+     "from": "joint_advisory_2025.txt"
+    },
+    {
+     "quote": "This differs from identification, where identifiers such as names are used to tell people apart.",
+     "from": "joint_advisory_2025.txt"
+    },
+    {
+     "quote": "Organisations are responsible for deciding whether and how to authenticate their users",
+     "from": "joint_advisory_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-02",
+   "pre": "An accounting firm emails clients their personal tax computations as password-protected files. Each password is the client's",
+   "a": "full NRIC number",
+   "b": "last four NRIC characters followed by the birth date",
+   "post": ". Should the firm change this?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both passwords are built from details that other people can easily obtain.",
+     "right": true
+    },
+    {
+     "text": "Both passwords disclose the client's full NRIC number to anyone who intercepts the email.",
+     "right": false,
+     "why_not": "The email does not state the password, and the second one holds only part of the number. The weakness is that others can work it out."
+    },
+    {
+     "text": "An accounting firm may not hold its clients' NRIC numbers in any form.",
+     "right": false,
+     "why_not": "The number can be held where the law requires it, an exception applies or high-fidelity identification is necessary. Using it as a password is the problem."
+    }
+   ],
+   "advice_a": "Yes. Use a unique password for each document, sent through a separate channel, or let clients open documents through a secure account.",
+   "advice_b": null,
+   "law": "The PDPC and CSA advise against full or partial NRIC numbers as passwords, alone or with easily obtained data such as birth dates. The PDPC says this may breach the duty to make reasonable security arrangements (s 24). It set 31 December 2026 as the deadline to stop, with stepped-up enforcement from 1 January 2027.",
+   "takeaway": "Two easily obtained details do not make one strong password.",
+   "note": "Yes, change it, and do not treat the longer mix as a cure. Others can easily obtain part of an NRIC number and a birth date, and the {1|PDPC and CSA joint advisory} warns against combining them. You must make reasonable security arrangements for personal data ({2}), and the PDPC says that such passwords may breach that duty. It set 31 December 2026 as the deadline to stop using them, with stronger enforcement from 1 January 2027 ({3|its media release of 2 February 2026}). Send each client a unique password through a separate channel, or use a secure account.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC and CSA Joint Advisory on NRIC numbers",
+     "url": "https://www.pdpc.gov.sg/media-events/joint-advisory-against-using-nric-numbers-for-authentication-by-the-personal-data-protection-commission-pdpc-and-cyber-security-agency-of-singapore-csa",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC media release of 2 February 2026",
+     "url": "https://www.pdpc.gov.sg/media-events/organisations-to-cease-the-use-of-nric-numbers-for-authentication-by-31-december-2026",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "N040",
+    "N042",
+    "N045",
+    "N046",
+    "N043",
+    "M58"
+   ],
+   "support": [
+    {
+     "quote": "nor should they use full or partial NRIC numbers together with other easily obtainable personal data for authentication",
+     "from": "joint_advisory_2025.txt"
+    },
+    {
+     "quote": "Passwords containing information that can be obtained easily, including personal data such as names, NRIC numbers or birthdates, are not strong passwords.",
+     "from": "joint_advisory_2025.txt"
+    },
+    {
+     "quote": "Private organisations will have until 31 December 2026 to phase out the use of NRIC numbers for authentication.",
+     "from": "pdpc_media_release_2026.txt"
+    },
+    {
+     "quote": "may be found to have breached the Personal Data Protection Act (PDPA) for failing to make reasonable security arrangements to protect personal data.",
+     "from": "pdpc_media_release_2026.txt"
+    },
+    {
+     "quote": "Avoid sending both the document and password through the same channel.",
+     "from": "joint_advisory_2025.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-03",
+   "pre": "A caller to a private hospital gives a name and NRIC number, both matching its records, and asks",
+   "a": "which specialist appointment slots are free next week",
+   "b": "whether last week's blood test was positive",
+   "post": ". Can the call centre answer straight away?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Test results may be released only in writing, however carefully the caller has been checked.",
+     "right": false,
+     "why_not": "The MOH Guidelines allow release over the phone once the caller has been properly authenticated."
+    },
+    {
+     "text": "Appointments are an administrative matter, while results may be discussed only by the treating doctor.",
+     "right": false,
+     "why_not": "The Guidelines look at whether sensitive personal data is released, not at who handles the call."
+    },
+    {
+     "text": "A test result is sensitive, and a matching NRIC number does not prove who is calling.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Nothing sensitive is being released, so the name and number are enough.",
+   "advice_b": "Not yet. Ask at least two challenge questions on recorded information that is not commonly available. If the records hold too little, send a one-time code to the registered mobile number.",
+   "law": "The MOH Guidelines for healthcare providers expect people who call in to be authenticated before any sensitive personal data is released. A matching name and NRIC number only identifies. Where nothing sensitive is disclosed, such as available appointment slots, providers may require identification alone.",
+   "takeaway": "Look at what the answer reveals before deciding how to check the caller.",
+   "note": "Your staff can say which slots are free, but should not give the test result until the caller has proved who they are. A matching name and NRIC number tells you which patient the call is about, not who is calling. The Ministry of Health expects healthcare providers to authenticate callers before releasing sensitive personal data ({1}). Staff can ask at least two questions on recorded information that is not commonly available, or send a one-time code to the registered mobile number if the records hold too little. Available slots reveal nothing sensitive, so identification may be enough there.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MOH NRIC Guidelines, Table 1, item 7",
+     "url": "https://isomer-user-content.by.gov.sg/7/010dd9c0-ac3a-4977-a30d-494915832e52/MOH%20MHC%20Cir%200001_2026%20Annex%20A%20NRIC%20Guidelines.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N056",
+    "N057",
+    "N054"
+   ],
+   "support": [
+    {
+     "quote": "Authentication is required for inbound calls from members of public, as there is a risk that the caller may be wrongfully trying to gather information about another person.",
+     "from": "moh_nric_guidelines_2026.txt"
+    },
+    {
+     "quote": "appointment slots available) healthcare service providers may only require identification.",
+     "from": "moh_nric_guidelines_2026.txt"
+    },
+    {
+     "quote": "This circular informs healthcare service providers of the issuance of Guidelines",
+     "from": "moh_circular_2026.txt"
+    },
+    {
+     "quote": "it is also not secret and must be assumed to have been disclosed to at least a few other persons",
+     "from": "moh_nric_guidelines_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-04",
+   "pre": "A day-surgery centre's nurse needs to read a patient's medication list back to the patient by phone.",
+   "a": "The centre dialled the patient's registered mobile number",
+   "b": "The call came in on the centre's main line",
+   "post": ", and the person speaking has confirmed the patient's name and NRIC number. Is that enough?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A name and NRIC number are too little to find the right patient's file.",
+     "right": false,
+     "why_not": "They identify the patient well enough. What is missing is proof that the person speaking is the patient."
+    },
+    {
+     "text": "Medical details should never be discussed by phone, whoever placed the call.",
+     "right": false,
+     "why_not": "The MOH Guidelines provide for such calls once the person has been authenticated."
+    },
+    {
+     "text": "Sensitive details are being shared, so authentication is expected whoever placed the call.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Authenticate first, for example with at least two challenge questions on recorded information that is not commonly available, and keep disclosure to a minimum.",
+   "advice_b": null,
+   "law": "Under the MOH Guidelines, dialling the registered number and confirming the name and NRIC number is enough for an ordinary outbound call. Where sensitive personal data needs to be shared, they call for authentication similar to that for inbound calls.",
+   "takeaway": "Dialling the right number does not prove who picked up.",
+   "note": "No, not for this conversation, even if your nurse dialled the registered number. For an ordinary call that you make, the Ministry of Health accepts the registered number together with a confirmed name and NRIC number. Once sensitive personal data needs to be shared, it calls for authentication similar to that for calls coming in ({1}). That means something more, such as at least two questions on recorded information that is not commonly available ({2}). Someone else may have answered the phone. Keep what is disclosed to a minimum even after the check.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MOH NRIC Guidelines, Table 2, item 2",
+     "url": "https://isomer-user-content.by.gov.sg/7/010dd9c0-ac3a-4977-a30d-494915832e52/MOH%20MHC%20Cir%200001_2026%20Annex%20A%20NRIC%20Guidelines.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MOH NRIC Guidelines, Table 1, item 7",
+     "url": "https://isomer-user-content.by.gov.sg/7/010dd9c0-ac3a-4977-a30d-494915832e52/MOH%20MHC%20Cir%200001_2026%20Annex%20A%20NRIC%20Guidelines.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N059",
+    "N058",
+    "N056"
+   ],
+   "support": [
+    {
+     "quote": "authentication similar to that of inbound calls (refer to Table 1, row #7) would be required",
+     "from": "moh_nric_guidelines_2026.txt"
+    },
+    {
+     "quote": "it suffices for the healthcare service provider to ensure that it correctly calls the registered number of the member of public and confirms with the member of public his/her name and NRIC number.",
+     "from": "moh_nric_guidelines_2026.txt"
+    },
+    {
+     "quote": "Authentication is required for inbound calls from members of public, as there is a risk that the caller may be wrongfully trying to gather information about another person.",
+     "from": "moh_nric_guidelines_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-05",
+   "pre": "A furniture chain wants the full NRIC number of every shopper who joins its rewards programme, to tell members apart. The sign-up form",
+   "a": "states this purpose but does not ask for consent",
+   "b": "states this purpose and records each shopper's signed consent",
+   "post": ". May the chain collect the numbers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A rewards programme does not need the full number, and consent cannot supply that need.",
+     "right": true
+    },
+    {
+     "text": "Stating the purpose is all the PDPA asks for, so the signature makes no difference.",
+     "right": false,
+     "why_not": "Stating the purpose does not authorise the collection either. The number is not needed for this purpose."
+    },
+    {
+     "text": "Consent tied to a rewards programme is never voluntary, so the signature counts for nothing.",
+     "right": false,
+     "why_not": "Shoppers can validly consent to a rewards programme. What is missing is a good enough reason to want this number."
+    }
+   ],
+   "advice_a": "No. Use a mobile number, an email address or a membership number of your own instead.",
+   "advice_b": null,
+   "law": "The PDPC's view is that NRIC numbers may be collected only where the law requires it, a PDPA exception applies, or it is necessary to establish identity to a high degree of fidelity. Consent does not override the requirement that the purpose be appropriate in the circumstances (s 18).",
+   "takeaway": "Consent does not make an unnecessary NRIC number necessary.",
+   "note": "No, and a signed consent does not rescue it. The PDPC's view is that a business may take the full number only where the law requires it, a PDPA exception applies, or it is necessary to establish identity to a high degree of fidelity ({1}). Telling members apart in a rewards programme is none of these. You may collect personal data only for purposes a reasonable person would consider appropriate ({2}), and the PDPC says that consent does not override that ({3}). A mobile number, an email address or your own membership number will do the job.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "NRIC Advisory Guidelines para 3.1",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 18",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC FAQs on NRIC numbers",
+     "url": "https://www.pdpc.gov.sg/organisations/faqs?topic=NRIC+Numbers",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N001",
+    "N028",
+    "N017",
+    "M17"
+   ],
+   "support": [
+    {
+     "quote": "Organisations are generally not allowed to collect, use or disclose NRIC numbers (or copies of NRIC). They may do so only in the following specified circumstances",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "Consent obtained from the individual does not override the requirement for organisations to ensure the personal data is collected for purposes that are considered appropriate in the circumstance.",
+     "from": "pdpc_faqs_nric.txt"
+    },
+    {
+     "quote": "could consider allowing its members to use identifiers, such as their mobile numbers, email address, user-generated identifier or partial NRIC number",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "that a reasonable person would consider appropriate in the circumstances",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-06",
+   "pre": "A department store is holding a lucky draw with a $10,000 top prize and will check winners against their identity cards. The entry form asks for name, mobile number and",
+   "a": "the full NRIC number",
+   "b": "the last three digits and letter of the NRIC",
+   "post": ". Can the form be used?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The last three digits and letter cannot identify anyone, so the PDPA does not apply to them.",
+     "right": false,
+     "why_not": "Alongside a name and mobile number they can be personal data, and must then be protected."
+    },
+    {
+     "text": "Current guidance treats the last three digits and letter differently from the full number.",
+     "right": true
+    },
+    {
+     "text": "The full number may be requested only when the prize is worth more than a set amount.",
+     "right": false,
+     "why_not": "No amount is set. The test is legal requirement, an exception, or a need for a high degree of fidelity."
+    }
+   ],
+   "advice_a": "Change the form. Ask for the last three digits and letter at most, or another identifier if that will do.",
+   "advice_b": "Yes, under the current guidelines, if no other identifier will do. Protect the entries, and watch for changes to the guidance on partial numbers.",
+   "law": "The PDPC does not treat collecting up to the last three digits and checksum as collecting the full number, where other alternatives are not satisfactory. Its own example is a lucky draw with a $10,000 prize. A partial number may still be personal data and must then be protected.",
+   "takeaway": "The last four characters escape the rule for full numbers, not the PDPA.",
+   "note": "Do not ask for the full number, but you can use the form that takes the last three digits and letter. The PDPC accepts partial numbers where other identifiers are not satisfactory ({1}), and gives a similar lucky draw as an example ({2|para 5.7}). You must still protect the entries, because a partial number beside a name can be personal data. The position is not settled for the long term. The Government has said it will consult before changing the private-sector guidance on partial numbers ({3|its reply in Parliament}), so choose another identifier if one will do.",
+   "position": "cautious",
+   "open_note": "The PDPC has said that its NRIC guidelines will be updated after consultation, and the Government has said that it will consult the public before changing private-sector guidelines on partial numbers. What will follow is not settled. The prudent course is to use a partial number only where another identifier will not do.",
+   "cites": [
+    {
+     "label": "NRIC Advisory Guidelines para 5.2",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=11",
+     "kind": "guidelines"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 5.7",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=12",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MDDI reply in Parliament, 3 February 2026",
+     "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-responsible-use-of-nric-numbers-across-public-and-private-sectors/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "N013",
+    "N016",
+    "N015",
+    "N051"
+   ],
+   "support": [
+    {
+     "quote": "partial NRIC number up to the last 3 numerical digits and checksum of the NRIC number",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "It collects the full name, partial NRIC number (i.e. last 3 numerical digits and checksum) and contact information",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "Organisations that collect partial NRIC numbers must still comply with the Data Protection Provisions of the PDPA",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "For the private sector, the Government will consult the public before making any changes to guidelines for the use of partial NRIC numbers.",
+     "from": "mddi_pq_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-07",
+   "pre": "The management corporation of",
+   "a": "a private condominium with four hundred homes",
+   "b": "a building with a data centre running critical information infrastructure",
+   "post": " wants its guards to record every visitor's full NRIC number in an electronic log. May they do so?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The law requires a data centre, but not a condominium, to record the number of everyone who enters.",
+     "right": false,
+     "why_not": "The PDPC's own example says that no law does. The case for the data centre rests on security risk."
+    },
+    {
+     "text": "A condominium may record the number only with the approval of its residents, which a data centre does not need.",
+     "right": false,
+     "why_not": "Residents' approval does not settle it. Other details are enough for ordinary visitor control."
+    },
+    {
+     "text": "Only the second site carries a security risk serious enough to call for that accuracy.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Have the guards check a photo identity document and record the name, contact or vehicle details, and at most a partial NRIC number.",
+   "advice_b": "Yes, if you assess that the security risk makes it necessary. Be ready to justify it, tell visitors why, obtain consent and secure the numbers.",
+   "law": "The PDPC accepts the full number, with notice and consent, where failing to identify someone accurately may pose a significant safety or security risk. It gives a secured data centre as an example, if the need can be justified. For condominiums it suggests checking photo identification and recording other details.",
+   "takeaway": "Ordinary visitor control does not call for the full number.",
+   "note": "At the condominium, no. Your guards can check a photo identity document and note the name, contact or vehicle details, with a partial NRIC number at most under the current guidelines ({1}). At the data centre you may record the full number, if you assess that the security risk makes it necessary. The PDPC accepts this where failing to identify someone accurately may pose a significant safety or security risk ({2|para 3.13(a)}), and uses a secured data centre as an example ({3|para 5.10}). Be ready to justify it to visitors and the PDPC, tell visitors why, obtain consent and secure the log.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "NRIC Advisory Guidelines para 5.9",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 3.13(a)",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 5.10",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N019",
+    "N003",
+    "N021",
+    "N004",
+    "N005",
+    "N036"
+   ],
+   "support": [
+    {
+     "quote": "The MCST could adopt the approach of checking a visitor’s NRIC or other photo identification to record the visitor’s full name, partial NRIC number",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "Where the failure to accurately identify the individual to a high degree of fidelity may pose a significant safety or security risk.",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "necessary to accurately establish the identity of every visitor to a high degree of fidelity in order to safeguard the critical information infrastructure",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "it may collect, use or disclose his or her NRIC number with notification and consent.",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "organisations should be able to provide justification",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "Property management and building owners should avoid collecting NRIC numbers and are encouraged to use alternative ways to address their requirements.",
+     "from": "pdpc_faqs_nric.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-08",
+   "pre": "A beachfront shop hires out bicycles by the hour. To make sure they come back, it keeps each customer's",
+   "a": "NRIC",
+   "b": "driving licence",
+   "post": "at the counter until the bicycle is returned. Should it stop?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The shop may hold either document only if the customer signs a written consent form.",
+     "right": false,
+     "why_not": "The guidelines ask whether the law requires the document to be kept, not whether the customer agreed."
+    },
+    {
+     "text": "Both documents carry the NRIC number, and no law requires the shop to hold either.",
+     "right": true
+    },
+    {
+     "text": "A hire shop may keep a customer's document only for the length of a day, not longer.",
+     "right": false,
+     "why_not": "No time limit makes it acceptable. The guidelines ask whether the law requires the document to be kept."
+    }
+   ],
+   "advice_a": "Yes. Stop holding identity documents. Take a reasonable cash deposit instead, or use tracking devices.",
+   "advice_b": null,
+   "law": "The PDPC's view is that a physical NRIC should generally not be kept unless the law requires it. The same treatment applies to other identity documents that contain the NRIC number or another national identification number, such as a driving licence, passport or work pass.",
+   "takeaway": "Swapping the NRIC for a driving licence does not solve the problem.",
+   "note": "Yes, stop, and do not switch to driving licences. The PDPC's view is that you should generally not keep someone's physical NRIC unless the law requires it ({1}), and it notes that no law requires it for renting out bicycles ({3|para 5.11}). The same treatment applies to other documents that carry the NRIC number, and the guidelines name driving licences, passports and work passes ({2|para 1.6}). The PDPC suggests a monetary deposit of a reasonable amount instead and, where possible, tracking devices. Neither needs you to hold anyone's identity document.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "NRIC Advisory Guidelines para 4.1",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 1.6",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 5.11",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N008",
+    "N007",
+    "N030",
+    "N063"
+   ],
+   "support": [
+    {
+     "quote": "organisations should generally not retain an individual’s physical NRIC unless the retention of the physical NRIC is required under the law.",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "The treatment for retention of physical NRIC applies to other identification documents containing the NRIC numbers or other national identification numbers",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "the positions taken for the retention of the physical NRIC apply to the retention of other IDs that contain the NRIC number (e.g. driver's licence, passport)",
+     "from": "pdpc_faqs_nric.txt"
+    },
+    {
+     "quote": "As the retention of the customers’ physical NRIC for the rental of bicycles is not required under any law",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "It could consider using other forms of collateral, such as a monetary deposit of a reasonable amount, for the rental of bicycles.",
+     "from": "nric_guidelines_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-09",
+   "pre": "A wine shop checks that young-looking customers are old enough to buy alcohol. Staff at the counter",
+   "a": "look at the NRIC and hand it straight back",
+   "b": "scan an image of the NRIC into the till",
+   "post": ". Does the shop need to change anything?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A scan matters only because the image would be stored with an outside software provider.",
+     "right": false,
+     "why_not": "Where the image is stored is not the point. Taking a copy is already collection."
+    },
+    {
+     "text": "Looking keeps nothing, while a scan collects everything printed on the card.",
+     "right": true
+    },
+    {
+     "text": "A scan is a less reliable check of age than a trained member of staff looking at the card.",
+     "right": false,
+     "why_not": "Reliability is not the issue. The scan takes and keeps far more than the check needs."
+    }
+   ],
+   "advice_a": "No. Keep checking the card, hand it back at once and record nothing from it.",
+   "advice_b": "Yes. Stop scanning, delete the copies you do not need, and check the card by looking at it.",
+   "law": "The PDPC does not treat sight of a card as collection where there is no intention to keep control of it, it is returned at once and no data is kept. Copying it collects everything on it, which the guidelines confine to limited cases, chiefly legal requirement or high-fidelity identification.",
+   "takeaway": "Look and return is not collection; scanning is.",
+   "note": "You can go on checking ages by looking at the card and handing it straight back, but do not scan it. The PDPC does not regard a quick look as collecting personal data, as long as the card is returned at once and nothing is kept ({1}). A scan is different. It takes everything on the card, including the photograph, address and full number ({2|para 3.15}), and an age check does not need that. If you have been scanning, stop, and delete the copies you no longer need for a legal or business purpose.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "NRIC Advisory Guidelines para 5.12",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=14",
+     "kind": "guidelines"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 3.15",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N010",
+    "N009",
+    "N011",
+    "N001"
+   ],
+   "support": [
+    {
+     "quote": "PDPC does not consider it a collection of personal data on the physical NRIC.",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "when they collect a copy of the NRIC, they are considered to have collected all the personal data on the NRIC",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "there are no other viable alternatives for verifying the customer’s age",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "Organisations are generally not allowed to collect, use or disclose NRIC numbers (or copies of NRIC). They may do so only in the following specified circumstances",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "should not keep the data \"just in case\" when it is no longer necessary for the purposes for which the personal data was collected",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "but also other personal data, such as the individual’s full name, photograph, thumbprint and residential address",
+     "from": "nric_guidelines_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-10",
+   "pre": "A logistics company recruits warehouse staff online. Its HR team wants the full NRIC number of every person",
+   "a": "who applies for a post",
+   "b": "it has decided to hire",
+   "post": ". May it ask for the number?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The law requires the number in employee records, but not from people who only apply.",
+     "right": true
+    },
+    {
+     "text": "No PDPA exception covers job applicants, so none of their details may be collected.",
+     "right": false,
+     "why_not": "Applicants' details can be collected. The point is whether the NRIC number is needed at that stage."
+    },
+    {
+     "text": "Applicants have no contract with the company, so they cannot validly consent to giving the number.",
+     "right": false,
+     "why_not": "People can consent without a contract. Consent does not create a need for the number."
+    }
+   ],
+   "advice_a": "Not at that stage. Work with names and contact details, and ask for the number only from people you hire.",
+   "advice_b": "Yes. You must keep it in the employee record, so ask for it on hiring and store it securely.",
+   "law": "An employer must keep records with prescribed particulars for its employees, including the identity card number or foreign identification number (Employment Act s 95(1) and the 2016 Regulations). The PDPC notes that no law requires the number for a job application.",
+   "takeaway": "The duty to record the number comes with employment, not with an application.",
+   "note": "Ask for the number when you hire someone, not when they apply. You must keep a record for each employee ({1}), and the prescribed particulars include the identity card number or foreign identification number ({2|Employment Records Regulations 2016, First Schedule item 1(e)}). That duty does not reach people who only apply, and the PDPC notes that no law calls for the number in a job application ({3}). Until you decide to hire, names and contact details are enough. Once you hold the numbers, store them securely.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Employment Act 1968 s 95(1)",
+     "url": "https://sso.agc.gov.sg/Act/EmA1968?ProvIds=P112-#pr95-",
+     "kind": "act"
+    },
+    {
+     "label": "Employment (Employment Records, Key Employment Terms and Pay Slips) Regulations 2016, First Schedule item 1(e)",
+     "url": "https://sso.agc.gov.sg/SL/EmA1968-S148-2016",
+     "kind": "regulations"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 3.9",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N060",
+    "N061",
+    "N012"
+   ],
+   "support": [
+    {
+     "quote": "employee records containing the prescribed particulars",
+     "from": "employment_records_extracts.txt"
+    },
+    {
+     "quote": "identity card number or foreign identification number",
+     "from": "employment_records_extracts.txt"
+    },
+    {
+     "quote": "There is no requirement under the law to ask for NRIC numbers for the purpose of job applications.",
+     "from": "nric_guidelines_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-11",
+   "pre": "A co-working space lets freelancers join online and wants each person's national identity number to keep its member list in order. Most members are",
+   "a": "Singaporeans, who would give their NRIC numbers",
+   "b": "Malaysians, who would give their home identity card numbers",
+   "post": ". May it ask for the numbers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both groups work in Singapore, and the restrictions follow the place where a person works.",
+     "right": false,
+     "why_not": "The PDPC's position follows the type of number, not where the person works."
+    },
+    {
+     "text": "Passport numbers are safer to hold, so both groups should give those instead.",
+     "right": false,
+     "why_not": "The PDPC asks for passport numbers to be treated in much the same way as NRIC numbers."
+    },
+    {
+     "text": "The same test applies to foreign identity numbers, and it is not met here.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Use an email address, a mobile number or your own member number, and leave out identity numbers of any country.",
+   "advice_b": null,
+   "law": "The PDPC treats foreign national identification numbers like NRIC numbers. They may be collected where the law requires it, a PDPA exception applies, or it is necessary to establish identity to a high degree of accuracy.",
+   "takeaway": "A foreign identity number is not a way round the NRIC rules.",
+   "note": "No, whichever country issued the card. The PDPC's view is that you may collect NRIC numbers only where the law requires it, a PDPA exception applies, or you need to establish identity to a high degree of fidelity ({1}). It applies the same approach to foreign national identity numbers ({2}), so asking members for their Malaysian numbers is not a way round the point. Keeping a member list in order does not call for that level of accuracy. An email address, a mobile number or a member number of your own will do.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "NRIC Advisory Guidelines para 3.1",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC FAQs on NRIC numbers",
+     "url": "https://www.pdpc.gov.sg/organisations/faqs?topic=NRIC+Numbers",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N029",
+    "N001"
+   ],
+   "support": [
+    {
+     "quote": "would similarly apply to foreign national identification numbers",
+     "from": "pdpc_faqs_nric.txt"
+    },
+    {
+     "quote": "Organisations are generally not allowed to collect, use or disclose NRIC numbers (or copies of NRIC). They may do so only in the following specified circumstances",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "organisations should accord passports similar treatment as that for NRICs, i.e. refrain from collecting passport numbers",
+     "from": "pdpc_faqs_nric.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-12",
+   "pre": "A landlord's online portal shows tenants their leases and payments. Tenants log in",
+   "a": "through Singpass, where their user ID is the NRIC number",
+   "b": "with a strong password, using the NRIC number as user ID",
+   "post": ". Should the login be changed?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A user ID is a form of password, so the portal is using the number to authenticate.",
+     "right": false,
+     "why_not": "A user ID identifies. The PDPC advises against it because the number can be used to reach much other information about a person."
+    },
+    {
+     "text": "The number is accepted as a Singpass identifier but not as an organisation's own user ID.",
+     "right": true
+    },
+    {
+     "text": "A portal password cannot prove who a tenant is, however strong it may be.",
+     "right": false,
+     "why_not": "A strong password is an accepted method. The problem is the user ID."
+    }
+   ],
+   "advice_a": "No. Singpass proves identity through its own password and second factor. The number there only identifies the user.",
+   "advice_b": "Yes. Keep the strong password, but replace the user ID with something else, such as an email address.",
+   "law": "The PDPC's FAQs say that Singpass does not use NRIC numbers for authentication; as a default user ID they only identify. For an organisation's own system, the FAQs say that the full number should not be the user ID, and the Technical Guide suggests alternatives such as an email address.",
+   "takeaway": "Singpass can use the number as a user ID; your own portal should not.",
+   "note": "Leave the Singpass login as it is, but change the user ID if tenants sign in to your own system. The PDPC explains that Singpass does not rely on the NRIC number to prove identity. It uses other checks, and the number only identifies the user ({1}). Your own portal is treated differently. The PDPC says that organisations should avoid NRIC numbers as user names ({2|its Technical Guide, page 6}), and that holds even though the strong password does the proving. An email address is one of the alternatives it suggests ({3|page 10}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC FAQs on NRIC numbers",
+     "url": "https://www.pdpc.gov.sg/organisations/faqs?topic=NRIC+Numbers",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Technical Guide to the NRIC Guidelines, page 6",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Technical-Guide-to-Advisory-Guidelines-on-NRIC-Numbers---260819.pdf#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Technical Guide to the NRIC Guidelines, page 10",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Technical-Guide-to-Advisory-Guidelines-on-NRIC-Numbers---260819.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N027",
+    "N026",
+    "N025",
+    "N062"
+   ],
+   "support": [
+    {
+     "quote": "The Singpass system does not use NRIC numbers for authentication.",
+     "from": "pdpc_faqs_nric.txt"
+    },
+    {
+     "quote": "Organisations should not be using the full NRIC number as a user ID",
+     "from": "pdpc_faqs_nric.txt"
+    },
+    {
+     "quote": "Organisations should thus avoid the use of NRIC numbers as user names or unique identifiers in their applications, websites or public-facing systems.",
+     "from": "nric_technical_guide_2019.txt"
+    },
+    {
+     "quote": "Organisation uses the email address supplied by the user as an identifier and user name.",
+     "from": "nric_technical_guide_2019.txt"
+    },
+    {
+     "quote": "can be used to access large amounts of information relating to the individual",
+     "from": "nric_technical_guide_2019.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-13",
+   "pre": "A hotel group's new HR system gives every employee an account. The first password is the employee's NRIC number, and the system",
+   "a": "forces a new password at the first login",
+   "b": "never asks anyone to change it",
+   "post": ". Is the set-up acceptable?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Either way, the only real risk is that the staff who create accounts know the number.",
+     "right": false,
+     "why_not": "The risk is not confined to those staff. Anyone who knows the number could use it."
+    },
+    {
+     "text": "Either way, someone who knows an employee's number could be the first to log in.",
+     "right": true
+    },
+    {
+     "text": "Either way, an employer has no right to hold its employees' NRIC numbers.",
+     "right": false,
+     "why_not": "An employer must keep the number in its employee records. It should not be used as a password."
+    }
+   ],
+   "advice_a": "No. Give each employee a first password that is strong and not easily guessed, and keep NRIC numbers out of every password.",
+   "advice_b": null,
+   "law": "The PDPC says that organisations should not use NRIC numbers, in full or in part, as default passwords for employees to access systems or protected documents, such as HR systems and pay slips. Section 24 requires reasonable security arrangements for personal data.",
+   "takeaway": "A temporary NRIC password is still an NRIC password.",
+   "note": "No, and forcing a change at the first login does not cure it. Until then, anyone who knows an employee's NRIC number could open the account. The PDPC says you should not use the number as a default password for employees, and names HR systems as an example ({1}). You must make reasonable security arrangements for the personal data you hold ({2}), and the PDPC has said that using NRIC numbers to give access to it may breach that duty ({3|its media release of 2 February 2026}). Give each employee a strong first password instead.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC FAQs on NRIC numbers",
+     "url": "https://www.pdpc.gov.sg/organisations/faqs?topic=NRIC+Numbers",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC media release of 2 February 2026",
+     "url": "https://www.pdpc.gov.sg/media-events/organisations-to-cease-the-use-of-nric-numbers-for-authentication-by-31-december-2026",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "N032",
+    "N031",
+    "N046",
+    "N061",
+    "M58"
+   ],
+   "support": [
+    {
+     "quote": "NRIC numbers should not be used as the default passwords for employees to access systems and password-protected documents",
+     "from": "pdpc_faqs_nric.txt"
+    },
+    {
+     "quote": "Organisations should not use the NRIC number, whether in full or in part, as any factor of authentication.",
+     "from": "pdpc_faqs_nric.txt"
+    },
+    {
+     "quote": "may be found to have breached the Personal Data Protection Act (PDPA) for failing to make reasonable security arrangements to protect personal data.",
+     "from": "pdpc_media_release_2026.txt"
+    },
+    {
+     "quote": "identity card number or foreign identification number",
+     "from": "employment_records_extracts.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-14",
+   "pre": "An events company finds that the guest list for its own party has been open to anyone on its website for a week. It shows the names of 300 guests and",
+   "a": "their full NRIC numbers",
+   "b": "the last four characters of their NRICs",
+   "post": ". Must the company treat this as a data breach?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Four characters always reveal the full number, so both lists expose the same thing.",
+     "right": false,
+     "why_not": "That can be a risk, but the shorter list is personal data even without it."
+    },
+    {
+     "text": "A list of 300 people is always notifiable, whatever details it shows.",
+     "right": false,
+     "why_not": "The scale threshold is 500 people. Whether this breach is notifiable has to be assessed."
+    },
+    {
+     "text": "Beside a name, even four characters are data about someone who can be identified.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Take the list down at once, treat this as a data breach and assess promptly whether it must be notified.",
+   "advice_b": null,
+   "law": "A partial NRIC number is personal data where the person can be identified from it, alone or with other information the organisation has. Section 24 requires reasonable security arrangements. An organisation with reason to believe that a data breach has occurred must assess, reasonably and expeditiously, whether it is notifiable (s 26C(2)).",
+   "takeaway": "A shortened NRIC number beside a name is still personal data.",
+   "note": "Yes, take the list down now, even if it shows only the last four characters. The PDPC's view is that a partial NRIC number is personal data where the person can be identified from it together with other information you have ({1}). Here the names are on the same list, and they are personal data in their own right. So you must protect it by reasonable security arrangements ({2}). Treat this as a data breach. You must assess, reasonably and quickly, whether it has to be notified ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "NRIC Advisory Guidelines para 5.3",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=11",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "N014",
+    "N015",
+    "N050",
+    "M58"
+   ],
+   "support": [
+    {
+     "quote": "partial NRIC numbers are considered personal data under the PDPA to the extent that an individual can be identified from the partial NRIC number",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "Organisations that collect partial NRIC numbers must still comply with the Data Protection Provisions of the PDPA",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_whole.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-15",
+   "pre": "A property developer is about to launch a new condominium. It wants the full NRIC number of each person who",
+   "a": "registers interest before the launch",
+   "b": "signs an option to purchase a unit",
+   "post": ". May it collect the number?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "People who only register interest are not customers, so the PDPA does not protect them.",
+     "right": false,
+     "why_not": "The PDPA protects individuals whether or not they become customers. The number is simply not needed yet."
+    },
+    {
+     "text": "Signing the option is itself consent to any use the developer makes of the number.",
+     "right": false,
+     "why_not": "Consent is tied to notified purposes. What justifies the number is the nature of the transaction."
+    },
+    {
+     "text": "Buying property calls for accurate identification, but registering interest does not.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Ask only for names and contact details at this stage.",
+   "advice_b": "Yes. Tell buyers why you need the number, obtain their consent unless a law requires you to collect it, and protect it well.",
+   "law": "The PDPC generally accepts that property transactions call for identification to a high degree of fidelity, so the number may be collected with notice and consent. In a retail example, it says that NRIC numbers should not be collected from people registering interest in a new product.",
+   "takeaway": "Ask for the number when the transaction needs it, not when the enquiry arrives.",
+   "note": "Wait until someone signs an option. For people registering interest, take names and contact details only. In a retail example, the PDPC says the number should not be collected to record interest in a new product ({1}). Buying a unit is different. The PDPC generally accepts that property transactions call for identification to a high degree of fidelity, since a mistake may cause significant harm ({2|para 3.13(b)}). Tell each buyer why you need the number and obtain consent ({3|para 3.12}), unless a law requires you to collect it. Protect the numbers well once you hold them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "NRIC Advisory Guidelines para 5.8",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 3.13(b)",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "NRIC Advisory Guidelines para 3.12",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-for-nric-numbers---310818.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N018",
+    "N002",
+    "N004",
+    "N024"
+   ],
+   "support": [
+    {
+     "quote": "should not collect the NRIC number of individuals for the purposes of obtaining interest in its new product",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "healthcare, financial or real estate matters, such as property transactions, insurance applications and claims",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "it may collect, use or disclose his or her NRIC number with notification and consent.",
+     "from": "nric_guidelines_2018.txt"
+    },
+    {
+     "quote": "organisations are expected to provide a greater level of security to protect NRIC numbers",
+     "from": "nric_guidelines_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "pdpa-nric-16",
+   "pre": "A recruitment agency has stopped using NRIC numbers as passwords. It now emails each candidate an assessment report locked with a unique random password, which it sends",
+   "a": "in a second email to the same address",
+   "b": "by text message to the candidate's registered mobile",
+   "post": ". Is that enough?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A text message proves who the candidate is, so the report no longer needs a password.",
+     "right": false,
+     "why_not": "The password is still what protects the file. The text message only keeps it apart from the report."
+    },
+    {
+     "text": "A password sent by email can be copied, while one sent by text message cannot.",
+     "right": false,
+     "why_not": "Either can be copied. The point is that the report and the password should not travel together."
+    },
+    {
+     "text": "Anyone who gets into the mailbox would have both the report and the password.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not quite. Send the password through a separate channel, such as a text message to the registered mobile number.",
+   "advice_b": "Yes, this follows the method the PDPC and CSA suggest. Remember that it will not stop someone who tricks a candidate into sharing the password.",
+   "law": "The PDPC and CSA joint advisory, as updated in May 2026, suggests a unique password sent through a separate channel, such as a text message to a registered mobile number or email to a different registered address. It says to avoid sending the document and the password through the same channel.",
+   "takeaway": "Do not send the lock and the key through the same channel.",
+   "note": "Send the password by text message, not in a second email to the same address. A random password is a good start, but anyone who gets into that mailbox would find the report and the password together. The {1|PDPC and CSA joint advisory} says to use a separate channel, and gives a text message to the registered mobile number, or an email to a different registered address, as examples. If you already use text messages, carry on. The advisory warns that these methods have limits, and do not protect people who are tricked into giving a password away.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC and CSA Joint Advisory on NRIC numbers",
+     "url": "https://www.pdpc.gov.sg/media-events/joint-advisory-against-using-nric-numbers-for-authentication-by-the-personal-data-protection-commission-pdpc-and-cyber-security-agency-of-singapore-csa",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "N043",
+    "N044",
+    "N039"
+   ],
+   "support": [
+    {
+     "quote": "Avoid sending both the document and password through the same channel.",
+     "from": "joint_advisory_2025.txt"
+    },
+    {
+     "quote": "SMS to registered mobile number; or email to a different registered address",
+     "from": "joint_advisory_2025.txt"
+    },
+    {
+     "quote": "Organisations are responsible for deciding whether and how to authenticate their users",
+     "from": "joint_advisory_2025.txt"
+    },
+    {
+     "quote": "the methods listed do not protect individuals from social engineering attacks",
+     "from": "joint_advisory_2025.txt"
+    }
+   ]
+  }
+ ]
+}

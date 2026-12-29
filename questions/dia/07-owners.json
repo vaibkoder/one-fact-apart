@@ -1,0 +1,799 @@
+{
+ "topic": "owners",
+ "title": "The 5% ownership reports",
+ "blurb": "Who counts as a controller, what counts as holding shares, and when the seven days start.",
+ "questions": [
+  {
+   "id": "dia-owners-01",
+   "pre": "With Part 4 of the Digital Infrastructure Act in force, a fund buys 6% of the voting shares of a DC licensee. It says it wants",
+   "a": "a passive investment with no say in the business",
+   "b": "a seat on the board within a year",
+   "post": ". Must the licensee report the purchase to IMDA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Funds are always treated as acting together, so any purchase by a fund is reportable.",
+     "right": false,
+     "why_not": "There is no such rule for funds; 6% held alone is enough."
+    },
+    {
+     "text": "The report is needed once the fund votes at a general meeting, and every fund votes.",
+     "right": false,
+     "why_not": "The report turns on holding the shares, not on using the votes."
+    },
+    {
+     "text": "Holding 5% or more of the equity is enough, whatever the investor intends.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Inform IMDA in writing within seven days after you become aware that the fund has reached 5%.",
+   "advice_b": null,
+   "law": "Once in force, the Act will require a DC licensee to inform IMDA in writing within 7 days after becoming aware that a person has become a 5% controller. That includes a person who holds 5% or more of the equity interests.",
+   "takeaway": "Passive or active, 5% is 5%.",
+   "note": "Yes, report it. Once in force, the Act will require you to tell IMDA in writing within 7 days after you become aware that someone has become a 5% controller ({1|Digital Infrastructure Act 2026 s 33(a)}). A person who holds 5% or more of the equity is one ({2|s 30(1)}), and the definition does not ask why they bought. MDDI heard objections about passive investors during the consultation and kept the 5% threshold ({3|MDDI consultation outcome, 8 Sep 2026}). So do not spend time on whether the fund is truly passive. Make sure whoever keeps your share register tells you about every holder who reaches the line.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 33(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1), 5% controller",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI consultation outcome (8 Sep 2026)",
+     "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M114",
+    "M118",
+    "M129",
+    "M113"
+   ],
+   "support": [
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "holds 5% or more of the total equity interests in that licensee; or",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "The 5% threshold is a common benchmark across regulatory regimes of similar important infrastructure and sectors",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-02",
+   "pre": "With Part 4 in force, one investor holds 3% of the voting shares of a DC licensee. A second company, which also holds 3%, is",
+   "a": "a sister company of the first",
+   "b": "an unrelated investor that acts on its own",
+   "post": ". Has either become someone the licensee must report?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Interests of associates are added together, and companies in one group are associates.",
+     "right": true
+    },
+    {
+     "text": "Two holdings of 3% are always added together, but unrelated investors get longer to report.",
+     "right": false,
+     "why_not": "Unrelated investors who act on their own are not added together at all."
+    },
+    {
+     "text": "Only the larger holder is reportable, and a sister company makes the first investor larger.",
+     "right": false,
+     "why_not": "Neither holder is larger; what matters is their association."
+    }
+   ],
+   "advice_a": "Yes. Treat each as a 5% controller through its associate, and inform IMDA within seven days after becoming aware.",
+   "advice_b": "Not on these facts. Watch for any agreement between them about their shares or votes, because that would link them.",
+   "law": "Once in force, the Act will define a 5% controller as a person who, alone or together with associates, holds 5% or more of the equity. Associates include related corporations and people who agree to act together on the licensee's shares or votes.",
+   "takeaway": "Add up the associates before you decide that a holding is small.",
+   "note": "Two holdings of 3% can make a 5% controller. Once in force, the Act will count what a person holds together with associates ({1|Digital Infrastructure Act 2026 s 30(1)}). Sister companies are associates, because subsidiaries of one holding company are related ({2|s 32(1)(o)}, {3|s 32(2)(c)}). Together they hold 6%, so tell IMDA within 7 days after you become aware. If the second company is unrelated and acts on its own, you do not add the two together. That changes if they make any arrangement to act together on the shares or votes, even an unwritten one ({4|s 32(1)(r)}). Ask new investors about their associates when they buy.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1), 5% controller",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 32(1)(o)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr32-#pr32-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 32(2)(c)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr32-#pr32-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 32(1)(r)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr32-#pr32-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M119",
+    "M197",
+    "M198",
+    "M128",
+    "M113",
+    "M118"
+   ],
+   "support": [
+    {
+     "quote": "means a person who, alone or together with that person’s associates",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "(o)\tA is a related corporation of B;",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "(c)\ta subsidiary of the holding company of B.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A is a person with whom B enters, or proposes to enter, into an agreement or arrangement (whether oral or in writing and whether express or implied) that relates to any of the following matters",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "holds 5% or more of the total equity interests in that licensee; or",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-03",
+   "pre": "With Part 4 in force, an investor with no shares signs an option to buy 8% of the voting shares of a DC licensee. The option can be exercised",
+   "a": "at any time from signing",
+   "b": "only in two years, if a target is met",
+   "post": ". Does signing it trigger a report to IMDA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An option is reportable only if a fee was paid for it, and the timing does not affect the fee.",
+     "right": false,
+     "why_not": "The Act does not ask whether a fee was paid."
+    },
+    {
+     "text": "A right to acquire shares under an option counts now, even if it is conditional or for later.",
+     "right": true
+    },
+    {
+     "text": "Options are reported when they are signed and again when they lapse, under company law.",
+     "right": false,
+     "why_not": "The report comes from this Act, and it turns on who is treated as holding the shares."
+    }
+   ],
+   "advice_a": "Yes. Treat the investor as holding the 8% from signing, and inform IMDA within seven days after becoming aware.",
+   "advice_b": null,
+   "law": "Once in force, the Act will treat a person as holding an equity interest if the person has a right to acquire it under an option, whether exercisable now or later and whether or not a condition must be met first.",
+   "takeaway": "An option counts as shares from the day it is signed.",
+   "note": "Yes, in either case. The Act was not yet in force at the end of 2026, but it will treat a person as holding shares if they have the right to acquire them under an option, whether it can be used now or only later, and whether or not a condition must be met first ({1|Digital Infrastructure Act 2026 s 31(7)(c)}). So the investor is treated as holding 8% from signing, which is over the 5% line ({2|s 30(1)}). You then have 7 days after you become aware to inform IMDA in writing ({3|s 33}). Make sure options and share purchase agreements go past whoever handles the licence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 31(7)(c)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr31-#pr31-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1), 5% controller",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 33",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M122",
+    "M118",
+    "M113",
+    "M123",
+    "M114"
+   ],
+   "support": [
+    {
+     "quote": "has the right to acquire the equity interest under an option, whether the right is exercisable presently or in the future and whether on the fulfilment of a condition or not",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "holds 5% or more of the total equity interests in that licensee; or",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "has entered into a contract to purchase the equity interest",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-04",
+   "pre": "With Part 4 in force, a bank acquires an interest in 7% of the voting shares of a DC licensee. Lending is part of its ordinary business. It holds the shares",
+   "a": "as security for a loan to a shareholder",
+   "b": "as an investment for its own portfolio",
+   "post": ". Does the licensee have to report the bank to IMDA?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Banks are supervised by MAS, so they are reported only when they invest their own money.",
+     "right": false,
+     "why_not": "Supervision by MAS is not the reason; the Act looks at how the shares are held."
+    },
+    {
+     "text": "Security over shares is reported to MAS instead, while investments are reported to IMDA.",
+     "right": false,
+     "why_not": "The Act has no such split; it simply disregards the lender's security interest."
+    },
+    {
+     "text": "Shares that a lender holds as loan security are disregarded, and an investment is not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not while they are only security and the bank cannot control the votes. Ask to be told at once if either changes.",
+   "advice_b": "Yes. Inform IMDA within seven days after becoming aware that the bank holds 5% or more.",
+   "law": "Once in force, the Act will disregard an interest in shares held as loan security by a person whose ordinary business includes lending. Control of 5% of the votes counts separately. After enforcement, the interest is disregarded for 90 days, or longer if IMDA allows.",
+   "takeaway": "Security is left out until the lender enforces, and for 90 days after.",
+   "note": "If the bank holds the shares as security for a loan, you do not need to report it for now. Once in force, the Act will disregard shares held as loan security by a person whose ordinary business includes lending money ({1|Digital Infrastructure Act 2026 s 31(1)(d)}). That assumes the bank cannot control how they are voted ({4|s 30(1)}). Once the bank enforces, it has 90 days, or longer if IMDA allows, before the shares count ({2|s 31(2)}). If the bank bought the shares for its own portfolio, at 7% it is a 5% controller ({3|s 30(1)}), and you have 7 days after becoming aware to tell IMDA ({5|s 33}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 31(1)(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr31-#pr31-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 31(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr31-#pr31-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1), 5% controller",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 33",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M124",
+    "M125",
+    "M118",
+    "M223",
+    "M113",
+    "M114"
+   ],
+   "support": [
+    {
+     "quote": "any interest in a share held by a person whose ordinary business includes the lending of money if the person holds the interest as a loan security",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the period of 90 days beginning when the security was enforced",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "holds 5% or more of the total equity interests in that licensee; or",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is in a position to control 5% or more of the voting power in that licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-05",
+   "pre": "With Part 4 in force, an investor who holds 12% of the voting shares of a DC licensee, and has no associates, sells some of them to several unconnected buyers. It is left with",
+   "a": "7%",
+   "b": "4%",
+   "post": ". Does the seller's own change of holding need a report to IMDA?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A person who stops being a 5% controller is reportable, and one who stays above the line is not.",
+     "right": true
+    },
+    {
+     "text": "Every sale by a reported investor must be reported, but small sales go into the annual report.",
+     "right": false,
+     "why_not": "The Act lists the events to report, and a sale that stays above 5% is not one of them."
+    },
+    {
+     "text": "Only purchases are reportable, and a sale down to 4% means that somebody else has reached 5%.",
+     "right": false,
+     "why_not": "Ceasing to be a 5% controller is itself on the list, whoever bought the shares."
+    }
+   ],
+   "advice_a": "No. The seller is still a 5% controller. Check whether any buyer has now reached 5%.",
+   "advice_b": "Yes. Inform IMDA within seven days after becoming aware that the seller has ceased to be a 5% controller. Check the buyers too.",
+   "law": "Once in force, the Act will require a DC licensee to inform IMDA within 7 days after becoming aware that a person has become a 5% controller or has ceased to be one.",
+   "takeaway": "Report people leaving the 5% group as well as people joining it.",
+   "note": "If the investor keeps 7%, the seller's own position does not need a report. Once in force, the Act will ask you to tell IMDA when someone becomes a 5% controller ({1|Digital Infrastructure Act 2026 s 33(a)}) or stops being one ({2|s 33(b)}), and a holder who goes from 12% to 7% has done neither. If the investor falls to 4%, it has stopped being one, and you have 7 days after you become aware to report it in writing. Look at the other side of the sale too, because a buyer of 5% or more is a new controller to report.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 33(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 33(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M114",
+    "M115",
+    "M113",
+    "M118"
+   ],
+   "support": [
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a person has ceased to be a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "holds 5% or more of the total equity interests in that licensee; or",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-06",
+   "pre": "With Part 4 in force, a DC licensee's largest shareholder sold a 9% stake to one buyer on 1 March. The licensee's directors first heard of the sale on",
+   "a": "1 March",
+   "b": "22 March",
+   "post": ". When must the licensee have informed IMDA?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The deadline follows the date the buyer pays, which would normally be when directors are told.",
+     "right": false,
+     "why_not": "Payment does not start the time; the licensee's awareness does."
+    },
+    {
+     "text": "The seven days run from when the licensee becomes aware, not from the sale itself.",
+     "right": true
+    },
+    {
+     "text": "A late report is always excused if the shareholder forgot to tell the company.",
+     "right": false,
+     "why_not": "There is no need for an excuse, because time had not started to run."
+    }
+   ],
+   "advice_a": "By 8 March. Send the written report within seven days after 1 March, and keep a copy with the share records.",
+   "advice_b": "By 29 March. Record how and when you found out, and put in place a way to hear of sales sooner.",
+   "law": "Once in force, the Act will require a DC licensee to inform IMDA in writing within 7 days after becoming aware of a listed change in control. Time runs from awareness.",
+   "takeaway": "Write down the day you found out; that is when time starts.",
+   "note": "Your time starts when you become aware. Once in force, the Act will give you 7 days after becoming aware of the change to inform IMDA in writing ({1|Digital Infrastructure Act 2026 s 33}). If the directors heard on 1 March, report by 8 March. If they first heard on 22 March, report by 29 March, and keep a note of how you learned of it, because IMDA may ask. Ask major shareholders to agree now that they will tell you before they sell. A sale of 9% makes the buyer a 5% controller ({2|s 30(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 33",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1), 5% controller",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M113",
+    "M118",
+    "M114"
+   ],
+   "support": [
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "holds 5% or more of the total equity interests in that licensee; or",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-07",
+   "pre": "The Digital Infrastructure Act is fully in force. A Singapore company learns that an investor has bought 10% of its voting shares. The only licence that the company holds is",
+   "a": "a DC licence",
+   "b": "a major provider licence for its cloud service",
+   "post": ". Does the Act require it to report the investor to IMDA within seven days?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Cloud providers report at 20% and data centre operators at 5%, and this purchase is between the two.",
+     "right": false,
+     "why_not": "The Act has no separate 20% trigger for cloud providers."
+    },
+    {
+     "text": "Both must report, but a cloud provider reports to CSA and not to IMDA.",
+     "right": false,
+     "why_not": "The Act does not put this duty on major provider licensees at all."
+    },
+    {
+     "text": "The ownership reporting rules are in Part 4, which is about data centre operators only.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Inform IMDA in writing within seven days after becoming aware of the purchase.",
+   "advice_b": "Not under that rule. Check your licence conditions for any ownership clause, and check again if you start to operate a data centre.",
+   "law": "Once in force, the duty to report 5% controllers will sit in Division 2 of Part 4 and apply to DC licensees. Part 3, on major provider licences, has no equivalent.",
+   "takeaway": "The 5% report is a data centre rule, not a cloud rule.",
+   "note": "If you hold a DC licence, yes. Once in force, the Act will require a data centre licensee to inform IMDA in writing within 7 days after becoming aware of a new 5% controller ({1|Digital Infrastructure Act 2026 s 33}), and an investor with 10% is one ({2|s 30(1)}). If your only licence is a major provider licence for cloud, that rule does not apply, because it is part of the data centre rules and the major provider rules have no equivalent. Read your licence before you relax, though, since IMDA may set conditions of its own.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 33",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1), 5% controller",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M113",
+    "M118",
+    "M114"
+   ],
+   "support": [
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "holds 5% or more of the total equity interests in that licensee; or",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-08",
+   "pre": "With Part 4 in force, a DC licensee's directors have for years done whatever one person tells them. The person holds no shares and no office. The person is",
+   "a": "the founder, who sold out years ago",
+   "b": "the company's outside lawyer, giving legal advice",
+   "post": ". Is this person someone to report as an indirect controller?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An indirect controller needs no shares, but following professional advice does not make one.",
+     "right": true
+    },
+    {
+     "text": "Founders are always indirect controllers, and lawyers are barred from that position by their own rules.",
+     "right": false,
+     "why_not": "Founders are not listed as such, and the Act's exception is about advice given professionally."
+    },
+    {
+     "text": "Control needs a written agreement, and founders usually sign one when they sell.",
+     "right": false,
+     "why_not": "An informal habit of following someone's wishes is enough."
+    }
+   ],
+   "advice_a": "Yes. Treat the founder as an indirect controller. Inform IMDA within seven days after becoming aware that the founder has become one.",
+   "advice_b": "Not for giving legal advice. Look again if the lawyer starts to decide business policy.",
+   "law": "Once in force, the Act will define an indirect controller to include a person whose wishes the directors are accustomed to follow, with or without shares. It leaves out someone whose professional advice is followed only for that reason.",
+   "takeaway": "Ask whose wishes the board follows, not only who owns the shares.",
+   "note": "Look at how the board really behaves. Once in force, the Act will treat someone as an indirect controller if your directors are accustomed to act on their wishes, whether or not they own any shares ({1|Digital Infrastructure Act 2026 s 30(1)}). A founder who sold out but still gives the orders fits that. You must inform IMDA within 7 days after becoming aware that a person has become one ({2|s 33(c)}). A lawyer whose professional advice you follow is not one for that reason alone ({3|s 30(1)}). The line is crossed if the lawyer begins to decide policy.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1), indirect controller",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 33(c)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 30(1), indirect controller",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr30-#pr30-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M120",
+    "M116",
+    "M121",
+    "M113"
+   ],
+   "support": [
+    {
+     "quote": "whether acting alone or together with any other person, and whether with or without holding equity interests or controlling the voting power in the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "a person has become an indirect controller of the licensee; or",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "by reason only that they act on advice given by the person in that person’s professional capacity",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-09",
+   "pre": "With Part 4 in force, an investor plans to buy 8% of the voting shares of a DC licensee. The licence has no condition on ownership. The buyer is",
+   "a": "a local family company",
+   "b": "a foreign state-owned fund",
+   "post": ". Must the licensee get IMDA's approval under the Act before the purchase goes ahead?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Approval is needed only from 12% upwards, so neither buyer needs it for an 8% purchase.",
+     "right": false,
+     "why_not": "The Act has no approval level of that kind for share purchases."
+    },
+    {
+     "text": "Each buyer clears the purchase with its own supervisor, so IMDA approves neither of them.",
+     "right": false,
+     "why_not": "Nothing in the Act says so; the point is that the Act sets a report, not an approval."
+    },
+    {
+     "text": "For share purchases, the Act requires a report after the event, and not prior approval.",
+     "right": true
+    }
+   ],
+   "advice_a": "No, not under this Act. Prepare the report for the seven-day deadline, and check separately whether another law needs clearance.",
+   "advice_b": null,
+   "law": "Once in force, the Act will require a DC licensee to inform IMDA within 7 days after becoming aware that a person has become a 5% controller. It does not require prior approval of a share purchase, whoever the buyer is.",
+   "takeaway": "The 5% rule is a report, not a permission.",
+   "note": "No, this Act does not ask for approval first. Once in force, it will require you to inform IMDA in writing within 7 days after becoming aware that someone has become a 5% controller ({1|Digital Infrastructure Act 2026 s 33(a)}). That is a report, and it is the same for a local family company and a foreign state-owned fund. Moving the licence itself to another company is different, and does need written approval ({2|s 28(1)}). Before the purchase goes ahead, check whether any other law on foreign or significant investment applies, because this Act does not answer that. Telling IMDA early is sensible where the buyer may raise questions.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 33(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 28(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M114",
+    "M065",
+    "M113"
+   ],
+   "support": [
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A DC licence is not transferable to any other person without the written approval of the Authority.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-10",
+   "pre": "With Part 4 in force, a DC licensee is selling a data centre business as a going concern to another company. The sale covers",
+   "a": "the whole business",
+   "b": "one part of the business, with its staff and contracts",
+   "post": ". Is the acquisition one the licensee must report to IMDA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Selling a business always creates a new 5% controller, so it is caught on that ground.",
+     "right": false,
+     "why_not": "A sale of the business does not change who owns the licensee's shares."
+    },
+    {
+     "text": "The Act lists the acquisition of the business, or any part of it, as a going concern.",
+     "right": true
+    },
+    {
+     "text": "It is reportable only because staff transfer, and staff transfer in both sales.",
+     "right": false,
+     "why_not": "Staff are not the test; the test is acquiring the business as a going concern."
+    }
+   ],
+   "advice_a": "Yes. Report within seven days after becoming aware. Before completion, settle whether the buyer gets its own DC licence or IMDA approves a transfer of yours.",
+   "advice_b": null,
+   "law": "Once in force, the Act will require a DC licensee to inform IMDA within 7 days after becoming aware that a person has acquired, as a going concern, its business of operating a data centre or any part of it.",
+   "takeaway": "Selling part of the business is reportable too.",
+   "note": "Yes, whether you sell all of it or a part. Once in force, the Act will require you to inform IMDA within 7 days after becoming aware that someone has acquired your data centre business, or any part of it, as a going concern ({1|Digital Infrastructure Act 2026 s 33(d)}). The report is the smaller task. A buyer who will operate a data centre needs a DC licence of its own ({2|s 23(1)}), and your licence cannot pass to the buyer without IMDA's written approval ({3|s 28(1)}). Settle those points first and make completion depend on them, because reporting a sale does not make the buyer a licensed operator.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 33(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 28(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M117",
+    "M035",
+    "M065",
+    "M113"
+   ],
+   "support": [
+    {
+     "quote": "a person has acquired, as a going concern, the licensee’s business of operating a data centre or any part of such business",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "A DC licence is not transferable to any other person without the written approval of the Authority.",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-owners-11",
+   "pre": "With Part 4 in force, all the shares of a DC licensee move from its parent to a newly formed holding company. The new holding company is owned by",
+   "a": "the same parent, in an internal reorganisation",
+   "b": "an outside buyer",
+   "post": ". Must the licensee report to IMDA?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An internal move is reportable only because a new company is always a foreign company.",
+     "right": false,
+     "why_not": "A newly formed company may well be local, and nationality is not the test."
+    },
+    {
+     "text": "The licensee must report because its licence ends when its direct shareholder changes.",
+     "right": false,
+     "why_not": "The licence does not end; the Act asks only for a report."
+    },
+    {
+     "text": "The new holding company has itself become a 5% controller, whoever stands behind it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Report within seven days after becoming aware. For an internal move, say so and attach a chart of the group before and after.",
+   "advice_b": null,
+   "law": "Once in force, the Act will require a DC licensee to report any person who becomes a 5% controller. It has no exception for group reorganisations. MDDI has said reporting will be streamlined for transactions that do not affect material control.",
+   "takeaway": "An internal move still brings in a new controller.",
+   "note": "Yes, report it in both cases. Once in force, the Act will require you to inform IMDA within 7 days after becoming aware that a person has become a 5% controller ({1|Digital Infrastructure Act 2026 s 33(a)}). The new holding company has become one, and the Act makes no exception because the same parent is still at the top. MDDI has said it will streamline reporting for transactions that do not affect material control ({2|MDDI consultation outcome, 8 Sep 2026}), which may make an internal move quicker to report. It has not said that no report is needed. Put the filing on the checklist for every reorganisation, along with the tax and company steps.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 33(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr33-#pr33-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI consultation outcome (8 Sep 2026)",
+     "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M114",
+    "M130",
+    "M113",
+    "M118"
+   ],
+   "support": [
+    {
+     "quote": "a person has become a 5% controller of the licensee",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "we will streamline the operational reporting process for transactions that do not affect the material control of regulated entities (e.g., pro-forma transactions)",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "holds 5% or more of the total equity interests in that licensee; or",
+     "from": "dia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

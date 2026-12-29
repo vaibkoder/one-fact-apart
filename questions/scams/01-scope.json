@@ -1,0 +1,399 @@
+{
+ "topic": "scope",
+ "title": "Is the loss inside the framework?",
+ "blurb": "When the Shared Responsibility Framework for phishing losses applies, and when it does not.",
+ "questions": [
+  {
+   "id": "scams-scope-01",
+   "pre": "A bank customer gets a WhatsApp message that seems to come from her bank. She then gives her login details",
+   "a": "by typing them into a copy of the bank's website",
+   "b": "by reading them to a caller who claims to work there",
+   "post": ". A scammer moves S$12,000 that afternoon. The bank asks whether to treat her claim under the Shared Responsibility Framework.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A customer who speaks to the scammer has agreed to the transfers that follow the call.",
+     "right": false,
+     "why_not": "Giving away her login details is not agreement to the transfers. She may still have an unauthorised transaction claim."
+    },
+    {
+     "text": "The framework covers only login details entered on a fake digital platform.",
+     "right": true
+    },
+    {
+     "text": "A telephone call leaves no written record, and the framework needs one for every claim.",
+     "right": false,
+     "why_not": "The bank may ask for messages with the scammer, but the gap here is that no fake platform was used."
+    }
+   ],
+   "advice_a": "Take the claim into the framework. Check whether the bank met each listed duty, and tell her how long the investigation will take.",
+   "advice_b": "Treat it as outside the framework. Investigate it under your usual process for unauthorised transactions, and explain that to her.",
+   "law": "The framework covers a scam that impersonates a legitimate business or government entity over digital messaging, where the user enters login details on a fabricated digital platform and they are used for transactions the user did not intend.",
+   "takeaway": "Ask where the password was typed, not only who took it.",
+   "note": "If she typed her login into a copy of your website, assess the claim under the Shared Responsibility Framework. It covers details entered on a fake digital platform ({1|SRF Guidelines para 2.1}) and then used for payments the customer did not intend ({1|SRF Guidelines para 2.1}). If she read them to a caller, the framework does not apply, because MAS and IMDA chose to leave out phishing by non-digital means ({2|MAS and IMDA response paper para 3.5}). That does not end the matter. You are still expected to investigate under your usual process for unauthorised transactions ({3|SRF Guidelines para 7.6}), and to tell her clearly which process you are using.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS and IMDA response to feedback on the Shared Responsibility Framework (October 2024) para 3.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/srf/mas-imda-response-to-consultation-on-shared-responsibility-framework.pdf#page=7",
+     "kind": "other"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 7.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L005",
+    "L006",
+    "L007",
+    "L023",
+    "L025"
+   ],
+   "support": [
+    {
+     "quote": "the account user enters his account credentials on a fabricated digital platform",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the fraudulently obtained credentials are used to perform transactions that the account user did not intend to be performed",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "MAS and IMDA will maintain the consulted policy position to exclude these types of scams. Phishing via non-digital means",
+     "from": "srf_response_2024.txt"
+    },
+    {
+     "quote": "based on its existing investigation and claim resolution process for all other claims involving unauthorised transactions",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "perpetrated through the impersonation of a legitimate business or government entity, e.g., FIs, non-banks and government agencies",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-scope-02",
+   "pre": "A text message leads a customer to a fake copy of her bank's website, where she types her login, card number and codes. A scammer then takes S$6,000",
+   "a": "by transfer from her savings account",
+   "b": "by charging it to her Singapore-issued credit card",
+   "post": ". The bank asks which rules decide who bears the loss.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Money charged to a credit card is the bank's own, so the customer has no loss to share.",
+     "right": false,
+     "why_not": "The charges are billed to her, so someone must still decide who bears them."
+    },
+    {
+     "text": "The framework protects accounts that hold savings, and a credit facility can never qualify.",
+     "right": false,
+     "why_not": "The definition includes a credit facility. Cards are left out by a separate statement."
+    },
+    {
+     "text": "Transactions on cards issued in Singapore follow the banks' card code instead of the framework.",
+     "right": true
+    }
+   ],
+   "advice_a": "Use the Shared Responsibility Framework. Check whether the bank met each of its listed duties.",
+   "advice_b": "Use the card agreement and the banks' card code. Check when she told the bank, and whether she was grossly negligent.",
+   "law": "The framework does not apply to credit, charge or debit cards issued in Singapore. A tribunal has described the banks' card code as capping loss before notice at S$100, unless there was fraud, gross negligence or a late report of a lost or stolen card.",
+   "takeaway": "Check which product was used before you choose the rules.",
+   "note": "If the money left her savings account by transfer, use the Shared Responsibility Framework. If it was charged to her credit card, the framework does not apply, even though she fell for the same fake website. Cards issued in Singapore were left out because they have a loss-sharing code of their own ({1|SRF Guidelines para 1.3}). A tribunal has described that code as limiting a cardholder to S$100 for charges made before notice, unless there was fraud, gross negligence or a late report of a lost or stolen card ({2|JGX v JGZ [24]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 1.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "JGX v JGZ [2026] SGSCT 11 [24]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGSCT_11",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L002",
+    "L049"
+   ],
+   "support": [
+    {
+     "quote": "the responsibility sharing set out in these Guidelines do not apply to transactions on credit cards, charge cards and debit cards issued in Singapore.",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "cardholder bearing responsibility for a maximum of S$100 in total",
+     "from": "case_2026_SGSCT_11.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-scope-03",
+   "pre": "A text message posing as an e-wallet company leads a customer to a fake page, where she types her login. A scammer takes the S$700 in her wallet. The wallet, issued by a major payment institution, can hold at most",
+   "a": "S$5,000",
+   "b": "S$1,000",
+   "post": ". The company asks whether the Shared Responsibility Framework applies to her claim.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A wallet with the lower limit is too small for payment services rules to apply to its issuer.",
+     "right": false,
+     "why_not": "The issuer is still a major payment institution. The wallet is left out because of what it can hold."
+    },
+    {
+     "text": "The framework covers only accounts that are able to hold more than S$1,000.",
+     "right": true
+    },
+    {
+     "text": "The framework compares the loss with the wallet's limit, and leaves out losses above half of it.",
+     "right": false,
+     "why_not": "Half the balance matters only to one duty about drained accounts. It does not decide whether the framework applies."
+    }
+   ],
+   "advice_a": "Yes. Assess the claim under the framework and check each listed duty, although the wallet held only S$700.",
+   "advice_b": "No. Handle her claim fairly under your own terms and complaints process, and tell her why the framework does not apply.",
+   "law": "A protected account must be capable of holding more than S$1,000 at any one time. The balance on the day does not matter. MAS has said that e-wallets which cannot hold more than S$1,000 are left out.",
+   "takeaway": "Look at what the wallet can hold, not what it held.",
+   "note": "If the wallet can hold S$5,000, assess her claim under the Shared Responsibility Framework, even though it held only S$700 that day. The test is whether the account is capable of holding more than S$1,000 ({1|SRF Guidelines para 2.1}), and the framework covers payment companies as well as banks ({2|SRF Guidelines para 1.1}). If the wallet can never hold more than S$1,000, the framework does not apply. MAS said it chose that line on purpose ({3|MAS and IMDA response paper para 8.4}). Still handle her complaint fairly under your own terms, and tell her plainly why the framework does not cover it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 1.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS and IMDA response to feedback on the Shared Responsibility Framework (October 2024) para 8.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/srf/mas-imda-response-to-consultation-on-shared-responsibility-framework.pdf#page=22",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "L001",
+    "L004",
+    "L030"
+   ],
+   "support": [
+    {
+     "quote": "is capable of having a balance of more than S$1,000 (or equivalent amount expressed in any other currency) at any one time, or is a credit facility",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "banks and relevant payment service providers that have issued a protected account (“responsible financial institutions” or “responsible FIs”)",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "capability of having an e-money balance of more than $1,000 will not be scoped into the SRF",
+     "from": "srf_response_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-scope-04",
+   "pre": "After an email posing as his Singapore bank, a customer types his login into a copy of its website, and S$20,000 is taken. He",
+   "a": "lives and works in Singapore",
+   "b": "lives in Jakarta and banks from there",
+   "post": ". The bank asks whether the Shared Responsibility Framework covers his claim.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A scam sent by email is treated as happening where the bank keeps its servers.",
+     "right": false,
+     "why_not": "There is no server test. He is covered because he is a customer of an institution in Singapore."
+    },
+    {
+     "text": "The framework covers all customers of financial institutions in Singapore, wherever they live.",
+     "right": true
+    },
+    {
+     "text": "Residence stops mattering once an account in Singapore has been open for a full year.",
+     "right": false,
+     "why_not": "No minimum period applies. Customers who live abroad are covered from the start."
+    }
+   ],
+   "advice_a": "Yes. Assess the claim under the framework, check each listed duty, and give him the usual timeline and written outcome.",
+   "advice_b": null,
+   "law": "MAS and IMDA have said that the framework applies to all customers of financial institutions in Singapore, including foreign residents who receive the services overseas. The telco part does not extend to subscribers of foreign telcos.",
+   "takeaway": "Where the customer lives does not decide it.",
+   "note": "Yes, assess his claim under the Shared Responsibility Framework, even if he lives in Jakarta. MAS and IMDA have said it applies to all customers of financial institutions in Singapore, including foreign residents who use the services overseas ({1|MAS and IMDA response paper para 8.3}). What matters is that he typed his login into a fake platform ({2|SRF Guidelines para 2.1}) and that payments he did not intend followed. Using a foreign telco could matter to the telco part of the framework, but this scam came by email. Check your listed duties and give him a written outcome in the usual way.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS and IMDA response to feedback on the Shared Responsibility Framework (October 2024) para 8.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/srf/mas-imda-response-to-consultation-on-shared-responsibility-framework.pdf#page=22",
+     "kind": "other"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L006",
+    "L028"
+   ],
+   "support": [
+    {
+     "quote": "The SRF will apply to all customers of FIs in Singapore. Customers of FIs who are foreign residents",
+     "from": "srf_response_2024.txt"
+    },
+    {
+     "quote": "the account user enters his account credentials on a fabricated digital platform",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-scope-05",
+   "pre": "A customer follows an emailed link to a fake copy of her bank's website and types her login. S$15,000 is taken. A month earlier, the bank had",
+   "a": "given customers no warning about such websites",
+   "b": "warned every customer about this very website",
+   "post": ". The bank asks whether it should still assess her claim under the Shared Responsibility Framework.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A warning takes a claim outside the framework only if the customer confirmed reading it.",
+     "right": false,
+     "why_not": "The framework has no such test. Even a warning she had confirmed would not take the claim outside."
+    },
+    {
+     "text": "A scam stays within the framework even if the bank has already told customers about it.",
+     "right": true
+    },
+    {
+     "text": "Warnings are for the telco to give, so a bank's own message is not taken into account.",
+     "right": false,
+     "why_not": "The framework does not hand warnings to telcos. Their listed duties concern the filtering of SMS."
+    }
+   ],
+   "advice_a": "Yes. Assess it in the usual way. Check whether the bank met its listed duties, and whether its own negligence or breach of another MAS requirement caused the loss. The warning answers neither.",
+   "advice_b": null,
+   "law": "MAS and IMDA decided against a blanket exemption for known types of scam, because it could weaken the reason for banks and telcos to keep up their controls. The bank answers for breach of a listed duty, and also for loss from its own negligence or breach of MAS requirements.",
+   "takeaway": "A warning to customers does not replace the bank's own controls.",
+   "note": "Yes, assess her claim under the Shared Responsibility Framework, even though you had warned everyone about that very website. Some in the industry asked for publicised scams to be left out. MAS and IMDA refused, because an exemption could weaken the reason to keep up controls ({1|MAS and IMDA response paper para 3.6}). So do not rest the outcome on the warning. Check first whether you failed in a listed duty ({2|MAS and IMDA response paper para 5.6}). Then check whether your own negligence or breach of another MAS requirement caused the loss, because you would be responsible for that too ({3|SRF Guidelines para 6.3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS and IMDA response to feedback on the Shared Responsibility Framework (October 2024) para 3.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/srf/mas-imda-response-to-consultation-on-shared-responsibility-framework.pdf#page=7",
+     "kind": "other"
+    },
+    {
+     "label": "MAS and IMDA response to feedback on the Shared Responsibility Framework (October 2024) para 5.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/srf/mas-imda-response-to-consultation-on-shared-responsibility-framework.pdf#page=12",
+     "kind": "other"
+    },
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 6.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L006",
+    "L026",
+    "L031",
+    "L147"
+   ],
+   "support": [
+    {
+     "quote": "there will not be a blanket exemption as doing so could disincentivise FIs and Telcos",
+     "from": "srf_response_2024.txt"
+    },
+    {
+     "quote": "to provide payouts under the SRF only if there is failure to discharge their specified duties",
+     "from": "srf_response_2024.txt"
+    },
+    {
+     "quote": "will be responsible for losses arising from a seemingly authorised transaction if the loss arises from any action or omission by the responsible FI",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the account user enters his account credentials on a fabricated digital platform",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-scope-06",
+   "pre": "A customer gets a message with a link, which seems to come from",
+   "a": "a department store on Orchard Road",
+   "b": "a Korean online store that delivers to Singapore",
+   "post": ". It opens a copy of the store's payment page, which asks for her bank login. S$7,000 is then moved without her knowledge. Her bank asks whether the Shared Responsibility Framework applies.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only the bank's location counts, and the impersonated business may be based and trade anywhere.",
+     "right": false,
+     "why_not": "The impersonated business must be a Singapore entity or one that offers services to Singapore residents."
+    },
+    {
+     "text": "The business being impersonated may be foreign if it serves people living in Singapore.",
+     "right": true
+    },
+    {
+     "text": "Impersonating any shop is enough, whether or not that shop has customers in Singapore.",
+     "right": false,
+     "why_not": "A foreign business with no services for Singapore residents would fall outside the definition."
+    }
+   ],
+   "advice_a": "Yes. Assess the claim under the framework, and note in the file which business was impersonated and how it serves people here.",
+   "advice_b": null,
+   "law": "The scam must impersonate a legitimate business or government entity. That means Singapore government agencies, entities incorporated in Singapore, and entities incorporated elsewhere that offer services to Singapore residents.",
+   "takeaway": "A foreign brand counts if it serves people here.",
+   "note": "Yes, assess her claim under the Shared Responsibility Framework in both cases. The scam must impersonate a legitimate business or government entity ({1|SRF Guidelines para 2.1}), and that includes a foreign business if it offers services to Singapore residents ({1|SRF Guidelines para 2.1, definition of legitimate business}). A Korean store that delivers here meets that test. The answer could differ for a foreign shop that has nothing to do with Singapore. Note in your file which business was copied and how it serves customers here, then check your listed duties in the usual way.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guidelines on Shared Responsibility Framework (SRF Guidelines) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L005",
+    "L006",
+    "L007",
+    "L124"
+   ],
+   "support": [
+    {
+     "quote": "perpetrated through the impersonation of a legitimate business or government entity, e.g., FIs, non-banks and government agencies",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "entities incorporated in Singapore; or entities incorporated outside Singapore that offer services to Singapore residents",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the account user enters his account credentials on a fabricated digital platform",
+     "from": "srf_guidelines.txt"
+    },
+    {
+     "quote": "the fraudulently obtained credentials are used to perform transactions that the account user did not intend to be performed",
+     "from": "srf_guidelines.txt"
+    }
+   ]
+  }
+ ]
+}

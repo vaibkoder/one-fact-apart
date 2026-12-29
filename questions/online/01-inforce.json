@@ -1,0 +1,409 @@
+{
+ "topic": "inforce",
+ "title": "Which harms count today",
+ "blurb": "What the new Act already covers, and what it does not cover yet.",
+ "questions": [
+  {
+   "id": "online-inforce-01",
+   "pre": "Without her consent, a public post names a clinic's nurse and",
+   "a": "gives her home address so that readers can go and confront her",
+   "b": "thanks her for working through a serious illness, which it describes",
+   "post": ". She is upset and asks the clinic whether the Online Safety Commission can act.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act's harm of disclosing private information without consent is not yet in force.",
+     "right": true
+    },
+    {
+     "text": "The Commission cannot act on a post about a person unless the writer intended serious harm to that person.",
+     "right": false,
+     "why_not": "Doxxing asks what a reasonable person would conclude, and serious harm is not the test."
+    },
+    {
+     "text": "Health details are personal data, so only the Personal Data Protection Commission may act on them.",
+     "right": false,
+     "why_not": "The gap comes from commencement, not from a division between regulators."
+    }
+   ],
+   "advice_a": "Help her report it to the Commission as doxxing now. She need not go to the platform first.",
+   "advice_b": "Do not count on the Commission yet. Ask the writer and the platform to take the illness details down.",
+   "law": "Only harms whose definitions are in force count. Doxxing is one. Non-consensual disclosure of private information (OSRAA s 11) was not in force on 29 December 2026.",
+   "takeaway": "Check that the harm has started before you check whether it fits.",
+   "note": "If the post gives her address so that people will confront her, help her report it now. That is doxxing, because a reasonable person would conclude the address was likely meant to cause her distress ({1|OSRAA s 10(1)}). If the post kindly reveals her illness, she cannot use that route yet. The Act does describe a harm of disclosing private information without consent ({2|OSRAA s 11(1)}), but it had not started on 29 December 2026, and the Commissioner acts only on harms that are in force ({3|OSRAA s 3(1)}). For now, ask the writer and the platform to remove the details.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 11(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O001",
+    "O002",
+    "O003",
+    "O016",
+    "O035"
+   ],
+   "support": [
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "In this Act, “non‑consensual disclosure of private information” means the publication of any private information of a person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "“online harmful activity” means any of the following types of online activities, other than an activity the definition of which in Part 3 has not been brought into operation",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Paragraph (1) does not apply if the alleged online harmful activity falls within any of the following types of online harmful activity",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "The remaining eight categories2 of online harms under OSRAA will be progressively implemented.",
+     "from": "osc_launch_release.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-inforce-02",
+   "pre": "A polite but false post on",
+   "a": "Facebook, which is prescribed for some of the Commissioner's powers,",
+   "b": "a small hobby forum, which is not prescribed for any of them,",
+   "post": " says a caterer's director also owns a rival kitchen. The director wants the Commissioner to order a reply notice beside it.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Reply notices are ordered only where the false post has already caused the business measurable loss.",
+     "right": false,
+     "why_not": "Loss is not the obstacle. The power has not been brought into operation."
+    },
+    {
+     "text": "The Commissioner may order a reply only against the writer and never against a platform.",
+     "right": false,
+     "why_not": "The Act does provide for a platform version, but neither version has started."
+    },
+    {
+     "text": "Right-of-reply directions are not yet in force against any platform, large or small.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not ask the Commissioner for a reply notice. Consider applying to court for a correction order against the writer under POHA.",
+   "advice_b": null,
+   "law": "Right-of-reply directions (OSRAA ss 34 and 35) and the false material harm were not in force on 29 December 2026. Under POHA s 15B a court may order the publisher of a false statement of fact to publish a correction.",
+   "takeaway": "The right of reply is on the page, but not yet in force.",
+   "note": "Do not spend time asking the Commissioner for a reply notice, whichever site the post is on. The Act provides for one ({1|OSRAA s 35(1)}), but on 29 December 2026 neither that power nor the harm of publishing false material had started. A platform's place on the prescribed list does not change that. For a correction now, go to court. The person the false statement is about can apply for a correction order against whoever published it, if the court finds the statement false and the order just and equitable ({2|POHA s 15B(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 35(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 15B(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr15B-#pr15B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O001",
+    "O009",
+    "O010",
+    "O011"
+   ],
+   "support": [
+    {
+     "quote": "A right‑of‑reply (online service) direction is a direction requiring the recipient to communicate a reply notice",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "A court may, on an application by the subject of an alleged false statement of fact (called in this section a relevant statement), make a correction order against an individual or entity",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "A right‑of‑reply (user) direction may only be given in respect of a publication of false material as defined in section 17",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "“online harmful activity” means any of the following types of online activities, other than an activity the definition of which in Part 3 has not been brought into operation",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-inforce-03",
+   "pre": "Overnight, thirty people each post a mild jibe about a shop manager. Only when read together would a reasonable person find the posts abusive and distressing. She plans to",
+   "a": "report them to the Online Safety Commission",
+   "b": "send the page's administrator an online harm notice",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Mild posts add up to harassment for a report, but not for a notice to an administrator.",
+     "right": true
+    },
+    {
+     "text": "An administrator may ignore a notice about more than one writer, while the Commission may not.",
+     "right": false,
+     "why_not": "Nothing limits a notice to one writer. The difference lies in the definition of harassment."
+    },
+    {
+     "text": "The Commission can act on any unkind post, while an administrator needs proof that she was distressed.",
+     "right": false,
+     "why_not": "Both apply a reasonable person test, and actual distress is not required."
+    }
+   ],
+   "advice_a": "Go ahead, treating the posts as one pattern. Report them to the platform first and wait 24 hours.",
+   "advice_b": "Do not rely on a notice alone. Ask the administrator informally to remove the posts, and report the pattern to the Commission.",
+   "law": "Posts that are not harassment alone may be judged together under OSRAA s 9(4). That rule applies to reports and directions (Parts 4 to 6) but not to claims against administrators and platforms (Parts 11 and 12).",
+   "takeaway": "Thirty small posts are one harm for the Commission, not for a notice.",
+   "note": "Take the pattern to the Commission rather than resting on a notice. For a report, posts that are mild on their own can be judged together, looking at their number, timing and nature ({1|OSRAA s 9(4)}). Report them to the platform first and wait 24 hours. A notice to the page's administrator works differently. For that purpose the Act leaves the rule on combining posts out of the definition ({2|OSRAA s 3(1)}), so each jibe is tested alone and may fall short. You can still ask the administrator informally to take the posts down.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 9(4)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O005",
+    "O006",
+    "O034"
+   ],
+   "support": [
+    {
+     "quote": "is nevertheless treated as satisfying those requirements if it would satisfy those requirements when considered together with one or more other communications of online material",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "for the purposes of Parts 11 and 12, has the meaning given by section 9(1), (2) and (3) only",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-inforce-04",
+   "pre": "A sales executive in Singapore finds a stream of threatening and abusive messages about her from colleagues in",
+   "a": "an open forum that anyone can read",
+   "b": "a private staff chat group of nine people",
+   "post": ". HR asks whether this can amount to online harassment under the new Act.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A staff chat group is treated as public once it has more members than one household.",
+     "right": false,
+     "why_not": "No head count makes a chat public. Harassment has no public audience requirement."
+    },
+    {
+     "text": "Harassment needs no public audience. Material made available to one person in Singapore can be enough.",
+     "right": true
+    },
+    {
+     "text": "Threats between colleagues always count, wherever they are sent, because an employer owes a duty of care.",
+     "right": false,
+     "why_not": "The Act's definition turns on the material and its likely effect, not on employment."
+    }
+   ],
+   "advice_a": "Treat it as online harassment. Preserve the messages, have her report them to the platform, and support a report to the Commission after 24 hours.",
+   "advice_b": null,
+   "law": "Online harassment is the communication of material a reasonable person would find threatening, abusive or insulting and likely to distress. To communicate is to make material available to one or more persons in Singapore.",
+   "takeaway": "Harassment does not need a public audience.",
+   "note": "Yes, treat this as online harassment even if it stays inside a small staff chat. The test is whether a reasonable person would find the messages threatening or abusive and likely to distress her ({1|OSRAA s 9(1)}). They need only be made available to one or more persons in Singapore ({2|OSRAA s 3(1)}), so a private group does not take them outside the Act. Preserve the messages and have her report them to the platform. If that does not resolve matters, she can report to the Commission once 24 hours have passed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 9(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O004",
+    "O007",
+    "O008",
+    "O034"
+   ],
+   "support": [
+    {
+     "quote": "“online harassment” means the communication of online material that a reasonable person would conclude is —\n(a)\tthreatening, abusive, insulting, sexual or indecent; and\n(b)\tlikely to cause a person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "means to make the material available to one or more persons in Singapore on or through the Internet",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "means any internet domain, website, webpage, chatroom, chat group, channel, group, forum, social media account page or any other location, that can be accessed by means of the Internet",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-inforce-05",
+   "pre": "A former client frightens a fitness studio's instructor. He",
+   "a": "checks her public page every day, which she has not tried to stop",
+   "b": "joins and posts in every online group she joins, though she blocked him",
+   "post": ". He never messages her. The studio asks whether to help her report online stalking.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Reading a page left open to him is not stalking, but pursuing her after a block can be.",
+     "right": true
+    },
+    {
+     "text": "Stalking requires a threat, and joining her groups after a block counts as one in law.",
+     "right": false,
+     "why_not": "No threat is needed. The pattern of making his presence felt is enough."
+    },
+    {
+     "text": "Nothing done around a public page can be stalking, while anything done in her groups is.",
+     "right": false,
+     "why_not": "Public or private makes no difference. The conduct, and whether she tried to stop it, matter."
+    }
+   ],
+   "advice_a": "Do not report it as stalking on these facts. Suggest she block him and tell him to stop, and keep a record.",
+   "advice_b": "Help her report it as online stalking, after reporting to the platform and waiting 24 hours. Keep dated records of each group he joined.",
+   "law": "Online stalking is a course of conduct involving acts associated with stalking that is likely to distress. The Act's examples include following a person into communities after a block, but not checking a public page left open.",
+   "takeaway": "Whether she has tried to stop him can change how the same attention is judged.",
+   "note": "If he only reads her public page, do not report it as stalking yet. The Act gives that very example as conduct not associated with stalking, where she has taken no steps to stop it ({1|OSRAA s 12(2)}). She should block him and keep a record. If he keeps appearing in every group she joins after being blocked, help her report it. Persistently making his presence felt can be stalking, even without a message, if a reasonable person would think it likely to distress her ({2|OSRAA s 12(1)}). Report to the platform first and wait 24 hours.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 12(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr12-#pr12-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 12(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr12-#pr12-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O013",
+    "O014",
+    "O015",
+    "O034"
+   ],
+   "support": [
+    {
+     "quote": "Y uses Y’s social media account to follow X’s public social media page and regularly checks for updates in a case where X has not taken steps to stop Y from doing so.",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "that involves online acts or omissions associated with stalking; and\n(b)\tthat a reasonable person would conclude is likely to cause the victim harassment, alarm, distress or humiliation",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Despite this, Y joins every online community that X is part of across multiple social media services, and persistently makes Y’s presence felt to X",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-inforce-06",
+   "pre": "A public post threatens a delivery rider by name with a beating. The rider, who",
+   "a": "is badly shaken by it",
+   "b": "shrugs it off as bluster",
+   "post": ", wants it taken down. His company asks whether it can still be reported as online harassment.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any post that names a worker at a business counts as harassment, whatever it says.",
+     "right": false,
+     "why_not": "Naming someone is not enough. The material must be of the kinds the Act lists."
+    },
+    {
+     "text": "Threats of violence are always reported to the Commission as incitement, where reaction is irrelevant.",
+     "right": false,
+     "why_not": "Incitement of violence was not in force, and it concerns groups rather than one rider."
+    },
+    {
+     "text": "The test is what a reasonable person would conclude, not how the rider in fact reacted.",
+     "right": true
+    }
+   ],
+   "advice_a": "Support the report. Keep a copy of the post, have him report it to the platform, then go to the Commission after 24 hours.",
+   "advice_b": null,
+   "law": "Online harassment is judged by whether a reasonable person would conclude that the material is threatening, abusive or insulting and likely to cause the victim harassment, alarm, distress or humiliation. Actual distress is not an element.",
+   "takeaway": "A calm victim is still a victim.",
+   "note": "Go ahead and support the report, however he took it. Online harassment is judged from the outside: would a reasonable person find the post threatening and likely to alarm or distress him ({1|OSRAA s 9(1)})? A named threat of a beating fits that. His own calm does not take the post outside the Act, so do not build the report around how upset he is. Keep a copy, have him report it to the platform, and go to the Commission once 24 hours have passed ({2|Reports Regulations reg 3(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 9(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reports to Commissioner) Regulations 2026 reg 3(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S396-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O001",
+    "O004",
+    "O034"
+   ],
+   "support": [
+    {
+     "quote": "“online harassment” means the communication of online material that a reasonable person would conclude is —\n(a)\tthreatening, abusive, insulting, sexual or indecent; and\n(b)\tlikely to cause a person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "must be made at least 24 hours before the person makes a report under section 23(1) of the Act",
+     "from": "regs_reports_s396.txt"
+    },
+    {
+     "quote": "“online harmful activity” means any of the following types of online activities, other than an activity the definition of which in Part 3 has not been brought into operation",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  }
+ ]
+}

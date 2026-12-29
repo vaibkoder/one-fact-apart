@@ -1,0 +1,456 @@
+{
+ "topic": "asean",
+ "title": "ASEAN model clauses",
+ "blurb": "Using the ASEAN model clauses to send personal data out of Singapore: which module, what to add and what to leave alone.",
+ "questions": [
+  {
+   "id": "crossborder-asean-01",
+   "pre": "A logistics company will send customers' names and addresses to its delivery contractor in Vietnam. They sign the ASEAN model clauses for processors",
+   "a": "exactly as published",
+   "b": "with an added line naming Vietnam as the destination",
+   "post": ". Is the contract ready to rely on under the PDPA?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The clauses bind only once the regulators of both countries have been told of the transfer.",
+     "right": false,
+     "why_not": "Neither the clauses nor the regulations require any such notice."
+    },
+    {
+     "text": "Added wording turns the ASEAN clauses into a private contract, which then needs the PDPC's approval.",
+     "right": false,
+     "why_not": "The clauses may be varied, and no PDPC approval is required."
+    },
+    {
+     "text": "A PDPA transfer contract must name the destination, and the published schedule has no line for it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not yet. Add a line that names Vietnam, and any other country the data may reach, before you send anything.",
+   "advice_b": "Yes, once the description of the transfer is complete. Keep the destination line accurate if anything changes.",
+   "law": "A transfer contract must specify the countries and territories to which the data may be transferred. The PDPC recognises the ASEAN clauses for this purpose, but their Appendix A covers the parties, data subjects and purposes, not destinations.",
+   "takeaway": "Add the destination country to the ASEAN clauses yourself.",
+   "note": "Add a line naming Vietnam before you send the addresses if you signed the clauses exactly as published. If that line is already there, complete the description of the transfer and go ahead. A transfer contract must specify the countries to which the data may go ({1}), and the published schedule does not ask for them. The PDPC recognises the ASEAN clauses for overseas transfers ({2|PDPC guidance on the ASEAN clauses, para 2}) and does not mention this gap, so the point is not settled. Naming the country is the prudent course and costs one line.",
+   "position": "cautious",
+   "open_note": "The PDPC recognises the ASEAN clauses for the transfer obligation without saying that a country line must be added. The regulation requires one on its face, so adding it is the prudent course.",
+   "cites": [
+    {
+     "label": "PDP Regulations 2021 reg 11(2)(b)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr11-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC guidance on the ASEAN clauses para 2",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Singapore-Guidance-for-Use-of-ASEAN-MCCs.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X004",
+    "X014",
+    "X028"
+   ],
+   "support": [
+    {
+     "quote": "specify the countries and territories to which the personal data may be transferred under the contract",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "recognises and encourages the use of the ASEAN MCCs to fulfil the Transfer Limitation Obligation",
+     "from": "pdpc_asean_mcc_guidance_2021.txt"
+    },
+    {
+     "quote": "The details of the transfer and the Personal Data involved are specified in Appendix A",
+     "from": "asean_mcc.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-asean-02",
+   "pre": "A Singapore retailer will send its customer list to a call centre in Manila, which will use it",
+   "a": "only to call customers on the retailer's behalf",
+   "b": "to sell the call centre's own products",
+   "post": ". Which ASEAN module fits?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The module follows whether the recipient acts for the sender's purposes or its own.",
+     "right": true
+    },
+    {
+     "text": "The module follows the exporter's role, and a retailer that owns the list is always a controller.",
+     "right": false,
+     "why_not": "The exporter is a controller in each case; it is the importer's role that differs."
+    },
+    {
+     "text": "The module follows the recipient's industry, and call centres are always treated as processors.",
+     "right": false,
+     "why_not": "A call centre that uses data for its own purposes is a controller."
+    }
+   ],
+   "advice_a": "Use Module 1, for transfers to a processor, and set out the retailer's purposes in Appendix A.",
+   "advice_b": "Use Module 2, for transfers to another controller, and first confirm that the retailer may lawfully disclose the list for that purpose.",
+   "law": "Module 1 is for importers contracted solely to process the data or provide a related service. Module 2 is for importers that process it for their own purposes, and the exporter warrants that the disclosure and transfer are lawful.",
+   "takeaway": "Whose purposes the importer serves decides the ASEAN module.",
+   "note": "Use Module 1 if the call centre only rings customers for you, because that module is for importers contracted solely to process your data or provide a related service ({1|ASEAN model clauses, Module 1}). Set out your purposes in Appendix A. If it will sell its own products, use Module 2, which is for importers with purposes of their own ({2|Module 2}). Before you sign that one, confirm that you may lawfully disclose the list for the call centre's use. You will be warranting that the disclosure and transfer are lawful ({3|Module 2 clause 2.1}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ASEAN model clauses, Module 1",
+     "url": "https://asean.org/wp-content/uploads/3-ASEAN-Model-Contractual-Clauses-for-Cross-Border-Data-Flows_Final.pdf#page=8",
+     "kind": "other"
+    },
+    {
+     "label": "ASEAN model clauses, Module 2",
+     "url": "https://asean.org/wp-content/uploads/3-ASEAN-Model-Contractual-Clauses-for-Cross-Border-Data-Flows_Final.pdf#page=15",
+     "kind": "other"
+    },
+    {
+     "label": "ASEAN model clauses, Module 2 clause 2.1",
+     "url": "https://asean.org/wp-content/uploads/3-ASEAN-Model-Contractual-Clauses-for-Cross-Border-Data-Flows_Final.pdf#page=17",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "X023",
+    "X024",
+    "X122"
+   ],
+   "support": [
+    {
+     "quote": "For transfers from Data Exporters to Data Importers who are contracted solely to process the data or provide a related service using the data",
+     "from": "asean_mcc.txt"
+    },
+    {
+     "quote": "For transfers when the Data Importer wishes to process the transferred data for its own purposes and may have full control, authority and responsibility",
+     "from": "asean_mcc.txt"
+    },
+    {
+     "quote": "The Personal Data has been collected, used, disclosed and transferred to the Data Importer under this contract in accordance with applicable AMS Law, or in the absence of such laws",
+     "from": "asean_mcc.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-asean-03",
+   "pre": "A Singapore events company wants an Indonesian publisher to use its mailing list for one campaign only. Their only contract is ASEAN Module 2, with the optional purpose clause",
+   "a": "kept in",
+   "b": "struck out",
+   "post": ". Can the company hold the publisher to one campaign?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A purpose limit can bind only a processor, so it has no effect between two controllers.",
+     "right": false,
+     "why_not": "Two controllers may agree a purpose limit, and Module 2 offers a clause for it."
+    },
+    {
+     "text": "Every ASEAN module limits the importer to the stated purpose, whether or not a clause says so.",
+     "right": false,
+     "why_not": "In Module 2 the purpose clause is marked optional."
+    },
+    {
+     "text": "In that module the purpose limit is optional, so it binds the publisher only if you keep it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Describe the single campaign in Appendix A and rely on clause 3.1.",
+   "advice_b": "Not safely. Put the clause back, or agree another written limit on use, before the list goes out.",
+   "law": "In Module 2, clause 3.1 limits the importer to the purposes in Appendix A, but it is marked optional. ASEAN's explanation says the importer need not accept limits on future processing unless it specifically agrees.",
+   "takeaway": "Between controllers, the ASEAN purpose limit exists only if you keep it.",
+   "note": "Check whether clause 3.1 is still in the contract before the list goes out. If it is, describe the single campaign in Appendix A, because that clause confines the publisher to the purposes written there ({1|ASEAN model clauses, Module 2 clause 3.1}). If it was struck out, put it back or agree another written limit first. The clause is marked optional in this module. ASEAN's explanatory page, written around an outright transfer, says the importer need not accept limits on future processing unless it specifically agrees ({2|Module 2 guidance}). Do not assume that one is implied.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "ASEAN model clauses, Module 2 clause 3.1",
+     "url": "https://asean.org/wp-content/uploads/3-ASEAN-Model-Contractual-Clauses-for-Cross-Border-Data-Flows_Final.pdf#page=17",
+     "kind": "other"
+    },
+    {
+     "label": "ASEAN model clauses, Module 2 guidance",
+     "url": "https://asean.org/wp-content/uploads/3-ASEAN-Model-Contractual-Clauses-for-Cross-Border-Data-Flows_Final.pdf#page=15",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "X026",
+    "X027"
+   ],
+   "support": [
+    {
+     "quote": "[Optional Clause] The Data Importer shall Process the Personal Data only for the purposes described in Appendix A",
+     "from": "asean_mcc.txt"
+    },
+    {
+     "quote": "Agree that the Data Importer need not accept limitations on future processing of the transferred data",
+     "from": "asean_mcc.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-asean-04",
+   "pre": "A Singapore clinic group signs the ASEAN clauses with a records vendor in Malaysia. The Additional Terms for Individual Remedies are",
+   "a": "included",
+   "b": "left out",
+   "post": ". For PDPA purposes, does the contract need changing on that account?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPC says those terms are not needed for a transfer contract under the PDPA.",
+     "right": true
+    },
+    {
+     "text": "Patients must always be given direct rights against an overseas vendor, or the transfer is unlawful.",
+     "right": false,
+     "why_not": "The PDPA's transfer rules do not require third-party rights in the contract."
+    },
+    {
+     "text": "Those terms conflict with the PDPA, so a contract that contains them cannot be relied on.",
+     "right": false,
+     "why_not": "They are not required, but nothing says they are prohibited."
+    }
+   ],
+   "advice_a": "No. The PDPA does not turn on them. Ask Malaysian counsel whether local law bears on whether they should be there.",
+   "advice_b": null,
+   "law": "The PDPC's guidance says the PDPA does not require the Addendum of Additional Terms in contracts dealing with data transfers. The terms let individuals enforce some clauses against the exporter and the importer.",
+   "takeaway": "The individual remedies terms are an extra under the PDPA.",
+   "note": "Leave the contract as it is on this point. The PDPC says the PDPA does not require the additional terms to be included in a transfer contract ({1|PDPC guidance on the ASEAN clauses, para 6(d)}). Leaving them out creates no gap under the PDPA, and the clauses remain a recognised way to meet the transfer obligation ({2|PDPC guidance, para 2}). Keeping them does not affect that, but they let individuals enforce some of the contract against you, so make sure that is intended ({3|ASEAN model clauses, Additional Terms}). Ask Malaysian counsel whether local law bears on the choice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC guidance on the ASEAN clauses para 6(d)",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Singapore-Guidance-for-Use-of-ASEAN-MCCs.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC guidance on the ASEAN clauses para 2",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Singapore-Guidance-for-Use-of-ASEAN-MCCs.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "ASEAN model clauses, Additional Terms, para 1.2",
+     "url": "https://asean.org/wp-content/uploads/3-ASEAN-Model-Contractual-Clauses-for-Cross-Border-Data-Flows_Final.pdf#page=13",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "X019",
+    "X014",
+    "X146"
+   ],
+   "support": [
+    {
+     "quote": "It is not required under the PDPA to include the Addendum of Additional Terms to the ASEAN MCCs for contracts dealing with data transfers",
+     "from": "pdpc_asean_mcc_guidance_2021.txt"
+    },
+    {
+     "quote": "recognises and encourages the use of the ASEAN MCCs to fulfil the Transfer Limitation Obligation",
+     "from": "pdpc_asean_mcc_guidance_2021.txt"
+    },
+    {
+     "quote": "Data Subjects can enforce against the Data Exporter Clauses 2.1 and 2.4 as third-party beneficiary",
+     "from": "asean_mcc.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-asean-05",
+   "pre": "A Singapore training provider wants to use the ASEAN model clauses to send learner records to a processor in",
+   "a": "Thailand",
+   "b": "a country outside ASEAN with OECD-based privacy law",
+   "post": ". Are the clauses open to it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Outside ASEAN the PDPC accepts only the EU clauses, so those have to be used in place of them.",
+     "right": false,
+     "why_not": "The PDPC offers the EU clauses as a guide, not as the only choice."
+    },
+    {
+     "text": "The PDPC accepts the clauses for destinations with OECD-based regimes as well as within ASEAN.",
+     "right": true
+    },
+    {
+     "text": "The clauses are a treaty between ASEAN states, so they have no effect beyond the region.",
+     "right": false,
+     "why_not": "They are voluntary contract terms, not a treaty."
+    }
+   ],
+   "advice_a": "Yes. Use Module 1, name the destination country, and adapt any wording that assumes both parties are in ASEAN.",
+   "advice_b": null,
+   "law": "The PDPC recognises the ASEAN clauses for the PDPA's transfer obligation. It says they can also be used for countries whose regimes are based on the APEC Privacy Framework or the OECD Privacy Guidelines.",
+   "takeaway": "The ASEAN clauses can travel beyond ASEAN.",
+   "note": "Use the clauses for this transfer, whichever of the two places the processor is in. The PDPC recognises them for the PDPA's transfer obligation ({1|PDPC guidance on the ASEAN clauses, para 2}). It adds that they can also be used for countries whose regimes are based on the APEC Privacy Framework or the OECD Privacy Guidelines ({2|PDPC guidance, para 3}). Module 1 is the one for a processor. Name the destination country, and where it lies outside ASEAN, adapt the wording that assumes both parties are in the region.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC guidance on the ASEAN clauses para 2",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Singapore-Guidance-for-Use-of-ASEAN-MCCs.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC guidance on the ASEAN clauses para 3",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Singapore-Guidance-for-Use-of-ASEAN-MCCs.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X014",
+    "X015",
+    "X023"
+   ],
+   "support": [
+    {
+     "quote": "recognises and encourages the use of the ASEAN MCCs to fulfil the Transfer Limitation Obligation",
+     "from": "pdpc_asean_mcc_guidance_2021.txt"
+    },
+    {
+     "quote": "for countries with data protection regimes based on the APEC Privacy Framework or OECD Privacy Guidelines",
+     "from": "pdpc_asean_mcc_guidance_2021.txt"
+    },
+    {
+     "quote": "For transfers from Data Exporters to Data Importers who are contracted solely to process the data or provide a related service using the data",
+     "from": "asean_mcc.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-asean-06",
+   "pre": "A Singapore insurer sends claims files to a processor in Indonesia. The contract names Indonesia, requires PDPA-comparable protection and is based on",
+   "a": "the ASEAN model clauses",
+   "b": "the insurer's own template",
+   "post": ". Should the insurer re-paper it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The ASEAN clauses are voluntary, and your own terms serve if they meet the regulations.",
+     "right": true
+    },
+    {
+     "text": "Your own terms are valid only after the PDPC has reviewed and approved the template.",
+     "right": false,
+     "why_not": "The regulations set the content of the contract; they do not require approval."
+    },
+    {
+     "text": "Within ASEAN the model clauses are compulsory, and your own terms are only for other regions.",
+     "right": false,
+     "why_not": "The PDPC says the clauses are for voluntary adoption."
+    }
+   ],
+   "advice_a": "No. Keep the contract, and check that the comparable standard and the named country are still right.",
+   "advice_b": null,
+   "law": "A transfer contract must require a comparable standard of protection and specify the countries. The PDPC says the ASEAN clauses are voluntary and that parties may keep using their own compliant templates.",
+   "takeaway": "Content matters under the PDPA. The template is your choice.",
+   "note": "Keep the contract you have. What the regulations ask of a transfer contract is that it requires protection comparable to the PDPA ({1|PDP Regulations 2021 reg 11(2)(a)}) and names the countries the data may go to ({2|reg 11(2)(b)}). Yours does both. The ASEAN clauses are voluntary, and the PDPC says organisations may continue with their own preferred templates if these comply with the PDPA ({3|PDPC guidance on the ASEAN clauses, para 4}). Check from time to time that Indonesia is still the only destination.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDP Regulations 2021 reg 11(2)(a)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr11-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDP Regulations 2021 reg 11(2)(b)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S63-2021#pr11-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC guidance on the ASEAN clauses para 4",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Singapore-Guidance-for-Use-of-ASEAN-MCCs.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X005",
+    "X004",
+    "X016"
+   ],
+   "support": [
+    {
+     "quote": "require the recipient to provide a standard of protection for the personal data transferred to the recipient that is at least comparable to the protection under the Act",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "specify the countries and territories to which the personal data may be transferred under the contract",
+     "from": "pdp_regulations_part3.txt"
+    },
+    {
+     "quote": "it remains open for parties to continue using their own preferred contractual templates for cross-border data transfer out of Singapore",
+     "from": "pdpc_asean_mcc_guidance_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-asean-07",
+   "pre": "A Singapore staffing firm uses ASEAN Module 1 with a payroll processor in the Philippines. The processor asks for a clause that",
+   "a": "fixes a two-day deadline for reporting breaches",
+   "b": "lets it keep the staff data after the contract ends",
+   "post": ". Should the firm agree?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any commercial change is allowed, because the clauses are voluntary from start to finish.",
+     "right": false,
+     "why_not": "They are voluntary to adopt, but changes should not nullify their protections."
+    },
+    {
+     "text": "No wording may be added, because the ASEAN clauses lose their standing if anything changes.",
+     "right": false,
+     "why_not": "The clauses may be varied; it is the EU clauses whose text is fixed."
+    },
+    {
+     "text": "Changes are allowed, but not ones that cancel a protection the clauses already give.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. A fixed deadline fills in a choice the clauses leave open.",
+   "advice_b": "No. Clause 3.8 has the processor return the data or stop keeping it when the contract ends, so refuse.",
+   "law": "The PDPC says amendments should not contradict or nullify the data protection obligations in the clauses. Clause 3.10 lets parties set a period for breach notices. Clause 3.8 requires return or an end to retention.",
+   "takeaway": "Fill the gaps in the ASEAN clauses. Do not cut their protections.",
+   "note": "Agree to a fixed deadline for breach reports, but refuse a right to keep the data. The ASEAN clauses may be added to, but the PDPC says changes should not contradict or nullify their data protection obligations ({1|PDPC guidance on the ASEAN clauses, para 5}). A two-day limit does neither, because the clauses invite you to set a period for reporting ({2|ASEAN model clauses, Module 1 clause 3.10}). Keeping staff data afterwards would undo the processor's duty to return it or stop retaining it, at your choice, once the contract ends ({3|Module 1 clause 3.8}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC guidance on the ASEAN clauses para 5",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Singapore-Guidance-for-Use-of-ASEAN-MCCs.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "ASEAN model clauses, Module 1 clause 3.10",
+     "url": "https://asean.org/wp-content/uploads/3-ASEAN-Model-Contractual-Clauses-for-Cross-Border-Data-Flows_Final.pdf#page=11",
+     "kind": "other"
+    },
+    {
+     "label": "ASEAN model clauses, Module 1 clause 3.8",
+     "url": "https://asean.org/wp-content/uploads/3-ASEAN-Model-Contractual-Clauses-for-Cross-Border-Data-Flows_Final.pdf#page=11",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "X017",
+    "X124",
+    "X123"
+   ],
+   "support": [
+    {
+     "quote": "should not contradict or nullify the data protection obligations set out in the ASEAN MCCs",
+     "from": "pdpc_asean_mcc_guidance_2021.txt"
+    },
+    {
+     "quote": "[without undue delay]/[within a reasonable time period specified by the Parties]",
+     "from": "asean_mcc.txt"
+    },
+    {
+     "quote": "either return to the Data Exporter the Personal Data held in its possession pursuant to this contract, or cease to retain such Personal Data in manner approved of by the Data Exporter",
+     "from": "asean_mcc.txt"
+    }
+   ]
+  }
+ ]
+}

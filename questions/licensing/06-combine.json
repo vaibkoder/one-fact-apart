@@ -1,0 +1,503 @@
+{
+ "topic": "combine",
+ "title": "Combining code",
+ "blurb": "Which licences fit together, and what your own product must then do.",
+ "questions": [
+  {
+   "id": "licensing-combine-01",
+   "pre": "Plover Instruments wants to sell factories a measuring device whose software joins an Apache-2.0 library and an outside GPL program into one program. The files of the GPL program say that it is under version 2",
+   "a": "“or any later version”",
+   "b": "“only”",
+   "post": ". Plover will supply full source for everything.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Whether version 3 is available decides whether the two licences can work together.",
+     "right": true
+    },
+    {
+     "text": "Supplying full source cures a conflict under version 3, but not under version 2.",
+     "right": false,
+     "why_not": "Supplying source cures no conflict. What matters is whether version 3 may be chosen."
+    },
+    {
+     "text": "Version 2 is too old to be used with any later open source licence.",
+     "right": false,
+     "why_not": "Age is not the point. The FSF's objection is to the patent and indemnity terms in Apache-2.0."
+    }
+   ],
+   "advice_a": "Go ahead, taking the GPL program under version 3. License the combined program under version 3 and keep the Apache notices.",
+   "advice_b": "Do not ship the combination. Replace one of the two, or ask the GPL program's owners for permission to combine them.",
+   "law": "The Free Software Foundation regards Apache-2.0 as compatible with GPL version 3, but not with version 2, citing its patent and indemnity terms. “Any later version” lets the user choose version 3. Version 2 forbids further restrictions on recipients.",
+   "takeaway": "The words after the version number can decide the product.",
+   "note": "Read the words after the version number. If the program is under version 2 “or any later version”, you may choose version 3 ({1|GPL-2.0 s 9}). The Free Software Foundation regards Apache-2.0 as compatible with that ({2|Apache page on the GPL}), so license the combined program under version 3 and carry on. If it is version 2 only, you have no such choice. The Foundation has never considered the two compatible, and version 2 forbids adding restrictions for recipients ({3|s 6}). That is its view and not a court's, but do not ship on the opposite footing. Replace one, or ask the program's owners for permission.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GPL-2.0 s 9",
+     "url": "https://opensource.org/license/gpl-2-0",
+     "kind": "other"
+    },
+    {
+     "label": "Apache page on GPL compatibility, first paragraphs",
+     "url": "https://www.apache.org/licenses/GPL-compatibility.html",
+     "kind": "other"
+    },
+    {
+     "label": "GPL-2.0 s 6",
+     "url": "https://opensource.org/license/gpl-2-0",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z116",
+    "Z135",
+    "Z115",
+    "Z136"
+   ],
+   "support": [
+    {
+     "quote": "you have the option of following the terms and conditions either of that version or of any later version published by the Free Software Foundation.",
+     "from": "gpl-2.0.txt"
+    },
+    {
+     "quote": "The Free Software Foundation considers the Apache License, Version 2.0 to be a free software license, compatible with version 3 of the GPL.",
+     "from": "apache_gpl_compat.txt"
+    },
+    {
+     "quote": "You may not impose any further restrictions on the recipients’ exercise of the rights granted herein.",
+     "from": "gpl-2.0.txt"
+    },
+    {
+     "quote": "the FSF has never considered the Apache License to be compatible with GPL version 2, citing the patent termination and indemnification provisions",
+     "from": "apache_gpl_compat.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-combine-02",
+   "pre": "A developer at Tern Payments copied 300 lines from a public AGPL project into Tern's closed app, which is sold to shops and installed on their tablets. In the app's code, the developer",
+   "a": "credited the project and its author",
+   "b": "did not say where the lines came from",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Three hundred lines is too short to be protected, so neither version matters legally.",
+     "right": false,
+     "why_not": "Nothing in the Act sets a safe number of lines."
+    },
+    {
+     "text": "Code on a public website is in the public domain, credited or not.",
+     "right": false,
+     "why_not": "Public code still has an owner. This project was offered only on AGPL terms."
+    },
+    {
+     "text": "Naming the author does not meet the AGPL's condition on the whole app.",
+     "right": true
+    }
+   ],
+   "advice_a": "Remove the lines and replace them with code not based on them, or get the owner's separate permission. Otherwise release the app under the AGPL with its source. Deal with the copies already sold as well.",
+   "advice_b": null,
+   "law": "A work based on AGPL code must be licensed as a whole under the AGPL to anyone who comes into possession of a copy. Copying a substantial part of a work without the owner's licence infringes copyright.",
+   "takeaway": "Credit is a courtesy. The licence asks for more.",
+   "note": "Take the lines out, or put yourself within the licence. If you pass on an app based on AGPL code, you must license the whole app under the AGPL to everyone who gets a copy ({1}). A closed app does not do that, so your copies are made without permission, and copying a substantial part counts as copying the work ({2}). Naming the author does not meet that condition. Replace the lines with code that is not based on them, or ask the owner for separate permission. Then deal with the copies already in shops, and check whether the developer has done this elsewhere.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AGPL-3.0 s 5",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    },
+    {
+     "label": "Copyright Act 2021 s 39(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z095",
+    "Z004",
+    "Z019"
+   ],
+   "support": [
+    {
+     "quote": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "Doing an act in relation to a substantial part of a work is to be treated as doing an act in relation to the work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-combine-03",
+   "pre": "Sandpiper sells a closed accounting program. It is specifically designed to need an outside GPL-3.0 library and will not run without it. Sandpiper supplies the two together. The library is",
+   "a": "compiled into the program itself",
+   "b": "loaded by the program when it starts",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The GPL prevents anyone from charging for software that uses a GPL library.",
+     "right": false,
+     "why_not": "Charging is allowed. The problem is keeping the program closed."
+    },
+    {
+     "text": "Supplying a GPL library in any package makes everything in the package GPL.",
+     "right": false,
+     "why_not": "Separate and independent programs may be supplied side by side. It is not safe to treat a program that cannot run without the library as one of those."
+    },
+    {
+     "text": "The licence text looks at dependence, not only at the moment when the two are joined.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not ship it as closed software. Replace the library, get other terms from its owners, or release the program under GPL version 3 with its source.",
+   "advice_b": null,
+   "law": "Under GPL version 3, a work based on the program must be licensed as a whole under it. Its source includes dynamically linked subprograms that the work is specifically designed to require. No Singapore decision was found on linking.",
+   "takeaway": "Loading the library later is not a safe harbour.",
+   "note": "Do not ship the closed program with this library, however the two are joined. If your program is based on the library, you must license the whole under GPL version 3 when you pass on copies ({1}). Code compiled into your program is the clearer case. For a library loaded at start, the law is not settled, and we found no Singapore decision. The licence's own idea of source does reach dynamically linked parts that a work is specifically designed to require ({2|s 1}). The Apache Software Foundation reports that the licence's authors treat linking as making a derivative work ({3|Apache page on the GPL}).",
+   "position": "cautious",
+   "open_note": "It is not settled whether a program that loads a GPL library when it runs is “based on” that library. We found no Singapore decision. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "GPL-3.0 s 5",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    },
+    {
+     "label": "GPL-3.0 s 1",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    },
+    {
+     "label": "Apache page on GPL compatibility, on linking",
+     "url": "https://www.apache.org/licenses/GPL-compatibility.html",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z109",
+    "Z111",
+    "Z137"
+   ],
+   "support": [
+    {
+     "quote": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy.",
+     "from": "gpl-3.0.txt"
+    },
+    {
+     "quote": "the source code for shared libraries and dynamically linked subprograms that the work is specifically designed to require",
+     "from": "gpl-3.0.txt"
+    },
+    {
+     "quote": "We avoid GPLv3 software because merely linking to it is considered by the GPLv3 authors to create a derivative work.",
+     "from": "apache_gpl_compat.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-combine-04",
+   "pre": "Curlew Maps gives customers a closed app that uses an unmodified LGPL-3.0 library. Its terms let customers modify the library and debug those changes. It gives the required notices and licence texts, but no source code. The library is",
+   "a": "a shared file already on the customer's computer",
+   "b": "compiled into the app as part of a single file",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Closed software may use an LGPL library only if the library sits in a separate file.",
+     "right": false,
+     "why_not": "A single file is also allowed, if the library source and relinkable application code are supplied."
+    },
+    {
+     "text": "Customers must be able to run the app with their own version of the library.",
+     "right": true
+    },
+    {
+     "text": "Compiling the library into the app counts as modifying it, and modified copies must stay private.",
+     "right": false,
+     "why_not": "Neither part is right. The LGPL is concerned with whether the customer can swap the library."
+    }
+   ],
+   "advice_a": "Go ahead on this point. Check that the app also works with a compatible modified version of the library. If you start supplying the library file, supply its source too.",
+   "advice_b": "Move to a shared copy already on the customer's computer, or supply the library source and your app's code, in a form and on terms that let customers relink the two.",
+   "law": "Under LGPL version 3, your terms must not restrict modifying the library or reverse engineering to debug changes. Either use a shared copy already on the user's computer that works with a compatible modified version, or supply the library source and code that customers may relink.",
+   "takeaway": "Under the LGPL, the customer must be able to swap the library.",
+   "note": "Make sure that customers can replace the library. You may keep your own terms for the app if they do not restrict changing the library or debugging those changes ({1}). One way is to use a shared copy already on the customer's computer, so that a modified, compatible version would also work ({1|s 4}). If you do that, carry on. If the library is compiled into a single file, customers cannot replace it with what you give them now. Move to the shared copy, or supply the library source and your app's code, on terms that let them relink the two.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "LGPL-3.0 s 4",
+     "url": "https://opensource.org/license/lgpl-3-0",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z117",
+    "Z151",
+    "Z118",
+    "Z119",
+    "Z153"
+   ],
+   "support": [
+    {
+     "quote": "You may convey a Combined Work under terms of your choice that, taken together, effectively do not restrict modification of the portions of the Library contained in the Combined Work",
+     "from": "lgpl-3.0.txt"
+    },
+    {
+     "quote": "uses at run time a copy of the Library already present on the user’s computer system",
+     "from": "lgpl-3.0.txt"
+    },
+    {
+     "quote": "will operate properly with a modified version of the Library that is interface-compatible with the Linked Version.",
+     "from": "lgpl-3.0.txt"
+    },
+    {
+     "quote": "the Corresponding Application Code in a form suitable for, and under terms that permit, the user to recombine or relink the Application with a modified version of the Linked Version",
+     "from": "lgpl-3.0.txt"
+    },
+    {
+     "quote": "Convey the Minimal Corresponding Source under the terms of this License, and the Corresponding Application Code",
+     "from": "lgpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-combine-05",
+   "pre": "Dotterel sells factories a measuring device that contains an unmodified AGPL logging tool and Dotterel's own closed control software. Dotterel gives customers the tool's source and the AGPL text. On the device, the tool and the control software are",
+   "a": "separate, independent programs",
+   "b": "joined together as one program",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The AGPL reaches a combined program, but not an independent program beside it.",
+     "right": true
+    },
+    {
+     "text": "Unmodified AGPL code affects your own code only if the two are packaged as one file.",
+     "right": false,
+     "why_not": "Packaging is not the test. It is whether they are independent or form a larger program."
+    },
+    {
+     "text": "The AGPL covers whatever the tool sends data to, but not what merely sits beside it.",
+     "right": false,
+     "why_not": "Sending data is not the test in the licence. It asks if the works are separate and independent."
+    }
+   ],
+   "advice_a": "Keep the control software closed. Carry on supplying the tool's source and licence with each device.",
+   "advice_b": "Separate the two properly, replace the tool, or license the combined program under the AGPL and supply its source.",
+   "law": "Under the AGPL, separate, independent works that are not combined into a larger program form an aggregate, if the compilation is not used to limit users' rights beyond what each work permits. The licence does not then apply to the other parts. A combined work must be AGPL as a whole.",
+   "takeaway": "Side by side is fine. Joined together is not.",
+   "note": "Look at how the two pieces work together. If the tool and your control software are separate and independent programs that only share a device, the AGPL calls that an aggregate and does not apply to your part ({1}). Keep your software closed, and go on supplying the tool's source. If they are joined as one program, you must license the whole of it under the AGPL when you sell the device ({1}). You would then need to separate them, replace the tool or release your source. Have your engineers write down how the two communicate, because that is where an argument would start.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AGPL-3.0 s 5",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z146",
+    "Z095",
+    "Z147"
+   ],
+   "support": [
+    {
+     "quote": "Inclusion of a covered work in an aggregate does not cause this License to apply to the other parts of the aggregate.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "with other separate and independent works, which are not by their nature extensions of the covered work, and which are not combined with it such as to form a larger program",
+     "from": "agpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-combine-06",
+   "pre": "Phalarope's proprietary payroll app includes the whole of a small MIT-licensed library written by a student. Phalarope wants to leave the student's notices out. Customers receive the app",
+   "a": "as compiled code only",
+   "b": "as readable source code",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Moral rights require every author of software to be named to the customers.",
+     "right": false,
+     "why_not": "The right to be identified does not apply to a computer program. The duty comes from the licence."
+    },
+    {
+     "text": "The notices are required in all copies, compiled or not.",
+     "right": true
+    },
+    {
+     "text": "MIT requires the source of any product that includes MIT code to be published.",
+     "right": false,
+     "why_not": "It does not. It asks for the copyright and permission notices."
+    }
+   ],
+   "advice_a": "Put the notices back. Include the student's copyright notice and the MIT permission notice with every copy, for example in a licences file that goes with the app.",
+   "advice_b": null,
+   "law": "The MIT licence allows use, sale and sub-licensing on one condition: the copyright notice and permission notice must be included in all copies or substantial portions of the software.",
+   "takeaway": "The MIT licence asks for one thing. Do it every time.",
+   "note": "Keep the student's notices with every copy, whether customers get compiled code or source. The MIT licence lets you use the library in a closed app and sell it, on the condition that its copyright notice and permission notice are included in all copies or substantial portions of the software ({1}). You use the whole library, and the licence makes no exception for compiled code. If you skip the notices, you are outside the only permission you have. You could put both notices in a licences file that goes with every copy. You do not have to publish your own source.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MIT licence, second paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z124",
+    "Z123"
+   ],
+   "support": [
+    {
+     "quote": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+     "from": "mit.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-combine-07",
+   "pre": "Avocet plans a product built on a library written by a large competitor, which also owns patents that may cover what the library does. The competitor has released the library under",
+   "a": "the Apache-2.0 licence",
+   "b": "the MIT licence",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Publishing under Apache-2.0 gives up the publisher's patents, while publishing under MIT keeps them.",
+     "right": false,
+     "why_not": "Apache-2.0 does not give up patents. It licenses certain claims."
+    },
+    {
+     "text": "One licence gives an express patent licence, while the other does not mention patents.",
+     "right": true
+    },
+    {
+     "text": "Apache-2.0 grants patent rights only, while MIT grants the right to use the code.",
+     "right": false,
+     "why_not": "Apache-2.0 grants a copyright licence as well as a patent licence."
+    }
+   ],
+   "advice_a": "Rely on the patent licence in section 3 within its limits. It ends if you bring a patent claim over the library.",
+   "advice_b": "Ask the competitor for a written patent licence, or have the patents reviewed, before you commit to the library.",
+   "law": "Apache-2.0 includes a patent licence from each contributor for claims its contribution necessarily infringes, which ends if you sue over the work. MIT grants permission to deal in the software without mentioning patents. Whether that implies a patent licence is not settled.",
+   "takeaway": "Ask what the licence says about patents before you build.",
+   "note": "Find out what the licence gives you on patents. Under Apache-2.0, each contributor gives you a patent licence for use of the library ({1}), limited to the claims its own contribution necessarily infringes. You lose it if you start patent litigation over the library ({1|s 3}). The MIT licence lets you use, change and sell the software ({2}) but does not mention patents. Whether it carries a patent licence by implication is not settled, and we found no Singapore decision. If the library is under MIT, ask for a written patent licence, or have the patents reviewed, before you commit.",
+   "position": "cautious",
+   "open_note": "It is not settled whether a licence such as MIT, which does not mention patents, implies a patent licence. We found no Singapore decision. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Apache-2.0 s 3",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+     "kind": "other"
+    },
+    {
+     "label": "MIT licence, first paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z121",
+    "Z122",
+    "Z123"
+   ],
+   "support": [
+    {
+     "quote": "patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor",
+     "from": "apache-2.0.txt"
+    },
+    {
+     "quote": "any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.",
+     "from": "apache-2.0.txt"
+    },
+    {
+     "quote": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+     "from": "mit.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-combine-08",
+   "pre": "Whimbrel wants to copy code from an outside project into its own library and release the library under the MIT licence. The project's files say that they are under version 3 of the GPL",
+   "a": "“or any later version”",
+   "b": "“only”",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Version 3 allows code to move to any other licence that is also open source.",
+     "right": false,
+     "why_not": "It does not. The whole work must stay under version 3, apart from separate permission."
+    },
+    {
+     "text": "Those words offer later versions of the same licence, not a different licence.",
+     "right": true
+    },
+    {
+     "text": "Only the first author of a project can choose which version applies.",
+     "right": false,
+     "why_not": "Where the words appear, the recipient may choose. That still does not lead to MIT."
+    }
+   ],
+   "advice_a": "Do not release the library under MIT with that code in it. Get permission from the code's owners, write your own, or release the library under the GPL.",
+   "advice_b": null,
+   "law": "“Any later version” lets a recipient follow that version of the GPL or a later version published by the Free Software Foundation. A work based on the code must be licensed as a whole under the GPL.",
+   "takeaway": "“Or later” means a later GPL, not another licence.",
+   "note": "Leave that code out of an MIT release, whichever words the files carry. “Or any later version” lets you follow version 3 of the GPL or a later version published by the Free Software Foundation ({1}). MIT is not one of those. A library based on the code must be licensed as a whole under the GPL when you pass on copies ({2|s 5}). So you can ask the owners of the code for permission to use it on MIT terms, write your own code instead, or release your library under the GPL. Adding the project's notices would not change this.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GPL-3.0 s 14",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    },
+    {
+     "label": "GPL-3.0 s 5",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z145",
+    "Z109"
+   ],
+   "support": [
+    {
+     "quote": "you have the option of following the terms and conditions either of that numbered version or of any later version published by the Free Software Foundation.",
+     "from": "gpl-3.0.txt"
+    },
+    {
+     "quote": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy.",
+     "from": "gpl-3.0.txt"
+    }
+   ]
+  }
+ ]
+}

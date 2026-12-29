@@ -1,0 +1,441 @@
+{
+ "topic": "use",
+ "title": "Use it or lose it",
+ "blurb": "What counts as genuine use, and how a registration is lost or kept.",
+ "questions": [
+  {
+   "id": "trademarks-use-01",
+   "pre": "A pump maker's mark is attacked for five years of non-use in Singapore. In that time it made three real sales here, each with a purchase order, invoice and shipping papers. The buyers were",
+   "a": "dealers who resell the pumps",
+   "b": "factories that use the pumps",
+   "post": ". Can these sales count as genuine use?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any sale counts, even one arranged only to keep the mark alive, provided that an invoice was issued.",
+     "right": false,
+     "why_not": "Use that is merely token does not count. These sales count because they were real and well documented."
+    },
+    {
+     "text": "Genuine use can be small, as long as it is real, and it need not reach the final user of the goods.",
+     "right": true
+    },
+    {
+     "text": "Industrial goods are exempt from the non-use rules, so the number of sales does not matter.",
+     "right": false,
+     "why_not": "No goods are exempt. The use must be genuine, whatever the trade."
+    }
+   ],
+   "advice_a": "Yes, they can. Put in the full set of papers for each sale, because so few sales leave little room for gaps in the evidence.",
+   "advice_b": null,
+   "law": "Use must be genuine, not token or internal. The High Court found three documented sales just enough, and held that use towards a trade customer, rather than the final consumer, can be genuine use.",
+   "takeaway": "Few sales can do, if they are real and documented.",
+   "note": "Three real sales can be enough, whether the buyers were dealers or factories. A mark can be removed after five years without genuine use in Singapore and without proper reasons ({1}), but genuine does not mean large. In one case about pump parts, the High Court found three documented sales just barely sufficient ({2|Weir Warman at [101]}). It also said that the mark need not reach the final consumer ({3|Weir Warman at [109]}). Because the number is so small, everything rests on the papers. Find the orders, invoices, shipping records and proof of payment for each sale.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 22(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Weir Warman [2007] SGHC 59 at [101]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_59",
+     "kind": "case"
+    },
+    {
+     "label": "Weir Warman [2007] SGHC 59 at [109]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_59",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B047",
+    "B048",
+    "B049",
+    "B052"
+   ],
+   "support": [
+    {
+     "quote": "that such use has been suspended for an uninterrupted period of 5 years, and there are no proper reasons for non‑use",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "is indeed just barely sufficient to constitute ‘genuine use’ for the purposes of s 22(1) of the TMA.",
+     "from": "case_2007_SGHC_59.txt"
+    },
+    {
+     "quote": "the use of the mark need not pertain to the ultimate consumers of the goods for such use to constitute ‘genuine use’.",
+     "from": "case_2007_SGHC_59.txt"
+    },
+    {
+     "quote": "token use which is intended merely to preserve the validity of a trade mark or use which is internal to the proprietor",
+     "from": "case_2007_SGHC_59.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-use-02",
+   "pre": "A stationery company registered a mark for notebooks more than five years ago. It has sold none here and has no reason for that. In those years the mark has appeared in Singapore only on",
+   "a": "notebooks offered to shops at a trade fair",
+   "b": "notebooks handed to its own staff",
+   "post": ". Is there an answer to a non-use attack?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Offering goods to outside buyers can be genuine use, while use inside the business cannot.",
+     "right": true
+    },
+    {
+     "text": "Goods handed to staff count as use of a mark only if the staff pay the full price for them.",
+     "right": false,
+     "why_not": "Payment by staff would not help. Use inside the owner's own business is not genuine use."
+    },
+    {
+     "text": "Free goods never count as use, while an offer to sell always does.",
+     "right": false,
+     "why_not": "Price is not the test, and a token offer would not count. The use must be genuine and aimed outside the business."
+    }
+   ],
+   "advice_a": "Yes, there is one. Show the offers made at the fair: photographs, price lists, order forms and the names of the shops approached.",
+   "advice_b": "No. Use within your own business does not count. Expect to lose the registration unless real use began in time.",
+   "law": "Genuine use is use in the course of trade, not token use or use internal to the owner. The High Court has said that it can be established even without evidence of actual sales.",
+   "takeaway": "Show the mark to customers, not just to colleagues.",
+   "note": "You have an answer if you offered the notebooks to outside buyers, but not if they only went to your own staff. The High Court has said that genuine use can be shown even where no sale was made ({1|Weir Warman at [104]}), so a serious effort to win orders at a trade fair is worth proving. Use that stays inside your own business is different. The court contrasts genuine use with token use and with use that is internal to the owner ({2|Weir Warman at [100]}). If all you have is staff notebooks, plan for losing this registration.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Weir Warman [2007] SGHC 59 at [104]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_59",
+     "kind": "case"
+    },
+    {
+     "label": "Weir Warman [2007] SGHC 59 at [100]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_59",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B051",
+    "B052",
+    "B047"
+   ],
+   "support": [
+    {
+     "quote": "genuine use can be established even if there is no evidence of actual sales being made.",
+     "from": "case_2007_SGHC_59.txt"
+    },
+    {
+     "quote": "token use which is intended merely to preserve the validity of a trade mark or use which is internal to the proprietor",
+     "from": "case_2007_SGHC_59.txt"
+    },
+    {
+     "quote": "that such use has been suspended for an uninterrupted period of 5 years, and there are no proper reasons for non‑use",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-use-03",
+   "pre": "A foreign tool maker's Singapore registration is attacked for five years of non-use. It has no sales here and no reason for that. Its foreign website shows the mark and can be opened in Singapore. In those years it",
+   "a": "also sent quotations to Singapore contractors",
+   "b": "waited for Singapore contractors to write in",
+   "post": ". Can it argue genuine use?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Any document sent here that names the mark is use, even if it offers nothing for sale.",
+     "right": false,
+     "why_not": "The use must be genuine and in relation to the goods. These quotations help because they offered the tools to buyers here."
+    },
+    {
+     "text": "A quotation is a binding contract, while a website is only an advertisement.",
+     "right": false,
+     "why_not": "A quotation need not be a contract, and advertising can be use. What matters is the active step towards buyers here."
+    },
+    {
+     "text": "There must be an active step in Singapore beyond putting the mark on a website.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Rely on the quotations sent to Singapore contractors, and prove who received them, when and for which goods.",
+   "advice_b": "Not on these facts. A website that anyone can open, with nothing more done here, is unlikely to be enough. Look for other steps taken in Singapore.",
+   "law": "Placing a mark on a foreign website and waiting for enquiries is not enough. The High Court looked for an additional active step by the owner in Singapore. Actual sales are not always needed.",
+   "takeaway": "Being visible online is not the same as using the mark here.",
+   "note": "The quotations give you an argument, and the website on its own does not. The High Court has said that there must be some additional active step in Singapore, beyond putting the goods on a website and waiting in the hope that someone here will enquire ({1|Weir Warman at [107]}). Sending quotations to contractors here is that kind of step, and genuine use can be shown even without a completed sale ({2|Weir Warman at [104]}). If you only waited for people to write in, search your records for visits, samples or offers sent to Singapore in those five years.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Weir Warman [2007] SGHC 59 at [107]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_59",
+     "kind": "case"
+    },
+    {
+     "label": "Weir Warman [2007] SGHC 59 at [104]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_59",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B050",
+    "B051",
+    "B047"
+   ],
+   "support": [
+    {
+     "quote": "there must be some additional active step by the defendant in Singapore that goes beyond simply placing the offer of ‘WARMAN’ marked pumps on its Internet website",
+     "from": "case_2007_SGHC_59.txt"
+    },
+    {
+     "quote": "genuine use can be established even if there is no evidence of actual sales being made.",
+     "from": "case_2007_SGHC_59.txt"
+    },
+    {
+     "quote": "that such use has been suspended for an uninterrupted period of 5 years, and there are no proper reasons for non‑use",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-use-04",
+   "pre": "A sauce maker has a registered mark. For the past six years it has put the mark on bottles at its Singapore factory, and it sells them",
+   "a": "in shops across Singapore",
+   "b": "only to buyers in Australia",
+   "post": ". A rival applies to revoke the mark for non-use. Is there use in Singapore?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Putting the mark on goods here counts as use here, even if every bottle is exported.",
+     "right": true
+    },
+    {
+     "text": "Sales abroad count as use here if the seller is a Singapore company.",
+     "right": false,
+     "why_not": "The seller's nationality is not the test. What counts is applying the mark to the goods in Singapore."
+    },
+    {
+     "text": "A mark that has been registered for more than six years can no longer be revoked for non-use.",
+     "right": false,
+     "why_not": "There is no such cut-off. Five years without genuine use is a ground for revocation at any time."
+    }
+   ],
+   "advice_a": "Yes. Defend the registration with factory and labelling records that show the mark being applied to the bottles in Singapore.",
+   "advice_b": null,
+   "law": "For non-use, use in Singapore includes applying the mark in Singapore to goods, or to materials for labelling or packaging them, solely for export.",
+   "takeaway": "Labelling here for export keeps the mark alive.",
+   "note": "There is use in Singapore, even if not one bottle is sold here. The Act treats putting the mark on goods or their packaging in Singapore as use here, including where that is done only for export ({1}). So the rival cannot succeed by showing that all your customers are in Australia. What a non-use case needs is five unbroken years without genuine use, and no proper reasons for that ({2|the Act s 22(1)}). Keep dated records of labelling runs, packaging orders and shipments, because you will have to prove that the mark was applied in Singapore in the relevant years.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 22(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 22(1)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B053",
+    "B047"
+   ],
+   "support": [
+    {
+     "quote": "use in Singapore includes applying the trade mark to goods or to materials for the labelling or packaging of goods in Singapore solely for export purposes.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "that such use has been suspended for an uninterrupted period of 5 years, and there are no proper reasons for non‑use",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-use-05",
+   "pre": "A jeweller registered the plain word GLIMT. For the past five years, with no proper reason for non-use, it has shown the word only",
+   "a": "in a slim italic typeface",
+   "b": "with a gem drawing in place of the letter I",
+   "post": ". Does this use protect the registration of the plain word?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Changes of lettering always count as the same mark, and changes that add a picture never do.",
+     "right": false,
+     "why_not": "There is no such rule. The test is whether the change alters the distinctive character of the registered mark."
+    },
+    {
+     "text": "Use in another form counts only if it leaves the mark's distinctive character unchanged.",
+     "right": true
+    },
+    {
+     "text": "Putting any picture beside a word turns it into a copyright work, which cannot also be a trade mark.",
+     "right": false,
+     "why_not": "A drawing can be both. The issue is how far the drawing changes the mark that was registered."
+    }
+   ],
+   "advice_a": "Yes. A change of typeface leaves the word as it was. Keep dated samples of the products and packaging.",
+   "advice_b": "Probably not. Start using the plain word as well, before anyone attacks it, and apply to register the version with the gem.",
+   "law": "Use includes use in a form differing in elements that do not alter the distinctive character of the registered mark. The High Court accepted different typefaces for a plain word, but not a motif replacing one of its letters.",
+   "takeaway": "Restyle the letters, but do not replace them.",
+   "note": "The italic lettering is fine, but the gem in place of a letter probably is not. Use in a slightly different form counts as long as it does not alter the distinctive character of the mark you registered ({1}). The High Court accepted that a plain word covers a very wide range of typefaces ({2|Love & Co at [116]}). In the same case, replacing a letter of a jeweller's word mark with a motif changed it too much to count ({3|Love & Co at [117]}). If you like the gem version, register it, and keep using the plain word somewhere customers will see it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 22(2)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Love & Co [2008] SGHC 158 at [116]",
+     "url": "https://www.elitigation.sg/gd/s/2008_SGHC_158",
+     "kind": "case"
+    },
+    {
+     "label": "Love & Co [2008] SGHC 158 at [117]",
+     "url": "https://www.elitigation.sg/gd/s/2008_SGHC_158",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "B054",
+    "B055",
+    "B056"
+   ],
+   "support": [
+    {
+     "quote": "use of a trade mark includes use in a form differing in elements which do not alter the distinctive character of the mark in the form in which it was registered",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "The variation in presentation is permissible because the distinctive character of the mark resides in the word itself and that does not change.",
+     "from": "case_2008_SGHC_158.txt"
+    },
+    {
+     "quote": "adding a motif to the “O” or replacing the “O” with a motif alters the appearance and distinctive character of the simple “LOVE” mark so substantially that it is outside the extended use allowed under s 22(2).",
+     "from": "case_2008_SGHC_158.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-use-06",
+   "pre": "A soap company has not used its mark for six years, without good reason. It then hears that a rival is about to apply for revocation, and only after that does it prepare a relaunch. Real sales begin",
+   "a": "five months before the rival applies",
+   "b": "five weeks before the rival applies",
+   "post": ". Does the relaunch save the mark?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The relaunch saves the mark only if total sales pass a minimum value before the rival applies.",
+     "right": false,
+     "why_not": "The Act sets no minimum value. The use must be genuine, and its timing is the difficulty here."
+    },
+    {
+     "text": "Sales count only once a full quarter's accounts showing them have been filed with the authorities.",
+     "right": false,
+     "why_not": "Filing accounts is not part of the test. The Act looks at when use and preparations began."
+    },
+    {
+     "text": "A last-minute restart in the three months before the application is normally ignored.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Genuine use resumed before the application, and outside the last three months. Keep proof of the first sales.",
+   "advice_b": "No. Use that restarts within three months of the application is disregarded, because your preparations began only after you knew it was likely.",
+   "law": "Use resumed after five years saves the mark if it starts before the revocation application. Use begun within three months before it is disregarded, unless preparations started before the owner knew the application might be made.",
+   "takeaway": "Do not wait for a threat before you restart.",
+   "note": "It comes down to when real sales started. Genuine use that resumes before the rival applies can save a mark, even after more than five years of silence ({2}). But sales that begin in the last three months before the application are ignored, unless you had started preparing before you learned that the application might be made ({1|the Act s 22(4)}). Your preparations came after you heard, so sales begun five weeks before are no help, while sales begun five months before are. For any other mark you have rested, restart now and date every step.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 22(4)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Trade Marks Act 1998 s 22(3)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "B058",
+    "B057"
+   ],
+   "support": [
+    {
+     "quote": "must be disregarded unless preparations for the commencement or resumption began before the proprietor became aware that the application might be made.",
+     "from": "tma_1998.txt"
+    },
+    {
+     "quote": "is commenced or resumed after the expiry of the 5 year period and before the application for revocation is made.",
+     "from": "tma_1998.txt"
+    }
+   ]
+  },
+  {
+   "id": "trademarks-use-07",
+   "pre": "A logistics company finds that its trade mark registration expired two months ago. Nobody has challenged it. The company missed the date because",
+   "a": "its reminder system failed",
+   "b": "it had decided to drop the mark and then changed its mind",
+   "post": ". Can it still renew?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Late renewal is possible only if IPOS forgot to send a reminder.",
+     "right": false,
+     "why_not": "The right to renew late does not turn on a reminder. It is open for six months on payment of a late fee."
+    },
+    {
+     "text": "Renewal stays open for six months after expiry, whatever the reason for the delay.",
+     "right": true
+    },
+    {
+     "text": "A registration that nobody has challenged is treated as continuing until the end of that calendar year.",
+     "right": false,
+     "why_not": "There is no such rule. The six-month period after expiry is what helps the company."
+    }
+   ],
+   "advice_a": "Yes. File the renewal now with the extra late fee. You do not need to explain the delay.",
+   "advice_b": null,
+   "law": "Renewal may be applied for from six months before to six months after the expiry date. After expiry, an additional late payment fee is due.",
+   "takeaway": "Six months' grace, at a price.",
+   "note": "You can still renew, and the reason you missed the date makes no difference. The window runs from six months before the expiry date to six months after it ({1}). Because you are past the date, you have to pay an additional late fee with the renewal form ({2|the Rules r 49(3)(b)}). There is no need to explain that you had thought of dropping the mark. Do it this week and do not let the remaining months run. Then put the next expiry date in more than one calendar, so that one failed reminder cannot cause the same problem.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Rules r 49(1)",
+     "url": "https://sso.agc.gov.sg/SL/TMA1998-R1?ProvIds=pr49-#pr49-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Trade Marks Rules r 49(3)(b)",
+     "url": "https://sso.agc.gov.sg/SL/TMA1998-R1?ProvIds=pr49-#pr49-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "B059",
+    "B060"
+   ],
+   "support": [
+    {
+     "quote": "an application for the renewal of registration of a trade mark shall be made not earlier than 6 months before, and not later than 6 months after, the date of expiry of the registration.",
+     "from": "tm_rules.txt"
+    },
+    {
+     "quote": "be in Form TM 19 and be accompanied by the additional late payment fee, if made within 6 months after the date of expiry of the registration.",
+     "from": "tm_rules.txt"
+    }
+   ]
+  }
+ ]
+}

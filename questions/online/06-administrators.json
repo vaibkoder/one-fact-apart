@@ -1,0 +1,399 @@
+{
+ "topic": "administrators",
+ "title": "Running pages, groups and forums",
+ "blurb": "When the business that runs the space answers for what others post there.",
+ "questions": [
+  {
+   "id": "online-administrators-01",
+   "pre": "A cosmetics brand's fan page is moderated day to day by",
+   "a": "its own marketing staff",
+   "b": "an outside agency under a services contract",
+   "post": ". The brand sets the rules and has the final say on what stays up. It asks whether it is an administrator of the page under the new Act.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Authority to decide what stays on a page makes one its administrator.",
+     "right": true
+    },
+    {
+     "text": "The agency acts as the brand's employee, and an employee can never be an administrator.",
+     "right": false,
+     "why_not": "The definition does not turn on employment. More than one person may meet it."
+    },
+    {
+     "text": "Whoever pays for the page is its administrator, and the brand pays in both arrangements.",
+     "right": false,
+     "why_not": "Payment is not part of the definition. Control over the location is."
+    }
+   ],
+   "advice_a": "Yes. Plan on the brand holding the duties, and make sure notices reach someone who can act the same day.",
+   "advice_b": null,
+   "law": "An administrator includes a person who manages or supervises the use of an online location, or has authority to decide what may be included on it, or otherwise exercises editorial control.",
+   "takeaway": "An outside moderator does not take the brand's duties away.",
+   "note": "Yes, plan on being an administrator, whoever does the daily moderating. The Act looks at who organises or supervises the space, or has the authority to decide what goes on it ({1|OSRAA s 3(1)}). You set the rules and have the final say, so that describes you even when an agency does the work. The agency may be an administrator too, but that does not take you out. Write into its contract how quickly it must pass on notices and remove posts, because the duty to respond reasonably is owed by you ({2|OSRAA s 91(3)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O008",
+    "O060",
+    "O067"
+   ],
+   "support": [
+    {
+     "quote": "has the authority to decide whether any material may be included on or excluded from the online location or where to place the material on the online location, or otherwise exercises editorial control over the online location",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "means any internet domain, website, webpage, chatroom, chat group, channel, group, forum, social media account page or any other location, that can be accessed by means of the Internet",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-administrators-02",
+   "pre": "Users of a staffing firm's jobs board keep posting recruiters' home addresses and urging others to harass them. The firm knows. It",
+   "a": "leaves the posts up, as nobody has sent it a formal notice",
+   "b": "removes each post within the hour, bans the writer and warns users",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Leaving posts up makes the firm their publisher, so it is liable as if it had written them.",
+     "right": false,
+     "why_not": "An administrator does not communicate a post only by running the page. The wrong is permitting the harm."
+    },
+    {
+     "text": "The firm must check every post before it appears, unless it removes bad ones within the hour.",
+     "right": false,
+     "why_not": "The Government said administrators need not proactively scan for all harms."
+    },
+    {
+     "text": "Knowing the harm is likely and doing nothing can amount to permitting it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Change course today. Remove the posts, ban the writers, warn users, and take advice on claims already open to the recruiters.",
+   "advice_b": "Carry on, and keep records of each removal, ban and warning in case a claim is made.",
+   "law": "An administrator must not run a location in a manner that permits a harm, knowing it is likely. Moderation practices are a factor. In the Act's example, removal within an hour, bans and warnings meant that the harm was not permitted. Reasonable conduct is also a defence.",
+   "takeaway": "Once you know, waiting for a notice is not a defence.",
+   "note": "If you have been leaving the posts up, change course today. The absence of a formal notice does not protect you. Running a space in a way that permits doxxing, knowing it is likely, is a wrong in itself ({1|OSRAA s 90(1)}), and the Act's example treats an administrator who knew and took no steps to moderate as having permitted the harm ({2|OSRAA s 90(2)}). If you remove posts within the hour, ban the writers and warn users, you are close to the Act's example of an administrator who did not permit the harm ({2|OSRAA s 90(2)}). Carry on, and keep records of what you do.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 90(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr90-#pr90-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 90(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr90-#pr90-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O061",
+    "O064",
+    "O065",
+    "O066"
+   ],
+   "support": [
+    {
+     "quote": "intending for any applicable online harmful activity to be conducted or with the knowledge that any applicable online harmful activity is likely to be conducted, at that location",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "X takes no steps to moderate the website. X has permitted the conduct of intimate image abuse at the website",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "As in illustration (c), but X promptly takes down any offending advertisement within an hour, bans the accounts of those who post such advertisements, and issues warnings to users",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "The Bill recognises that Platforms and Administrators need not proactively scan for all harms. They only have to act responsibly once notified.",
+     "from": "speech_minlaw_opening_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-administrators-03",
+   "pre": "A debt collection firm plans a public site inviting creditors to post debtors' photos, home addresses and insults. Before posting, users will",
+   "a": "tick a box confirming they have permission",
+   "b": "be asked for no confirmation of any kind",
+   "post": ". The firm asks whether to launch it.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Debtors who fail to pay a lawful debt have given up protection from being named in public.",
+     "right": false,
+     "why_not": "The Act has no exception for people who owe money."
+    },
+    {
+     "text": "A tick box does not help an administrator who knows from the site's purpose that harm is likely.",
+     "right": true
+    },
+    {
+     "text": "The site would be lawful if creditors used their real names, and a tick box does not ensure that.",
+     "right": false,
+     "why_not": "Real names would not change what the site invites people to do."
+    }
+   ],
+   "advice_a": "Do not launch it. A confirmation box will not cure a site built to invite harassment and doxxing.",
+   "advice_b": null,
+   "law": "An administrator must not run a location in a manner that facilitates harassment or doxxing, intending it or knowing it is likely. In one of the Act's examples, requiring users to confirm consent did not help an administrator who knew that harm was likely.",
+   "takeaway": "A tick box does not outweigh what the site is for.",
+   "note": "Do not launch this site, with or without the tick box. A person who runs an online space must not facilitate harassment or doxxing, intending it or knowing it is likely ({1|OSRAA s 90(1)}). The Act says that a website inviting harassing posts about a person does exactly that ({2|OSRAA s 90(2)}). Asking users to confirm permission does not help much. In another of the Act's examples the administrator did ask, and was still caught, because the users and the material showed that harm was likely ({2|OSRAA s 90(2)}). A site that asks for photos, home addresses and insults is in the same position.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 90(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr90-#pr90-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 90(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr90-#pr90-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O016",
+    "O061",
+    "O062",
+    "O063"
+   ],
+   "support": [
+    {
+     "quote": "intending for any applicable online harmful activity to be conducted or with the knowledge that any applicable online harmful activity is likely to be conducted, at that location",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "X administers a website inviting users to make harassing posts about a person. X has facilitated the conduct of online harassment.",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the profile of the users and the nature of the materials communicated in this group is such that X knows that it is likely",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "“doxxing” means the publication of any identity information of a person that a reasonable person would conclude was likely to have been intended to cause harassment, alarm, distress or humiliation to that person or any related person",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-administrators-04",
+   "pre": "A victim wrote asking a neighbourhood forum to remove harassing posts. It ignored her for a month. She sues its operator for",
+   "a": "knowingly permitting the harassment on the forum",
+   "b": "failing to respond reasonably to her online harm notice",
+   "post": ". The operator asks whether it faces enhanced damages under the new Act.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Enhanced damages are provided for the permitting claim, not for the claim about a notice.",
+     "right": true
+    },
+    {
+     "text": "The permitting claim carries enhanced damages automatically, without any earlier request.",
+     "right": false,
+     "why_not": "A reasonable written request, ignored without reasonable excuse, is required."
+    },
+    {
+     "text": "A claim about a notice is minor, so the court may order removal but cannot award money.",
+     "right": false,
+     "why_not": "The court may award damages on that claim too. Only the enhanced element is missing."
+    }
+   ],
+   "advice_a": "Yes, that risk is real. Remove the posts now and gather evidence of any reasonable excuse for the delay.",
+   "advice_b": "Not on that claim. Remove the posts now all the same, because ordinary damages can still be awarded.",
+   "law": "Enhanced damages are available against an administrator under OSRAA s 90, and against a poster under the Part 10 claims in force, where a reasonable written request was ignored without reasonable excuse. Section 98 does not extend them to a claim under s 91.",
+   "takeaway": "Know which claim it is before you size the risk.",
+   "note": "If she says you knowingly permitted the harassment, plan for enhanced damages. The court may add them where a reasonable written request was ignored without reasonable excuse ({1|OSRAA s 98(2)}), up to twice the other damages awarded ({2|Damages Regulations reg 6(1)}). If her claim is only that you failed to respond reasonably to her notice, that provision does not extend to it. You are still exposed to whatever damages the court thinks just and equitable ({3|OSRAA s 96(1)}). Either way, remove the posts now and collect the evidence of why it took a month.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 98(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr98-#pr98-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Damages in Court Proceedings) Regulations 2026 reg 6(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S402-2026?DocDate=20260625&ProvIds=pr6-#pr6-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 96(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr96-#pr96-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O061",
+    "O087",
+    "O088",
+    "O092"
+   ],
+   "support": [
+    {
+     "quote": "in any proceedings brought by a victim of an online harmful activity for a claim under section 90(3), the court may, if it thinks just and equitable in the circumstances to do so, award the victim enhanced damages",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "is a sum equal to 2 times the total amount of the damages (including general, special, punitive and aggravated damages)",
+     "from": "regs_damages_s402.txt"
+    },
+    {
+     "quote": "the court may award any damages that the court may, having regard to all the circumstances of the case, think just and equitable",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "intending for any applicable online harmful activity to be conducted or with the knowledge that any applicable online harmful activity is likely to be conducted, at that location",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-administrators-05",
+   "pre": "A dating app's standard terms, which users accept at sign-up without reading, say that anyone harassed there",
+   "a": "cannot claim against the app at all",
+   "b": "may claim only in the courts of Delaware",
+   "post": ". A Singapore user sent a valid online harm notice, which the app ignored. The app asks whether the terms protect it.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Users in Singapore are bound only by terms that have been translated and signed on paper.",
+     "right": false,
+     "why_not": "The Act has no rule about translation or paper. It strikes at the effect of the term."
+    },
+    {
+     "text": "Terms that prevent a claim or exclude the Singapore courts are void unless fair and reasonable.",
+     "right": true
+    },
+    {
+     "text": "Terms on any website fail unless the user has negotiated them, whatever they provide.",
+     "right": false,
+     "why_not": "Bargaining strength is one matter to weigh. It is not a complete rule by itself."
+    }
+   ],
+   "advice_a": "Do not rely on the terms. Deal with the notice now and prepare to defend a claim in Singapore on its merits.",
+   "advice_b": null,
+   "law": "A term is void so far as it prevents a claim under Part 11 or 12 or excludes the jurisdiction of the Singapore courts over one, unless it is fair and reasonable. The court must consider bargaining strength and whether the term makes disputes easier or cheaper to resolve.",
+   "takeaway": "Standard terms are a weak shield here.",
+   "note": "Do not count on the terms, whichever of the two they say. The Act makes a term void so far as it prevents a claim of this kind or excludes the Singapore courts from hearing it ({1|OSRAA s 102(1)}). A term that is fair and reasonable is excepted ({2|OSRAA s 102(2)}), but the court must weigh the parties' bargaining strength and whether the term makes a dispute easier or cheaper to resolve ({3|Exclusion of Liability Regulations reg 2}). Terms accepted unread at sign-up start badly on that. Deal with the notice now, and prepare to answer a claim in Singapore.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 102(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr102-#pr102-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 102(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr102-#pr102-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Exclusion of Liability) Regulations 2026 reg 2",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S403-2026?DocDate=20260625&ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O073",
+    "O093",
+    "O094",
+    "O095",
+    "O130"
+   ],
+   "support": [
+    {
+     "quote": "it purports to exclude or limit the jurisdiction of the courts of Singapore for a claim made under Part 11 or 12",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Subsection (1) does not apply to a provision or term of a contract, agreement or notice that is fair and reasonable",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the strength of the bargaining positions of the parties relative to each other",
+     "from": "regs_exclusion_liability_s403.txt"
+    },
+    {
+     "quote": "the online service provider has a duty to the victim to do the following within a reasonable time",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the extent to which the provision or term of the contract, agreement or notice makes it more convenient or cost‑effective to resolve any dispute",
+     "from": "regs_exclusion_liability_s403.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-administrators-06",
+   "pre": "A tenants' forum spent a week and paid a consultant to answer an online harm notice. The notice said a post gave the sender's address, but no post ever did. The sender",
+   "a": "knew that when sending it",
+   "b": "had honestly confused two similar street names",
+   "post": ". The forum asks about suing the sender.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A materially false notice is actionable only if the sender knew that it was false.",
+     "right": true
+    },
+    {
+     "text": "A forum may sue over any notice it has rejected, but it must refund a sender who was careful.",
+     "right": false,
+     "why_not": "Rejecting a notice gives no right to sue, and there is no refund rule."
+    },
+    {
+     "text": "Only the Commissioner may act on a false notice, and only where the sender has gained by it.",
+     "right": false,
+     "why_not": "The Act gives the administrator its own right of action. Gain is not required."
+    }
+   ],
+   "advice_a": "Consider a claim. Collect proof of what the sender knew and of the cost of dealing with the notice.",
+   "advice_b": "Do not sue for falsity. Explain the mistake, close the matter, and keep the record of the assessment.",
+   "law": "An administrator has a right of action against a person who sent an online harm notice that is frivolous, or that is false in a material way and that the sender knew to be false.",
+   "takeaway": "Wrong is not enough. The sender must have known.",
+   "note": "If the sender knew that no post gave the address, you can consider a claim. The Act gives an administrator a right to sue over a notice that is frivolous, or that is materially false and known by the sender to be false ({1|OSRAA s 92}). Collect proof of what the sender knew and what the week cost you. If it was an honest mix-up between two streets, do not sue on the ground that it was false, because the knowledge is missing. Nothing suggests the notice was frivolous either. Explain the mistake, close the file and keep your record.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 92",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr92-#pr92-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O072"
+   ],
+   "support": [
+    {
+     "quote": "is frivolous; or\n(b)\tis false in a material way and which Z knew to be false",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  }
+ ]
+}

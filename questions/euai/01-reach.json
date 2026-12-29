@@ -1,0 +1,404 @@
+{
+ "topic": "reach",
+ "title": "When the Act reaches Singapore",
+ "blurb": "Companies with no office in the EU, and what brings them in.",
+ "questions": [
+  {
+   "id": "euai-reach-01",
+   "pre": "A Singapore firm's AI system studies photos of damaged cargo for a German insurer. It sends back loss estimates, which the insurer uses in Hamburg. The firm's servers are in",
+   "a": "Singapore",
+   "b": "Frankfurt",
+   "post": ". Can the firm treat itself as outside the EU AI Act?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The insurer is an EU company, and an EU customer always brings its suppliers under the Act.",
+     "right": false,
+     "why_not": "The customer's nationality is not the test. The Act asks where the output is used."
+    },
+    {
+     "text": "What counts here is that the estimates are used in Germany, wherever the system runs.",
+     "right": true
+    },
+    {
+     "text": "Photos of cargo in Germany are EU data, and the Act follows EU data wherever it is processed.",
+     "right": false,
+     "why_not": "The Act does not turn on where the input data comes from."
+    }
+   ],
+   "advice_a": "No. Treat the firm as within the Act, because its output is meant for use in Germany. Work out next whether it is a provider, a deployer or both, and which duties apply. Take EU advice on that.",
+   "advice_b": null,
+   "law": "Article 2(1)(c) covers providers and deployers outside the Union where the output of their AI system is used in the Union. Recital 22 explains that this is about output intended for use there, even if the system itself is never sold or used in the Union.",
+   "takeaway": "Follow the output, not the servers.",
+   "note": "Treat your firm as within the EU AI Act, even if every server is in Singapore. The Act covers providers and deployers outside the EU where the system's output is used in the EU ({1}). Its recitals give the example of an EU company that contracts out work done by a high-risk system and gets the results back ({2}). Moving the servers does not change where your estimates are used. Being covered does not tell you how much you have to do. Take EU advice next on your role and duties.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 2(1)(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_2",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act recital 22",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#rct_22",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E003",
+    "E006",
+    "E005"
+   ],
+   "support": [
+    {
+     "quote": "providers and deployers of AI systems that have their place of establishment or are located in a third country, where the output produced by the AI system is used in the Union",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "provide to the contracting operator in the Union the output of that AI system resulting from that processing, without that AI system being placed on the market, put into service or used in the Union",
+     "from": "ai_act_oj_2024_1689.txt"
+    },
+    {
+     "quote": "to the extent the output produced by those systems is intended to be used in the Union",
+     "from": "ai_act_oj_2024_1689.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-reach-02",
+   "pre": "A Singapore watch brand has used an AI tool to make a lifelike video of a famous actor wearing its watch, with the actor's consent. The video has no AI label. The brand will post it on its public website, in a section written",
+   "a": "in English for shoppers everywhere",
+   "b": "in French for shoppers in Paris",
+   "post": ". Should it add a label first?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Commission treats posting a deep fake on the open internet as foreseeing its use in the EU.",
+     "right": true
+    },
+    {
+     "text": "The actor is well known in Europe, and the labelling rule follows the person shown.",
+     "right": false,
+     "why_not": "The Act asks where the output is used, not where the person shown is famous."
+    },
+    {
+     "text": "The label is there to protect the actor, and one actor is shown to both groups of shoppers.",
+     "right": false,
+     "why_not": "The label tells viewers that the content is artificial, and the actor's consent does not remove it."
+    }
+   ],
+   "advice_a": "Yes. Label the video as AI-made before it goes up. A public website can be seen in the EU, and the Commission counts that as foreseen use there. Take EU advice if the brand wants to rely on being outside the Act.",
+   "advice_b": null,
+   "law": "Under article 50(4), a deployer must disclose that a deep fake is artificial. Article 2(1)(c) covers deployers outside the Union where the output is used in the Union. The Commission's guidelines, which are not binding, count posting deep fakes on the globally accessible internet as foreseeing that use.",
+   "takeaway": "Posting a deep fake on the open internet may be enough to bring in the EU label.",
+   "note": "Add a clear AI label before the video goes up, whichever shoppers the page is written for. A company that uses AI to make a deep fake must say so ({1}), and the Act reaches companies outside the EU whose output is used there ({2}). A page aimed at Paris plainly plans for that. For a page open to everyone, the point is not settled. The European Commission counts posting a deep fake on the globally accessible internet ({3|Commission Guidelines on Article 50, point 13}), but that is guidance and not law. A label is the prudent course.",
+   "position": "cautious",
+   "open_note": "The Act asks whether the output is used in the Union. The Commission's reading, that a post on the open internet is enough, is not binding. Its guidelines say that only the Court of Justice can give an authoritative interpretation.",
+   "cites": [
+    {
+     "label": "AI Act art 50(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 2(1)(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_2",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 13",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=7",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E083",
+    "E003",
+    "E011",
+    "E014"
+   ],
+   "support": [
+    {
+     "quote": "Deployers of an AI system that generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "where the deployer itself foresees dissemination and use of the AI outputs in the Union (i.e. by directing or authorising distribution within the Union, including by posting deep fakes on the globally accessible internet)",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "providers and deployers of AI systems that have their place of establishment or are located in a third country, where the output produced by the AI system is used in the Union",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-reach-03",
+   "pre": "A Singapore studio built its own AI image generator. It runs the tool in Singapore and sells the images, unmarked, to a local design agency. Some images then appeared in adverts in Italy, a use that the studio's contract",
+   "a": "had forbidden",
+   "b": "had planned for",
+   "post": ". Does the Act's duty to mark AI images reach the studio?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A breach of contract by the agency moves the studio's legal duties to the agency.",
+     "right": false,
+     "why_not": "The contract does not transfer duties under the Act. It bears on what use the studio could foresee."
+    },
+    {
+     "text": "The marking duty follows publication, so it reaches a maker only if the maker agreed to the publication.",
+     "right": false,
+     "why_not": "The Act places the marking duty on the provider of the generator, not on whoever publishes."
+    },
+    {
+     "text": "The output rule is aimed at use in the EU that was intended or could be foreseen.",
+     "right": true
+    }
+   ],
+   "advice_a": "Probably not on that use alone. Keep the ban in the contract, object to the use, and record what was done. Marking the images anyway would be the safer habit. Take EU advice if it happens again.",
+   "advice_b": "Assume that it does. Build in a machine-readable mark and a way to detect it, as article 50(2) requires of providers. Take EU advice on the images already supplied.",
+   "law": "Article 2(1)(c) covers providers outside the Union where output is used in the Union, and recital 22 speaks of output intended for use there. The Commission's guidelines say that incidental, unforeseeable or unauthorised downstream use should not alone trigger the duties. The guidelines are not binding.",
+   "takeaway": "Use in the EU that you planned for counts. Use that you forbade may not.",
+   "note": "If your contract planned for adverts in Italy, assume that the Act applies and that you must mark your images as AI-made in a machine-readable form ({1}). The Act covers makers of AI systems outside the EU when the output is used there ({2}). If your contract had forbidden that use, the European Commission's view is that unauthorised use downstream should not be enough by itself ({3|Commission Guidelines on Article 50, point 10}). That view is not binding, so the point is not settled. Keep the ban, object to the misuse, and keep a record.",
+   "position": "cautious",
+   "open_note": "The Act speaks of output used in the Union, and only the recital speaks of output intended for use there. The Commission's guidelines leave out incidental or unauthorised use, but they are not binding and leave authorities free to act against the output itself.",
+   "cites": [
+    {
+     "label": "AI Act art 50(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 2(1)(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_2",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on Article 50 (2026), point 10",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E080",
+    "E003",
+    "E010",
+    "E005",
+    "E014"
+   ],
+   "support": [
+    {
+     "quote": "providers and deployers of AI systems that have their place of establishment or are located in a third country, where the output produced by the AI system is used in the Union",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "incidental, unforeseeable or unauthorised downstream use should not alone trigger the application of the obligations to such third country providers of interactive or generative AI systems that are not placed on the market or put into service in the Union",
+     "from": "guidelines_transparency.txt"
+    },
+    {
+     "quote": "to the extent the output produced by those systems is intended to be used in the Union",
+     "from": "ai_act_oj_2024_1689.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-reach-04",
+   "pre": "A Singapore robotics company is still developing a robot greeter that uses AI to chat with people. It has not launched the robot. Next month it will test it in Munich",
+   "a": "in a closed laboratory, with its own engineers",
+   "b": "in a shopping centre, with members of the public",
+   "post": ". Do the Act's transparency rules matter yet?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Testing with the public counts as launching the product, whatever the company calls it.",
+     "right": false,
+     "why_not": "A trial is not automatically a launch. The Act treats real world testing separately."
+    },
+    {
+     "text": "The exclusion for testing before launch does not cover testing in real world conditions.",
+     "right": true
+    },
+    {
+     "text": "Engineers have agreed to the test in their contracts, while shoppers have not agreed to anything.",
+     "right": false,
+     "why_not": "The line is drawn between laboratory and real world testing, not by consent."
+    }
+   ],
+   "advice_a": "No. Development and testing before launch are outside the Act. Follow other EU law that applies to the test, and plan the AI notice for launch.",
+   "advice_b": "Yes, as the prudent course. Treat the Act as applying to the trial, and have the robot make clear that it is AI when it first speaks to someone. Take EU and German advice on the other conditions for a public trial.",
+   "law": "Article 2(8) leaves out research, testing and development before a system is placed on the market or put into service, but not testing in real world conditions. Article 50(1), in force since 2 August 2026, requires systems that interact with people to let them know that they are dealing with AI, unless that is obvious.",
+   "takeaway": "Laboratory testing is outside the Act. A trial on the public is not.",
+   "note": "Keep the test in a closed laboratory and the EU AI Act stays out of it for now, although other EU law still applies. Testing before launch is excluded, but testing in real world conditions is not ({1}). If you put the robot in a shopping centre, it is not settled whether the duty to tell people that they are dealing with AI, unless that is obvious ({2}), already binds you during a trial. The prudent course is to have the robot say so when it first speaks to someone. Take EU and German advice before a public trial.",
+   "position": "cautious",
+   "open_note": "Real world testing is not excluded from the Act. But the notice duty falls on providers, and article 3(57) says that testing which meets the conditions in article 57 or 60 is not placing on the market or putting into service. The Act does not say plainly that the notice duty binds during a trial.",
+   "cites": [
+    {
+     "label": "AI Act art 2(8)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_2",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 50(1) and (5)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E007",
+    "E079",
+    "E008",
+    "E086",
+    "E157",
+    "E125",
+    "E164"
+   ],
+   "support": [
+    {
+     "quote": "Testing in real world conditions shall not be covered by that exclusion.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "This Regulation does not apply to any research, testing or development activity regarding AI systems or AI models prior to their being placed on the market or put into service.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "in a clear and distinguishable manner at the latest at the time of the first interaction or exposure",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-reach-05",
+   "pre": "A Singapore developer has launched an app in Spain in which an AI companion chats with users. Nothing tells users that they are talking to AI. The developer released the app",
+   "a": "free, under an open-source licence",
+   "b": "for sale, under a commercial licence",
+   "post": ". Does it have to tell them?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The exclusion for open-source systems does not cover systems that fall within article 50.",
+     "right": true
+    },
+    {
+     "text": "The exclusion for open-source systems is only for developers based in the EU.",
+     "right": false,
+     "why_not": "It has no such limit. It fails here because of what the system does."
+    },
+    {
+     "text": "Users of an AI companion pay with their personal data, so an open-source app is never really free.",
+     "right": false,
+     "why_not": "The Act does not need payment of any kind. Supply free of charge can count as supply."
+    }
+   ],
+   "advice_a": "Yes. Build a clear notice into the app, shown at the latest when a user first starts to chat. The open-source licence does not remove this duty. Check whether other parts of the Act apply too.",
+   "advice_b": null,
+   "law": "Article 2(12) leaves out AI systems released under free and open-source licences, unless they are high-risk or fall under article 5 or 50. Article 50(1) covers systems intended to interact directly with people, unless it is obvious that they are dealing with AI. It has applied since 2 August 2026.",
+   "takeaway": "An open-source licence does not remove the duty to say 'this is AI'.",
+   "note": "Yes, your app has to tell users that they are talking to AI. A system that chats with people must be designed so that they know this, unless it is obvious ({1}). An open-source licence does not help you here. The Act leaves out open-source systems in general, but it brings them back in when they fall under the transparency rules ({2}). Giving the app away does not help either. Show the notice clearly, at the latest when someone first opens a chat, and check what else in the Act may apply to a companion app.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 50(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 2(12)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_2",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E079",
+    "E009",
+    "E086",
+    "E013",
+    "E015",
+    "E125"
+   ],
+   "support": [
+    {
+     "quote": "This Regulation does not apply to AI systems released under free and open-source licences, unless they are placed on the market or put into service as high-risk AI systems or as an AI system that falls under Article 5 or 50.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "in a clear and distinguishable manner at the latest at the time of the first interaction or exposure",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-reach-06",
+   "pre": "It is 2028. A Singapore company has begun to use a newly released AI tool to score the work of its staff in Singapore. The pay decision that rests on the scores is made by",
+   "a": "its own managers in Singapore",
+   "b": "its parent company in Berlin",
+   "post": ". Should it plan for the Act's rules on high-risk systems?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A German parent makes every company in its group an EU company for this Act.",
+     "right": false,
+     "why_not": "The Act has no such rule. It asks where a company is established and where the output is used."
+    },
+    {
+     "text": "Sending staff records to Berlin is a transfer of personal data, and that is what triggers the Act.",
+     "right": false,
+     "why_not": "A transfer of data is not the test. The Act looks at the use of the system's output."
+    },
+    {
+     "text": "The scores can fairly be said to be used where the pay decision is made.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not on these facts. The company, its staff and the use of the scores are all in Singapore. Keep a note of this, handle the scores under the PDPA, and look again if Berlin starts to use them.",
+   "advice_b": "Yes, as the prudent course. Treat the scores as output used in Germany by a listed high-risk tool. Take EU advice on the deployer's duties before the next pay round.",
+   "law": "Article 2(1)(c) covers deployers outside the Union where the system's output is used in the Union. Annex III lists tools that monitor and evaluate staff performance. The high-risk rules apply to Annex III systems from 2 December 2027.",
+   "takeaway": "Ask who uses the score, and where.",
+   "note": "If your parent company in Berlin sets pay from these scores, plan on the basis that the EU AI Act applies. It covers companies outside the EU that use an AI system whose output is used in the EU ({1}), and tools that evaluate staff are on its high-risk list ({2}). Whether that reaches staff who all work in Singapore is not settled, so take EU advice before the next pay round. If your own managers in Singapore make the decision, nothing here is used in the EU. Keep a note of that, and apply the PDPA.",
+   "position": "cautious",
+   "open_note": "The Act does not say when output is 'used in the Union' if a decision is taken there about people who are elsewhere. The words can cover it, so the prudent course is to plan for the Act and take EU advice.",
+   "cites": [
+    {
+     "label": "AI Act art 2(1)(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_2",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act Annex III point 4(b)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#anx_III",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E003",
+    "E062",
+    "E128",
+    "E005"
+   ],
+   "support": [
+    {
+     "quote": "providers and deployers of AI systems that have their place of establishment or are located in a third country, where the output produced by the AI system is used in the Union",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "to allocate tasks based on individual behaviour or personal traits or characteristics or to monitor and evaluate the performance and behaviour of persons in such relationships",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  }
+ ]
+}

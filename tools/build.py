@@ -1,21 +1,32 @@
 #!/usr/bin/env python3
-"""Builds index.html from src/ and questions/. The supporting quotations stay in questions/ and are not put in the page."""
-import json, glob, os
+"""Builds index.html from src/ and questions/. The supporting quotations stay in questions/ and are not put in the page.
+Usage: build.py                              the whole game, from every subject whose about.json says "ready": true
+       build.py --preview SUBJECT OUT.html   one subject on its own, ready or not; index.html is left alone"""
+import json, glob, os, sys
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = lambda p: open(os.path.join(H, p), encoding="utf-8").read()
-ST = [("pdpa", "Personal Data Protection Act", "24 September 2026"), ("eta", "Electronic Transactions Act", "15 December 2026"),
-      ("outsourcing", "MAS outsourcing rules", "24 December 2026")]
-# shown under the date on the first page and in the revision notes
-PENDING = {"outsourcing": "Change ahead: MAS has consulted on Third-Party Risk Management Guidelines that would replace both sets of Outsourcing Guidelines and cover all third-party services. MAS Notices 658 and 1121 would stay. The new Guidelines had not been issued on that date, so check for them before you rely on a guideline here."}
 KEEP = ("id", "pre", "a", "b", "post", "changes", "reasons", "advice_a", "advice_b", "law", "takeaway", "open_note", "note", "cites")
+only, out = None, os.path.join(H, "index.html")
+if sys.argv[1:]:
+    if len(sys.argv) != 4 or sys.argv[1] != "--preview": sys.exit(__doc__)
+    only, out = sys.argv[2], os.path.abspath(sys.argv[3])
+# questions/<subject>/about.json: {"order": 1, "name": "...", "asAt": "24 September 2026", "pending": "change ahead, or null", "ready": true}
+# "group" is the heading it sits under on the first page; keep a group's subjects next to each other in "order"
+# "tag", if any, is a few words on status shown throughout a round, such as "Act not yet in force"
+# "pending" is shown under the date on the first page and in the revision notes
+subjects = []
+for f in glob.glob(os.path.join(H, "questions", "*", "about.json")):
+    a = json.load(open(f, encoding="utf-8")); a["id"] = os.path.basename(os.path.dirname(f))
+    if a["id"] == only or (not only and a.get("ready")): subjects.append(a)
+if not subjects: sys.exit("no such subject, or it has no about.json")
 data = []
-for sid, name, asat in ST:
+for a in sorted(subjects, key=lambda a: (a.get("order", 99), a["id"])):
     topics = []
-    for f in sorted(glob.glob(os.path.join(H, "questions", sid, "*.json"))):
+    for f in sorted(glob.glob(os.path.join(H, "questions", a["id"], "[0-9]*.json"))):
         d = json.load(open(f, encoding="utf-8"))
         topics.append({"topic": d["topic"], "title": d["title"], "blurb": d["blurb"], "questions": [{k: q.get(k) for k in KEEP} for q in d["questions"]]})
-    if topics: data.append({"id": sid, "name": name, "asAt": asat, "pending": PENDING.get(sid), "topics": topics})
+    if topics: data.append({"id": a["id"], "name": a["name"], "group": a.get("group"), "asAt": a["asAt"], "pending": a.get("pending"), "tag": a.get("tag"), "topics": topics})
 js = "var DATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";"
 page = R("src/template.html").replace("/*CSS*/", R("src/style.css")).replace("/*DATA*/", js).replace("/*JS*/", R("src/game.js"))
-open(os.path.join(H, "index.html"), "w", encoding="utf-8").write(page)
-print("index.html", len(page) // 1024, "KB;", {s["id"]: sum(len(t["questions"]) for t in s["topics"]) for s in data})
+open(out, "w", encoding="utf-8").write(page)
+print(os.path.basename(out), len(page) // 1024, "KB;", {s["id"]: sum(len(t["questions"]) for t in s["topics"]) for s in data})

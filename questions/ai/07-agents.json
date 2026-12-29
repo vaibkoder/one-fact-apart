@@ -1,0 +1,451 @@
+{
+ "topic": "agents",
+ "title": "AI agents and chatbots",
+ "blurb": "What IMDA's voluntary frameworks expect before and after launch.",
+ "questions": [
+  {
+   "id": "ai-agents-01",
+   "pre": "A trading company lets an AI agent handle supplier invoices. Without asking anyone, the agent may",
+   "a": "prepare payments for a person to approve",
+   "b": "send payments to suppliers",
+   "post": ". The company wants to follow IMDA's agentic AI framework.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Agents cannot lawfully make payments, because only a natural person can perform a contract.",
+     "right": false,
+     "why_not": "No such rule was found. The framework is about managing risk."
+    },
+    {
+     "text": "Payments are hard to reverse, so the framework looks for human approval first.",
+     "right": true
+    },
+    {
+     "text": "The framework keeps agents out of finance work but accepts them for clerical tasks.",
+     "right": false,
+     "why_not": "It bars no kind of work. It looks at risk, impact and reversibility."
+    }
+   ],
+   "advice_a": "Keep this design. Check from time to time that people really review the payments before they approve them.",
+   "advice_b": "Add a human approval step before money leaves. The voluntary framework gives payments as an example of an irreversible action that calls for one.",
+   "law": "IMDA's voluntary Agentic AI Framework says that organisations should define checkpoints that require human approval, especially before sensitive actions. Its examples of irreversible actions are permanently deleting data, sending communications and making payments.",
+   "takeaway": "Put a person before any step you cannot undo.",
+   "note": "Put a person between the agent and the money. IMDA's framework is voluntary, but it says that you should define checkpoints that need human approval, especially before sensitive actions ({1|Agentic AI Framework, section 2.2.2}). It lists making payments among its examples of irreversible actions. If your agent only prepares payments for a person to approve, keep that design, and check from time to time that the reviews are real. If it sends payments without asking anyone, add an approval step before money leaves.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Agentic AI Framework, section 2.2.2",
+     "url": "https://www.imda.gov.sg/assets/63438074-73f6-4dcc-a281-030f42642cf4.pdf#page=29",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I098",
+    "I097"
+   ],
+   "support": [
+    {
+     "quote": "Organisations should define significant checkpoints or action boundaries that require human approval, especially before sensitive actions are executed.",
+     "from": "imda_mgf_agentic_2026.txt"
+    },
+    {
+     "quote": "Irreversible actions e.g. permanently deleting data, sending communications, making payments",
+     "from": "imda_mgf_agentic_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-agents-02",
+   "pre": "A company does not want its HR assistant, an AI agent, to open payroll files. It has",
+   "a": "told the agent so in its instructions",
+   "b": "removed the agent's access to those files",
+   "post": ". Is that enough under IMDA's agentic AI framework?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Instructions to an agent take legal effect only when its vendor has agreed to them.",
+     "right": false,
+     "why_not": "The point is whether the control works, not whether the vendor agreed."
+    },
+    {
+     "text": "Removing access is required by statute, while instructions to the agent are only encouraged.",
+     "right": false,
+     "why_not": "The framework is voluntary and simply prefers the stronger control."
+    },
+    {
+     "text": "A block in the system itself holds in cases where an instruction to the agent may not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not rely on instructions alone. Remove the agent's access to the payroll files as well.",
+   "advice_b": "Yes, this is the kind of control that the framework prefers. Test that it works and log any attempts to open the files.",
+   "law": "IMDA's voluntary Agentic AI Framework prefers limits built into the system over instructions given to the agent. It suggests access controls that prevent a tool from being called at all. Separately, the PDPA requires reasonable security arrangements for personal data.",
+   "takeaway": "Do not ask an agent to behave. Limit what it can do.",
+   "note": "Remove the agent's access to the payroll files. IMDA's framework is voluntary, but it is clear that you should prefer access controls that stop the agent over instructions that ask it not to act ({1|Agentic AI Framework, section 2.1.2}). If you have only told the agent not to open the files, do not treat that as enough. If you have already removed its access, test that the block works and log any attempts. Payroll files contain personal data, so you must also protect them with reasonable security arrangements ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Agentic AI Framework, section 2.1.2",
+     "url": "https://www.imda.gov.sg/assets/63438074-73f6-4dcc-a281-030f42642cf4.pdf#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I099",
+    "I061"
+   ],
+   "support": [
+    {
+     "quote": "rather than relying on prompts to instruct the agent against accessing certain tools, impose access controls that prevent the tool from being called by the agent at all.",
+     "from": "imda_mgf_agentic_2026.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-agents-03",
+   "pre": "Before launch, testers give a purchasing agent a task. The agent places the right order. It got there by",
+   "a": "following the approved steps",
+   "b": "using a tool that it was not allowed to use",
+   "post": ". What should the company do next under IMDA's guidance?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "IMDA's guidance tests the whole workflow, and a right answer can hide a wrong step.",
+     "right": true
+    },
+    {
+     "text": "An order placed with the wrong tool is void, so the test shows nothing about real use.",
+     "right": false,
+     "why_not": "The guidance is about safety testing. It says nothing about orders being void."
+    },
+    {
+     "text": "Only the steps are tested, so it never matters whether the agent placed the right order.",
+     "right": false,
+     "why_not": "Both matter. The guidance also tests whether the agent completes the task accurately."
+    }
+   ],
+   "advice_a": "Record the pass. Repeat the test on varied cases, then launch gradually.",
+   "advice_b": "Treat it as a failed test. Find out how the agent reached that tool, fix the control and test again before launch.",
+   "law": "IMDA's voluntary Agentic AI Framework says that agents should be tested across their entire workflow, not only on the final output. Its testing Starter Kit warns that an agent may reach the right outcome while taking incorrect actions or crossing boundaries.",
+   "takeaway": "Test how the agent got there, not only where it ended.",
+   "note": "Look at the route as well as the result. IMDA's voluntary framework says that you should test an agent's entire workflow, not just its final output ({1|Agentic AI Framework, section 2.3.2}). Its Starter Kit warns that an agent may produce the right outcome while crossing a boundary ({2|Starter Kit for agentic systems, section 3.3.2}). If yours used a tool that it was not allowed to use, treat the test as failed, fix the control and test again. If it followed the approved steps, record the pass, try varied cases and launch gradually.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Agentic AI Framework, section 2.3.2",
+     "url": "https://www.imda.gov.sg/assets/63438074-73f6-4dcc-a281-030f42642cf4.pdf#page=38",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IMDA Starter Kit for agentic systems, section 3.3.2",
+     "url": "https://www.imda.gov.sg/assets/603572eb-724a-46cf-ac12-14fe38e1558c.pdf#page=30",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I101",
+    "I102",
+    "I104"
+   ],
+   "support": [
+    {
+     "quote": "beyond testing an agent’s final output, agents should be tested across their entire workflow, including reasoning and tool calling.",
+     "from": "imda_mgf_agentic_2026.txt"
+    },
+    {
+     "quote": "An agent may produce the right outcome while taking incorrect actions or violating boundaries along the way. Issues may also arise outside the agent itself",
+     "from": "imda_starter_kit_agentic_2026.txt"
+    },
+    {
+     "quote": "Organisations should consider gradually rolling out agents into production to control the amount of risk exposure.",
+     "from": "imda_mgf_agentic_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-agents-04",
+   "pre": "A hotel group is about to launch a generative AI chatbot for",
+   "a": "guests planning a stay",
+   "b": "its own employees only",
+   "post": ". It asks whether IMDA's chatbot transparency guidelines are aimed at this chatbot.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Guests are consumers, and the guidelines are binding on any business that sells to consumers.",
+     "right": false,
+     "why_not": "The guidelines are voluntary for everyone."
+    },
+    {
+     "text": "The guidelines are aimed at chatbots for people outside the organisation, and not at internal tools.",
+     "right": true
+    },
+    {
+     "text": "Employees accept the risks of workplace tools in their contracts, so nobody need tell them anything.",
+     "right": false,
+     "why_not": "A contract clause does not remove PDPA duties, and the PDPC expects staff to be told what to type in."
+    }
+   ],
+   "advice_a": "Yes. Publish an info card by launch, with a substantive disclosure in each of the four areas. Show a safety statement and a link to the card at first use.",
+   "advice_b": "No. Still tell staff what the chatbot may be used for, and meet your PDPA duties for any personal data typed into it.",
+   "law": "IMDA's voluntary Chatbot Transparency Guidelines target external-facing generative AI chatbots. Chatbots used solely inside an organisation are outside their scope. For those within scope, they encourage an info card with at least one substantive disclosure in each of four areas, and a safety statement with a link to it at first use.",
+   "takeaway": "The chatbot info card is meant for outside users.",
+   "note": "The guidelines are aimed at you if guests will use the chatbot. They are voluntary, but they encourage an info card with at least one substantive disclosure in each of four areas ({1|Chatbot Transparency Guidelines, the minimum encouraged}). Publish it by launch, and show a safety statement with a link to it at first use. If only your employees will use the chatbot, it is outside their scope ({2|same Guidelines, Introduction}). You must still protect personal data that staff type in ({3}), and you should tell them what the chatbot may be used for.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, The minimum encouraged",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, Introduction",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I107",
+    "I106",
+    "I061",
+    "I108",
+    "I003",
+    "I060",
+    "I150"
+   ],
+   "support": [
+    {
+     "quote": "The chatbot info card should cover the four key areas of information that users care about most (detailed below), with at least one substantive disclosure in each area.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "Chatbots deployed solely for internal organisational use, such as employee productivity tools or internal knowledge assistants, fall outside the scope of these guidelines.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "Deployers should publish chatbot info cards by the time their chatbots are made available to external users, including in beta or pilot form.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "These guidelines are voluntary and do not impose obligations.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "This includes new categories of data sources that are collected through their systems (e.g. end-user prompts, inputs and generated outputs, agent or tool activity data, internal enterprise data).",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "Deployers should also surface a high-level safety statement together with a clearly identifiable link to the chatbot info card at first use of the chatbot.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-agents-05",
+   "pre": "An airline wants to follow IMDA's chatbot transparency guidelines. It will open a new generative AI travel chatbot to the public as",
+   "a": "a beta trial",
+   "b": "a full launch",
+   "post": ". By when should its chatbot info card be published?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every chatbot has a grace period until its first yearly review, whatever the release is called.",
+     "right": false,
+     "why_not": "There is no such period for new chatbots. A yearly review is only a suggestion for keeping cards current."
+    },
+    {
+     "text": "Travel chatbots are treated as high risk, so their cards must be approved before any public use.",
+     "right": false,
+     "why_not": "No approval is needed, and the guidelines are voluntary."
+    },
+    {
+     "text": "The guidelines look at when outside users get access, not at the release's name.",
+     "right": true
+    }
+   ],
+   "advice_a": "Publish the card by the time the public can use the chatbot. If the rollout is phased, say what is known then and update the card later.",
+   "advice_b": null,
+   "law": "IMDA's voluntary Chatbot Transparency Guidelines say that deployers should publish an info card by the time a chatbot is made available to external users, including in beta or pilot form. That lets users review it before relying on the chatbot. In a phased rollout, deployers can publish what is known and update it later.",
+   "takeaway": "Calling it a beta does not postpone the info card.",
+   "note": "Publish the card by the time the public can use the chatbot, whether you call it a beta trial or a full launch. IMDA's guidelines are voluntary, but they say in terms that this includes chatbots released in beta or pilot form ({1|Chatbot Transparency Guidelines, Timeliness}). The point is that users can read the card before they rely on the chatbot, and trial users rely on it too. If you are rolling out in phases, you can publish what is known at launch, then update the card as the product's capabilities and risks settle.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, Timeliness, at deployment",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I108",
+    "I003",
+    "I151",
+    "I152"
+   ],
+   "support": [
+    {
+     "quote": "Deployers should publish chatbot info cards by the time their chatbots are made available to external users, including in beta or pilot form.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "These guidelines are voluntary and do not impose obligations.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "For phased rollouts, deployers can publish what is known at launch and update the card as capabilities and risks settle.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "This allows users and affected stakeholders to review it before they interact with or rely on the chatbot.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-agents-06",
+   "pre": "A pharmacy chain offers its customers a generative AI chatbot. The underlying AI model was",
+   "a": "built by the chain itself",
+   "b": "licensed from a large AI company",
+   "post": ". Who does IMDA expect to give customers information about the chatbot?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The organisation that offers the chatbot is primarily responsible for informing its users.",
+     "right": true
+    },
+    {
+     "text": "The provider knows its model best, so the chain should leave all disclosure to it.",
+     "right": false,
+     "why_not": "The guidelines look to the organisation that offers the chatbot."
+    },
+    {
+     "text": "Whoever offers a chatbot must publish everything its suppliers have told it about the model.",
+     "right": false,
+     "why_not": "The guidelines are voluntary and ask only for relevant information that is reasonably available."
+    }
+   ],
+   "advice_a": "The chain should. For any licensed model, pass on what is reasonably available and do not vouch for upstream testing that you cannot verify.",
+   "advice_b": null,
+   "law": "IMDA's voluntary Chatbot Transparency Guidelines make the deployer primarily responsible for transparency to end-users. Deployers building on third-party models need disclose only information reasonably available to them, and are not expected to attest to upstream details that they cannot verify.",
+   "takeaway": "Your chatbot, your info card, whoever made the model.",
+   "note": "You are the one who should inform customers, whether you built the model or licensed it. IMDA's voluntary guidelines treat the organisation that offers the chatbot as primarily responsible for transparency to its users ({1|Chatbot Transparency Guidelines, Introduction}). A licensed model only affects how much you can say. You need disclose only what is reasonably available to you, and you are not expected to vouch for the model provider's internal safety testing if you cannot verify it ({2|same Guidelines, Relevance}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, Introduction",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IMDA Chatbot Transparency Guidelines, Relevance",
+     "url": "https://www.imda.gov.sg/-/media/imda/file/emerging-technologies-and-research/artificial-intelligence/transparency-guidelines-for-generative-ai-chatbots.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I109",
+    "I110",
+    "I003"
+   ],
+   "support": [
+    {
+     "quote": "are primarily responsible for providing transparency to the end-users.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "They are not expected to attest to upstream details they cannot verify, such as the model provider’s internal safety testing.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    },
+    {
+     "quote": "These guidelines are voluntary and do not impose obligations.",
+     "from": "imda_chatbot_transparency_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-agents-07",
+   "pre": "A delivery company tested its scheduling agent thoroughly before launch. The agent passed",
+   "a": "96% of the tests",
+   "b": "every test",
+   "post": ". The company met its own pass mark. Does IMDA's guidance still call for monitoring after launch?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Monitoring after launch is required by statute for every AI system, whatever its test results were.",
+     "right": false,
+     "why_not": "The framework is voluntary, and no such statute was found."
+    },
+    {
+     "text": "Agents may behave differently in live use, so good scores before launch are not enough alone.",
+     "right": true
+    },
+    {
+     "text": "Deliveries affect the public, and monitoring is only for agents that affect the public.",
+     "right": false,
+     "why_not": "The guidance on monitoring is not limited in that way."
+    }
+   ],
+   "advice_a": "Yes. Launch gradually, log what the agent does and keep testing. Look at how serious any failure was, not only at how many there were.",
+   "advice_b": null,
+   "law": "IMDA's voluntary Agentic AI Framework says that testing before launch needs to be complemented by continuous monitoring and testing during deployment, and suggests gradual rollout. IMDA's Starter Kit for LLM applications warns that a high pass rate can hide critical failures.",
+   "takeaway": "A perfect test score is a starting point, not a finish.",
+   "note": "Yes, monitor the agent after launch whatever it scored. IMDA's voluntary framework says that testing gives you a useful baseline, but needs to be complemented by continuous monitoring and testing in use ({1|Agentic AI Framework, section 2.3.3}). Agents adapt to live conditions, so even passing every test does not settle how yours will behave. If it passed 96%, look closely at the failures too, because a high pass rate can hide a critical one ({2|Starter Kit for LLM applications, section 3.7.1}). Launch gradually and log what the agent does.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Agentic AI Framework, section 2.3.3",
+     "url": "https://www.imda.gov.sg/assets/63438074-73f6-4dcc-a281-030f42642cf4.pdf#page=42",
+     "kind": "guidelines"
+    },
+    {
+     "label": "IMDA Starter Kit for LLM applications, section 3.7.1",
+     "url": "https://www.imda.gov.sg/assets/5794bfff-3ab3-46a1-b448-69d564c80c32.pdf#page=94",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I103",
+    "I105",
+    "I104"
+   ],
+   "support": [
+    {
+     "quote": "Pre-deployment testing establishes a useful baseline but needs to be complemented by continuous monitoring and testing during deployment.",
+     "from": "imda_mgf_agentic_2026.txt"
+    },
+    {
+     "quote": "An app with a 99% accuracy rate that passed a pre-defined threshold could mask the reality that the remaining 1% of failures are critical or highly dangerous.",
+     "from": "imda_starter_kit_llm_2026.txt"
+    },
+    {
+     "quote": "Organisations should consider gradually rolling out agents into production to control the amount of risk exposure.",
+     "from": "imda_mgf_agentic_2026.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,739 @@
+{
+ "topic": "critical",
+ "title": "Critical systems and downtime",
+ "blurb": "Which systems are critical, and how the four-hour limits are counted.",
+ "questions": [
+  {
+   "id": "mastech-critical-01",
+   "pre": "If a bank's treasury settlement system failed, the bank's operations would be significantly disrupted. The system is used",
+   "a": "directly by the bank's customers",
+   "b": "only by the bank's own staff",
+   "post": ". Is it a critical system?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A system that moves money is critical whatever its failure would do, and treasury settlement moves money.",
+     "right": false,
+     "why_not": "The definition turns on what a failure would do, not on whether the system moves money."
+    },
+    {
+     "text": "Significant disruption to operations is enough, even if customers never touch it.",
+     "right": true
+    },
+    {
+     "text": "Every system that a bank runs is critical, because a failure anywhere may reach its customers.",
+     "right": false,
+     "why_not": "The definition asks for significant disruption or material impact."
+    }
+   ],
+   "advice_a": "Treat it as critical. Set a recovery time objective of four hours or less, and track its unscheduled downtime against the four-hour limit.",
+   "advice_b": null,
+   "law": "Under Notice FSM-N05, a critical system is one whose failure will cause significant disruption to the bank's operations or materially impact its service to customers. MAS said of the earlier notice that a system with little effect on outsiders can still be critical.",
+   "takeaway": "Critical means disruption to operations or to customers. Either one is enough.",
+   "note": "Yes, treat it as critical. The test has two limbs, and either is enough: significant disruption to the bank's operations, or material impact on its service to customers ({1|Notice FSM-N05 para 2}). Your treasury system meets the first. It does not matter that only your own staff use it, because MAS has said that systems with little effect on outsiders can still seriously disrupt operations ({2|MAS response on the earlier notice para 7.2}). So give it a recovery time objective of four hours or less ({3|Notice FSM-N05 para 6}), and keep its unscheduled downtime within four hours in any 12 months ({4|para 5}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the earlier Technology Risk Management Notice para 7.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/consultation-papers/response-to-consultation-paper_trm-notice.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T022",
+    "T024",
+    "T037",
+    "T033"
+   ],
+   "support": [
+    {
+     "quote": "means a system, the failure of which will cause significant disruption to the operations of the bank or materially impact the Bank’s service to its customers",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "Critical systems which do not significantly impact external parties may nonetheless cause significant disruption to the FI’s operations.",
+     "from": "response_trm_notice.txt"
+    },
+    {
+     "quote": "A Bank must establish a recovery time objective (“RTO”) of not more than 4 hours for each critical system.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the Bank’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-02",
+   "pre": "A licensed fund manager's order system failed, and many of its clients could not deal. The system's recovery time objective was twelve hours. The manager had classed the system as",
+   "a": "critical",
+   "b": "non-critical",
+   "post": ". Is the objective a compliance problem?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A recovery time objective above four hours breaches the notice for any system.",
+     "right": false,
+     "why_not": "The ceiling is for critical systems only."
+    },
+    {
+     "text": "The system became critical when clients complained, whatever its label said before that.",
+     "right": false,
+     "why_not": "Impact is the test. Complaints are not part of the definition."
+    },
+    {
+     "text": "The failure shows that the system was critical, whatever label the manager gave it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes. Treat the system as critical, cut the recovery time objective to four hours or less, and find out why the framework allowed twelve.",
+   "advice_b": null,
+   "law": "Under Notice FSM-N21, a critical system is one whose failure significantly disrupts operations or materially impacts service, and it needs a recovery time objective of not more than four hours. MAS said of the earlier notice that wrongly classing such a system as non-critical is no answer.",
+   "takeaway": "A wrong label does not protect a system that turns out to be critical.",
+   "note": "Yes, a twelve-hour objective is a problem either way. A system is critical if its failure materially impacts your service to customers ({1|Notice FSM-N21 para 2}), and yours stopped many clients from dealing. Every critical system needs a recovery time objective of four hours or less ({2|para 6}). Having classed it as non-critical does not help. MAS has said that if a system assessed as non-critical fails with that kind of impact, an objective above four hours is a breach ({3|MAS response on the earlier notice para 9.3}). Bring the objective down, and check whether your process for identifying critical systems ({4|Notice FSM-N21 para 4}) has missed others.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the earlier Technology Risk Management Notice para 9.3",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/consultation-papers/response-to-consultation-paper_trm-notice.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=2",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T023",
+    "T039",
+    "T025",
+    "T027"
+   ],
+   "support": [
+    {
+     "quote": "means a system, the failure of which will cause significant disruption to the operations of the specified financial institution or materially impact the specified financial institution’s service to its customers",
+     "from": "trm_fsm_n21.txt"
+    },
+    {
+     "quote": "A specified financial institution must establish a recovery time objective (“RTO”) of not more than 4 hours for each critical system.",
+     "from": "trm_fsm_n21.txt"
+    },
+    {
+     "quote": "the FI would have breached the Notice if the recovery time objective for the system exceeds 4 hours.",
+     "from": "response_trm_notice.txt"
+    },
+    {
+     "quote": "A specified financial institution must put in place a framework and process to identify critical systems.",
+     "from": "trm_fsm_n21.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-03",
+   "pre": "A licensed financial adviser tells you that it has no critical systems. That conclusion rests on",
+   "a": "a documented assessment of each of its systems",
+   "b": "its director's long experience of the business",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Having none is possible, but only as the result of a proper process for identifying them.",
+     "right": true
+    },
+    {
+     "text": "MAS presumes that every adviser has a critical system, and only a documented assessment can displace that.",
+     "right": false,
+     "why_not": "There is no presumption. MAS accepts that an assessment may find none."
+    },
+    {
+     "text": "The adviser must send MAS its assessment before relying on it, and a director's view cannot be sent.",
+     "right": false,
+     "why_not": "The notice requires no such filing."
+    }
+   ],
+   "advice_a": "Tell it that this is acceptable. Keep the assessment ready in case MAS asks. It is sensible to revisit it when systems or the business change.",
+   "advice_b": "Tell it to put a framework and process in place, assess its systems and document the result. It cannot rely on the conclusion until then.",
+   "law": "Notice FSM-N23 requires a framework and process to identify critical systems. MAS's FAQ says that an assessment may find none, that the framework should be documented, and that MAS may ask to see it.",
+   "takeaway": "You may have no critical systems, but you must have a process that says so.",
+   "note": "Having no critical systems is a perfectly possible answer. MAS accepts that an assessment may find none ({2|MAS FAQ, A4}). What you cannot do is skip the assessment, because you must have a framework and process for identifying critical systems ({1|Notice FSM-N23 para 4}). If you have assessed each system and written it down, keep the record, since MAS may ask for it ({3|MAS FAQ, A3}), and repeat the exercise when your systems change. If the answer rests only on your director's experience, carry out and document the assessment now, even if you expect it to reach the same place.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N23 (Technology Risk Management, licensed financial advisers) para 4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n23/mas-notice-fsm-n23.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=1",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=1",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T026",
+    "T028",
+    "T029"
+   ],
+   "support": [
+    {
+     "quote": "must put in place a framework and process to identify critical systems.",
+     "from": "trm_fsm_n23.txt"
+    },
+    {
+     "quote": "It is possible that after an assessment, none of the FIs’ systems falls within the definition of “critical system” in the Notice.",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "FIs should establish and document a framework for the identification of critical systems.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-04",
+   "pre": "A finance company keeps a system that is not critical. The system stores",
+   "a": "customers' loan records",
+   "b": "only published interest rates",
+   "post": ". Does the Technology Risk Management Notice require controls on access to it?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The notice protects only information that a statute makes secret, which covers loan records but not published rates.",
+     "right": false,
+     "why_not": "The notice has its own duty for customer information, whether or not another law requires secrecy."
+    },
+    {
+     "text": "The duty to protect customer information follows the information, and is not limited to critical systems.",
+     "right": true
+    },
+    {
+     "text": "The notice protects information that is worth stealing, and published interest rates are not.",
+     "right": false,
+     "why_not": "The duty is about customer information, not about value."
+    }
+   ],
+   "advice_a": "Tell it yes. It must have IT controls that protect the loan records from unauthorised access or disclosure, even though the system is not critical.",
+   "advice_b": "Tell it that this duty does not reach the system, which holds no customer information. The Cyber Hygiene Notice still applies, because it covers every system the company uses.",
+   "law": "Notice FSM-N09 requires IT controls to protect customer information from unauthorised access or disclosure, and does not limit this to critical systems. Cyber Hygiene Notice FSM-N10 applies to any hardware or software the company uses.",
+   "takeaway": "The four-hour rules follow critical systems. The confidentiality duty follows customer information.",
+   "note": "Look at what the system holds, not only at whether it is critical. If it stores customers' loan records, you must have IT controls that protect them from unauthorised access or disclosure ({1|Notice FSM-N09 para 9}). That duty is about customer information, so it applies even though the system is not critical. If the system holds only published interest rates, that paragraph does not reach it. You still have work to do, because the Cyber Hygiene Notice covers any hardware or software you use ({2|Notice FSM-N10 para 2.1}), and its administrative accounts must be secured ({3|para 4.1}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N09 (Technology Risk Management, finance companies) para 9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n09/mas-notice-fsm-n09.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N10 (Cyber Hygiene, finance companies) para 2.1, system",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n10/mas-notice-fsm-n10.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N10 (Cyber Hygiene, finance companies) para 4.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n10/mas-notice-fsm-n10.pdf#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T030",
+    "T141",
+    "T082"
+   ],
+   "support": [
+    {
+     "quote": "must implement IT controls to protect customer information from unauthorised access or disclosure.",
+     "from": "trm_fsm_n09.txt"
+    },
+    {
+     "quote": "means any hardware or software that is used by the relevant entity;",
+     "from": "ch_fsm_n10.txt"
+    },
+    {
+     "quote": "is secured to prevent any unauthorised access to or use of such account.",
+     "from": "ch_fsm_n10.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-05",
+   "pre": "A bank's business impact analysis supports a recovery time objective of 24 hours for one system. Under a proper framework, the system has been classed as",
+   "a": "critical",
+   "b": "not critical",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A critical system may have 24 hours only once MAS has approved the analysis.",
+     "right": false,
+     "why_not": "The notice has no approval route. The ceiling is four hours."
+    },
+    {
+     "text": "A longer time is allowed only for systems that serve no customers, and critical ones always do.",
+     "right": false,
+     "why_not": "A system can be critical because of the bank's own operations."
+    },
+    {
+     "text": "Four hours is the ceiling for critical systems, whatever the analysis supports.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that 24 hours is not open to it. Set an objective of four hours or less and make sure the system can meet it.",
+   "advice_b": "Tell it that the four-hour ceiling does not apply, so an objective of 24 hours is possible. Keep the classification under review.",
+   "law": "Notice FSM-N05 requires a recovery time objective of not more than four hours for each critical system. MAS's FAQ rejects a 24-hour objective for a critical system, even one based on a business impact analysis.",
+   "takeaway": "An impact analysis cannot stretch the four hours for a critical system.",
+   "note": "The classification drives the number. If the system is critical, you must set a recovery time objective of four hours or less ({1|Notice FSM-N05 para 6}). Your analysis may show that the business could live with 24 hours, but MAS was asked exactly that and answered that every critical system should be at four hours or less ({2|MAS FAQ, A13}). If the system is properly classed as not critical, the ceiling does not apply and 24 hours is open to you. Keep that classification honest. If a failure would significantly disrupt operations or materially affect customers, the system is critical ({3|Notice FSM-N05 para 2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A13",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=1",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T037",
+    "T032",
+    "T022"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must establish a recovery time objective (“RTO”) of not more than 4 hours for each critical system.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "All systems that are identified as critical during the FI’s risk assessment process should establish an RTO of not more than 4 hours.",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "means a system, the failure of which will cause significant disruption to the operations of the bank or materially impact the Bank’s service to its customers",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-06",
+   "pre": "An insurer had two unplanned outages of three hours each in the past year. Both disrupted its service to customers. They affected",
+   "a": "the same critical system",
+   "b": "two different critical systems",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The four hours are counted for each critical system on its own, not across all of them.",
+     "right": true
+    },
+    {
+     "text": "The limit is aimed at repeated failures, and only in one case did a system fail twice.",
+     "right": false,
+     "why_not": "The limit is on total downtime, whether from one failure or several."
+    },
+    {
+     "text": "Each critical system is allowed one outage a year, and in one case a system had two.",
+     "right": false,
+     "why_not": "The limit is on hours of downtime, not on the number of outages."
+    }
+   ],
+   "advice_a": "Tell it that the limit has been exceeded, with six hours on one system. Record it, deal with the cause and prepare to explain the breach to MAS.",
+   "advice_b": "Tell it that each system is still within the limit, at three hours. Each has only one hour left until its outage is more than 12 months old.",
+   "law": "Under Notice FSM-N03, unscheduled downtime for each critical system must not exceed four hours in total within any 12 months. MAS said of the earlier notice that the limit applies to each critical system.",
+   "takeaway": "Add up every outage, but keep a separate total for each critical system.",
+   "note": "Start by asking which system went down each time. Each critical system may have no more than four hours of unscheduled downtime in total within any 12 months ({1|Notice FSM-N03 para 5}), and MAS has confirmed that the limit applies to each system separately ({2|MAS response on the earlier notice para 6.4}). If both outages hit the same system, you are at six hours and over the limit, so record it, fix the cause and be ready to explain it to MAS. If they hit two different systems, each stands at three hours. You are within the limit, but with only one hour to spare on each.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the earlier Technology Risk Management Notice para 6.4",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/consultation-papers/response-to-consultation-paper_trm-notice.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T034",
+    "T045"
+   ],
+   "support": [
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the insurer’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "The 4-hour unscheduled downtime requirement applies to each critical system.",
+     "from": "response_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-07",
+   "pre": "A bank's critical system has already had three hours of unscheduled downtime in the past six months. A new two-hour fault stops",
+   "a": "every customer from logging in",
+   "b": "about one customer in three from logging in",
+   "post": ". Has the bank passed the four-hour limit?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every fault in a critical system counts in full, even one that no customer notices.",
+     "right": false,
+     "why_not": "Only downtime that affects operations or service to customers counts."
+    },
+    {
+     "text": "Partial or intermittent disruption to customers counts towards the downtime total.",
+     "right": true
+    },
+    {
+     "text": "A second fault in the same system within a year puts a bank over the limit automatically.",
+     "right": false,
+     "why_not": "Only the hours matter. There is no rule about repeat faults."
+    }
+   ],
+   "advice_a": "Tell it yes. Add the full two hours, which takes the total to five. Record the breach, fix the cause and be ready to explain it to MAS.",
+   "advice_b": null,
+   "law": "Notice FSM-N05 limits unscheduled downtime for each critical system to four hours in any 12 months. MAS's FAQ says that the count must include any period when a malfunction causes total, partial or intermittent disruption to operations or customer service.",
+   "takeaway": "A system that is down for some customers is down for the count.",
+   "note": "Yes, you are over. Each critical system may have at most four hours of unscheduled downtime in any 12 months ({1|Notice FSM-N05 para 5}), and this fault takes yours to five. It makes no difference that two customers in three could still log in. MAS says that you must count the whole period when a malfunction causes total, partial or intermittent disruption to your service ({2|MAS FAQ, A10.1}), with no discount for a partial fault. Check that your downtime log records partial faults as well as full outages ({3|A8}), because a log of full outages alone will understate the total.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A10.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T033",
+    "T043",
+    "T047"
+   ],
+   "support": [
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the Bank’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "the period when any malfunction of a critical system causes total, partial or intermittent disruption to the FI’s operations or service to its customers.",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "An FI should record the unscheduled downtime for each critical system that affects the FI’s operations or service to its customers",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-08",
+   "pre": "A digital payment token exchange's critical system was down for three hours on 10 February 2025. It next went down, for two hours, on",
+   "a": "20 January 2026",
+   "b": "3 March 2026",
+   "post": ". Both outages were unplanned and stopped trading.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only one outage of more than an hour is tolerated in any 12 months, and January's would be a second.",
+     "right": false,
+     "why_not": "There is no rule on the number or length of separate outages. Their hours are added up."
+    },
+    {
+     "text": "The total resets on each anniversary of the first outage, and only the March outage falls after it.",
+     "right": false,
+     "why_not": "Nothing resets on a fixed date. The test looks at any period of 12 months."
+    },
+    {
+     "text": "The 12 months roll, so an outage drops out of the total once it is more than 12 months old.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that the limit has been exceeded, with five hours inside 12 months. Record the breach, deal with the cause and be ready to explain it to MAS.",
+   "advice_b": "Tell it that it is within the limit, because the 2025 outage has dropped out and only two hours count. Two hours remain while this outage stays in the count.",
+   "law": "Notice FSM-N13 limits unscheduled downtime for each critical system to four hours in total within any period of 12 months. MAS's worked example in its FAQ shows an old outage dropping out of the total after 12 months.",
+   "takeaway": "Count back 12 months from each new outage.",
+   "note": "Count back 12 months from the new outage. You may have no more than four hours of unscheduled downtime on each critical system within any period of 12 months ({1|Notice FSM-N13 para 5}). It is a rolling period, and in MAS's own example an old outage drops out once 12 months have passed ({2|MAS FAQ, A10.2}). If the second outage was on 20 January 2026, the February 2025 one still counts, and at five hours you are over the limit. If it was on 3 March 2026, the earlier one has dropped out and only two hours count.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N13 (Technology Risk Management, payment systems and token services) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n13/mas-notice-fsm-n13.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A10.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T035",
+    "T044"
+   ],
+   "support": [
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the relevant entity’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n13.txt"
+    },
+    {
+     "quote": "From 1 July 2014, the total system downtime becomes 0.5 hours as outage A can only be accrued for 12 months.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-09",
+   "pre": "A bank's critical system failed without warning, and customers could not make payments for five hours. The failure began at",
+   "a": "noon on a weekday",
+   "b": "two o'clock on a Sunday morning",
+   "post": ". Has the bank missed MAS's four-hour limits?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Downtime and recovery time run at all hours, so a quiet period does not stop the clock.",
+     "right": true
+    },
+    {
+     "text": "The limits are breached as soon as a failure outlasts the bank's own recovery target.",
+     "right": false,
+     "why_not": "The limits are the four hours in the notice, not the bank's own target."
+    },
+    {
+     "text": "Payment systems must work at all times, so any unplanned interruption is a breach.",
+     "right": false,
+     "why_not": "The notice allows up to four hours of unscheduled downtime in any 12 months."
+    }
+   ],
+   "advice_a": "Tell it yes. Record five hours of unscheduled downtime, treat both the downtime limit and the recovery time as missed, and assess at once whether MAS must be notified.",
+   "advice_b": null,
+   "law": "Notice FSM-N05 limits unscheduled downtime to four hours in 12 months and requires a recovery time objective of not more than four hours. MAS said of the earlier notice that recovery should not exceed four hours even if the failure occurs outside business hours.",
+   "takeaway": "The four hours run on Sundays and in the middle of the night.",
+   "note": "Yes, both have been missed. Five hours of unplanned disruption is more than the four hours allowed for a critical system in any 12 months ({1|Notice FSM-N05 para 5}), and more than the longest recovery time you may set ({2|para 6}). A failure in the small hours of a Sunday is no different. MAS has said that recovery should not take more than four hours even outside business hours ({3|MAS response on the earlier notice para 10.2}). Record the full five hours. Then check at once whether you must notify MAS, because that duty also applies whenever the failure occurs ({4|MAS FAQ, A9}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the earlier Technology Risk Management Notice para 10.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/consultation-papers/response-to-consultation-paper_trm-notice.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T033",
+    "T037",
+    "T046",
+    "T062"
+   ],
+   "support": [
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the Bank’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "A Bank must establish a recovery time objective (“RTO”) of not more than 4 hours for each critical system.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "The recovery time of critical systems should not exceed the stipulated 4 hours, even if the system outage or failure occurred during non-business hours.",
+     "from": "response_trm_notice.txt"
+    },
+    {
+     "quote": "materially impact the FI’s customers regardless of when the malfunction or incident occurs.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-10",
+   "pre": "A licensed trust company sets a four-hour recovery time objective for each critical system. Its policy measures the four hours from",
+   "a": "the moment the system is disrupted",
+   "b": "the moment the recovery team is called in",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A later starting point needs MAS's approval, and a company's own policy cannot supply that.",
+     "right": false,
+     "why_not": "The notice has no approval route. It fixes the start at the point of disruption."
+    },
+    {
+     "text": "Recovery time starts at the point of disruption, not when the response begins.",
+     "right": true
+    },
+    {
+     "text": "Recovery time starts when customers first notice, which is usually the moment of failure.",
+     "right": false,
+     "why_not": "The definition starts at disruption, whether or not customers have noticed."
+    }
+   ],
+   "advice_a": "Tell it that the policy is right. Test it against real recovery times at least once every 12 months.",
+   "advice_b": "Tell it to change the policy so that time runs from the disruption. Otherwise the delay before the team is called in is hidden and the real recovery time may exceed four hours.",
+   "law": "Notice FSM-N25 requires a recovery time objective of not more than four hours for each critical system. It defines this as the time, from the point of disruption, within which a system must be restored, and requires yearly validation.",
+   "takeaway": "The recovery clock starts when the system fails, not when the team arrives.",
+   "note": "Check where your policy starts the clock. The four hours run from the point of disruption until the system is restored ({1|Notice FSM-N25 para 6}). If your policy says that, it is right, and you should go on testing recovery at least once every 12 months. If it starts when the recovery team is called in, change it. The time spent noticing the fault and calling people would go uncounted, and your true recovery time could be over four hours. Do not confuse this with the hour for telling MAS, which runs from when you discover the incident ({2|MAS FAQ, A14}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N25 (Technology Risk Management, licensed trust companies) para 6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n25/mas-notice-fsm-n25.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A14",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T040",
+    "T148",
+    "T048"
+   ],
+   "support": [
+    {
+     "quote": "The RTO is the duration of time, from the point of disruption, within which a system must be restored.",
+     "from": "trm_fsm_n25.txt"
+    },
+    {
+     "quote": "must validate and document at least once every 12 months, how it performs its system recovery testing and when the RTO is validated during the system recovery testing.",
+     "from": "trm_fsm_n25.txt"
+    },
+    {
+     "quote": "if an incident occurs at T, but FI only discovered it at T+1, then FI must report to MAS by T+2.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-critical-11",
+   "pre": "An insurer's critical claims system was down for six unplanned hours in one day, and customers could not claim. The system is run by",
+   "a": "the insurer's own technology team",
+   "b": "an outside cloud provider",
+   "post": ". Does the downtime count against the insurer?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A cloud provider counts as part of the insurer's own staff while it runs the system.",
+     "right": false,
+     "why_not": "It is still a separate company. The insurer is bound because the limit is addressed to it."
+    },
+    {
+     "text": "Downtime counts against whoever owns the data on the system, and the insurer owns it either way.",
+     "right": false,
+     "why_not": "The notice says nothing about ownership of data. It puts the limit on the insurer."
+    },
+    {
+     "text": "The limit is the insurer's to meet, whoever runs the system.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes. Six hours is over the limit for that system. Record it, find the cause and be ready to explain it to MAS.",
+   "advice_b": null,
+   "law": "Under Notice FSM-N03 the insurer must ensure that unscheduled downtime for each critical system does not exceed four hours in 12 months. MAS said of the earlier notice that the requirements apply even if the systems are outsourced.",
+   "takeaway": "You can outsource the system, not the four-hour limit.",
+   "note": "Yes, all six hours count against you. It is the insurer who must ensure that each critical system has no more than four hours of unscheduled downtime in any 12 months ({1|Notice FSM-N03 para 5}). MAS has said that its requirements apply even where the systems are outsourced ({2|MAS response on the earlier notice para 3.5}), so it does not help that a cloud provider was running this one. Any service level or credit you have from the provider is between the two of you. Record the downtime, get to the cause and be ready to explain to MAS how you will prevent a repeat.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the earlier Technology Risk Management Notice para 3.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/consultation-papers/response-to-consultation-paper_trm-notice.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T034",
+    "T012"
+   ],
+   "support": [
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the insurer’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "The requirements set in the Notice are applicable to all such FIs which rely on systems in its operations, even if such systems are outsourced.",
+     "from": "response_trm_notice.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "topic": "words",
+ "title": "Telling people, and telling one story",
+ "blurb": "When customers hear, who writes to them, and how to keep every notice consistent.",
+ "questions": [
+  {
+   "id": "incident-words-01",
+   "pre": "A Singapore bank has assessed a theft of customer data as notifiable, because customers are likely to be seriously harmed. It wants to email them this afternoon. So far it has notified",
+   "a": "MAS only",
+   "b": "both MAS and the PDPC",
+   "post": ". Can the emails go out now?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPA puts the customers' notice on or after the notice to the PDPC. Telling MAS does not count.",
+     "right": true
+    },
+    {
+     "text": "MAS has to approve the wording of the emails before any customer sees them.",
+     "right": false,
+     "why_not": "No approval by MAS is needed under the PDPA. The missing step is the PDPC."
+    },
+    {
+     "text": "Customers may be told only after the PDPC has finished its investigation.",
+     "right": false,
+     "why_not": "The notice can go out once the PDPC has been notified. Nobody waits for an investigation."
+    }
+   ],
+   "advice_a": "Tell it not yet. File the notice with the PDPC first, which can be done this afternoon, and then send the emails.",
+   "advice_b": "Tell it yes. Send them, and include what happened, what data was taken and what each customer can do to protect themselves.",
+   "law": "PDPA s 26D(2): the organisation notifies each affected individual on or after notifying the PDPC. Notice to MAS is a separate matter.",
+   "takeaway": "PDPC first or at the same time, then the customers.",
+   "note": "Check that the PDPC notice has gone before you press send. The PDPA has you notify affected customers on or after notifying the PDPC ({1}). Telling MAS does not count, because the two duties run side by side ({2}). You need not wait for the PDPC to reply, unless it, or the police, instructs you not to tell them. For breaches likely to draw wide public attention, though, its guide strongly encourages you to seek its advice first ({3|PDPC breach guide}). Tell MAS when the emails are going out, so that it is ready for questions.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26D(9)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, Report section",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=19",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q006",
+    "Q008",
+    "Q011",
+    "Q032"
+   ],
+   "support": [
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "apply concurrently with any obligation of the organisation under any other written law to notify any other person (including any public agency) of the occurrence of a data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "strongly encouraged to notify and seek advice from the PDPC first before notifying the affected individuals",
+     "from": "pdpc_breach_guide_2021.txt"
+    },
+    {
+     "quote": "An organisation must not notify any affected individual in accordance with subsection (2) if",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-words-02",
+   "pre": "A data breach at a company listed on SGX is serious enough to move its share price. The PDPC has been notified. An email to 200,000 customers goes out at 9 am today. The SGXNET announcement will be released",
+   "a": "at 9 am too",
+   "b": "tomorrow morning",
+   "post": ". Is that plan all right?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Price-sensitive news must reach SGXNET no later than it reaches anyone else.",
+     "right": true
+    },
+    {
+     "text": "An email to customers counts as an SGXNET announcement if both go out on the same day.",
+     "right": false,
+     "why_not": "An email never counts. The SGXNET release has to come no later than the email."
+    },
+    {
+     "text": "The PDPA makes a listed company announce on the same day as it writes to customers.",
+     "right": false,
+     "why_not": "The PDPA does not deal with market announcements. The timing comes from SGX's rules."
+    }
+   ],
+   "advice_a": "Tell it yes. Release the announcement no later than the emails, ask SGX about a trading halt if the market is open, and check that the two texts match.",
+   "advice_b": "Tell it no. Bring the SGXNET announcement forward to 9 am, or hold the emails for the short time needed to release both together.",
+   "law": "SGX Practice Note 7.1 para 7.3: material information released on the Internet should already be on SGXNET or be released there at the same time. PDPA s 26D(2): customers are told on or after the notice to the PDPC.",
+   "takeaway": "An email to 200,000 customers is a public release.",
+   "note": "Line up the two releases so that the market does not learn from a customer's inbox. SGX says that material information released on the Internet should be on SGXNET first, or at the same time ({1|SGX Practice Note 7.1 para 7.3}). Treat an email to 200,000 people in the same way, because it will be online within minutes. Your PDPA position is fine, because the PDPC has been notified and customers can now be told ({2}). If you can't be ready by 9 am, move both. Make sure the announcement is no softer than the email.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SGX Practice Note 7.1 para 7.3",
+     "url": "https://rulebook.sgx.com/rulebook/practice-note-71-continuing-disclosure",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q006",
+    "Q095",
+    "Q099",
+    "Q107"
+   ],
+   "support": [
+    {
+     "quote": "should have been previously released via SGXNET, or should be simultaneously released via SGXNET",
+     "from": "sgx_practice_note_7_1.txt"
+    },
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "An issuer must announce any information known to the issuer concerning it or any of its subsidiaries or associated companies which",
+     "from": "sgx_rule_703.txt"
+    },
+    {
+     "quote": "Material information must be disclosed when it arises, even if during trading hours. The Exchange will expect the issuer to request a trading halt",
+     "from": "sgx_appendix_7_1.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-words-03",
+   "pre": "A Singapore software vendor stores a retailer's customer data. It finds that the data was stolen. Before telling the retailer, it wants to warn the affected customers itself",
+   "a": "by email",
+   "b": "on its own website",
+   "post": ". Should it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Telling the customers is the retailer's job.",
+     "right": true
+    },
+    {
+     "text": "The vendor must first notify the PDPC in its own name and may then tell the customers.",
+     "right": false,
+     "why_not": "Its legal duty is to tell the retailer. The retailer notifies the PDPC."
+    },
+    {
+     "text": "Customers may be told of a breach only by letter.",
+     "right": false,
+     "why_not": "The PDPA does not require a letter. The problem is who is speaking and when."
+    }
+   ],
+   "advice_a": "Tell it no. Notify the retailer without undue delay and offer to help with the message to customers. Let the retailer decide what is said and when.",
+   "advice_b": null,
+   "law": "PDPA s 26C(3): the vendor notifies the organisation it works for. That organisation assesses the breach, notifies the PDPC and, where required, the individuals (ss 26C(3)(b) and 26D).",
+   "takeaway": "Vendors warn their clients. Clients warn their customers.",
+   "note": "Hold the message, and call the retailer now. Your duty as its vendor is to tell it without undue delay ({1}). The PDPA does not ask you to notify the affected people or the PDPC ({2|Key Concepts Guidelines para 20.8}). If you write to the customers first, you take that decision away from the retailer. It has to assess the breach and notify the PDPC before or when customers are told ({3}). Your contract may also forbid it. Offer the retailer a draft and a list of affected accounts, which will save it hours.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.8",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=131",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q001",
+    "Q006",
+    "Q025",
+    "Q119"
+   ],
+   "support": [
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "does not impose a requirement on the data intermediary to assess whether the data breach is notifiable, or to notify affected individuals and/or the Commission",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "that other organisation must, upon notification by the data intermediary, conduct an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-words-04",
+   "pre": "Hackers take readable card details from a Singapore shop with customers in Singapore and France. The shop has notified the regulators. No exception applies. The theft",
+   "a": "has been on the front page for two days",
+   "b": "has not been in the news",
+   "post": ". Must it still write to the affected customers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both laws ask the shop itself to tell the people affected, and neither excuses it because of press reports.",
+     "right": true
+    },
+    {
+     "text": "Press coverage counts as notice only if the shop gave the interview itself.",
+     "right": false,
+     "why_not": "An interview would not count either. The affected customers have to be notified."
+    },
+    {
+     "text": "A shop has to write to every customer after any breach, however harmless.",
+     "right": false,
+     "why_not": "Notice to individuals depends on the likely harm or risk. Readable card details meet the test here."
+    }
+   ],
+   "advice_a": "Tell it yes. Write to customers in both countries now, say what was taken and what they should do, and take French advice on the content.",
+   "advice_b": null,
+   "law": "PDPA s 26D(2): notify each affected individual. GDPR Article 34(1): tell individuals without undue delay where a high risk is likely. Neither law makes an exception for press coverage.",
+   "takeaway": "Being in the news is not the same as being told.",
+   "note": "Write to them, even if the story has been on every front page. The PDPA requires you to notify each affected individual ({1}), and press coverage is not among its exceptions ({2}). The GDPR asks you to tell people without undue delay where a high risk is likely ({3|GDPR Article 34(1)}), and stolen card details that anyone can read will usually meet that test. A news report doesn't tell a customer whether their own card is affected or what to do next. Your message should do both ({4|Key Concepts Guidelines para 20.42}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26D(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "GDPR Article 34(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_34",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.42",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=149",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q006",
+    "Q012",
+    "Q021",
+    "Q029",
+    "Q080",
+    "Q081"
+   ],
+   "support": [
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "had implemented, prior to the occurrence of the notifiable data breach, any technological measure that renders it unlikely",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall communicate the personal data breach to the data subject without undue delay",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "It should include guidance on the steps affected individuals may take to protect themselves",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The communication to the data subject referred to in paragraph 1 shall not be required if any of the following conditions are met",
+     "from": "gdpr_2016_679.txt"
+    },
+    {
+     "quote": "the individual’s full name or alias or identification number, and any of the personal data or classes of personal data relating to the individual set out in Part 1 of the Schedule",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-words-05",
+   "pre": "A Singapore insurer told MAS and the PDPC that 600 customers were affected by a breach. A week later, before its final report to MAS, it knows that the true figure is",
+   "a": "650",
+   "b": "6,000",
+   "post": ". Should it correct the number with both?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Early figures should be brought up to date with both regulators.",
+     "right": true
+    },
+    {
+     "text": "A first notice cannot be changed, so the insurer must withdraw it and file again.",
+     "right": false,
+     "why_not": "Both regulators accept later updates to a first report."
+    },
+    {
+     "text": "Any change in the number restarts the PDPC's three days, so a fresh notice is due.",
+     "right": false,
+     "why_not": "An update is enough. The PDPC's Guidelines provide for the actual number to follow."
+    }
+   ],
+   "advice_a": "Tell it yes. Send both regulators the new number on the same day, with a line explaining why it changed. Where the PDPA requires customers to be told, check that those added to the list have been.",
+   "advice_b": null,
+   "law": "MAS Circular TCRS/2025/08 para 10: corrections go in the initial report or the final report. PDPC Key Concepts Guidelines para 20.21: an estimate can be followed by the actual number.",
+   "takeaway": "Correct the number everywhere, on the same day.",
+   "note": "Update both, however small the change. MAS expects corrections to be made in the initial report or shown in the final one ({1|Circular TCRS/2025/08 para 10}). The PDPC accepts an early estimate and an update once the actual number is known ({2|Key Concepts Guidelines para 20.21}). Two regulators holding different numbers for one breach will lead to questions that a short update avoids. Keep a single master list of facts and work from it. If the higher number means that more customers were affected, they need their own notice where the PDPA requires one ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 10",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.21",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=142",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q006",
+    "Q017",
+    "Q027",
+    "Q040"
+   ],
+   "support": [
+    {
+     "quote": "Any subsequent updates or corrections to the information provided in the Initial Report should be either updated in the Initial Report or reflected in the Final Report.",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "may subsequently update the Commission of the actual number of affected individuals when it is established",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the number of affected individuals affected by the notifiable data breach",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-words-06",
+   "pre": "A bank's report to MAS says it discovered an incident at 11 am on Tuesday, when it confirmed the impact on its services. Its security team had found proof that customer data was stolen",
+   "a": "on Monday evening",
+   "b": "at that same moment on Tuesday",
+   "post": ". Can its PDPC notice give Tuesday as the date it first became aware of the breach?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPC asks when the bank first knew of the data breach, which may be earlier than discovery for MAS.",
+     "right": true
+    },
+    {
+     "text": "The PDPC wants the date on which the attack began.",
+     "right": false,
+     "why_not": "It asks for the date the bank first became aware that the breach had occurred."
+    },
+    {
+     "text": "The PDPC always takes the earliest date on which anyone could have found the theft.",
+     "right": false,
+     "why_not": "It asks when the bank first became aware, not when it could have been."
+    }
+   ],
+   "advice_a": "Tell it no. Give Monday evening, and explain in one line why the MAS report uses a later time.",
+   "advice_b": "Tell it yes. Tuesday is right for both, and the two notices will match.",
+   "law": "Data Breach Regulations reg 5(1)(a) asks for the date the organisation first became aware of the data breach. For MAS, discovery is when the bank has ascertained that the incident meets the Notice's criteria.",
+   "takeaway": "'Discovered' and 'first aware' can be two different times.",
+   "note": "Don't copy the time across from one form to the other. For MAS, you discover an incident once you have ascertained that it meets the criteria in the Notice ({1|MAS FAQ A12}), and here that was Tuesday at 11 am. The PDPC wants the date you first became aware that the data breach had occurred ({2|Data Breach Regulations reg 5(1)(a)}). If your security team had proof on Monday evening, that is the date to give. Explain the difference in both documents. Then nobody has to wonder later why the dates do not match.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice A12",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 5(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q016",
+    "Q034",
+    "Q037"
+   ],
+   "support": [
+    {
+     "quote": "after they have ascertained that the nature and magnitude of an IT incident meets the criteria set out in the Notice",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "the date on which and the circumstances in which the organisation first became aware that the data breach had occurred",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-words-07",
+   "pre": "Hackers got into a customer database at a company listed on SGX. The drafts for the PDPC, customers and investors all say 'we have found no evidence that data was taken'. The database's access logs",
+   "a": "are complete, and a full review shows that nothing left",
+   "b": "were wiped by the hackers",
+   "post": ". Can the sentence stay as it is?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "With the logs gone, the sentence is true but misleading, because the evidence can no longer be found.",
+     "right": true
+    },
+    {
+     "text": "Wiped logs prove that the data was taken, so the sentence is false.",
+     "right": false,
+     "why_not": "They prove nothing either way. That is what the notices should say."
+    },
+    {
+     "text": "Once logs are wiped, a company may not comment until the police have finished.",
+     "right": false,
+     "why_not": "No such rule applies. The company should say what it cannot tell, and why."
+    }
+   ],
+   "advice_a": "Tell it yes. Keep the review on file, and use the same sentence in all three documents.",
+   "advice_b": "Tell it no. Say in all three that the logs were wiped, that the company cannot tell whether data was taken, and what it is doing on that basis.",
+   "law": "PDPA s 26D(3): a notice reflects the organisation's best knowledge and belief. SGX Appendix 7.1 para 25: an announcement should be factual and should not omit important unfavourable facts.",
+   "takeaway": "'No evidence' is fair only if you were able to look.",
+   "note": "Ask what stands behind the sentence before you repeat it. If a full review of complete logs found nothing, it is fair. If the logs were wiped, you know something important, and leaving it out misleads. The PDPA wants a notice that gives the best of your knowledge and belief ({1}). SGX's disclosure policy asks for factual announcements and warns against leaving out important unfavourable facts ({2|SGX Appendix 7.1 para 25}). Say it the same way in all three. A blunt sentence to investors and a soothing one to customers will soon be read side by side.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "SGX Mainboard Rules, Appendix 7.1 para 25",
+     "url": "https://rulebook.sgx.com/rulebook/appendix-71-corporate-disclosure-policy",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Q007",
+    "Q101"
+   ],
+   "support": [
+    {
+     "quote": "must contain, to the best of the knowledge and belief of the organisation at the time it notifies the Commission or affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "omission of important unfavourable facts, or the slighting of such facts",
+     "from": "sgx_appendix_7_1.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-words-08",
+   "pre": "A Singapore bank must tell affected customers about a breach. To save time, someone suggests sending them a copy of the report that the bank has already filed with",
+   "a": "MAS",
+   "b": "the PDPC",
+   "post": ". Would that do as the customers' notice?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The customers' notice has its own required contents.",
+     "right": true
+    },
+    {
+     "text": "Reports to regulators may be shown to customers only with a court order.",
+     "right": false,
+     "why_not": "No court order is needed. The trouble is that the report does not tell customers what they need."
+    },
+    {
+     "text": "The customers' notice must not repeat any fact already given to a regulator.",
+     "right": false,
+     "why_not": "The facts should match. What differs is the reader and the list of required contents."
+    }
+   ],
+   "advice_a": "Tell it no. Write a short separate notice for customers that covers the items in the regulations, in plain words. Keep the facts in line with both reports.",
+   "advice_b": null,
+   "law": "Data Breach Regulations reg 6 lists what a notice to individuals must contain. The PDPC expects it to be clear and to guide people on protecting themselves (Key Concepts Guidelines para 20.42).",
+   "takeaway": "Same facts, different reader, separate letter.",
+   "note": "Write the customers their own letter. The regulations list what it must contain ({1|Data Breach Regulations reg 6}), and the list differs from the one for the PDPC. The PDPC also expects guidance on the steps people can take to protect themselves ({2|Key Concepts Guidelines para 20.42}). A report to a regulator will not give them that. It will often hold security details that help the next attacker. Work from the same set of facts as your reports, and have one person compare all the drafts before anything goes out.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Data Breach Regulations 2021 reg 6",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr6-#pr6-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.42",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=149",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q020",
+    "Q029",
+    "Q045"
+   ],
+   "support": [
+    {
+     "quote": "must contain all of the following information",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "It should include guidance on the steps affected individuals may take to protect themselves",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "Impact of the incident on the FI’s services and customers.",
+     "from": "circular_tcrs_2025_08.txt"
+    }
+   ]
+  }
+ ]
+}

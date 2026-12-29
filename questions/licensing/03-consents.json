@@ -1,0 +1,513 @@
+{
+ "topic": "consents",
+ "title": "Getting consent to relicense",
+ "blurb": "Silence, refusals, lost contributors and rewriting what you cannot clear.",
+ "questions": [
+  {
+   "id": "licensing-consents-01",
+   "pre": "Mangrove Maps emailed each past contributor to say that the project would move from the AGPL to the MIT licence in thirty days unless he or she objected. The author of a large module",
+   "a": "replied “fine by me”",
+   "b": "did not reply",
+   "post": ". The thirty days have passed, and he has signed nothing else.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Silence becomes consent only after a second reminder, whereas any reply at all is consent.",
+     "right": false,
+     "why_not": "No rule fixes a number of reminders, and a reply counts only if it shows agreement."
+    },
+    {
+     "text": "A reply shows that he consented, whereas silence on its own may well not.",
+     "right": true
+    },
+    {
+     "text": "Consent has to arrive within the deadline that was set, and only his silence missed it.",
+     "right": false,
+     "why_not": "The deadline is Mangrove's own. What matters is whether he agreed."
+    }
+   ],
+   "advice_a": "Go ahead with his module, and keep his reply together with the email it answers.",
+   "advice_b": "Do not treat the silence as consent. Chase him by other routes, and otherwise replace his module or leave it under the AGPL.",
+   "law": "A non-exclusive licence is permission and needs no writing or signature. Conduct counts if it objectively shows consent. The Court of Appeal has said that silence may not by itself be acceptance, but that its effect depends on context.",
+   "takeaway": "“Unless you object” is a weak foundation for a new licence.",
+   "note": "Rely on his reply if you have one, and do not rely on his silence. A non-exclusive copyright licence is permission and needs no signature ({1}), so “fine by me”, kept with your email, is enough for his module. Silence is different. It may not by itself amount to acceptance, although its effect depends on the context ({2}). Whether it would be enough here is not settled. The prudent course is to chase him by other routes, and to replace his module or leave it under the AGPL if he never answers.",
+   "position": "cautious",
+   "open_note": "The effect of silence depends on context, and we found no Singapore decision on silence in answer to a relicensing notice. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Beauty Nation [2026] SGHC 77 [40]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    },
+    {
+     "label": "R1 International [2014] SGCA 56 [53]",
+     "url": "https://www.elitigation.sg/gd/s/2014_SGCA_56",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z057",
+    "Z086",
+    "Z058",
+    "Z087"
+   ],
+   "support": [
+    {
+     "quote": "There is no requirement that a licence, to have legal effect, must be in writing or signed by the copyright owner.",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "although silence by one party may not by itself constitute acceptance of the terms sent by the other party, it does not follow from this that silence is fatal",
+     "from": "case_2014_SGCA_56.txt"
+    },
+    {
+     "quote": "whether the words and conduct of the alleged licensor, as made known to the alleged licensee, objectively indicated that the licensor consented to what the licensee was doing",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "The effect of silence is context-dependent. In many cases, while there may not be actual communication of acceptance",
+     "from": "case_2014_SGCA_56.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-consents-02",
+   "pre": "Copperleaf wants to release a past contributor's code under the MIT licence as well as GPL-3.0. He owns the copyright and signed nothing when he contributed. Asked by name about this change, he agreed",
+   "a": "in a two-line email with no signature",
+   "b": "by signing Copperleaf's consent form",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An email counts as a signed assignment, so both versions transfer the copyright.",
+     "right": false,
+     "why_not": "Neither transfers the copyright. He keeps it and gives permission."
+    },
+    {
+     "text": "GPL-3.0 already allows a second licence, so his agreement is unnecessary.",
+     "right": false,
+     "why_not": "GPL-3.0 does not permit licensing on other terms. His permission is what allows it."
+    },
+    {
+     "text": "A non-exclusive permission of this kind needs no particular form.",
+     "right": true
+    }
+   ],
+   "advice_a": "Rely on his agreement. Keep it with your question to him, so that the record shows which code and which licence he agreed to.",
+   "advice_b": null,
+   "law": "A non-exclusive copyright licence is permission and need not be in writing or signed. An exclusive licence or an assignment must be in writing and signed. Consent to an MIT release is neither.",
+   "takeaway": "For consent, a clear email is as good as a form.",
+   "note": "You can rely on his answer in either form. He is giving you permission to release his code on MIT terms, and the High Court has said that a licence need not be in writing or signed to have legal effect ({1}). Signed writing is required for an exclusive licence ({2}) or an assignment ({3|s 138}), and this is neither, because he keeps the copyright and can license others. What helps you later is a clear record. Keep his answer with your question, showing which code and which licence he agreed to.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Beauty Nation [2026] SGHC 77 [40]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 142",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr142-#pr142-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z057",
+    "Z017",
+    "Z016"
+   ],
+   "support": [
+    {
+     "quote": "There is no requirement that a licence, to have legal effect, must be in writing or signed by the copyright owner.",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "An exclusive licence of a copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the owner or prospective owner of the copyright.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-consents-03",
+   "pre": "Tidewrack is moving its project from the AGPL to the MIT licence. One past contributor cannot be found despite careful searches. Her only contribution still in the code is",
+   "a": "a corrected spelling in an error message",
+   "b": "a module of about 400 lines",
+   "post": ". She signed nothing.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A contributor who cannot be traced keeps rights only in work large enough to be a module.",
+     "right": false,
+     "why_not": "Rights are not lost because the owner cannot be found, whatever the size of the work."
+    },
+    {
+     "text": "The test is whether you would be using a substantial part of her work.",
+     "right": true
+    },
+    {
+     "text": "Short pieces of code are never protected, but anything over a hundred lines always is.",
+     "right": false,
+     "why_not": "The Act sets no number of lines. A small part can still be a substantial one."
+    }
+   ],
+   "advice_a": "Record why you think it too small to matter, or simply reword the message yourself, and carry on.",
+   "advice_b": "Replace the module with code that is not based on hers, or leave it under the AGPL. Do not release it as MIT.",
+   "law": "Doing an act in relation to a substantial part of a work is treated as doing it to the work. The Copyright Act sets no number of lines. Copyright generally lasts until 70 years after the author's death.",
+   "takeaway": "Sort lost contributors by what they left behind.",
+   "note": "Look at what she wrote and then decide. Using a substantial part of a work counts as using the work ({1}), and the Act gives no number of lines below which you are safe. A corrected spelling is most unlikely to matter, so record your reasoning or simply reword the message. A module of about 400 lines is a different matter, and you need to replace it or leave it under the AGPL. Waiting will not solve it, because copyright can last until 70 years after the author's death ({2|s 114(1)}). The line between the two is not settled.",
+   "position": "cautious",
+   "open_note": "There is no fixed threshold for a contribution too small to matter, and we found no Singapore decision applying one to patches. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 39(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 114(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr114-#pr114-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z004",
+    "Z009"
+   ],
+   "support": [
+    {
+     "quote": "Doing an act in relation to a substantial part of a work is to be treated as doing an act in relation to the work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "if the author is identified within 70 years after the end of the year in which the work is first published — 70 years after the end of the year in which the author dies",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-consents-04",
+   "pre": "A contributor refused to let Brindle move his Python module from GPL-3.0 to the MIT licence. Brindle's engineer therefore",
+   "a": "wrote a new module from a functional specification, without seeing his code",
+   "b": "translated his module into Rust, function by function, with his code open",
+   "post": ". Brindle wants to release the new module under MIT.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A specification is a document, and documents are free to copy where code is not.",
+     "right": false,
+     "why_not": "Documents can be protected too. What helps is that the specification did not carry his code."
+    },
+    {
+     "text": "A translation infringes, whereas any new module that does the same job is automatically safe.",
+     "right": false,
+     "why_not": "Doing the same job settles nothing. The question is whether his code was copied or adapted."
+    },
+    {
+     "text": "Rewriting solves the problem only if the new version is not made from his original code.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead. Keep the specification and a record that the engineer worked without his code.",
+   "advice_b": "Do not release the translation as MIT. Have someone who has not worked from his code write a replacement from a specification.",
+   "law": "Copyright in a program includes the right to adapt it. An adaptation is a version of the program, in the same language or another, that is not a copy. Copyright does not protect ideas.",
+   "takeaway": "Replace the code, not only the language it is written in.",
+   "note": "Look at how your engineer wrote the new module. Making a version of a program in another language can be an adaptation of it ({1}), and adapting a work is one of the owner's rights ({2|s 112(1)}). So a translation made with his code open cannot go out under MIT when he has refused. A module written from a functional specification, without seeing his code, is different, because copyright does not protect ideas ({3}). In that case go ahead, and keep the specification and a record of how the work was done.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 17",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 112(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr112-#pr112-",
+     "kind": "act"
+    },
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 [76]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z003",
+    "Z008",
+    "Z077"
+   ],
+   "support": [
+    {
+     "quote": "in relation to a literary work being a computer program — a version of the work (whether or not in the language, code or notation in which the work was originally expressed) that is not a copy of the work",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(a) to make a copy of the work; (b) to publish the work if the work is unpublished; (c) to perform the work in public; (d) to communicate the work to the public; (e) to make an adaptation of the work;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "would not be protected by the scope of copyright, as copyright protects the material form of a work, and not the ideas in the work.",
+     "from": "case_2011_SGCA_37.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-consents-05",
+   "pre": "Larkspur wants to move its project from GPL-3.0 to Apache-2.0. It cannot reach eleven past contributors, who signed nothing and whose code is still central. Six months ago it",
+   "a": "searched for them and posted a public notice",
+   "b": "searched for them but posted no notice",
+   "post": ". None of them has been in touch.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Six months is too short, and a year's notice would have settled the matter.",
+     "right": false,
+     "why_not": "No period of notice turns into a licence from the owner."
+    },
+    {
+     "text": "Apache-2.0 is compatible with GPL-3.0, so the change needs no one's consent.",
+     "right": false,
+     "why_not": "Compatible code can be combined. That does not let you take GPL-3.0 code out on Apache terms."
+    },
+    {
+     "text": "A notice that no contributor is known to have seen gives you nobody's permission.",
+     "right": true
+    }
+   ],
+   "advice_a": "Replace what the eleven wrote, or leave their code under GPL-3.0. Do not release it under Apache-2.0.",
+   "advice_b": null,
+   "law": "An act is licensed only if it is done under a licence that binds the copyright owner. Conduct can show consent only if, objectively, it indicates that the owner agreed. A public notice does neither by itself.",
+   "takeaway": "A public notice shows effort, not permission.",
+   "note": "Do not release their code under Apache-2.0, with or without the notice. You need a licence that binds each owner ({1}), and a licence shown by conduct depends on words or conduct that objectively show consent ({2}). Eleven people who have not been in touch have done and said nothing. Posting a notice is still worthwhile, because it may bring some of them forward and shows that you took care. Until each of them agrees, replace what they wrote or leave it under GPL-3.0.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 101",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr101-#pr101-",
+     "kind": "act"
+    },
+    {
+     "label": "Beauty Nation [2026] SGHC 77 [43]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z005",
+    "Z058"
+   ],
+   "support": [
+    {
+     "quote": "An act is done with or without the licence of a copyright owner if it is done or not done under a licence that is binding on the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "whether the words and conduct of the alleged licensor, as made known to the alleged licensee, objectively indicated that the licensor consented to what the licensee was doing",
+     "from": "case_2026_SGHC_77.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-consents-06",
+   "pre": "The author of a key module in Halyard's AGPL project has died. By his will he left his copyrights to his brother, and the estate has been fully distributed. Halyard has written consent to relicense from",
+   "a": "his brother",
+   "b": "his widow",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Copyright can pass under a will, so the consent has to come from the person who now owns it.",
+     "right": true
+    },
+    {
+     "text": "The closest surviving relative decides on an author's copyrights, whatever the will says.",
+     "right": false,
+     "why_not": "Ownership follows the transfer. Here the will left the copyrights to the brother."
+    },
+    {
+     "text": "A widow can consent only to uses that began while the author was still alive.",
+     "right": false,
+     "why_not": "She has no say as widow over any use, because the copyright is not hers."
+    }
+   ],
+   "advice_a": "Go ahead with the module. Keep a copy of the will or other proof of his title with the consent.",
+   "advice_b": "Ask the brother for his written consent before you relicense. The widow's consent does not help, because the copyright is not hers.",
+   "law": "Copyright can be transferred by assignment, by will or by operation of law. In a published work with an identified author it lasts until 70 years after the end of the year of death.",
+   "takeaway": "When an author dies, follow the title and not the family tree.",
+   "note": "Get the consent from the person who now owns the copyright. Copyright does not end with the author. It generally lasts until 70 years after the end of the year of death ({1}), and it can pass by will ({2|s 137}). Here it passed to his brother. If the brother has agreed in writing, go ahead and keep proof of his title with the consent. If only the widow has agreed, you still need the brother, because the widow does not own the copyright and cannot license it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 114(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr114-#pr114-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 137",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr137-#pr137-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z009",
+    "Z015",
+    "Z005"
+   ],
+   "support": [
+    {
+     "quote": "if the author is identified within 70 years after the end of the year in which the work is first published — 70 years after the end of the year in which the author dies",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Copyright may be transferred as personal or moveable property by — (a) assignment; (b) testamentary disposition; or (c) operation of law.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An act is done with or without the licence of a copyright owner if it is done or not done under a licence that is binding on the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-consents-07",
+   "pre": "Contributors to Windrose's AGPL scheduler each own their code and signed no agreement. Windrose asked all of them about a move to the MIT licence. The authors of",
+   "a": "80 per cent",
+   "b": "95 per cent",
+   "post": " of the code agreed in writing. The rest refused.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Each contributor owns separate code, so a majority cannot bind the rest.",
+     "right": true
+    },
+    {
+     "text": "Open source licences can be changed only if every user of the software agrees.",
+     "right": false,
+     "why_not": "Users do not own the code. The consent needed is that of the copyright owners."
+    },
+    {
+     "text": "Relicensing needs the consent of all, so those who agreed cannot be relied on.",
+     "right": false,
+     "why_not": "Their consent is good for their own code. The rest can be replaced or left under the AGPL."
+    }
+   ],
+   "advice_a": "Release as MIT only the code whose authors agreed. Replace the rest with code not based on it, or keep it under the AGPL.",
+   "advice_b": null,
+   "law": "The author is the first owner of a work. Copying a substantial part of it, or adapting it, without a licence that binds that owner infringes. The Copyright Act has no majority rule for a project's contributors.",
+   "takeaway": "Consent is counted owner by owner, not by percentage.",
+   "note": "Do not release the refusers' code under MIT just because their share is small. Each contributor is the first owner of what he or she wrote ({1}), and you infringe if you copy or adapt a substantial part of it without that owner's licence ({2|s 146(1)}). The people who agreed can speak only for their own code. A figure such as 95 per cent tells you how much work is left, and nothing more. Rewrite the remaining code without using theirs, or keep it under the AGPL.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 146(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr146-#pr146-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z010",
+    "Z019",
+    "Z004"
+   ],
+   "support": [
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Doing an act in relation to a substantial part of a work is to be treated as doing an act in relation to the work.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-consents-08",
+   "pre": "Nettlebed is moving its AGPL project to the MIT licence. A volunteer, whom it can still reach, once sent in a 200-line patch and signed nothing. He says that",
+   "a": "he wrote it by hand",
+   "b": "an AI tool wrote it from one prompt",
+   "post": ". The patch is still in the code.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Whoever types the prompt owns the output, in the same way as handwritten code.",
+     "right": false,
+     "why_not": "That is not established. The Court of Appeal has said that copyright needs a human author."
+    },
+    {
+     "text": "Code sent to a public project carries no copyright, however it was made.",
+     "right": false,
+     "why_not": "Sending code to a project does not end the copyright in it."
+    },
+    {
+     "text": "He can be reached, and his written consent covers whatever copyright he holds in it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Ask him to confirm in writing that he agrees to the MIT licence. Record which tool he used, if any, and check whether its terms limit how the output may be used.",
+   "advice_b": null,
+   "law": "The Court of Appeal has held that copyright cannot subsist without a human author. How much human input is enough when a tool is used is not settled. Apache notes that the answer may differ between countries.",
+   "takeaway": "Where ownership is in doubt and the person is reachable, ask.",
+   "note": "Ask him for written consent, whichever he says. If he wrote the patch by hand, he is its first owner and you need his agreement ({1}). If a tool wrote it from one prompt, there may be no copyright in it, because copyright cannot subsist without a human author ({2}). How much human input is enough is not settled, and Apache notes that the answer may differ between countries ({3|Apache guidance}). As you can reach him, a short written consent removes the doubt. Record the tool and check its terms as well.",
+   "position": "cautious",
+   "open_note": "It is not settled how much human input gives copyright in code made with an AI tool, or how other countries would treat it. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 [81]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    },
+    {
+     "label": "Apache guidance on generative tools, first answer",
+     "url": "https://www.apache.org/legal/generative-tooling.html",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z010",
+    "Z079",
+    "Z138"
+   ],
+   "support": [
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "it is clear that copyright cannot subsist without a human author",
+     "from": "case_2011_SGCA_37.txt"
+    },
+    {
+     "quote": "whether AI-generated output is copyrightable subject matter is currently unsettled, and the answer may differ between jurisdictions.",
+     "from": "apache_ai.txt"
+    }
+   ]
+  }
+ ]
+}

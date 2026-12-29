@@ -1,0 +1,502 @@
+{
+ "topic": "chinascope",
+ "title": "China: who is caught, and core duties",
+ "blurb": "When China's privacy law reaches a Singapore company, and the representative, officer, assessment and breach duties that follow.",
+ "questions": [
+  {
+   "id": "regional-chinascope-01",
+   "pre": "A Singapore tea company has no office in China. It holds the names and addresses of customers from Shanghai who bought",
+   "a": "in its Orchard Road shop while on holiday",
+   "b": "on its Chinese-language website, for delivery to Shanghai",
+   "post": ". Does China's Personal Information Protection Law apply to those records?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The law reaches abroad when a company processes data of people in China to supply them with goods or services.",
+     "right": true
+    },
+    {
+     "text": "The law follows Chinese citizens everywhere, but it exempts small purchases made in person.",
+     "right": false,
+     "why_not": "It asks whether people are in China, not what passport they hold."
+    },
+    {
+     "text": "Paying in Chinese currency brings a sale under the law, and only website orders were paid that way.",
+     "right": false,
+     "why_not": "The facts say nothing about currency, and the law does not turn on it."
+    }
+   ],
+   "advice_a": "Not on these facts. Follow the PDPA for the shop records, and look again before using them to sell to people back in China.",
+   "advice_b": "Yes. Treat the law as applying to the website, name a representative in China, and take Chinese advice on the notice and the basis for processing.",
+   "law": "Article 3 of the Personal Information Protection Law covers processing outside China of data of people who are in China, where the purpose is to provide them with products or services, or to analyse or evaluate their behaviour.",
+   "takeaway": "Look at where the customer is and what you are offering, not at nationality.",
+   "note": "The shop sales do not bring you under China's Personal Information Protection Law, but the website sales do. The law reaches companies abroad when they process the data of people in China in order to provide them with goods or services ({1}). A tourist buying tea in Orchard Road is not in China at the time. A buyer in Shanghai ordering from a site written for that market is. For the website you will need a representative in China ({2}). Be careful with later emails to the shop customers once they are home, because that could change the answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 3",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 53",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R047",
+    "R062"
+   ],
+   "support": [
+    {
+     "quote": "This Law shall also apply to the processing outside the territory of the People's Republic of China of the personal information of natural persons within the territory of the People's Republic of China, under any of the following circumstances",
+     "from": "cn_pipl_en_p1.txt"
+    },
+    {
+     "quote": "shall set up specialized agencies or designate representatives within the territory of the People's Republic of China to be responsible for handling personal information protection related matters",
+     "from": "cn_pipl_en_p3.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinascope-02",
+   "pre": "A Singapore skincare website with no office in China sells to",
+   "a": "200",
+   "b": "200,000",
+   "post": " shoppers in China each year, and accepts that China's Personal Information Protection Law applies to it. Does it need a representative in China?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A representative is needed by any company whose website is written in Chinese, however few people use it.",
+     "right": false,
+     "why_not": "The language of the site is not the test. What matters is whether the law reaches the company."
+    },
+    {
+     "text": "Every company selling to China must open a branch there, which then acts as representative.",
+     "right": false,
+     "why_not": "No branch is needed. A designated representative will do."
+    },
+    {
+     "text": "The duty falls on every overseas company the law reaches, whatever its size.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Appoint an agency or representative in China and give its name and contact details to the regulator there.",
+   "advice_b": null,
+   "law": "Article 53 requires overseas companies caught by article 3 to set up an agency or designate a representative in China and to report its details. It has no exception for small or occasional sellers. The report goes to the regulator in the city where the representative is.",
+   "takeaway": "China's representative rule has no small-seller exception.",
+   "note": "Appoint a representative in China, even if you sell to only 200 people there. The Personal Information Protection Law asks this of every overseas company it reaches, and it sets no minimum size ({1}). European law excuses some occasional processing, but nothing similar appears here. An agency or a designated representative will do, so you do not have to open a branch. Then report the name and contact details to the regulator in the city where the representative is ({2}). Ask Chinese counsel who is suitable, because the role carries real responsibility.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 53",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    },
+    {
+     "label": "Network Data Regulations 2024 (China) art 26",
+     "url": "https://www.gov.cn/zhengce/content/202409/content_6977766.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R062",
+    "R095"
+   ],
+   "support": [
+    {
+     "quote": "shall set up specialized agencies or designate representatives within the territory of the People's Republic of China to be responsible for handling personal information protection related matters",
+     "from": "cn_pipl_en_p3.txt"
+    },
+    {
+     "quote": "依照《中华人民共和国个人信息保护法》第五十三条规定在境内设立专门机构或者指定代表的，应当将有关机构的名称或者代表的姓名、联系方式等报送所在地设区的市级网信部门",
+     "from": "cn_network_data_regs_zh.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinascope-03",
+   "pre": "The Shanghai subsidiary of a Singapore gym group will give its members' names and phone numbers to another company in Shanghai, which will",
+   "a": "send class reminders on its instructions",
+   "b": "market its own nutrition products",
+   "post": ". Do the members have to give separate consent to this step?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Phone numbers are sensitive only when used for advertising, and sensitive data calls for separate consent.",
+     "right": false,
+     "why_not": "The need for consent here comes from who decides the purpose, not from the type of data."
+    },
+    {
+     "text": "Joining the gym counts as separate consent to service messages, but not to sales messages.",
+     "right": false,
+     "why_not": "Joining is not separate consent to anything. Reminders need none because the company acts on instructions."
+    },
+    {
+     "text": "A recipient that decides its own purpose is a separate handler, and separate consent goes with that.",
+     "right": true
+    }
+   ],
+   "advice_a": "No separate consent for this step. Sign an agreement setting the purpose, period, data and safeguards, and supervise the company's work.",
+   "advice_b": "Yes. Tell members who will receive the data, why, how and which data, and get separate consent before sending anything.",
+   "law": "Under article 21 of the Personal Information Protection Law, a company entrusting processing to another needs an agreement and must supervise it. Under article 23, providing data to another company that decides its own purposes needs notice and separate consent.",
+   "takeaway": "In China, sharing for the recipient's own purposes needs separate consent.",
+   "note": "Separate consent is needed when the other company will market its own products, but not when it only sends your reminders. China's Personal Information Protection Law treats the first as providing data to another company in its own right. You must name the recipient, explain its purposes and get separate consent ({1}). Bundling this into the membership terms will not do. A reminder service acts for you, so what you need is an agreement on the work and real supervision of it ({2}). Do an impact assessment before either arrangement starts ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 23",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 21",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 55",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R053",
+    "R052",
+    "R064"
+   ],
+   "support": [
+    {
+     "quote": "shall inform the individuals of the recipient's name and contact information, the purposes and means of processing and the categories of personal information to be processed, and shall obtain the individuals' separate consent",
+     "from": "cn_pipl_en_p1.txt"
+    },
+    {
+     "quote": "shall reach an agreement with the entrusted party on the purposes, period and means of processing, the categories of personal information to be processed and the protection measures",
+     "from": "cn_pipl_en_p1.txt"
+    },
+    {
+     "quote": "providing personal information for any party outside the territory of the People's Republic of China; or",
+     "from": "cn_pipl_en_p3.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinascope-04",
+   "pre": "Since last month, the Shanghai subsidiary of a Singapore payments group has handled the personal information of",
+   "a": "900,000",
+   "b": "1.1 million",
+   "post": " people. It has a privacy manager but has filed nothing about this role. Must it report a responsible person to the regulator?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The duty to appoint and report a responsible person starts at one million people.",
+     "right": true
+    },
+    {
+     "text": "Payment companies are exempt from the duty until they send data abroad.",
+     "right": false,
+     "why_not": "Neither the business sector nor exports decide this. The number of people does."
+    },
+    {
+     "text": "The parent's officer in Singapore can be reported instead, but only by the larger companies.",
+     "right": false,
+     "why_not": "What matters is the number of people handled. Size opens no shortcut through the parent's officer."
+    }
+   ],
+   "advice_a": "Not yet. Keep a running count of the people covered, and prepare the papers before the total reaches one million.",
+   "advice_b": "Yes. Appoint the person formally, publish the contact details, and report them to the city-level regulator within thirty working days of reaching one million.",
+   "law": "Article 52 of the Personal Information Protection Law requires a responsible person, with published contact details, above a number set by the regulator. A 2025 notice applies this at one million people, with a report to the city-level regulator within thirty working days of reaching it.",
+   "takeaway": "Count the people whose data you hold in China. One million triggers a filing.",
+   "note": "At 900,000 people you have nothing to report yet, but at 1.1 million you do. China's privacy law requires a responsible person, whose contact details you must publish, once a company passes a number set by the regulator ({1}). The regulator's 2025 notice applies this from one million people ({2}). The report goes to the regulator in your city within thirty working days of reaching that number ({3}), so work out exactly when you did. An informal privacy manager is not enough at that size. Below it, keep a running count, because a busy payments company could cross the line within months.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 52",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    },
+    {
+     "label": "CAC notice of 18 July 2025 para 1",
+     "url": "https://www.cac.gov.cn/2025-07/18/c_1754553420421538.htm",
+     "kind": "notice"
+    },
+    {
+     "label": "CAC notice of 18 July 2025 para 2(1)",
+     "url": "https://www.cac.gov.cn/2025-07/18/c_1754553420421538.htm",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "R063",
+    "R096",
+    "R097"
+   ],
+   "support": [
+    {
+     "quote": "shall designate a person in charge of personal information protection",
+     "from": "cn_pipl_en_p3.txt"
+    },
+    {
+     "quote": "处理100万人以上个人信息的个人信息处理者，应当向所在地设区的市级网信部门履行个人信息保护负责人信息报送手续",
+     "from": "cn_officer_filing_2025_zh.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinascope-05",
+   "pre": "The Shanghai subsidiary of a Singapore bank stores customer records on a server in Shanghai. In Singapore, the parent receives",
+   "a": "a police production order",
+   "b": "a High Court disclosure order",
+   "post": " that covers those records. Can the subsidiary send them straight to the authority?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "China's rule covers requests from foreign judicial and law enforcement authorities alike.",
+     "right": true
+    },
+    {
+     "text": "Either order can be met directly, because the subsidiary belongs to a Singapore bank.",
+     "right": false,
+     "why_not": "The rule turns on where the data is stored, not on who owns the subsidiary."
+    },
+    {
+     "text": "A court order from another country takes effect in China once it is translated, and so does a police order.",
+     "right": false,
+     "why_not": "Translation does not remove the need for approval by the Chinese authorities."
+    }
+   ],
+   "advice_a": "No. Hold the records, get Chinese and Singapore counsel together at once, and seek approval in China before anything is provided.",
+   "advice_b": null,
+   "law": "Article 41 of the Personal Information Protection Law forbids providing personal information stored in China to a foreign judicial or law enforcement authority without the approval of the competent Chinese authorities.",
+   "takeaway": "Data stored in China needs Chinese approval before it goes to a foreign authority.",
+   "note": "Do not send the records to either authority until the Chinese side has approved it. China's Personal Information Protection Law forbids providing data stored in China to a foreign judicial or law enforcement authority without approval from the competent Chinese authorities ({1}). A High Court order falls under that just as a police order does. The parent still has to answer in Singapore, so do not ignore the order or let the deadline pass. Bring in counsel in both places at once, explain the conflict early, and ask for more time while approval is sought.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 41",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_2.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R059"
+   ],
+   "support": [
+    {
+     "quote": "no organization or individual shall provide data stored in the territory of the People's Republic of China for any foreign judicial or law enforcement authority",
+     "from": "cn_pipl_en_p2.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinascope-06",
+   "pre": "A laptop holding 5,000 customers' details is stolen from the Shanghai subsidiary of a Singapore retailer. The files were",
+   "a": "strongly encrypted, with the key safe",
+   "b": "not encrypted",
+   "post": ". Does the subsidiary have to tell the Chinese authorities?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Theft is a crime, and only breaches caused by a crime have to be reported.",
+     "right": false,
+     "why_not": "The duty covers leaks, tampering and loss, whatever the cause."
+    },
+    {
+     "text": "Effective protection can excuse telling the individuals, but it does not excuse telling the authorities.",
+     "right": true
+    },
+    {
+     "text": "The authorities must be told only because more than 1,000 people are affected, encrypted or not.",
+     "right": false,
+     "why_not": "The law sets no such number for this report."
+    }
+   ],
+   "advice_a": "Yes. Notify the authorities responsible for personal information at once, and record what was lost and what was done.",
+   "advice_b": null,
+   "law": "Article 57 of the Personal Information Protection Law calls for immediate remedial steps and notice to the authorities and the people concerned when data is or may be leaked, altered or lost. People need not be told if the steps taken effectively avoid harm.",
+   "takeaway": "In China, encryption may spare the customers a notice. It does not spare the regulator one.",
+   "note": "Notify the Chinese authorities at once, whether or not the files were encrypted. The Personal Information Protection Law covers data that has been lost or may have been leaked, and the notice to the authorities has no exception for low risk ({1}). Encryption matters at the next step. You need not tell the customers if your measures effectively avoid harm, but the authorities can require it if they think harm may follow ({2}). With the key safe, that is a fair argument. Without encryption, plan to tell the customers as well. Ask Chinese counsel which authority to notify and in what form.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 57",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 57, last paragraph",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R066",
+    "R067"
+   ],
+   "support": [
+    {
+     "quote": "a personal information processor shall immediately take remedial measures and notify the departments with personal information protection duties and the relevant individuals",
+     "from": "cn_pipl_en_p3.txt"
+    },
+    {
+     "quote": "can effectively avoid the harm caused by breach, tampering, or loss of personal information, the personal information processor is not required to notify individuals",
+     "from": "cn_pipl_en_p3.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinascope-07",
+   "pre": "Hackers copy the customer database of a Singapore group's Shanghai subsidiary, an ordinary retailer whose systems are not critical infrastructure. It holds the personal information of",
+   "a": "200,000",
+   "b": "1.2 million",
+   "post": " people. Does the four-hour incident report apply on the size of the leak alone?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Four hours is the limit only for critical infrastructure, and a database this large counts as that.",
+     "right": false,
+     "why_not": "The facts rule out critical infrastructure, which has an even shorter limit."
+    },
+    {
+     "text": "The clock starts only when customers complain, which is likelier with a larger leak.",
+     "right": false,
+     "why_not": "It starts when the company discovers the incident or is told of it."
+    },
+    {
+     "text": "The rules normally treat a leak of one million people's data as serious enough for the four-hour report.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not on size alone. Grade the incident against the other measures, tell the police, and immediately notify the privacy authorities and, normally, the customers.",
+   "advice_b": "Yes. Report to the provincial regulator within four hours of finding out, tell the police, and immediately notify the privacy authorities and, normally, the customers.",
+   "law": "Measures in force since 1 November 2025 require network operators to grade an incident and report a relatively large or graver one to the provincial regulator within four hours. A leak affecting one million people or more is normally at least relatively large, and so is a direct loss of RMB 5 million or more.",
+   "takeaway": "Know your record count in China before an incident happens.",
+   "note": "With 1.2 million people affected, report to the provincial regulator within four hours. China's incident reporting rules set that limit when an incident is relatively large or worse ({1|2025 Measures art 4}), and a leak of a million people's data normally is ({2|2025 Measures, annex, part 3}). At 200,000 people the number alone does not get you there, but another measure might, such as a direct loss of RMB 5 million ({3|2025 Measures, annex, part 3, item 7}). In both cases, report the hacking to the police. The general privacy law also requires immediate notice to the authorities, and to the customers unless your measures effectively avoid harm ({4}). Know your numbers beforehand.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Incident Reporting Measures 2025 (China) art 4",
+     "url": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Incident Reporting Measures 2025 (China), annex, part 3",
+     "url": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Incident Reporting Measures 2025 (China), annex, part 3, item 7",
+     "url": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "PIPL (China) art 57",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R098",
+    "R099",
+    "R102",
+    "R066"
+   ],
+   "support": [
+    {
+     "quote": "a personal information processor shall immediately take remedial measures and notify the departments with personal information protection duties and the relevant individuals",
+     "from": "cn_pipl_en_p3.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinascope-08",
+   "pre": "The Shanghai subsidiary of a Singapore retailer will send customers' names and emails to head office for a loyalty scheme. The export covers",
+   "a": "40,000 people and needs no filing",
+   "b": "400,000 people under a filed standard contract",
+   "post": ". Should it carry out an impact assessment first?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any transfer to a parent company needs an assessment, while transfers to strangers do not.",
+     "right": false,
+     "why_not": "The duty covers exports to anyone outside China."
+    },
+    {
+     "text": "Names and emails are sensitive information, which always needs an assessment.",
+     "right": false,
+     "why_not": "They are ordinary details. The export itself is what calls for an assessment."
+    },
+    {
+     "text": "The assessment is a duty of its own for every export of personal information.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Assess the impact before sending, keep the report for at least three years, give the export notice, and get separate consent where the law calls for it.",
+   "advice_b": null,
+   "law": "Article 55 of the Personal Information Protection Law requires a prior impact assessment for any export, and article 56 a three-year record. The 2024 provisions that lift the filing for small exports keep the duties of notice, separate consent and assessment. A company handling fewer than 100,000 people's data may use a simplified form.",
+   "takeaway": "No filing does not mean no paperwork.",
+   "note": "Do the impact assessment before the first transfer, including for the export of 40,000 people's details. China's privacy law requires one for any export of personal information ({1}), and you must keep the report for at least three years ({2}). The 2024 provisions free small exports from the filing. They also say that notice, separate consent as the law requires and the assessment all remain ({3|2024 Provisions art 10}). This is where many companies slip, because they hear \"exempt\" and stop. If the subsidiary handles fewer than 100,000 people's data altogether, it may be able to use a simplified form ({4|Small Processor Provisions art 14}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PIPL (China) art 55",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 56",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_3.htm",
+     "kind": "act"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 10",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Small Processor Provisions 2026 (China) art 14",
+     "url": "https://www.cac.gov.cn/2026-07/24/c_1786638889704872.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R064",
+    "R065",
+    "R079",
+    "R082",
+    "R080"
+   ],
+   "support": [
+    {
+     "quote": "providing personal information for any party outside the territory of the People's Republic of China; or",
+     "from": "cn_pipl_en_p3.txt"
+    },
+    {
+     "quote": "The report of the impact assessment on personal information protection and the processing record shall be retained for at least three years",
+     "from": "cn_pipl_en_p3.txt"
+    },
+    {
+     "quote": "数据处理者向境外提供个人信息的，应当按照法律、行政法规的规定履行告知、取得个人单独同意、进行个人信息保护影响评估等义务",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "可以按照本规定附件《小型个人信息处理者个人信息保护影响评估表》的简便方式开展个人信息保护影响评估",
+     "from": "cn_small_processors_2026_zh.txt"
+    },
+    {
+     "quote": "在中华人民共和国境内的小型个人信息处理者实施个人信息保护，适用本规定。 本规定所称小型个人信息处理者，是指处理不满10万人个人信息的个人信息处理者",
+     "from": "cn_small_processors_2026_zh.txt"
+    }
+   ]
+  }
+ ]
+}

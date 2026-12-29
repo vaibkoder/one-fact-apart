@@ -1,0 +1,583 @@
+{
+ "topic": "authority",
+ "title": "Who has authority",
+ "blurb": "Leavers, contractors, shared passwords and borrowed access under the Computer Misuse Act.",
+ "questions": [
+  {
+   "id": "cyber-authority-01",
+   "pre": "A manager left a trading company in March. In May the manager opened the old work mailbox and read new customer emails. To get in, the manager used",
+   "a": "the old login, which nobody had switched off",
+   "b": "a former colleague's login, borrowed for the purpose",
+   "post": ". Can the company treat this as unauthorised access?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A former manager keeps access to old emails but never to emails sent after leaving.",
+     "right": false,
+     "why_not": "The court's point was that a leaver is no longer entitled to access the email system at all."
+    },
+    {
+     "text": "Authority to use work email ends with the job, even if the login still works.",
+     "right": true
+    },
+    {
+     "text": "A former manager needs a court order before opening any mailbox of an old employer.",
+     "right": false,
+     "why_not": "No court order is involved; the entitlement simply ended with the job."
+    }
+   ],
+   "advice_a": "Yes. Preserve the access logs, close every login that the manager could use, and consider a police report.",
+   "advice_b": null,
+   "law": "Knowingly securing access to data without authority is an offence (s 3(1)). Access is without authority if the person has no right to control it and no consent from someone who has (s 2(5)). In Razak [2026] SGDC 322 a leaver's rights were still live, and access was still unauthorised.",
+   "takeaway": "A login that still works is not permission.",
+   "note": "Yes. The manager's right to use work email ended with the job, and a login that nobody switched off does not bring it back. A District Court said in 2026 that work email accounts belong to the employer, and that a leaver is no longer entitled to access those systems ({1|Razak [2026] SGDC 322 at [28]}). There too, the access rights had not yet been removed ({2|Razak at [8]}), and the lack of authority was not disputed ({4|Razak at [25]}). Knowingly securing access without authority is an offence ({3|Computer Misuse Act 1993 s 3(1)}). Keep the logs, change the logins, and then decide about a police report. An appeal is pending in that case, but against the sentence only.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Razak [2026] SGDC 322 at [28]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_322",
+     "kind": "case"
+    },
+    {
+     "label": "Razak [2026] SGDC 322 at [8]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_322",
+     "kind": "case"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Razak [2026] SGDC 322 at [25]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_322",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Y147",
+    "Y149",
+    "Y134",
+    "Y150",
+    "Y135",
+    "Y148",
+    "Y151"
+   ],
+   "support": [
+    {
+     "quote": "once the individual ceases to be employed in the organisation, he is no longer entitled to access those email systems.",
+     "from": "pp_v_razak_2026_sgdc_322.txt"
+    },
+    {
+     "quote": "Both the accused’s and Saiful’s super user rights were revoked in 2020.",
+     "from": "pp_v_razak_2026_sgdc_322.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "It was undisputed that the accused was not authorised to access",
+     "from": "pp_v_razak_2026_sgdc_322.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "The simple fact is that work email accounts belong to the employer and not the employee.",
+     "from": "pp_v_razak_2026_sgdc_322.txt"
+    },
+    {
+     "quote": "The accused being dissatisfied with the sentence imposed has filed this appeal against sentence.",
+     "from": "pp_v_razak_2026_sgdc_322.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-authority-02",
+   "pre": "A payroll officer at a shipping company has a login that opens every salary record. Last week the officer opened the chief executive's record",
+   "a": "to run the monthly payroll",
+   "b": "to find out what the chief executive earns",
+   "post": ". Should the company treat this as a possible computer offence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "What counts is whether the officer had authority for that particular use of the record.",
+     "right": true
+    },
+    {
+     "text": "Payroll records may be opened only during the monthly payroll run, and at no other time.",
+     "right": false,
+     "why_not": "The time is not the test; what the access was for is."
+    },
+    {
+     "text": "Curiosity brings the officer a private benefit, and only a benefit makes it an offence.",
+     "right": false,
+     "why_not": "No gain is needed; securing access without authority is enough."
+    }
+   ],
+   "advice_a": "No. That is what the login is for. No action is needed.",
+   "advice_b": "Yes. Keep the access log, ask the officer for an explanation, and consider discipline and a police report.",
+   "law": "Authority must relate to the kind of access in question (s 2(5)). The High Court asks whether it was given for the specific purpose or use for which the person accessed the data (Xu Yuanchen [2023] SGHC 123 at [106]). A valid login does not answer that.",
+   "takeaway": "Ask what the access was for, not whether the login worked.",
+   "note": "Ask why the officer opened the record. Running the payroll is the purpose for which the login was given, so nothing is wrong there. Looking out of curiosity is different, even with the same login and the same record. The High Court has said that the key inquiry is whether authority was given for the specific purpose or use ({1|Xu Yuanchen [2023] SGHC 123 at [106]}), and access without authority can be an offence ({2|Computer Misuse Act 1993 s 3(1)}). A District Court has noted that people who misuse access that they properly hold are typically fined ({3|Razak [2026] SGDC 322 at [36]}). Say in your access policy what each login may be used for.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Xu Yuanchen [2023] SGHC 123 at [106]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_123",
+     "kind": "case"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Razak [2026] SGDC 322 at [36]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_322",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Y144",
+    "Y134",
+    "Y152",
+    "Y135"
+   ],
+   "support": [
+    {
+     "quote": "The key inquiry is therefore whether authorisation was granted for the specific purpose or use for which the accused person had accessed the relevant program or data.",
+     "from": "xu_yuanchen_2023_sghc_123.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "Where the access to the computer systems was authorised but the information obtained was not applied to an approved use, the offenders were typically sentenced to a fine.",
+     "from": "pp_v_razak_2026_sgdc_322.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-authority-03",
+   "pre": "A marketing agency holds a client's password for its online shop account, so that it can upload approved product photos. Once, it used the account to promote another customer. The client found out and",
+   "a": "said nothing",
+   "b": "complained by email",
+   "post": ". May the agency do it again?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Permission to upload photos expires after the first misuse, so the agency has lost all access.",
+     "right": false,
+     "why_not": "The limited permission may well continue; it just does not cover promoting others."
+    },
+    {
+     "text": "The agency needs consent from the account's software provider, which has not been asked.",
+     "right": false,
+     "why_not": "What is missing is the client's consent to this use."
+    },
+    {
+     "text": "Consent for one purpose does not stretch to another, and silence is not safe to treat as consent.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Keep to the approved photos, and get the client's written consent before using the account for anything else.",
+   "advice_b": null,
+   "law": "Consent must cover the kind of access in question (s 2(5)). In Xu Yuanchen [2023] SGHC 123 an account holder told a friend to stop other uses, but did not retake control of the account. On the facts that inaction was not implied consent (at [112] to [115]).",
+   "takeaway": "Do not treat a client's silence as consent to a new use.",
+   "note": "No, not without clear consent for that use. Your client gave you the password for its own product photos, and authority has to match the purpose ({1|Xu Yuanchen [2023] SGHC 123 at [106]}). A complaint tells you where you stand. Silence should not reassure you. In that High Court case the account holder objected but never took back control of the account, and the court held that leaving it open was not implied consent ({2|Xu Yuanchen at [112]}). It did not decide what total silence means. A quiet client may simply still need your help, so ask in writing and wait for a yes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Xu Yuanchen [2023] SGHC 123 at [106]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_123",
+     "kind": "case"
+    },
+    {
+     "label": "Xu Yuanchen [2023] SGHC 123 at [112]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_123",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Y144",
+    "Y145",
+    "Y146",
+    "Y135"
+   ],
+   "support": [
+    {
+     "quote": "The key inquiry is therefore whether authorisation was granted for the specific purpose or use for which the accused person had accessed the relevant program or data.",
+     "from": "xu_yuanchen_2023_sghc_123.txt"
+    },
+    {
+     "quote": "did not constitute implied consent for the second appellant to use the Yahoo Account to send any type of email.",
+     "from": "xu_yuanchen_2023_sghc_123.txt"
+    },
+    {
+     "quote": "These instances of inaction therefore do not evince Mr Sim’s implied consent to the sending of emails to other third parties without his knowledge.",
+     "from": "xu_yuanchen_2023_sghc_123.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-authority-04",
+   "pre": "A sales director has left a company, leaving behind a company laptop. The company believes that deals were diverted. It wants its IT team to read the messages in the director's",
+   "a": "work mailbox on the company's server",
+   "b": "personal webmail, still logged in on the laptop",
+   "post": ". May the team go in?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The webmail provider would have to be asked, and it takes too long to reply.",
+     "right": false,
+     "why_not": "The court looked to the account holder's consent, not the provider's."
+    },
+    {
+     "text": "The employer controls its work email, but the account holder controls personal webmail.",
+     "right": true
+    },
+    {
+     "text": "Messages on a server may be read, while messages on a laptop are always private.",
+     "right": false,
+     "why_not": "Where the messages are displayed is not the test."
+    }
+   ],
+   "advice_a": "Yes. Limit the search to what the investigation needs, and keep a record of who looked at what.",
+   "advice_b": "No. Log out without reading anything. Ask the director for consent, or take advice on getting the messages through the courts.",
+   "law": "Consent must come from someone entitled to control the access (s 2(5)). The High Court held that for free webmail this is the account holder, not the provider (Lim Siong Khee [2001] SGHC 69). A District Court has said that work email accounts belong to the employer (Razak [2026] SGDC 322 at [28]).",
+   "takeaway": "Your laptop, but not your webmail.",
+   "note": "Read the work mailbox and leave the webmail alone. Work email accounts belong to the employer, even where the employee's name is on them ({1|Razak [2026] SGDC 322 at [28]}), so you can authorise your own team to search that one. Personal webmail is different. The High Court has held that the account holder decides who may have access ({2|Lim Siong Khee [2001] SGHC 69}). Owning the laptop does not change that, and neither does an open session. Reading those messages without consent risks an offence by your own staff ({3|Computer Misuse Act 1993 s 3(1)}). Log out, note that you did, and pursue the messages through the director or the courts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Razak [2026] SGDC 322 at [28]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_322",
+     "kind": "case"
+    },
+    {
+     "label": "Lim Siong Khee [2001] SGHC 69",
+     "url": "https://www.elitigation.sg/gd/s/2001_SGHC_69",
+     "kind": "case"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y148",
+    "Y141",
+    "Y134",
+    "Y135"
+   ],
+   "support": [
+    {
+     "quote": "The simple fact is that work email accounts belong to the employer and not the employee.",
+     "from": "pp_v_razak_2026_sgdc_322.txt"
+    },
+    {
+     "quote": "it is the account holder who is entitled to access the data contained in the emails.",
+     "from": "lim_siong_khee_2001_sghc_69.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-authority-05",
+   "pre": "A contractor's engineer worked on a mall's power control system. Without telling anyone, the engineer set up a private remote login and used it one night to cut the power. At that time the project was",
+   "a": "still running",
+   "b": "already finished",
+   "post": ". Can the mall treat this as unauthorised access?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Contractors never have authority to touch a customer's system outside office hours.",
+     "right": false,
+     "why_not": "There is no such rule; the point is what this engineer was allowed to do."
+    },
+    {
+     "text": "A contractor's engineer has no authority of any kind until the customer signs a personal pass.",
+     "right": false,
+     "why_not": "Working on the project may carry some authority, but not for this."
+    },
+    {
+     "text": "Being on the project did not authorise secret remote access or switching off the power.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Preserve the logs and the hidden login details, remove the access, and report it to the police.",
+   "advice_b": null,
+   "law": "Authority must cover the kind of access in question (s 2(5)). In Liew [2013] SGHC 141 at [3] an engineer working on a site's power system gave himself remote access and caused a blackout. The High Court held that he had no authority, although he was on the project.",
+   "takeaway": "A project pass is not a pass for everything.",
+   "note": "Yes, whether or not the project was still running. The High Court has dealt with similar facts. An engineer on a resort's power project gave himself remote access, using an email address that his employer did not know about, and then caused a blackout. His lawyer said that he was authorised because he was on the project. The court disagreed and dismissed his appeal against conviction ({1|Liew [2013] SGHC 141 at [3]}), though it reduced one charge because damage had not been proved. Authority has to cover the kind of access that was actually used ({2|Computer Misuse Act 1993 s 2(5)}). Keep the logs before anyone tidies up, and look for hidden accounts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Liew Cheong Wee Leslie [2013] SGHC 141 at [3]",
+     "url": "https://www.elitigation.sg/gd/s/2013_SGHC_141",
+     "kind": "case"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y154",
+    "Y135",
+    "Y155",
+    "Y134"
+   ],
+   "support": [
+    {
+     "quote": "He had no authority to access the computer, let alone use it to create a blackout at MBS.",
+     "from": "liew_2013_sghc_141.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "was not an address known to his employers",
+     "from": "liew_2013_sghc_141.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-authority-06",
+   "pre": "A former supplier broke into a clinic group's booking system and corrupted it. The group wants prosecutors to consider the heavier penalty for causing damage. Its evidence of loss is",
+   "a": "invoices for $15,000 of repair work",
+   "b": "newspaper reports that badly hurt its reputation",
+   "post": ". Does that evidence support the heavier penalty?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Damage has a fixed meaning that includes $10,000 of loss but not harm to reputation.",
+     "right": true
+    },
+    {
+     "text": "Loss of reputation counts only for listed companies, and the clinic group is not listed.",
+     "right": false,
+     "why_not": "It is not damage under the Act for any company."
+    },
+    {
+     "text": "A loss counts only once the victim has paid for it, and nobody has paid for the reputation.",
+     "right": false,
+     "why_not": "The Act counts loss caused; reputation is left out because it is not damage at all."
+    }
+   ],
+   "advice_a": "Yes. Give the police the invoices and show that the costs arose within a year and because of the break-in.",
+   "advice_b": "Not by itself. Look for repair and recovery costs, or for any effect on patients' care, and document those.",
+   "law": "The heavier maximum applies if damage is caused (s 3(2)). Damage includes impairment causing at least $10,000 of loss, or affecting a person's medical treatment or care (s 2(1)). The High Court has held that loss of reputation is not damage (Liew [2013] SGHC 141 at [5]).",
+   "takeaway": "Bring invoices, not headlines.",
+   "note": "Send the invoices, because the heavier penalty depends on damage as the Act defines it ({1|Computer Misuse Act 1993 s 3(2)}). That covers impairment to a system or its data that causes at least $10,000 of loss, not counting loss that arises more than a year after the offence ({2|s 2(1)}). $15,000 of repair work fits. Press reports do not. The High Court has said that loss of reputation is not damage under the Act ({3|Liew [2013] SGHC 141 at [5]}). Ask your staff what else happened, though. The definition also covers actual or potential effects on patients' treatment or care, so record any missed or delayed appointments.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 3(2)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 2(1), damage",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Liew Cheong Wee Leslie [2013] SGHC 141 at [5]",
+     "url": "https://www.elitigation.sg/gd/s/2013_SGHC_141",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Y139",
+    "Y137",
+    "Y156",
+    "Y138"
+   ],
+   "support": [
+    {
+     "quote": "If any damage is caused as a result of an offence under this section, a person convicted of the offence shall be liable to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 7 years",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "causes loss aggregating at least $10,000 in value",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "a loss of reputation is not defined as damage under the Act.",
+     "from": "liew_2013_sghc_141.txt"
+    },
+    {
+     "quote": "modifies or impairs, or potentially modifies or impairs, the medical examination, diagnosis, treatment or care of one or more persons",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-authority-07",
+   "pre": "A week before resigning, a designer sent her employer's product files to her private online storage. The files were ones that she",
+   "a": "opened every day for her work",
+   "b": "had never been allowed to open",
+   "post": ". Could the copying be an offence under the Computer Misuse Act?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Taking any company file home is an offence, whatever the employer's rules say.",
+     "right": false,
+     "why_not": "Authority matters; an employer may allow it."
+    },
+    {
+     "text": "Copying is a separate kind of access, and leave to use a file may not extend to it.",
+     "right": true
+    },
+    {
+     "text": "Private online storage is a system that no employee may lawfully use for any work.",
+     "right": false,
+     "why_not": "The Act has no such rule; the question is what the employer allowed."
+    }
+   ],
+   "advice_a": "Yes. Preserve the logs and the policies that she had accepted, and take advice on a police report as well as on confidentiality claims.",
+   "advice_b": null,
+   "law": "Securing access includes copying data to another storage medium (s 2(2)(b)), and authority must cover that kind of access (s 2(5)). The key question is whether authority was given for the specific purpose or use (Xu Yuanchen [2023] SGHC 123 at [106]).",
+   "takeaway": "Permission to open may not be permission to take.",
+   "note": "Yes, it could be, even for files that she used every day. The Act treats copying data to another place as a kind of access in its own right ({1|Computer Misuse Act 1993 s 2(2)(b)}), and a person needs consent for the kind of access in question ({2|s 2(5)}). The court will look at the specific purpose or use that you had authorised ({3|Xu Yuanchen [2023] SGHC 123 at [106]}). For files that she worked on, the point is arguable, and much turns on your rules. Your position is strongest if they forbid copying to private accounts and she had accepted them. Find those documents first, and keep the logs.",
+   "position": "cautious",
+   "open_note": "Whether an employee who may open a file commits an offence by copying it out turns on what the employer allowed. The decisions relied on here do not settle it, so take advice before alleging an offence.",
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 2(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Xu Yuanchen [2023] SGHC 123 at [106]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_123",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Y136",
+    "Y135",
+    "Y144",
+    "Y134"
+   ],
+   "support": [
+    {
+     "quote": "copies or moves it to any storage medium other than that in which it is held or to a different location in the storage medium in which it is held",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "The key inquiry is therefore whether authorisation was granted for the specific purpose or use for which the accused person had accessed the relevant program or data.",
+     "from": "xu_yuanchen_2023_sghc_123.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-authority-08",
+   "pre": "A company's bid file is restricted. An analyst who is not on the access list wants to read it. She is let in by",
+   "a": "the finance director, who decides who may see it",
+   "b": "an IT administrator, who has no say in that",
+   "post": ". Does she have authority to open the file?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An administrator may give access only for a single day, so the permission had run out.",
+     "right": false,
+     "why_not": "No such limit exists; the administrator could not give this consent at all."
+    },
+    {
+     "text": "An administrator's consent counts only if the board has confirmed it in writing.",
+     "right": false,
+     "why_not": "The Act asks who is entitled to control the access, not for a board paper."
+    },
+    {
+     "text": "Consent counts only if it comes from someone entitled to control access to the file.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Note the director's approval and add her to the access list.",
+   "advice_b": "No. Remove the access, find out what she read, and speak to the administrator as well as to her.",
+   "law": "Access is without authority unless the person is entitled to control it or has consent from someone who is (s 2(5)). In Lim Siong Khee [2001] SGHC 69 the High Court said that a webmail provider's system administrator is not the person who determines who is authorised to access accounts.",
+   "takeaway": "The person with the keys is not always the person who may say yes.",
+   "note": "Find out who may decide who sees the file. Consent counts only if it comes from a person entitled to control that access ({1|Computer Misuse Act 1993 s 2(5)}). If the finance director decides, the director's yes is enough. Being able to open every folder does not give an administrator that say. The High Court said much the same of a webmail provider's administrator, who is not the person who determines who is authorised ({2|Lim Siong Khee [2001] SGHC 69}). That was a different setting, so it is a pointer and not a ruling on company files. Write down who approves access to each restricted folder.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 2(5)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Lim Siong Khee [2001] SGHC 69",
+     "url": "https://www.elitigation.sg/gd/s/2001_SGHC_69",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Y135",
+    "Y143",
+    "Y134"
+   ],
+   "support": [
+    {
+     "quote": "does not have consent to access by him or her of the kind in question to the program or data from any person who is so entitled.",
+     "from": "computer_misuse_act_1993.txt"
+    },
+    {
+     "quote": "the system administrator is not the person who determines who is authorised to access accounts.",
+     "from": "lim_siong_khee_2001_sghc_69.txt"
+    },
+    {
+     "quote": "any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer shall be guilty of an offence",
+     "from": "computer_misuse_act_1993.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "topic": "quality",
+ "title": "What counts as confidential",
+ "blurb": "When information has the secrecy that the law protects, and when it has been lost.",
+ "questions": [
+  {
+   "id": "confidence-quality-01",
+   "pre": "A broker left her firm with a spreadsheet. She never signed a confidentiality agreement. The spreadsheet",
+   "a": "sets out the terms quoted to each client",
+   "b": "lists office contacts copied from public websites",
+   "post": ". Can the firm claim that the contents are confidential?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Client terms would let a competitor undercut the firm, but a simple public list gives nothing away.",
+     "right": true
+    },
+    {
+     "text": "Information about clients is always confidential, but information about other businesses never is.",
+     "right": false,
+     "why_not": "The question is how accessible the information is, not whom it concerns."
+    },
+    {
+     "text": "The firm wrote the terms itself, and only a document's author can claim confidence in it.",
+     "right": false,
+     "why_not": "Confidence turns on secrecy and the circumstances of receipt, not on authorship."
+    }
+   ],
+   "advice_a": "Yes. Identify the terms, show that competitors could not easily get them, and ask her in writing to return the file and stop using it.",
+   "advice_b": "Probably not. A plain list drawn from public sources is unlikely to qualify without a contract that covers it.",
+   "law": "Information must have the necessary quality of confidence. The High Court protected account terms that would help competitors undercut a broker, but not a general contact list compiled from easily accessible public sources.",
+   "takeaway": "Ask what a competitor would learn that it could not easily find.",
+   "note": "You can claim the client terms, but probably not the contact list. The High Court accepted that a broker's account terms were confidential, because a competitor who saw them could undercut its prices ({1|Guy Carpenter [2025] SGHC 241 at [102]}). It refused to treat a contact list the same way, where the list was compiled from easily accessible public sources without skill or experience ({2|at [103]}). If your former broker took the terms, write to her now and ask for the file back. If she took only the list, you would need a contract that covers it ({3|at [113]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [102]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    },
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [103]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    },
+    {
+     "label": "Guy Carpenter & Co Pte Ltd v Choi Okmi [2025] SGHC 241 at [113]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_241",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C072",
+    "C073",
+    "C075"
+   ],
+   "support": [
+    {
+     "quote": "would still allow a competitor to obtain a sensing of the Claimant’s terms and risks competitors undercutting the Claimant’s prices",
+     "from": "2025_SGHC_241.txt"
+    },
+    {
+     "quote": "one compiled based on easily accessible information in the public domain without requiring any skill or experience",
+     "from": "2025_SGHC_241.txt"
+    },
+    {
+     "quote": "this finding, which is in relation to the First Defendant’s contractual obligation of confidence and is premised on principles of contractual interpretation, is not inconsistent with my finding",
+     "from": "2025_SGHC_241.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-quality-02",
+   "pre": "A distributor sends its supplier a list of its top customers and what each one buys, to plan joint marketing. They have no written agreement. The list",
+   "a": "is marked 'Confidential' on every page",
+   "b": "has no confidentiality marking on it",
+   "post": ". May the supplier use it to sell directly to those customers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A supplier always owes its distributor a duty of loyalty, as partners do.",
+     "right": false,
+     "why_not": "The duty comes from how the information was given, not from a partnership."
+    },
+    {
+     "text": "Customer names are protected by statute in every business relationship.",
+     "right": false,
+     "why_not": "No statute does this. The protection comes from the law of confidence."
+    },
+    {
+     "text": "A supplier would know that the list was given only for joint marketing.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Use the list only for the joint marketing plan, and ask the distributor for permission before any other use.",
+   "advice_b": null,
+   "law": "Equity asks whether a reasonable recipient would have known that the information was confidential and given in confidence. Markings help to show intention, but they are not decisive. The recipient may use the information only for the stated purpose.",
+   "takeaway": "A marking is evidence. It is not a condition.",
+   "note": "Do not use the list to sell directly, whether or not it is marked. The test is whether a reasonable person in your position would have known that the information was confidential and given in confidence ({1|Adinop [2019] SGCA 67 at [88]}). A marking helps to show that, but the Court of Appeal has said that markings are not decisive ({2|at [61]}). You were given the list to plan joint marketing, and you may not use it for a different purpose ({3|at [89]}). If you want to approach those customers yourself, ask the distributor for permission first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [88]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [61]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    },
+    {
+     "label": "Adinop Co Ltd v Rovithai Ltd [2019] SGCA 67 at [89]",
+     "url": "https://www.elitigation.sg/gd/s/2019_SGCA_67",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C100",
+    "C098",
+    "C099",
+    "C097"
+   ],
+   "support": [
+    {
+     "quote": "would have known on reasonable grounds that the information was confidential and given to him in confidence",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "although the confidential markings are not dispositive, they indicate the parties’ intention to treat the information in the Lists as confidential",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "it could not use the Customer Information for purposes other than the stated purpose for which it was requested in the first place",
+     "from": "2019_SGCA_67.txt"
+    },
+    {
+     "quote": "its list of customers matched against detailed information derived from business dealings with these customers is a core aspect of its business",
+     "from": "2019_SGCA_67.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-quality-03",
+   "pre": "An employment agency says that a rival used its candidate profiles without permission. Before that, the agency had",
+   "a": "posted the profiles on an open recruitment portal",
+   "b": "emailed the profiles to one employer in confidence",
+   "post": ". Can it claim that the profiles were confidential?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Posting the profiles passed ownership to the portal, so only the portal can now complain.",
+     "right": false,
+     "why_not": "Nothing here turns on who owns the profiles."
+    },
+    {
+     "text": "Profiles that anyone can read on a portal have lost the secrecy a claim needs.",
+     "right": true
+    },
+    {
+     "text": "An email is private by law, while a portal is a form of advertising.",
+     "right": false,
+     "why_not": "The law protects secret information, not a method of sending it."
+    }
+   ],
+   "advice_a": "No. Profiles on an open portal are not confidential. Consider instead whether a contract or another right was infringed.",
+   "advice_b": "Yes. Show that the profiles went only to that employer, in confidence, and find out how the rival obtained them.",
+   "law": "The High Court has observed that domestic workers' details lose the quality of confidence if, for example, they are posted on online portals used to advertise them. Sending information to one recipient in confidence does not make it public.",
+   "takeaway": "What you advertise to everyone, you cannot call a secret.",
+   "note": "If the profiles were on an open portal, you do not have a confidence claim over them. The High Court made that observation about domestic workers' details posted on online portals ({1|Swift Maids [2023] SGHC 317 at [80]}). The reason is that it makes little sense to treat as confidential what the public already knows ({2|Wee Shuo Woon [2017] SGCA 23 at [32]}). If you sent the profiles only to one employer, in confidence, they can still be protected. In that case, keep the email and find out how the rival got them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Swift Maids Pte Ltd v Cheong Yi Qiang [2023] SGHC 317 at [80]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_317",
+     "kind": "case"
+    },
+    {
+     "label": "Wee Shuo Woon v HT SRL [2017] SGCA 23 at [32]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_23",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C122",
+    "C089"
+   ],
+   "support": [
+    {
+     "quote": "these will lose their quality of confidence, if, for example, they are posted on online portals",
+     "from": "2023_SGHC_317.txt"
+    },
+    {
+     "quote": "If information is known to the public at large, it would generally be both unreal and purposeless to attempt to regard it as confidential.",
+     "from": "2017_SGCA_23.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-quality-04",
+   "pre": "Only a caterer's kitchen managers know its recipe costings. A former manager has taken a copy to a rival, which says that they were never secret. The caterer kept them in",
+   "a": "a password-protected folder",
+   "b": "a shared folder with no password",
+   "post": ". Can the costings still be confidential?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "What counts is whether outsiders know the costings, and folder settings alone do not settle that.",
+     "right": true
+    },
+    {
+     "text": "Costings are trade secrets by definition, however they are stored.",
+     "right": false,
+     "why_not": "No category of information is protected by definition. Secrecy must be shown."
+    },
+    {
+     "text": "The former manager took them while employed, and anything taken during employment is confidential.",
+     "right": false,
+     "why_not": "Taking something does not make it confidential. Its content and secrecy matter."
+    }
+   ],
+   "advice_a": "Yes. Show who knew the costings and why they are sensitive, and do not rest the case on the password or its absence.",
+   "advice_b": null,
+   "law": "The Court of Appeal thought it too sweeping to say that information protected by a password must be confidential. The High Court has held that a lack of safeguards did not show that information was not confidential.",
+   "takeaway": "A password proves little. So does its absence.",
+   "note": "Your costings can still be confidential, with or without the password. The Court of Appeal has said that it is too sweeping to treat information as confidential just because a password protects it ({1|Stratech [2005] SGCA 17 at [36]}). The reverse is also true. The High Court has held that a lack of safeguards did not show that information was not confidential ({2|ATT Systems [2025] SGHC 13 at [73]}). Your best evidence is that only the kitchen managers knew the costings, and that a rival would gain from seeing them. Even so, restrict the folder now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Stratech Systems Ltd v Nyam Chiu Shin [2005] SGCA 17 at [36]",
+     "url": "https://www.elitigation.sg/gd/s/2005_SGCA_17",
+     "kind": "case"
+    },
+    {
+     "label": "ATT Systems (S'pore) Pte Ltd v Centricore (S) Pte Ltd [2025] SGHC 13 at [73]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_13",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C128",
+    "C033"
+   ],
+   "support": [
+    {
+     "quote": "it was too sweeping to say that information which was protected by a password must be confidential information",
+     "from": "2005_SGCA_17.txt"
+    },
+    {
+     "quote": "The absence of any control or safeguarding did not also show that the information was not confidential",
+     "from": "2025_SGHC_13.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-quality-05",
+   "pre": "Hackers steal 400,000 emails from a shipping company and post them on a leak website. A competitor searches the site and finds two emails about pricing plans. Press reports",
+   "a": "name the company, but do not mention those emails",
+   "b": "do not mention the company or its emails",
+   "post": ". Should the competitor treat the two emails as confidential?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Stolen information stays confidential for ever, however many people have read it.",
+     "right": false,
+     "why_not": "Information that has become widely known will generally stop being confidential."
+    },
+    {
+     "text": "Pricing plans are commercially sensitive, and sensitive information cannot become public.",
+     "right": false,
+     "why_not": "Even sensitive information can lose protection once the public knows it."
+    },
+    {
+     "text": "Few people would find those emails, so the leak did not make them public.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Do not use or share the emails. Set them aside and take legal advice on telling the company.",
+   "advice_b": null,
+   "law": "The court looks at how far information has in fact been accessed, and not only at whether it could be. Emails among about 500GB of hacked data on WikiLeaks kept their confidential status although the hacking was widely reported.",
+   "takeaway": "Available online is not the same as known to the public.",
+   "note": "Treat the two emails as confidential, and do not use them. The Court of Appeal has said that information which could be read is very different from information which has been read ({1|Wee Shuo Woon [2017] SGCA 23 at [36]}). Putting confidential material on the internet does not necessarily destroy its confidential character ({2|at [37]}). In that case, emails buried in a mass of hacked data kept their protection, although the hacking itself was widely reported ({3|at [43]}). Press reports that name the company but not these emails make no difference. Set the emails aside and take advice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Wee Shuo Woon v HT SRL [2017] SGCA 23 at [36]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_23",
+     "kind": "case"
+    },
+    {
+     "label": "Wee Shuo Woon v HT SRL [2017] SGCA 23 at [37]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_23",
+     "kind": "case"
+    },
+    {
+     "label": "Wee Shuo Woon v HT SRL [2017] SGCA 23 at [43]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_23",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C090",
+    "C091",
+    "C092"
+   ],
+   "support": [
+    {
+     "quote": "Potential, abstract accessibility is vastly different from access in fact.",
+     "from": "2017_SGCA_23.txt"
+    },
+    {
+     "quote": "Merely making confidential information technically available to the public at large does not necessarily destroy its confidential character.",
+     "from": "2017_SGCA_23.txt"
+    },
+    {
+     "quote": "The Emails thus retained their confidential status and could still claim the protection of the law of confidence.",
+     "from": "2017_SGCA_23.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-quality-06",
+   "pre": "A training company says that a former manager told a rival its plan to sell short courses through roadshows. It relies on no document. The plan",
+   "a": "has been running in public for a year",
+   "b": "is an unlaunched proposal seen only by senior staff",
+   "post": ". Can the plan be protected as confidential?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Selling short courses is a common idea, so the plan had to be new to the market.",
+     "right": false,
+     "why_not": "What matters is whether outsiders can already see the plan."
+    },
+    {
+     "text": "Once the plan was running, anyone could learn it by watching the business.",
+     "right": true
+    },
+    {
+     "text": "The company has already earned a year's income from the plan and needs no further protection.",
+     "right": false,
+     "why_not": "Protection turns on secrecy, not on whether the owner has made money."
+    }
+   ],
+   "advice_a": "No. Do not claim the visible plan. Look for specific information that outsiders could not see, such as unpublished sales figures.",
+   "advice_b": "Yes, in principle. Show that the plan was secret, how the manager learned it, and what the rival did with it.",
+   "law": "The High Court held that a rival's use of strategies that anyone could learn by observing the business did not show misuse of confidential documents. Information known to the public at large will generally not be confidential.",
+   "takeaway": "A strategy that customers can see is not a secret.",
+   "note": "If the plan has been running in public, you cannot protect it as confidential. In a claim by a training company, the High Court held that a rival's short courses and roadshows did not show misuse, because those strategies could be learnt by observing the business ({1|FirstCom Academy [2025] SGHC 266 at [54]}). If the plan is still an unlaunched proposal seen only by senior staff, you have a better case, because the public does not know it ({2|Wee Shuo Woon [2017] SGCA 23 at [32]}). You would still have to show that the manager passed it on. Look for the messages and meeting notes that prove it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "FirstCom Academy Pte Ltd v Oom Academy Pte Ltd [2025] SGHC 266 at [54]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_266",
+     "kind": "case"
+    },
+    {
+     "label": "Wee Shuo Woon v HT SRL [2017] SGCA 23 at [32]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_23",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C123",
+    "C089",
+    "C001"
+   ],
+   "support": [
+    {
+     "quote": "are points of strategy that could be learnt from close observation of FCA",
+     "from": "2025_SGHC_266.txt"
+    },
+    {
+     "quote": "If information is known to the public at large, it would generally be both unreal and purposeless to attempt to regard it as confidential.",
+     "from": "2017_SGCA_23.txt"
+    },
+    {
+     "quote": "that it has been used without authorisation and to the detriment of the plaintiff",
+     "from": "2020_SGCA_32.txt"
+    }
+   ]
+  }
+ ]
+}

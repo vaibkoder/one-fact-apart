@@ -75,8 +75,19 @@ function home(){
   keyHandler=null;
   var s=statute(),nt=nextTopic(s),all=pairsOf(s);
   var bad=all.filter(missed),started=all.some(state);
-  var tabs=el("div",{cls:"tabs",role:"group","aria-label":"Subject"});
-  DATA.forEach(function(d){tabs.appendChild(el("button",{type:"button","aria-pressed":String(d.id===s.id),text:d.name,on:function(){mem.statute=d.id;save();home();}}));});
+  /* the subjects under their headings, and the same list as a menu for narrow screens; style.css shows one of the two */
+  var tabs=el("div",{cls:"tabs"+(DATA.length>1?"":" only"),role:"group","aria-label":"Subject"}),menu=el("select",{id:"subject"}),row,part,last;
+  function pick(id){mem.statute=id;save();home();}
+  DATA.forEach(function(d){
+    if(!row||d.group!==last){
+      row=el("div",{cls:"row"});if(d.group)row.appendChild(el("span",{cls:"group",text:d.group}));tabs.appendChild(row);
+      row=row.appendChild(el("div",{cls:"names"}));part=el("optgroup",{label:d.group||"Subject"});menu.appendChild(part);last=d.group;
+    }
+    row.appendChild(el("button",{type:"button","aria-pressed":String(d.id===s.id),text:d.name,on:function(){pick(d.id);}}));
+    part.appendChild(el("option",{value:d.id,text:d.name}));
+  });
+  menu.value=s.id;menu.addEventListener("change",function(){pick(menu.value);var m=document.getElementById("subject");if(m)m.focus();});
+  var chooser=el("div",{cls:"chooser"},el("label",{"for":"subject",text:"Subject"}),menu);
   var go=el("div",{cls:"go"},
     el("button",{type:"button",cls:"btn main",text:(started?"Next round: ":"Start with: ")+nt.title,on:function(){start(nt);}}),
     bad.length?el("button",{type:"button",cls:"btn",text:"Revisit "+count(bad.length,"missed pair","missed pairs"),on:function(){play(shuffle(bad).slice(0,ROUND),"Missed pairs",null);}}):null);
@@ -86,7 +97,7 @@ function home(){
   });
   show("",el("div",{cls:"intro"},
     el("h1",{text:"Two client situations, one fact apart. Does your advice change?"}),
-    el("p",{cls:"soft",text:"Make the call, then say why: a point for each. Pairs you miss come back in later rounds."}),notice()),tabs,scorePanel(all,started),go,ul,el("p",{cls:"asat",text:"Law as at "+s.asAt+"."}),s.pending?el("p",{cls:"asat pending",text:s.pending}):null,flagsPanel(),started?resetPanel(s,all):null);
+    el("p",{cls:"soft",text:"Make the call, then say why: a point for each. Pairs you miss come back in later rounds."}),notice()),tabs,chooser,scorePanel(all,started),go,ul,el("p",{cls:"asat",text:"Law as at "+s.asAt+"."}),s.pending?el("p",{cls:"asat pending",text:s.pending}):null,flagsPanel(),started?resetPanel(s,all):null);
 }
 function scorePanel(all,started){
   if(!started)return null;
@@ -151,7 +162,7 @@ function play(queue,title,topic){
       el("button",{type:"button",cls:"btn",text:"My advice changes",on:function(){call(true);}}),
       el("button",{type:"button",cls:"btn",text:"It stays the same",on:function(){call(false);}})));
     stage.appendChild(el("p",{cls:"keys",text:"Keys: left arrow for changes, right arrow for the same, 1 to 3 for the reason, Enter for next."}));
-    function status(){var got=results.reduce(function(n,r){return n+r.pts;},0);return title+", "+(i+1)+" of "+queue.length+(results.length?". Score "+got+" of "+results.length*2:"");}
+    function status(){var got=results.reduce(function(n,r){return n+r.pts;},0);return title+", "+(i+1)+" of "+queue.length+(results.length?". Score "+got+" of "+results.length*2:"")+(statute().tag?". "+statute().tag:"");}
     show(status(),ask,pair,stage);
     keyHandler=function(e){if(e.key==="ArrowLeft"){e.preventDefault();call(true);}else if(e.key==="ArrowRight"){e.preventDefault();call(false);}};
 

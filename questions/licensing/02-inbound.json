@@ -1,0 +1,513 @@
+{
+ "topic": "inbound",
+ "title": "What contributors signed",
+ "blurb": "Contributor agreements, sign-offs and what each one lets the project do.",
+ "questions": [
+  {
+   "id": "licensing-inbound-01",
+   "pre": "Every outside contributor to Fernway's AGPL database signed an agreement licensing his or her code to Fernway. The agreement lets Fernway release contributions",
+   "a": "under the AGPL only",
+   "b": "under any licence terms it chooses",
+   "post": ". Fernway now wants to release the whole database under the MIT licence.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A signed contributor agreement helps only as far as the permission in it extends.",
+     "right": true
+    },
+    {
+     "text": "Naming one licence limits the project, while general wording hands it the copyright itself.",
+     "right": false,
+     "why_not": "General wording in a licence does not transfer copyright. That needs an assignment."
+    },
+    {
+     "text": "Wide wording works because it replaces the AGPL for everyone who already holds a copy.",
+     "right": false,
+     "why_not": "It leaves the licences already given in place. It lets Fernway offer new ones."
+    }
+   ],
+   "advice_a": "Do not relicense yet. Ask each contributor for a wider permission in writing, or replace the code of those who refuse.",
+   "advice_b": "Go ahead with the MIT release. Check the signed agreements against the commit history first, and keep them.",
+   "law": "An act is licensed only if it is done under a licence that binds the copyright owner. The Open Source Initiative explains that some contributor agreements allow a later change of licence and others do not.",
+   "takeaway": "Read the grant, not the title, of the contributor agreement.",
+   "note": "Read what the agreement permits before you plan the change. If it lets you release contributions under the AGPL only, an MIT release falls outside it, and you need a licence that binds each owner ({1}). Ask for a wider permission in writing, or replace the code. If it lets you release them under any terms you choose, you already have what you need, so check the agreements against the commit history and go ahead. Contributor agreements do differ on this, as the Open Source Initiative explains ({2|OSI FAQ}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 101",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr101-#pr101-",
+     "kind": "act"
+    },
+    {
+     "label": "OSI FAQ, answer on contributor agreements",
+     "url": "https://opensource.org/faq",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z005",
+    "Z133"
+   ],
+   "support": [
+    {
+     "quote": "An act is done with or without the licence of a copyright owner if it is done or not done under a licence that is binding on the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Some contributor agreements also allow for the project to distribute the contributions under other open source licenses too, which enables projects to change their license in the future",
+     "from": "osi_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-inbound-02",
+   "pre": "Oriole Cloud wants to release a new version of its AGPL project under the MIT licence. Each outside contributor signed a document that",
+   "a": "licenses Oriole to release the contribution on any terms",
+   "b": "assigns the copyright in the contribution to Oriole",
+   "post": ". No contributor is missing.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Contributor agreements work only once the project has published its plan to relicense.",
+     "right": false,
+     "why_not": "Nothing here makes the permission depend on publishing a plan."
+    },
+    {
+     "text": "Ownership or a wide enough permission will do, and each document gives one.",
+     "right": true
+    },
+    {
+     "text": "The AGPL lets a project change its licence once every contributor has signed something.",
+     "right": false,
+     "why_not": "The AGPL gives no such permission. The signed documents do the work."
+    }
+   ],
+   "advice_a": "Go ahead with the MIT release for these contributions. Keep the signed documents, and check that each signer was the owner of what he or she contributed.",
+   "advice_b": null,
+   "law": "The owner of copyright, or someone with the owner's licence, may do acts within the copyright. An assignment must be in writing and signed. The AGPL does not invalidate separate permission to license in another way.",
+   "takeaway": "You need enough rights to relicense, not necessarily all of them.",
+   "note": "You can go ahead with these contributions on either document. If the contributors assigned their copyright to you in signed writing, you own it ({1}). If they licensed you to release their code on any terms, you have their permission, and the AGPL does not take away permission that you received separately ({2}). Owning the copyright gives you more in other ways, but you do not need it for this step. Keep the signed documents, and check that each person who signed was the owner of what he or she sent in.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    },
+    {
+     "label": "AGPL-3.0 s 5",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z016",
+    "Z096",
+    "Z019",
+    "Z134"
+   ],
+   "support": [
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "This License gives no permission to license the work in any other way, but it does not invalidate such permission if you have separately received it.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the contributor actually transfers copyright ownership of the contributions to the project, who can then license it however they want since they own it",
+     "from": "osi_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-inbound-03",
+   "pre": "Volunteers have been sending code to Lanternfish's GPL-3.0 project for years, with no contributor agreement. Each of their commits",
+   "a": "carries a Developer Certificate of Origin sign-off",
+   "b": "carries no sign-off or certificate at all",
+   "post": ". Lanternfish now wants to move the project to the MIT licence.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A sign-off is only a line of text, so it has no meaning for the project.",
+     "right": false,
+     "why_not": "It has a meaning: the signer certifies a right to submit the code. It does not cover relicensing."
+    },
+    {
+     "text": "Under GPL-3.0 the maintainer can already move to any more permissive licence.",
+     "right": false,
+     "why_not": "GPL-3.0 requires the work to stay under that licence unless the owners permit something else."
+    },
+    {
+     "text": "The certificate covers submission under the existing licence and nothing more.",
+     "right": true
+    }
+   ],
+   "advice_a": "Get written consent from every volunteer whose code remains, or replace that code, before you release anything under MIT.",
+   "advice_b": null,
+   "law": "In the Developer Certificate of Origin, a contributor certifies a right to submit the code, chiefly under the open source licence indicated in the file. Release on other terms needs a licence that binds each owner.",
+   "takeaway": "A sign-off tells you about origin, not about relicensing.",
+   "note": "You need each volunteer's consent, with or without the sign-offs. What a person certifies in the Developer Certificate of Origin is the right to submit the code under the open source licence indicated in the file ({1|DCO para (a)}). Here that is GPL-3.0. The certificate is useful evidence of where the code came from, but it does not say that you may release it on other terms. For that you need a licence that binds the owner ({2}). Write to each volunteer, and replace the code of anyone who refuses.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Developer Certificate of Origin 1.1 para (a)",
+     "url": "https://developercertificate.org/",
+     "kind": "other"
+    },
+    {
+     "label": "Copyright Act 2021 s 101",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr101-#pr101-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z127",
+    "Z005",
+    "Z109"
+   ],
+   "support": [
+    {
+     "quote": "I have the right to submit it under the open source license indicated in the file",
+     "from": "dco.txt"
+    },
+    {
+     "quote": "An act is done with or without the licence of a copyright owner if it is done or not done under a licence that is binding on the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy.",
+     "from": "gpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-inbound-04",
+   "pre": "Pebblestack hosts a public GitHub repository. Outside contributors signed no agreement, and the repository has always carried",
+   "a": "the MIT licence",
+   "b": "the AGPL",
+   "post": ". Pebblestack wants to build their code into a closed product and sell copies of it to customers.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The owner of a repository is free to use contributions however it likes, apart from copyleft code.",
+     "right": false,
+     "why_not": "The repository owner has only what the contributors licensed, whichever licence applies."
+    },
+    {
+     "text": "Contributors who sign nothing give no licence at all, unless the licence is copyleft.",
+     "right": false,
+     "why_not": "GitHub's terms say that such content is licensed on the repository's own terms."
+    },
+    {
+     "text": "Without a separate agreement, the contributions come in on the repository's own licence.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead, and include the contributors' copyright notices and the MIT permission notice with every copy you sell.",
+   "advice_b": "Do not put their code in the closed product unless each contributor gives separate permission. Without it, use their code only if the whole product goes out under the AGPL.",
+   "law": "Under GitHub's terms, content added to a repository with a licence notice is licensed on the same terms, unless a separate agreement applies. MIT permits sale of copies with its notices. The AGPL requires the whole work to stay under the AGPL.",
+   "takeaway": "With no agreement, what comes in matches what goes out.",
+   "note": "Start with the licence on the repository. Under GitHub's terms, code that people add to it is licensed to you on those same terms, unless you have a separate agreement ({1|GitHub terms s D.6}). If that is the MIT licence, you may sell copies in a closed product as long as you include the copyright and permission notices ({2}). If it is the AGPL, a work based on their code must be licensed as a whole under the AGPL when you pass on copies ({3}). To keep the product closed, you would need separate permission from each contributor.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GitHub Terms of Service s D.6",
+     "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+     "kind": "other"
+    },
+    {
+     "label": "MIT licence, second paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    },
+    {
+     "label": "AGPL-3.0 s 5",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z131",
+    "Z124",
+    "Z095",
+    "Z123"
+   ],
+   "support": [
+    {
+     "quote": "Whenever you add Content to a repository containing notice of a license, you license that Content under the same terms, and you agree that you have the right to license that Content under those terms.",
+     "from": "github_tos.txt"
+    },
+    {
+     "quote": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "You must license the entire work, as a whole, under this License to anyone who comes into possession of a copy.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+     "from": "mit.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-inbound-05",
+   "pre": "A bank's engineer contributed code to Marram's project as part of her job. She signed Marram's contributor agreement in her own name, licensing the code on any terms. The agreement",
+   "a": "includes her promise that her employer agreed",
+   "b": "does not mention her employer at all",
+   "post": ". Marram now wants to relicense the project.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An engineer who writes the code can license it, whoever employs her.",
+     "right": false,
+     "why_not": "The employer is the first owner of work made in the course of employment."
+    },
+    {
+     "text": "The bank owns the code, and an employee's own promise is not the bank's licence.",
+     "right": true
+    },
+    {
+     "text": "Contributor agreements signed by individuals are never valid for work done in a job.",
+     "right": false,
+     "why_not": "They can work where the employer has given permission or a waiver. The gap here is proof of that."
+    }
+   ],
+   "advice_a": "Ask the bank to confirm in writing that it licenses the contribution on any terms. Until it does, keep her code out of the relicensed version.",
+   "advice_b": null,
+   "law": "The employer is the first owner of work made in the course of a contract of service, unless they agree otherwise. A licence helps only if it binds the owner. Some contributor forms require a promise that the employer has given permission.",
+   "takeaway": "Get permission from the owner, not only from the author.",
+   "note": "Go to the bank for written confirmation before you relicense her code. She wrote it as part of her job, so the bank is the first owner unless they agreed otherwise ({1}), and you need a licence that binds the owner ({2|s 101}). Forms such as Apache's ask the signer to state that the employer gave permission, waived its rights or signed separately ({3|Apache form s 4}). Such a statement is sensible, but it comes from the signer and not from the bank. If it is wrong, you do not have the licence you need.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 134(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 101",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr101-#pr101-",
+     "kind": "act"
+    },
+    {
+     "label": "Apache contributor agreement s 4",
+     "url": "https://www.apache.org/licenses/icla.pdf#page=2",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z013",
+    "Z005",
+    "Z129"
+   ],
+   "support": [
+    {
+     "quote": "Subject to subsection (4), the employer is the first owner of any copyright in the relevant work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An act is done with or without the licence of a copyright owner if it is done or not done under a licence that is binding on the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "If your employer(s) has rights to intellectual property that you create that includes your Contributions, you represent that you have received permission to make Contributions on behalf of that employer",
+     "from": "apache_icla.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-inbound-06",
+   "pre": "Theo has been writing code for Cobalt Weather's AGPL project since 2021. Last month he signed an agreement letting Cobalt release his contributions on any terms. It covers contributions",
+   "a": "that he has made or will make",
+   "b": "that he makes after signing it",
+   "post": ". Cobalt wants to release the whole project under the MIT licence.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Signing a contributor agreement approves earlier work unless the wording expressly shuts it out.",
+     "right": false,
+     "why_not": "An agreement covers what its words cover. Silence about earlier work is not approval."
+    },
+    {
+     "text": "An agreement signed later clears the older code only if its wording reaches back to it.",
+     "right": true
+    },
+    {
+     "text": "Words that cover past work turn the licence into an assignment of the older code.",
+     "right": false,
+     "why_not": "Neither wording assigns anything. Each gives permission, and only the reach differs."
+    }
+   ],
+   "advice_a": "Go ahead as far as Theo's code is concerned, and keep the signed agreement with the project's records.",
+   "advice_b": "Ask Theo to sign a short addition covering everything he has contributed since 2021. Until then, his older code stays under the AGPL.",
+   "law": "An act is licensed only if it is done under a licence that binds the owner, so the wording decides which code is covered. Apache's form, for example, covers present and future contributions.",
+   "takeaway": "Check that the agreement reaches back as well as forward.",
+   "note": "Check which contributions the agreement covers. If it covers what he has made and will make, you have his permission for all of his code and can go ahead. If it covers only what he makes after signing, you have no wider permission for what he wrote before that, and you need a licence that binds him as owner ({1}). A short signed addition would close that gap. Many projects avoid the problem by wording the form to cover present and future contributions, as Apache's does ({2|Apache form, opening terms}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 101",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr101-#pr101-",
+     "kind": "act"
+    },
+    {
+     "label": "Apache contributor agreement, opening terms",
+     "url": "https://www.apache.org/licenses/icla.pdf#page=1",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z005",
+    "Z130"
+   ],
+   "support": [
+    {
+     "quote": "An act is done with or without the licence of a copyright owner if it is done or not done under a licence that is binding on the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "You accept and agree to the following terms and conditions for Your Contributions (present and future) that you submit to the Foundation.",
+     "from": "apache_icla.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-inbound-07",
+   "pre": "Contributors to Juniper Queue let its owner release their code on terms of its choice. In the same agreement the owner promised to use only open source licences. It now wants to move the project from the AGPL to",
+   "a": "the MIT licence",
+   "b": "the Business Source License",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Moving to a licence with fewer conditions is always allowed, but adding conditions never is.",
+     "right": false,
+     "why_not": "The test here is the promise to use only open source licences, which may have conditions."
+    },
+    {
+     "text": "The permission came with a promise, and one of these licences does not keep it.",
+     "right": true
+    },
+    {
+     "text": "Published source is open source, unless its licence is due to change to another one later.",
+     "right": false,
+     "why_not": "Readable source is not enough, and a later change of licence is not what decides it."
+    }
+   ],
+   "advice_a": "Go ahead with MIT. The contributors have already agreed to it. Keep their notices and record the change.",
+   "advice_b": "Stop. Get the contributors' agreement to this change first, because the licence you have in mind is not open source.",
+   "law": "Relicensing outside the promise would break the agreement that gave the permission, and may fall outside the permission itself. The Business Source License states that it is not an open source licence. It grants non-production use, with any wider use set by the licensor.",
+   "takeaway": "Look for promises to contributors before you leave open source.",
+   "note": "Check the promise you made to your contributors before you choose. The MIT licence is an open source licence that lets anyone use, change and sell the software ({1}), so your agreement already covers it. The Business Source License says in its own text that it is not an open source licence ({2|BUSL 1.1, Notice}), and its basic grant covers non-production use ({3|BUSL 1.1, Terms}). Moving to it would break your promise, so you would need the contributors' fresh agreement first. Being able to read the source is not enough.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MIT licence, first paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    },
+    {
+     "label": "Business Source License 1.1, Notice",
+     "url": "https://mariadb.com/bsl11/",
+     "kind": "other"
+    },
+    {
+     "label": "Business Source License 1.1, Terms",
+     "url": "https://mariadb.com/bsl11/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z123",
+    "Z125",
+    "Z126"
+   ],
+   "support": [
+    {
+     "quote": "to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "The Business Source License (this document, or the “License”) is not an Open Source license.",
+     "from": "busl.txt"
+    },
+    {
+     "quote": "the right to copy, modify, create derivative works, redistribute, and make non-production use of the Licensed Work.",
+     "from": "busl.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-inbound-08",
+   "pre": "Saltmarsh's project uses the Developer Certificate of Origin and has adopted the Linux kernel's rule on AI coding assistants. A contributor used such an assistant to write a patch, and then reviewed it himself. The sign-off line was added by",
+   "a": "the contributor himself",
+   "b": "the assistant on its own",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Under the rule this project adopted, only a person can give the certificate.",
+     "right": true
+    },
+    {
+     "text": "An assistant's own sign-off moves responsibility for the patch from the contributor to its supplier.",
+     "right": false,
+     "why_not": "The kernel's rule puts responsibility on the person who submits the patch."
+    },
+    {
+     "text": "A sign-off added by software counts only if the project has approved that tool in advance.",
+     "right": false,
+     "why_not": "No approval makes it valid. The rule says that AI agents must not add sign-off lines."
+    }
+   ],
+   "advice_a": "Accept the sign-off, and record which tool was used. Then review the patch as you would any other.",
+   "advice_b": "Do not merge the patch yet. Ask the contributor to add his own sign-off, with a note of the tool used.",
+   "law": "The Linux kernel's rule says that AI agents must not add sign-off lines and that only humans can legally certify the certificate. It is a project rule, not Singapore law. Apache recommends recording the tool used.",
+   "takeaway": "A machine can write the patch, but a person has to certify it.",
+   "note": "Make sure that a person stands behind the sign-off. The rule you adopted says that AI agents must not add sign-off lines, because only humans can certify the Developer Certificate of Origin ({1|kernel guidance on AI assistants}). If your contributor signed off the patch himself, accept it and carry on. If the assistant added the line, his own review of the patch does not cure that. Ask him to sign it off himself before you merge. Either way, record which tool was used, as Apache recommends ({2|Apache guidance}). These are project rules and not Singapore law.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Linux kernel guidance on AI assistants, sign-off rule",
+     "url": "https://docs.kernel.org/process/coding-assistants.html",
+     "kind": "other"
+    },
+    {
+     "label": "Apache guidance on generative tools, first answer",
+     "url": "https://www.apache.org/legal/generative-tooling.html",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z140",
+    "Z139"
+   ],
+   "support": [
+    {
+     "quote": "AI agents MUST NOT add Signed-off-by tags. Only humans can legally certify the Developer Certificate of Origin (DCO).",
+     "from": "kernel_ai.txt"
+    },
+    {
+     "quote": "a recommended practice is for contributors to indicate the tooling used to create the contribution.",
+     "from": "apache_ai.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,535 @@
+{
+ "topic": "malaysiaflow",
+ "title": "Malaysia: transfers and breaches",
+ "blurb": "Sending Malaysian data to a Singapore parent, and the 2025 rules on telling the Commissioner and the people affected.",
+ "questions": [
+  {
+   "id": "regional-malaysiaflow-01",
+   "pre": "In July 2029 the Malaysian subsidiary of a Singapore retailer is sending customer data to a country whose privacy law it found to be similar to Malaysia's. It made that assessment in",
+   "a": "May 2028",
+   "b": "May 2025",
+   "post": ", and the foreign law has not changed since. Can it still rely on the assessment?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Assessments made in the first year of the new transfer rules were provisional, and later ones are permanent.",
+     "right": false,
+     "why_not": "The guideline draws no such line. All findings last no longer than three years."
+    },
+    {
+     "text": "An assessment lapses at the end of the second calendar year after the year in which it was made.",
+     "right": false,
+     "why_not": "The guideline allows up to three years and does not count calendar years."
+    },
+    {
+     "text": "The Commissioner's guideline gives an assessment a life of no more than three years.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, for now. Diarise the three-year limit, and review sooner if the foreign law changes.",
+   "advice_b": "No. Carry out a follow-up assessment now, or rely on another ground for the transfers in the meantime.",
+   "law": "Since April 2025, section 129 of the Malaysian Act has let companies transfer data to a place whose law is substantially similar. The Commissioner's 2025 guideline says findings from a transfer impact assessment last no longer than three years, and must be reviewed if the foreign law changes.",
+   "takeaway": "A Malaysian transfer assessment lasts three years at most.",
+   "note": "You can rely on the May 2028 assessment for now, but one made in May 2025 has expired and needs to be done again. Malaysia's Act lets you send data to a place whose law is substantially similar ({1}). The Commissioner's guideline says the findings of an assessment are good for no longer than three years ({2}). A change in the foreign law calls for an earlier review ({3}). Diarise the expiry date, and keep a watch on that law. If you find an old assessment, check whether another ground, such as a contract with proper safeguards, can support the transfers while you redo it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 129(2)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=89",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian transfer guideline 2025 para 5.6",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/BUKU-GARIS-PANDUAN-PEMINDAHAN-DATA-PERIBADI-RENTAS-SEMPADAN-CBPDT-BI.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian transfer guideline 2025 para 5.7",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/BUKU-GARIS-PANDUAN-PEMINDAHAN-DATA-PERIBADI-RENTAS-SEMPADAN-CBPDT-BI.pdf#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R123",
+    "R138",
+    "R139",
+    "R131"
+   ],
+   "support": [
+    {
+     "quote": "there is in that place in force any law which is substantially similar to this Act",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "The findings of the TIA shall be valid for no longer than three (3) years",
+     "from": "my_guideline_transfers_2025.txt"
+    },
+    {
+     "quote": "data controller shall conduct a review of the changes or amendments made to determine whether",
+     "from": "my_guideline_transfers_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiaflow-02",
+   "pre": "A Malaysian travel agency owned by a Singapore group sends a customer's details to Singapore in order to",
+   "a": "book the hotel the customer asked for",
+   "b": "update the group's central customer database",
+   "post": ". It relies on the transfer being necessary for its contract with the customer. Does that ground work?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Databases may never hold data from more than one country, while hotel bookings may.",
+     "right": false,
+     "why_not": "No such ban exists. The database simply needs a different ground."
+    },
+    {
+     "text": "Necessity covers what the customer's own contract needs, not the group's general record-keeping.",
+     "right": true
+    },
+    {
+     "text": "The contract ground covers only data the customer has paid to have sent, as with a prepaid hotel room.",
+     "right": false,
+     "why_not": "Payment is not the test. What matters is what the customer's contract with the agency needs."
+    }
+   ],
+   "advice_a": "Yes. Send only what the hotel booking needs, and mention the transfer in the privacy notice.",
+   "advice_b": "No. Use another ground, such as consent or proper safeguards agreed with the parent, before copying customers into the database.",
+   "law": "Section 129(3)(b) of the Malaysian Act allows transfers necessary to perform a contract between the individual and the company. The 2025 guideline gives a travel agency as its example: booking accommodation qualifies, but maintaining its customer database does not.",
+   "takeaway": "Ask what this customer's contract needs, not what the group would like.",
+   "note": "The contract ground covers the hotel booking but not the group database. Malaysia's Act allows a transfer that is necessary to perform the company's contract with the customer ({1}). The Commissioner's guideline reads this narrowly and uses a travel agency as its example. Booking accommodation is a specific purpose for that customer, while keeping up a customer database is not ({2|transfer guideline para 8.3.1, example}). For the database, look at consent or at safeguards agreed with your parent ({3}). In both cases, tell customers in your privacy notice that their data goes to Singapore.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 129(3)(b)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=89",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian transfer guideline 2025 para 8.3.1, example",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/BUKU-GARIS-PANDUAN-PEMINDAHAN-DATA-PERIBADI-RENTAS-SEMPADAN-CBPDT-BI.pdf#page=14",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian PDPA s 129(3)(f)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=90",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R126",
+    "R141",
+    "R124",
+    "R140",
+    "R136"
+   ],
+   "support": [
+    {
+     "quote": "the transfer is necessary for the performance of a contract between the data subject and the data controller",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "the data controller has taken all reasonable precautions and exercised all due diligence to ensure that the personal data will not in that place be processed in any manner which, if that place is Malaysia, would be a contravention of this Act",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "the obligations must be for the core purpose of the contract",
+     "from": "my_guideline_transfers_2025.txt"
+    },
+    {
+     "quote": "shall through its personal data protection notice or such other written notice inform data subject about the transfer",
+     "from": "my_guideline_transfers_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiaflow-03",
+   "pre": "A Malaysian subsidiary wants to send customer data to its Singapore parent under",
+   "a": "the ASEAN model contractual clauses",
+   "b": "the EU's standard contractual clauses",
+   "post": ", which it already uses elsewhere. Will Malaysia's Commissioner accept them as a starting point?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Commissioner's guideline names both sets as clauses a company may adopt, after a review.",
+     "right": true
+    },
+    {
+     "text": "Any contract is acceptable in Malaysia as long as both companies belong to one group.",
+     "right": false,
+     "why_not": "The guideline looks for specified protections, even within a group."
+    },
+    {
+     "text": "Both sets must first be approved by the Malaysian courts for each new transfer.",
+     "right": false,
+     "why_not": "The guideline calls for no court approval. The company does its own review."
+    }
+   ],
+   "advice_a": "Yes. Compare the clauses with the Malaysian Act, add anything missing, sign them, and keep a record of the review.",
+   "advice_b": null,
+   "law": "The Commissioner's 2025 guideline lists both the ASEAN model clauses and the EU standard contractual clauses among those a company may adopt. It recommends a review beforehand for any extra clauses needed to match the protection given by the Malaysian Act.",
+   "takeaway": "Malaysia accepts foreign model clauses, once you have checked them against its Act.",
+   "note": "You can start from either set of clauses, but review it against Malaysian law before you sign. The Commissioner's guideline lists both as models that companies may adopt ({1}). It also recommends checking whether extra clauses are needed to give protection at least equivalent to the Malaysian Act ({2}). The contract supports your case that you took all reasonable precautions, which is the ground in the Act itself ({3}). Do not assume the same in China, where the contract route needs China's own template. Keep a note of what you compared and what you added.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian transfer guideline 2025 para 12.9",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/BUKU-GARIS-PANDUAN-PEMINDAHAN-DATA-PERIBADI-RENTAS-SEMPADAN-CBPDT-BI.pdf#page=22",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian transfer guideline 2025 para 12.10",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/BUKU-GARIS-PANDUAN-PEMINDAHAN-DATA-PERIBADI-RENTAS-SEMPADAN-CBPDT-BI.pdf#page=23",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian PDPA s 129(3)(f)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=90",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R144",
+    "R145",
+    "R124",
+    "R143",
+    "R084"
+   ],
+   "support": [
+    {
+     "quote": "the Association of Southeast Asian Nations (ASEAN) Model Contractual Clauses for Cross Border Data Flows",
+     "from": "my_guideline_transfers_2025.txt"
+    },
+    {
+     "quote": "is recommended to review the CC to determine whether any additional clauses are necessary to be included",
+     "from": "my_guideline_transfers_2025.txt"
+    },
+    {
+     "quote": "the data controller has taken all reasonable precautions and exercised all due diligence to ensure that the personal data will not in that place be processed in any manner which, if that place is Malaysia, would be a contravention of this Act",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "clauses that state and guarantee that the processing of personal data shall be carried out in compliance with the Act 709",
+     "from": "my_guideline_transfers_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiaflow-04",
+   "pre": "A Malaysian retailer owned by a Singapore group will send customer data to its parent. The ground it relies on for the transfer is",
+   "a": "the customers' consent",
+   "b": "due diligence and a contract with the parent",
+   "post": ". Should its privacy notice mention the transfer?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The notice must list all transfers because the Commissioner approves each of them in advance.",
+     "right": false,
+     "why_not": "The guideline sets no advance approval. The aim is to inform the customers."
+    },
+    {
+     "text": "Customers must be told only where they can refuse, and they can refuse under either ground.",
+     "right": false,
+     "why_not": "Telling people does not depend on a power to refuse."
+    },
+    {
+     "text": "The duty to tell people about a transfer is separate from the ground that permits it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Say in the notice, in Malay and English, that data goes abroad, who receives it and why.",
+   "advice_b": null,
+   "law": "The Commissioner's 2025 guideline says a company that transfers personal data out of Malaysia, or intends to, must inform the people concerned through its privacy notice or another written notice. The Act requires the privacy notice in Malay and English.",
+   "takeaway": "Whatever ground you use, tell Malaysian customers that their data goes abroad.",
+   "note": "Mention the transfer in your notice under either ground. The Commissioner's guideline says a company that sends personal data out of Malaysia, or plans to, must tell people through its privacy notice or another written notice ({1}). The ground answers a different question, which is whether the transfer is allowed at all. If you rely on consent ({2}), the notice also helps show that customers knew what they agreed to. Give the text in both Malay and English ({3}). Naming the parent and the purpose now will save you a second round of notices later.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian transfer guideline 2025 para 4.3",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/BUKU-GARIS-PANDUAN-PEMINDAHAN-DATA-PERIBADI-RENTAS-SEMPADAN-CBPDT-BI.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian PDPA s 129(3)(a)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=89",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 7(3)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=20",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R136",
+    "R125",
+    "R115",
+    "R124"
+   ],
+   "support": [
+    {
+     "quote": "shall through its personal data protection notice or such other written notice inform data subject about the transfer",
+     "from": "my_guideline_transfers_2025.txt"
+    },
+    {
+     "quote": "the data subject has given his consent to the transfer",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "A notice under subsection (1) shall be in the national and English languages",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "the data controller has taken all reasonable precautions and exercised all due diligence to ensure that the personal data will not in that place be processed in any manner which, if that place is Malaysia, would be a contravention of this Act",
+     "from": "my_pdpa_reprint_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiaflow-05",
+   "pre": "The Malaysian subsidiary of a Singapore retailer finds that a list of customers' names and email addresses was exposed online. Nothing on it is sensitive or useful for fraud. The list covers",
+   "a": "800 people",
+   "b": "1,200 people",
+   "post": ". Must it notify Malaysia's Commissioner?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Below 1,000 people, the only duty that can ever arise is to keep a record of the breach.",
+     "right": false,
+     "why_not": "The number is not the only test. A smaller breach is notifiable if it risks other significant harm."
+    },
+    {
+     "text": "A breach affecting more than 1,000 people counts as significant harm, even if each person's risk is low.",
+     "right": true
+    },
+    {
+     "text": "Email addresses count as sensitive data when the total passes 1,000.",
+     "right": false,
+     "why_not": "Size does not make data sensitive. Significant scale is a separate test."
+    }
+   ],
+   "advice_a": "Not under the Commissioner's guideline. The Act's wording is wider, so record the reasons and ask Malaysian counsel whether to notify anyway.",
+   "advice_b": "Yes. Notify the Commissioner within 72 hours, then decide separately whether the customers need to be told.",
+   "law": "Since 1 June 2025 section 12B(1) of the Malaysian Act has required notice of a breach, with no harm test. The Commissioner's guideline calls for notice only where there is significant harm, which includes more than 1,000 people affected. The time limit is 72 hours.",
+   "takeaway": "Malaysia's line is more than 1,000 people. Singapore's is 500.",
+   "note": "Notify the Commissioner if 1,200 people are affected, while for 800 the Commissioner's guideline does not ask you to. There is a gap to know about. Malaysia's Act speaks of notifying a breach, with no harm test ({1}). The guideline narrows this to significant harm ({2}), and treats more than 1,000 people as enough by itself ({3}). For the 800, write down why you saw no significant harm, and ask Malaysian counsel whether to notify anyway, because guidance cannot rewrite the Act. If you do have to notify, the limit is 72 hours ({4}). Do not carry over Singapore's own numbers.",
+   "position": "cautious",
+   "open_note": "Section 12B(1) and paragraph 4(1) of the Commissioner's circular call for notice with no harm test, although paragraph 4(3) goes on to describe significant harm. The express limit is in the guideline, which cannot rewrite the Act. The answer follows the guideline and points out the gap.",
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 12B(1)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 5.1",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 5.3",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 6.1",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R118",
+    "R148",
+    "R149",
+    "R151",
+    "R131",
+    "R173",
+    "R164"
+   ],
+   "support": [
+    {
+     "quote": "the data controller shall, as soon as practicable, notify the Commissioner in the manner and form as determined by the Commissioner",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "is only required to notify the Commissioner of a personal data breach if the personal data breach causes or is likely to cause “significant harm”",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "A personal data breach is considered to be of “significant scale” if the number of affected data subjects exceeds one thousand (1,000)",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "The notification shall be made as soon as practicable and no later than seventytwo (72) hours from the occurrence of the personal data breach",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "sg_breach_regs.txt"
+    },
+    {
+     "quote": "mengakibatkan apa-apa kemudaratan yang ketara kepada subjek data",
+     "from": "my_circular_breach_ms.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiaflow-06",
+   "pre": "A Malaysian clinic owned by a Singapore group learns that a hacker has copied and can read the medical records of",
+   "a": "40 patients",
+   "b": "4,000 patients",
+   "post": ". Must it tell the patients as well as Malaysia's Commissioner?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A leak of sensitive data like this is significant harm, whatever the number of patients.",
+     "right": true
+    },
+    {
+     "text": "The patients must be told because more than 10 people are affected, which is the threshold for clinics.",
+     "right": false,
+     "why_not": "There is no such threshold. The kind of data decides this."
+    },
+    {
+     "text": "A clinic must report all incidents to its patients, including those that expose no records.",
+     "right": false,
+     "why_not": "The duty depends on significant harm. Exposed medical records meet that test."
+    }
+   ],
+   "advice_a": "Yes. Notify the Commissioner within 72 hours and the patients without delay, no later than seven days after that notice.",
+   "advice_b": null,
+   "law": "The Commissioner's 2025 guideline treats a breach of sensitive personal data as significant harm. Scale is not considered when deciding whether to tell individuals. The Commissioner must be told within 72 hours, and individuals no later than seven days after that.",
+   "takeaway": "With medical records, the number of patients does not matter.",
+   "note": "Tell both the Commissioner and the patients, even if only 40 records were taken. Malaysian law requires you to tell people when a breach causes or is likely to cause them significant harm ({1}). The Commissioner's guideline says medical records meet that test without looking at numbers, and that scale plays no part in deciding whether to tell individuals ({2}). Notify the Commissioner within 72 hours ({3}). Then tell the patients without unnecessary delay, and no later than seven days after that notice ({4}). Tell them what was taken and how to protect themselves.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 12B(2)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 8.2",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 6.1",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 9.1",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=15",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R119",
+    "R153",
+    "R151",
+    "R154",
+    "R148"
+   ],
+   "support": [
+    {
+     "quote": "or likely to cause any significant harm to the data subject, the data controller shall notify the personal data breach to the data subject",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "“significant scale” criterion under paragraph 5.3 does not apply when determining whether notification to affected data subjects is required",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "The notification shall be made as soon as practicable and no later than seventytwo (72) hours from the occurrence of the personal data breach",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "not later than seven (7) days after the initial data breach notification is made to the Commissioner",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "is only required to notify the Commissioner of a personal data breach if the personal data breach causes or is likely to cause “significant harm”",
+     "from": "my_guideline_breach_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiaflow-07",
+   "pre": "On Thursday a software supplier tells a Malaysian retailer, owned by a Singapore group, that customers' bank details were stolen from its system. On the Monday before, the retailer had",
+   "a": "heard nothing about it",
+   "b": "seen the stolen file for itself on a public website",
+   "post": ". Does the 72-hour period for telling Malaysia's Commissioner run from Thursday?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The period starts only when the supplier confirms the theft in writing, unless the data is already public.",
+     "right": false,
+     "why_not": "Written confirmation is not the test. The company's own clear evidence can start the period, wherever it comes from."
+    },
+    {
+     "text": "Time runs from the supplier's notice or the retailer's own clear evidence, whichever comes first.",
+     "right": true
+    },
+    {
+     "text": "Time always runs from the supplier's report, but a public website counts as a report by the supplier.",
+     "right": false,
+     "why_not": "The website matters because it gave the retailer clear evidence of its own."
+    }
+   ],
+   "advice_a": "Yes. Count 72 hours from the supplier's notice, report what is known, and press the supplier for the rest.",
+   "advice_b": "No. It ran from Monday's evidence. Notify at once, and explain any delay in writing with supporting documents.",
+   "law": "The Commissioner's 2025 guideline says that, where a supplier processes the data, the 72 hours begin when the supplier notifies the company or when the company itself obtains clear evidence of the breach, whichever is earlier. A late report needs written reasons.",
+   "takeaway": "Your own evidence can start the clock before your supplier calls.",
+   "note": "The 72 hours run from Thursday if the supplier's call was the first you knew, but from Monday if you had already seen the stolen file. Malaysia's guideline starts the clock at the supplier's notice or at your own clear evidence, whichever is earlier ({1|breach guideline para 6.2, examples}). Other official wording counts from the breach itself, so do not wait. If you are late, notify now and give written reasons with evidence. Bank details can cause financial loss, so plan to tell customers as well ({2}). For the future, bind your suppliers by contract to report breaches promptly ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian breach guideline 2025 para 6.2, examples",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian PDPA s 12B(2)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 12.2",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R152",
+    "R119",
+    "R156",
+    "R151"
+   ],
+   "support": [
+    {
+     "quote": "begins once the data processor notifies the data controller of the personal data breach or when the data controller itself obtains clear evidence that a personal data breach has occurred, whichever is earlier",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "or likely to cause any significant harm to the data subject, the data controller shall notify the personal data breach to the data subject",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "is required to contractually impose an obligation on his data processor to promptly notify him about a data breach that has occurred",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "The notification shall be made as soon as practicable and no later than seventytwo (72) hours from the occurrence of the personal data breach",
+     "from": "my_guideline_breach_2025.txt"
+    }
+   ]
+  }
+ ]
+}

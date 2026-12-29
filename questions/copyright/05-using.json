@@ -1,0 +1,511 @@
+{
+ "topic": "using",
+ "title": "Using other people's work",
+ "blurb": "Fair use and other permitted uses, and when a contract can take them away.",
+ "questions": [
+  {
+   "id": "copyright-using-01",
+   "pre": "A research firm buys access to a market report. It wants to publish a critique that quotes two short passages and names the report and its author. The contract with the owner of the copyright bans all quotation. That ban was",
+   "a": "in the owner's standard online terms",
+   "b": "negotiated by both sides in return for a lower price",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Terms accepted online can never bind a customer, while negotiated terms always do.",
+     "right": false,
+     "why_not": "Online terms can bind. This term fails against fair use because it was not individually negotiated."
+    },
+    {
+     "text": "A customer who pays less than the full price for a report has no right to quote from it.",
+     "right": false,
+     "why_not": "The price matters only to whether the negotiated term is fair and reasonable."
+    },
+    {
+     "text": "A contract can cut back fair use only if it was individually negotiated and the term is fair and reasonable.",
+     "right": true
+    }
+   ],
+   "advice_a": "Publish the critique if the quotations are fair and properly acknowledged. The ban in the standard terms does not stop fair use.",
+   "advice_b": "Do not quote the report without permission. Treat the negotiated ban as binding if it is fair and reasonable, which the lower price supports.",
+   "law": "A rights owner may by contract exclude or restrict most permitted uses, including fair use. The term is valid for that purpose only if the contract was individually negotiated and the term is fair and reasonable. Relevant matters include bargaining strength and any inducement to agree to the term.",
+   "takeaway": "Standard terms cannot take away fair use. Fair and reasonable negotiated terms can.",
+   "note": "The ban matters only if you truly negotiated it. A contract can restrict a use that the Act permits only if the contract was individually negotiated and the term is fair and reasonable ({1|section 186(2)}). If the ban is in the owner's standard online terms, it does not stop fair use. You can publish if your quotations are fair in all the circumstances ({2|section 191}) and you name the report and its author. If you accepted the ban for a lower price, treat it as binding, because that kind of inducement helps to show that the term is fair and reasonable ({3|section 186(3)}). Ask for permission to quote.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 186(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr186-#pr186-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 191",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr191-#pr191-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 186(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr186-#pr186-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P032",
+    "P037",
+    "P033"
+   ],
+   "support": [
+    {
+     "quote": "(a) the contract is individually negotiated; and (b) the term is fair and reasonable",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the amount and substantiality of the portion used in relation to the whole work or performance; and (d) the effect of the use upon the potential market for, or value of, the work or performance.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "whether the counterparty received an inducement to agree to the term",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-using-02",
+   "pre": "A company wants the telephone numbers in a rival's free printed directory for its own database. The directory's arrangement is protected by copyright. Staff will scan the pages, type out the numbers, and then",
+   "a": "delete the scans, which nobody outside will see",
+   "b": "post the scans online for its customers",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Posting the pages would reveal telephone numbers, and copyright protects those numbers from being disclosed.",
+     "right": false,
+     "why_not": "Copyright does not protect the numbers. It protects the arrangement shown on the pages."
+    },
+    {
+     "text": "Scanning to reach unprotected facts is more likely to be fair if the scans are not themselves published.",
+     "right": true
+    },
+    {
+     "text": "A copy that is deleted after use never infringes, but a copy that is kept always does.",
+     "right": false,
+     "why_not": "Making a copy can infringe even if it is deleted later. The scanning has to be fair use."
+    }
+   ],
+   "advice_a": "Go ahead with the scanning, but keep it internal. Take only the numbers, do not copy the directory's arrangement, and delete the scans when you have finished.",
+   "advice_b": "Do not post the scans. That would publish the directory's protected arrangement and compete with it.",
+   "law": "Fair use looks at all relevant matters, including purpose, the nature of the work, how much is used, and the effect on its market. The Court of Appeal held that a competitor's internal scanning of a freely distributed directory to extract listings was fair dealing under the earlier Act.",
+   "takeaway": "Scan for the facts, keep the scans private, and leave the arrangement alone.",
+   "note": "You can scan the pages to extract the numbers, but do not post the scans. The Court of Appeal held that a competitor's scanning of a directory was fair where it was after the facts ({1|Global Yellow Pages at [90]}) and the scans were never publicly distributed ({2|at [88]}). That case applied the earlier Act, and fair use is judged on all the circumstances ({3|section 191}), so your position is not certain. Keep the scans internal and delete them when you have finished. Posting them would put the directory's protected arrangement in front of your customers.",
+   "position": "cautious",
+   "open_note": "Fair use is judged on the facts of each case, and the leading decision applied the earlier Act's fair dealing provisions.",
+   "cites": [
+    {
+     "label": "Global Yellow Pages [2017] SGCA 28 at [90]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "Global Yellow Pages [2017] SGCA 28 at [88]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 191",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr191-#pr191-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P144",
+    "P143",
+    "P037",
+    "P137",
+    "P142"
+   ],
+   "support": [
+    {
+     "quote": "we conclude that the scanning and photocopying of the BL listings was fair dealing.",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "the scanned or photocopied version of the BL listings were never publicly distributed.",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "the amount and substantiality of the portion used in relation to the whole work or performance; and (d) the effect of the use upon the potential market for, or value of, the work or performance.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "copyright protects not ideas, facts or data, but the expression thereof.",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "the commerciality of the dealing is but one of the factors to be considered and it will not necessarily be fatal to a finding of fair dealing.",
+     "from": "2017_SGCA_28.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-using-03",
+   "pre": "A bank wants its printed brochure to show its own photographer's picture of a local artist's work. The artwork stands permanently in a public square, and nobody has asked the artist. It is",
+   "a": "a bronze sculpture",
+   "b": "a mural painted on a wall",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A mural belongs to the owner of the wall, whose consent is needed for any photograph of it.",
+     "right": false,
+     "why_not": "Owning the wall does not give anyone the copyright in the painting. The artist's rights are what matter."
+    },
+    {
+     "text": "The bank needs the artist's permission in one case only, because sculptures have no copyright.",
+     "right": false,
+     "why_not": "Sculptures are protected. The Act permits photographs of those displayed permanently in public places."
+    },
+    {
+     "text": "The exception for art in public places covers sculptures and craft works, but not paintings.",
+     "right": true
+    }
+   ],
+   "advice_a": "Print the photograph in the brochure. The Act permits it without the artist's permission. Take advice before you also use it online.",
+   "advice_b": "Do not use the photograph until you have the artist's written permission, or choose a picture without the mural.",
+   "law": "The Act permits publishing photographs of buildings, and of sculptures and works of artistic craftsmanship located other than temporarily in a public place or in premises open to the public. A painting is not in that list. The exception is not limited to non-commercial use, but does not mention communicating the picture to the public online.",
+   "takeaway": "A permanent public sculpture may be shown in a printed photograph without permission. A mural may not.",
+   "note": "You may use the photograph of the sculpture, but not the one of the mural. The Act permits photographs of a sculpture that stands in a public place other than temporarily ({1|section 265(1)}), and it permits publishing them ({2|section 265(2)(b)}). Nothing limits that to non-commercial use. The list also covers buildings and works of artistic craftsmanship. A mural is a painting, which the Act treats as a different kind of work ({3|section 20(1)}). For the mural, get the artist's written permission or choose another picture. Online use is not mentioned in the list, so take advice before you go beyond print.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 265(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr265-#pr265-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 265(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr265-#pr265-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 20(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P048",
+    "P049",
+    "P051",
+    "P050",
+    "P022"
+   ],
+   "support": [
+    {
+     "quote": "a sculpture located (other than temporarily) in a public place or in premises open to the public",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "publishing a painting, a drawing, an engraving or a photograph of the work, but only if",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a painting, a sculpture, a drawing, an engraving or a photograph (whether the work is of artistic quality or not)",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a work of artistic craftsmanship to which neither sub-paragraph (i) nor (ii) applies",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(a) to make a copy of the work; (b) to publish the work if it is unpublished; (c) to communicate the work to the public.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-using-04",
+   "pre": "A developer is promoting a show flat. A living artist's painting hangs on the wall behind the sofa and is incidental to the message. Nobody has asked the artist. The painting will be visible in",
+   "a": "a short film shown at the sales gallery",
+   "b": "still photographs in a printed brochure",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A film shows the painting for a few seconds, while a reader can study the brochure for hours.",
+     "right": false,
+     "why_not": "Viewing time is not the test. The exception is limited to films, television broadcasts and cable programmes."
+    },
+    {
+     "text": "The incidental inclusion exception covers films and broadcasts, not still photographs.",
+     "right": true
+    },
+    {
+     "text": "A film has its own copyright, which replaces the rights in everything that appears in it.",
+     "right": false,
+     "why_not": "Copyright in a film does not remove the rights in works that it shows."
+    }
+   ],
+   "advice_a": "Use the film. The Act permits a painting to appear in a film where that is only incidental to the main content.",
+   "advice_b": "Take the painting out of the shot, or get the artist's written permission before you print the brochure.",
+   "law": "Including an artistic work in a film, television broadcast or cable programme is a permitted use if the inclusion is only incidental to the main content. The exception does not mention still photographs or print. Those need permission or another permitted use, such as fair use.",
+   "takeaway": "Incidental background art is permitted in a film, but not in a printed photograph.",
+   "note": "The film can go ahead, but change the brochure. An artistic work may appear in a film or television broadcast ({1|section 266(1)}), as long as it is only incidental to the main content ({2|section 266(2)}). The painting behind the sofa fits that description. The exception does not extend to still photographs, however small the painting looks on the page. You could try to argue that the brochure is fair use, but it is easier to avoid the argument. Take the painting down before the shoot, or get the artist's written permission.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 266(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr266-#pr266-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 266(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr266-#pr266-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P052",
+    "P053",
+    "P051"
+   ],
+   "support": [
+    {
+     "quote": "include the work in a film, television broadcast or cable programme",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "The inclusion must be only incidental to the main content of the film, broadcast or programme.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a painting, a sculpture, a drawing, an engraving or a photograph (whether the work is of artistic quality or not)",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-using-05",
+   "pre": "A company bought an industry report from a publisher. It wants its Singapore law firm to advise on a claim that the report makes about it, and will copy the report and send it to them for that purpose. The purchase contract, under Singapore law, bans any copying. That ban was",
+   "a": "in the publisher's standard terms",
+   "b": "individually negotiated between the parties",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Sending one copy to a single outside reader is never an infringement of copyright.",
+     "right": false,
+     "why_not": "Making even one copy can infringe unless a permitted use applies."
+    },
+    {
+     "text": "A buyer of a report may copy it for any business purpose, whatever the contract says.",
+     "right": false,
+     "why_not": "Buying a copy does not give a general right to copy it."
+    },
+    {
+     "text": "No contract term can stop copying for the purpose of getting legal advice.",
+     "right": true
+    }
+   ],
+   "advice_a": "Copy the report and send it to your lawyers. Use the copy only for getting their advice.",
+   "advice_b": null,
+   "law": "It is a permitted use to do anything with a work for the purpose of seeking professional advice from an advocate and solicitor. Any contract term is void to the extent that it excludes or restricts that use. That applies whether or not the term was negotiated.",
+   "takeaway": "A ban on copying never stops you from showing the document to your lawyer.",
+   "note": "Copy the report and send it to your lawyers. The Act permits anything done for the purpose of seeking professional advice from an advocate and solicitor ({1|section 291}). For most permitted uses, a fair and reasonable term that was individually negotiated can take the right away ({2|section 186(2)}). Legal advice is one of the exceptions. A term that restricts this use is void to that extent ({3|section 187(1)(d)}), even if it was individually negotiated. Use the copy only to get the advice, because the ban may still apply to other copying.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 291",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr291-#pr291-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 186(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr186-#pr186-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 187(1)(d)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr187-#pr187-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P059",
+    "P032",
+    "P035",
+    "P034"
+   ],
+   "support": [
+    {
+     "quote": "for the purpose of seeking professional advice from an advocate and solicitor",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(a) the contract is individually negotiated; and (b) the term is fair and reasonable",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(d) Division 17 (judicial proceedings and legal advice).",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Any contract term is void to the extent that it purports, directly or indirectly, to exclude or restrict any permitted use under any provision in",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-using-06",
+   "pre": "A tour company found a photographer's picture through an online search and used it in a paid advertisement without asking. The photographer has complained. The advertisement",
+   "a": "named the photographer below the picture",
+   "b": "did not name the photographer",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Nothing that is used in advertising can ever be fair use, so credit is beside the point.",
+     "right": false,
+     "why_not": "A commercial purpose is one factor and does not decide the matter by itself."
+    },
+    {
+     "text": "Naming the photographer does not replace the permission that the company needed to use the picture.",
+     "right": true
+    },
+    {
+     "text": "Any picture that an online search brings up may be used until its owner objects.",
+     "right": false,
+     "why_not": "No objection is needed. Using the picture without a licence or a permitted use infringes from the start."
+    }
+   ],
+   "advice_a": "Take the advertisement down now. Then negotiate a payment for past use, and a licence if you still want the picture.",
+   "advice_b": null,
+   "law": "Copying a work or communicating it to the public without the owner's licence infringes, unless the use is permitted. A credit does not by itself make a use fair. Leaving out the name may also infringe the photographer's separate right to be identified.",
+   "takeaway": "A credit line is not a licence.",
+   "note": "Take the advertisement down, whether or not it named the photographer. You needed the owner's licence to use the picture ({1|section 146(1)}), and a credit does not supply one. Fair use looks at all the circumstances, including the commercial purpose and the effect on the photographer's market ({2|section 191}). Using a whole picture in a paid advertisement gives you little to rely on. If you left the name out, the photographer may also have a separate complaint about not being identified ({3|section 372(3)}). Offer to pay for past use, and get a licence before using the picture again.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 146(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr146-#pr146-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 191",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr191-#pr191-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 372(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr372-#pr372-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P023",
+    "P037",
+    "P083",
+    "P142"
+   ],
+   "support": [
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the amount and substantiality of the portion used in relation to the whole work or performance; and (d) the effect of the use upon the potential market for, or value of, the work or performance.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A person must identify the author of an artistic work whenever the person — (a) publishes the work",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the commerciality of the dealing is but one of the factors to be considered and it will not necessarily be fatal to a finding of fair dealing.",
+     "from": "2017_SGCA_28.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-using-07",
+   "pre": "A consultancy wants to copy pages from a competitor's paid report into slides that it will sell to a client, without permission. The pages hold the report's main analysis, in the competitor's own words. They make up",
+   "a": "8 per cent of the report",
+   "b": "15 per cent of the report",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "No percentage makes copying safe, and these pages matter most.",
+     "right": true
+    },
+    {
+     "text": "A business can never rely on fair use, because it copies in order to make money.",
+     "right": false,
+     "why_not": "A commercial purpose is one factor and is not necessarily fatal."
+    },
+    {
+     "text": "Taking any part of a report infringes, however small and unimportant that part may be.",
+     "right": false,
+     "why_not": "Copying matters only if it takes a substantial part. Importance counts as well as length."
+    }
+   ],
+   "advice_a": "Do not copy the pages. Get a licence, or explain the points in your own words and name the source.",
+   "advice_b": null,
+   "law": "Copying a substantial part of a work counts as copying the work. Fair use looks at all relevant matters, including purpose, the amount and substantiality of what is used, and the effect on the market. The rule that treats copying a reasonable portion as fair is limited to research or study.",
+   "takeaway": "Look at what was taken and why, not only at how much.",
+   "note": "Copying a substantial part is treated as copying the whole ({1|section 39(1)}), and these pages carry the main analysis. Fair use has no safe percentage. It weighs the purpose, how much was taken and how important it is, and the effect on the report's market ({2|section 191}). The rule that treats copying a reasonable portion as fair applies only to copying for research or study ({3|section 194(1)}). Do not rely on it, even at 8 per cent, for slides that you will sell. Do not copy the pages. Get a licence, or put the points in your own words and name the source.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 39(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 191",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr191-#pr191-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 194(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr194-#pr194-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P005",
+    "P037",
+    "P039",
+    "P142",
+    "P040"
+   ],
+   "support": [
+    {
+     "quote": "Doing an act in relation to a substantial part of a work is to be treated as doing an act in relation to the work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the amount and substantiality of the portion used in relation to the whole work or performance; and (d) the effect of the use upon the potential market for, or value of, the work or performance.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Making a copy of a literary, dramatic or musical work for the purpose of research or study is deemed to be a fair use",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the commerciality of the dealing is but one of the factors to be considered and it will not necessarily be fatal to a finding of fair dealing.",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "only 10% or less of the number of pages in the edition are copied in total",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "topic": "models",
+ "title": "General-purpose AI models",
+ "blurb": "When a company answers for the model itself, and not only for the product built on it.",
+ "questions": [
+  {
+   "id": "euai-models-01",
+   "pre": "A Singapore company takes another developer's general-purpose AI model, which poses no systemic risk. It trains the model further and offers the new version to customers in the EU. The extra training uses computing power equal to",
+   "a": "5% of the original training",
+   "b": "40% of the original training",
+   "post": ". Does the company answer for the new version as its provider?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Past a quarter of the original computing power, the law presumes a systemic risk.",
+     "right": false,
+     "why_not": "The presumption of systemic risk uses another measure, not a quarter of the original training."
+    },
+    {
+     "text": "At 40%, most of the new version's answers come from the company's own data and not from the original.",
+     "right": false,
+     "why_not": "The guidelines do not look at where answers come from. They use training compute as an indicator."
+    },
+    {
+     "text": "The Commission's rough line is one third of the computing power used to train the original.",
+     "right": true
+    }
+   ],
+   "advice_a": "Probably not as provider of the model. The guidelines' test is indicative, so confirm that the model's abilities have not changed significantly. The company may still have duties for a system built on it.",
+   "advice_b": "Assume so. Prepare documentation, a copyright policy and a summary of training content for the changes made, and appoint a representative in the EU. Take EU advice.",
+   "law": "The Commission's guidelines treat a modifier as provider only if the change in generality, capabilities or systemic risk is significant. The indicative test is computing power above a third of the original training. Recital 109 limits the duties to the modification. The guidelines are not binding.",
+   "takeaway": "Heavy retraining can make you the provider of the model.",
+   "note": "At 40% of the original training, plan to answer as provider of the new version. The European Commission's rough line is one third of the computing power used to train the original ({1|Commission Guidelines on general-purpose AI models, para 60}). Your duties would then be limited to what you changed ({2}), and they would include a copyright policy and a summary of the training content ({3}). At 5%, you are probably not the provider of the model. The line is only an indication, and the guidelines are not binding, so check whether your training has significantly changed what the model can do.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Commission Guidelines on general-purpose AI models (2025), para 60",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/118340#page=20",
+     "kind": "guidelines"
+    },
+    {
+     "label": "AI Act recital 109",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#rct_109",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 53(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_53",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E113",
+    "E115",
+    "E108",
+    "E114",
+    "E109",
+    "E107",
+    "E111",
+    "E124"
+   ],
+   "support": [
+    {
+     "quote": "the training compute used for the modification is greater than a third of the training compute of the original model",
+     "from": "guidelines_gpai.txt"
+    },
+    {
+     "quote": "only if the modification leads to a significant change in the model’s generality, capabilities, or systemic risk",
+     "from": "guidelines_gpai.txt"
+    },
+    {
+     "quote": "In the case of a modification or fine-tuning of a model, the obligations for providers of general-purpose AI models should be limited to that modification or fine-tuning",
+     "from": "ai_act_oj_2024_1689.txt"
+    },
+    {
+     "quote": "put in place a policy to comply with Union law on copyright and related rights",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "draw up and make publicly available a sufficiently detailed summary about the content used for training of the general-purpose AI model",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-models-02",
+   "pre": "A Singapore research company releases a general-purpose AI model in the EU and earns no money from it. Its weights, architecture and usage information are public. It poses no systemic risk. The licence lets people use, change and share it",
+   "a": "for any purpose",
+   "b": "for non-commercial purposes only",
+   "post": ". Is the company excused from keeping the technical documentation?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A licence limited to non-commercial use is not an open-source licence, in the Commission's view.",
+     "right": true
+    },
+    {
+     "text": "A model for non-commercial use is a research project, and research models carry extra paperwork.",
+     "right": false,
+     "why_not": "The Act has no such rule. The licence misses the conditions of the exception."
+    },
+    {
+     "text": "A limit on commercial use cannot be enforced, so the model will end up in products anyway.",
+     "right": false,
+     "why_not": "Enforcement is not the test. The question is what the licence allows."
+    }
+   ],
+   "advice_a": "Yes, and from the need for an EU representative. It must still have a copyright policy and publish a summary of the training content. Recheck if it starts to earn money from the model, or if the model poses systemic risk.",
+   "advice_b": "No. Prepare the documentation, and appoint a representative in the EU, or change the licence so that it meets the conditions. Take EU advice before relying on the exception.",
+   "law": "Article 53(2) lifts the documentation duties where a free and open-source licence allows access, use, modification and distribution, and the weights, architecture and usage information are public, unless there is systemic risk. The Commission's view is that monetised models, and licences limited to non-commercial or research use, do not qualify.",
+   "takeaway": "Free to download is not the same as open source.",
+   "note": "If your licence limits the model to non-commercial use, do not count on the open-source exception. The exception needs a licence that lets people use, change and share the model ({1}). The European Commission says that a limit to non-commercial use fails that test ({2|Commission Guidelines on general-purpose AI models, para 80}). You would then need the technical documentation and an EU representative ({3}). If the licence allows any purpose, you are excused from both ({1}, {4}). The Commission adds that you must not earn money from the model. Either way, you still need a copyright policy and a public training summary.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 53(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_53",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on general-purpose AI models (2025), para 80",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/118340#page=24",
+     "kind": "guidelines"
+    },
+    {
+     "label": "AI Act art 54(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_54",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 54(6)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_54",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E110",
+    "E116",
+    "E111",
+    "E112",
+    "E162",
+    "E118",
+    "E117",
+    "E107",
+    "E108",
+    "E109"
+   ],
+   "support": [
+    {
+     "quote": "The obligations set out in paragraph 1, points (a) and (b), shall not apply to providers of AI models that are released under a free and open-source licence that allows for the access, usage, modification, and distribution of the model",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "limitations to non-commercial or research-only use",
+     "from": "guidelines_gpai.txt"
+    },
+    {
+     "quote": "Prior to placing a general-purpose AI model on the Union market, providers established in third countries shall, by written mandate, appoint an authorised representative which is established in the Union.",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "The obligation set out in this Article shall not apply to providers of general-purpose AI models that are released under a free and open-source licence",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "no monetary compensation should be required in exchange for access, use",
+     "from": "guidelines_gpai.txt"
+    },
+    {
+     "quote": "are not exempted from the obligation laid down in Article 53(1), point (c), AI Act to put in place a policy to comply with Union copyright law",
+     "from": "guidelines_gpai.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-models-03",
+   "pre": "A Singapore company launches a new general-purpose AI model in the EU. The model poses no systemic risk. The company offers it",
+   "a": "under an open-source licence, with public weights",
+   "b": "as a paid service, with secret weights",
+   "post": ". Does it need an EU copyright policy and a public summary of its training content?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The open-source exception is only for universities and other non-profit bodies.",
+     "right": false,
+     "why_not": "What counts is the licence and what is made public, not who releases the model."
+    },
+    {
+     "text": "The open-source exception does not extend to the copyright policy or the training summary.",
+     "right": true
+    },
+    {
+     "text": "Copyright owners in the EU have to approve every model before release, open or closed.",
+     "right": false,
+     "why_not": "The Act does not require their approval. It requires a policy to comply with EU copyright law."
+    }
+   ],
+   "advice_a": "Yes to both, before the model is placed on the EU market. Openness can excuse a company from technical documentation and from appointing a representative, but not from these two.",
+   "advice_b": null,
+   "law": "Article 53(1)(c) and (d) require a policy to comply with Union copyright law and a public summary of the training content. The open-source exception in article 53(2) covers only points (a) and (b). These duties have applied to new models since 2 August 2025.",
+   "takeaway": "Open source or not, you need a copyright policy and a training summary.",
+   "note": "Yes, prepare both before you launch the model in the EU. Every provider of a general-purpose AI model needs a policy to comply with EU copyright law ({1}), and must publish a sufficiently detailed summary of what the model was trained on ({2}). Releasing the model as open source can excuse you from the technical documentation and from having an EU representative, but not from these two duties ({3}). Start with the training records, because the summary is hard to write after the event. These duties have applied to new models since 2 August 2025, so there is no later date to wait for.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 53(1)(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_53",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 53(1)(d)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_53",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act arts 53(2) and 54(6)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_53",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E108",
+    "E109",
+    "E110",
+    "E112",
+    "E118",
+    "E127",
+    "E111"
+   ],
+   "support": [
+    {
+     "quote": "put in place a policy to comply with Union law on copyright and related rights",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "draw up and make publicly available a sufficiently detailed summary about the content used for training of the general-purpose AI model",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "The obligations set out in paragraph 1, points (a) and (b), shall not apply to providers of AI models that are released under a free and open-source licence that allows for the access, usage, modification, and distribution of the model",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "The obligation set out in this Article shall not apply to providers of general-purpose AI models that are released under a free and open-source licence",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "are not exempted from the obligation laid down in Article 53(1), point (c), AI Act to put in place a policy to comply with Union copyright law",
+     "from": "guidelines_gpai.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-models-04",
+   "pre": "A Singapore laboratory supplies its general-purpose AI model to a local app company, and to no one else. The app company builds the model into an app and sells the app in the EU. The laboratory's licence",
+   "a": "clearly excludes any use in the EU",
+   "b": "says nothing about where it can be used",
+   "post": ". Does the laboratory answer for the model in the EU?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A sale in breach of the licence is unlawful, and unlawful sales do not count under the Act.",
+     "right": false,
+     "why_not": "The app is still on the EU market. The question is who answers for the model inside it."
+    },
+    {
+     "text": "Without a limit, a licence is presumed to be worldwide, and a worldwide licensor is an importer.",
+     "right": false,
+     "why_not": "An importer deals with AI systems and must be in the EU. The issue here is who provides the model."
+    },
+    {
+     "text": "In the Commission's view, a clear exclusion of the EU moves the model duties to the app company.",
+     "right": true
+    }
+   ],
+   "advice_a": "Probably not. The Commission would treat the app company as the model's provider. Check that the exclusion is clear and unequivocal, and act if the laboratory learns of sales in the EU.",
+   "advice_b": "Assume so. Either prepare to meet the duties for model providers, or agree a clear exclusion of the EU now. Take EU advice on the app already on sale.",
+   "law": "The Commission's guidelines treat a model as placed on the EU market once a system containing it is. The original developer is then the model's provider, unless it has clearly and unequivocally excluded distribution and use in the EU. In that case, the company that built it in is. The guidelines are not binding.",
+   "takeaway": "If you do not want your model used in the EU, say so clearly.",
+   "note": "If your licence is silent, assume that you answer for the model once the app is sold in the EU. That is the European Commission's reading, even though you supplied the model only in Singapore ({1|Commission Guidelines on general-purpose AI models, para 56}). If your licence clearly excludes the EU, the Commission would look to the app company instead. The Act itself does not spell this out, and the guidelines are not binding ({2|para 9}), so the point is not settled. The prudent course is to put a clear exclusion in the licence, or to prepare for the model duties, and to take EU advice.",
+   "position": "cautious",
+   "open_note": "The Act does not say who provides a model that was supplied outside the EU and then reached it inside someone else's product. The Commission's guidelines fill the gap, but they are not binding.",
+   "cites": [
+    {
+     "label": "Commission Guidelines on general-purpose AI models (2025), para 56",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/118340#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Commission Guidelines on general-purpose AI models (2025), para 9",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/118340#page=5",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E119",
+    "E124",
+    "E120",
+    "E001",
+    "E121"
+   ],
+   "support": [
+    {
+     "quote": "unless the upstream actor has excluded, in a clear and unequivocal way, the distribution and use of the model on the Union market",
+     "from": "guidelines_gpai.txt"
+    },
+    {
+     "quote": "should be considered the provider of the model.",
+     "from": "guidelines_gpai.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-models-05",
+   "pre": "A Singapore start-up sells a recipe app in the EU under its own name. The app is built on another developer's general-purpose AI model, which is already on the EU market. The start-up has not changed the model. It",
+   "a": "reaches the model through the developer's online service",
+   "b": "runs a copy of the model on its own servers",
+   "post": ". Does it take on the duties of a model provider?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Building an unchanged model into an app makes it provider of the app's AI system, not of the model.",
+     "right": true
+    },
+    {
+     "text": "Duties for models fall only on developers that are established in the EU.",
+     "right": false,
+     "why_not": "They also cover developers outside the EU that place a model on the EU market."
+    },
+    {
+     "text": "Small companies are exempt from the rules on models until their product has many users.",
+     "right": false,
+     "why_not": "There is no such exemption. The start-up is outside because it does not provide the model."
+    }
+   ],
+   "advice_a": "No, not on these facts. It should look at its duties for the app instead, such as an AI notice if the app chats with users. Look again if it retrains the model heavily.",
+   "advice_b": null,
+   "law": "Article 53 places the model duties on providers of general-purpose AI models. The Commission's view is that a company that builds a model already on the EU market into its own AI system may be the provider of that system. It also says that a modifier becomes a model provider only after a significant change.",
+   "takeaway": "Hosting a model does not make it yours.",
+   "note": "No, you do not take on the model developer's duties by building its model into your app, wherever the copy runs. The European Commission's view is that the developer who put the model on the EU market remains its provider, and that you may be the provider of the AI system in your app ({1|Commission Guidelines on general-purpose AI models, para 55}). So look at the duties for the app. If it chats with users, for example, it must tell them that they are dealing with AI unless that is obvious ({2}). Check your position on the model again if you retrain it so heavily that it changes significantly ({3|para 59}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Commission Guidelines on general-purpose AI models (2025), para 55",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/118340#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "AI Act art 50(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on general-purpose AI models (2025), para 59",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/118340#page=20",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E121",
+    "E079",
+    "E114",
+    "E001",
+    "E113"
+   ],
+   "support": [
+    {
+     "quote": "The downstream actor integrating the model into an AI system and placing the system on the Union market or putting it into service in the Union may be the provider of the system.",
+     "from": "guidelines_gpai.txt"
+    },
+    {
+     "quote": "only if the modification leads to a significant change in the model’s generality, capabilities, or systemic risk",
+     "from": "guidelines_gpai.txt"
+    },
+    {
+     "quote": "are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-models-06",
+   "pre": "A Singapore company has trained an AI model that can turn speech into written text and can do nothing else. It offers the model to developers in the EU. Compared with the Commission's guideline figure for a general-purpose model, the computing power used in training was",
+   "a": "one tenth of the figure",
+   "b": "ten times the figure",
+   "post": ". Is this a general-purpose AI model?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A model is judged by the job that its maker sells it for, whatever else it is able to do.",
+     "right": false,
+     "why_not": "The test is what the model can competently do, not only what it is sold for."
+    },
+    {
+     "text": "A model that can only do one narrow job is not general-purpose, however much computing went into it.",
+     "right": true
+    },
+    {
+     "text": "Speech models are outside the rules on general-purpose models, because those rules cover only text and images.",
+     "right": false,
+     "why_not": "The rules have no such limit. A speech model with broad abilities could qualify."
+    }
+   ],
+   "advice_a": "No. Record what the model can and cannot do, and keep the test results. Look again if a later version learns other tasks, and check the duties for any system built on it.",
+   "advice_b": null,
+   "law": "Article 3(63) defines a general-purpose AI model by its significant generality and its ability to perform a wide range of distinct tasks competently. The Commission's guidelines use computing power as an indicative test. They give a transcription model above the figure as an example of a model that is not general-purpose.",
+   "takeaway": "Ask what the model can do, not only how big it is.",
+   "note": "No, a model that only turns speech into text is not a general-purpose AI model, even if its training was far above the guideline figure. The Act asks whether a model is general enough to perform a wide range of distinct tasks well ({1}). The European Commission uses computing power as a first indication, but it gives a transcription model above the figure as an example that falls outside ({2|Commission Guidelines on general-purpose AI models, para 20}). Keep a record of what your model can do. If a later version starts to summarise or answer questions, look at this again.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 3(63)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_3",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on general-purpose AI models (2025), para 20 examples",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/118340#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E106",
+    "E123",
+    "E122",
+    "E124"
+   ],
+   "support": [
+    {
+     "quote": "that displays significant generality and is capable of competently performing a wide range of distinct tasks regardless of the way the model is placed on the market",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "if the model can only competently perform a narrow set of tasks (transcribing speech), it is not actually a general-purpose AI model",
+     "from": "guidelines_gpai.txt"
+    }
+   ]
+  }
+ ]
+}

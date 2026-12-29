@@ -1,0 +1,516 @@
+{
+ "topic": "purpose",
+ "title": "Reasons to open an NEHR record",
+ "blurb": "Treatment, hiring, insurance, statutory examinations and reports: which reasons are allowed from 4 January 2027.",
+ "questions": [
+  {
+   "id": "health-purpose-01",
+   "pre": "In March 2027 a clinic examines a crane operator for his employer. The doctor would like to check his NEHR record. The examination is for",
+   "a": "a certificate that crane safety regulations require",
+   "b": "a fitness check that only company policy requires",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Company checks need the employer's written request before the record may be opened.",
+     "right": false,
+     "why_not": "No request from the employer can authorise access for a decision about his job."
+    },
+    {
+     "text": "The crane certificate is a listed statutory examination, and the company check is not.",
+     "right": true
+    },
+    {
+     "text": "A certificate protects the public, while a company check needs the operator's consent.",
+     "right": false,
+     "why_not": "His consent would not open the record for a decision about his job."
+    }
+   ],
+   "advice_a": "The doctor may open the record, but should look only at what is relevant to the examination.",
+   "advice_b": "Do not open the record. Rely on the history, the examination and your own files.",
+   "law": "From 4 January 2027: a listed user may open a record to carry out an examination required by a law in the Third Schedule, which includes the crane operator regulations. Otherwise, access for a healthcare service may not be for an excluded purpose, such as deciding fitness for employment.",
+   "takeaway": "Ask which law requires the examination.",
+   "note": "Check whether a listed law requires the examination. The Act allows access for specified examinations ({1|Health Information Act s 19(2)(b)}), and medical certificates for crane operators are on its list ({2|the Act, Third Schedule, item 18}). So for the certificate the doctor may open his record, looking only at what the examination needs. A check that only company policy requires is different. It exists to decide whether he is fit to keep the job, which is an excluded purpose ({3|the Act s 6}), so the doctor must not open the record for it, even though he drives the same crane. These rules start on 4 January 2027, but MOH's Directive already draws the same line ({4|MOH NEHR Directive para 4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 19(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026, Third Schedule, item 18",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=Sc3-#Sc3-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 6",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Directive 2026 para 4",
+     "url": "https://isomer-user-content.by.gov.sg/377/2d3332ac-071d-42fd-82a9-5e60fcc3a624/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf#page=1",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "H023",
+    "H025",
+    "H003",
+    "H086"
+   ],
+   "support": [
+    {
+     "quote": "carrying out any specified examination of P, and any purpose relating to the carrying out of the specified examination.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Workplace Safety and Health (Operation of Cranes) Regulations 2011 (a) Medical examination of an individual for the purpose of obtaining a medical certificate",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "determining P’s suitability or eligibility for — (i) employment or appointment to office;",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Provision of Healthcare Services EXCEPT where these activities are related to insurance/employment purposes.",
+     "from": "moh_nehr_directive_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-purpose-02",
+   "pre": "In March 2027 an employer pays a clinic for a pre-employment check that only company policy requires. The applicant",
+   "a": "has refused to let the doctor open her NEHR record",
+   "b": "has signed a form agreeing to an NEHR search",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Hiring is an excluded purpose, and the applicant's consent does not change that.",
+     "right": true
+    },
+    {
+     "text": "Consent is valid only where the clinic, not the employer, asks the applicant for it.",
+     "right": false,
+     "why_not": "Who asks makes no difference. Consent is not a basis for access."
+    },
+    {
+     "text": "Consent works only if the applicant signs MOH's own form at the clinic.",
+     "right": false,
+     "why_not": "No form of consent opens the record for hiring."
+    }
+   ],
+   "advice_a": "Do not open the record. Use the applicant's own answers, your examination and your own files, and tell the employer that the NEHR was not checked.",
+   "advice_b": null,
+   "law": "From 4 January 2027: deciding fitness for employment is an excluded purpose. Consent does not permit access and is no defence. A first conviction for access for an excluded purpose carries up to $100,000, 4 years' imprisonment or both.",
+   "takeaway": "Nobody can consent to a hiring search of the NEHR.",
+   "note": "Do not open the record, even with a signed form. Deciding whether someone is fit for a job is an excluded purpose under the Act ({1|Health Information Act s 6}), and nothing in its access rules lets you in just because the person agrees ({2|the Act s 11(2)}). Consent is no defence either ({3|the Act s 38(7)}), and access for an excluded purpose carries the heavier penalties ({4|the Act s 38(5)}). Take the consent wording out of your templates, since it invites staff to do something they may not do. The offence starts on 4 January 2027. Use the applicant's own answers, your examination and your own files.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 6",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 11(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H003",
+    "H011",
+    "H042",
+    "H041"
+   ],
+   "support": [
+    {
+     "quote": "determining P’s suitability or eligibility for — (i) employment or appointment to office;",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Nothing in this Part allows a person to access, collect, disclose or use accessible health information about an individual on the basis that the individual consents or has consented",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "It is not a defence in any proceedings for an offence under subsection (4) or (5) that the accused accessed or collected accessible health information about an individual on the basis that the individual has consented",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "by accessing or collecting accessible health information about any individual for an excluded purpose shall be guilty of an offence",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-purpose-03",
+   "pre": "In March 2027 a patient sees his GP about chest pain. The GP wants to open his NEHR record so that she can",
+   "a": "decide on his treatment",
+   "b": "decide on his treatment and complete his insurance claim form",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Having one permitted reason is no defence if she also opens it for a claim.",
+     "right": true
+    },
+    {
+     "text": "Treatment is the main reason in both cases, but claims need the insurer's approval.",
+     "right": false,
+     "why_not": "No approval makes a claim a permitted reason."
+    },
+    {
+     "text": "Claims are allowed if the patient asks, but only on a separate later visit.",
+     "right": false,
+     "why_not": "Neither a request nor a later date makes a claim a permitted reason."
+    }
+   ],
+   "advice_a": "Open the record if it is needed for his care, and look only at what is relevant.",
+   "advice_b": "Do not open it for both reasons. Treat him first, opening it only if his care needs it, and complete the claim later from your own records.",
+   "law": "From 4 January 2027: treating the patient is a specified purpose. Making or processing an insurance claim is an excluded purpose. It is no defence that the record was opened for more than one purpose and one of them was permitted.",
+   "takeaway": "One good reason does not cure a bad one.",
+   "note": "Keep the claim form away from the NEHR. If the only reason is to treat his chest pain, the GP may open the record ({1|Health Information Act s 19(2)(a)}). If she opens it to treat him and also to fill in the claim, she commits an offence ({2|the Act s 38(5)}), because making an insurance claim is an excluded purpose ({3|the Act s 6(g)}) and it is no defence that one of her reasons was a good one ({4|the Act s 38(8)}). She should treat him first and complete the form separately, from the clinic's own records. This applies from 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 19(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 6(g)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(8)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H022",
+    "H041",
+    "H006",
+    "H043"
+   ],
+   "support": [
+    {
+     "quote": "the provision of a healthcare service to P (other than carrying out any specified examination of P), but not the provision of a healthcare service for an excluded purpose",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "by accessing or collecting accessible health information about any individual for an excluded purpose shall be guilty of an offence",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "making a claim on the insurance of P or any other individual, or processing a claim made on the insurance of P or any other individual",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "for more than one purpose, and any of those purposes is a specified purpose.",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-purpose-04",
+   "pre": "In March 2027 a clinic examines an older bus driver for a medical check under a driving licence rule that is on the Act's list. The examination is paid for by",
+   "a": "the driver himself",
+   "b": "his employer, a bus company",
+   "post": ". May the doctor check his NEHR record?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The licence check is a listed examination, whoever pays for it.",
+     "right": true
+    },
+    {
+     "text": "The employer's payment counts as its consent, so the doctor needs no further basis.",
+     "right": false,
+     "why_not": "Consent is not the basis. The listed examination is."
+    },
+    {
+     "text": "The access is allowed only because older drivers are a danger to the public.",
+     "right": false,
+     "why_not": "The basis is the list in the Third Schedule, not a general safety test."
+    }
+   ],
+   "advice_a": "Yes. Open what is relevant to the licence examination, and do not use the record to answer other questions from the employer.",
+   "advice_b": null,
+   "law": "From 4 January 2027: a listed user may open a record to carry out a specified examination. The exclusion for employment purposes is not attached to that ground. MOH's Directive says the same of listed examinations that relate to employment. Medical examinations under certain driving licence rules are listed.",
+   "takeaway": "A listed examination stays listed when the employer pays.",
+   "note": "The doctor may check the record, even though the bus company is paying. The medical check for his driving licence is one of the examinations on the Act's list ({1|Health Information Act, Third Schedule, item 20}), and the ground for specified examinations does not carry the exclusion for employment purposes ({2|the Act s 19(2)(b)}). MOH's Directive already says that listed examinations are covered even if they relate to employment ({3|MOH NEHR Directive para 4(b)}). Stay within the licence examination, though. If the company also wants an opinion on whether to keep him, answer that without the NEHR. The Act's rule starts on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026, Third Schedule, item 20",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=Sc3-#Sc3-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 19(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Directive 2026 para 4(b)",
+     "url": "https://isomer-user-content.by.gov.sg/377/2d3332ac-071d-42fd-82a9-5e60fcc3a624/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf#page=2",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "H026",
+    "H023",
+    "H089"
+   ],
+   "support": [
+    {
+     "quote": "Road Traffic (Motor Vehicles, Driving Licences) Rules (R 27) (a) Medical examination of an individual for the purposes of rule 4A(1)(a) or 5(2)(a)",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "carrying out any specified examination of P, and any purpose relating to the carrying out of the specified examination.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "For clarity, Users may access the NEHR when conducting these medical examinations even if they are related to employment or insurance purposes",
+     "from": "moh_nehr_directive_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-purpose-05",
+   "pre": "In March 2027 an insurer asks a GP about a patient's history of heart disease before it decides on cover for",
+   "a": "the patient",
+   "b": "the patient's daughter, who is not a patient",
+   "post": ". May the GP open the patient's NEHR record to answer?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The ban covers decisions to insure the patient or any other individual.",
+     "right": true
+    },
+    {
+     "text": "The ban applies only to life cover, and heart disease matters mostly for life cover.",
+     "right": false,
+     "why_not": "The ban covers insurance of every kind."
+    },
+    {
+     "text": "The ban applies only if the insurer would refuse cover because of the history.",
+     "right": false,
+     "why_not": "The ban does not depend on what the insurer decides."
+    }
+   ],
+   "advice_a": "No. Answer only from your own records, and only with the patient's consent.",
+   "advice_b": null,
+   "law": "From 4 January 2027: deciding whether to insure the patient or any other individual is an excluded purpose. MOH says that providers should answer insurers from their own medical records, after making sure that the patient has consented.",
+   "takeaway": "Insurance is off limits, whoever is being insured.",
+   "note": "Do not open the record for the insurer, whoever is to be insured. The Act excludes access to decide whether to insure the patient or any other individual ({1|Health Information Act s 6(f)}), so it makes no difference that the cover is for his daughter. If you want to help, MOH's guidance is to use your own medical records, after making sure that the patient has agreed to the sharing ({2|MOH HIA FAQs, FAQ 10}). Tell the insurer plainly that you have not checked the NEHR. The Act's rule applies from 4 January 2027, and MOH's Directive already excludes insurance purposes ({3|MOH NEHR Directive para 4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 6(f)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH HIA FAQs, FAQ 10",
+     "url": "https://isomer-user-content.by.gov.sg/377/07102790-f49d-4e08-a457-24d1fd9d5312/FAQs%20for%20Healthcare%20Providers%20on%20the%20Health%20Information%20Act%20(HIA)%20v1.2%20(27%20Aug%202026).pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MOH NEHR Directive 2026 para 4",
+     "url": "https://isomer-user-content.by.gov.sg/377/2d3332ac-071d-42fd-82a9-5e60fcc3a624/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf#page=1",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "H005",
+    "H102",
+    "H086"
+   ],
+   "support": [
+    {
+     "quote": "deciding whether to insure P or any other individual, or to continue or renew the insurance (whether on the same or different terms) of P or any other individual",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "healthcare professionals should rely on their institution’s medical records system, such as those in their Health Information Management Systems (HIMS), or information obtained from patient interactions or examinations, after ensuring that the patient has provided consent for the sharing.",
+     "from": "moh_faqs_v1_2.txt"
+    },
+    {
+     "quote": "Provision of Healthcare Services EXCEPT where these activities are related to insurance/employment purposes.",
+     "from": "moh_nehr_directive_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-purpose-06",
+   "pre": "In March 2027 a hospital doctor wants to open the NEHR records of patients in her own clinic. She needs them for",
+   "a": "their follow-up visits this week",
+   "b": "a clinical audit of the department",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An audit is not a healthcare service to the patient whose record is opened.",
+     "right": true
+    },
+    {
+     "text": "An audit is allowed for her own patients if the records are later anonymised.",
+     "right": false,
+     "why_not": "Anonymising afterwards does not make the access itself permitted."
+    },
+    {
+     "text": "An audit is allowed only once the patients have been discharged from the clinic.",
+     "right": false,
+     "why_not": "Discharge makes no difference. An audit is still not a service to the patient."
+    }
+   ],
+   "advice_a": "Open them where the visit needs it, and look only at what is relevant to each patient's care.",
+   "advice_b": "Do not open them for the audit. Use the hospital's own records.",
+   "law": "From 4 January 2027: a listed user may open a record to provide a healthcare service to that patient, or for a specified examination, and not otherwise unless the Act allows it. MOH's Directive already treats access for clinical audits without its authorisation as inappropriate.",
+   "takeaway": "Caring for the patient is a reason. Studying the department is not.",
+   "note": "Being their doctor is not enough, because the reason for opening each record matters. For follow-up visits, she may open a record to provide care to that patient ({1|Health Information Act s 19(2)(a)}). For the audit, she should not. An audit looks at how the department performs and is not a service to the patient, and from 4 January 2027 access outside the permitted purposes ({2|the Act s 38(1)}) is an offence ({3|the Act s 38(4)}). MOH's Directive already treats audits as inappropriate unless MOH has authorised them ({4|MOH NEHR Directive para 7(b)}). Run the audit on the hospital's own records instead.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 19(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(4)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Directive 2026 para 7(b)",
+     "url": "https://isomer-user-content.by.gov.sg/377/2d3332ac-071d-42fd-82a9-5e60fcc3a624/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf#page=2",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "H022",
+    "H039",
+    "H040",
+    "H088"
+   ],
+   "support": [
+    {
+     "quote": "the provision of a healthcare service to P (other than carrying out any specified examination of P), but not the provision of a healthcare service for an excluded purpose",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "must not access or collect accessible health information about any individual except for a specified purpose, or as otherwise required or permitted under this Act.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both, unless paragraph (b) applies",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "research, clinical audits, teaching or training purposes, which have not been authorised by MOH.",
+     "from": "moh_nehr_directive_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-purpose-07",
+   "pre": "In March 2027 a patient asks his GP for a report saying that he is fit for a school climbing trip. The GP wants to check his NEHR record",
+   "a": "while examining him, to assess his asthma",
+   "b": "a week later, while drafting the report",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The report goes to the school, so opening the record to write it needs his written consent.",
+     "right": false,
+     "why_not": "Consent does not open the record for writing a report."
+    },
+    {
+     "text": "School trips are an excluded purpose unless the examination happens on the same day.",
+     "right": false,
+     "why_not": "School trips are not an excluded purpose, and there is no same-day rule."
+    },
+    {
+     "text": "MOH accepts access for the examination itself, but not for writing up the report.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead if the assessment needs it. Check anything relevant with him, note it in your own records and write the report from those.",
+   "advice_b": "Do not open it. Write the report from your own records, and see him again if they are not enough.",
+   "law": "From 4 January 2027: a listed user may open a record to provide a healthcare service that is not for an excluded purpose. MOH's guidelines treat a medical assessment as such a service, but say that access is not allowed for writing medical reports, which should be based on the provider's own records.",
+   "takeaway": "Examine with the NEHR if needed. Write from your own file.",
+   "note": "Time the check to the examination, not to the paperwork. While you are assessing his asthma, you may open the record if you need it, because you are providing a healthcare service to him ({1|Health Information Act s 19(2)(a)}). Check what is relevant with him and note it in your own records, which MOH's guidelines accept ({2|MOH NEHR Guidelines section 4.4.2}). If you are only drafting the report a week later, do not open the record. MOH's position is that writing a report is a separate activity and should rest on your own records ({3|MOH NEHR Guidelines section 4.2.3}). If those fall short, see him again. The Act's access rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 19(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr19-#pr19-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Guidelines section 4.4.2",
+     "url": "https://isomer-user-content.by.gov.sg/377/ab4fb3e5-3a76-427c-97db-6a2e1e784ab7/Guidelines_on_Appropriate_Contribution__Use_and_Access_to_National_Electronic_Health_Record__NEH.pdf#page=15",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MOH NEHR Guidelines section 4.2.3",
+     "url": "https://isomer-user-content.by.gov.sg/377/ab4fb3e5-3a76-427c-97db-6a2e1e784ab7/Guidelines_on_Appropriate_Contribution__Use_and_Access_to_National_Electronic_Health_Record__NEH.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H022",
+    "H091",
+    "H090"
+   ],
+   "support": [
+    {
+     "quote": "the provision of a healthcare service to P (other than carrying out any specified examination of P), but not the provision of a healthcare service for an excluded purpose",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "this may include documenting any clinically relevant NEHR information which has been collected and validated with the patient during the consultation",
+     "from": "moh_nehr_guidelines_mar2026.txt"
+    },
+    {
+     "quote": "NEHR access is not allowed for medical report writing purposes. Medical reports should be based on information available in the healthcare provider’s own medical records.",
+     "from": "moh_nehr_guidelines_mar2026.txt"
+    }
+   ]
+  }
+ ]
+}

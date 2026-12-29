@@ -1,0 +1,430 @@
+{
+ "topic": "high",
+ "title": "High-risk or not",
+ "blurb": "Set in 2028, once these rules apply: how to tell which systems they cover.",
+ "questions": [
+  {
+   "id": "euai-high-01",
+   "pre": "It is 2028. A Singapore software company is launching an AI tool for the hiring teams of EU employers. The tool",
+   "a": "sorts files by type and spots duplicate applications",
+   "b": "ranks applicants by how well they fit the job",
+   "post": ". Is it a high-risk system?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Ranking gives each person a score, and scoring people is a banned practice.",
+     "right": false,
+     "why_not": "The ban on social scoring is narrower. Tools that evaluate candidates are listed as high-risk."
+    },
+    {
+     "text": "Sorting files is a narrow procedural task, while ranking evaluates the applicants themselves.",
+     "right": true
+    },
+    {
+     "text": "Ranking replaces the hiring manager, and only tools that replace a human are high-risk.",
+     "right": false,
+     "why_not": "A tool can be high-risk even if a human makes the final decision."
+    }
+   ],
+   "advice_a": "Probably not. Check that it poses no significant risk and does not profile applicants. Document the assessment, register the system before sale, and confirm with EU counsel.",
+   "advice_b": "Yes. Plan for the provider's full duties before it is sold in the EU, starting with the conformity assessment. Take EU advice.",
+   "law": "Annex III lists systems intended to filter applications and evaluate candidates. Article 6(3) takes a listed system out if it poses no significant risk of harm and meets a condition, such as doing a narrow procedural task. A system that profiles people never qualifies.",
+   "takeaway": "Sorting files may be exempt. Ranking people is not.",
+   "note": "If your tool ranks applicants, treat it as high-risk and plan the full compliance work before you sell it in the EU. Tools that evaluate candidates are on the Act's list ({1}). If it only sorts files and spots duplicates, it may be exempt, because that is a narrow procedural task ({2}). The Act's recitals give both of those as examples ({3}). The exemption also needs there to be no significant risk to people and no profiling of applicants. Write that assessment down before sale, register the system, and have EU counsel confirm it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act Annex III point 4(a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#anx_III",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 6(3)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_6",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act recital 53",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#rct_53",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E061",
+    "E064",
+    "E066",
+    "E063",
+    "E065",
+    "E060",
+    "E067",
+    "E068",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "where it does not pose a significant risk of harm to the health, safety or fundamental rights of natural persons, including by not materially influencing the outcome of decision making",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "the AI system is intended to perform a narrow procedural task",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "an AI system that classifies incoming documents into categories or an AI system that is used to detect duplicates among a large number of applications",
+     "from": "ai_act_oj_2024_1689.txt"
+    },
+    {
+     "quote": "shall always be considered to be high-risk where the AI system performs profiling of natural persons",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-high-02",
+   "pre": "It is 2028. A Singapore recruitment firm is launching an AI tool for employers in Germany. The tool builds a profile of each job applicant and ranks them all. The lowest-ranked applicants are",
+   "a": "rejected by a manager who has seen the ranking",
+   "b": "rejected by the tool without human review",
+   "post": ". Is the tool a high-risk system?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A manager who sees a ranking will always follow it, so the tool decides either way.",
+     "right": false,
+     "why_not": "The answer does not rest on that. Profiling by a listed tool settles it."
+    },
+    {
+     "text": "Every AI tool that an employer uses is high-risk, because the Act treats workers as vulnerable people.",
+     "right": false,
+     "why_not": "Only listed uses count, and some listed tools can be exempt."
+    },
+    {
+     "text": "A hiring tool that profiles people is always high-risk, whoever takes the final decision.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Treat it as high-risk either way, and meet the provider's duties before sale. Build it so that a trained person can oversee and overrule it. A manager's decision does not take it off the list.",
+   "advice_b": null,
+   "law": "Annex III lists systems intended to evaluate candidates. Article 6(3) exempts some that pose no significant risk and meet a set condition, but a listed system is always high-risk where it profiles natural persons. Deployers must assign human oversight to competent people under article 26(2).",
+   "takeaway": "A human at the end does not take a profiling tool off the list.",
+   "note": "Yes, your tool is high-risk, even if a manager makes every final decision. Tools that evaluate job applicants are on the Act's list ({1}). There is an exemption for some listed tools, but it is never open to one that profiles people, and yours does ({2}). Human review still matters. Your customers must put trained and competent people in charge of overseeing the system ({3}). So do not sell it to run with no one overseeing it. Human oversight comes with a high-risk tool, and is not a way out of the category.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act Annex III point 4(a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#anx_III",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 6(3)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_6",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 26(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_26",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E061",
+    "E065",
+    "E070",
+    "E071",
+    "E060",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "shall always be considered to be high-risk where the AI system performs profiling of natural persons",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Deployers shall assign human oversight to natural persons who have the necessary competence, training and authority, as well as the necessary support.",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-high-03",
+   "pre": "It is 2028. A Singapore company is about to sell EU employers an AI tool that falls within the Act's list of high-risk uses. Its written assessment concludes that the tool is",
+   "a": "high-risk",
+   "b": "exempt, because its task is narrow and procedural",
+   "post": ". Does it have to register the tool in the EU database first?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A provider that relies on the exemption still has to register itself and the system.",
+     "right": true
+    },
+    {
+     "text": "Every AI system sold in the EU goes into the database, whatever it does.",
+     "right": false,
+     "why_not": "The duty covers listed uses, including listed systems that the provider considers exempt."
+    },
+    {
+     "text": "An exemption takes effect only once the EU authority has read the registration and approved it.",
+     "right": false,
+     "why_not": "The provider makes and documents its own assessment. The Act does not require prior approval."
+    }
+   ],
+   "advice_a": "Yes. Register the company and the tool before the tool is placed on the EU market. If it relies on the exemption, keep the written assessment ready for the authorities as well.",
+   "advice_b": null,
+   "law": "Article 49(1) requires providers to register Annex III high-risk systems, with an exception for critical infrastructure. Article 49(2) requires registration too where the provider has concluded under article 6(3) that a listed system is not high-risk. Article 6(4) requires that assessment to be documented before the system is marketed.",
+   "takeaway": "Exempt from the high-risk rules does not mean exempt from the register.",
+   "note": "Yes, register your company and the tool in the EU database before you sell it, whichever conclusion you reached. A high-risk system on this list has to be registered ({1}). So does a listed system that you have assessed as exempt ({2}). The exemption relieves you of the high-risk requirements, but not of this step. You must also write down your assessment before the tool goes on the market ({3}). Your reasons can be examined later, so have EU counsel test them first, above all the claim that the task is narrow.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 49(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_49",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 49(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_49",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 6(4)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_6",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E069",
+    "E068",
+    "E067",
+    "E063",
+    "E064",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "the provider or, where applicable, the authorised representative shall register themselves and their system in the EU database referred to in Article 71",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "for which the provider has concluded that it is not high-risk according to Article 6(3), that provider or, where applicable, the authorised representative shall register themselves and that system in the EU database",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "shall document its assessment before that system is placed on the market or put into service",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-high-04",
+   "pre": "It is 2028. A Singapore company supplies a face recognition system to the owner of an office tower in Amsterdam. Its only purpose is to",
+   "a": "check that a worker matches her own staff card",
+   "b": "pick out people in the lobby from a watchlist",
+   "post": ". Does the system fall under the high-risk rules?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The lobby is open to the public, and face recognition in public places is banned outright.",
+     "right": false,
+     "why_not": "The Act's ban on real-time use in public places concerns law enforcement."
+    },
+    {
+     "text": "Confirming who someone claims to be is left off the list. Finding people in a crowd is on it.",
+     "right": true
+    },
+    {
+     "text": "A worker consents by using her card, and consent takes a system off the list.",
+     "right": false,
+     "why_not": "Consent plays no part in the list. The purpose of the system does."
+    }
+   ],
+   "advice_a": "Not as remote biometric identification, because its sole purpose is to verify one person's identity. Keep it to that purpose, and take Dutch advice on data protection.",
+   "advice_b": "Yes, treat it as high-risk, and only if EU and Dutch law allow it at all. Do not supply it until local counsel has confirmed that.",
+   "law": "Annex III point 1(a) lists remote biometric identification systems, so far as their use is permitted by law. It leaves out systems whose sole purpose is to confirm that a person is who they claim to be. Remote identification works without the person's active involvement, typically at a distance, against a database.",
+   "takeaway": "Checking one face against one card is not the same as searching a crowd.",
+   "note": "A system that only checks a worker's face against her own staff card stays off this part of the high-risk list. The list leaves out systems whose sole purpose is to confirm that people are who they claim to be ({1}). Picking people out of a lobby against a watchlist is different. That identifies people at a distance without their taking part ({2}), so treat it as high-risk, and first confirm that EU and Dutch law allow it at all. Write the single purpose into the contract, so that a door check does not turn into a search tool.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act Annex III point 1(a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#anx_III",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 3(41)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_3",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E072",
+    "E073",
+    "E156",
+    "E060",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "This shall not include AI systems intended to be used for biometric verification the sole purpose of which is to confirm that a specific natural person is the person he or she claims to be",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "for the purpose of identifying natural persons, without their active involvement, typically at a distance through the comparison of a person’s biometric data with the biometric data contained in a reference database",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-high-05",
+   "pre": "It is late 2028. A Singapore company makes lifts for the EU, and they need a third-party conformity assessment. It is adding an AI system to a new model. The system's only job is to",
+   "a": "cut waiting times by predicting demand",
+   "b": "stop the doors from closing on a person",
+   "post": ". Is the AI system high-risk?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Door control is on the list of high-risk uses in Annex III, and predicting passenger demand is not on it.",
+     "right": false,
+     "why_not": "Lifts come in through the product rules in Annex I, not the list of uses in Annex III."
+    },
+    {
+     "text": "Only AI that controls moving parts is covered by the EU's rules on lifts.",
+     "right": false,
+     "why_not": "The test is whether the AI system is a safety component of a regulated product."
+    },
+    {
+     "text": "A system whose failure would endanger people is a safety component, and door protection is one.",
+     "right": true
+    }
+   ],
+   "advice_a": "Probably not. It serves efficiency only. Confirm and record that a failure could not endanger anyone, for example by affecting the lift's safe movement.",
+   "advice_b": "Yes. Deal with the AI requirements as part of bringing the lift to market, and speak early to the body that assesses the lift. Take EU advice.",
+   "law": "Under article 6(1), an AI system is high-risk if it is a safety component of a product under the laws in Annex I, such as lifts, and the product needs third-party assessment. Systems used solely for efficiency or convenience are not safety components, but systems whose failure would endanger health and safety are.",
+   "takeaway": "Ask what happens to people if the AI fails.",
+   "note": "Ask what happens if the AI fails. If it stops the doors from closing on a person, a failure could injure someone, and the Act treats such a system as a safety component ({1}). As your lifts also need a third-party assessment, that makes the system high-risk ({2}). If it only predicts demand to cut waiting times, it is there for efficiency, and the Act leaves such systems out ({3}). Record why a failure could not put anyone at risk. These rules have applied to AI in products such as lifts since 2 August 2028 ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 6(1b)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_6",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 6(1)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_6",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 6(1a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_6",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 113(c)(ii)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_113",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E077",
+    "E074",
+    "E076",
+    "E129",
+    "E075",
+    "E078"
+   ],
+   "support": [
+    {
+     "quote": "AI systems the failure or malfunctioning of which would endanger health and safety shall qualify as safety components",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "the AI system is intended to be used as a safety component of a product, or the AI system is itself a product, covered by the Union harmonisation legislation listed in Annex I",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "AI systems that are solely used for non-safety related aspects of user assistance, performance optimisation, service efficiency, automation or convenience or quality control shall not qualify as safety components",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "is required to undergo a third-party conformity assessment, with a view to the placing on the market or the putting into service of that product",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-high-06",
+   "pre": "It is 2028. A Singapore company is launching an AI skills test for businesses in the EU. Its brochure promotes the test as a way to choose whom to hire. Its contract",
+   "a": "says that the test is not meant for hiring",
+   "b": "does not mention hiring",
+   "post": ". Should it treat the test as a high-risk hiring tool?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Intended purpose is also read from sales material, and the brochure sells the test for hiring.",
+     "right": true
+    },
+    {
+     "text": "EU law never lets a supplier limit the use of a product by contract.",
+     "right": false,
+     "why_not": "A supplier can limit the intended use. It cannot do so while its own marketing says the opposite."
+    },
+    {
+     "text": "Any test that a customer could use for hiring is high-risk, whatever its maker says.",
+     "right": false,
+     "why_not": "The list turns on intended purpose, not on every possible use."
+    }
+   ],
+   "advice_a": "Yes. Either meet the high-risk rules, or stop selling the test for hiring. That means changing the brochure, website, sales talks and instructions, as well as the contract.",
+   "advice_b": null,
+   "law": "Annex III lists systems intended to be used for recruitment and to evaluate candidates. Article 3(12) defines intended purpose by the use the provider specifies, including in instructions, promotional or sales materials and statements, and technical documentation.",
+   "takeaway": "Your brochure can make a system high-risk.",
+   "note": "Treat the test as a high-risk hiring tool while your brochure says what it says. The high-risk list covers systems intended for choosing and evaluating job candidates ({1}). What a system is intended for is read from your sales materials and statements, as well as from the instructions ({2}). A line in the contract that says the opposite is unlikely to undo your own marketing. You have two clean choices. Meet the high-risk rules, or take hiring out of everything that you say about the product, and train your sales team to do the same.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act Annex III point 4(a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#anx_III",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 3(12)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_3",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E061",
+    "E023",
+    "E060",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "as specified in the information supplied by the provider in the instructions for use, promotional or sales materials and statements, as well as in the technical documentation",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  }
+ ]
+}

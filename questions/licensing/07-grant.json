@@ -1,0 +1,538 @@
+{
+ "topic": "grant",
+ "title": "Who holds what licence",
+ "blurb": "Exclusive or not, signed or not, registered or not, and who can sue.",
+ "questions": [
+  {
+   "id": "licensing-grant-01",
+   "pre": "Over lunch, an illustrator agreed that Blossom Toys may print her drawings on its lunch boxes for three years at an agreed royalty. She owns the copyright. Nothing has been written down. The licence they agreed was",
+   "a": "non-exclusive",
+   "b": "exclusive",
+   "post": ". Blossom wants to know if it can rely on it.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Writing is needed only where a royalty is paid, and exclusive licences always carry one.",
+     "right": false,
+     "why_not": "The test is whether the licence is exclusive, not whether a royalty is paid."
+    },
+    {
+     "text": "The law requires signed writing for one kind of copyright licence but not the other.",
+     "right": true
+    },
+    {
+     "text": "Exclusive licences of drawings must be registered before anyone can rely on them.",
+     "right": false,
+     "why_not": "No registration is required. An exclusive copyright licence must be in writing and signed."
+    }
+   ],
+   "advice_a": "You can start. Confirm the terms with her by email so that there is a record of what was agreed.",
+   "advice_b": "Have her sign a written exclusive licence before you rely on being the only licensee.",
+   "law": "A copyright licence is permission and need not be in writing or signed. An exclusive licence of copyright is valid only if it is in writing and signed by or on behalf of the owner.",
+   "takeaway": "If you are paying for exclusivity, get it signed.",
+   "note": "You can rely on a spoken agreement for a non-exclusive licence, but not for an exclusive one. A copyright licence is permission, and it does not have to be in writing or signed ({1}). So if she agreed to a non-exclusive licence, go ahead, and send her an email that records the three years and the royalty. An exclusive licence is valid only if it is in writing and signed by the owner or on her behalf ({2}). If that is what you agreed, have her sign a document before you rely on being the only one allowed to use the drawings.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Beauty Nation [2026] SGHC 77 [40]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 142",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr142-#pr142-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z057",
+    "Z017"
+   ],
+   "support": [
+    {
+     "quote": "There is no requirement that a licence, to have legal effect, must be in writing or signed by the copyright owner.",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "An exclusive licence of a copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the owner or prospective owner of the copyright.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-grant-02",
+   "pre": "At a meeting last year, the owner of a food brand agreed, for a fee, that Fennel Foods could use some of the brand's material on its packaging for three years. Nothing was written. The owner is now selling its rights to a buyer that knows this. The material is",
+   "a": "recipe photographs in which the owner holds copyright",
+   "b": "a trade mark that the owner has registered",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A buyer of copyright takes over the seller's promises, but a buyer of a trade mark never does.",
+     "right": false,
+     "why_not": "A proper trade mark licence can bind a buyer. The gap here is the missing signed document."
+    },
+    {
+     "text": "An unwritten copyright licence can bind a buyer, but a trade mark licence needs signed writing.",
+     "right": true
+    },
+    {
+     "text": "Permission to use a trade mark can last for one year at most unless it is renewed.",
+     "right": false,
+     "why_not": "There is no such limit. The problem is that nothing was written and signed."
+    }
+   ],
+   "advice_a": "Carry on using the photographs. Send the owner and the buyer a written record of the permission, and keep proof that the buyer knew of it.",
+   "advice_b": "Get a written licence signed by or on behalf of the owner before the sale completes. Do not rely on the spoken permission against the buyer.",
+   "law": "A copyright licence that is not exclusive need not be written, and it binds later owners, except a good faith buyer for value without notice. A licence to use a registered trade mark is not effective unless it is in writing and signed by or on behalf of the grantor.",
+   "takeaway": "Each kind of right has its own rules on form.",
+   "note": "Get a signed licence before the sale completes if you are using the trade mark. A licence to use a registered trade mark is not effective unless it is in writing and signed by or for the person granting it ({1}), so do not rely on the spoken permission against the buyer. The photographs are different. A copyright licence that is not exclusive need not be in writing ({2}). It also binds the next owner, except one who bought in good faith without notice of it ({3}), and this buyer knows. Carry on with those, and send both sides a written record now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Trade Marks Act 1998 s 42(3)",
+     "url": "https://sso.agc.gov.sg/Act/TMA1998?ProvIds=pr42-#pr42-",
+     "kind": "act"
+    },
+    {
+     "label": "Beauty Nation [2026] SGHC 77 [40]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 143",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr143-#pr143-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z035",
+    "Z057",
+    "Z018"
+   ],
+   "support": [
+    {
+     "quote": "A licence is not effective unless it is in writing signed by or on behalf of the grantor.",
+     "from": "trade_marks_act_1998.txt"
+    },
+    {
+     "quote": "There is no requirement that a licence, to have legal effect, must be in writing or signed by the copyright owner.",
+     "from": "case_2026_SGHC_77.txt"
+    },
+    {
+     "quote": "a successor in title who purchased the title in good faith for valuable consideration and without actual or constructive notice of the licence",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-grant-03",
+   "pre": "Cardamom Press holds a signed licence from an author, who owns the copyright, to print and sell her cookbook in Singapore. She has promised to appoint no other licensee here. A rival is printing copies. Under the licence, the author",
+   "a": "may also print and sell it here",
+   "b": "may not print or sell it here",
+   "post": ". Cardamom wants to sue in its own name.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The right to sue turns on whether the owner has promised to sue for you.",
+     "right": false,
+     "why_not": "It turns on whether the licence is exclusive as the statute defines it."
+    },
+    {
+     "text": "Only a licence that shuts out the owner as well gives the licensee the right to sue.",
+     "right": true
+    },
+    {
+     "text": "An owner who keeps printing has given up the right to object to other printers.",
+     "right": false,
+     "why_not": "She may still object to infringers. The question is whether the licensee may sue as well."
+    }
+   ],
+   "advice_a": "Ask the author to sue. Your licence is not exclusive as the statute defines it, so you cannot claim for infringement yourself.",
+   "advice_b": "You may sue in your own name as exclusive licensee. Keep the signed licence ready to prove it.",
+   "law": "An exclusive licence authorises the licensee, to the exclusion of any other person, to do an act the owner could otherwise do. The owner is excluded too. The owner or an exclusive licensee may sue; other licensees may not.",
+   "takeaway": "If the owner can still compete with you, you hold a sole licence.",
+   "note": "Check whether the author may still print and sell the book here. If she may not, you hold an exclusive licence to do so, because it shuts out everyone, including the owner ({1}). An exclusive licensee may sue for infringement ({2}), so you can act in your own name. If she kept that right, yours is what is often called a sole licence, whatever else she promised you. A licensee who is not an exclusive licensee under the statute has no right of action for infringement ({3|[48]}). In that case, ask the author to sue, and consider asking her to grant a true exclusive licence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Alliance Entertainment [2007] SGHC 43 [11]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_43",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 153(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr153-#pr153-",
+     "kind": "act"
+    },
+    {
+     "label": "Alliance Entertainment [2007] SGHC 43 [48]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_43",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z067",
+    "Z020",
+    "Z068",
+    "Z006",
+    "Z008"
+   ],
+   "support": [
+    {
+     "quote": "An exclusive licensee takes his rights to the exclusion of all others including the owner of copyright.",
+     "from": "case_2007_SGHC_43.txt"
+    },
+    {
+     "quote": "the copyright owner; or (b) if an exclusive licence of the copyright is in force at the time of the infringement — the exclusive licensee.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "there is nothing in the statute to suggest that a party that is not an exclusive licensee nonetheless has any right of action.",
+     "from": "case_2007_SGHC_43.txt"
+    },
+    {
+     "quote": "authorising the licensee, to the exclusion of any other person, to do an act that, by virtue of this Act, the owner of the copyright would, but for the licence, have the exclusive right to do.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(a) to make a copy of the work; (b) to publish the work if the work is unpublished; (c) to perform the work in public; (d) to communicate the work to the public; (e) to make an adaptation of the work;",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-grant-04",
+   "pre": "A film studio gave Nutmeg Films a signed exclusive licence to show its film in Singapore. Nutmeg then gave Clove Cinemas a signed sub-licence to do the same. Clove wants to sue a pirate for copyright infringement in its own name. Its document is called",
+   "a": "“Exclusive Sub-Licence Agreement”",
+   "b": "“Sub-Licence Agreement”",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The statute asks who granted the licence, and Clove's did not come from the owner.",
+     "right": true
+    },
+    {
+     "text": "A sub-licence is never valid, so Clove has no rights against anyone.",
+     "right": false,
+     "why_not": "It may well be valid between Clove and Nutmeg. What it lacks is the right to sue infringers."
+    },
+    {
+     "text": "Cinemas show films in public, and only a film's distributor can object to that.",
+     "right": false,
+     "why_not": "Showing the film is within the studio's copyright. The issue is Clove's standing."
+    }
+   ],
+   "advice_a": "Do not sue in your own name. Ask the studio or Nutmeg to bring the claim, and check what your contract obliges Nutmeg to do about infringers.",
+   "advice_b": null,
+   "law": "An exclusive licence under the Copyright Act must be granted by the owner or prospective owner. The High Court has said that a statutory exclusive licensee cannot grant a statutory exclusive licence by sub-licence. Other licensees have no right to sue infringers.",
+   "takeaway": "Exclusive or not, a sub-licence does not come from the owner.",
+   "note": "Leave the claim to the studio or to Nutmeg, whatever your document is called. Only the owner or an exclusive licensee may sue for infringement ({1}), and the exclusive licence must have been granted by the owner ({2|s 103(1)}). Yours came from Nutmeg. The High Court has said that an exclusive licensee cannot itself grant a statutory exclusive licence by way of sub-licence ({3}). You still have your contract with Nutmeg, so check whether it must act against infringers. If you need the right to sue in future, ask the studio to grant you a signed licence directly.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 153(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr153-#pr153-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 103(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr103-#pr103-",
+     "kind": "act"
+    },
+    {
+     "label": "Tiger Pictures [2023] SGHC 255 [27]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_255",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z020",
+    "Z007",
+    "Z066",
+    "Z068",
+    "Z070"
+   ],
+   "support": [
+    {
+     "quote": "the copyright owner; or (b) if an exclusive licence of the copyright is in force at the time of the infringement — the exclusive licensee.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "granted by the owner or prospective owner of the copyright; and (b) authorising the licensee, to the exclusion of any other person",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A statutory exclusive licensee cannot himself grant a statutory exclusive licence by way of sub-licence.",
+     "from": "case_2023_SGHC_255.txt"
+    },
+    {
+     "quote": "there is nothing in the statute to suggest that a party that is not an exclusive licensee nonetheless has any right of action.",
+     "from": "case_2007_SGHC_43.txt"
+    },
+    {
+     "quote": "the plaintiff’s rights as a matter of contract would be limited to the right to enforce its bargain against its counterparty.",
+     "from": "case_2007_SGHC_43.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-grant-05",
+   "pre": "Sumac Music holds a signed, non-exclusive licence to use a composer's songs in its videos. A rival is copying the songs without permission. Sumac wants to sue the rival for infringement in its own name. Its licence",
+   "a": "says that Sumac may sue infringers",
+   "b": "does not mention infringers",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The composer has given up the right to sue by granting a licence.",
+     "right": false,
+     "why_not": "The owner can still sue. Granting a licence does not remove that right."
+    },
+    {
+     "text": "The right to sue infringers comes from the statute, not from the contract.",
+     "right": true
+    },
+    {
+     "text": "Every licensee may sue for infringement, so the clause merely repeats the law.",
+     "right": false,
+     "why_not": "Only an exclusive licensee may. Sumac's licence is non-exclusive."
+    }
+   ],
+   "advice_a": "Do not sue in your own name. Ask the composer to bring the claim. For the future, ask for a signed exclusive licence if you need the right to sue.",
+   "advice_b": null,
+   "law": "Copyright infringement may be sued on by the owner, or by an exclusive licensee where an exclusive licence was in force at the time. The High Court has held that a licensee who is not an exclusive licensee has no right of action.",
+   "takeaway": "A contract cannot give you a claim that the statute does not.",
+   "note": "Ask the composer to bring this claim. The statute lets the owner sue, or an exclusive licensee if the exclusive licence was in force when the infringement took place ({1}). Yours is non-exclusive. The High Court has held that a licensee outside that group has no right of action ({2}), and that its contract gives it rights against its own counterparty ({3|[23]}). A clause saying that you may sue does not change that. Check what the composer has promised you about infringers. If you want to be able to sue in future, ask for a signed exclusive licence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 153(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr153-#pr153-",
+     "kind": "act"
+    },
+    {
+     "label": "Alliance Entertainment [2007] SGHC 43 [48]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_43",
+     "kind": "case"
+    },
+    {
+     "label": "Alliance Entertainment [2007] SGHC 43 [23]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_43",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z020",
+    "Z068",
+    "Z070"
+   ],
+   "support": [
+    {
+     "quote": "the copyright owner; or (b) if an exclusive licence of the copyright is in force at the time of the infringement — the exclusive licensee.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "there is nothing in the statute to suggest that a party that is not an exclusive licensee nonetheless has any right of action.",
+     "from": "case_2007_SGHC_43.txt"
+    },
+    {
+     "quote": "the plaintiff’s rights as a matter of contract would be limited to the right to enforce its bargain against its counterparty.",
+     "from": "case_2007_SGHC_43.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-grant-06",
+   "pre": "Galangal Press holds a signed licence from a novelist, who owns the copyright, giving it alone the right to copy and sell her novel in Singapore as an e-book, even against her. A pirate here is making and selling copies of the novel",
+   "a": "as e-books",
+   "b": "as printed books",
+   "post": ". Galangal wants to sue the pirate in its own name.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An exclusive licensee can sue only over the acts that its licence reserves to it.",
+     "right": true
+    },
+    {
+     "text": "The e-book and the printed book are separate works, each with its own copyright.",
+     "right": false,
+     "why_not": "It is one novel. What differs is whether your licence covers the act."
+    },
+    {
+     "text": "An exclusive licensee may sue only over copies made from the files that it produced.",
+     "right": false,
+     "why_not": "The source of the copies is not the test. The licence must cover the act complained of."
+    }
+   ],
+   "advice_a": "You may sue in your own name. Keep the signed licence ready, and tell the novelist about the claim.",
+   "advice_b": "Ask the novelist, or whoever holds the exclusive licence for printed books, to sue. Your own licence does not cover print.",
+   "law": "An exclusive licence authorises the licensee, to the exclusion of everyone else, to do a particular act that the owner could otherwise do. The owner, or an exclusive licensee whose licence was in force at the time, may sue.",
+   "takeaway": "Your right to sue is as wide as your licence, and no wider.",
+   "note": "Compare what the pirate is doing with what your licence reserves to you. An exclusive licence gives you alone the right to do a particular act within the copyright ({1}). Yours is to copy and sell the novel as an e-book. If the pirate makes e-books, it is doing the very thing reserved to you, and an exclusive licensee may sue for that ({2|s 153(1)}). If it makes printed books, your licence does not cover the act, even though the sales may hurt yours. Ask the novelist to sue, or whoever has the exclusive licence for print.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 103(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr103-#pr103-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 153(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr153-#pr153-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z006",
+    "Z020",
+    "Z008"
+   ],
+   "support": [
+    {
+     "quote": "authorising the licensee, to the exclusion of any other person, to do an act that, by virtue of this Act, the owner of the copyright would, but for the licence, have the exclusive right to do.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the copyright owner; or (b) if an exclusive licence of the copyright is in force at the time of the infringement — the exclusive licensee.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(a) to make a copy of the work; (b) to publish the work if the work is unpublished; (c) to perform the work in public; (d) to communicate the work to the public; (e) to make an adaptation of the work;",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-grant-07",
+   "pre": "Lemongrass Guides paid a photographer for five years' permission to use his pictures in its travel guides. The permission is not exclusive and was never written down. He has now sold his copyright to an agency, which paid the full price in good faith. Before it bought, the agency",
+   "a": "had been told of the permission",
+   "b": "could not have known of the permission",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A buyer who pays the full price in good faith is free of every licence.",
+     "right": false,
+     "why_not": "The buyer must also be without actual or constructive notice of the licence."
+    },
+    {
+     "text": "An agency that knew of the permission is treated as having granted it a second time.",
+     "right": false,
+     "why_not": "No second grant is needed. The first licence simply binds a buyer who had notice."
+    },
+    {
+     "text": "A buyer takes subject to a licence, unless it bought in good faith without notice.",
+     "right": true
+    }
+   ],
+   "advice_a": "Carry on using the pictures as agreed. Send the agency a note of the permission and keep proof that it knew.",
+   "advice_b": "Stop using the pictures in new guides until you have the agency's permission. Then see what you can recover from the photographer.",
+   "law": "A licence granted by a copyright owner binds every successor in title, except one who purchased in good faith for valuable consideration without actual or constructive notice of the licence, and those who take from that purchaser.",
+   "takeaway": "Make sure that anyone buying the copyright knows about your licence.",
+   "note": "Find out what the agency knew when it bought. A licence binds the next owner of the copyright, but not a buyer who paid for it in good faith without actual or constructive notice of the licence ({1}). If the agency had been told of your permission, it is bound and you can carry on. If it could not have known, it is not bound, and using the pictures without its permission would infringe ({2|s 146(1)}). In that case, stop using them in new guides, ask the agency for a licence, and then look at what the photographer promised you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 143",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr143-#pr143-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 146(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr146-#pr146-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z018",
+    "Z019"
+   ],
+   "support": [
+    {
+     "quote": "a successor in title who purchased the title in good faith for valuable consideration and without actual or constructive notice of the licence",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-grant-08",
+   "pre": "Juniper Toys has a signed licence giving it alone the right to use a designer's copyright pattern on toys, even against the designer, for",
+   "a": "the next five years",
+   "b": "the whole life of the copyright",
+   "post": ". The licence does not deal with transfers. A company buying Juniper's toy range wants Juniper to sell it the copyright in the pattern as well.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Copyright can never be sold separately from the business that uses it.",
+     "right": false,
+     "why_not": "Copyright can be assigned by its owner. Juniper is not the owner."
+    },
+    {
+     "text": "A licence gives permission to use the work, however long it lasts, and not title to it.",
+     "right": true
+    },
+    {
+     "text": "Only a registered owner can sell a copyright, whatever its licence says.",
+     "right": false,
+     "why_not": "Copyright ownership here does not turn on registration. Juniper simply holds a licence."
+    }
+   ],
+   "advice_a": "Do not promise the buyer the copyright. Ask the designer to assign it, or to license the buyer directly, and make the sale depend on the answer.",
+   "advice_b": null,
+   "law": "A licence generally passes no title or proprietary interest. It makes lawful what would otherwise be unlawful. Only the owner can assign the copyright, in writing and signed. An exclusive licence for the whole term is still a licence.",
+   "takeaway": "However long the licence, you are still not the owner.",
+   "note": "Do not agree to sell the copyright, because you do not own it. The High Court has said that a licence generally passes no title and simply makes lawful what would otherwise be unlawful ({1}). Your licence is exclusive, and so shuts out even the designer ({2|[11]}), but it is still a licence, whether it lasts five years or for the whole life of the copyright. The copyright itself can be assigned only in writing signed by the owner or on the owner's behalf ({3}). Ask the designer to assign it, or to license the buyer directly, and make the sale depend on the answer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Alliance Entertainment [2007] SGHC 43 [21]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_43",
+     "kind": "case"
+    },
+    {
+     "label": "Alliance Entertainment [2007] SGHC 43 [11]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGHC_43",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z150",
+    "Z067",
+    "Z016"
+   ],
+   "support": [
+    {
+     "quote": "a licence generally passes no title or proprietary interest or rights but merely makes lawful that which would otherwise be unlawful",
+     "from": "case_2007_SGHC_43.txt"
+    },
+    {
+     "quote": "An exclusive licensee takes his rights to the exclusion of all others including the owner of copyright.",
+     "from": "case_2007_SGHC_43.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  }
+ ]
+}

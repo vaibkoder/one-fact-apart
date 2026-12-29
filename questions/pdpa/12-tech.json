@@ -613,25 +613,25 @@
    "changes": true,
    "reasons": [
     {
-     "text": "Cookies needed by the site's operator, advertising included, need no consent.",
+     "text": "Advertising cookies pass data to third parties, and keeping it in-house would need no consent.",
      "right": false,
-     "why_not": "Targeted advertising requires consent."
+     "why_not": "The PDPC says that targeted advertising using cookies that collect personal data requires consent."
     },
     {
-     "text": "Every cookie collecting personal data needs express consent.",
+     "text": "Basket cookies collect no personal data, while advertising cookies do.",
      "right": false,
-     "why_not": "Requested activities may not need it."
+     "why_not": "Here both collect identifiable shopper data. What differs is what the shopper asked for."
     },
     {
      "text": "Requested functions differ from targeted advertising, which requires consent.",
      "right": true
     }
    ],
-   "advice_a": "Consent may not be needed for the requested basket function; explain it clearly anyway.",
+   "advice_a": "Put a clear cookie notice in place. Consent may not be needed for the basket if shoppers know what the cookie does.",
    "advice_b": "Obtain consent for the advertising cookies before using them.",
-   "law": "The PDPC says consent may not be needed for activities the user clearly requested; targeted advertising using cookies that collect personal data requires consent.",
-   "takeaway": "Basket yes, behavioural advertising no.",
-   "note": "What the cookie does for the shopper decides it. If it only keeps the basket, the Commission's view is that consent may not be needed, because the shopper has clearly asked for that function, though you should still explain the cookie clearly. If it builds advertising profiles for third parties from personal data, obtain consent before you use it. Needing the advertising for your own business does not put it on the same footing as the basket ({1|Selected Topics Guidelines}).",
+   "law": "The PDPC says consent may not be needed for activities the user clearly requested, where the user is aware of the purposes and voluntarily provided the data. It also says targeted advertising using cookies that collect personal data requires consent.",
+   "takeaway": "A basket cookie may need no consent if shoppers know its purpose. Advertising cookies need it.",
+   "note": "What the cookie does for the shopper decides it. If it only keeps the basket, the Commission's view is that consent may not be needed, because the shopper has clearly asked for that function. That view assumes that the shopper is aware of the purpose and provided the data voluntarily. Your site says nothing at present, so put a clear cookie notice in place. If the cookie builds advertising profiles for third parties from personal data, obtain consent before you use it ({1|Selected Topics Guidelines}). The shopper did not ask for that.",
    "position": "settled",
    "open_note": null,
    "cites": [
@@ -648,6 +648,10 @@
    "support": [
     {
      "quote": "through cookies, the individual’s consent is required.",
+     "from": "selected_topics_2024.txt"
+    },
+    {
+     "quote": "data where the individual is aware of the purposes for such collection, use or",
      "from": "selected_topics_2024.txt"
     }
    ]

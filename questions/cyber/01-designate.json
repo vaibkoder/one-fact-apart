@@ -1,0 +1,491 @@
+{
+ "topic": "designate",
+ "title": "Critical systems: who is caught",
+ "blurb": "When CSA can designate a system as critical information infrastructure, and who then carries the duties.",
+ "questions": [
+  {
+   "id": "cyber-designate-01",
+   "pre": "A flight operations system sits entirely in Johor. An essential service in Singapore needs it and would be crippled without it. The system's owner is",
+   "a": "a company in Singapore",
+   "b": "a Malaysian company with no presence in Singapore",
+   "post": ". Can CSA designate the system by a notice to that owner?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Systems outside Singapore are caught only where a Singapore regulator licenses the owner.",
+     "right": false,
+     "why_not": "The Act looks at whether the owner is a person in Singapore, not at licences."
+    },
+    {
+     "text": "The power over systems wholly outside Singapore reaches only owners based here.",
+     "right": true
+    },
+    {
+     "text": "The Act applies to a foreign system only where that country's government agrees.",
+     "right": false,
+     "why_not": "The Act sets no such condition; it asks where the owner is."
+    }
+   ],
+   "advice_a": "Yes. Prepare as if the owner's duties will apply in full, although the Act is not clear on that, and check that the Johor site can meet them.",
+   "advice_b": "No, not by a notice to this owner. But a Singapore provider that relies on the system may be made responsible for it instead, so expect it to ask you for commitments.",
+   "law": "The Commissioner may designate a system wholly outside Singapore if it would have qualified had it been here (s 7(1A)). That power applies only to a system owned by a person in Singapore (s 3(1A)). Separately, a provider that does not own the system may be designated as responsible for it (s 16A(1)).",
+   "takeaway": "An offshore owner escapes the notice, but its Singapore customer may not.",
+   "note": "If your Singapore company owns the system, plan for designation even though every server is in Johor. CSA's Commissioner can designate a system wholly outside Singapore if it would have qualified had it been here ({1|Cybersecurity Act 2018 s 7(1A)}). That power needs an owner in Singapore ({2|s 3(1A)}), so a Malaysian owner with no presence here cannot be sent that notice. A Singapore provider that depends on the system may be made responsible for it instead ({3|s 16A(1)}). It is not clear how far the owner's duties follow a system offshore ({4|s 3(1)}), so prepare as if they do.",
+   "position": "cautious",
+   "open_note": "Section 7(1A) allows a system wholly outside Singapore to be designated, but section 3(1) applies the rest of Part 3 only to critical systems wholly or partly in Singapore. How far the owner's duties reach offshore is therefore unclear.",
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 7(1A)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 3(1A)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 16A(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr16A-#pr16A-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y003",
+    "Y004",
+    "Y006",
+    "Y005",
+    "Y002"
+   ],
+   "support": [
+    {
+     "quote": "the computer or computer system would have been designated as a provider‑owned critical information infrastructure under subsection (1) had it been located wholly or partly in Singapore.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Section 7(1A) applies to any computer or computer system located wholly outside Singapore that is owned by a person in Singapore.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "designate the provider as a provider of an essential service responsible for the cybersecurity of third‑party‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "applies to any provider‑owned critical information infrastructure located wholly or partly in Singapore.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the computer or computer system is necessary for the continuous delivery of an essential service, and the loss or compromise of the computer or computer system will have a debilitating effect on the availability of the essential service in Singapore",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-designate-02",
+   "pre": "CSA has designated a control system as critical and sent the notice to the leasing company that owns it. An operator runs the system. Under the lease, the right to make changes to the system belongs to",
+   "a": "the operator alone",
+   "b": "the leasing company alone",
+   "post": ". Can the leasing company have the notice moved to the operator?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Whoever holds the right to make changes becomes the legal owner of the system.",
+     "right": false,
+     "why_not": "Ownership does not move; the owner may ask for the notice to be redirected."
+    },
+    {
+     "text": "The notice follows whoever pays for the system's upkeep, and the lease shows who that is.",
+     "right": false,
+     "why_not": "Payment is not part of the test."
+    },
+    {
+     "text": "An owner that keeps the right to make changes cannot show what the Act requires.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, if it can prove both points: it has no effective control and no ability or right to make changes, and the operator has all of these. Ask the Commissioner to redirect the notice.",
+   "advice_b": "No. Keep the duties, and amend the operator's contract so that you can meet them.",
+   "law": "An owner may ask the Commissioner to redirect the notice by proving that it cannot comply because it has neither effective control nor the ability or right to change the system, and that another person has them (s 7(4)). The Commissioner may then amend the notice (s 7(5)).",
+   "takeaway": "Giving up day-to-day operation does not give up the notice.",
+   "note": "Check who may change the system before you ask CSA to move the notice. You must prove that you cannot comply because you have neither effective control of the system nor the ability or right to change it ({1|Cybersecurity Act 2018 s 7(4)}), and that someone else has all of these ({2|s 7(4)(b)}). If the operator alone has control and may make changes, send proof of both, and the Commissioner may redirect the notice to the operator ({3|s 7(5)}). If the right to make changes stayed with you, that request will fail. The duties are yours, so make sure the operator's contract lets you carry them out.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 7(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 7(4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 7(5)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y011",
+    "Y012",
+    "Y013"
+   ],
+   "support": [
+    {
+     "quote": "the person has neither effective control over the operations of the computer or computer system, nor the ability or right to carry out changes to the computer or computer system",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "another person has effective control over the operations of the computer or computer system and the ability and right to carry out changes to the computer or computer system.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the Commissioner may amend the notice issued to the person under subsection (1) or (1A), and address and send that amended notice to the person mentioned in subsection (4)(b).",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-designate-03",
+   "pre": "A clearing house's critical system, designated by CSA, runs on virtual servers in Singapore. Its operations and security settings are controlled by",
+   "a": "the clearing house alone",
+   "b": "the clearing house and its technology affiliate jointly",
+   "post": ". Does the affiliate owe an owner's duties under the Cybersecurity Act?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "For a virtual system, the owner is whoever has control, including every joint controller.",
+     "right": true
+    },
+    {
+     "text": "An affiliate becomes an owner once it handles any data on a designated system.",
+     "right": false,
+     "why_not": "Handling data does not make anyone an owner; control of the system does."
+    },
+    {
+     "text": "A group company shares the duties once it is paid for its work on a designated system.",
+     "right": false,
+     "why_not": "Payment is irrelevant; the definition turns on control."
+    }
+   ],
+   "advice_a": "No. The clearing house is the owner. Pass security terms down to the affiliate by contract.",
+   "advice_b": "Yes. Each joint controller is an owner. Agree in writing who will report, audit and deal with CSA, because both companies are exposed.",
+   "law": "For a critical system that is a virtual computer or system, the owner is the person with exclusive control of it. Where control is joint, the owner includes every joint controller (s 2(3)(d)). Control covers operations, security configuration and, where applicable, security responsibility under a cloud contract (s 2(3)(c)).",
+   "takeaway": "With virtual systems, control makes the owner, and two can share it.",
+   "note": "Look at who controls the virtual system, because control decides who the owner is. That means control over its operations, the right and ability to manage its security settings and, where there is a cloud contract, responsibility for security under it ({1|Cybersecurity Act 2018 s 2(3)(c)}). If your clearing house alone has that control, it alone is the owner ({2|s 2(3)(d)(i)}). If your technology affiliate shares control, it is an owner too ({3|s 2(3)(d)(ii)}). Both companies would then carry the duties, so agree in writing who reports incidents, who arranges the audit and who speaks to CSA.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 2(3)(c)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 2(3)(d)(i)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 2(3)(d)(ii)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y017",
+    "Y015",
+    "Y016"
+   ],
+   "support": [
+    {
+     "quote": "having the right and ability to perform security configuration and management tasks in respect of the virtual computer or virtual computer system",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "means the person who has exclusive control of the provider‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "is jointly controlled by more than one person, includes every joint controller",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-designate-04",
+   "pre": "A payments company has never had a notice from CSA. Its card processing system is described as critical in",
+   "a": "its own board papers",
+   "b": "the rules its financial regulator applies to it",
+   "post": ". Does it owe CSA the duties of a critical information infrastructure owner?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "CSA leaves payment systems to the financial regulator, so its own duties never apply to them.",
+     "right": false,
+     "why_not": "The Act lists payment services, under banking services, so CSA can designate such a system."
+    },
+    {
+     "text": "A system counts as critical only after two regulators agree on the label.",
+     "right": false,
+     "why_not": "The Act needs only the Commissioner's written notice."
+    },
+    {
+     "text": "Those duties come only from the Commissioner's written notice, whatever others call the system.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Without a notice those duties do not apply. Keep following the financial regulator's rules, and prepare for a possible designation.",
+   "advice_b": null,
+   "law": "A system becomes provider-owned critical information infrastructure when the Commissioner designates it by written notice to its owner (s 7(1)). The list of essential services includes payment services, under banking services (First Schedule), so designation is possible.",
+   "takeaway": "Critical is a status CSA gives by notice, not a description.",
+   "note": "No, you do not owe CSA those duties yet, whoever has called the system critical. They start when CSA's Commissioner designates the system by written notice to its owner ({1|Cybersecurity Act 2018 s 7(1)}). A label in your board papers does not do that, and neither does one in your financial regulator's rules, though you must still follow those rules. Do not assume that you are out of range either. Payment services appear, under banking services, on the list of essential services ({2|First Schedule}), so a system like this may be designated. Decide now who would receive such a notice and what would happen next.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 7(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 First Schedule",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y001",
+    "Y008"
+   ],
+   "support": [
+    {
+     "quote": "designate the computer or computer system as a provider-owned critical information infrastructure for the purposes of this Act, if the Commissioner is satisfied that",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Banking services, including cash withdrawal and deposits, corporate lending, treasury management, and payment services",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-designate-05",
+   "pre": "CSA designated a hospital's system as critical in March 2023 and has not withdrawn the notice. The Cybersecurity Act's amendments started on 31 October 2025. Since then CSA has sent the hospital",
+   "a": "nothing",
+   "b": "a letter pointing out the changes",
+   "post": ". Do the amended duties apply to the hospital?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The old notice is treated as one issued under the amended Act, so nothing further was needed.",
+     "right": true
+    },
+    {
+     "text": "Amended duties apply to every hospital by law, whether or not it has a designated system.",
+     "right": false,
+     "why_not": "The duties attach to designated systems, not to a type of institution."
+    },
+    {
+     "text": "CSA can enforce the amended duties without notice for one year, and after that it must write.",
+     "right": false,
+     "why_not": "The Act has no such period; the old notice carries on."
+    }
+   ],
+   "advice_a": "Yes. Check your procedures against the amended Act, in particular the wider reporting duties, which reach suppliers' connected systems.",
+   "advice_b": null,
+   "law": "A designation notice issued before the amendments started, and not withdrawn, is deemed to be a notice under the amended section 7 (Cybersecurity (Amendment) Act 2024 s 32(6)). The relevant amendments started on 31 October 2025.",
+   "takeaway": "An old designation carries the new duties.",
+   "note": "Yes, the amended duties apply to you, whether or not CSA has written since. A designation notice from before the change that has not been withdrawn is treated as a notice under the amended Act ({1|Cybersecurity (Amendment) Act 2024 s 32(6)}). The amendments started on 31 October 2025 ({2|Commencement Notification S 677/2025 para 2}). A letter pointing out the changes is helpful, but it is not what binds you. Go through your procedures now. For example, you must also report prescribed incidents on a supplier's system that connects to yours ({3|Cybersecurity Act 2018 s 14(1)(bb)}), so check that your suppliers have to tell you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity (Amendment) Act 2024 s 32(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/19-2024?ProvIds=pr32-#pr32-",
+     "kind": "act"
+    },
+    {
+     "label": "Commencement Notification S 677/2025 para 2",
+     "url": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/677.pdf#page=1",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 14(1)(bb)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y020",
+    "Y021",
+    "Y036"
+   ],
+   "support": [
+    {
+     "quote": "is deemed to be a notice of designation of a provider‑owned critical information infrastructure issued under section 7 of the principal Act as amended by section 31.",
+     "from": "cs_amendment_act_2024.txt"
+    },
+    {
+     "quote": "come into operation on 31 October 2025.",
+     "from": "commencement_s677_2025.txt"
+    },
+    {
+     "quote": "a prescribed cybersecurity incident in respect of any computer or computer system under the control of a supplier to the owner that is interconnected with or that communicates with the provider‑owned critical information infrastructure",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-designate-06",
+   "pre": "CSA has designated a port operator's terminal system as critical. The operator believes that CSA is wrong. Ten days after the notice it has",
+   "a": "lodged an appeal with the Minister",
+   "b": "decided not to appeal",
+   "post": ". Must it start meeting the owner's duties now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An appeal pauses only the penalties, while the duties themselves continue.",
+     "right": false,
+     "why_not": "The appeal pauses neither; the decision must be complied with."
+    },
+    {
+     "text": "A designation must be obeyed during an appeal unless the Act or the Minister provides otherwise.",
+     "right": true
+    },
+    {
+     "text": "The Act allows appeals only against later directions, and never against a designation itself.",
+     "right": false,
+     "why_not": "There is a right of appeal to the Minister against a designation."
+    }
+   ],
+   "advice_a": "Yes. Start now. If you appeal, file the grounds and all the evidence within 30 days of the notice, and ask the Minister if you need relief in the meantime.",
+   "advice_b": null,
+   "law": "A designation may be appealed to the Minister within 30 days after the date of the notice, or longer if allowed. The decision must be complied with until the appeal is decided, unless the Act provides or the Minister allows otherwise (s 35B(3) and (7)).",
+   "takeaway": "An appeal is not a pause.",
+   "note": "Start meeting the duties now, whether or not you appeal. You may appeal to the Minister against the designation ({1|Cybersecurity Act 2018 s 35B(2)(a)(i)}), within 30 days after the date of the notice unless the Minister allows longer ({2|s 35B(3)}). But the designation must be complied with until the appeal is decided, unless the Act provides or the Minister allows otherwise ({3|s 35B(7)}). So lodging an appeal does not give you a holiday from the rules. If a particular duty would be very hard to meet while the appeal runs, ask the Minister for relief at the same time as you file it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 35B(2)(a)(i)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35B-#pr35B-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 35B(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35B-#pr35B-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 35B(7)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35B-#pr35B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y029",
+    "Y027",
+    "Y028"
+   ],
+   "support": [
+    {
+     "quote": "section 7(1) or (1A) designating the provider‑owned critical information infrastructure as such",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "must be made within 30 days after the date of the notice, order or direction, or the issue, approval or amendment",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the decision, order, direction or other thing appealed against must be complied with until the determination of the appeal.",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-designate-07",
+   "pre": "CSA sends a company a notice asking how one of its systems is designed. A contract with the software supplier forbids the company to disclose the design. The system",
+   "a": "is only being considered for designation",
+   "b": "has already been designated as critical",
+   "post": ". Is the contract a reason to withhold the design?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Supplier contracts signed before designation are cancelled by the notice.",
+     "right": false,
+     "why_not": "The notice cancels nothing; it only removes the contract as an excuse."
+    },
+    {
+     "text": "Before designation a request for design details is voluntary, so nothing need be given.",
+     "right": false,
+     "why_not": "CSA can require answers at both stages; only the excuses differ."
+    },
+    {
+     "text": "The Act accepts a contractual duty as an excuse before designation but not after it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, for the information the contract covers. Tell CSA what you are withholding and why, answer the rest, and ask the supplier for its consent.",
+   "advice_b": "No. Provide the design. If you act with reasonable care and in good faith to comply, you are not treated as breaking the contract.",
+   "law": "Before designation, a person need not disclose information protected by contract (s 8(5)). After designation, the performance of a contractual obligation is no excuse for the owner (s 10(3)), who is protected if it complies with reasonable care and in good faith (s 10(4)).",
+   "takeaway": "Your confidentiality clause works before designation, not after.",
+   "note": "Check which notice you have been sent. If CSA is only considering whether to designate the system, you need not disclose what your supplier contract protects ({1|Cybersecurity Act 2018 s 8(5)}). Say what you are holding back and why, answer everything else, and ask the supplier for consent. If the system is already designated, the contract is no excuse, and you must give CSA the design ({2|s 10(3)}). You are then not treated as breaking the contract, as long as you act with reasonable care, in good faith and in order to comply ({3|s 10(4)}). Tell the supplier what you have done if the contract requires it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 8(5)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr8-#pr8-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 10(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 10(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y023",
+    "Y024",
+    "Y025",
+    "Y022",
+    "Y026"
+   ],
+   "support": [
+    {
+     "quote": "is not obliged to disclose any information that is subject to any right, privilege or immunity conferred, or obligation or limitation imposed, by or under any law, contract or rules of professional conduct in relation to the disclosure of such information.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "except that the performance of a contractual obligation is not an excuse for not disclosing the information.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "is not treated as being in breach of any contractual obligation mentioned in subsection (3) for doing or omitting to do any act, if the act is done or omitted to be done with reasonable care and in good faith and for the purpose of complying with a notice issued under subsection (1).",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "require any person who appears to be exercising control over the computer or computer system, to provide to the Commissioner, within a reasonable period specified in the notice, such relevant information",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "require the owner of a provider-owned critical information infrastructure to furnish, within a reasonable period specified in the notice, the following",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,645 @@
+{
+ "topic": "transition",
+ "title": "The six-month transition",
+ "blurb": "Who gets the six months, what stops the clock, and what the period does not cover.",
+ "questions": [
+  {
+   "id": "dia-transition-01",
+   "pre": "A company is about to open its first data centre in Singapore, a 5 MW site. It has not applied for a DC licence. It starts operating the site",
+   "a": "a week before Part 4 of the Digital Infrastructure Act starts",
+   "b": "a week after Part 4 of the Digital Infrastructure Act starts",
+   "post": ". May it operate while it applies?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A site opened before the start never needs a licence, while a later one must be licensed first.",
+     "right": false,
+     "why_not": "The earlier site needs one too; it simply has six months to apply."
+    },
+    {
+     "text": "Only a site opened after the start may operate while it applies, because older sites had fair warning.",
+     "right": false,
+     "why_not": "It is the other way round: the transition protects those already operating."
+    },
+    {
+     "text": "The transition protects only those already operating immediately before Part 4 starts.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Apply within six months after Part 4 starts. Keep evidence that the site was operating before that date.",
+   "advice_b": "No. It needs the licence before it opens. Delay the opening until the licence is granted.",
+   "law": "When Part 4 starts, a person who was operating a data centre in Singapore immediately before that date may continue for 6 months, and longer if it applies within them. Anyone else needs a DC licence before operating.",
+   "takeaway": "The transition is for sites already running, not for sites nearly ready.",
+   "note": "The date you start operating decides it. The Act is not yet in force, but when Part 4 starts, a person operating a data centre immediately before that date may continue ({1|Digital Infrastructure Act 2026 s 71(2)}) for 6 months, and for longer if it applies in that time. If you open a week before, you are covered. Keep proof that the site was really operating, such as customer records and power readings. If you open a week after, you are not covered, and operating without a licence would be an offence ({2|s 23(3)}). Build the licence into your timetable now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M164",
+    "M036",
+    "M163",
+    "M165",
+    "M035"
+   ],
+   "support": [
+    {
+     "quote": "immediately before the date of commencement of Part 4, operates a data centre in Singapore, may continue to operate the data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Any person who contravenes subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-transition-02",
+   "pre": "A company was operating a data centre in Singapore when Part 4 of the Digital Infrastructure Act started. IMDA has not yet decided its application for a DC licence. It is now month nine. It applied in",
+   "a": "month five",
+   "b": "month seven",
+   "post": ". May it keep operating?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Applying within the six months keeps the protection going until the application is decided.",
+     "right": true
+    },
+    {
+     "text": "Applications made after month six are accepted only from operators with several sites.",
+     "right": false,
+     "why_not": "The Act has no such rule; a late application simply does not extend the protection."
+    },
+    {
+     "text": "IMDA must decide within three months, so only the later application is still undecided.",
+     "right": false,
+     "why_not": "The Act sets no such time limit for IMDA."
+    }
+   ],
+   "advice_a": "Yes. You may continue until the licence is granted, or the application is finally refused or withdrawn. Keep answering IMDA's questions quickly.",
+   "advice_b": "No. The protection ended after month six, and operating is now an offence. Plan how to stop safely, and speak to IMDA at once.",
+   "law": "When Part 4 starts, an existing operator may continue for 6 months. If it applies for a DC licence for that data centre within that period, it may continue until the licence is granted or the application is finally refused or withdrawn.",
+   "takeaway": "Apply within six months, and the wait for a decision is covered.",
+   "note": "If you applied in month five, yes. The Act was not yet in force at the end of 2026, but it will let an existing operator continue for 6 months from the start of Part 4 ({1|Digital Infrastructure Act 2026 s 71(2)}), and an application made in that time extends this until the licence is granted or the application is finally refused or withdrawn ({2|s 71(2)(b)}). If you applied in month seven, that extension never began. You have been operating without a licence since the 6 months ended, which is an offence ({3|s 23(3)}), and a pending application does not cure it. Go to IMDA straight away.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M163",
+    "M165",
+    "M036"
+   ],
+   "support": [
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Any person who contravenes subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-transition-03",
+   "pre": "A company has operated a data centre in Singapore since 2010. It doubts that the old building can meet the new energy efficiency requirements for at least",
+   "a": "one year",
+   "b": "three years",
+   "post": ". Should it still apply for a DC licence within six months after Part 4 starts?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The application may be left blank on efficiency, so timing does not matter to it.",
+     "right": false,
+     "why_not": "Nothing says so; IMDA must have regard to energy efficiency when it decides."
+    },
+    {
+     "text": "The six months are for applying, and the time for meeting requirements is to be set separately.",
+     "right": true
+    },
+    {
+     "text": "Buildings opened before 2015 are approved automatically if the form is filed on time.",
+     "right": false,
+     "why_not": "There is no automatic approval for older buildings."
+    }
+   ],
+   "advice_a": "Yes. Apply on time, be open about the gap, and send a dated improvement plan. Not applying ends the right to operate.",
+   "advice_b": null,
+   "law": "When Part 4 starts, an existing operator must apply within 6 months to keep operating beyond them. MDDI has said the period is for applying, and that the time for meeting the requirements will be set out with the requirements themselves.",
+   "takeaway": "Six months to apply is not six months to comply.",
+   "note": "Yes, apply in time. The Act is not yet in force, but when Part 4 starts you will have 6 months in which to apply, and applying is what lets you continue after that ({1|Digital Infrastructure Act 2026 s 71(2)(b)}). MDDI has said that this does not mean all requirements must be met within six months ({2|MDDI opening speech, para 81}). It has also said that older facilities will have reasonable time to improve ({3|MDDI closing speech, para 48}). So a gap is a reason to explain and not a reason to hold back. Be open about it, because IMDA must have regard to energy efficiency when it decides ({4|s 25(2)(b)}), and send a plan with dates.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI opening speech (6 Oct 2026) para 81",
+     "url": "https://www.mddi.gov.sg/newsroom/opening-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 48",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 25(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr25-#pr25-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M165",
+    "M166",
+    "M103",
+    "M110",
+    "M163"
+   ],
+   "support": [
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "It does not mean that all regulatory requirements must be met within six months.",
+     "from": "mddi_opening.txt"
+    },
+    {
+     "quote": "we will provide them reasonable time to improve",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "the energy efficiency and water efficiency of the data centre to be operated under the DC licence",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-transition-04",
+   "pre": "Parts 3 and 4 of the Digital Infrastructure Act start together. Two months later an existing co-location operator, serving hundreds of businesses, applies only for a DC licence. Its site has a critical IT load of",
+   "a": "6 MW",
+   "b": "15 MW",
+   "post": ". Has it applied for everything it needs?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A 15 MW site needs two DC licences, one for every 10 MW or part of it.",
+     "right": false,
+     "why_not": "One DC licence covers a data centre and states its load."
+    },
+    {
+     "text": "A site above 10 MW needs a major provider licence in place of a DC licence.",
+     "right": false,
+     "why_not": "It needs both licences, because they cover different things."
+    },
+    {
+     "text": "The larger site also provides a major service, which needs its own licence and its own application.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, on these facts. Recheck if you plan to expand to 10 MW or start selling cloud services.",
+   "advice_b": "No. Apply for a major provider licence as well, before the six months end. The DC application does not protect the service.",
+   "law": "Once in force, Part 4 will require a DC licence for the data centre, and Part 3 a separate licence for a major service, such as co-location at 10 MW or more that many businesses rely on. Each has its own transition, which depends on applying for that licence.",
+   "takeaway": "Two licences need two applications, each inside its own six months.",
+   "note": "At 6 MW, a DC licence is enough. At 15 MW you need two. The Act is not yet in force, but a data centre service at 10 MW or more, on which many businesses rely ({4|s 2}), will be major ({1|Digital Infrastructure Act 2026 Sch para 3}), and MDDI has said that operators providing one will have to hold both licences ({2|MDDI consultation outcome, 8 Sep 2026}). The transition for each stands alone. You may go on providing a major service after 6 months only if you applied in that time for the licence for that service ({3|s 71(1)(d)}). Your DC application does not do that, so file the second one now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI consultation outcome (8 Sep 2026)",
+     "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(1)(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, major foundational digital infrastructure service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M017",
+    "M048",
+    "M162",
+    "M013",
+    "M160",
+    "M165"
+   ],
+   "support": [
+    {
+     "quote": "means a data centre facility service delivered in a data centre which carries a critical IT load of at least 10 megawatts (MW)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "will be required to hold both a major FDI licence and a DC licence",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "if, within the period in paragraph (c), the person applies for a major FDI licence for that service, until the earlier of the following",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 3; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-transition-05",
+   "pre": "Part 3 of the Digital Infrastructure Act started eight months ago. An infrastructure cloud provider, used by thousands of businesses here, has no licence and has not applied. Its three-year average revenue from users in Singapore first passed $100 million",
+   "a": "before Part 3 started",
+   "b": "after Part 3 started, last week",
+   "post": ". Can it rely on the transition?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A provider that crosses the line later gets its own six months, starting from its last accounts.",
+     "right": false,
+     "why_not": "The Act gives no fresh period to those who become major after Part 3 starts."
+    },
+    {
+     "text": "The transition covered those already major when Part 3 started, and only for six months.",
+     "right": true
+    },
+    {
+     "text": "A provider that crossed before the start has a two-year transition, while a later one gets none.",
+     "right": false,
+     "why_not": "Two years is the period for making extra transitional regulations; the transition itself is six months."
+    }
+   ],
+   "advice_a": "No. You had six months and did not apply. Apply at once, tell IMDA, and work through the exposure for the time already run.",
+   "advice_b": "No, it never applied to you. Apply at once and speak to IMDA today about how the service can continue.",
+   "law": "When Part 3 starts, a person already providing a major service immediately before may continue for 6 months, and longer if it applies within them. The Act has no transition for those who become major later, though regulations may add provisions.",
+   "takeaway": "Growing past the threshold later comes with no built-in grace period.",
+   "note": "No, but for different reasons. When Part 3 started, someone already providing a major service had 6 months ({1|Digital Infrastructure Act 2026 s 71(1)}), and longer only if they applied in that time ({2|s 71(1)(d)}). If you were over $100 million before the start, you had that chance and it has gone. If you passed it last week, you were not providing a major service when Part 3 started, so the period was never yours. The Act gives no fresh one, although regulations may add transitional rules ({3|s 71(3)}). You need a licence now, so call IMDA today. Next time, forecast the average and apply before you cross.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(1)(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M161",
+    "M162",
+    "M167",
+    "M160",
+    "M018",
+    "M011"
+   ],
+   "support": [
+    {
+     "quote": "any person who, immediately before the date of commencement of Part 3, provides a major foundational digital infrastructure service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "if, within the period in paragraph (c), the person applies for a major FDI licence for that service, until the earlier of the following",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "For a period of 2 years after the date of commencement of any provision of this Act, the Minister may, by regulations, prescribe any additional provisions of a saving or transitional nature",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 3; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "has generated revenue from users in Singapore of at least $100 million per year on average over the 3 preceding years",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "unless the person has in force a major FDI licence granted under section 8 that entitles the person to provide the service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-transition-06",
+   "pre": "Three months after Part 4 of the Digital Infrastructure Act starts, a buyer takes over a 6 MW data centre whose seller is still inside the six months and has applied for a DC licence. The buyer acquires",
+   "a": "all the shares in the operating company",
+   "b": "the site and equipment, and will run them itself",
+   "post": ". Is the operator still protected by the transition?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The protection belongs to the person who was operating when Part 4 started, and only one deal changes that person.",
+     "right": true
+    },
+    {
+     "text": "The protection belongs to the site, so it passes with a sale of the site but not with a sale of shares.",
+     "right": false,
+     "why_not": "The Act protects the person who was operating, not the site."
+    },
+    {
+     "text": "Buying shares ends the protection, because the new owner must apply in its own name.",
+     "right": false,
+     "why_not": "The operator is still the same company after a sale of its shares."
+    }
+   ],
+   "advice_a": "Yes. The operating company is the same. Keep its application going, and tell IMDA about the change of ownership.",
+   "advice_b": "Do not assume so. The buyer is a new operator, so agree a route with IMDA, and do not complete until a licence is in place.",
+   "law": "When Part 4 starts, the transition will protect a person who, immediately before, operated the data centre, for as long as that person's own application is pending. A DC licence is needed by anyone else who operates it.",
+   "takeaway": "Buy the company and the protection stays; buy the site and it may not.",
+   "note": "If you buy the shares, the company that runs the site has not changed, so its protection and its application go on. If you buy the site and run it yourself, you are a different operator. The Act was not yet in force at the end of 2026, but the transition is worded for the person who was operating the data centre immediately before Part 4 starts ({1|Digital Infrastructure Act 2026 s 71(2)}), and that was the seller. You would need your own DC licence ({2|s 23(1)}). Do not complete an asset deal until that is settled. Raise it with IMDA early, and agree any interim step in writing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M164",
+    "M035",
+    "M165"
+   ],
+   "support": [
+    {
+     "quote": "immediately before the date of commencement of Part 4, operates a data centre in Singapore, may continue to operate the data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-transition-07",
+   "pre": "An existing data centre operator applied for a DC licence in the fourth month after Part 4 of the Digital Infrastructure Act started. IMDA is still considering it. It is now",
+   "a": "month seven",
+   "b": "month sixteen",
+   "post": ". May the operator continue to run the data centre?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An application counts as granted after a year, and the operator is safe until then.",
+     "right": false,
+     "why_not": "Nothing in the Act treats silence as a grant."
+    },
+    {
+     "text": "The six months start again each time IMDA asks for more information.",
+     "right": false,
+     "why_not": "They do not start again; the pending application is what gives the protection."
+    },
+    {
+     "text": "An application made in time protects the operator until the application is decided, however long that takes.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Keep operating, reply to IMDA's requests on time, and tell IMDA about any important change in the facts.",
+   "advice_b": null,
+   "law": "When Part 4 starts, an existing operator that applies within 6 months for a DC licence for its data centre may continue until the earlier of the grant of the licence and the date the application is finally refused or withdrawn.",
+   "takeaway": "A timely application has no expiry date of its own.",
+   "note": "Yes, you may continue in month seven and in month sixteen. An existing operator that applied within 6 months after Part 4 started may go on operating until the licence is granted, or the application is finally refused or withdrawn ({1|Digital Infrastructure Act 2026 s 71(2)(b)}). There is no outer limit. The protection depends on the application staying alive, so do not withdraw it to file a better one without speaking to IMDA first. Answer every request on time, and tell IMDA if the ownership, the size or the operator of the site changes. Keep the proof of filing where you can find it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)(b)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M165",
+    "M163"
+   ],
+   "support": [
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-transition-08",
+   "pre": "Part 4 of the Digital Infrastructure Act started seven months ago. A company that was already operating a 4 MW data centre has not applied for a DC licence. IMDA",
+   "a": "wrote to it twice about applying",
+   "b": "never contacted it",
+   "post": ". Is it now operating without the licence it needs?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The time ran from the start of Part 4 and did not depend on a reminder.",
+     "right": true
+    },
+    {
+     "text": "The transition applied only to sites of 10 MW or more, so this one needed a licence from the first day.",
+     "right": false,
+     "why_not": "The transition covers any data centre already operating; this one simply let it run out."
+    },
+    {
+     "text": "Sites under 10 MW must register themselves with CSA, whether or not IMDA writes to them.",
+     "right": false,
+     "why_not": "The licence comes from IMDA, and 10 MW is the threshold for major services."
+    }
+   ],
+   "advice_a": "Yes. Apply at once, contact IMDA before it contacts you, and gather the site records it will ask for.",
+   "advice_b": null,
+   "law": "When Part 4 starts, an existing operator may continue for 6 months from that date, and longer only if it applies within them. The Act does not require IMDA to remind or notify individual operators.",
+   "takeaway": "Do not wait for a letter; the Gazette notice is the starting gun.",
+   "note": "Yes. A company already operating when Part 4 started had 6 months from that date ({1|Digital Infrastructure Act 2026 s 71(2)}), and the period ended whether or not anyone wrote to you. As you did not apply, you are now operating without a licence, which is an offence ({2|s 23(3)}). Having had no letter is not something to rely on. Apply now, contact IMDA before it contacts you, and ask how the site can be dealt with in the meantime. If you operate other sites, check today that every one of 3 MW or more is covered.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M163",
+    "M036",
+    "M165",
+    "M040"
+   ],
+   "support": [
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Any person who contravenes subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-transition-09",
+   "pre": "When Part 4 of the Digital Infrastructure Act starts, a company operating a 7 MW data centre in Singapore wants to use the six-month transition. The company is",
+   "a": "incorporated in Singapore",
+   "b": "incorporated and managed in Japan",
+   "post": ". Is it entitled to do so?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The transition is limited by size, not nationality, and a 7 MW site is just below the limit.",
+     "right": false,
+     "why_not": "The transition is not limited by size either."
+    },
+    {
+     "text": "Anyone who applies gets the transition, whether or not it was already operating here.",
+     "right": false,
+     "why_not": "Only those operating immediately before Part 4 starts get it."
+    },
+    {
+     "text": "The transition covers any person operating here at the time, wherever that person is located.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Apply within the six months. An overseas operator should check early that it has a registered office or permanent place of business here.",
+   "advice_b": null,
+   "law": "When Part 4 starts, the transition will cover any person, whether located in or outside Singapore, who was operating a data centre in Singapore immediately before. An applicant for the licence needs a permanent place of business or registered office in Singapore.",
+   "takeaway": "The transition is open to overseas operators; the licence conditions still apply.",
+   "note": "Yes, in both cases. The Act is not yet in force, but its transition will cover any person who was operating a data centre in Singapore immediately before Part 4 starts, and it says this is so whether the person is located in or outside Singapore ({1|Digital Infrastructure Act 2026 s 71(2)}). Being a Japanese company changes none of that. To be granted the licence you must have a permanent place of business or a registered office here and an officer who meets the residence or nationality condition ({2|s 25(6)}). The Act does not define a permanent place of business, so raise that point with IMDA first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 25(6)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr25-#pr25-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M164",
+    "M056",
+    "M163",
+    "M051"
+   ],
+   "support": [
+    {
+     "quote": "immediately before the date of commencement of Part 4, operates a data centre in Singapore, may continue to operate the data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "In addition, the Authority must not grant or renew a DC licence unless",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the applicant has a permanent place of business, or a registered office, in Singapore",
+     "from": "dia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

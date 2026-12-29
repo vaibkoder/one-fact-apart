@@ -1,0 +1,511 @@
+{
+ "topic": "owners",
+ "title": "Who owns the code",
+ "blurb": "Finding every copyright owner before you change a project's licence.",
+ "questions": [
+  {
+   "id": "licensing-owners-01",
+   "pre": "Tessera Systems wants to relicense its AGPL code library. One module was written by Idris, a salaried engineer there. His employment contract does not mention copyright. He wrote the module",
+   "a": "as part of his assigned work",
+   "b": "as an unrelated hobby project",
+   "post": ", and it was later added to the library.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only work made in the course of employment belongs to the employer without a further document.",
+     "right": true
+    },
+    {
+     "text": "Where a contract is silent, work outside assigned duties is owned jointly with the employer.",
+     "right": false,
+     "why_not": "No rule shares ownership. Outside the course of employment, the author is the first owner."
+    },
+    {
+     "text": "A silent contract gives an employer only a licence of assigned work, and nothing over hobby work.",
+     "right": false,
+     "why_not": "For work made in the course of employment, the employer owns the copyright, not merely a licence."
+    }
+   ],
+   "advice_a": "Treat the module as Tessera's own. Keep his contract and a record of the task, and move on to the next contributor.",
+   "advice_b": "Ask Idris for a signed assignment, or a licence wide enough for the new terms, before you relicense. The module is his.",
+   "law": "The employer is the first owner of a work an employee makes in the course of a contract of service, subject to any contrary agreement. Otherwise the author is the first owner, and an assignment must be in writing and signed.",
+   "takeaway": "Ask what the employee was doing, not only whom he worked for.",
+   "note": "Find out whether Idris wrote the module as part of his job. If he did, you are the first owner without any further document ({1}), unless the two of you agreed otherwise. If it was an unrelated hobby project, he is the first owner as its author ({2|s 133(1)}). Adding it to your library did not change that, because an assignment must be in writing and signed ({3|s 138}). In that case, get a signed assignment or a licence that covers the new terms before you relicense.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 134(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z013",
+    "Z010",
+    "Z016",
+    "Z012"
+   ],
+   "support": [
+    {
+     "quote": "Subject to subsection (4), the employer is the first owner of any copyright in the relevant work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "This section applies where, in the course of a contract of service, the employee — (a) makes an authorial work;",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-owners-02",
+   "pre": "In 2024 Harbourlight Games engaged a freelance developer to write its matchmaking code, which it published under the GPL. Neither side ever mentioned copyright. She added her code to the project's public repository from",
+   "a": "an account in her own name",
+   "b": "an account belonging to Harbourlight",
+   "post": ". Harbourlight now wants to release the code under a different licence.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The code was commissioned, so the client owns it from the day it is paid for.",
+     "right": false,
+     "why_not": "A commission alone does not move copyright. The contractor is the first owner unless a written agreement says otherwise."
+    },
+    {
+     "text": "Whose account the code came from does not decide who owns the copyright.",
+     "right": true
+    },
+    {
+     "text": "Publishing code under the GPL ends the author's copyright in it.",
+     "right": false,
+     "why_not": "The GPL is a licence of copyright. The owner keeps the copyright."
+    }
+   ],
+   "advice_a": "Ask the freelancer for a signed assignment, or for a written licence that covers the new terms, before you relicense.",
+   "advice_b": null,
+   "law": "The author is the first owner. For agreements made since 21 November 2021, only a written one changes that. A client may have an implied licence, which goes no further than necessary. An assignment must be in writing and signed.",
+   "takeaway": "A commit log shows who sent the code, not who owns it.",
+   "note": "Get a signed document from the freelancer before you relicense, whichever account she used. As the author, she is the first owner of the copyright ({1}), and nobody agreed otherwise. You may have an implied licence to use the code, but that goes no further than necessary ({2}). Even sending the code in from an account of yours would not transfer anything, because an assignment must be in writing and signed ({3|s 138}). Ask for an assignment, or for a licence that covers the new terms.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Wave Studio [2022] SGHC 142 [119]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_142",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z010",
+    "Z063",
+    "Z016",
+    "Z011",
+    "Z062"
+   ],
+   "support": [
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "If necessity requires only the grant of a licence, the ambit of the licence must be the minimum which is required to secure to the Client the entitlement which the parties to the contract must have intended to confer upon him.",
+     "from": "case_2022_SGHC_142.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any written agreement made on or after 21 November 2021 by the person who would otherwise be the first owner of a copyright under those subsections",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "is entitled to retain the copyright in default of some express or implied term to the contrary effect",
+     "from": "case_2022_SGHC_142.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-owners-03",
+   "pre": "Two volunteers, Mei and Arun, added a payments feature to an AGPL project without signing anything. They",
+   "a": "worked on every line of it together",
+   "b": "each wrote separate functions within it",
+   "post": ". The maintainer wants to move the project to the MIT licence and has written consent from Mei only.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Whether it is one work or two, Arun owns copyright that the change would use.",
+     "right": true
+    },
+    {
+     "text": "Consent from whoever submitted the feature is enough to relicense all of it.",
+     "right": false,
+     "why_not": "Submitting code does not make someone the owner of another author's work."
+    },
+    {
+     "text": "Once a feature is merged, the maintainer owns it and consent is only a courtesy.",
+     "right": false,
+     "why_not": "Merging transfers nothing. An assignment needs signed writing."
+    }
+   ],
+   "advice_a": "Get Arun's written consent as well before the feature goes out under MIT. If he refuses, replace his functions, or the whole feature if the work cannot be separated, or leave it under the AGPL.",
+   "advice_b": null,
+   "law": "A work is jointly authored if made in collaboration with contributions that are not separate. Otherwise each author owns the separate part. The High Court has not decided whether one co-owner can grant a non-exclusive licence alone.",
+   "takeaway": "Joint or separate, collect every author's consent.",
+   "note": "Ask Arun as well as Mei before you change the licence. If they wrote separate functions, he is the first owner of his own ({1}). If they worked on every line together, the feature is probably a joint work, because their contributions are not separate ({2|s 10}). It is not settled whether one co-owner can then give a non-exclusive licence without the other, because the High Court has not decided it ({3}). The prudent course is the same either way. Get both consents in writing, or replace his functions, or the whole feature if it is joint.",
+   "position": "cautious",
+   "open_note": "The High Court has not decided whether one joint owner may grant a non-exclusive copyright licence without the other. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 10",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Wang Choong Li [2015] SGHC 128 [32]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGHC_128",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z010",
+    "Z001",
+    "Z081",
+    "Z082"
+   ],
+   "support": [
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "it is produced by the collaboration of 2 or more authors; and (b) the contributions of the authors are not separate.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "Even if it were possible for one co-owner to grant a licence without the consent of the others, such a licence could not possibly be an exclusive licence",
+     "from": "case_2015_SGHC_128.txt"
+    },
+    {
+     "quote": "a part-owner could not lend or deal with the entirety of the copyright without the authority of the other part-owners.",
+     "from": "case_2015_SGHC_128.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-owners-04",
+   "pre": "Kestrel Robotics is relicensing its AGPL library and is checking whose consent it needs. Ms Noor, an outside user who signed nothing, had posted a message",
+   "a": "describing a faster method, which Kestrel's engineer then coded himself",
+   "b": "containing forty lines of faster code, which Kestrel's engineer then merged",
+   "post": ". The result is still in the library.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Copyright protects code that someone wrote, not a method that someone suggested.",
+     "right": true
+    },
+    {
+     "text": "Only a contribution merged through the repository can give an outsider any rights in a program.",
+     "right": false,
+     "why_not": "Rights come from writing the code, not from the route by which it arrives."
+    },
+    {
+     "text": "An idea posted publicly is free to use, but posted code becomes a joint work once merged.",
+     "right": false,
+     "why_not": "Merging does not by itself make a joint work. She owns what she wrote."
+    }
+   ],
+   "advice_a": "No consent is needed from her for this. Keep the message and your engineer's commit as a record of who wrote the code.",
+   "advice_b": "Get Ms Noor's written consent to the new licence, or have the forty lines replaced by code that is not based on hers.",
+   "law": "Copyright protects the material form of a work and not the ideas in it. The Court of Appeal has said that a reader who writes in with suggestions is not an author. The author of code is its first owner.",
+   "takeaway": "Trace the lines of code, not the ideas behind them.",
+   "note": "Check whether what Ms Noor sent was an idea or code. If she described a faster method and your engineer wrote the code himself, you do not need her consent, because copyright does not protect ideas ({1}) and a person who sends in suggestions is not an author ({2|[80]}). If your engineer merged her forty lines, she is the first owner of what she wrote ({3}). You then need her written consent to the new licence, or replacement code that is not based on hers.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 [76]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    },
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 [80]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z077",
+    "Z078",
+    "Z010"
+   ],
+   "support": [
+    {
+     "quote": "would not be protected by the scope of copyright, as copyright protects the material form of a work, and not the ideas in the work.",
+     "from": "case_2011_SGCA_37.txt"
+    },
+    {
+     "quote": "a reader who writes in with suggestions for the improvement of the publication can be considered an “author”.",
+     "from": "case_2011_SGCA_37.txt"
+    },
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-owners-05",
+   "pre": "Quillfeather Pte Ltd publishes a program under the AGPL and wants to sell closed licences of it as well. Its founder wrote all the code",
+   "a": "as part of her job as its employee",
+   "b": "six months before the company was incorporated",
+   "post": ". Neither she nor the company has signed anything about copyright.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A company cannot be the employer of someone who wrote the code before the company existed.",
+     "right": true
+    },
+    {
+     "text": "A founder's work passes to her company on incorporation, but an employee's work never does.",
+     "right": false,
+     "why_not": "Work made in the course of employment is the employer's. Incorporation by itself transfers nothing."
+    },
+    {
+     "text": "Code written before incorporation has no owner until the company adopts it in its first licence.",
+     "right": false,
+     "why_not": "The author owns it from the time she writes it. Adoption by a company transfers nothing."
+    }
+   ],
+   "advice_a": "Go ahead, as far as her code is concerned. The company is the first owner. Keep evidence of her employment and role.",
+   "advice_b": "Have the founder sign a written assignment to the company before the first closed licence is sold.",
+   "law": "The employer is the first owner of a work made in the course of a contract of service. In other cases the author is the first owner, and an assignment is valid only if it is in writing and signed by or for the assignor.",
+   "takeaway": "Early code often still belongs to the founder personally.",
+   "note": "Check when and how the founder wrote the code before you sell anything. If she wrote it as part of her job as your employee, the company is the first owner ({1}) and you can go ahead as far as her code is concerned. If she wrote it before the company was incorporated, she was the first owner as its author ({2|s 133(1)}), and incorporation did not transfer it. Have her sign a written assignment to the company ({3|s 138}) before the first closed licence is sold.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 134(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z013",
+    "Z010",
+    "Z016",
+    "Z012"
+   ],
+   "support": [
+    {
+     "quote": "Subject to subsection (4), the employer is the first owner of any copyright in the relevant work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "This section applies where, in the course of a contract of service, the employee — (a) makes an authorial work;",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-owners-06",
+   "pre": "Nine outside volunteers wrote parts of an AGPL mapping tool run by Sundial Analytics. None of them signed anything. The header of every source file reads",
+   "a": "“Copyright the contributors”",
+   "b": "“Copyright Sundial Analytics”",
+   "post": ". Sundial wants to release the next version under the MIT licence.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The AGPL already lets the project's main owner choose a different open source licence.",
+     "right": false,
+     "why_not": "The AGPL gives no permission to license the work in any other way."
+    },
+    {
+     "text": "The volunteers agreed to any later licence by sending in their code.",
+     "right": false,
+     "why_not": "Sending code to an AGPL project does not by itself permit release on other terms."
+    },
+    {
+     "text": "A copyright line may name an owner, but it does not transfer anyone's copyright.",
+     "right": true
+    }
+   ],
+   "advice_a": "Trace the nine authors through the commit history and get each one's written consent, or replace what they wrote, before the MIT release.",
+   "advice_b": null,
+   "law": "The author is the first owner of a work. An assignment is valid only if it is in writing and signed by or for the assignor. The AGPL gives no permission to license the work in any other way.",
+   "takeaway": "A header is a claim, not a transfer.",
+   "note": "Go to the nine volunteers, whatever the file headers say. Each of them is the first owner of the parts he or she wrote ({1}), and an assignment to you would have to be in writing and signed by them or for them ({2|s 138}). A copyright line, even one in your name, is not that. Nor does the AGPL help, because it gives no permission to license the work in any other way ({3}). Use the commit history to find out who wrote what, then get written consents or replace the code.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    },
+    {
+     "label": "AGPL-3.0 s 5",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z010",
+    "Z016",
+    "Z096"
+   ],
+   "support": [
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "This License gives no permission to license the work in any other way, but it does not invalidate such permission if you have separately received it.",
+     "from": "agpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-owners-07",
+   "pre": "Rivet Labs hired a software house to write a program. The house signed an assignment of its copyright in everything it delivered. One module was written for the house in 2025 by",
+   "a": "an engineer on its own staff",
+   "b": "a freelancer who agreed nothing in writing",
+   "post": ". Rivet now wants to relicense the whole program.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Staff sign over their rights when they join, while a freelancer's rights pass once the fee is paid.",
+     "right": false,
+     "why_not": "Payment does not move copyright. For staff, the employer is the first owner without any document."
+    },
+    {
+     "text": "The house could assign only the copyright that it owned in the first place.",
+     "right": true
+    },
+    {
+     "text": "Freelancers own all their code, but staff share ownership of theirs with the employer.",
+     "right": false,
+     "why_not": "Work made by staff in the course of employment belongs to the employer alone, unless they agree otherwise."
+    }
+   ],
+   "advice_a": "Rely on the assignment for this module. Keep it with the house's confirmation that a member of its staff wrote the module as part of the job.",
+   "advice_b": "Get a signed assignment from the freelancer, or a licence that covers the new terms, before you relicense that module.",
+   "law": "The employer is the first owner of work made in the course of a contract of service. In other cases the author is the first owner unless a written agreement says otherwise. An assignment must be in writing and signed by or for the assignor.",
+   "takeaway": "Ask your supplier who actually wrote the code.",
+   "note": "Ask the software house who wrote the module. If a member of its staff wrote it as part of the job, the house was the first owner ({1}), and the assignment it signed passed the copyright to you. If a freelancer wrote it and agreed nothing in writing, the freelancer is the first owner as its author ({2|s 133(1)}). The house could not assign what it did not own, so you need a document signed by the freelancer or on his or her behalf ({3|s 138}). Get that, or a licence that covers the new terms, before you relicense the module.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 134(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr134-#pr134-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 133(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr133-#pr133-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z013",
+    "Z010",
+    "Z016",
+    "Z012",
+    "Z011"
+   ],
+   "support": [
+    {
+     "quote": "Subject to subsection (4), the employer is the first owner of any copyright in the relevant work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the first owner of copyright in a work is — (a) in the case of an authorial work — subject to subsection (2), the author;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "This section applies where, in the course of a contract of service, the employee — (a) makes an authorial work;",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "any written agreement made on or after 21 November 2021 by the person who would otherwise be the first owner of a copyright under those subsections",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "topic": "mules",
+ "title": "Accounts, SIM cards and Singpass",
+ "blurb": "When lending an account, a line or a login becomes an offence, and what to do with suspect money.",
+ "questions": [
+  {
+   "id": "scams-mules-01",
+   "pre": "A student answers a stranger's online offer of S$60. She registers a mobile line in her own name and sends him",
+   "a": "the SIM card by post",
+   "b": "a picture of the QR code that installs the eSIM",
+   "post": ". He does not say why he wants it. Her parents ask whether she is at risk of prosecution.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Sending the code counts as providing the SIM card, and she did it for gain.",
+     "right": true
+    },
+    {
+     "text": "Registering a line for someone else is an offence in itself, however it is handed over.",
+     "right": false,
+     "why_not": "The offence also needs a guilty belief. That belief is presumed here because she did it for gain."
+    },
+    {
+     "text": "A stranger who gives no reason is presumed to be a scammer, whatever he receives.",
+     "right": false,
+     "why_not": "The presumption is about her state of mind, not his. It comes from the payment and her failure to ask."
+    }
+   ],
+   "advice_a": "Yes. Ask the telco to end the line now, keep all the messages, and take legal advice before she gives a statement.",
+   "advice_b": null,
+   "law": "It is an offence to provide a SIM card registered in your own name knowing, or having reasonable grounds to believe, that it is for crime. That belief is presumed if you acted for gain or did not take reasonable steps to learn who and where the recipient was, or why the card was wanted.",
+   "takeaway": "Sending the QR code is handing over the SIM card.",
+   "note": "Yes, she is at risk, whichever way she sent it. The Miscellaneous Offences Act treats a code or link that installs an eSIM in the same way as a plastic card ({1|Miscellaneous Offences Act s 39A(3)}). It is an offence to provide a line registered in your own name with reasonable grounds to believe that it is for crime ({2|Miscellaneous Offences Act s 39B(1)}). The law presumes that belief if she did it for gain, or did not take reasonable steps to find out who he was or why he wanted it ({3|Miscellaneous Offences Act s 39B(2)}). She can try to prove otherwise. Ask the telco to end the line today, and keep the messages.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906 s 39A(3)",
+     "url": "https://sso.agc.gov.sg/Act/MOPONA1906?ProvIds=pr39A-#pr39A-",
+     "kind": "act"
+    },
+    {
+     "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906 s 39B(1)",
+     "url": "https://sso.agc.gov.sg/Act/MOPONA1906?ProvIds=pr39B-#pr39B-",
+     "kind": "act"
+    },
+    {
+     "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906 s 39B(2)",
+     "url": "https://sso.agc.gov.sg/Act/MOPONA1906?ProvIds=pr39B-#pr39B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L086",
+    "L087",
+    "L088"
+   ],
+   "support": [
+    {
+     "quote": "a means (such as an application, a code or a link) through which the SIM card in digital form can be downloaded",
+     "from": "mopona_part6a.txt"
+    },
+    {
+     "quote": "provides, or offers to provide, a SIM card registered using the person’s personal information to another person",
+     "from": "mopona_part6a.txt"
+    },
+    {
+     "quote": "the identity and physical location of the person to whom the SIM card is provided",
+     "from": "mopona_part6a.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-mules-02",
+   "pre": "A factory worker has a spare SIM card registered in his own name. He gives it free of charge",
+   "a": "to a man he met online, without asking why he wants it",
+   "b": "to his mother, who wants it for calls to the family",
+   "post": ". He asks whether he has a legal problem.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Members of one family may pass SIM cards among themselves under a family exemption.",
+     "right": false,
+     "why_not": "The Act has no family exemption. He is safe because nothing suggests crime, and no presumption applies."
+    },
+    {
+     "text": "A man met online is presumed in law to be a criminal, while a relative is not.",
+     "right": false,
+     "why_not": "The law presumes nothing about the man. It presumes a guilty belief in the giver who did not ask."
+    },
+    {
+     "text": "Giving a card without asking who wants it and why is presumed to show a guilty belief.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Ask the telco to end the line today, keep the messages, and take legal advice before speaking to the police.",
+   "advice_b": "Not on these facts. Consider moving the line into her name so that the records are right.",
+   "law": "It is an offence to provide a SIM card registered in your own name knowing, or having reasonable grounds to believe, that it is for crime or for wrongful gain or loss. The belief is presumed if you acted for gain, or did not take reasonable steps to learn who the recipient was or why the card was wanted.",
+   "takeaway": "Ask who wants the card and why before you hand it over.",
+   "note": "If you gave the card to a man you met online without asking why, yes, you have a problem, even though he paid nothing. It is an offence to give someone a SIM card in your own name with reasonable grounds to believe that it is for crime ({1|Miscellaneous Offences Act s 39B(1)}). The law presumes that belief if you took no reasonable steps to learn who he was or why he wanted it ({2|Miscellaneous Offences Act s 39B(2)}). End the line today. If you gave it to your mother for family calls, you do not have that problem. You knew who she was and why she wanted it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906 s 39B(1)",
+     "url": "https://sso.agc.gov.sg/Act/MOPONA1906?ProvIds=pr39B-#pr39B-",
+     "kind": "act"
+    },
+    {
+     "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906 s 39B(2)",
+     "url": "https://sso.agc.gov.sg/Act/MOPONA1906?ProvIds=pr39B-#pr39B-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L087",
+    "L088"
+   ],
+   "support": [
+    {
+     "quote": "provides, or offers to provide, a SIM card registered using the person’s personal information to another person",
+     "from": "mopona_part6a.txt"
+    },
+    {
+     "quote": "the identity and physical location of the person to whom the SIM card is provided",
+     "from": "mopona_part6a.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-mules-03",
+   "pre": "For two months, a trading company let an overseas buyer's agent route payments through its bank account. The money proves to be from scams. Before agreeing, the company had",
+   "a": "asked nothing about the payments",
+   "b": "checked his identity, contracts and invoices, which looked genuine",
+   "post": ". It asks about its risk of prosecution.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A company can be prosecuted only if it made no checks whatever before it agreed.",
+     "right": false,
+     "why_not": "Weak checks may not be enough. The Act asks for reasonable steps, not for any step at all."
+    },
+    {
+     "text": "Invoices are a complete defence, because they show that real goods changed hands.",
+     "right": false,
+     "why_not": "No single document is a complete defence. The question is whether the steps taken were reasonable."
+    },
+    {
+     "text": "The offence turns on whether it took reasonable steps to learn where the money came from.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat the risk as serious. Stop the payments, keep every record, report your suspicion, and take criminal law advice before you answer the police.",
+   "advice_b": "You are in a stronger position. Stop the payments, keep proof of every check, and report what you now suspect.",
+   "law": "It is an offence to be concerned in an arrangement that helps handle criminal proceeds by letting money pass through your payment account without reasonable steps to ascertain its source or destination. It is a defence to prove no knowledge and no reasonable ground to believe it was criminal.",
+   "takeaway": "Your checks before you agree are your best protection.",
+   "note": "If you asked nothing, treat this as a serious risk. The offence covers money passing through your account where you did not take reasonable steps to learn its source or destination ({1|CDSA s 55A(1)}). If you checked his identity, contracts and invoices, you are in a stronger position. The checks also support a defence that you had no reason to believe the money was criminal ({2|CDSA s 55A(3)}). The Act does not define reasonable steps, so it is not settled whether yours were enough. In both cases stop the payments, keep your records, and report your suspicion to a Suspicious Transaction Reporting Officer ({3|CDSA s 45(1)}).",
+   "position": "cautious",
+   "open_note": "The Act does not define what reasonable steps are for a business, so whether particular checks were enough is an open question.",
+   "cites": [
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 55A(1)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr55A-#pr55A-",
+     "kind": "act"
+    },
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 55A(3)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr55A-#pr55A-",
+     "kind": "act"
+    },
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 45(1)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L093",
+    "L096",
+    "L138",
+    "L139"
+   ],
+   "support": [
+    {
+     "quote": "A fails to take reasonable steps to ascertain the source or destination of the money",
+     "from": "cdsa.txt"
+    },
+    {
+     "quote": "it is a defence to prove that the person did not know and had no reasonable ground to believe that the arrangement mentioned in subsection (1)(a) related to any person’s benefits",
+     "from": "cdsa.txt"
+    },
+    {
+     "quote": "the person must disclose the knowledge or suspicion or the information or other matter on which that knowledge or suspicion is based to a Suspicious Transaction Reporting Officer as soon as is reasonably practicable",
+     "from": "cdsa.txt"
+    },
+    {
+     "quote": "shall be liable on conviction to a fine not exceeding $1 million or twice the value of the benefits",
+     "from": "cdsa.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-mules-04",
+   "pre": "An office worker gives his Singpass password to",
+   "a": "an online lender he has never met, who promised him a quick loan",
+   "b": "his daughter, who sits beside him and files his tax return",
+   "post": ". He asks whether he may have committed an offence.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A guilty belief is presumed if he acted for gain or did not check who the recipient was.",
+     "right": true
+    },
+    {
+     "text": "Singpass details may be shared with close family, but the law forbids sharing them with others.",
+     "right": false,
+     "why_not": "The exception is for a lawful transaction in his name. It does not turn on family."
+    },
+    {
+     "text": "Giving the password to anyone who is not physically with you is an offence in itself.",
+     "right": false,
+     "why_not": "Presence is not the test. The offence needs reasonable grounds to believe that the purpose is criminal."
+    }
+   ],
+   "advice_a": "Yes. Change the password at once, tell Singpass and the police, and take legal advice before you give a statement.",
+   "advice_b": "Not on these facts. Change the password anyway, and next time log in yourself while she helps.",
+   "law": "It is an offence to disclose your Singpass login knowing, or having reasonable grounds to believe, that it is for an offence. That belief is presumed if you act for any gain or do not take reasonable steps to learn who and where the recipient is. Disclosure for a lawful transaction in your name is allowed.",
+   "takeaway": "Before anyone uses your login, find out who and where they are, and why they want it.",
+   "note": "If you gave the password to an online lender you had never met, yes, you may have committed an offence. The Computer Misuse Act 1993 makes it an offence to disclose your login with reasonable grounds to believe that it is for a crime ({1}). That belief is presumed if you acted for gain, such as a promised loan, or did not check who and where the recipient was ({2}). If your daughter used it to file your own tax return, you are safe, because the Act allows disclosure for a lawful transaction in your name ({3}). Change the password in both cases.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Computer Misuse Act 1993 s 8A(1)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr8A-#pr8A-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 8A(3)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr8A-#pr8A-",
+     "kind": "act"
+    },
+    {
+     "label": "Computer Misuse Act 1993 s 8A(4)",
+     "url": "https://sso.agc.gov.sg/Act/CMA1993?ProvIds=pr8A-#pr8A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L089",
+    "L090",
+    "L091",
+    "L140"
+   ],
+   "support": [
+    {
+     "quote": "who does so knowing, or having reasonable grounds to believe, that the purpose of the disclosure or provision is for any person to commit",
+     "from": "cma.txt"
+    },
+    {
+     "quote": "the user fails to take reasonable steps to ascertain the identity and physical location of the person to whom the password, access code or means of securing access is disclosed or provided",
+     "from": "cma.txt"
+    },
+    {
+     "quote": "to use or access the national digital identity service to carry out a transaction in the identity of the user for a lawful purpose",
+     "from": "cma.txt"
+    },
+    {
+     "quote": "that the purpose of committing, or facilitating the commission of, an offence was carried out",
+     "from": "cma.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-mules-05",
+   "pre": "A company finds in its bank account S$30,000 from someone it does not know. The finance manager has good reason to think that the money was",
+   "a": "sent by a stranger who mistyped an account number",
+   "b": "taken from a scam victim",
+   "post": ". She asks whether telling the bank is enough.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only stolen money has to go back, because a careless sender bears the cost of a typing error.",
+     "right": false,
+     "why_not": "A careless sender does not lose the money. Keeping it can be dishonest misappropriation."
+    },
+    {
+     "text": "Suspected proceeds of crime must be reported to the authorities as well as to the bank.",
+     "right": true
+    },
+    {
+     "text": "Money sent by mistake becomes the company's own after a month, while stolen money never does.",
+     "right": false,
+     "why_not": "No waiting period makes it the company's. Using money you know came by mistake can be an offence."
+    }
+   ],
+   "advice_a": "Yes, for now. Tell the bank in writing today, leave the money untouched, and let the bank deal with its return.",
+   "advice_b": "No. Tell the bank today and leave the money untouched. Also report your suspicion to the Suspicious Transaction Reporting Officer as soon as reasonably practicable.",
+   "law": "Using money you know was sent by mistake can be dishonest misappropriation. Retaining money with reason to believe it came from fraud is an offence, subject to a defence such as a prompt report to the bank. Suspicions of criminal proceeds that arise in business must also be reported to a Suspicious Transaction Reporting Officer.",
+   "takeaway": "If you suspect a crime, tell the authorities as well as your bank.",
+   "note": "If a stranger mistyped the number, telling the bank and leaving the money alone is enough for now. Do not spend it, because using money you know came by mistake can be dishonest misappropriation ({1}). If you think it was taken from a scam victim, do more. Tell the bank at once, because holding such money can be an offence ({2}), and a prompt report to the bank supports a defence ({3}). Then report your suspicion to a Suspicious Transaction Reporting Officer as well ({4|CDSA s 45(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Penal Code 1871 s 403",
+     "url": "https://sso.agc.gov.sg/Act/PC1871?ProvIds=pr403-#pr403-",
+     "kind": "act"
+    },
+    {
+     "label": "Penal Code 1871 s 411(1)",
+     "url": "https://sso.agc.gov.sg/Act/PC1871?ProvIds=pr411-#pr411-",
+     "kind": "act"
+    },
+    {
+     "label": "Penal Code 1871 s 411(3)",
+     "url": "https://sso.agc.gov.sg/Act/PC1871?ProvIds=pr411-#pr411-",
+     "kind": "act"
+    },
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 45(1)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L096",
+    "L098",
+    "L099",
+    "L100",
+    "L101"
+   ],
+   "support": [
+    {
+     "quote": "A receives money transferred to his bank account from Z’s bank account. A discovers that Z did not intend to transfer the money to him. A retains the money and appropriates it to his own use.",
+     "from": "penal.txt"
+    },
+    {
+     "quote": "knowing or having reason to believe the property to be stolen property or property obtained in whole or in part through an offence involving fraud or dishonesty",
+     "from": "penal.txt"
+    },
+    {
+     "quote": "A makes a report of the funds to the bank management and expresses his belief of the origins of the funds",
+     "from": "penal.txt"
+    },
+    {
+     "quote": "the person must disclose the knowledge or suspicion or the information or other matter on which that knowledge or suspicion is based to a Suspicious Transaction Reporting Officer as soon as is reasonably practicable",
+     "from": "cdsa.txt"
+    },
+    {
+     "quote": "to a fine not exceeding $250,000 or to imprisonment for a term not exceeding 3 years or to both",
+     "from": "cdsa.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-mules-06",
+   "pre": "An accountant at a furniture exporter suspects that a new customer's S$90,000 deposit is money from scams. The exporter",
+   "a": "has already shipped the goods",
+   "b": "has turned the order down",
+   "post": ". She asks whether a report to the authorities is still needed.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A report is needed for every payment above S$20,000, whether or not the sale went ahead.",
+     "right": false,
+     "why_not": "No amount sets off the duty. The test is knowledge or reasonable suspicion."
+    },
+    {
+     "text": "Exporters are regulated in the same way as banks, so they must report every refused order.",
+     "right": false,
+     "why_not": "The duty is not limited to regulated firms, and the test is suspicion, not refusal."
+    },
+    {
+     "text": "The duty to report a suspicion applies whether or not the transaction was completed.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Use your company's reporting procedure if it has one, so that the Suspicious Transaction Reporting Officer is told as soon as reasonably practicable. Speak to the police before moving the deposit.",
+   "advice_b": null,
+   "law": "A person who, in the course of work, knows or has reasonable grounds to suspect that property is linked to criminal conduct must disclose it to a Suspicious Transaction Reporting Officer as soon as reasonably practicable. The duty applies whether or not the transaction was completed. An employee who reports under the employer's procedure has a defence.",
+   "takeaway": "Refusing the deal does not remove the duty to report.",
+   "note": "Yes, report it, even if you turned the order down. Anyone who comes to suspect at work, on reasonable grounds, that property is linked to crime must tell a Suspicious Transaction Reporting Officer as soon as reasonably practicable ({1|CDSA s 45(1)}). This is not only a rule for banks. It applies whether or not the transaction was completed ({2|CDSA s 45(2)}), so refusing the order does not end it. As an employee, you have a defence if you reported through your employer's own procedure ({3|CDSA s 45(8)}), so use it if there is one. Then speak to the police before you return the deposit or move it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 45(1)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    },
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 45(2)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    },
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 45(8)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L096",
+    "L097",
+    "L152"
+   ],
+   "support": [
+    {
+     "quote": "the person must disclose the knowledge or suspicion or the information or other matter on which that knowledge or suspicion is based to a Suspicious Transaction Reporting Officer as soon as is reasonably practicable",
+     "from": "cdsa.txt"
+    },
+    {
+     "quote": "must make the disclosure mentioned in that subsection regardless of whether the transaction was completed",
+     "from": "cdsa.txt"
+    },
+    {
+     "quote": "the person disclosed the information or other matter in question to the appropriate person in accordance with the procedure established by the person’s employer",
+     "from": "cdsa.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-mules-07",
+   "pre": "A delivery rider gives a man he met online his banking login, so that the man can receive S$40,000 and send it on. He does not ask why the man needs his account. The money is from scams. The rider was",
+   "a": "paid S$200 for his help",
+   "b": "given nothing for his help",
+   "post": ". He asks whether he is at risk of prosecution.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only the man who sent the money on can be prosecuted, and the rider merely lent his login.",
+     "right": false,
+     "why_not": "The offence is aimed at account holders who let others control their accounts."
+    },
+    {
+     "text": "The offence rests on handing over the account without asking why, not on being paid.",
+     "right": true
+    },
+    {
+     "text": "Anyone whose account receives stolen money is guilty, whatever he knew or asked.",
+     "right": false,
+     "why_not": "Receiving the money is not enough alone. The offence looks at what he did and what he failed to ask."
+    }
+   ],
+   "advice_a": "Yes. Tell the bank at once so that it can stop the account, keep every message, and take criminal law advice before he gives a statement.",
+   "advice_b": null,
+   "law": "It is an offence to be concerned in an arrangement that helps handle criminal proceeds by letting another person use your payment account, without reasonable steps to learn why. It is a defence to prove no knowledge and no reasonable ground to believe this. The maximum is a S$50,000 fine, three years in prison, or both.",
+   "takeaway": "Doing it for free is no answer.",
+   "note": "Yes, you are at risk, even if you were paid nothing. It is an offence to let someone use your account in an arrangement that handles criminal money, where you did not take reasonable steps to learn why he needed it ({1|CDSA s 55A(1)}). Payment is not part of that test. The High Court has said that the offence is aimed at handing over control of an account ({2|Mohamed Erzan v PP [14]}). You have a defence if you prove that you did not know, and had no reasonable ground to believe, that the money was criminal ({3|CDSA s 55A(3)}), but asking nothing makes that hard.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 55A(1)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr55A-#pr55A-",
+     "kind": "act"
+    },
+    {
+     "label": "Mohamed Erzan Taib Zohri v Public Prosecutor [2026] SGHC 183 [14]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_183",
+     "kind": "case"
+    },
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 55A(3)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr55A-#pr55A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L092",
+    "L093",
+    "L094",
+    "L095"
+   ],
+   "support": [
+    {
+     "quote": "A fails to take reasonable steps to ascertain the purpose of B or that other person being able to access, operate or control the payment account",
+     "from": "cdsa.txt"
+    },
+    {
+     "quote": "specifically criminalises the act of the account holder handing over control of a bank account to another person",
+     "from": "case_2026_SGHC_183.txt"
+    },
+    {
+     "quote": "it is a defence to prove that the person did not know and had no reasonable ground to believe that the arrangement mentioned in subsection (1)(a) related to any person’s benefits",
+     "from": "cdsa.txt"
+    },
+    {
+     "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 3 years or to both",
+     "from": "cdsa.txt"
+    }
+   ]
+  }
+ ]
+}

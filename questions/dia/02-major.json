@@ -1,0 +1,675 @@
+{
+ "topic": "major",
+ "title": "Who needs a major provider licence",
+ "blurb": "The thresholds, whose service it is, and who counts as a user in Singapore.",
+ "questions": [
+  {
+   "id": "dia-major-01",
+   "pre": "A company runs a co-location data centre here, used by hundreds of businesses. It was designed to supply 12 MW to IT and network equipment. Tenants currently draw",
+   "a": "11 MW",
+   "b": "4 MW",
+   "post": ". Should it plan for a major provider licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Tenants could increase their use without notice, so IMDA looks at the peak in the last three years.",
+     "right": false,
+     "why_not": "The three-year average is the cloud revenue test, not the data centre test."
+    },
+    {
+     "text": "The threshold is measured by the capacity the data centre was designed to supply.",
+     "right": true
+    },
+    {
+     "text": "Any co-location data centre needs this licence once it has tenants, whatever its size.",
+     "right": false,
+     "why_not": "The major licence starts at 10 MW; smaller sites may need only a DC licence."
+    }
+   ],
+   "advice_a": "Yes. Plan to apply when Part 3 starts, and prepare a separate application for the DC licence under Part 4.",
+   "advice_b": null,
+   "law": "Once in force, the Schedule will treat a data centre facility service as major at a critical IT load of 10 MW. That means the maximum power the data centre is designed to supply to IT and network equipment. Its loss must also be likely to disrupt many businesses.",
+   "takeaway": "Count the megawatts it was designed for, not the megawatts in use.",
+   "note": "Yes, plan for it, whatever your tenants draw today. The Act is not yet in force, but it will treat a data centre service as major once the critical IT load reaches 10 MW ({1|Digital Infrastructure Act 2026 Sch para 3}). Critical IT load means the most power the data centre is designed to supply to IT and network equipment, not the amount in use ({2|s 2}). Yours is 12 MW, even if the tenants use far less. With hundreds of businesses relying on it, you should also expect to meet the test that its loss would disrupt many of them ({3|s 2}). Prepare a DC licence application as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, critical IT load",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, major foundational digital infrastructure service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M017",
+    "M027",
+    "M013",
+    "M048"
+   ],
+   "support": [
+    {
+     "quote": "means a data centre facility service delivered in a data centre which carries a critical IT load of at least 10 megawatts (MW)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means the maximum electrical power capacity for which the data centre is designed to supply electrical power to any information technology and network telecommunications equipment",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "will be required to hold both a major FDI licence and a DC licence",
+     "from": "mddi_outcome.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-major-02",
+   "pre": "A company runs a data centre in Singapore with a critical IT load of 15 MW. The site is used",
+   "a": "only for the company's own systems",
+   "b": "for its own systems and to host servers for hundreds of other businesses",
+   "post": ". Will it need a major provider licence once Part 3 starts?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Own-use sites fall outside the whole Act, because only commercial operators are regulated.",
+     "right": false,
+     "why_not": "An own-use data centre still needs a DC licence under Part 4."
+    },
+    {
+     "text": "The site is large enough only when the customers' share of the load itself reaches 10 MW.",
+     "right": false,
+     "why_not": "The Act measures the load of the data centre, not each customer group's share."
+    },
+    {
+     "text": "A data centre used solely by its operator is generally not a service to anyone; hosting others is.",
+     "right": true
+    }
+   ],
+   "advice_a": "No major licence on these facts. Prepare for the DC licence under Part 4, which covers data centres run for own use.",
+   "advice_b": "Yes, plan for one. Hosting others' servers is a data centre facility service, and the site is above 10 MW. Prepare for the DC licence too.",
+   "law": "Once in force, the Act will count hosting another party's computers as a data centre facility service. It excludes a data centre used solely by its operator, except to provide cloud services to unrelated parties. The service becomes major at 10 MW if its loss would disrupt many businesses.",
+   "takeaway": "Own use escapes the major licence, not the data centre licence.",
+   "note": "If the site serves only your own systems, you should not need a major provider licence. The Act, which is not yet in force, generally leaves out a data centre used solely by the party operating it ({1|Digital Infrastructure Act 2026 s 2}). You will still need a DC licence, because that one covers sites run for own use ({2|s 23(2)(a)}). If you also host servers for hundreds of other businesses, plan for both licences. Hosting others is a data centre facility service ({3|s 2}), and at 15 MW you are over the 10 MW threshold ({4|Sch para 3}). Your own systems on the site do not take it back out.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M025",
+    "M037",
+    "M026",
+    "M017",
+    "M013",
+    "M024"
+   ],
+   "support": [
+    {
+     "quote": "excludes a service provided in a data centre where the service is used solely by the party operating the data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "includes a service to host, within the data centre, the computers or computer systems of a party other than the party operating the data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means a data centre facility service delivered in a data centre which carries a critical IT load of at least 10 megawatts (MW)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "includes a service provided in a data centre where the service is used solely by the party operating the data centre to provide a cloud computing service to one or more other parties unrelated to itself",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-major-03",
+   "pre": "A company runs a 12 MW data centre for one purpose, which is to deliver its own cloud service. No one else's equipment is in it. The cloud customers are",
+   "a": "hundreds of unrelated businesses",
+   "b": "the company's own subsidiaries",
+   "post": ". Should it plan for a major provider licence for the data centre?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act brings in a self-used data centre only when it serves cloud customers unrelated to the operator.",
+     "right": true
+    },
+    {
+     "text": "A group's internal cloud is exempt from both licences because no money changes hands.",
+     "right": false,
+     "why_not": "The Act does not ask about payment, and the DC licence has no such exemption."
+    },
+    {
+     "text": "Cloud data centres are judged by cloud revenue alone, so only paying customers count.",
+     "right": false,
+     "why_not": "A 12 MW data centre facility service is tested by its load, not by revenue."
+    }
+   ],
+   "advice_a": "Yes. Plan for a major licence for the data centre, check the cloud service against the revenue threshold, and prepare for the DC licence.",
+   "advice_b": "Not on the wording. Record how the customers are related to you, raise it with IMDA, and prepare for the DC licence in any event.",
+   "law": "Once in force, the Act will treat a data centre used solely by its operator as a facility service only where it provides cloud services to parties unrelated to itself. Part 4 will apply to the site either way.",
+   "takeaway": "For a cloud provider's own data centre, ask who the cloud customers are.",
+   "note": "If your cloud customers are unrelated businesses, plan for a major provider licence for the data centre itself. The Act, not yet in force, counts a site you use solely to provide cloud services to unrelated parties ({1|Digital Infrastructure Act 2026 s 2}), and 12 MW is over the 10 MW threshold ({2|Sch para 3}). If the only customers are your own subsidiaries, the wording leaves the site out of that licence. The Act does not say what makes a party unrelated, so the edge is not settled; raise it with IMDA. In both cases you will need a DC licence as operator ({3|s 23(1)}).",
+   "position": "cautious",
+   "open_note": "The Act does not define when a party is \"unrelated\" to the operator, and no guidance has been issued.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M024",
+    "M017",
+    "M035",
+    "M025",
+    "M013"
+   ],
+   "support": [
+    {
+     "quote": "includes a service provided in a data centre where the service is used solely by the party operating the data centre to provide a cloud computing service to one or more other parties unrelated to itself",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means a data centre facility service delivered in a data centre which carries a critical IT load of at least 10 megawatts (MW)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "excludes a service provided in a data centre where the service is used solely by the party operating the data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-major-04",
+   "pre": "A company sells a cloud service used by thousands of businesses in Singapore. It has averaged $180 million a year from them for three years. Customers use it to",
+   "a": "run the company's ready-made accounting software",
+   "b": "deploy and run their own applications on its platform",
+   "post": ". Will the cloud service need a major provider licence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Accounting software falls under finance sector rules, which displace this Act.",
+     "right": false,
+     "why_not": "The Act has no such carve-out; the point is the category of cloud service."
+    },
+    {
+     "text": "Platform services are regulated cloud services, and ready-made software is not.",
+     "right": true
+    },
+    {
+     "text": "The revenue test counts only income from customers who control the underlying servers.",
+     "right": false,
+     "why_not": "In neither category do customers control the underlying servers."
+    }
+   ],
+   "advice_a": "No. Ready-made software is outside this licence. Check separately whether you operate a data centre or provide platform or infrastructure services as well.",
+   "advice_b": "Yes, plan to apply when Part 3 starts. A platform service at that revenue, relied on by so many businesses, should qualify.",
+   "law": "Once in force, the Schedule will cover Infrastructure-as-a-Service and Platform-as-a-Service, but not Software-as-a-Service. The threshold is an average of $100 million a year from users in Singapore over the three preceding years.",
+   "takeaway": "Software-as-a-Service is outside the major cloud licence, however large.",
+   "note": "If customers simply use your ready-made accounting software, the service is outside this licence, whatever it earns. The Act, which is not yet in force, covers infrastructure and platform cloud services and expressly leaves out Software-as-a-Service ({1|Digital Infrastructure Act 2026 Sch para 3}). If customers deploy and run their own applications on your platform, that is a platform service ({2|Sch para 3}). At $180 million a year from users in Singapore you are over the $100 million threshold ({3|Sch para 3}), so plan to apply. Many providers sell both, so look at each service separately, and check whether you also operate a data centre.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, regulated cloud computing service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, Platform-as-a-Service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major regulated cloud computing service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M019",
+    "M021",
+    "M018",
+    "M020",
+    "M013"
+   ],
+   "support": [
+    {
+     "quote": "falls within the category of Infrastructure‑as‑a‑Service or Platform‑as‑a‑Service but not Software‑as‑a‑Service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is provided the capability to deploy, manage and run customer‑created or customer‑acquired software applications",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "has generated revenue from users in Singapore of at least $100 million per year on average over the 3 preceding years",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "can use the cloud computing service provider’s software applications running on a cloud computing infrastructure",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-major-05",
+   "pre": "An infrastructure cloud provider serves thousands of Singapore businesses. However it is counted, its revenue from them was $70 million, then $90 million, and in the latest year",
+   "a": "$120 million",
+   "b": "$150 million",
+   "post": ". Is it over the threshold for a major provider licence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The threshold is met only if revenue doubles within three years, and just one of these does.",
+     "right": false,
+     "why_not": "Growth is not the test."
+    },
+    {
+     "text": "The latest year alone decides it, and the threshold is higher than $120 million.",
+     "right": false,
+     "why_not": "The threshold is $100 million, but it is an average over three years."
+    },
+    {
+     "text": "The test is the average over three preceding years, and only one of the two averages reaches $100 million.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not yet. The average is about $93 million. Recalculate every year, because another year at this level is likely to take you over.",
+   "advice_b": "Yes. The average is about $103 million, so plan to apply when Part 3 starts.",
+   "law": "Once in force, the Schedule will treat a regulated cloud service as major if its revenue from users in Singapore was at least $100 million a year on average over the 3 preceding years.",
+   "takeaway": "One big year does not decide it; the three-year average does.",
+   "note": "The test is an average, so a single year above $100 million does not settle it. Once the Act is in force, an infrastructure cloud service will meet the Schedule's test if revenue from users in Singapore averaged at least $100 million a year over the 3 preceding years ({1|Digital Infrastructure Act 2026 Sch para 3}). With $120 million in the latest year, your average is about $93 million and you are below it, though another year like that would probably take you over. With $150 million, the average is about $103 million, and you should plan to apply for the licence ({2|s 7(1)}). Recalculate each year.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major regulated cloud computing service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 7(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M018",
+    "M011",
+    "M019",
+    "M013"
+   ],
+   "support": [
+    {
+     "quote": "has generated revenue from users in Singapore of at least $100 million per year on average over the 3 preceding years",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "unless the person has in force a major FDI licence granted under section 8 that entitles the person to provide the service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "falls within the category of Infrastructure‑as‑a‑Service or Platform‑as‑a‑Service but not Software‑as‑a‑Service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-major-06",
+   "pre": "An infrastructure cloud provider is working out its revenue from users in Singapore. One large customer is a German company. It has staff working here and is",
+   "a": "registered in Singapore as a foreign company",
+   "b": "not registered in Singapore",
+   "post": ". Does that customer's spending count towards the threshold?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A business is a user in Singapore if it is registered or incorporated under written law.",
+     "right": true
+    },
+    {
+     "text": "Spending counts where the invoice is paid, and only a registered company can pay in Singapore.",
+     "right": false,
+     "why_not": "The Act does not look at where invoices are paid."
+    },
+    {
+     "text": "Staff in Singapore count as separate users, but only if their employer pays local taxes.",
+     "right": false,
+     "why_not": "Tax is not part of the definition."
+    }
+   ],
+   "advice_a": "Yes. Count it, and note how you attribute the spending while guidance on the calculation is awaited.",
+   "advice_b": "Not as a business user, on the wording. Keep the customer on a watch list in case it registers here.",
+   "law": "Once in force, the Act will define a business user in Singapore as one registered under any written law, even if incorporated outside Singapore, or incorporated under any written law. How revenue is attributed to users has been left to later guidance.",
+   "takeaway": "For business customers, look for registration, not for people on the ground.",
+   "note": "Count the customer if it is registered here. The Act, not yet in force, treats a business as a user in Singapore if it is registered under any written law, even if it was incorporated elsewhere, or if it is incorporated under one ({1|Digital Infrastructure Act 2026 s 2}). A German company registered in Singapore as a foreign company fits that. If it is not registered, having staff here does not make the company a user in Singapore on this wording. How revenue is to be attributed is still to be explained ({2|MDDI consultation outcome, 8 Sep 2026}), so keep a clear note of the method you use for each large customer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, user in Singapore",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI consultation outcome (8 Sep 2026)",
+     "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M022",
+    "M030",
+    "M018",
+    "M031"
+   ],
+   "support": [
+    {
+     "quote": "means a user which is registered (even if incorporated outside Singapore) or incorporated under any written law",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Ahead of the commencement of the licensing regimes, MDDI and IMDA will provide information on these implementation details",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "has generated revenue from users in Singapore of at least $100 million per year on average over the 3 preceding years",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "how revenue should be calculated (e.g., gross vs net revenue; attribution of revenue from users in Singapore)",
+     "from": "mddi_outcome.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-major-07",
+   "pre": "A platform cloud provider sells partly through resellers. Over the last three years its yearly revenue from users in Singapore averaged $115 million gross, or $92 million after resellers' share. Its audited accounts use the",
+   "a": "gross figure",
+   "b": "net figure",
+   "post": ". Should it plan for a major provider licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act adopts whichever figure appears in the audited accounts, plus a margin of 10%.",
+     "right": false,
+     "why_not": "The Act says nothing about accounts or a margin."
+    },
+    {
+     "text": "The Act does not say whether revenue is gross or net, so its own accounts do not settle it.",
+     "right": true
+    },
+    {
+     "text": "Reseller sales never count, because the reseller is the provider of the service it sells.",
+     "right": false,
+     "why_not": "The Act does not say that; attribution has been left to later guidance."
+    }
+   ],
+   "advice_a": "Yes, plan as if you will need one, and ask IMDA early how it will count reseller revenue. Do not rely on the figure in your accounts.",
+   "advice_b": null,
+   "law": "The Schedule, not yet in force, refers to revenue generated from users in Singapore, averaging at least $100 million a year. It does not say whether that is gross or net. MDDI has said details will be provided before the licensing regimes start.",
+   "takeaway": "Until revenue is explained, plan on the higher figure.",
+   "note": "Plan as if you will need the licence. The Act, which is not yet in force, sets the threshold at an average of $100 million a year in revenue from users in Singapore ({1|Digital Infrastructure Act 2026 Sch para 3}), but it does not say whether that means gross or net. The point was raised in the public consultation, and MDDI answered that details will be provided before licensing starts ({2|MDDI consultation outcome, 8 Sep 2026}). So the point is not settled, and the way your own accounts show the sales does not answer it. You are above the line on one count and below it on the other. Ask IMDA early.",
+   "position": "cautious",
+   "open_note": "The Act does not say whether revenue is gross or net, or how reseller sales are attributed. MDDI has promised details before the regimes start.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major regulated cloud computing service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI consultation outcome (8 Sep 2026)",
+     "url": "https://www.mddi.gov.sg/newsroom/public-consultation-on-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M018",
+    "M030",
+    "M031"
+   ],
+   "support": [
+    {
+     "quote": "has generated revenue from users in Singapore of at least $100 million per year on average over the 3 preceding years",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "Ahead of the commencement of the licensing regimes, MDDI and IMDA will provide information on these implementation details",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "how revenue should be calculated (e.g., gross vs net revenue; attribution of revenue from users in Singapore)",
+     "from": "mddi_outcome.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-major-08",
+   "pre": "An infrastructure cloud provider has averaged $140 million a year for three years from thousands of businesses in Singapore. It serves them from data centres in",
+   "a": "Singapore",
+   "b": "Malaysia and Japan",
+   "post": ". Should it plan for a major provider licence for the cloud service?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Offshore providers are caught because the Act licenses every data centre whose customers are here.",
+     "right": false,
+     "why_not": "The data centre licence covers only data centres located in Singapore."
+    },
+    {
+     "text": "A cloud provider is caught only if its data centres reach 10 MW, wherever they are.",
+     "right": false,
+     "why_not": "A cloud service is tested by revenue, not by megawatts."
+    },
+    {
+     "text": "The licence covers services to users in Singapore, whether provided from here or abroad.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Plan to apply when Part 3 starts, wherever the servers are.",
+   "advice_b": null,
+   "law": "Once in force, Part 3 will apply to anyone who provides a major foundational digital infrastructure service to users in Singapore, whether from within or outside Singapore. MDDI has said overseas providers are held to the same security and resilience requirements.",
+   "takeaway": "For the cloud licence, look at where the users are.",
+   "note": "Yes, plan to apply. The Act is not yet in force, but Part 3 will cover a major service provided to users in Singapore whether it comes from within or outside the country ({1|Digital Infrastructure Act 2026 s 3(1)(a)}). At $140 million a year your cloud service is over the $100 million threshold ({2|Sch para 3}). Moving or keeping the servers in Malaysia and Japan does not take you out, and MDDI has said that overseas providers who are licensed will be held to the same requirements as local ones ({3|MDDI closing speech, para 135}). The location matters for the separate data centre licence, which covers only sites in Singapore.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 3(1)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major regulated cloud computing service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 135",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M016",
+    "M018",
+    "M096",
+    "M042",
+    "M013"
+   ],
+   "support": [
+    {
+     "quote": "provides the service, whether from within or outside Singapore, to users in Singapore, as described in section 7",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "has generated revenue from users in Singapore of at least $100 million per year on average over the 3 preceding years",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "therefore held to the same security and resilience requirements as local ones",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "applies to every operator of a data centre located in Singapore, whether the operator is located in or outside Singapore",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-major-09",
+   "pre": "A company runs a 12 MW co-location data centre in Singapore. Its space is taken by",
+   "a": "four hundred Singapore businesses",
+   "b": "a dozen overseas research institutes",
+   "post": ". Should it plan for a major provider licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The site is over the 10 MW threshold, and a short customer list is no safe way out.",
+     "right": true
+    },
+    {
+     "text": "The number of customers matters only for cloud services, which have a separate test of 100 customers.",
+     "right": false,
+     "why_not": "There is no customer-count test for cloud; its threshold is revenue."
+    },
+    {
+     "text": "A data centre with customers always needs a major licence, whoever they are and whatever its size.",
+     "right": false,
+     "why_not": "Size and likely disruption both matter; the Schedule starts at 10 MW."
+    }
+   ],
+   "advice_a": "Yes, plan as if you will need one, and ask IMDA to confirm. Do not assume that few customers means no licence.",
+   "advice_b": null,
+   "law": "Under the Act, not yet in force, a major service is one whose loss is likely to disrupt a large number of businesses and which is specified in the Schedule. The Schedule specifies data centre facility services at 10 MW or more.",
+   "takeaway": "At 10 MW, plan for the licence even if the customer list is short.",
+   "note": "Plan as if you will need the licence. The Act, not yet in force, has a definition in two parts. Losing the service must be likely to disrupt a large number of businesses or organisations ({1|Digital Infrastructure Act 2026 s 2}), and it must be listed in the Schedule, which includes data centre services at 10 MW or more ({2|Sch para 3}). Whether a dozen overseas institutes are a large number is not settled, and MDDI has described the 10 MW threshold as what brings a site within the security requirements ({3|MDDI closing speech, para 47}). Ask IMDA before you rely on having few customers.",
+   "position": "cautious",
+   "open_note": "The Act does not say how many businesses or organisations are a large number, or how indirect reliance is counted. MDDI has described the 10 MW threshold as what brings a site within the requirements.",
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, major foundational digital infrastructure service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 47",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M013",
+    "M017",
+    "M028",
+    "M029",
+    "M014",
+    "M015"
+   ],
+   "support": [
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means a data centre facility service delivered in a data centre which carries a critical IT load of at least 10 megawatts (MW)",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "About two-thirds will also meet the 10-megawatt threshold that will require them to meet the security and resilience requirements.",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause widespread disruption or deterioration of the operations of businesses or organisations in Singapore, and (2) which is specified in the Schedule as a major FDI service",
+     "from": "mddi_outcome.txt"
+    },
+    {
+     "quote": "(c)\twhich is specified in the Schedule",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "provides the service wholly or partially from Singapore, to users in or outside Singapore, as described in section 7.",
+     "from": "dia_2026.txt"
+    }
+   ]
+  }
+ ]
+}

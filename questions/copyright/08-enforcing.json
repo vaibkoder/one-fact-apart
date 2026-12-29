@@ -1,0 +1,581 @@
+{
+ "topic": "enforcing",
+ "title": "Enforcing and defending",
+ "blurb": "Damages, innocent copying, threats, and products copied from drawings.",
+ "questions": [
+  {
+   "id": "copyright-enforcing-01",
+   "pre": "A website copied 12 of a photographer's pictures without permission. He cannot prove what he lost, so he will ask for statutory damages. The pictures had been published",
+   "a": "separately, each as its own work",
+   "b": "together, assembled as the pages of one calendar",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Works assembled into one whole count as one work for the limit.",
+     "right": true
+    },
+    {
+     "text": "A calendar is sold as one product, so he can have lost only one sale for each copy.",
+     "right": false,
+     "why_not": "The limit does not depend on lost sales. The Act treats assembled works as one."
+    },
+    {
+     "text": "Pictures in a calendar are there for decoration, so each of them has weaker protection.",
+     "right": false,
+     "why_not": "Their protection is the same. Only the limit on statutory damages is affected."
+    }
+   ],
+   "advice_a": "Tell him that the most he can ask for is $120,000, which is $10,000 for each picture. The court may award much less.",
+   "advice_b": "Tell him to expect a limit of $10,000, because the 12 pictures are taken to be one work.",
+   "law": "A claimant may choose statutory damages of up to $10,000 for each work, and up to $200,000 for all the works in the action, unless a greater actual loss is proved. Separate works assembled into one whole are taken to be one work. The court considers all relevant matters.",
+   "takeaway": "Check whether the works were assembled into one before you estimate statutory damages.",
+   "note": "The most that you can recover turns on how the pictures were put together. Statutory damages are limited to $10,000 for each work ({1|section 308(2)}). If the 12 pictures were published as separate works, the most you can ask for is $120,000. If they had been assembled as one calendar, they are taken to be one work ({2|section 308(4)}), so expect a limit of $10,000. These are maximum figures, and the court may award less after looking at all the circumstances.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 308(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr308-#pr308-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 308(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr308-#pr308-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P066",
+    "P068",
+    "P067"
+   ],
+   "support": [
+    {
+     "quote": "$10,000 for each work or performance that is the subject of the action; (b) $200,000 for all the works that are the subject of the action",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "If separate and independent works, or recordings of protected performances, are assembled into one whole, they are taken to be one work for the purposes of subsection (2).",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "if the claimant proves that the claimant’s actual loss for all the works or performances that are the subject of the action exceeds $200,000.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enforcing-02",
+   "pre": "A shop printed a drawing on mugs. A designer had given it forged papers, which looked genuine, showing that he owned the copyright. The shop had no reason to doubt them and stopped at once when the real artist complained. From the mugs, it had made",
+   "a": "no profit",
+   "b": "a profit of $30,000",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A shop that makes a profit cannot be innocent, because it meant to sell the mugs.",
+     "right": false,
+     "why_not": "Innocence is about not knowing of the infringement. Meaning to sell the mugs does not affect it."
+    },
+    {
+     "text": "Damages are measured by the infringer's profit, so an infringer without a profit owes no damages.",
+     "right": false,
+     "why_not": "Ordinary damages are not available against this shop at all. An account of profits is a separate remedy."
+    },
+    {
+     "text": "Innocence rules out damages, but the court can still order an account of the profits made.",
+     "right": true
+    }
+   ],
+   "advice_a": "Resist a claim for ordinary damages, keep the forged papers as evidence, and offer to give up the remaining mugs. Do not rule out a claim for statutory damages.",
+   "advice_b": "Resist a claim for ordinary damages, but prepare for a claim to the $30,000 profit and consider an early offer. Do not rule out a claim for statutory damages instead.",
+   "law": "Damages may not be ordered if the person did not know, and could not reasonably have known, that the act was an infringement. Other remedies remain, including an account of profits, an injunction and delivery up. The Act lists statutory damages as a separate remedy and does not say whether innocence bars them.",
+   "takeaway": "Innocence bars ordinary damages, but not a claim to your profits.",
+   "note": "You have an answer to ordinary damages, but your profit is at risk. The court may not order damages against a person who did not know, and could not reasonably have known, of the infringement ({1|section 306(1)}). The forged papers support you, so keep them. The same section leaves the other remedies open, including an account of profits ({2|section 306(2)}). If you made $30,000, prepare for a claim to that sum. If you made nothing, offer to give up the stock. Either way, statutory damages are listed separately ({3|section 305(1)(d)}), and whether innocence bars them is not settled.",
+   "position": "cautious",
+   "open_note": "The Act lists statutory damages separately from damages, and does not say whether innocence rules them out as well.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 306(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr306-#pr306-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 306(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr306-#pr306-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 305(1)(d)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr305-#pr305-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P064",
+    "P065",
+    "P062",
+    "P061",
+    "P063"
+   ],
+   "support": [
+    {
+     "quote": "the person does not know and could not reasonably have known that the act is a rights infringement.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "subsection (1) does not prevent the Court from ordering any other remedy (including an account of profits) for the infringement.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "if the claimant so elects, statutory damages in accordance with section 308",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "an injunction (which may be subject to terms); (b) damages, including additional damages under section 307; (c) an account of profits",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "a delivery up order; and (f) a disposal order.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enforcing-03",
+   "pre": "A company suspects that a competitor has copied its drawings, but it has not yet compared the two sets. It wants to write to the competitor today. The draft letter says that the company owns copyright in the drawings, and",
+   "a": "says nothing more",
+   "b": "says that it will sue unless the competitor stops selling",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Telling someone that copyright exists is not a threat, but saying that you will sue is.",
+     "right": true
+    },
+    {
+     "text": "A warning about a lawsuit is unlawful unless court papers are sent with it.",
+     "right": false,
+     "why_not": "There is no such rule. The sender is exposed if it cannot prove infringement."
+    },
+    {
+     "text": "A letter that says the company will sue binds it to sue, even if it changes its mind.",
+     "right": false,
+     "why_not": "It creates no duty to sue. The risk is a claim over a groundless threat."
+    }
+   ],
+   "advice_a": "Send the letter. Do not add demands or warnings until you have compared the drawings.",
+   "advice_b": "Hold the letter until you have compared the drawings and are satisfied that there is infringement.",
+   "law": "A person aggrieved by a threat of copyright proceedings may seek a declaration, an injunction and damages, unless the person who made the threat proves infringement. The mere notification that copyright exists is not a threat. The court has a discretion whether to grant relief.",
+   "takeaway": "State your copyright if you like. Compare before you threaten.",
+   "note": "You can send the first letter today, but not the second. Merely telling someone that copyright exists is not a threat of proceedings ({1|section 499(7)(c)}). Saying that you will sue unless sales stop is different. The recipient could ask the court for a declaration, an injunction and damages ({2|section 499(3)}), unless you prove that there was infringement ({3|section 499(4)}). A private letter gives no safety ({4|Singsung at [148]}). Relief is at the court's discretion. Compare the drawings first, and send the demand if they support you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 499(7)(c)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr499-#pr499-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 499(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr499-#pr499-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 499(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr499-#pr499-",
+     "kind": "act"
+    },
+    {
+     "label": "Singsung [2016] SGCA 33 at [148]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P106",
+    "P103",
+    "P104",
+    "P150",
+    "P117"
+   ],
+   "support": [
+    {
+     "quote": "the mere notification of the existence of a copyright is not a threat of proceedings.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "obtain a declaration to the effect that the threat is unjustifiable; (b) obtain an injunction against the continuance of the threat; and (c) recover such damages (if any) as the claimant has sustained.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "X proves that the acts in respect of which X has threatened proceedings are (or would, if done, be) an infringement of copyright.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "we are unwilling to hold that a letter of demand sent privately to an alleged infringer can never amount to a groundless threat.",
+     "from": "2016_SGCA_33.txt"
+    },
+    {
+     "quote": "A failed claim of infringement does not ipso facto warrant relief for groundless threats of infringement proceedings, as any relief is ultimately discretionary",
+     "from": "2026_SGHC_77.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enforcing-04",
+   "pre": "A company wants to send a competitor a letter threatening to sue for copyright infringement. Its own review of the two products suggests that there was no copying. The letter would be signed by",
+   "a": "the company's managing director",
+   "b": "the company's solicitors",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only a threat that is published widely can lead to a claim, so who signs is irrelevant.",
+     "right": false,
+     "why_not": "A private letter of demand can also be a groundless threat."
+    },
+    {
+     "text": "The protection for solicitors covers only the solicitors, so the client still answers for the threat.",
+     "right": true
+    },
+    {
+     "text": "A company may threaten to sue whenever it honestly believes that it has been wronged.",
+     "right": false,
+     "why_not": "Honest belief is not a defence. The company must prove that the acts complained of infringe."
+    }
+   ],
+   "advice_a": "Do not send the threat. Review the evidence of copying again, and send a demand only if it shows infringement.",
+   "advice_b": null,
+   "law": "A person who threatens copyright proceedings may face a claim, unless that person proves infringement. An advocate and solicitor is not liable for acts done in a professional capacity for a client. That protection does not extend to the client. Whether to grant relief is for the court's discretion.",
+   "takeaway": "A solicitor's signature does not protect the client.",
+   "note": "Do not send this letter, whoever signs it. A person who is aggrieved by a threat to sue can bring a claim, unless the one who made the threat proves infringement ({1|section 499(4)}). Your own review suggests that you could not. The Act protects an advocate and solicitor who acts professionally for a client ({2|section 499(6)}), but it gives you no such protection. A failed claim does not always lead to an order against the person who made the threat ({3|Beauty Nation at [114]}). That is not a reason to start with a weak one.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 499(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr499-#pr499-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 499(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr499-#pr499-",
+     "kind": "act"
+    },
+    {
+     "label": "Beauty Nation [2026] SGHC 77 at [114]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_77",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P104",
+    "P105",
+    "P117",
+    "P103",
+    "P150"
+   ],
+   "support": [
+    {
+     "quote": "X proves that the acts in respect of which X has threatened proceedings are (or would, if done, be) an infringement of copyright.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "This section does not make an advocate and solicitor liable for anything done by him or her in his or her professional capacity on behalf of a client.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "A failed claim of infringement does not ipso facto warrant relief for groundless threats of infringement proceedings, as any relief is ultimately discretionary",
+     "from": "2026_SGHC_77.txt"
+    },
+    {
+     "quote": "obtain a declaration to the effect that the threat is unjustifiable; (b) obtain an injunction against the continuance of the threat; and (c) recover such damages (if any) as the claimant has sustained.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "we are unwilling to hold that a letter of demand sent privately to an alleged infringer can never amount to a groundless threat.",
+     "from": "2016_SGCA_33.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enforcing-05",
+   "pre": "A competitor copied a company's product photos onto its own website last year. The company complained, and wants to know whether it still has a claim now that the photos are gone. The competitor removed them",
+   "a": "on the day of the complaint",
+   "b": "three months after the complaint",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A claim always continues until the infringer has apologised and paid the owner's costs.",
+     "right": false,
+     "why_not": "Neither an apology nor payment is what keeps the claim alive. The past infringement does."
+    },
+    {
+     "text": "Removing the photos ends the infringement, but it does not wipe out a claim for the past.",
+     "right": true
+    },
+    {
+     "text": "Every infringement leads to additional damages, so it does not matter when the photos came down.",
+     "right": false,
+     "why_not": "Additional damages are for the court's discretion, and a prompt stop counts against them."
+    }
+   ],
+   "advice_a": "You still have a claim. Keep evidence of the copying, and ask for compensation and a written promise not to repeat it. Sue within six years if that fails.",
+   "advice_b": null,
+   "law": "An infringement claim may be brought within six years after the infringement. Remedies include damages and an injunction. In one case under the earlier Act, the High Court granted a permanent injunction although the use had stopped, because controls might not prevent a repeat. It refused additional damages, partly because the defendant had stopped at once.",
+   "takeaway": "Taking it down limits the claim but does not end it.",
+   "note": "You still have a claim, however quickly the photos came down. You can sue within six years of the infringement ({1|section 154}), and the court can award damages or grant an injunction ({2|section 305(1)}). In a software case, the High Court granted a permanent injunction although the use had stopped, because the company's controls might not prevent a repeat ({3|Siemens at [77]}). It refused additional damages, partly because the company had stopped at once when it was told ({4|at [74]}). So quick removal may reduce what you recover, but your claim survives. Ask for compensation and a written promise first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 154",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr154-#pr154-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 305(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr305-#pr305-",
+     "kind": "act"
+    },
+    {
+     "label": "Siemens [2023] SGHC 50 at [77]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_50",
+     "kind": "case"
+    },
+    {
+     "label": "Siemens [2023] SGHC 50 at [74]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_50",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P031",
+    "P061",
+    "P132",
+    "P131",
+    "P133"
+   ],
+   "support": [
+    {
+     "quote": "An action may not be brought for an infringement of copyright more than 6 years after the infringement takes place.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "an injunction (which may be subject to terms); (b) damages, including additional damages under section 307; (c) an account of profits",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "While the Defendant has managed to put a stop to Mr Win’s infringing acts, the analysis above has also demonstrated",
+     "from": "2023_SGHC_50.txt"
+    },
+    {
+     "quote": "the Defendant immediately conducted its own internal investigations and stopped all infringing use.",
+     "from": "2023_SGHC_50.txt"
+    },
+    {
+     "quote": "a claimant will be entitled to a permanent injunction if he succeeds at the trial in establishing copyright infringement",
+     "from": "2023_SGHC_50.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enforcing-06",
+   "pre": "A furniture company owns copyright in drawings of a chair and of the picture on its printed label. Since 2020 it has sold thousands of the chairs with the label, without registering any design. A rival has copied",
+   "a": "the shape of the chair",
+   "b": "the picture on the label",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The label shows the company's brand, and copyright protects brands better than it protects products.",
+     "right": false,
+     "why_not": "Brands are a matter for trade marks and passing off. The label's picture is protected as an artistic work."
+    },
+    {
+     "text": "Copyright protects flat pictures only, so three-dimensional copies of a drawing never infringe.",
+     "right": false,
+     "why_not": "Copying a drawing in three dimensions can infringe. The exception here comes from mass production."
+    },
+    {
+     "text": "Mass production without registration frees the chair's shape for copying, but not artwork on a printed label.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not claim copyright infringement for the shape. For new products, apply to register the design before you publish or launch it.",
+   "advice_b": "Claim copyright infringement for the label. Its picture is still protected, although the chairs were mass-produced.",
+   "law": "If a design based on a drawing is applied to 51 or more articles with the owner's consent and they are sold unregistered, acts within the design right that could have been registered are permitted. Labels are ignored for this purpose if they are primarily literary or artistic, because they cannot be registered as designs.",
+   "takeaway": "An unregistered, mass-produced shape can be copied. The artwork on its label cannot.",
+   "note": "You can act over the label, but not over the shape. Once a design has been applied to 51 or more articles ({1|regulation 69(2)}) and sold without registration, others may do what a registered design right would have covered. That permission starts with the first sale ({2|section 274(2)(a)}). Making a useful three-dimensional article is also permitted ({3|section 275(1)}). Printed labels are treated differently, because they cannot be registered as designs ({4|rule 9(c)}). The mass-production permission ignores them ({5|section 274(3)}), so claim for the picture. Register future shapes before launch.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Regulations 2021 reg 69(2)",
+     "url": "https://sso.agc.gov.sg/SL/CA2021-RG3?ProvIds=pr69-#pr69-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Copyright Act 2021 s 274(2)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr274-#pr274-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 275(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr275-#pr275-",
+     "kind": "act"
+    },
+    {
+     "label": "Registered Designs Rules r 9(c)",
+     "url": "https://sso.agc.gov.sg/SL/RDA2000-R1?ProvIds=pr9-#pr9-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Copyright Act 2021 s 274(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr274-#pr274-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P107",
+    "P055",
+    "P057",
+    "P112",
+    "P056",
+    "P108",
+    "P058",
+    "P154",
+    "P113"
+   ],
+   "support": [
+    {
+     "quote": "the design is applied to 51 or more articles, and no 2 or more of those articles are part of the same set of articles",
+     "from": "copyright_regulations_2021.txt"
+    },
+    {
+     "quote": "during the period of 15 years starting from the date of the first commercial dealing in those articles, products or devices",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "it is a permitted use of an artistic work to make — (a) a useful article in 3 dimensions",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "printed matter primarily of a literary or artistic character, including book jackets, calendars, certificates",
+     "from": "registered_designs_rules.txt"
+    },
+    {
+     "quote": "the corresponding design applied to the article or product is primarily literary or artistic in character",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "51 or more 3-dimensional copies of the work are made (whether before, on or after 21 November 2021) for the purposes of sale or hire",
+     "from": "copyright_regulations_2021.txt"
+    },
+    {
+     "quote": "The work must have been applied industrially (whether in Singapore or elsewhere) before the article, copy or product was made.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "then the Artistic Work is not registrable as a design and copyright exists",
+     "from": "2014_SGHC_252.txt"
+    },
+    {
+     "quote": "published in Singapore or elsewhere in respect of the same or any other article",
+     "from": "registered_designs_act_2000.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-enforcing-07",
+   "pre": "A lighting company owns copyright in the drawings of a table lamp, and has sold thousands of the lamps without ever registering the design. A rival now makes and sells lamps of the same shape. The company first sold its lamp",
+   "a": "three years ago",
+   "b": "20 years ago",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Copyright in product drawings ends as soon as the first product is sold.",
+     "right": false,
+     "why_not": "The copyright continues, for example against copying the drawing onto a poster. The Act permits certain uses."
+    },
+    {
+     "text": "The rival is free to copy only because lamps are not works of art.",
+     "right": false,
+     "why_not": "Drawings are artistic works, whatever their quality. The Act's exceptions decide this."
+    },
+    {
+     "text": "Copying the shape is permitted both during and after the first 15 years.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not claim copyright infringement for the shape. Consider other rights, such as passing off, and apply to register new designs before launch.",
+   "advice_b": null,
+   "law": "Where an unregistered design is industrially applied and sold with the owner's consent, uses within the notional design right are permitted for 15 years from the first dealing. Afterwards the permission is wider. Making a useful three-dimensional article is also permitted once the work has been industrially applied, for example by making 51 or more copies for sale.",
+   "takeaway": "Waiting out the 15 years does not bring the copyright claim back.",
+   "note": "You have no copyright claim over the lamp's shape, whether you first sold it three or 20 years ago. For 15 years from the first sale, others may do what a registered design right would have covered ({1|section 274(2)(a)}). After that, the permission becomes wider, not narrower ({2|section 274(2)(b)}). There is also a separate permission to make useful articles once a drawing has been industrially applied ({3|section 275(2)}), for example by making 51 or more copies for sale ({4|regulation 70(2)}). Look at other rights, such as passing off, and register your next design before launch.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 274(2)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr274-#pr274-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 274(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr274-#pr274-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 275(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr275-#pr275-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Regulations 2021 reg 70(2)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2021-RG3?ProvIds=pr70-#pr70-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "P055",
+    "P054",
+    "P058",
+    "P108",
+    "P057",
+    "P113"
+   ],
+   "support": [
+    {
+     "quote": "during the period of 15 years starting from the date of the first commercial dealing in those articles, products or devices",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the exclusive rights in any possible similar design, if the corresponding design and all possible similar designs had been registered in respect of all of those articles and products to which they are capable of being applied.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "The work must have been applied industrially (whether in Singapore or elsewhere) before the article, copy or product was made.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "51 or more 3-dimensional copies of the work are made (whether before, on or after 21 November 2021) for the purposes of sale or hire",
+     "from": "copyright_regulations_2021.txt"
+    },
+    {
+     "quote": "it is a permitted use of an artistic work to make — (a) a useful article in 3 dimensions",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "published in Singapore or elsewhere in respect of the same or any other article",
+     "from": "registered_designs_act_2000.txt"
+    }
+   ]
+  }
+ ]
+}

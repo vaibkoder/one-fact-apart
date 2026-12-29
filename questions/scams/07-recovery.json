@@ -1,0 +1,618 @@
+{
+ "topic": "recovery",
+ "title": "Getting the money back",
+ "blurb": "Claims against banks and recipients, freezing what is left, and money the police have seized.",
+ "questions": [
+  {
+   "id": "scams-recovery-01",
+   "pre": "A fraudster hacks a director's mailbox and emails the company's bank to pay US$400,000 abroad. The terms let the bank act on emails it believes to be genuine, at the company's risk. Before it paid, the bank",
+   "a": "saw nothing that looked unusual",
+   "b": "had been told by the company that the mailbox was hacked",
+   "post": ". The company asks whether it has a good claim against the bank.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A warning from the customer cancels every account term that limits what the bank must pay.",
+     "right": false,
+     "why_not": "The terms stay in place. In the decided case they still left the bank liable for gross negligence."
+    },
+    {
+     "text": "A bank answers for every forged instruction once its customer has reported a computer fault.",
+     "right": false,
+     "why_not": "Liability is not automatic after a report. The question is what the bank could still believe about this email."
+    },
+    {
+     "text": "Terms like these protect a bank that believes the email is genuine, not one already warned.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not count on one while those terms apply. Check them closely, and put your effort into tracing the money.",
+   "advice_b": "Yes. Claim promptly. After that warning, the bank will struggle to say that it believed the email was genuine or took reasonable care.",
+   "law": "A bank must take reasonable care. In a 2018 High Court case, a bank with nothing to put it on notice was not negligent in paying on hacked emails, and its terms gave it authority to act on instructions that it believed in good faith were genuine. The customer appealed, so check the outcome.",
+   "takeaway": "Look at the terms, and at what the bank knew before it paid.",
+   "note": "If nothing looked unusual, do not count on a claim. The High Court dismissed a similar one in 2018. The bank was not negligent in paying without a call back ({1|Major Shipping v Standard Chartered [92]}), and its terms let it act on emails that it believed were genuine ({2|Major Shipping v Standard Chartered [94]}). That customer appealed, so check the outcome. If you had told the bank about the hacking, claim promptly. The bank will struggle to say that it believed the email was genuine, and it should take care where there is a serious or real possibility of fraud ({3|Hsu v OCBC [24]}). Act at once to trace the money.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Major Shipping & Trading Inc v Standard Chartered Bank (Singapore) Ltd [2018] SGHC 4 [92]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGHC_4",
+     "kind": "case"
+    },
+    {
+     "label": "Major Shipping & Trading Inc v Standard Chartered Bank (Singapore) Ltd [2018] SGHC 4 [94]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGHC_4",
+     "kind": "case"
+    },
+    {
+     "label": "Hsu Ann Mei Amy v Oversea-Chinese Banking Corp Ltd [2011] SGCA 3 [24]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_3",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L102",
+    "L104",
+    "L105",
+    "L106",
+    "L154",
+    "L155"
+   ],
+   "support": [
+    {
+     "quote": "Given that a reasonable banker would not have been put on notice that Mr Majnu did not issue the Four Instructions, I also found that the Bank was not negligent",
+     "from": "case_2018_SGHC_4.txt"
+    },
+    {
+     "quote": "It then followed that the Bank acted within its authority under cl 4.6 of the Standard Terms in executing the Four Transactions",
+     "from": "case_2018_SGHC_4.txt"
+    },
+    {
+     "quote": "would have considered that there was a serious or real possibility, albeit not amounting to a probability, that its customer might be being defrauded",
+     "from": "case_2011_SGCA_3.txt"
+    },
+    {
+     "quote": "where a bank has good reason to believe or suspect that a customer’s mandate may not be genuine or may not represent his or her true intention, the bank is entitled to refuse to comply with the mandate",
+     "from": "case_2011_SGCA_3.txt"
+    },
+    {
+     "quote": "The Bank remained liable for the breaches that amounted to gross negligence.",
+     "from": "case_2018_SGHC_4.txt"
+    },
+    {
+     "quote": "I dismissed the plaintiff’s claim with detailed oral grounds. The plaintiff has now appealed.",
+     "from": "case_2018_SGHC_4.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-recovery-02",
+   "pre": "A customer aged 74 asks her branch to send S$80,000 to a new payee overseas. When the teller asks about the payment,",
+   "a": "she explains it clearly and answers every question",
+   "b": "a voice on her phone tells her what to say",
+   "post": ". The bank asks whether it should hold the transfer and make inquiries.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An instruction given at a branch is invalid if the customer is on the telephone.",
+     "right": false,
+     "why_not": "There is no such rule. The call matters because it suggests that someone else is directing her."
+    },
+    {
+     "text": "A payment by a customer over 70 has to be held unless she can explain it.",
+     "right": false,
+     "why_not": "Age alone does not justify holding a payment. The warning signs do."
+    },
+    {
+     "text": "A bank may hold a payment once it has good reason to suspect fraud or pressure.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Pay after your usual checks and warnings. Refusing without good reason may breach your duty to follow her instructions.",
+   "advice_b": "Yes. Hold it, speak to her alone with the call ended, record her answers, and call the police if you suspect a scam.",
+   "law": "A bank must follow its customer's instructions, subject to taking reasonable care. It may refuse if it has good reason to believe or suspect that an instruction does not represent her true intention. If a reasonably prudent bank would not have been put on notice, refusing may be a breach.",
+   "takeaway": "Hold the payment because of the warning signs, not because of her age.",
+   "note": "If she explains the payment clearly, make it after your usual checks. A bank that refuses when a prudent bank would have seen nothing wrong may breach its own duty to the customer ({1|Hsu v OCBC [23]}). If a voice on her phone is telling her what to say, hold it. The Court of Appeal has said that a bank may refuse where it has good reason to suspect that an instruction does not represent the customer's true intention ({1|Hsu v OCBC [23]}). You do not need proof, because a serious or real possibility of fraud is enough ({2|Hsu v OCBC [24]}). End the call and speak to her alone.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Hsu Ann Mei Amy v Oversea-Chinese Banking Corp Ltd [2011] SGCA 3 [23]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_3",
+     "kind": "case"
+    },
+    {
+     "label": "Hsu Ann Mei Amy v Oversea-Chinese Banking Corp Ltd [2011] SGCA 3 [24]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_3",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L102",
+    "L103",
+    "L104"
+   ],
+   "support": [
+    {
+     "quote": "would not have been put on notice, then the bank may be acting in breach of its duty to comply with the client’s instructions",
+     "from": "case_2011_SGCA_3.txt"
+    },
+    {
+     "quote": "where a bank has good reason to believe or suspect that a customer’s mandate may not be genuine or may not represent his or her true intention, the bank is entitled to refuse to comply with the mandate",
+     "from": "case_2011_SGCA_3.txt"
+    },
+    {
+     "quote": "would have considered that there was a serious or real possibility, albeit not amounting to a probability, that its customer might be being defrauded",
+     "from": "case_2011_SGCA_3.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-recovery-03",
+   "pre": "A woman sues her bank over S$500,000 moved out through its app. Her police report says that scammers had her set up app banking. Her claim",
+   "a": "says the same",
+   "b": "says that she never set it up",
+   "post": ". Her new lawyers ask whether it risks being struck out before trial for the way she has run it.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Once a police report is made, nothing in a claim may depart from it in any detail.",
+     "right": false,
+     "why_not": "The court did not treat the report as binding. It looked at serious contradictions and at her conduct as a whole."
+    },
+    {
+     "text": "A claim that contradicts her own police report may be struck out as an abuse of process.",
+     "right": true
+    },
+    {
+     "text": "A court will not let a claimant deny any step that the bank's own records would show.",
+     "right": false,
+     "why_not": "The decision did not rest on bank records. It rested on how she pleaded against, and handled, her own police report."
+    }
+   ],
+   "advice_a": "Not for that reason. Check the bank's terms for exclusion clauses, and warn her that whether a bank should stop payments its customer was tricked into has not been settled.",
+   "advice_b": "Yes. Correct the claim now, before the bank applies. Tell the same story as the police report, and disclose that report in full.",
+   "law": "In 2026 a High Court Assistant Registrar struck out such a claim as an abuse of process and, in the alternative, as factually unsustainable. It contradicted the claimant's own police report, which she had also produced with unexplained redactions. An appeal is pending.",
+   "takeaway": "Tell the court the same story you told the police.",
+   "note": "If the claim matches her police report, it should not be struck out for this reason. Check the bank's terms, though, because in a 2026 case they seemed to exclude its liability ({1|Lao v UOB [48]}). If the claim says that she never set up app banking, correct it now. In that case an Assistant Registrar struck the claim out as an abuse of process, partly because the claimant produced her police report with unexplained redactions ({2|Lao v UOB [45]}). The claim was also unsustainable, because that report contradicted it ({3|Lao v UOB [47]}). An appeal is pending ({4|Lao v UOB [1]}).",
+   "position": "cautious",
+   "open_note": "No Singapore decision was found on whether a bank should stop payments its customer was tricked into. The 2026 case turned mainly on the claimant's conduct, and an appeal is pending.",
+   "cites": [
+    {
+     "label": "Lao Iok Sim v United Overseas Bank Ltd [2026] SGHCR 36 [48]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCR_36",
+     "kind": "case"
+    },
+    {
+     "label": "Lao Iok Sim v United Overseas Bank Ltd [2026] SGHCR 36 [45]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCR_36",
+     "kind": "case"
+    },
+    {
+     "label": "Lao Iok Sim v United Overseas Bank Ltd [2026] SGHCR 36 [47]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCR_36",
+     "kind": "case"
+    },
+    {
+     "label": "Lao Iok Sim v United Overseas Bank Ltd [2026] SGHCR 36 [1]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCR_36",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L107",
+    "L108",
+    "L145",
+    "L156",
+    "L157",
+    "L160"
+   ],
+   "support": [
+    {
+     "quote": "as the defendant seems to be excluded from liability by way of UOB TMRW's Terms and Conditions Governing Digital Services",
+     "from": "case_2026_SGHCR_36.txt"
+    },
+    {
+     "quote": "her production of a selectively redacted Police Report without explanation",
+     "from": "case_2026_SGHCR_36.txt"
+    },
+    {
+     "quote": "the facts pleaded in the claimant's SOC are materially contradicted by the claimant's own version of events in the Police Report",
+     "from": "case_2026_SGHCR_36.txt"
+    },
+    {
+     "quote": "the claimant has filed an appeal against it",
+     "from": "case_2026_SGHCR_36.txt"
+    },
+    {
+     "quote": "the claimant had deliberately chosen to plead, in her SOC, a version of events materially inconsistent with the contents of the Police Report",
+     "from": "case_2026_SGHCR_36.txt"
+    },
+    {
+     "quote": "does not turn on the merits of the underlying claim against the defendant but instead turns on the conduct of the claimant in course of the proceedings",
+     "from": "case_2026_SGHCR_36.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-recovery-04",
+   "pre": "Tricked by a fraudster, your client paid S$150,000 to a small firm. The firm believed that it was a business grant, gave nothing for it, and spent it all on staff bonuses",
+   "a": "two days before",
+   "b": "two days after",
+   "post": " your client's lawyers wrote to it, explaining the fraud. Your client asks about recovering the money from the firm.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A recipient that knew the facts cannot say that it changed its position in good faith.",
+     "right": true
+    },
+    {
+     "text": "A lawyer's letter freezes the money in the recipient's hands until a court decides.",
+     "right": false,
+     "why_not": "A letter freezes nothing. It matters because of what the firm then knew."
+    },
+    {
+     "text": "Money spent before a lawyer's letter can never be claimed back, whoever received it.",
+     "right": false,
+     "why_not": "The defence has several conditions, and it may excuse repayment only in part."
+    }
+   ],
+   "advice_a": "Demand repayment, but expect a defence that it changed its position in good faith. Ask what it still has, and what it knew or should have asked about the money.",
+   "advice_b": "Press for the full sum. It knew about the fraud when it paid the bonuses, so this defence should fail.",
+   "law": "Change of position is a defence to a claim for unjust enrichment. The recipient must have changed its position in good faith because of the money, and it must be inequitable to order full repayment. Knowledge of the facts that entitle the payer to repayment defeats good faith.",
+   "takeaway": "Write to the recipient early, because knowledge defeats this defence.",
+   "note": "If the bonuses were paid before your letter, expect the firm to defend the claim. It can resist repayment if it changed its position in good faith, would not have done so but for the money ({1|Riady v Cheng [123]}), and it would be unfair to make it repay in full. If they were paid after your letter, press for the full sum. By then the firm knew the facts that entitle you to repayment, and that knowledge stands in the way of this defence ({2|Riady v Cheng [124]}). This is why you should write to a recipient as soon as you find out where the money went.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Riady Tjandra v Cheng Yi Han [2024] SGHC 59 [123]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGHC_59",
+     "kind": "case"
+    },
+    {
+     "label": "Riady Tjandra v Cheng Yi Han [2024] SGHC 59 [124]",
+     "url": "https://www.elitigation.sg/gd/s/2024_SGHC_59",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L109",
+    "L110"
+   ],
+   "support": [
+    {
+     "quote": "the defendant must show that he would not have changed his position, “but for” the enrichment received",
+     "from": "case_2024_SGHC_59.txt"
+    },
+    {
+     "quote": "the defendant’s knowledge of the facts entitling the plaintiff to restitution would bring the defendant’s bona fides into question and disentitle him from relying on this defence",
+     "from": "case_2024_SGHC_59.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-recovery-05",
+   "pre": "A trading firm paid US$600,000 to the wrong company by mistake. The money is still in an account that the recipient controls. The recipient knew of the mistake",
+   "a": "when the money arrived",
+   "b": "only when the firm wrote to it a week later",
+   "post": ". It refuses to repay. The firm asks whether to seek a court order to preserve the money now.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Refusing to repay a debt is enough to let a court freeze the money, whatever was known.",
+     "right": false,
+     "why_not": "Refusal alone is not the test. The firm needs a serious question to be tried about its rights in the money."
+    },
+    {
+     "text": "Learning of the mistake later may still make the recipient a trustee of what it has left.",
+     "right": true
+    },
+    {
+     "text": "Money paid by mistake always remains the payer's property, so knowledge is beside the point.",
+     "right": false,
+     "why_not": "The court's reasoning rested on what the recipient knew, and it called the case only well arguable."
+    }
+   ],
+   "advice_a": "Yes. Apply promptly for an interim proprietary injunction over the identified money. Show the mistake, what the recipient knew and where the money is.",
+   "advice_b": null,
+   "law": "The court has held it well arguable that a recipient who knew of a mistake holds the assets on constructive trust, and that one who learns later does so for what remains identifiable. An interim injunction needs a serious question to be tried and the balance of convenience in favour.",
+   "takeaway": "Late knowledge still counts for the money that is left.",
+   "note": "Yes, apply now, even if the recipient learned of the mistake only from your letter. In 2026 the Singapore International Commercial Court held it well arguable that a recipient who knew of the mistake from the start holds the assets on trust ({1|DVA v DVC [37]}). It said much the same about one who learns later, for whatever is still identifiable and in its control ({2|DVA v DVC [38]}). You will also need to show that the balance of convenience favours an order ({3|CLM v CLN [38]}). That was only an interim decision, so whether a trust exists is not settled. Move quickly, because the argument covers only what can still be found.",
+   "position": "cautious",
+   "open_note": "The court decided only that these arguments were well arguable at an interim stage. Whether a trust arises was left for trial.",
+   "cites": [
+    {
+     "label": "DVA v DVC [2026] SGHC(I) 4 [37]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCI_4",
+     "kind": "case"
+    },
+    {
+     "label": "DVA v DVC [2026] SGHC(I) 4 [38]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHCI_4",
+     "kind": "case"
+    },
+    {
+     "label": "CLM v CLN [2022] SGHC 46 [38]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_46",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L111",
+    "L112",
+    "L141"
+   ],
+   "support": [
+    {
+     "quote": "he received the transferred assets as a constructive trustee for the relevant entity or entities in the Platform Group",
+     "from": "case_2026_SGHCI_4.txt"
+    },
+    {
+     "quote": "arguable that he then became a constructive trustee of such of the relevant assets as remained identifiable and within his control",
+     "from": "case_2026_SGHCI_4.txt"
+    },
+    {
+     "quote": "the balance of convenience lies in favour of granting the injunction",
+     "from": "case_2022_SGHC_46.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-recovery-06",
+   "pre": "Hackers stole S$2 million in cryptocurrency from a start-up, which has traced the coins to accounts at two exchanges. The thieves are",
+   "a": "a former employee and his brother",
+   "b": "people whose names it does not know",
+   "post": ". The start-up asks whether a court can order the thieves not to deal with the coins.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Once the police open a file, a victim may sue anyone the police are looking for.",
+     "right": false,
+     "why_not": "The right to sue does not depend on a police file. The court asked whether the description was certain enough."
+    },
+    {
+     "text": "A court can make an interim order against unknown people if they are described clearly enough.",
+     "right": true
+    },
+    {
+     "text": "A court can act against unnamed people once an exchange has confirmed that it holds their coins.",
+     "right": false,
+     "why_not": "The court made its order before the people were identified. What it needed was a clear enough description."
+    }
+   ],
+   "advice_a": "Yes. Apply urgently, with evidence of a serious claim and of why the balance favours an order. If you have no names, describe the thieves by what they did.",
+   "advice_b": null,
+   "law": "The High Court has granted interim orders against persons unknown. The description must be certain enough to show who is included. Stolen assets are held on constructive trust and can be traced. The applicant must also show a serious question to be tried and a favourable balance of convenience. CLM v CLN was decided under earlier court rules.",
+   "takeaway": "You can act before you know their names.",
+   "note": "Yes, a court can make that order even if you cannot name the thieves. The High Court has held that it can grant interim orders against persons unknown ({1|CLM v CLN [31]}). The description must be certain enough to show who is included and who is not ({2|CLM v CLN [32]}), so describe them by their part in this theft. That case was decided under earlier court rules, so check the current ones. You must also show a serious question to be tried, and that the balance of convenience favours an order ({3|CLM v CLN [38]}). It helps that stolen assets are held on trust for their owner ({4|ByBit v Ho [42]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CLM v CLN [2022] SGHC 46 [31]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_46",
+     "kind": "case"
+    },
+    {
+     "label": "CLM v CLN [2022] SGHC 46 [32]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_46",
+     "kind": "case"
+    },
+    {
+     "label": "CLM v CLN [2022] SGHC 46 [38]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_46",
+     "kind": "case"
+    },
+    {
+     "label": "ByBit Fintech Ltd v Ho Kai Xin [2023] SGHC 199 [42]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_199",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L113",
+    "L114",
+    "L115",
+    "L141"
+   ],
+   "support": [
+    {
+     "quote": "this court has the jurisdiction to grant interim orders against the first defendants, who are persons unknown",
+     "from": "case_2022_SGHC_46.txt"
+    },
+    {
+     "quote": "must be sufficiently certain as to identify both those who are included and those who are not",
+     "from": "case_2022_SGHC_46.txt"
+    },
+    {
+     "quote": "the balance of convenience lies in favour of granting the injunction",
+     "from": "case_2022_SGHC_46.txt"
+    },
+    {
+     "quote": "An institutional constructive trust arises over stolen assets at time of the theft, and the remedy of tracing in equity is available in respect of stolen assets.",
+     "from": "case_2023_SGHC_199.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-recovery-07",
+   "pre": "A manufacturer was defrauded of S$3 million, which passed through a supplier's bank account to unknown recipients. It wants the bank's records so that it can find them. The bank",
+   "a": "had no idea of the fraud",
+   "b": "may have missed warning signs",
+   "post": ". The manufacturer asks whether to seek a court order for the records.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The records belong to the supplier, so the victim must first win its case against him.",
+     "right": false,
+     "why_not": "The court refused to make the victim wait for its main claim to finish."
+    },
+    {
+     "text": "A bank must give its records to any victim of fraud who asks for them in writing.",
+     "right": false,
+     "why_not": "Customer information is protected by the Banking Act. A letter from the victim is not enough."
+    },
+    {
+     "text": "A bank mixed up in a fraud can be ordered to give information even if it is blameless.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Apply for disclosure of the payments out of that account. Do not wait for your main claim against the supplier to finish.",
+   "advice_b": null,
+   "law": "A person innocently mixed up in another's wrong may have to help the victim by giving information. The Banking Act forbids a bank to disclose customer information except as the Act allows, so a court order is needed. Toyota Tsusho v UOB was decided under earlier court rules, and the account holder appealed.",
+   "takeaway": "Ask the court, not the bank, and ask early.",
+   "note": "Yes, apply for an order, whether or not the bank did anything wrong. The High Court has said that a person innocently mixed up in another's wrong has a duty to help the victim with information ({1|Toyota Tsusho v UOB [16]}). You need the order because a bank may not disclose customer information except as the Banking Act allows ({2|Toyota Tsusho v UOB [18]}). Do not wait for your main claim to finish. In that case, which involved a bank, the court said that waiting might be too little too late ({3|Toyota Tsusho v UOB [21]}). The account holder appealed, and the court rules have changed since, so check the outcome and the current procedure.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Toyota Tsusho (Malaysia) Sdn Bhd v United Overseas Bank Ltd [2016] SGHC 74 [16]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGHC_74",
+     "kind": "case"
+    },
+    {
+     "label": "Toyota Tsusho (Malaysia) Sdn Bhd v United Overseas Bank Ltd [2016] SGHC 74 [18]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGHC_74",
+     "kind": "case"
+    },
+    {
+     "label": "Toyota Tsusho (Malaysia) Sdn Bhd v United Overseas Bank Ltd [2016] SGHC 74 [21]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGHC_74",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L116",
+    "L117",
+    "L142",
+    "L159"
+   ],
+   "support": [
+    {
+     "quote": "he may incur no personal liability but he comes under a duty to assist the person who has been wronged by giving him full information",
+     "from": "case_2016_SGHC_74.txt"
+    },
+    {
+     "quote": "Customer information shall not, in any way, be disclosed by a bank in Singapore or any of its officers to any other person except as expressly provided in this Act.",
+     "from": "case_2016_SGHC_74.txt"
+    },
+    {
+     "quote": "may well be a case of “too little too late”",
+     "from": "case_2016_SGHC_74.txt"
+    },
+    {
+     "quote": "has filed a notice of appeal (in Civil Appeal No 209 of 2015) against my decision",
+     "from": "case_2016_SGHC_74.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-recovery-08",
+   "pre": "Police seized the account of a Singapore company, holding S$1.6 million, as the proceeds of an investment fraud. A director has been charged, and a year has passed. The police report to the court traces to investors",
+   "a": "the whole of that sum",
+   "b": "only S$110,000 of that sum",
+   "post": ". The company asks whether to oppose continued seizure of the full balance.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The law presumes that money which nobody can explain belongs to the account holder.",
+     "right": false,
+     "why_not": "There is no such presumption. The police have to give information about the money, and others may claim it."
+    },
+    {
+     "text": "The information given to the court has to address the entire balance, not a small part.",
+     "right": true
+    },
+    {
+     "text": "Money mixed with clean funds can no longer be treated as the proceeds of a crime.",
+     "right": false,
+     "why_not": "Mixing does not defeat the police. They need to give the court information about the rest of the money."
+    }
+   ],
+   "advice_a": "Opposition is unlikely to succeed while the charge is pending. Ask instead for release of what the company needs for its day-to-day operations.",
+   "advice_b": "Yes, for the balance that is not explained. Expect the police to argue instead that the account is relevant to their investigation. Gather evidence of where the money came from.",
+   "law": "Police must report a seizure to the court within a year. The court must not dispose of property while a court proceeding relating to it is pending. To hold a whole balance on that ground, the police must give information about all of it. They may instead show that the account is relevant to their investigation.",
+   "takeaway": "Ask how much of the balance the police report explains.",
+   "note": "If the report traces the whole balance to investors, opposing it is unlikely to work while the charge is pending, because the charge counts as a pending proceeding relating to that money ({1|Evergreen v PP [17]}). Ask instead for what you need for day-to-day operations ({2}). If it traces only S$110,000, oppose the rest. The High Court has said that the information must address the entire balance ({3|Evergreen v PP [30]}). Be ready for another argument, because the police may say that the account is relevant to their investigation ({4|Evergreen v PP [32]}). Even if you win, the money may first go through a public notice process, so that others can make claims ({5|Evergreen v PP [52]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Evergreen Grp Holdings Pte Ltd v Public Prosecutor [2026] SGHC 233 [17]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_233",
+     "kind": "case"
+    },
+    {
+     "label": "Criminal Procedure Code 2010 s 35(8)",
+     "url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=pr35-#pr35-",
+     "kind": "act"
+    },
+    {
+     "label": "Evergreen Grp Holdings Pte Ltd v Public Prosecutor [2026] SGHC 233 [30]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_233",
+     "kind": "case"
+    },
+    {
+     "label": "Evergreen Grp Holdings Pte Ltd v Public Prosecutor [2026] SGHC 233 [32]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_233",
+     "kind": "case"
+    },
+    {
+     "label": "Evergreen Grp Holdings Pte Ltd v Public Prosecutor [2026] SGHC 233 [52]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_233",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L118",
+    "L119",
+    "L120",
+    "L121",
+    "L122",
+    "L123",
+    "L143",
+    "L144",
+    "L158"
+   ],
+   "support": [
+    {
+     "quote": "once the charge for a crime is filed in court, such that the main proceedings for that crime are now pending, this suffices to constitute",
+     "from": "case_2026_SGHC_233.txt"
+    },
+    {
+     "quote": "such release is necessary, where the person is a company incorporated in Singapore, for any day",
+     "from": "cpc.txt"
+    },
+    {
+     "quote": "the information furnished in support of continued seizure should similarly address the entire balance, and not just a small fraction of it",
+     "from": "case_2026_SGHC_233.txt"
+    },
+    {
+     "quote": "conceivably demonstrate the relevance of the bank account, allowing the law enforcement agency to prevail upon limb (b)",
+     "from": "case_2026_SGHC_233.txt"
+    },
+    {
+     "quote": "I decline to disturb the order that the funds in the Nine Accounts be dealt with under the s 372 CPC process",
+     "from": "case_2026_SGHC_233.txt"
+    },
+    {
+     "quote": "the law enforcement officer must make a report of the seizure to the relevant court at the earlier of the following times",
+     "from": "cpc.txt"
+    },
+    {
+     "quote": "there is any pending court proceeding under any written law in relation to the property",
+     "from": "cpc.txt"
+    },
+    {
+     "quote": "to make the person’s claim to the relevant court within 6 months from the date of the public notice",
+     "from": "cpc.txt"
+    },
+    {
+     "quote": "direct the financial institution not to allow any dealings in respect of the property in such account or safe deposit box for such period as may be specified in the order",
+     "from": "cpc.txt"
+    }
+   ]
+  }
+ ]
+}

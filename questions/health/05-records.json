@@ -1,0 +1,583 @@
+{
+ "topic": "records",
+ "title": "Your own records and patient requests",
+ "blurb": "What a clinic may do with its own files, what it must not take from the NEHR, and which duties already apply.",
+ "questions": [
+  {
+   "id": "health-records-01",
+   "pre": "In March 2027 an insurer asks a specialist for a patient's past test results, and the patient has agreed. The specialist would take the results from",
+   "a": "her clinic's own notes",
+   "b": "the patient's NEHR record",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Consent covers both, but only NEHR results need the insurer's written promise of secrecy.",
+     "right": false,
+     "why_not": "No promise from the insurer makes this use of the NEHR lawful."
+    },
+    {
+     "text": "Clinic notes may be shared with consent, but consent does not open the NEHR.",
+     "right": true
+    },
+    {
+     "text": "Clinic notes are free to share once the patient has made a claim on the policy.",
+     "right": false,
+     "why_not": "Clinic notes stay confidential. It is the patient's consent that allows the sharing."
+    }
+   ],
+   "advice_a": "Send what the insurer asked for, within what the patient agreed to.",
+   "advice_b": "Do not open the NEHR. Send only what is in the clinic's own records, within the patient's consent, and tell the insurer where it comes from.",
+   "law": "From 4 January 2027: insurance decisions and claims are excluded purposes for the NEHR, and consent does not change that. The provider's own medical records are not NEHR information. MOH says to answer insurers from those records, after making sure that the patient has consented.",
+   "takeaway": "Consent opens your own file, never the NEHR.",
+   "note": "Answer from your own notes and leave the NEHR closed. Your clinic's own medical records are not NEHR information under the Act ({1|Health Information Act s 3(5)}), so with the patient's agreement you may send the insurer the results they contain. MOH's guidance describes the same route ({2|MOH HIA FAQs, FAQ 10}). The NEHR is different, because opening it for a claim ({3|the Act s 6(g)}) or a decision on cover ({4|the Act s 6(f)}) is an excluded purpose and the patient's consent does not permit it ({5|the Act s 11(2)}). Tell the insurer that what you send comes from your own records. The Act's rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 3(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH HIA FAQs, FAQ 10",
+     "url": "https://isomer-user-content.by.gov.sg/377/07102790-f49d-4e08-a457-24d1fd9d5312/FAQs%20for%20Healthcare%20Providers%20on%20the%20Health%20Information%20Act%20(HIA)%20v1.2%20(27%20Aug%202026).pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Health Information Act 2026 s 6(g)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 6(f)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 11(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr11-#pr11-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H007",
+    "H102",
+    "H006",
+    "H005",
+    "H011"
+   ],
+   "support": [
+    {
+     "quote": "regardless of whether X collected that clinical information from the national electronic records system or obtained that clinical information by any other means.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "healthcare professionals should rely on their institution’s medical records system, such as those in their Health Information Management Systems (HIMS), or information obtained from patient interactions or examinations, after ensuring that the patient has provided consent for the sharing.",
+     "from": "moh_faqs_v1_2.txt"
+    },
+    {
+     "quote": "making a claim on the insurance of P or any other individual, or processing a claim made on the insurance of P or any other individual",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "deciding whether to insure P or any other individual, or to continue or renew the insurance (whether on the same or different terms) of P or any other individual",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Nothing in this Part allows a person to access, collect, disclose or use accessible health information about an individual on the basis that the individual consents or has consented",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-records-02",
+   "pre": "In March 2027 a patient asks his clinic to send his employer an old cholesterol result. It is written in his doctor's notes because the doctor",
+   "a": "ordered the test himself",
+   "b": "copied it from the NEHR during a visit last month",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The clinic's own medical records are not NEHR information, wherever the result came from.",
+     "right": true
+    },
+    {
+     "text": "NEHR information is no longer protected once the visit it was used for has ended.",
+     "right": false,
+     "why_not": "The end of the visit is not the test. The point is that it is in the clinic's own records."
+    },
+    {
+     "text": "Cholesterol results are not clinical information, so none of these rules apply.",
+     "right": false,
+     "why_not": "Test results are clinical information about the patient."
+    }
+   ],
+   "advice_a": "You may send the result from the doctor's notes, because the patient has asked you to. Do not reopen the NEHR to check or add to it.",
+   "advice_b": null,
+   "law": "From 4 January 2027: clinical information in a provider's own records is not NEHR information, even if collected from it. Answering an employer is no reason to open the NEHR. In force now: patient records stay confidential, and disclosing personal data needs consent unless an exception applies.",
+   "takeaway": "Once properly noted in your file, it is your record.",
+   "note": "You may send the result, because it is in your own medical records and the patient has asked you to. The Act says that a provider's own records are not NEHR information, even if the information was collected from the NEHR ({1|Health Information Act s 3(5)}). MOH accepts that relevant NEHR information may be noted in your records during a consultation ({2|MOH NEHR Guidelines section 4.4.2}). Do not go back into the NEHR for this request, since that would be a new access for the employer's purposes. Your own file is still confidential ({3|Healthcare Services (General) Regulations reg 38(1)}), so send only what he asked for. The Act's rule applies from 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 3(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH NEHR Guidelines section 4.4.2",
+     "url": "https://isomer-user-content.by.gov.sg/377/ab4fb3e5-3a76-427c-97db-6a2e1e784ab7/Guidelines_on_Appropriate_Contribution__Use_and_Access_to_National_Electronic_Health_Record__NEH.pdf#page=15",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 38(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr38-#pr38-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H007",
+    "H091",
+    "H112"
+   ],
+   "support": [
+    {
+     "quote": "regardless of whether X collected that clinical information from the national electronic records system or obtained that clinical information by any other means.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "this may include documenting any clinically relevant NEHR information which has been collected and validated with the patient during the consultation",
+     "from": "moh_nehr_guidelines_mar2026.txt"
+    },
+    {
+     "quote": "A licensee must keep every patient health record confidential and ensure that — (a) the confidentiality, integrity and security of every patient health record is maintained at all times",
+     "from": "hcs_general_regs_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-records-03",
+   "pre": "In March 2027 a patient's lawyer asks a clinic, with the patient's written consent, for his file. A scan result from another hospital appears in it as",
+   "a": "a line in the doctor's own notes",
+   "b": "a printed copy of the NEHR page",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Lawyers may receive notes but not scan results, unless a court orders it.",
+     "right": false,
+     "why_not": "There is no such rule for lawyers. The difference is the NEHR printout."
+    },
+    {
+     "text": "The Act separately bars passing on a document that reproduces NEHR information.",
+     "right": true
+    },
+    {
+     "text": "Printed pages belong to the other hospital, which must first agree to release them.",
+     "right": false,
+     "why_not": "The Act does not turn on the other hospital's agreement."
+    }
+   ],
+   "advice_a": "Include the note when you release the file within the patient's consent.",
+   "advice_b": "Take the printout out before you release the file, and refer the patient to HealthHub or the hospital for the report itself. Tell the lawyer what you have left out.",
+   "law": "From 4 January 2027: a provider's own medical records are not NEHR information. A user must not disclose a document that fully or substantially reproduces NEHR information unless the Act, other law or a court order allows it. Consent is no defence.",
+   "takeaway": "Notes can go. Do not release NEHR printouts.",
+   "note": "Release the doctor's own notes, but hold back the NEHR printout. A line in your notes is part of your own medical records, which are not NEHR information ({1|Health Information Act s 3(5)}). A printed NEHR page is riskier, because the Act bars disclosing a document that fully or substantially reproduces NEHR information ({2|the Act s 40(1)}), and the patient's consent is no defence ({3|the Act s 40(7)}). Whether a printout becomes your own record once filed is not settled, so the prudent course is to leave it out and say so. Send the patient to HealthHub or the hospital for the report. This applies from 4 January 2027.",
+   "position": "cautious",
+   "open_note": "A printout kept in the clinic's file may count as part of its own medical records, but the Act also bars disclosure of a document that reproduces NEHR information. How the two rules fit together is not settled. Nor is it settled whether a request under another law, such as a PDPA access request, would require its release.",
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 3(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 40(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr40-#pr40-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 40(7)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr40-#pr40-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H007",
+    "H046",
+    "H048"
+   ],
+   "support": [
+    {
+     "quote": "regardless of whether X collected that clinical information from the national electronic records system or obtained that clinical information by any other means.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "any document that reproduces (fully or substantially) accessible health information about any individual, to any other person, unless the disclosure",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "It is not a defence in any proceedings for an offence under subsection (3) or (4) that the accused disclosed accessible health information about an individual on the basis that the individual has consented",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-records-04",
+   "pre": "In March 2027 a patient makes an access request to his GP clinic under the PDPA. He wants the results of tests that",
+   "a": "the clinic carried out",
+   "b": "other hospitals carried out, which the clinic has never collected",
+   "post": ". All of them can be seen on the NEHR.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPA covers data the clinic holds or controls, not what it could look up.",
+     "right": true
+    },
+    {
+     "text": "Hospital results are expert opinions, while the clinic's own results are facts.",
+     "right": false,
+     "why_not": "Who ran the test does not make it an opinion. The clinic does not hold these results."
+    },
+    {
+     "text": "The PDPA covers both, but the clinic may charge a fee only for hospital results.",
+     "right": false,
+     "why_not": "The hospital results are not in the clinic's possession or control."
+    }
+   ],
+   "advice_a": "Give him the results from the clinic's own records as soon as reasonably possible, unless an exception applies.",
+   "advice_b": "Do not open the NEHR to collect them. Send him to HealthHub or to the hospitals.",
+   "law": "In force now: on request, an organisation must give an individual the personal data that is in its possession or under its control, subject to exceptions. From 4 January 2027 a patient views NEHR information through HealthHub. MOH says to direct patients there.",
+   "takeaway": "An access request covers what you hold, not what you can reach.",
+   "note": "Give him what your clinic holds, and point him elsewhere for the rest. The PDPA already requires you to provide personal data in your possession or under your control, unless an exception applies ({1|PDPA s 21(1)}), and that includes the tests you carried out. The hospital results are different. You have never collected them, and being able to look them up on the NEHR does not make them yours to give. MOH's guidance is to send patients to HealthHub for NEHR information ({2|MOH HIA FAQs, FAQ 9}), which is also the route in the regulations that start on 4 January 2027 ({3|HIA Access Regulations reg 3(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 21(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH HIA FAQs, FAQ 9",
+     "url": "https://isomer-user-content.by.gov.sg/377/07102790-f49d-4e08-a457-24d1fd9d5312/FAQs%20for%20Healthcare%20Providers%20on%20the%20Health%20Information%20Act%20(HIA)%20v1.2%20(27%20Aug%202026).pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 3(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H124",
+    "H101",
+    "H075"
+   ],
+   "support": [
+    {
+     "quote": "personal data about the individual that is in the possession or under the control of the organisation",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "You should direct patients requesting NEHR information to view their health records through HealthHub.",
+     "from": "moh_faqs_v1_2.txt"
+    },
+    {
+     "quote": "an individual (P) or an authorised representative of P may access and collect accessible health information about P — (a) by using the HealthHub app",
+     "from": "hia_access_regs_s960.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-records-05",
+   "pre": "A patient asks a clinic to correct his file. He says that it is wrong about",
+   "a": "his home address",
+   "b": "the doctor's diagnosis of depression",
+   "post": ", and the doctor stands by what she wrote.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPA does not require anyone to change a professional opinion.",
+     "right": true
+    },
+    {
+     "text": "An opinion must be changed only if a second doctor disagrees, but a fact on request.",
+     "right": false,
+     "why_not": "A second opinion does not oblige the clinic to alter the first, and facts may be checked."
+    },
+    {
+     "text": "The PDPA does not cover mental health records, which only a court may change.",
+     "right": false,
+     "why_not": "The PDPA does cover them. The point is that a diagnosis is an opinion."
+    }
+   ],
+   "advice_a": "Check the address and correct it as soon as practicable, unless you have reasonable grounds not to. Send the correction to organisations you gave it to in the past year, unless they do not need it.",
+   "advice_b": "You need not change the diagnosis. Note on the file the correction he asked for, and offer him a review with the doctor.",
+   "law": "In force now: the PDPA requires an organisation to correct personal data unless it is satisfied on reasonable grounds that it should not, to pass the correction to recipients of the past year that need it, and to note any requested correction it does not make. A professional or expert opinion need not be corrected.",
+   "takeaway": "Correct facts. Annotate disputed opinions.",
+   "note": "Treat an address and a diagnosis differently. An address is a fact, so check it and correct it as soon as you can, unless you have reasonable grounds not to ({1|PDPA s 22(2)}). Send the correction to organisations you gave it to in the past year, unless they do not need it ({2|PDPA s 22(2)(b)}). A diagnosis is a professional opinion, and the PDPA does not require you to change it ({3|PDPA s 22(6)}). Do not simply refuse, though. Note on the file what he asked you to correct ({4|PDPA s 22(5)}), and offer him a review with the doctor. All of this already applies.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 22(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 22(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 22(6)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 22(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H125",
+    "H159",
+    "H126",
+    "H127"
+   ],
+   "support": [
+    {
+     "quote": "Unless the organisation is satisfied on reasonable grounds that a correction should not be made, the organisation must",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "send the corrected personal data to every other organisation to which the personal data was disclosed by the organisation within a year before the date the correction was made",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "Nothing in this section requires an organisation to correct or otherwise alter an opinion, including a professional or an expert opinion.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "the organisation must annotate the personal data in its possession or under its control with the correction that was requested but not made.",
+     "from": "pdpa_current_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-records-06",
+   "pre": "A licensed clinic is clearing out paper files of former patients, after the required retention period. The patients died",
+   "a": "8 years ago",
+   "b": "15 years ago",
+   "post": ". The clinic's manager would like to put them out with the ordinary waste.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPA protects a dead person's data for twenty years, which covers both groups.",
+     "right": false,
+     "why_not": "The PDPA's protection after death runs for ten years, not twenty."
+    },
+    {
+     "text": "The files belong to the families now, so the clinic must return them first.",
+     "right": false,
+     "why_not": "No such rule applies. The clinic must dispose of them securely."
+    },
+    {
+     "text": "The licensing duty to dispose of records carefully does not lapse after ten years.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not use ordinary waste. Have the files shredded or destroyed securely, and keep a record that it was done.",
+   "advice_b": null,
+   "law": "In force now: a healthcare licensee must take reasonable care when disposing of patient health records, to prevent unauthorised access. That rule has no cut-off after a patient's death. The PDPA's disclosure rules and protection duty apply only for 10 years after death.",
+   "takeaway": "The PDPA has a ten-year limit after death. The licensing rule does not.",
+   "note": "Destroy the files securely, whichever group they belong to. The PDPA's protection for someone who has died lasts only 10 years ({1|PDPA s 4(4)(b)}), so it would no longer cover the patients who died 15 years ago. But you are also a healthcare licensee, and you must take reasonable care when you dispose of patient health records so that nobody unauthorised can see them ({2|Healthcare Services (General) Regulations reg 38(3)(c)}). That rule has no cut-off after death, and breach is an offence ({3|General Regulations reg 50(1)}). Shred the files or use a secure destruction service, and keep a record. These duties already apply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(4)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 38(3)(c)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr38-#pr38-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 50(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr50-#pr50-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H119",
+    "H115",
+    "H116"
+   ],
+   "support": [
+    {
+     "quote": "apply in respect of personal data about an individual who has been dead for 10 years or less",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "take reasonable care in the disposal or destruction of the patient health records so as to prevent unauthorised access to the records.",
+     "from": "hcs_general_regs_extracts.txt"
+    },
+    {
+     "quote": "Any person who contravenes regulation 8(2), 24, 25, 26(3)(b), (c) or (d), 27, 28, 30(1), (2) or (3), 31, 32, 33(1), 35, 36, 38, 39(1), 41, 44(1), 45 or 47(1) shall be guilty of an offence.",
+     "from": "hcs_general_regs_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-records-07",
+   "pre": "A patient leaves a clinic on bad terms and wants his whole file deleted. The licensing rules still require the clinic to keep it. He makes the request",
+   "a": "in an angry phone call",
+   "b": "in a formal notice withdrawing his PDPA consent",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Patients cannot withdraw consent once treatment has started at a licensed clinic.",
+     "right": false,
+     "why_not": "They can withdraw it at any time, but that does not end the duty to keep records."
+    },
+    {
+     "text": "Withdrawal takes effect only after thirty days, so the clinic can keep it until then.",
+     "right": false,
+     "why_not": "The point is the duty to keep the record, not a waiting period."
+    },
+    {
+     "text": "Withdrawing consent does not override the clinic's legal duty to keep the record.",
+     "right": true
+    }
+   ],
+   "advice_a": "Keep the file for the required period. Explain why, and what withdrawing consent will mean. Stop any use that rested only on his consent, such as marketing messages.",
+   "advice_b": null,
+   "law": "In force now: a licensee must keep a patient health record for the period the Director-General specifies. The PDPA lets an individual withdraw consent on reasonable notice, and the organisation must explain the likely consequences. It may still act where the law requires or authorises it, and may retain data for legal purposes.",
+   "takeaway": "Withdrawing consent ends optional uses, not the medical record.",
+   "note": "Do not delete the file, however he puts the request. You must keep each patient's health record for the period that the licensing rules set ({1|Healthcare Services (General) Regulations reg 37(1)}), and the PDPA accepts retention that is still necessary for legal purposes ({2|PDPA s 25}). Still, a withdrawal on reasonable notice has an effect, whether formal or not. You must stop using or disclosing his data for anything that rested only on his consent, such as marketing ({3|PDPA s 16(4)}). Write to him to explain why the file stays and what withdrawing consent will mean ({4|PDPA s 16(2)}). These duties already apply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 37(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr37-#pr37-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 25",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr25-#pr25-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 16(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 16(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H111",
+    "H129",
+    "H123",
+    "H161"
+   ],
+   "support": [
+    {
+     "quote": "A licensee must keep and maintain, for such period and in such manner as the Director‑General may specify, an accurate, complete and up‑to‑date patient health record of every patient",
+     "from": "hcs_general_regs_extracts.txt"
+    },
+    {
+     "quote": "retention is no longer necessary for legal or business purposes.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "Subject to section 25, if an individual withdraws consent to the collection, use or disclosure of personal data about the individual by an organisation for any purpose, the organisation must cease",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "the organisation concerned must inform the individual of the likely consequences of withdrawing his or her consent.",
+     "from": "pdpa_current_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-records-08",
+   "pre": "A clinic is selling its practice to another licensed clinic, which will take over its patients' care. It says that patients need not be told before the handover because",
+   "a": "each patient has signed a data consent form",
+   "b": "the buyer has signed a strict confidentiality agreement",
+   "post": ". Is that right?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Patients must be told only if the buyer intends to change the clinic's name.",
+     "right": false,
+     "why_not": "The rule concerns the transfer of care, not the name."
+    },
+    {
+     "text": "The licensing rules on continuity of care call for patients to be told and consulted first.",
+     "right": true
+    },
+    {
+     "text": "Patients must be told only because the law requires fresh consent whenever a clinic is sold.",
+     "right": false,
+     "why_not": "The duty to tell them comes from the licensing rules, not from a need for fresh consent."
+    }
+   ],
+   "advice_a": "No. Tell patients within a reasonable period before the handover, and consult them about where their records will go.",
+   "advice_b": null,
+   "law": "In force now: before transferring patients to another licensee, a licensee must take all reasonable measures for continuity of care, such as telling patients within a reasonable period beforehand and consulting them about their records. This is separate from any data consent or confidentiality agreement.",
+   "takeaway": "Having the paperwork for the data does not settle the handover of care.",
+   "note": "Tell your patients before the handover, whatever papers have been signed. A licensee that transfers patients to another licensee must first take all reasonable measures for continuity of care, which include telling them and consulting them about the transfer of their records ({1|Healthcare Services (General) Regulations reg 39(1)}). Breach is an offence ({2|General Regulations reg 50(1)}). A data consent form deals only with the use of their data, and the PDPA leaves duties under other laws in place ({3|PDPA s 4(6)(a)}). A confidentiality agreement protects the records but tells the patients nothing. All of this applies now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 39(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr39-#pr39-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 50(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr50-#pr50-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 4(6)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H117",
+    "H116",
+    "H121"
+   ],
+   "support": [
+    {
+     "quote": "consult the patient about the transfer or disposal of his or her patient health record",
+     "from": "hcs_general_regs_extracts.txt"
+    },
+    {
+     "quote": "Any person who contravenes regulation 8(2), 24, 25, 26(3)(b), (c) or (d), 27, 28, 30(1), (2) or (3), 31, 32, 33(1), 35, 36, 38, 39(1), 41, 44(1), 45 or 47(1) shall be guilty of an offence.",
+     "from": "hcs_general_regs_extracts.txt"
+    },
+    {
+     "quote": "affects any authority, right, privilege or immunity conferred, or obligation or limitation imposed, by or under the law, including legal privilege",
+     "from": "pdpa_current_extracts.txt"
+    }
+   ]
+  }
+ ]
+}

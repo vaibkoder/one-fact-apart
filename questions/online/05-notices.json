@@ -1,0 +1,521 @@
+{
+ "topic": "notices",
+ "title": "Online harm notices",
+ "blurb": "What makes a notice valid, and how quickly you must respond to it.",
+ "questions": [
+  {
+   "id": "online-notices-01",
+   "pre": "A condominium's online group is run by its managing agent. A resident complains of harassing posts there by",
+   "a": "tapping the platform's \"report post\" button",
+   "b": "sending the agent the Ministry of Law's form by direct message",
+   "post": ". The agent asks whether its duty to respond to an online harm notice has begun.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The button sends the complaint to the platform, which must decide it before the agent has a duty.",
+     "right": false,
+     "why_not": "Nothing makes the agent's duty wait for the platform's decision on a report."
+    },
+    {
+     "text": "A direct message starts the duty because it proves the agent has read it, which a button does not.",
+     "right": false,
+     "why_not": "Proof of reading is not the test. The prescribed form and manner are."
+    },
+    {
+     "text": "Only a notice in the prescribed form and manner starts the duty, and a report button is neither.",
+     "right": true
+    }
+   ],
+   "advice_a": "No, that is not a valid notice. Still look at the posts under the group's rules, and keep a record.",
+   "advice_b": "Yes. Assess the posts with care and take reasonable steps within a reasonable time.",
+   "law": "An online harm notice must be on the prescribed form and sent in the prescribed manner, which includes a message to the administrator's account. The Ministry of Law says reports through a platform's reporting tool are not valid notices. Separately, an administrator must not knowingly permit likely harassment.",
+   "takeaway": "A complaint is not a notice until it takes the right form.",
+   "note": "If the resident only tapped the report button, the notice duty has not begun. The Ministry of Law says a report made through a platform's own tool is not a valid online harm notice ({1|MinLaw guidance on notices}). Look at the posts anyway, because separately you must not run the group in a way that permits harassment you know is likely ({2|OSRAA s 90(1)}). If the Ministry's form ({3|Online Harm Notice Regulations reg 2}) reached you by direct message, the duty has begun. A message to your account is a permitted way to send it ({4|Online Harm Notice Regulations reg 4(1)(e)}). Assess the posts with care and, if there is harassment, take reasonable steps within a reasonable time ({5|OSRAA s 91(3)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MinLaw guidance, What is an Online Harm Notice?",
+     "url": "https://onlinesafety.mlaw.gov.sg/legal-action/online-harm-notice/what-is-an-online-harm-notice/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 90(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr90-#pr90-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Online Harm Notice) Regulations 2026 reg 2",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S401-2026?DocDate=20260625&ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Online Harm Notice) Regulations 2026 reg 4(1)(e)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S401-2026?DocDate=20260625&ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O061",
+    "O067",
+    "O068",
+    "O075",
+    "O078",
+    "O081"
+   ],
+   "support": [
+    {
+     "quote": "Reports made to an online platform via its user reporting mechanism will not constitute a valid Online Harm Notice.",
+     "from": "minlaw_ohn_what-is.txt"
+    },
+    {
+     "quote": "intending for any applicable online harmful activity to be conducted or with the knowledge that any applicable online harmful activity is likely to be conducted, at that location",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the prescribed form is the form set out on the Internet website of the Ministry of Law",
+     "from": "regs_online_harm_notice_s401.txt"
+    },
+    {
+     "quote": "by sending the online harm notice to that account or posting the online harm notice on that Internet website, blog or page on that online service, as the case may be",
+     "from": "regs_online_harm_notice_s401.txt"
+    },
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "identify the applicable online harmful activity in a way that is sufficient to enable the administrator to address that activity; and\n(b)\tbe sent in such manner and form, and contain such particulars, as may be prescribed",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-notices-02",
+   "pre": "A valid online harm notice about harassing posts on Facebook has been sent to",
+   "a": "Meta, the prescribed provider of the service",
+   "b": "a cycling club, which runs the page they are on",
+   "post": ". The recipient asks how long it has to respond.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A club without staff has no deadline, because the duty applies only to businesses.",
+     "right": false,
+     "why_not": "The duty covers any administrator. The time must still be reasonable."
+    },
+    {
+     "text": "Fixed hours apply only to prescribed providers. A page owner is judged by what is reasonable.",
+     "right": true
+    },
+    {
+     "text": "The club must act first, and the provider's time begins only once the club has failed.",
+     "right": false,
+     "why_not": "Each recipient has its own duty from its own notice. Neither waits for the other."
+    }
+   ],
+   "advice_a": "Assess the posts and take reasonable steps within 48 hours after the notice was sent.",
+   "advice_b": "Act promptly and record why. No number of hours is fixed, but the time taken must be reasonable.",
+   "law": "A prescribed provider must respond within 48 hours after a notice is sent, unless it shows that it was not reasonable to do so. The time is shorter for intimate image abuse and image-based child abuse. An administrator must respond within a reasonable time.",
+   "takeaway": "Only a prescribed provider has a fixed number of hours.",
+   "note": "If the notice went to Meta, the time is fixed. For harassment, a prescribed provider has 48 hours after the notice was sent ({1|Online Harm Notice Regulations reg 5(1)}), and missing that is a breach unless it can show that it was not reasonable to act in time ({2|OSRAA s 94(8)}). If it went to the club, no set number of hours applies. The club must act within a reasonable time ({3|OSRAA s 91(3)}), and the Ministry of Law says that turns on how serious the harm is and how complex the case is ({4|MinLaw guidance for administrators}). Start on the day it arrives, and note the reasons for any delay.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Online Harm Notice) Regulations 2026 reg 5(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S401-2026?DocDate=20260625&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 94(8)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr94-#pr94-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    },
+    {
+     "label": "MinLaw guidance, Duties of administrators",
+     "url": "https://onlinesafety.mlaw.gov.sg/statutory-tort-duties/duties-of-administrators/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "O067",
+    "O073",
+    "O074",
+    "O082",
+    "O084",
+    "O098"
+   ],
+   "support": [
+    {
+     "quote": "in any other case — 48 hours after the online harm notice has been sent to the online service provider",
+     "from": "regs_online_harm_notice_s401.txt"
+    },
+    {
+     "quote": "the reasonable time mentioned in subsection (3) is to be read as the prescribed period of time",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Administrators must respond to an online harm notice within a reasonable time. What is reasonable depends on the facts",
+     "from": "minlaw_duties-of-administrators.txt"
+    },
+    {
+     "quote": "For the purposes of section 94(8) of the Act, each of the following is a prescribed online service provider",
+     "from": "regs_prescribed_parts10_14_s400.txt"
+    },
+    {
+     "quote": "the online service provider has a duty to the victim to do the following within a reasonable time",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-notices-03",
+   "pre": "At 6 pm on Friday a harassment victim emails a valid notice to the address a prescribed messaging provider has designated for them. A staff member opens it",
+   "a": "within minutes",
+   "b": "only at 9 am on Sunday",
+   "post": ". The provider asks when its 48 hours end.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Time runs from when the email leaves the sender's account, so opening it changes nothing.",
+     "right": true
+    },
+    {
+     "text": "Time runs from an automatic receipt, which any designated mailbox is required to send back.",
+     "right": false,
+     "why_not": "No receipt is needed. The regulations fix the moment of sending."
+    },
+    {
+     "text": "Notices sent outside office hours are treated as sent at the start of the next working day.",
+     "right": false,
+     "why_not": "The regulations have no office hours rule for these notices."
+    }
+   ],
+   "advice_a": "Work to 6 pm on Sunday. Staff the designated mailbox through weekends and public holidays.",
+   "advice_b": null,
+   "law": "For harassment, the prescribed period is 48 hours after the notice is sent. A notice sent to the designated email address is sent when it leaves the sender's email account.",
+   "takeaway": "The clock starts in the sender's outbox.",
+   "note": "Your time ends at 6 pm on Sunday, whenever your staff opened the email. For harassment you have 48 hours after the notice was sent ({1|Online Harm Notice Regulations reg 5(1)}), and a notice to your designated address counts as sent when it leaves the sender's email account ({2|Online Harm Notice Regulations reg 5(2)}). A quiet weekend does not move that. You could still try to show that it was not reasonable to act in time ({3|OSRAA s 94(8)}), but an unwatched mailbox is a poor place to start. Have someone check the mailbox every day, with authority to act.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Online Harm Notice) Regulations 2026 reg 5(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S401-2026?DocDate=20260625&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Online Harm Notice) Regulations 2026 reg 5(2)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S401-2026?DocDate=20260625&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 94(8)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr94-#pr94-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O073",
+    "O074",
+    "O082",
+    "O083"
+   ],
+   "support": [
+    {
+     "quote": "in any other case — 48 hours after the online harm notice has been sent to the online service provider",
+     "from": "regs_online_harm_notice_s401.txt"
+    },
+    {
+     "quote": "the time when the online harm notice leaves the sender’s email account",
+     "from": "regs_online_harm_notice_s401.txt"
+    },
+    {
+     "quote": "the reasonable time mentioned in subsection (3) is to be read as the prescribed period of time",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the online service provider has a duty to the victim to do the following within a reasonable time",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-notices-04",
+   "pre": "A cooking forum receives a valid online harm notice about an insulting post aimed at a rival chef. The member who wrote it has harassed the chef there",
+   "a": "only this once",
+   "b": "on four earlier occasions",
+   "post": ". The forum plans to delete the post and do nothing else.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Reasonable steps take account of the member's past conduct and the risk that it continues.",
+     "right": true
+    },
+    {
+     "text": "A forum must ban any member named in a notice, though it may wait until the fourth one arrives.",
+     "right": false,
+     "why_not": "No number of notices triggers a ban. The court looks at what was reasonable."
+    },
+    {
+     "text": "Repeated posts turn harassment into stalking, and only the police may deal with that conduct.",
+     "right": false,
+     "why_not": "Stalking is also covered by notices, and the forum's own duty continues."
+    }
+   ],
+   "advice_a": "Deleting it promptly is likely to be enough. Record the assessment and watch for further posts.",
+   "advice_b": "Do more than delete it. Suspend the member's account, warn the member, and record why.",
+   "law": "In judging reasonable steps, the court considers the circumstances, whether the harm is likely to persist, the person's past conduct and the effect on others. Suspending and warning a repeat harasser is one of the Act's examples.",
+   "takeaway": "A repeat offender needs more than a deleted post.",
+   "note": "For a single post, deleting it promptly is likely to be enough, so record your assessment and keep an eye on the member. After four earlier occasions, go further: suspend the account and warn the member. The court looks at past conduct and at whether the harm is likely to go on, and the Act gives suspension with a warning as an example of reasonable steps against a repeat harasser ({1|OSRAA s 91(4)}). The Ministry of Law also says that removing one post may not be enough where the harm is repeated ({2|MinLaw guidance for administrators}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(4)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    },
+    {
+     "label": "MinLaw guidance, Duties of administrators",
+     "url": "https://onlinesafety.mlaw.gov.sg/statutory-tort-duties/duties-of-administrators/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "O067",
+    "O069",
+    "O085"
+   ],
+   "support": [
+    {
+     "quote": "Y repeatedly makes harassing posts of Z on the online forum. Z sends X an online harm notice of the online harassment that has occurred in relation to Z. X promptly suspends Y’s online account on this forum and warns Y",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "But if the harm is repeated or likely to continue, removing one post may not be enough.",
+     "from": "minlaw_duties-of-administrators.txt"
+    },
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-notices-05",
+   "pre": "A telco's shop assistant, an adult with full capacity, is harassed on a forum. A valid online harm notice is needed so that she can sue the forum if it is ignored. It will be sent by",
+   "a": "the assistant herself",
+   "b": "her employer, with her signed authority",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An employer's notice counts only for harassment at work, and forum posts are outside working hours.",
+     "right": false,
+     "why_not": "Nothing in the rules on notices turns on working hours."
+    },
+    {
+     "text": "An employer may send a notice only if it also joins the claim as a second victim.",
+     "right": false,
+     "why_not": "An employer is not a victim of harassment aimed at its employee, and no such rule exists."
+    },
+    {
+     "text": "The regulations list no representative for a capable adult, so her own notice avoids doubt.",
+     "right": true
+    }
+   ],
+   "advice_a": "Go ahead. Use the prescribed form, send it to the forum in a permitted way, and keep proof of sending.",
+   "advice_b": "Do not rest a claim on it. Help her complete and send the notice in her own name.",
+   "law": "A claimant must have sent the notice and be the victim. The regulations let a minor's parent or guardian, a deputy or a donee send one for a victim. Ministry of Law guidance also accepts an authorised representative.",
+   "takeaway": "If she may sue on it, she should send it.",
+   "note": "Have her send it herself if she can. Only a person who sent the notice and is the victim may sue on it ({1|OSRAA s 91(5)}), so her own notice leaves no doubt about who sent it. Your sending it with her signed authority is less secure. The regulations name parents, guardians, deputies and donees as those who may send one for a victim ({2|Online Harm Notice Regulations reg 3}). The Ministry of Law's guidance goes further and accepts an authorised representative, such as a lawyer ({3|MinLaw guidance on preparing a notice}). The point is not settled, so help her fill in the form and send it in her own name.",
+   "position": "cautious",
+   "open_note": "The regulations list who may send a notice for a victim and do not mention an adult's authorised representative. Ministry of Law guidance says such a representative, for example a lawyer, may send one. No court decision on the point was found.",
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(5)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Online Harm Notice) Regulations 2026 reg 3",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S401-2026?DocDate=20260625&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "MinLaw guidance, Preparing an Online Harm Notice",
+     "url": "https://onlinesafety.mlaw.gov.sg/legal-action/online-harm-notice/preparing-an-online-harm-notice/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "O068",
+    "O070",
+    "O079",
+    "O080"
+   ],
+   "support": [
+    {
+     "quote": "sent the online harm notice in accordance with subsections (1) and (2); and\n(b)\tis a victim of the applicable online harmful activity identified in the notice,\nmay bring civil proceedings in a court against the administrator",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "The following persons may send an online harm notice to an administrator of an online location or an online service provider, as the case may be:\n(a)\tif the victim is below 18 years of age — the victim’s parent or guardian",
+     "from": "regs_online_harm_notice_s401.txt"
+    },
+    {
+     "quote": "an authorised representative, such as a lawyer or community partner.",
+     "from": "minlaw_ohn_preparing.txt"
+    },
+    {
+     "quote": "identify the applicable online harmful activity in a way that is sufficient to enable the administrator to address that activity; and\n(b)\tbe sent in such manner and form, and contain such particulars, as may be prescribed",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-notices-06",
+   "pre": "A victim sends a fashion label a completed online harm notice about harassing comments on its brand page. It arrives as",
+   "a": "a direct message to the label's account",
+   "b": "a public comment under the label's latest post",
+   "post": ". The label asks whether it was properly sent.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A page owner must accept a notice in any form at all once it is aware of the harm.",
+     "right": false,
+     "why_not": "Form and manner do matter. An invalid notice does not start the duty."
+    },
+    {
+     "text": "Both reach the platform's servers, and a notice to the platform is a notice to the page owner.",
+     "right": false,
+     "why_not": "The platform and the page owner have separate duties, each from its own notice."
+    },
+    {
+     "text": "The regulations allow a message to the administrator's account or a comment on its page.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as properly sent. Start the assessment, and have staff watch messages and comments alike.",
+   "advice_b": null,
+   "law": "A notice to an administrator may be sent to its account on an online service that can receive communications, or posted as a comment on its website, blog or page where comments can be posted.",
+   "takeaway": "Someone must read the comments as well as the messages.",
+   "note": "Treat it as properly sent, whichever way it came. The regulations let a victim send a notice to an administrator's account by message or post it as a comment on its page, where the page takes comments ({1|Online Harm Notice Regulations reg 4(1)(e)}). A comment may look informal, but it starts the same duty to assess the harm and take reasonable steps within a reasonable time ({2|OSRAA s 91(3)}). Make sure whoever looks after the page knows what the form looks like and passes it on the same day, wherever it appears.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Online Harm Notice) Regulations 2026 reg 4(1)(e)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S401-2026?DocDate=20260625&ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O067",
+    "O078",
+    "O081"
+   ],
+   "support": [
+    {
+     "quote": "by sending the online harm notice to that account or posting the online harm notice on that Internet website, blog or page on that online service, as the case may be",
+     "from": "regs_online_harm_notice_s401.txt"
+    },
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the prescribed form is the form set out on the Internet website of the Ministry of Law",
+     "from": "regs_online_harm_notice_s401.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-notices-07",
+   "pre": "A parenting group's administrator receives a valid online harm notice about a doxxing post. The victim had also reported it to the Online Safety Commission, which",
+   "a": "is still assessing the report",
+   "b": "told her that it would not give a direction",
+   "post": ". The administrator asks whether it can leave things there.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Once a victim has sent a notice, the Commission must close her report without a decision.",
+     "right": false,
+     "why_not": "Nothing requires that. A victim may use both routes."
+    },
+    {
+     "text": "The Commission has no power over groups, so what it decides about one never counts.",
+     "right": false,
+     "why_not": "The Commissioner can direct administrators. The point is that the notice stands separately."
+    },
+    {
+     "text": "A notice creates the administrator's own duty, whatever happens with a report to the Commission.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Assess the post now and, if it is doxxing, take reasonable steps within a reasonable time. Keep a note of the reasoning.",
+   "advice_b": null,
+   "law": "An administrator sent a valid notice must itself take reasonable care to assess whether the harm occurred and, if so, take reasonable steps. The Act does not make that duty wait for, or follow, the Commission's decision.",
+   "takeaway": "The administrator must make its own assessment.",
+   "note": "No, you cannot leave it there. A valid notice gives you your own duty to assess the post with care and, if it is doxxing, to take reasonable steps within a reasonable time ({1|OSRAA s 91(3)}). The Ministry of Law treats a report and a notice as separate things ({2|MinLaw guidance on notices}), so do not wait for the Commission or stop because it declined to act. If she proves a valid notice, doxxing in your group and a post still up after a reasonable time, you are presumed not to have taken reasonable steps unless you prove otherwise ({3|OSRAA s 91(6)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    },
+    {
+     "label": "MinLaw guidance, What is an Online Harm Notice?",
+     "url": "https://onlinesafety.mlaw.gov.sg/legal-action/online-harm-notice/what-is-an-online-harm-notice/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(6)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O067",
+    "O071",
+    "O076"
+   ],
+   "support": [
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Reports to the OSC will not constitute a valid Online Harm Notice.",
+     "from": "minlaw_ohn_what-is.txt"
+    },
+    {
+     "quote": "after a reasonable period of time had passed since the online harm notice was sent, that online material was not removed from the online location administered by the respondent",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  }
+ ]
+}

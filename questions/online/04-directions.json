@@ -1,0 +1,531 @@
+{
+ "topic": "directions",
+ "title": "Directions, review and compliance",
+ "blurb": "What a direction demands, who can challenge it, and what waits meanwhile.",
+ "questions": [
+  {
+   "id": "online-directions-01",
+   "pre": "A property forum is directed to remove a thread by 6 pm. It believes the direction is wrong and",
+   "a": "has just applied for reconsideration",
+   "b": "has not yet decided whether to challenge it",
+   "post": ". It asks whether it can leave the thread up for now.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The thread can stay up for 14 days, which is the period allowed for a challenge.",
+     "right": false,
+     "why_not": "That is the time for applying. It is not a period of grace for complying."
+    },
+    {
+     "text": "A direction takes effect only after the recipient has had a chance to be heard about it.",
+     "right": false,
+     "why_not": "No hearing is needed before a direction is given."
+    },
+    {
+     "text": "Applying does not suspend a direction unless the Commissioner says so.",
+     "right": true
+    }
+   ],
+   "advice_a": "Remove the thread by 6 pm. Ask separately, and early, for the direction to be suspended while the challenge is decided.",
+   "advice_b": null,
+   "law": "A direction must be complied with until it expires or is cancelled, revoked or substituted. Reconsideration does not suspend it unless the Commissioner decides otherwise, and having applied is not a defence.",
+   "takeaway": "Comply first, challenge alongside.",
+   "note": "Take the thread down by 6 pm, whether or not you have asked for reconsideration. A direction binds you until it expires or is cancelled, revoked or substituted ({1|OSRAA s 41(6)}). An application does not put it on hold unless the Commissioner decides otherwise in your case ({2|OSRAA s 58(3)}), and having applied is no defence if you are charged with failing to comply ({3|OSRAA s 73(1)}). If leaving the thread down will cause real harm, ask for a suspension at the same time and give your reasons. Until you have one, keep to the deadline.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 41(6)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr41-#pr41-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 58(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr58-#pr58-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 73(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr73-#pr73-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O046",
+    "O047",
+    "O048",
+    "O057"
+   ],
+   "support": [
+    {
+     "quote": "The recipient of a Part 5 direction must comply with the Part 5 direction until the earlier of the following occurs",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Unless the Commissioner decides otherwise in any particular case, an application for reconsideration does not suspend the effect of the initial decision, direction or order",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the person has applied for a reconsideration of, or has appealed against, the relevant direction or order following non‑compliance",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "in any other case, to a fine not exceeding $500,000 and, in the case of a continuing offence, to a further fine not exceeding $50,000 for every day or part of a day during which the offence continues after conviction",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-directions-02",
+   "pre": "A gaming community's operator wants to appeal to the Online Safety Appeal Panel against a direction given nine days ago. The Commissioner",
+   "a": "has reconsidered it and confirmed it this week",
+   "b": "has not been asked to reconsider it",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An appeal lies only against the Commissioner's reconsidered decision.",
+     "right": true
+    },
+    {
+     "text": "The Panel hears a case only once the Commissioner has referred the operator to it.",
+     "right": false,
+     "why_not": "No referral is needed. The appeal lies against the reconsidered decision."
+    },
+    {
+     "text": "An appeal must be made within seven days, and only a reconsideration restarts that period.",
+     "right": false,
+     "why_not": "The period for each step is 14 days. The bar is the missing first step."
+    }
+   ],
+   "advice_a": "File the appeal online within 14 days of being told the result, with the fee and reasons.",
+   "advice_b": "Apply to the Commissioner for reconsideration first, within 14 days after the direction was given.",
+   "law": "An appeal lies against the Commissioner's reconsidered decision. Reconsideration must be sought within 14 days after the direction is given, and an appeal made within 14 days after the applicant is told the result. Neither step by itself suspends the direction.",
+   "takeaway": "Ask the Commissioner again before you ask the Panel.",
+   "note": "If the Commissioner has already reconsidered and confirmed the direction, file your appeal within 14 days of being told ({1|Reconsideration and Appeal Regulations reg 9}). If you have not asked for reconsideration, you cannot go to the Panel yet, because an appeal lies only against the reconsidered decision ({2|OSRAA s 63(1)}). Apply to the Commissioner first, and do it soon, since you have 14 days from when the direction was given ({3|Reconsideration and Appeal Regulations reg 4}) and nine have gone. Keep complying in the meantime, because neither reconsideration ({4|OSRAA s 58(3)}) nor an appeal ({5|OSRAA s 63(4)}) suspends the direction by itself.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Reconsideration and Appeal) Regulations 2026 reg 9",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S413-2026?DocDate=20260626&ProvIds=pr9-#pr9-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 63(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr63-#pr63-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reconsideration and Appeal) Regulations 2026 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S413-2026?DocDate=20260626&ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 58(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr58-#pr58-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 63(4)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr63-#pr63-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O047",
+    "O049",
+    "O050",
+    "O051",
+    "O125"
+   ],
+   "support": [
+    {
+     "quote": "within 14 days after the date on which the Commissioner informs the applicant mentioned in section 59(2) of the Commissioner’s decision",
+     "from": "regs_reconsideration_appeal_s413.txt"
+    },
+    {
+     "quote": "A person who is dissatisfied with the result of the Commissioner’s reconsidered decision made under section 59(1), and is eligible under section 61 or 62 to appeal against it, may appeal against it.",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "within 14 days after the date on which the Commissioner gives the decision, direction or order under Part 5 for which reconsideration is sought",
+     "from": "regs_reconsideration_appeal_s413.txt"
+    },
+    {
+     "quote": "Unless the Commissioner decides otherwise in any particular case, an application for reconsideration does not suspend the effect of the initial decision, direction or order",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Unless the Chairperson of the Appeal Panel decides otherwise in any particular case, the making of an appeal under this section does not suspend the effect of the decision, direction or order",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-directions-03",
+   "pre": "A platform was directed to disable access to a post about a customer's dispute with a furniture company. The post was written by",
+   "a": "the company itself",
+   "b": "an independent blogger who took its side",
+   "post": ". The company thinks the direction is mistaken and wants the Commissioner to reconsider.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a paying customer of the platform may apply, and a company pays while a blogger does not.",
+     "right": false,
+     "why_not": "Payment is irrelevant. What counts is who communicated the material."
+    },
+    {
+     "text": "A company that is merely affected must be the communicator or the administrator to apply.",
+     "right": true
+    },
+    {
+     "text": "Anyone affected may apply, unless someone else wrote the post, when only the recipient may.",
+     "right": false,
+     "why_not": "Affected persons must fit a prescribed description, and an administrator fits it whoever wrote the post."
+    }
+   ],
+   "advice_a": "Apply for reconsideration as the communicator within 14 days after the direction was given, with reasons.",
+   "advice_b": "Do not apply in your own name. Tell the blogger, who may apply, and offer supporting facts.",
+   "law": "Besides the reporter or victim, those acting for the victim, and the recipient, only affected persons of a prescribed description may seek reconsideration. For an access disabling direction these are a communicator of the material and an administrator of the location.",
+   "takeaway": "Being affected is not enough. You must be on the list.",
+   "note": "If your company wrote the post, apply in its own name within 14 days after the direction was given ({1|Reconsideration and Appeal Regulations reg 4}). The Act opens reconsideration to affected persons only if they fit a prescribed description ({2|OSRAA s 56}). For a direction to disable access, that means a communicator of the material or an administrator of the location ({3|Reconsideration and Appeal Regulations reg 3}). If a blogger wrote it, your company has an interest but no standing of its own. Tell the blogger about the 14 days, and offer any facts that would support an application.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Reconsideration and Appeal) Regulations 2026 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S413-2026?DocDate=20260626&ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 56",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr56-#pr56-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Reconsideration and Appeal) Regulations 2026 reg 3",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S413-2026?DocDate=20260626&ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "O043",
+    "O050",
+    "O052",
+    "O053"
+   ],
+   "support": [
+    {
+     "quote": "within 14 days after the date on which the Commissioner gives the decision, direction or order under Part 5 for which reconsideration is sought",
+     "from": "regs_reconsideration_appeal_s413.txt"
+    },
+    {
+     "quote": "a person affected by a Part 5 direction that was given, who is of such description as may be prescribed",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "in relation to an access disabling direction requiring a recipient to take one or more of the actions mentioned in section 32(1) — a communicator of any relevant material or an administrator of any relevant location",
+     "from": "regs_reconsideration_appeal_s413.txt"
+    },
+    {
+     "quote": "An access disabling direction is a direction requiring the recipient to disable access by end‑users in Singapore to one or more of the following, and by the time specified in the direction",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-directions-04",
+   "pre": "A travel group's page for Singapore customers hosts a post doxxing a tour guide. The Commissioner directs removal. The page is run by",
+   "a": "the group's Singapore company",
+   "b": "an affiliate in Dublin with no Singapore office",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Dublin affiliate is bound because it shares a parent with a company in Singapore.",
+     "right": false,
+     "why_not": "Common ownership is not the reason. The Act reaches overseas entities directly."
+    },
+    {
+     "text": "Directions may be given to any entity, wherever it was formed and wherever it operates.",
+     "right": true
+    },
+    {
+     "text": "A page aimed at Singapore customers is treated as if it were run from Singapore.",
+     "right": false,
+     "why_not": "The Act needs no such fiction. It applies to entities outside Singapore in terms."
+    }
+   ],
+   "advice_a": "Have whichever company runs the page remove the post by the deadline, and record when it was done.",
+   "advice_b": null,
+   "law": "A Part 5 direction may be given to any entity, whether formed or operating in Singapore or elsewhere, and may require acts outside Singapore. Failing to comply without reasonable excuse is an offence, whether in or outside Singapore.",
+   "takeaway": "Running the page from abroad does not take you out of reach.",
+   "note": "Remove the post by the deadline, even if the page is run from Dublin. A direction can be given to any entity, whether it was formed or does business in Singapore or not ({1|OSRAA s 26(3)}), and an administrator, meaning whoever runs the page, is one of those who may receive it ({2|OSRAA s 28}). Failing to comply without a reasonable excuse is an offence, with a fine of up to $500,000 for a company ({3|OSRAA s 71(2)}). Having no Singapore office is not a safe reason to wait. Make sure the team in Dublin knows who receives these directions and how quickly it must act.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 26(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr26-#pr26-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 28",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 71(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O041",
+    "O057",
+    "O060",
+    "O126"
+   ],
+   "support": [
+    {
+     "quote": "any entity whether formed, constituted or registered in Singapore or outside Singapore, and whether carrying on a business or operating in Singapore or outside Singapore",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "(b)\tAn administrator of the relevant location at which the relevant material is communicated.",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "in any other case, to a fine not exceeding $500,000 and, in the case of a continuing offence, to a further fine not exceeding $50,000 for every day or part of a day during which the offence continues after conviction",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "has the authority to decide whether any material may be included on or excluded from the online location or where to place the material on the online location, or otherwise exercises editorial control over the online location",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-directions-05",
+   "pre": "A hobby forum removed a member's post after receiving",
+   "a": "a direction from the Commissioner",
+   "b": "a valid online harm notice from a person named in it",
+   "post": ". It acted carefully and in good faith. The member now threatens to sue for breach of the forum's terms.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A forum is always free to remove posts, but it must pay the member if no official asked.",
+     "right": false,
+     "why_not": "Nothing in the Act requires payment. The forum's terms decide its position."
+    },
+    {
+     "text": "The Act's immunity covers directions, not online harm notices.",
+     "right": true
+    },
+    {
+     "text": "Only the Commissioner may decide what is harmful, so removing on a notice is itself unlawful.",
+     "right": false,
+     "why_not": "The Act requires an administrator to assess a valid notice and take reasonable steps."
+    }
+   ],
+   "advice_a": "Rely on the Act's immunity. Keep the direction and a record showing care and good faith in carrying it out.",
+   "advice_b": "Do not claim the immunity. Rely on the forum's terms and its record of the assessment. A term that barred reasonable steps on a notice may itself be void.",
+   "law": "OSRAA s 80 gives immunity for acts done in good faith and with reasonable care to comply with a Part 5 direction or order, or a notice under ss 49, 51 or 52. Online harm notices are not listed. Terms inconsistent with the notice duty are void unless fair and reasonable.",
+   "takeaway": "A direction brings a shield. A notice does not.",
+   "note": "If you were carrying out the Commissioner's direction, rely on the Act. You are not liable for what you do in good faith and with reasonable care to comply with it ({1|OSRAA s 80(1)}). If you acted on a victim's online harm notice, that protection does not extend to you, even though the Act required you to assess the notice and, if there was harm, take reasonable steps ({2|OSRAA s 91(3)}). Your answer to the member then rests on your terms and your record. A term that stopped you doing your duty would be void unless fair and reasonable ({3|OSRAA s 102(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 80(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr80-#pr80-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 102(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr102-#pr102-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O054",
+    "O067",
+    "O093",
+    "O094"
+   ],
+   "support": [
+    {
+     "quote": "if the act is done or omitted to be done in good faith and with reasonable care and for the purpose of complying with or giving effect to —\n(a)\tany Part 5 direction or order following non‑compliance given to the person; or\n(b)\tany written notice under section 49, 51 or 52 given to the person",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "it purports to exclude or limit the jurisdiction of the courts of Singapore for a claim made under Part 11 or 12",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Subsection (1) does not apply to a provision or term of a contract, agreement or notice that is fair and reasonable",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-directions-06",
+   "pre": "A review app is directed to disable access in Singapore to one post doxxing a dentist. The app's provider is",
+   "a": "a prescribed online service provider",
+   "b": "not a prescribed online service provider",
+   "post": ". It asks whether it must act.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "All providers become prescribed for a post once a direction about that post is given.",
+     "right": false,
+     "why_not": "Providers are prescribed by regulations, not by receiving a direction."
+    },
+    {
+     "text": "Unlisted providers must act only if the post has also been reported to the police.",
+     "right": false,
+     "why_not": "No police report is needed. The direction itself creates the duty."
+    },
+    {
+     "text": "An access disabling direction can be given to any online service provider, prescribed or not.",
+     "right": true
+    }
+   ],
+   "advice_a": "Disable access to the post in Singapore by the stated time, and tell the Commissioner if the direction asks for confirmation.",
+   "advice_b": null,
+   "law": "An access disabling direction may be given to any online service provider. Being prescribed matters for extra powers, such as requiring access to identical copies to be disabled.",
+   "takeaway": "Not being prescribed limits what can be asked, not whether you must comply.",
+   "note": "Disable access to the post by the time stated, whether or not you are a prescribed provider. This kind of direction can be given to any online service provider ({1|OSRAA s 28}) and requires it to disable access for users in Singapore to the material identified ({2|OSRAA s 32(1)}). Being prescribed adds to what can be asked of you. For instance, only a prescribed provider can also be told to deal with identical copies elsewhere on its service ({3|OSRAA s 32(2)}). With one post to disable, that extra power is not in play, so act on the direction as it stands.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 28",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr28-#pr28-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 32(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr32-#pr32-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 32(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr32-#pr32-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O043",
+    "O044",
+    "O045",
+    "O057"
+   ],
+   "support": [
+    {
+     "quote": "4.\tAccess disabling direction\n\t\nAn online service provider.",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "An access disabling direction is a direction requiring the recipient to disable access by end‑users in Singapore to one or more of the following, and by the time specified in the direction",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "Where the recipient mentioned in subsection (1) is a prescribed online service provider, the access disabling direction may also require the recipient to disable access by end‑users in Singapore to online material identical to the relevant material",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "in any other case, to a fine not exceeding $500,000 and, in the case of a continuing offence, to a further fine not exceeding $50,000 for every day or part of a day during which the offence continues after conviction",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-directions-07",
+   "pre": "A company ignored",
+   "a": "the Commissioner's section 49 notice for information about a user",
+   "b": "the Commissioner's direction to remove a doxxing post",
+   "post": ", without a reasonable excuse. A director knew and did nothing. She asks whether she can be prosecuted personally under the Act's provision on company officers.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The officer provision covers the information offence, not the direction offence.",
+     "right": true
+    },
+    {
+     "text": "Officers answer for ignored paperwork, but removing a post is a technical task outside their duties.",
+     "right": false,
+     "why_not": "Liability turns on which offences the provision lists, not on how technical the task is."
+    },
+    {
+     "text": "Ignoring a direction is not an offence at all until an access blocking order has been made.",
+     "right": false,
+     "why_not": "It is an offence in itself, with heavier fines than ignoring an information notice."
+    }
+   ],
+   "advice_a": "Yes, she is exposed. Have the company answer the notice now and take separate advice for her.",
+   "advice_b": "That provision does not reach this offence. Have the company comply today, as it faces a fine of up to $500,000, and check other liability.",
+   "law": "OSRAA s 74(2) makes officers liable where the company's offence is under s 49(5), 69(1) or 69(3). Ignoring a direction is an offence under s 71, which is not listed. Penal Code rules on abetment and conspiracy still apply.",
+   "takeaway": "The officer provision covers information offences, not directions.",
+   "note": "If the company ignored the information notice, she is exposed. An officer who knew of that offence and failed to take all reasonable steps to stop it is guilty of it too ({1|OSRAA s 74(2)}). Have the company answer now, and get her separate advice. If it ignored the removal direction, that provision does not reach her, because it lists only the information offences. That is little comfort. The company faces a fine of up to $500,000 ({2|OSRAA s 71(2)}), and the general law on abetment and conspiracy still applies to individuals ({3|OSRAA s 74(4)}). Comply today.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 74(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr74-#pr74-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 71(2)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 74(4)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr74-#pr74-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O055",
+    "O056",
+    "O057",
+    "O058",
+    "O059"
+   ],
+   "support": [
+    {
+     "quote": "Where a corporation commits an offence under section 49(5) or 69(1) or (3), a person —",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "in any other case, to a fine not exceeding $500,000 and, in the case of a continuing offence, to a further fine not exceeding $50,000 for every day or part of a day during which the offence continues after conviction",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "To avoid doubt, this section does not affect the application of —\n(a)\tChapters 5 and 5A of the Penal Code 1871",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "The Commissioner may, by written notice, require any person to provide, in the form and manner and within the time specified in the notice, any information or document",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 months or to both; or\n(b)\tin any other case, to a fine not exceeding $10,000",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  }
+ ]
+}

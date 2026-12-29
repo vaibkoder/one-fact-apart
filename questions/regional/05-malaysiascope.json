@@ -1,0 +1,628 @@
+{
+ "topic": "malaysiascope",
+ "title": "Malaysia: who is caught, and core duties",
+ "blurb": "When Malaysia's data protection Act reaches a Singapore company, and its rules on officers, notices, registration and sensitive data.",
+ "questions": [
+  {
+   "id": "regional-malaysiascope-01",
+   "pre": "A Singapore tuition company sells live online classes to families in Malaysia. It has no office, agent or staff there. It keeps the students' records on servers it rents in",
+   "a": "Singapore",
+   "b": "Johor Bahru",
+   "post": ". Does Malaysia's Personal Data Protection Act apply to those records?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A foreign seller is caught only if it is paid into a Malaysian bank, which hosting in Malaysia requires.",
+     "right": false,
+     "why_not": "Payment has nothing to do with it. The test is a presence in Malaysia or equipment there."
+    },
+    {
+     "text": "Without a presence in Malaysia, a company is caught through the equipment it uses there.",
+     "right": true
+    },
+    {
+     "text": "Rented servers count as the landlord's equipment, so only a local landlord makes the Act apply.",
+     "right": false,
+     "why_not": "The Act asks whether the company uses equipment in Malaysia, not who owns it."
+    }
+   ],
+   "advice_a": "Probably not, on these facts. Follow the PDPA, and check again before opening an office, hiring an agent or moving any processing to Malaysia.",
+   "advice_b": "Yes. Nominate a representative established in Malaysia, bring the records into line with the Act, and take Malaysian advice.",
+   "law": "Section 2 of the Malaysian Act covers a person established in Malaysia, or one not established there that uses equipment in Malaysia to process personal data, other than for transit. A person caught through equipment must nominate a representative established in Malaysia.",
+   "takeaway": "Malaysia looks at your presence and equipment, not at who your customers are.",
+   "note": "With the records in Singapore, Malaysia's Personal Data Protection Act probably does not reach you, but renting servers in Johor Bahru brings you in. The Act covers a company established in Malaysia ({1}). It also covers one that is not, if the company uses equipment in Malaysia to process personal data other than for transit ({2}). Unlike the laws of many countries, it has no separate test for selling to people there. If you do use the Johor servers, you must nominate a representative established in Malaysia ({3}). Think about this before you choose where to host.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 2(2)(a)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=12",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 2(2)(b)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=12",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 2(3)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=12",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R104",
+    "R105",
+    "R106",
+    "R108"
+   ],
+   "support": [
+    {
+     "quote": "the person is established in Malaysia and the personal data is processed, whether or not in the context of that establishment",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "the person is not established in Malaysia, but uses equipment in Malaysia for processing the personal data otherwise than for the purposes of transit through Malaysia",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "shall nominate for the purposes of this Act a representative established in Malaysia",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "This Act shall not apply to any personal data processed outside Malaysia unless that personal data is intended to be further processed in Malaysia",
+     "from": "my_pdpa_reprint_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiascope-02",
+   "pre": "A Singapore furniture retailer sells from a showroom in Kuala Lumpur, whose staff keep customer records there. The showroom is run through",
+   "a": "a branch of the Singapore company",
+   "b": "a Malaysian subsidiary",
+   "post": ". Does Malaysia's Personal Data Protection Act apply to those records?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act covers every record about a Malaysian citizen, whoever holds it and wherever it is kept.",
+     "right": false,
+     "why_not": "Citizenship is not the test. Establishment and equipment are."
+    },
+    {
+     "text": "A branch belongs to the Singapore company, so the PDPA replaces Malaysian law for either form of business.",
+     "right": false,
+     "why_not": "The PDPA may also matter, but it does not displace the Malaysian Act."
+    },
+    {
+     "text": "A branch and a local company both count as established in Malaysia.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Comply with the Malaysian Act at the showroom, starting with the notice, consent, security and breach plan, and see whether an officer is needed.",
+   "advice_b": null,
+   "law": "Section 2(4) of the Malaysian Act treats a company incorporated in Malaysia as established there. It says the same of anyone who maintains an office, branch or agency in Malaysia through which it carries on any activity.",
+   "takeaway": "Trading through a branch does not keep you outside Malaysian law.",
+   "note": "Malaysia's Personal Data Protection Act applies to the showroom's customer records under either structure. A foreign company that carries on activity there through a branch, office or agency counts as established in Malaysia ({1}). So does a Malaysian company. Once established, you are covered for data processed in commercial transactions such as furniture sales ({2}). What changes is who answers for a breach. With a branch, that is the Singapore company itself. Your PDPA documents are a useful start, but check them against the Malaysian rules on notices, officers and breaches.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 2(4)(d)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=12",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 2(1)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=12",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R107",
+    "R103",
+    "R104"
+   ],
+   "support": [
+    {
+     "quote": "an office, branch or agency through which he carries on any activity",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "any personal data in respect of commercial transactions",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "the person is established in Malaysia and the personal data is processed, whether or not in the context of that establishment",
+     "from": "my_pdpa_reprint_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiascope-03",
+   "pre": "A Kuala Lumpur subsidiary of a Singapore group handles the",
+   "a": "names and emails",
+   "b": "bank account details",
+   "post": " of 12,000 customers, and nothing else. It does not monitor anyone. Must it appoint a data protection officer under Malaysian law?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A subsidiary can share its parent's officer unless it handles customers' money.",
+     "right": false,
+     "why_not": "Sharing is possible in either case. The issue is whether an officer is needed."
+    },
+    {
+     "text": "The threshold is lower where the data is sensitive or financial.",
+     "right": true
+    },
+    {
+     "text": "Bank details always call for an officer, whatever the number of customers involved.",
+     "right": false,
+     "why_not": "The lower threshold still has a number, more than 10,000 people."
+    }
+   ],
+   "advice_a": "Not under the Commissioner's thresholds. Name someone to handle privacy matters anyway, and check the count as the customer list grows.",
+   "advice_b": "Yes. Appoint an officer who meets the guideline's conditions, and register the appointment within twenty-one days.",
+   "law": "The Commissioner's 2025 guideline calls for an officer where processing covers more than 20,000 people, or more than 10,000 people's sensitive data, including financial information. Regular and systematic monitoring also triggers it. Registration is due within twenty-one days of appointment.",
+   "takeaway": "In Malaysia, financial data halves the officer threshold.",
+   "note": "You do not need an officer for the names and emails of 12,000 customers, but you do for their bank details. Malaysia's Act has required officers since June 2025 ({1}), and the Commissioner's guideline sets the thresholds. They are more than 20,000 people for ordinary data, and more than 10,000 for sensitive data, which there includes financial information ({2}). Once you appoint someone, register them within twenty-one days ({3}). This differs from Singapore, where every organisation must have an officer. Recheck the numbers whenever the business grows or starts collecting new types of data.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 12A(1)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian DPO guideline 2025 para 4.2",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DPO_ENG.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian DPO guideline 2025 para 7.1",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DPO_ENG.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R116",
+    "R157",
+    "R160",
+    "R131"
+   ],
+   "support": [
+    {
+     "quote": "A data controller shall appoint one or more data protection officers who shall be accountable to the data controller for the compliance with this Act",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "sensitive personal data including financial information data exceeding 10,000 data subjects",
+     "from": "my_guideline_dpo_2025.txt"
+    },
+    {
+     "quote": "within twenty-one (21) days from the date of appointment",
+     "from": "my_guideline_dpo_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiascope-04",
+   "pre": "A Kuala Lumpur company must appoint a data protection officer. It wants to name its Singapore parent's officer, who can be reached by phone and email at any time, speaks fluent English, and speaks",
+   "a": "fluent Malay",
+   "b": "no Malay",
+   "post": ". Does the officer meet the Malaysian Commissioner's conditions on location and language?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The officer must live in Malaysia, and speaking Malay is accepted as proof of that.",
+     "right": false,
+     "why_not": "Being easily contactable is an alternative to living there. Language is a separate condition."
+    },
+    {
+     "text": "Officers of foreign parents are accepted only if the Commissioner has tested their Malay.",
+     "right": false,
+     "why_not": "No test is mentioned. The company has to be satisfied that the officer is proficient."
+    },
+    {
+     "text": "The Commissioner asks for an officer who is proficient in both Malay and English.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, on these two points. Check the officer's expertise and workload too, then register the appointment within twenty-one days.",
+   "advice_b": "No. Choose an officer who is proficient in both languages, and let the parent's officer support that person.",
+   "law": "The Commissioner's 2025 guideline says an officer must be resident in Malaysia or easily contactable by any means, and proficient in Malay and English. One officer may serve several companies if easily accessible to each. Registration is due within twenty-one days.",
+   "takeaway": "Your group officer can cover Malaysia only with both languages.",
+   "note": "The parent's officer can fill the role if fluent in Malay, but not without it. The Malaysian Commissioner's guideline accepts an officer who lives outside Malaysia, provided the person is easily contactable. It also asks for proficiency in both Malay and English ({1}), and the Commissioner's circular says the same ({2|Circular 1/2025 para 4(4)}). One person may serve several companies if each can reach them easily ({3}). If your group officer has no Malay, appoint someone in Kuala Lumpur who has both languages and link the two roles. Then register the appointment within twenty-one days ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian DPO guideline 2025 para 6.10",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DPO_ENG.pdf#page=11",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian Commissioner's Circular 1/2025 para 4(4)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/02/Pekeliling-DPO.pdf#page=5",
+     "kind": "notice"
+    },
+    {
+     "label": "Malaysian DPO guideline 2025 para 6.9",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DPO_ENG.pdf#page=11",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian DPO guideline 2025 para 7.1",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DPO_ENG.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R158",
+    "R163",
+    "R159",
+    "R160"
+   ],
+   "support": [
+    {
+     "quote": "be proficient in the Bahasa Melayu and English languages",
+     "from": "my_guideline_dpo_2025.txt"
+    },
+    {
+     "quote": "atau mudah dihubungi dan mahir dalam Bahasa Kebangsaan serta Bahasa Inggeris",
+     "from": "my_circular_dpo_ms.txt"
+    },
+    {
+     "quote": "A data protection officer may be appointed to serve multiple data controllers or data processors",
+     "from": "my_guideline_dpo_2025.txt"
+    },
+    {
+     "quote": "within twenty-one (21) days from the date of appointment",
+     "from": "my_guideline_dpo_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiascope-05",
+   "pre": "A Kuala Lumpur cloud payroll company, owned by a Singapore group, handles the bank details of 30,000 people. It decides nothing about their use and acts for",
+   "a": "one large client",
+   "b": "sixty small clients",
+   "post": ". Must it appoint a data protection officer of its own under Malaysian law?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A client's officer covers its suppliers too, but only where the client has registered that officer.",
+     "right": false,
+     "why_not": "A supplier has a duty of its own, separate from the client's."
+    },
+    {
+     "text": "A payroll company chooses how to run the calculations, so it counts as deciding how the data is used.",
+     "right": false,
+     "why_not": "The facts say it decides nothing about use. The duty covers processors in any event."
+    },
+    {
+     "text": "Since 2025 the duty has applied to companies that process data for others, not only to those that decide its use.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Appoint an officer who meets the Commissioner's conditions, and do not rely on the clients' officers.",
+   "advice_b": null,
+   "law": "Section 12A(2) of the Malaysian Act, in force since 1 June 2025, requires a data processor to appoint an officer. The Commissioner's threshold for sensitive data, including financial information, is more than 10,000 people, and it applies to processors as well.",
+   "takeaway": "In Malaysia, service providers need their own officer too.",
+   "note": "Appoint your own data protection officer, whether you act for one client or sixty. Since June 2025 Malaysia's Act has placed this duty directly on companies that process data for others ({1}). The Commissioner's threshold is more than 10,000 people where the data is sensitive, a term that includes financial information for this purpose ({2}), and you handle bank details for 30,000. Your clients may need officers too, but theirs do not count as yours. The person must be proficient in Malay and English, and either live in Malaysia or be easy to contact ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 12A(2)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian DPO guideline 2025 para 4.2",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DPO_ENG.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Malaysian DPO guideline 2025 para 6.10",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DPO_ENG.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R117",
+    "R157",
+    "R158",
+    "R131"
+   ],
+   "support": [
+    {
+     "quote": "the data processor shall appoint one or more data protection officers who shall be accountable to the data processor for the compliance with this Act",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "sensitive personal data including financial information data exceeding 10,000 data subjects",
+     "from": "my_guideline_dpo_2025.txt"
+    },
+    {
+     "quote": "be proficient in the Bahasa Melayu and English languages",
+     "from": "my_guideline_dpo_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiascope-06",
+   "pre": "A Singapore spa group is opening in Penang through a Malaysian company. Its privacy notice is in English only. The customers there will be mostly",
+   "a": "English-speaking expatriates",
+   "b": "Malay-speaking locals",
+   "post": ". Is the notice enough under Malaysian law?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act asks for a notice in every language in which the business advertises.",
+     "right": false,
+     "why_not": "The Act names two languages, Malay and English. Advertising is not the test."
+    },
+    {
+     "text": "The Act itself requires the notice in both languages, whoever the customers are.",
+     "right": true
+    },
+    {
+     "text": "A Malaysian company's notice must be in Malay, and an English text has no legal standing at all.",
+     "right": false,
+     "why_not": "The Act asks for English as well as Malay."
+    }
+   ],
+   "advice_a": "No. Publish the notice in Malay and English, and make sure the two versions say the same thing.",
+   "advice_b": null,
+   "law": "Section 7(3) of the Malaysian Act says the written notice must be in the national language, which is Malay, and in English.",
+   "takeaway": "Malaysia needs a notice in two languages, even for English-speaking customers.",
+   "note": "Put your notice into Malay as well as English before you open. Malaysia's Act says the written notice must be in both languages ({1}), and it makes no exception for customers who read English comfortably. This is one of the simplest gaps between a Singapore privacy programme and a Malaysian one, because the PDPA has no such rule. Have a competent translator prepare the Malay text, and update the two together. While you are doing this, say in the notice whether data will be sent to Singapore, because the Commissioner expects customers to be told ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 7(3)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=20",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian transfer guideline 2025 para 4.3",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/BUKU-GARIS-PANDUAN-PEMINDAHAN-DATA-PERIBADI-RENTAS-SEMPADAN-CBPDT-BI.pdf#page=7",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R115",
+    "R136"
+   ],
+   "support": [
+    {
+     "quote": "A notice under subsection (1) shall be in the national and English languages",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "shall through its personal data protection notice or such other written notice inform data subject about the transfer",
+     "from": "my_guideline_transfers_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiascope-07",
+   "pre": "A Singapore group's new Malaysian subsidiary will start dealing with customers next month. It will operate as",
+   "a": "a business software company",
+   "b": "a licensed travel agent",
+   "post": ". Must it register with the Personal Data Protection Commissioner before it handles their data?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Registration is required of businesses with foreign owners, but software companies are exempt.",
+     "right": false,
+     "why_not": "Foreign ownership is not the test. The list of classes is."
+    },
+    {
+     "text": "Travel agents must register because they send data abroad, as every exporter of data must.",
+     "right": false,
+     "why_not": "There is no registration for exporters as such. Licensed travel agents are on the list."
+    },
+    {
+     "text": "Registration is required only of the classes of business that have been listed.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not on the 2013 and 2016 lists. Have Malaysian counsel confirm the current list before opening, and comply with the rest of the Act.",
+   "advice_b": "Yes. Apply for and obtain the certificate of registration before handling customers' data, and diarise its renewal.",
+   "law": "Orders made in 2013 and 2016 list the classes that must register, including licensed travel agents and tour operators. Under section 16(4) of the Malaysian Act it is an offence for a member of a listed class to process personal data without a certificate.",
+   "takeaway": "Check Malaysia's list of registered classes before you start trading.",
+   "note": "A licensed travel agent must register with Malaysia's Commissioner before it handles customers' data, but a software company is not on the list. Registration applies to classes of business named by order ({1|Malaysian Class of Data Users Order 2013 para 2}). Licensed travel agents and tour operators are among them ({2|Malaysian Class of Data Users Order 2013, Schedule, item 5}). Someone in a listed class who handles personal data without a certificate commits an offence ({3}). Singapore has no equivalent, so this step is easily missed. Before opening, ask Malaysian counsel to check your exact activities against the current list, because a group with several businesses may fall into a class without realising it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian Class of Data Users Order 2013 para 2",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2024/07/Perintah-Perlindungan-Data-Peribadi-.pdf#page=7",
+     "kind": "regulations"
+    },
+    {
+     "label": "Malaysian Class of Data Users Order 2013, Schedule, item 5",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2024/07/Perintah-Perlindungan-Data-Peribadi-.pdf#page=8",
+     "kind": "regulations"
+    },
+    {
+     "label": "Malaysian PDPA s 16(4)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=25",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R135",
+    "R134",
+    "R120"
+   ],
+   "support": [
+    {
+     "quote": "A data user who belongs to any class of data users as specified in the Schedule shall be registered under the Act",
+     "from": "my_class_order_2013.txt"
+    },
+    {
+     "quote": "licensed tour operator, licensed travel agent or licensed tourist guide under the Tourism Industry Act 1992",
+     "from": "my_class_order_2013.txt"
+    },
+    {
+     "quote": "processes personal data without a certificate of registration issued in pursuance of paragraph 16(1)(a) commits an offence",
+     "from": "my_pdpa_reprint_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiascope-08",
+   "pre": "A Singapore gym group is opening in Kuala Lumpur through a Malaysian company. Members will get in by using",
+   "a": "a plastic membership card",
+   "b": "a fingerprint matched against a stored template",
+   "post": ". Must it obtain explicit consent for its entry system?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Fingerprint data of this kind has been sensitive personal data in Malaysia since April 2025.",
+     "right": true
+    },
+    {
+     "text": "Any system that records a member's visits needs explicit consent, but a card records nothing.",
+     "right": false,
+     "why_not": "A card system records visits too. The point is the biometric data."
+    },
+    {
+     "text": "Fingerprints belong to the State in Malaysia, so members must agree to a private company's use.",
+     "right": false,
+     "why_not": "No such rule is involved. Biometric data was added to the list of sensitive data."
+    }
+   ],
+   "advice_a": "No explicit consent for the card. Still give the notice, and rely on ordinary consent or the membership contract.",
+   "advice_b": "Yes. Get and record explicit consent, offer another way in for members who refuse, and protect the templates closely.",
+   "law": "Since 1 April 2025, sensitive personal data in the Malaysian Act has included biometric data, meaning data from technical processing of a person's physical, physiological or behavioural characteristics. Section 40 requires explicit consent unless a listed ground applies.",
+   "takeaway": "In Malaysia, a fingerprint entry system calls for explicit consent.",
+   "note": "Ask for explicit consent before you enrol anyone's fingerprint, but you do not need it for a plastic card. Since April 2025, Malaysia's Act has counted biometric data as sensitive personal data ({1}). That means data produced by technical processing of someone's physical characteristics, among other things ({2}), and a stored fingerprint template fits. Sensitive data needs explicit consent unless one of the Act's listed grounds applies ({3}), and entry to a gym is unlikely to fit any of them. Keep a record of each consent, and give members a card if they prefer it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 4, sensitive personal data",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=14",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 4, biometric data",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=13",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 40(1)(a)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=43",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R111",
+    "R112",
+    "R121",
+    "R131",
+    "R133"
+   ],
+   "support": [
+    {
+     "quote": "alleged commission by him of any offence, biometric data or any other personal data as the Minister may determine",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "means any personal data resulting from technical processing relating to the physical, physiological or behavioural characteristics of a person",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "the data subject has given his explicit consent to the processing of the personal data",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "in any form that such consent can be recorded and maintained properly by the data user",
+     "from": "my_regulations_2013.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-malaysiascope-09",
+   "pre": "The Malaysian subsidiary of a Singapore manufacturer sends its own employees'",
+   "a": "payroll records",
+   "b": "appraisal records",
+   "post": " to the parent in Singapore. Its manager says Malaysia's Personal Data Protection Act covers customers only. Should the subsidiary treat the staff records as covered?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Payroll involves money, which makes it commercial, and appraisals decide what payroll pays.",
+     "right": false,
+     "why_not": "Whether employment is a commercial transaction does not turn on whether a record mentions money."
+    },
+    {
+     "text": "The Act names employees as a protected group, so every staff record is plainly covered.",
+     "right": false,
+     "why_not": "The Act does not name employees in this way. The point is open, which is why care is needed."
+    },
+    {
+     "text": "The Act covers commercial transactions and does not say whether employment is one.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, as the careful course. Give staff the notice, choose a ground for the transfer to Singapore, and ask Malaysian employment counsel to confirm.",
+   "advice_b": null,
+   "law": "The Malaysian Act applies to personal data in respect of commercial transactions, defined as transactions of a commercial nature, contractual or not. It does not say whether employment is one, but section 40(1)(b)(i) provides for sensitive data processed in connection with employment. The Commissioner's 2025 breach guideline also uses employees' data as an example.",
+   "takeaway": "Treat Malaysian staff data as covered unless local counsel says otherwise.",
+   "note": "Treat both kinds of staff record as covered by Malaysia's Act, even though the point can be argued. The Act applies to personal data in respect of commercial transactions, and does not say whether employment is one ({1}). Your manager's reading is possible, but two things point the other way. The Act itself provides for sensitive data processed in connection with employment ({2}). The Commissioner's breach guideline also uses a stolen laptop with employees' email addresses as an example ({3|breach guideline para 5.4, examples}). Giving staff a proper notice and choosing a ground for the transfer costs little. Ask Malaysian employment counsel to confirm the position.",
+   "position": "cautious",
+   "open_note": "The Act does not say in terms whether employment is a commercial transaction, although section 40 assumes that employers hold sensitive data. We have found no court decision on the point. The answer takes the careful course and leaves the point to Malaysian counsel.",
+   "cites": [
+    {
+     "label": "Malaysian PDPA s 2(1)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=12",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian PDPA s 40(1)(b)(i)",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=43",
+     "kind": "act"
+    },
+    {
+     "label": "Malaysian breach guideline 2025 para 5.4, examples",
+     "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "R103",
+    "R165",
+    "R150",
+    "R109",
+    "R123"
+   ],
+   "support": [
+    {
+     "quote": "any personal data in respect of commercial transactions",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "imposed by law on the data controller in connection with employment",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "No, the disclosure of the e-mail addresses of",
+     "from": "my_guideline_breach_2025.txt"
+    },
+    {
+     "quote": "means any transaction of a commercial nature, whether contractual or not",
+     "from": "my_pdpa_reprint_2026.txt"
+    },
+    {
+     "quote": "there is in that place in force any law which is substantially similar to this Act",
+     "from": "my_pdpa_reprint_2026.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "topic": "enough",
+ "title": "When one report is not enough",
+ "blurb": "Telling one authority seldom counts as telling another.",
+ "questions": [
+  {
+   "id": "incident-enough-01",
+   "pre": "Hackers break into a Singapore bank's critical information infrastructure (CII) and copy 5,000 customers' records. The bank files its MAS incident report on MAS-Tx, MAS's portal. It wants to use the same portal to submit",
+   "a": "its incident form for the Cyber Security Agency (CSA)",
+   "b": "its breach notice for the PDPC",
+   "post": ". Will that work?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS passes CSA's form on. It has no such arrangement for the PDPC's notice.",
+     "right": true
+    },
+    {
+     "text": "MAS-Tx takes only cyberattack documents, and stolen customer data is not a cyberattack.",
+     "right": false,
+     "why_not": "This theft was a cyberattack. The difference is that the PDPC takes its notices directly."
+    },
+    {
+     "text": "CSA has no reporting duty of its own for banks, so its form is only a copy of MAS's report.",
+     "right": false,
+     "why_not": "A bank that owns CII has its own duties under the Cybersecurity Act."
+    }
+   ],
+   "advice_a": "Tell it yes. Submit CSA's form through MAS-Tx, and still make the first report to CSA within two hours of becoming aware.",
+   "advice_b": "Tell it no. File the notice with the PDPC directly, within three calendar days after the day the breach is assessed as notifiable.",
+   "law": "MAS Circular TCRS/2025/08 paras 12 and 13 let CII owners send CSA's form through MAS. The PDPC's view is that a notice under another law does not meet the PDPA duty.",
+   "takeaway": "Ask whether one regulator forwards to the other. Usually it does not.",
+   "note": "Use MAS-Tx for MAS and for CSA's form, and go to the PDPC separately. MAS asks institutions that own CII to submit CSA's incident form through it ({1|Circular TCRS/2025/08 para 13}). Remember that the first report to CSA is due within two hours ({2}), so do not let the form delay the call. Nothing similar exists for the PDPC. Its view is that a notice under another law does not satisfy the PDPA ({3|Key Concepts Guidelines para 20.46}). Your own notice is due within three calendar days after the day of assessment ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 13",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CII Regulations 2018 reg 5(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S519-2018?ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.46",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=150",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q030",
+    "Q043",
+    "Q044",
+    "Q059"
+   ],
+   "support": [
+    {
+     "quote": "The FI should submit the Initial Incident Report, Final Incident Report and NCIRF (applicable to CIIOs only) via MAS-Tx",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "in paragraph (2), within 2 hours after becoming aware of the occurrence",
+     "from": "cii_regs_2018.txt"
+    },
+    {
+     "quote": "An organisation is not regarded to have fulfilled the DBN Obligation under the PDPA just by fulfilling any other breach notification requirements set out under other written laws.",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "to submit the National Cyber Security Incident Reporting Form (“NCIRF”) through MAS to CSA",
+     "from": "circular_tcrs_2025_08.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-enough-02",
+   "pre": "A Singapore online retailer is hit by ransomware, and the customer records stolen make the breach notifiable under the PDPA. It lodges a police report. Will that report also bring the attack to the notice of",
+   "a": "SingCERT, the government's cyber emergency team",
+   "b": "the PDPC, as the PDPA requires",
+   "post": "?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The police tell SingCERT. Telling the PDPC is the retailer's own job.",
+     "right": true
+    },
+    {
+     "text": "The police pass a report on only if it involves no personal data.",
+     "right": false,
+     "why_not": "The police say that SingCERT is notified when a ransomware report is lodged. They set no such limit."
+    },
+    {
+     "text": "The PDPC deals only with lost data, not with crimes.",
+     "right": false,
+     "why_not": "A hack that exposes personal data is a data breach like any other."
+    }
+   ],
+   "advice_a": "Tell it yes. The police say SingCERT is notified when a ransomware report is lodged. The retailer can still contact SingCERT directly if it needs help.",
+   "advice_b": "Tell it no. Notify the PDPC separately, within three calendar days after the day the breach is assessed as notifiable, and mention the police report in the notice.",
+   "law": "The police advise that SingCERT is also notified when a ransomware report is lodged. PDPA s 26D(1) puts the duty to notify the PDPC on the organisation itself.",
+   "takeaway": "A police report travels to SingCERT. It does not count as your PDPC notice.",
+   "note": "Lodge the police report, then file with the PDPC yourself. The police say that a ransomware report is also passed to SingCERT ({1|police ransomware page}). That saves you one call. It does nothing for your PDPA duty, which is to notify the PDPC within three calendar days after the day you assess the breach as notifiable ({2}). The PDPC's own guide treats alerting the police and notifying the PDPC as separate steps ({3|PDPC breach guide}). Keep the police report number, and use the same dates and facts in both documents.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Singapore Police Force ransomware page, How to Report Ransomware",
+     "url": "https://www.police.gov.sg/Advisories/Cybercrime/Ransomware",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, Contain section",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=16",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q031",
+    "Q112"
+   ],
+   "support": [
+    {
+     "quote": "Upon lodging a police report, the Singapore Cyber Emergency Response Team (SingCERT) under the Cyber Security Agency of Singapore (CSA) will also be notified",
+     "from": "spf_ransomware_page.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Organisations should consider alerting the following bodies if they suspect that criminal acts have been perpetrated",
+     "from": "pdpc_breach_guide_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-enough-03",
+   "pre": "An outside firm prints customer statements for a Singapore bank. It fails to protect 3,000 customers' account details, and they leak. The bank will notify the PDPC. Its own services",
+   "a": "stopped for a day because of the leak",
+   "b": "ran normally throughout",
+   "post": ". Must it tell MAS as well?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A provider's failure to safeguard customer information must be reported to MAS in its own right.",
+     "right": true
+    },
+    {
+     "text": "Any leak at a provider counts as a relevant incident under the one-hour rule.",
+     "right": false,
+     "why_not": "The one-hour rule looks at the impact on operations or service. A separate notice covers this failure."
+    },
+    {
+     "text": "MAS has to be told because 500 or more customers are affected.",
+     "right": false,
+     "why_not": "That number belongs to the PDPA. Notice 658 asks whether the provider failed to safeguard the information."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify MAS of the provider's failure as soon as possible. If the incident is also a relevant incident under the technology risk notice, for example because it materially affected customer service, notify within one hour of discovery.",
+   "advice_b": null,
+   "law": "MAS Notice 658 para 12.10(a): the bank must notify MAS as soon as possible if its provider has failed to safeguard customer information. This duty does not depend on any disruption to the bank's service.",
+   "takeaway": "A leak at the bank's provider goes to MAS even when nothing stops working.",
+   "note": "Yes, tell MAS as soon as possible, even if no customer noticed a thing. Notice 658 deals with providers that hold customer information. If one has failed to safeguard it, the bank must notify MAS ({1|MAS Notice 658 para 12.10(a)}). The length or cause of any outage does not come into it. If your service was also materially affected, a second and faster rule applies, and you have one hour from discovery ({2|Notice FSM-N05 para 7}). The notice to the PDPC is separate and covers the 3,000 people affected ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice 658 (outsourced relevant services, banks) para 12.10(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf?sc_lang=en&hash=F4A9B72C07037B0DB0E32C6FEF3B8CD5#page=12",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q033",
+    "Q034",
+    "Q046",
+    "Q047"
+   ],
+   "support": [
+    {
+     "quote": "notify the Authority of the circumstances that have arisen as soon as possible",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the service provider has failed to safeguard the confidentiality or integrity of the customer information in its custody",
+     "from": "notice_658.txt"
+    },
+    {
+     "quote": "a severe and widespread impact on the bank’s operations or materially impacts the Bank’s service to its customers",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-enough-04",
+   "pre": "A Singapore cloud provider suffers a cyberattack that also exposes 700 of its own customers' records. Assume the attack is of a kind that regulations under the Digital Infrastructure Act 2026 make reportable. It happens",
+   "a": "before that Act starts",
+   "b": "after that Act starts, when the provider holds a licence under it",
+   "post": ". Is the PDPC the only regulator it must notify under the PDPA and that Act?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The new Act's report to IMDA is owed only once it is in force.",
+     "right": true
+    },
+    {
+     "text": "Once licensed, the provider reports to IMDA instead of the PDPC.",
+     "right": false,
+     "why_not": "The new report is an addition. The PDPA duty stays."
+    },
+    {
+     "text": "A licensee has to report every cyberattack to IMDA, however small.",
+     "right": false,
+     "why_not": "Only incidents that the regulations prescribe go to IMDA."
+    }
+   ],
+   "advice_a": "Tell it yes, under these two Acts. Notify the PDPC within three calendar days after assessing the breach, and the customers too if significant harm to them is likely. Check whether contracts or other laws call for more.",
+   "advice_b": "Tell it no. Notify IMDA in the form and time that the regulations set. Notify the PDPC as well within three calendar days after assessing the breach, and the customers too if significant harm to them is likely.",
+   "law": "Digital Infrastructure Act 2026 s 15(d) requires a licensee to notify IMDA of prescribed incidents. The Act had no start date on 29 December 2026. PDPA s 26D applies throughout.",
+   "takeaway": "A passed Act adds no report until it starts. Then it adds one more.",
+   "note": "Check the start date first. The Digital Infrastructure Act 2026 begins on a date to be notified in the Gazette, and none had been set by 29 December 2026 ({1|Digital Infrastructure Act 2026 s 1}). Once it is in force, a licensee must notify IMDA of the incidents that the regulations prescribe ({2|same Act, s 15(d)}). That will sit beside the PDPA duty. The 700 records already make this breach notifiable to the PDPC, before or after the start ({3}). Add an IMDA line to your response plan now, marked as not yet in force.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 1",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr1-#pr1-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 15(d)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr15-#pr15-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q015",
+    "Q063",
+    "Q064"
+   ],
+   "support": [
+    {
+     "quote": "comes into operation on a date that the Minister appoints by notification in the Gazette",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "notify the Authority, in the prescribed form and manner, of the occurrence of such cybersecurity incident, or service delivery disruption, as may be prescribed",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-enough-05",
+   "pre": "It is April 2027. An outsider used a doctor's stolen password to open 600 patients' records in the national electronic health record (NEHR). The clinic's assessment of the breach under the PDPA is",
+   "a": "finished",
+   "b": "still under way",
+   "post": ". Must it tell Synapxe, which runs the NEHR, now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The duty to tell Synapxe starts with reason to believe there was unauthorised access.",
+     "right": true
+    },
+    {
+     "text": "Synapxe carries out the PDPA assessment for the clinic, so it needs to know in either case.",
+     "right": false,
+     "why_not": "The clinic assesses the breach itself. Synapxe is told under separate regulations."
+    },
+    {
+     "text": "The PDPA stops applying to a patient record once it is on the NEHR.",
+     "right": false,
+     "why_not": "The regulations say nothing of the kind. They leave other notice duties in place."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify Synapxe as soon as practicable through the healthinfo.gov.sg website. Deal with the PDPA separately. If the records count as data under the clinic's control, 600 patients makes the breach notifiable to the PDPC.",
+   "advice_b": null,
+   "law": "Health Information (Access) Regulations 2026 reg 7, in force from 4 January 2027: a user notifies the System Operator as soon as practicable on reason to believe there was unauthorised access. Other notice duties are not affected.",
+   "takeaway": "Synapxe hears on suspicion. The PDPC hears on assessment.",
+   "note": "Tell Synapxe now, whatever stage your PDPA assessment has reached. From 4 January 2027, a user of the NEHR with reason to believe that records were opened without authority must notify the system operator as soon as practicable ({1|HIA Access Regulations 2026 reg 7}). That operator is Synapxe ({2|System Operator Order}). The same regulation leaves your other notice duties in place ({3|reg 7(4)(b)}). So deal with the PDPA as well, and settle whether these records were data under your control. If they were, 600 patients is a significant scale and the PDPC must be told ({4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 7(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "HIA System Operator Order 2026 (S 959) para 2",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S959-2026/Published/20261228?DocDate=20261228",
+     "kind": "regulations"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 7(4)(b)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "Q003",
+    "Q015",
+    "Q069",
+    "Q071",
+    "Q072"
+   ],
+   "support": [
+    {
+     "quote": "Where a user has reason to believe that any unauthorised access, collection, use, disclosure, copying or modification of accessible health information",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "under any other written law to notify any other person (including the Government or any public authority) of the occurrence of a data breach",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-enough-06",
+   "pre": "It is January 2027. A private hospital's incident plan has a column headed 'binding law now'. A new entry in that column reads:",
+   "a": "'PDPA: tell the PDPC within three calendar days after assessment'",
+   "b": "'Health Information Act: tell the Ministry of Health within two hours after assessment'",
+   "post": ". Is it in the right column?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPA deadline binds today. The incident part of the Health Information Act has no start date.",
+     "right": true
+    },
+    {
+     "text": "Hospitals report breaches of patient data only to the PDPC, now and in the future.",
+     "right": false,
+     "why_not": "The Health Information Act will add duties to tell the health authorities once its Part 5 starts."
+    },
+    {
+     "text": "The two-hour rule binds public hospitals only, and this hospital is private.",
+     "right": false,
+     "why_not": "It does not bind any hospital as law yet."
+    }
+   ],
+   "advice_a": "Tell it yes, keep it there. The PDPA deadline applies to the hospital now.",
+   "advice_b": "Tell it no. Move the entry to a column for coming law, marked as set out so far only in Ministry guidance. Plan to meet it anyway. The Ministry already asks healthcare providers to escalate incidents to it.",
+   "law": "PDPA s 26D(1) is in force. The commencement notification for the Health Information Act 2026 does not list Part 5, which covers incident notices. The two hours come from Ministry of Health guidance.",
+   "takeaway": "Mark each deadline as law, coming law or guidance.",
+   "note": "Keep the two entries apart. Three calendar days for the PDPC is law today ({1}). The two hours for the Ministry come from its guidance on cyber and data security ({2|MOH Essentials, Table 2}). The part of the Health Information Act that will require incident notices is not among those starting on 4 January 2027 ({3|commencement notification para 2}). Do not drop the entry, though. The Ministry has already asked providers to escalate incidents to it ({4|MOH advisory para 7}), so use the address in its advisory.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH Cyber and Data Security Essentials, Table 2",
+     "url": "https://isomer-user-content.by.gov.sg/377/57d4f255-0798-43fe-9737-0ea708953cf7/CYBERSECURITY_AND_DATA_SECURITY_ESSENTIALS.pdf#page=16",
+     "kind": "guidelines"
+    },
+    {
+     "label": "HIA Commencement Notification 2026 (S 958) para 2",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S958-2026/Published/20261228?DocDate=20261228",
+     "kind": "regulations"
+    },
+    {
+     "label": "MOH Security Advisory Nov 2026 para 7",
+     "url": "https://isomer-user-content.by.gov.sg/377/a23c55c0-3dce-4191-b29c-01714e3d23ca/Advisory%20on%20Cybersecurity%20and%20Data%20Security.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q065",
+    "Q066",
+    "Q073",
+    "Q074"
+   ],
+   "support": [
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Initial notification to MOH within 2 hours after the HIA entity assesses that",
+     "from": "moh_csds_essentials.txt"
+    },
+    {
+     "quote": "The following provisions of the Health Information Act 2026 come into operation on 4 January 2027",
+     "from": "hia_commencement_s958.txt"
+    },
+    {
+     "quote": "please escalate these incidents to MOH/HSA",
+     "from": "moh_advisory_csds_nov2026.txt"
+    },
+    {
+     "quote": "the relevant person must notify the Minister as soon as is practicable, but in any case no later than the expiry of the prescribed period after the day the relevant person makes that assessment",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "incident-enough-07",
+   "pre": "A company listed on SGX has a data breach that is likely to cause its customers significant harm. It publishes an announcement on SGXNET, the exchange's website. The announcement is",
+   "a": "a full account of what was taken",
+   "b": "a short holding statement",
+   "post": ". Does it still have to notify the PDPC and its customers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An announcement to investors does not replace either of the PDPA notices.",
+     "right": true
+    },
+    {
+     "text": "The announcement counts only if the exchange has sent it on to the PDPC first.",
+     "right": false,
+     "why_not": "It does not count in any event. The PDPA notice goes from the company to the PDPC."
+    },
+    {
+     "text": "Listed companies must always write to customers before they announce anything.",
+     "right": false,
+     "why_not": "No rule sets that order. The PDPA has customers told on or after the notice to the PDPC."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify the PDPC within three calendar days after the day of assessment, and tell the affected customers on or after that notice, unless an exception applies. Keep all three texts consistent.",
+   "advice_b": null,
+   "law": "PDPA s 26D requires notice to the PDPC and to each affected individual. SGX Rule 703 is a separate duty to inform the market.",
+   "takeaway": "Investors, regulator and customers are three audiences with three notices.",
+   "note": "Yes, both PDPA notices are still due, however detailed your announcement was. SGX requires you to inform the market of material information ({1|SGX Rule 703(1)}). The PDPA asks for something else. You notify the PDPC within three calendar days after the day of assessment ({2}), and you notify each affected customer on or after that ({3}). The customers' notice has its own required contents, such as what they can do to protect themselves ({4|Key Concepts Guidelines para 20.42}). Check that dates and numbers match in all three.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "SGX Mainboard Rule 703(1)",
+     "url": "https://rulebook.sgx.com/rulebook/703-0",
+     "kind": "other"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.42",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=149",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Q005",
+    "Q006",
+    "Q012",
+    "Q020",
+    "Q029",
+    "Q095"
+   ],
+   "support": [
+    {
+     "quote": "An issuer must announce any information known to the issuer concerning it or any of its subsidiaries or associated companies which",
+     "from": "sgx_rule_703.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "It should include guidance on the steps affected individuals may take to protect themselves",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "must contain all of the following information",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "had implemented, prior to the occurrence of the notifiable data breach, any technological measure that renders it unlikely",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  }
+ ]
+}

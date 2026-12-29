@@ -1,0 +1,513 @@
+{
+ "topic": "infringement",
+ "title": "Infringement and defences",
+ "blurb": "What infringes a Singapore patent, who is liable, and which exceptions really help.",
+ "questions": [
+  {
+   "id": "patents-infringement-01",
+   "pre": "A rival's product lacks one essential feature of a company's Singapore patent claim, even when the claim is read for its purpose. A different part does the same job. On the matching British patent, an English court",
+   "a": "has not considered the product",
+   "b": "has held that the product infringes as an equivalent",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Protection here goes no further than the claims read purposively, and equivalents are not added.",
+     "right": true
+    },
+    {
+     "text": "English patent decisions carry no weight in Singapore, because the two systems have nothing in common.",
+     "right": false,
+     "why_not": "The Singapore courts have often followed English cases on reading claims. On this point the Court of Appeal chose not to."
+    },
+    {
+     "text": "A part that does the same job is always treated as the same feature, whatever the claim says.",
+     "right": false,
+     "why_not": "That is close to the approach the Court of Appeal rejected. An essential feature must be present."
+    }
+   ],
+   "advice_a": "Tell the company that the rival is unlikely to infringe here. It should not threaten or sue on this claim. Ask whether another claim covers the product.",
+   "advice_b": null,
+   "law": "A patent protects what is specified in its claims, read purposively in the light of the description. The Court of Appeal declined to follow the English approach in Actavis, which extends protection to equivalents beyond the claims.",
+   "takeaway": "In Singapore, protection stops at the claims, read for their purpose.",
+   "note": "The English ruling does not help you here. In Singapore a patent does not protect anything beyond its claims ({1|Lee Tat Cheng v Maka GPS [2018] SGCA 18 at [51]}). The claims are read for their purpose and not word by word ({2|at [41]}), but the Court of Appeal declined to follow the English approach that also catches equivalents ({3|at [54]}). If an essential feature is missing after that reading, the product is unlikely to infringe. Do not send a threatening letter on this claim. Ask your patent agent whether another claim covers what your rival is selling.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lee Tat Cheng v Maka GPS [2018] SGCA 18 at [51]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGCA_18",
+     "kind": "case"
+    },
+    {
+     "label": "Lee Tat Cheng v Maka GPS [2018] SGCA 18 at [41]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGCA_18",
+     "kind": "case"
+    },
+    {
+     "label": "Lee Tat Cheng v Maka GPS [2018] SGCA 18 at [54]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGCA_18",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V111",
+    "V112",
+    "V113",
+    "V114"
+   ],
+   "support": [
+    {
+     "quote": "this does not permit the scope of the protection conferred by a patent to be otherwise determined or to extend beyond what is specified in the claims.",
+     "from": "2018_SGCA_18.txt"
+    },
+    {
+     "quote": "The claims are to be construed purposively, and not literally.",
+     "from": "2018_SGCA_18.txt"
+    },
+    {
+     "quote": "We therefore respectfully decline to apply Actavis in our context.",
+     "from": "2018_SGCA_18.txt"
+    },
+    {
+     "quote": "Actavis, which imports the doctrine of equivalents, this may give rise to undue uncertainty.",
+     "from": "2018_SGCA_18.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-infringement-02",
+   "pre": "A supplier in Singapore sells ordinary valves, which are not patented. It knows that a customer uses them to build a patented machine here without a licence. The supplier",
+   "a": "only sells the valves",
+   "b": "agreed with the customer on a joint plan to build and sell the machines",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A joint plan makes the valves themselves patented articles, so that selling them becomes an infringement.",
+     "right": false,
+     "why_not": "The valves stay unpatented. The supplier would be liable for its part in making and selling the machines."
+    },
+    {
+     "text": "A supplier is liable if it induces or joins in the infringement, but not simply because it knows what its goods are for.",
+     "right": true
+    },
+    {
+     "text": "Until there is a joint plan, the supplier cannot be said to know that the machines infringe.",
+     "right": false,
+     "why_not": "It does know. Knowledge alone does not make it liable."
+    }
+   ],
+   "advice_a": "Tell it that selling the valves is unlikely to make it liable, even with that knowledge. It should stay out of the design, assembly and sale of the machines.",
+   "advice_b": "Tell it to stop and take advice. Working with the customer under a common plan can make it jointly liable for the infringement.",
+   "law": "The Patents Act has no rule on indirect infringement, so the common law on joint liability applies. It covers someone who induces infringement or joins in a common design to infringe, even by tacit agreement. In Trek the High Court said that selling an article, knowing that it will be used to infringe, is not inducing.",
+   "takeaway": "Knowing about the infringement is one thing. Joining in is another.",
+   "note": "Your role in the project matters more than what you know. Singapore has no statutory rule on indirect infringement ({1|Warner-Lambert v Novartis [2017] SGCA 45 at [77]}), and a court has said that selling an article knowing it will be used to infringe may assist infringement but does not induce it ({2|Trek Technology v FE Global [2005] SGHC 90 at [36]}). So if you only sell valves, you are unlikely to be liable. If you and your customer agreed a joint plan to build and sell the machines, you could be jointly liable, and a tacit agreement can be enough ({3|at [38]}). Stop and take advice before you go further.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Warner-Lambert v Novartis [2017] SGCA 45 at [77]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_45",
+     "kind": "case"
+    },
+    {
+     "label": "Trek Technology v FE Global [2005] SGHC 90 at [36]",
+     "url": "https://www.elitigation.sg/gd/s/2005_SGHC_90",
+     "kind": "case"
+    },
+    {
+     "label": "Trek Technology v FE Global [2005] SGHC 90 at [38]",
+     "url": "https://www.elitigation.sg/gd/s/2005_SGHC_90",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V115",
+    "V116",
+    "V118",
+    "V120"
+   ],
+   "support": [
+    {
+     "quote": "preferring to leave the matter to be governed by the common law position on joint tortfeasorship on proof of a common design to procure or actually participate in acts of infringement",
+     "from": "2017_SGCA_45.txt"
+    },
+    {
+     "quote": "may assist infringement, but cannot be said",
+     "from": "2005_SGHC_90.txt"
+    },
+    {
+     "quote": "it is not necessary for them to have mapped out a plan. Tacit agreement will also suffice",
+     "from": "2005_SGHC_90.txt"
+    },
+    {
+     "quote": "the threshold for a finding of joint tortfeasorship by common design is a high one.",
+     "from": "2016_SGHC_280.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-infringement-03",
+   "pre": "A manufacturer in Singapore built its own copy of a competitor's patented packing machine, without a licence. The manufacturer",
+   "a": "uses it only to pack its own goods",
+   "b": "also uses it to pack other firms' goods for a fee",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Making and using it infringe, and a production line is commercial.",
+     "right": true
+    },
+    {
+     "text": "Every copy of a patented machine infringes, including one made at home as a hobby.",
+     "right": false,
+     "why_not": "Acts done privately and for non-commercial purposes do not infringe."
+    },
+    {
+     "text": "The competitor has lost a sale in each case, and the loss of a sale is what makes an infringement.",
+     "right": false,
+     "why_not": "A lost sale is not the test. The Act lists the acts that infringe."
+    }
+   ],
+   "advice_a": "Tell it to stop using the copy, not to offer or sell it, and to seek a licence or a different design. Making and using it already infringe.",
+   "advice_b": null,
+   "law": "A person infringes a product patent by making, disposing of, offering to dispose of, using, importing or keeping the product in Singapore without consent. There is an exception for acts done privately and for purposes that are not commercial. Both conditions must be met.",
+   "takeaway": "Using a copy in your own factory infringes too.",
+   "note": "Stop using the copy, even if you never planned to sell one. Making a patented machine and using it are each infringements, and so is offering it for sale ({1|Patents Act s 66(1)}). There is an exception for things done privately and for purposes that are not commercial ({2|s 66(2)(a)}), but it does not cover a machine that packs your products. If you need the machine, ask your competitor for a licence, or have your engineers design something that the patent does not cover. Do not sell the copy to another factory to get rid of it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 66(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr66-#pr66-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 66(2)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr66-#pr66-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V101",
+    "V102"
+   ],
+   "support": [
+    {
+     "quote": "the person makes, disposes of, offers to dispose of, uses or imports the product or keeps it whether for disposal or otherwise;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "it is done privately and for purposes which are not commercial;",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-infringement-04",
+   "pre": "A company built a copy of a rival's patented sensor in its own laboratory, without a licence. The laboratory is running tests",
+   "a": "on the sensor, to learn how it works and improve it",
+   "b": "with the sensor, to check the quality of the company's paint",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only the first tests are free of any commercial purpose, and the exception needs that.",
+     "right": false,
+     "why_not": "That belongs to the exception for private use. This one turns on what the experiment relates to."
+    },
+    {
+     "text": "The exception covers experiments on the invention itself, not using the invention to test something else.",
+     "right": true
+    },
+    {
+     "text": "Improving a product creates a new product, and a new product cannot infringe an earlier patent.",
+     "right": false,
+     "why_not": "It can, if it still uses the patented invention. The tests are allowed because they are experiments on it."
+    }
+   ],
+   "advice_a": "Tell it that these tests are allowed, because they are experiments on the invention itself. Take advice before selling anything that comes out of the work.",
+   "advice_b": "Tell it to stop, or to get a licence. It is using the sensor as a tool for its business, and that is not covered by the exception for experiments.",
+   "law": "It is not an infringement to do something for experimental purposes relating to the subject matter of the invention. Making or using a patented product in the course of business otherwise needs the owner's consent.",
+   "takeaway": "You may experiment on an invention, not simply use it as a tool.",
+   "note": "What you are testing decides this. If you are studying the sensor to learn how it works and to improve it, that is allowed, because experiments relating to the subject matter of the invention do not infringe ({1|Patents Act s 66(2)(b)}). Take advice before you sell anything that results, since a product that still uses the patented invention would need a licence. If you are using the sensor to check your paint, you are simply using it as a tool in your business. That infringes unless the owner agrees ({2|s 66(1)}), so stop, buy the genuine sensor or ask for a licence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 66(2)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr66-#pr66-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 66(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr66-#pr66-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V103",
+    "V101"
+   ],
+   "support": [
+    {
+     "quote": "it is done for experimental purposes relating to the subject matter of the invention;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the person makes, disposes of, offers to dispose of, uses or imports the product or keeps it whether for disposal or otherwise;",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-infringement-05",
+   "pre": "An importer buys genuine power tools in Thailand, where the patent owner itself made and sold them. The owner has a Singapore patent for the same tools. The boxes say",
+   "a": "nothing about where they may be sold",
+   "b": "\"Not for sale in Singapore\"",
+   "post": ". May the importer sell them here?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Goods made with the owner's consent may be imported, even if the consent was conditional.",
+     "right": true
+    },
+    {
+     "text": "A Singapore patent has no effect on goods that were made and first sold in another country.",
+     "right": false,
+     "why_not": "It can. Importing a patented product without consent infringes, wherever the product was made."
+    },
+    {
+     "text": "A notice printed on a box is not a contract, so the importer never agreed to it.",
+     "right": false,
+     "why_not": "Even a binding condition would not matter to the patent. The Act covers consent that is conditional."
+    }
+   ],
+   "advice_a": "Tell it that importing and selling these tools does not infringe the Singapore patent. Keep proof of who made them. Check separately whether it has agreed to any contract term limiting resale.",
+   "advice_b": null,
+   "law": "It is not an infringement to import or sell a patented product that was produced by or with the consent, conditional or otherwise, of the patent owner or its licensee. There is a separate exception for some imports of patented medicines.",
+   "takeaway": "If the owner made the goods, a warning on the box does not revive the patent.",
+   "note": "You can sell these tools here without infringing the patent, in spite of the words on the box. The law allows the import and sale of a product made by the patent owner or with its consent, and it says that the consent may be conditional or otherwise ({1|Patents Act s 66(2)(g)}). Keep the invoices that show who made the tools. This deals only with the patent, so check your own purchase contract for any promise about where you will resell. Medicines are different, because there is an exception for some imports of patented pharmaceutical products ({2|s 66(3)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 66(2)(g)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr66-#pr66-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 66(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr66-#pr66-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V104",
+    "V105",
+    "V101"
+   ],
+   "support": [
+    {
+     "quote": "which is produced by or with the consent (conditional or otherwise) of the proprietor of the patent or any person licensed by the proprietor, and for this purpose “patent” includes a patent granted in any country outside Singapore",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "Subsection (2)(g) does not apply to the import of any patented pharmaceutical product by any person",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the person makes, disposes of, offers to dispose of, uses or imports the product or keeps it whether for disposal or otherwise;",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-infringement-06",
+   "pre": "A company began using a new dyeing process in secret in 2023. In 2024 a rival made its first patent application for the same process, and it now has a Singapore patent. The company dyes cloth in Singapore today. In 2023 it used the process",
+   "a": "at its factory in Singapore",
+   "b": "only at its factory in Johor",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Use in Johor made the process public, and only a secret earlier use gives a right to continue.",
+     "right": false,
+     "why_not": "The use was secret in both places. The Act asks whether it was in Singapore."
+    },
+    {
+     "text": "Use in Johor falls under Malaysian law, which protects the owner of a Malaysian patent instead.",
+     "right": false,
+     "why_not": "The answer comes from Singapore's Act, which protects only earlier use in Singapore."
+    },
+    {
+     "text": "The right belongs to someone who had begun, or seriously prepared, in Singapore before the priority date.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that it may go on using the process here in spite of the patent. Keep dated records of the 2023 use. It may not license the process to others.",
+   "advice_b": "Tell it to stop using the process here, or to get a licence. Earlier use in Johor gives it no right here, unless it had also made effective and serious preparations here before the rival's filing.",
+   "law": "A person who, in Singapore before the priority date, did in good faith an act that would have infringed, or made effective and serious preparations to do it, may continue to do that act. The right does not extend to licensing others.",
+   "takeaway": "Prior use protects you only if it was in Singapore.",
+   "note": "Where you used the process in 2023 decides this. If it was at your Singapore factory, you began before your rival's first application, and you may continue in spite of the patent, provided that you acted in good faith ({1|Patents Act s 71(1)}). Keep the dated records, because you will have to prove it. You cannot license the process to others ({2|s 71(2)}), although the right can pass with that part of your business ({3|s 71(3)}). If you used it only in Johor, you have no such right here, because the Act looks for use, or effective and serious preparations, in Singapore. Stop, or ask your rival for a licence.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 71(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 71(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V108",
+    "V109",
+    "V110"
+   ],
+   "support": [
+    {
+     "quote": "a person who in Singapore before the priority date of the invention",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "The right conferred by subsection (1) does not extend to granting a licence to another person to do the act.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "to any person who acquires that part of the business in the course of which the act was done or the preparations were made.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-infringement-07",
+   "pre": "A patent owner has a good claim against a Singapore company for selling an infringing device. It has found nothing to show that the seller's foreign parent took any part in the sales. The two use the same logo. The parent owns",
+   "a": "60% of the seller",
+   "b": "all of the seller",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A company outside Singapore cannot be sued here for patent infringement, whatever it has done.",
+     "right": false,
+     "why_not": "It can be, if it took part in the infringement. What is missing here is evidence that it did."
+    },
+    {
+     "text": "Ownership alone is not evidence that the parent took part.",
+     "right": true
+    },
+    {
+     "text": "A parent answers for its subsidiary's infringement only when the subsidiary cannot pay the damages.",
+     "right": false,
+     "why_not": "Inability to pay is not the test. The parent must itself have taken part in the infringement."
+    }
+   ],
+   "advice_a": "Sue the seller. Do not add the parent unless evidence shows that it took part in the infringing acts.",
+   "advice_b": null,
+   "law": "Companies may be jointly liable where they act under a common design to infringe. The courts have said that shareholding, common management and a shared logo are not enough. There must be evidence that each company was itself involved, and the threshold is high.",
+   "takeaway": "Owning the infringer is not the same as taking part in the infringement.",
+   "note": "Sue the seller, and leave the parent out for now. It does not matter whether the parent holds 60% or everything. The courts require evidence that each company in a group was itself involved, and full ownership with the same logo is not enough ({1|Towa v ASM Technology [2016] SGHC 280 at [123]}). The threshold for joint infringement is high ({2|at [124]}). Look for evidence of what the parent actually did, such as planning or directing the sales of this device. If you find it, you can ask to add the parent later.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Towa v ASM Technology [2016] SGHC 280 at [123]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGHC_280",
+     "kind": "case"
+    },
+    {
+     "label": "Towa v ASM Technology [2016] SGHC 280 at [124]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGHC_280",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V119",
+    "V120"
+   ],
+   "support": [
+    {
+     "quote": "Evidence of involvement of each company within a group is necessary",
+     "from": "2016_SGHC_280.txt"
+    },
+    {
+     "quote": "the threshold for a finding of joint tortfeasorship by common design is a high one.",
+     "from": "2016_SGHC_280.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-infringement-08",
+   "pre": "A shop in Singapore sold copies of a patented bottle and now faces a claim. It did not know of the patent. It did know the genuine bottle well, which is marked",
+   "a": "\"Patented\", with no number",
+   "b": "\"Patented\", followed by the patent number",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A mark without a number is a false claim to a patent, so the owner may not enforce the patent at all.",
+     "right": false,
+     "why_not": "The mark is not false, as there is a patent. The missing number affects only the money remedies."
+    },
+    {
+     "text": "Selling a copy infringes a patent only if the seller has seen the number of the patent.",
+     "right": false,
+     "why_not": "Selling the copies infringes either way. Knowledge affects only damages and profits."
+    },
+    {
+     "text": "The word \"Patented\" does not by itself give notice of a patent unless the number is with it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Stop the sales. The shop may avoid paying damages or profits if it proves that it did not know, and had no reasonable grounds to suppose, that the patent existed. The word alone is not notice.",
+   "advice_b": "Stop the sales, and expect to pay damages or profits. With the number on the genuine bottle, it will be hard to show that there were no grounds to suppose that the patent existed.",
+   "law": "A defendant does not pay damages or profits if it proves that it was not aware, and had no reasonable grounds for supposing, that the patent existed. Marking a product \"patented\" does not by itself show awareness or such grounds unless the patent number is with it.",
+   "takeaway": "Mark products with the patent number, not only the word.",
+   "note": "Stop selling the copies, whatever the genuine bottle says. Not knowing about the patent does not excuse the sales, but it can save you from paying damages or profits. You would have to prove that you did not know, and had no reasonable grounds to suppose, that the patent existed ({1|Patents Act s 69(1)}). The word \"Patented\" does not count against you by itself unless the number is with it ({2|s 69(2)}). If the number was on a bottle that you knew well, that defence will be hard to make out, so set money aside and try to settle.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 69(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr69-#pr69-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 69(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr69-#pr69-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V106",
+    "V107",
+    "V101"
+   ],
+   "support": [
+    {
+     "quote": "the defendant was not aware, and had no reasonable grounds for supposing, that the patent existed.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "unless the number of the patent accompanied the word or words.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the person makes, disposes of, offers to dispose of, uses or imports the product or keeps it whether for disposal or otherwise;",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  }
+ ]
+}

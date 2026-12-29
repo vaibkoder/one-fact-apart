@@ -1,0 +1,513 @@
+{
+ "topic": "receipt",
+ "title": "Information that comes to you",
+ "blurb": "Mistaken emails, helpful customers, found papers, borrowed phones and lawyers who know too much.",
+ "questions": [
+  {
+   "id": "confidence-receipt-01",
+   "pre": "A consultant helps a businessman with his personal finances. The businessman forwards him some emails from his company account, without saying that they are confidential. The emails contain",
+   "a": "a lawyer's advice on a case against the company",
+   "b": "news of the businessman's own travel and plans",
+   "post": ". Is the consultant likely to owe the company a duty of confidence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Some documents show on their face that they are confidential, so nobody has to say so.",
+     "right": true
+    },
+    {
+     "text": "Legal advice may be read only by a company's directors, and he is not one of them.",
+     "right": false,
+     "why_not": "There is no such rule. The question is what he should have understood."
+    },
+    {
+     "text": "Travel plans are personal data, so only the data protection law can apply to them.",
+     "right": false,
+     "why_not": "Personal data can also be confidential. Here nothing suggested that the company's secrets were involved."
+    }
+   ],
+   "advice_a": "Yes. He should not use or pass on the advice, and should tell the company that he has it.",
+   "advice_b": "Probably not. He should still avoid passing the emails on, since they concern the businessman's private affairs.",
+   "law": "A third party owes a duty of confidence if the confidential nature of the information is clear to him. It may be implied from the circumstances without being stated, but the circumstances must support it.",
+   "takeaway": "Obvious secrets need no label.",
+   "note": "You probably owe the company a duty if the emails contain its lawyer's advice, but not if they contain only the businessman's own news. The High Court has said that a third party owes a duty where the confidential nature of the information is clear to him ({1|RB Investments [2023] SGHC 274 at [44]}). It may be implied without anyone saying so, but the circumstances must support it ({2|at [50]}). Advice from a lawyer about the company's own case plainly does. Do not use or forward it, and tell the company that you have it. If you have only personal news, treat it with ordinary discretion.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "RB Investments Pte Ltd v Kardachi, Jason Aleksander [2023] SGHC 274 at [44]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_274",
+     "kind": "case"
+    },
+    {
+     "label": "RB Investments Pte Ltd v Kardachi, Jason Aleksander [2023] SGHC 274 at [50]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_274",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C117",
+    "C118"
+   ],
+   "support": [
+    {
+     "quote": "in circumstances where the confidential nature of such information is clear to him, he owes an obligation of confidentiality",
+     "from": "2023_SGHC_274.txt"
+    },
+    {
+     "quote": "While continued confidentiality may be implied from the circumstances without any express intimation of it, the circumstances in this case do not support it.",
+     "from": "2023_SGHC_274.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-receipt-02",
+   "pre": "A bidder for a building contract hires an investigator. He brings back a rival's cost sheets, clearly private papers, that the rival had thrown out as rubbish. He found them",
+   "a": "in a public bin on the street",
+   "b": "in a bin bag inside the rival's loading bay",
+   "post": ". Should the bidder use them in its tender?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Papers found by an investigator are never admissible, wherever he found them.",
+     "right": false,
+     "why_not": "No such rule exists, and the issue here is confidence, not evidence."
+    },
+    {
+     "text": "Anything thrown away still belongs to the person who threw it away until it is destroyed.",
+     "right": false,
+     "why_not": "The law on abandoned rubbish has not been settled in Singapore."
+    },
+    {
+     "text": "The papers are plainly private, and it is unsettled whether discarding them ends protection.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Do not use, copy or circulate them. Seal them, record how they arrived, and take legal advice at once.",
+   "advice_b": null,
+   "law": "Equity binds a person who receives information that he knows or ought to know is confidential. The Court of Appeal has said that the law on abandoning documents as rubbish is not settled in Singapore.",
+   "takeaway": "Someone's rubbish may still be someone's secret.",
+   "note": "Do not use the cost sheets, wherever your investigator found them. Equity imposes a duty on a person who receives information that he knows or ought to know is confidential, even a document picked up in a public place ({1|Wee Shuo Woon [2017] SGCA 23 at [28]}). You may hear that rubbish is fair game, but the Court of Appeal has said that this area of law is not settled in Singapore ({2|Obegi Melissa [2008] SGCA 4 at [41]}). It sent a case about discarded documents to trial for that reason ({3|at [43]}). Seal the papers, record how they reached you, and take advice before anyone reads further.",
+   "position": "cautious",
+   "open_note": "The Court of Appeal has said that the law on abandoning documents as rubbish is not settled in Singapore, and that whether confidence protects such documents needed a full trial.",
+   "cites": [
+    {
+     "label": "Wee Shuo Woon v HT SRL [2017] SGCA 23 at [28]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_23",
+     "kind": "case"
+    },
+    {
+     "label": "Obegi Melissa v Vestwin Trading Pte Ltd [2008] SGCA 4 at [41]",
+     "url": "https://www.elitigation.sg/gd/s/2008_SGCA_4",
+     "kind": "case"
+    },
+    {
+     "label": "Obegi Melissa v Vestwin Trading Pte Ltd [2008] SGCA 4 at [43]",
+     "url": "https://www.elitigation.sg/gd/s/2008_SGCA_4",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C088",
+    "C115",
+    "C116"
+   ],
+   "support": [
+    {
+     "quote": "equity imposes a duty of confidence whenever a person receives information he knows or ought to know to be fairly and reasonably regarded as confidential",
+     "from": "2017_SGCA_23.txt"
+    },
+    {
+     "quote": "the law on abandonment has not been settled in Singapore",
+     "from": "2008_SGCA_4.txt"
+    },
+    {
+     "quote": "the issues of abandonment and conversion cannot be neatly decoupled from the respondents’ allegations of breach of confidence",
+     "from": "2008_SGCA_4.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-receipt-03",
+   "pre": "A hotel is choosing a cleaning company. To push prices down, its manager sends one bidder a rival's current quotation. The bidder",
+   "a": "had asked the manager for the quotation",
+   "b": "had not asked the manager for anything",
+   "post": ". May it use the rival's prices to set its own bid?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A tender is void as soon as any bidder has seen another bidder's price.",
+     "right": false,
+     "why_not": "No such rule applies here. The issue is the use of confidential prices."
+    },
+    {
+     "text": "The hotel's sending the prices did not mean that the rival had authorised their use.",
+     "right": true
+    },
+    {
+     "text": "Copyright in the quotation stays with the rival, so using its prices would infringe that copyright.",
+     "right": false,
+     "why_not": "The issue is confidence in the prices, not copyright in the document."
+    }
+   ],
+   "advice_a": "No. Do not use the figures. Tell the hotel that you cannot consider them, and price the work independently.",
+   "advice_b": null,
+   "law": "A duty of confidence may arise even where the recipient did not seek the information. A District Court has held that a customer's disclosure of a supplier's current prices did not mean that the supplier had authorised their use.",
+   "takeaway": "A customer can hand you a secret, but not permission to use it.",
+   "note": "Do not use the rival's prices, whether you asked for them or not. In a recent case, a customer sent a rival's proposal to a bidder's employee, who used to work for that rival, to bring the price down. A District Court held that a duty can arise although the recipient did not seek the information ({1|Klerra [2026] SGDC 397 at [160]}), and that the customer's disclosure did not mean that the rival had authorised the use of its prices ({2|at [165]}). You would recognise a current quotation as sensitive. Tell the hotel that you cannot consider it, keep it out of your bid, and record how you priced.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Klerra Pte Ltd v Chew See Cheong Danny [2026] SGDC 397 at [160]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_397",
+     "kind": "case"
+    },
+    {
+     "label": "Klerra Pte Ltd v Chew See Cheong Danny [2026] SGDC 397 at [165]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGDC_397",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C041",
+    "C042",
+    "C040",
+    "C088"
+   ],
+   "support": [
+    {
+     "quote": "the Defendant need not have actively sought out the Renewal Proposal for an obligation of confidence to arise upon his receipt of it",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "does not mean that the Claimant had authorised the use of its confidential pricing information in such a manner",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "Knowledge of the Claimant’s pricing structures would enable a competitor to undercut its prices",
+     "from": "2026_SGDC_397.txt"
+    },
+    {
+     "quote": "equity imposes a duty of confidence whenever a person receives information he knows or ought to know to be fairly and reasonably regarded as confidential",
+     "from": "2017_SGCA_23.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-receipt-04",
+   "pre": "A trading company bought product drawings from a broker, believing that the sale was proper. Today a manufacturer writes that its secret drawings were stolen. The letter encloses",
+   "a": "its master copies, which match the company's drawings",
+   "b": "a list of drawings, none matching the company's",
+   "post": ". Should the company treat its drawings as confidential from now on?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The duty arises once the company knows, or ought to know, that the information is confidential.",
+     "right": true
+    },
+    {
+     "text": "Drawings belong to whoever can produce the older copy of them.",
+     "right": false,
+     "why_not": "This is about confidence, not ownership. What the company now knows is the test."
+    },
+    {
+     "text": "Matching copies prove that the broker is a thief, and that cancels the sale.",
+     "right": false,
+     "why_not": "Whether the sale stands is a separate matter. The duty depends on what the company knows."
+    }
+   ],
+   "advice_a": "Yes. Stop using the drawings, keep them safe, and take advice before replying to the manufacturer.",
+   "advice_b": "Not because of this letter. Reply that none match, keep a record of the check, and ask the broker to confirm the source.",
+   "law": "Equity imposes a duty of confidence on a person who receives information that he knows or ought to know is to be regarded as confidential. A third party owes it where the confidential nature of the information is clear to him.",
+   "takeaway": "Good faith at the start does not last once you know better.",
+   "note": "Treat the drawings as confidential if the manufacturer's secret master copies match them. Equity imposes a duty on anyone who receives information that he knows or ought to know is confidential ({1|Wee Shuo Woon [2017] SGCA 23 at [28]}). The High Court asks whether the confidential nature is clear to the third party ({2|RB Investments [2023] SGHC 274 at [44]}). Matching copies make it clear, even though you bought in good faith. If nothing on the list matches, this letter gives you no reason to think that your drawings are secret. Say so in reply, keep a record of how you checked, and ask the broker where the drawings came from.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Wee Shuo Woon v HT SRL [2017] SGCA 23 at [28]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_23",
+     "kind": "case"
+    },
+    {
+     "label": "RB Investments Pte Ltd v Kardachi, Jason Aleksander [2023] SGHC 274 at [44]",
+     "url": "https://www.elitigation.sg/gd/s/2023_SGHC_274",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C088",
+    "C117"
+   ],
+   "support": [
+    {
+     "quote": "equity imposes a duty of confidence whenever a person receives information he knows or ought to know to be fairly and reasonably regarded as confidential",
+     "from": "2017_SGCA_23.txt"
+    },
+    {
+     "quote": "in circumstances where the confidential nature of such information is clear to him, he owes an obligation of confidentiality",
+     "from": "2023_SGHC_274.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-receipt-05",
+   "pre": "A law firm is asked to act against a manufacturer. In an earlier case it acted for the manufacturer's opponent, and learned the manufacturer's confidential settlement position. The new case",
+   "a": "concerns the same contract and the same issues",
+   "b": "concerns an unrelated injury at a factory",
+   "post": ". Is the firm at real risk of being stopped from acting?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A firm may act against the same company only once for each contract that it signed.",
+     "right": false,
+     "why_not": "No such limit exists. The question is the risk of misuse."
+    },
+    {
+     "text": "Injury claims are handled by insurers, so the manufacturer would not be the true opponent.",
+     "right": false,
+     "why_not": "Who pays the claim is not the point. The subject matter of the two cases is."
+    },
+    {
+     "text": "The closer the two cases are, the likelier it is that the information will be misused.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Consider declining, and in any case take independent advice before accepting instructions.",
+   "advice_b": "Probably not. Check what the firm holds from the first case, and record why it has no bearing on the new one.",
+   "law": "An opposing party who wants to stop a law firm from acting must show a real and sensible possibility that confidential information will be misused. The similarity between the two sets of proceedings is a relevant factor.",
+   "takeaway": "Ask what the firm knows, and whether it matters now.",
+   "note": "The risk is real if the new case concerns the same contract and issues. The Court of Appeal requires evidence of a real and sensible possibility that confidential information will be misused in the later case ({1|LVM Law Chambers [2020] SGCA 29 at [21]}). One factor is how similar the two sets of proceedings are ({2|at [22]}). Your knowledge of the manufacturer's settlement position would plainly be useful in a dispute about the same contract, but it has little to do with an unrelated injury. The manufacturer bears the burden of proof ({3|at [23]}). Record your reasoning, and take advice if the cases overlap.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "LVM Law Chambers LLC v Wan Hoe Keet [2020] SGCA 29 at [21]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_29",
+     "kind": "case"
+    },
+    {
+     "label": "LVM Law Chambers LLC v Wan Hoe Keet [2020] SGCA 29 at [22]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_29",
+     "kind": "case"
+    },
+    {
+     "label": "LVM Law Chambers LLC v Wan Hoe Keet [2020] SGCA 29 at [23]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_29",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C019",
+    "C021",
+    "C022"
+   ],
+   "support": [
+    {
+     "quote": "there must be evidence that there is a real and sensible possibility of the information concerned being misused in the subsequent proceedings",
+     "from": "2020_SGCA_29.txt"
+    },
+    {
+     "quote": "the degree of similarity between the previous set of proceedings which were settled and the subsequent proceedings",
+     "from": "2020_SGCA_29.txt"
+    },
+    {
+     "quote": "this should be on the party seeking an injunction preventing the lawyer concerned from acting for the other party",
+     "from": "2020_SGCA_29.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-receipt-06",
+   "pre": "A law firm advised a family and its companies for years. The companies' new managers, now opposed to the family, want the same firm. The lawyer who handled the family's affairs would act for them. The firm",
+   "a": "has set up an information barrier around the old files",
+   "b": "has set up no information barrier",
+   "post": ". Does this meet the family's concern about its secrets?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Barriers never work inside a single law firm, however they are designed.",
+     "right": false,
+     "why_not": "The court did not go that far. The difficulty is that the same lawyer acts for both sides."
+    },
+    {
+     "text": "A barrier cannot separate a lawyer from what the same lawyer already knows.",
+     "right": true
+    },
+    {
+     "text": "Family information is privileged for ever, so the firm may never act for the companies again.",
+     "right": false,
+     "why_not": "The court left open whether the firm should finally be stopped from acting."
+    }
+   ],
+   "advice_a": "No. The family should ask in writing that the lawyer step aside and that the firm explain its safeguards, and take advice on applying to stop the firm.",
+   "advice_b": null,
+   "law": "The Court of Appeal has said that no information barrier could be useful where the very same lawyer acts for both sides. That was an interim decision, and the court left open whether the firm should finally be restrained.",
+   "takeaway": "You cannot build a wall inside one person's head.",
+   "note": "The barrier does not meet your concern if the lawyer who handled your affairs now acts against you. The Court of Appeal has said that no such arrangement can be useful where the very same lawyer acts for both sides ({1|Lim Oon Kuin [2022] SGCA 29 at [52]}). A firm with no barrier is in no better position. Ask in writing that the lawyer step aside, and that the firm explain how it will protect your information. A former client may obtain an injunction on showing any risk of misuse ({2|LVM Law Chambers [2020] SGCA 29 at [20]}), but the court in your kind of case left the final answer open.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Lim Oon Kuin v Rajah & Tann Singapore LLP [2022] SGCA 29 at [52]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGCA_29",
+     "kind": "case"
+    },
+    {
+     "label": "LVM Law Chambers LLC v Wan Hoe Keet [2020] SGCA 29 at [20]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_29",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C014",
+    "C020"
+   ],
+   "support": [
+    {
+     "quote": "no Chinese wall arrangement can conceivably be useful where it is the very same lawyer who acts for both sides",
+     "from": "2022_SGCA_29.txt"
+    },
+    {
+     "quote": "upon the demonstration of any risk of misuse of confidential information obtained from the former client",
+     "from": "2020_SGCA_29.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-receipt-07",
+   "pre": "A mother gives her adult son her phone so that he can send himself some holiday photos. He searches her private messages instead, and forwards some to himself. The phone was",
+   "a": "unlocked when she handed it to him",
+   "b": "locked, and he guessed the code",
+   "post": ". Is she likely to have an arguable claim for breach of confidence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "She let him use the phone for the photos, and that did not extend to her messages.",
+     "right": true
+    },
+    {
+     "text": "Messages between members of a family are always confidential under Singapore law.",
+     "right": false,
+     "why_not": "No rule protects every family message. The nature of the messages and his access to them matter."
+    },
+    {
+     "text": "Forwarding a message copies it, and copying any message without consent is a breach.",
+     "right": false,
+     "why_not": "The breach is not in copying as such. It is taking confidential messages without her consent."
+    }
+   ],
+   "advice_a": "Yes. She should ask him to delete and return the messages, and consider an urgent injunction if he may publish them.",
+   "advice_b": null,
+   "law": "The High Court has held, at an interim stage, that handing over an unlocked phone for a limited purpose did not authorise access to private messages. How far confidence protects purely private information has been left open.",
+   "takeaway": "Handing over a phone is not handing over your life.",
+   "note": "You are likely to have an arguable claim, even if you unlocked the phone yourself. On similar facts, the High Court accepted that a mother had let her son use her phone only for the limited purpose of sending photographs to himself ({1|Arfat Selvam [2026] SGHC 56 at [31]}). That was an interim ruling, not a final one. The Court of Appeal has not yet decided how far the law of confidence protects private information taken without consent ({2|ANB v ANC [2015] SGCA 43 at [23]}), so there is some risk. If he may publish the messages, act quickly, because confidentiality cannot be restored once it is lost ({3|at [25]}).",
+   "position": "cautious",
+   "open_note": "The Court of Appeal in ANB v ANC left open how far the law of confidence protects private information taken without consent. The ruling in Arfat Selvam was made at an interim stage.",
+   "cites": [
+    {
+     "label": "Arfat Pannir Selvam v Sharad Selvam Ramachandra [2026] SGHC 56 at [31]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGHC_56",
+     "kind": "case"
+    },
+    {
+     "label": "ANB v ANC [2015] SGCA 43 at [23]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGCA_43",
+     "kind": "case"
+    },
+    {
+     "label": "ANB v ANC [2015] SGCA 43 at [25]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGCA_43",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C082",
+    "C125",
+    "C126"
+   ],
+   "support": [
+    {
+     "quote": "had permitted the Defendant to use her phone only for the limited purpose of sending photographs to himself",
+     "from": "2026_SGHC_56.txt"
+    },
+    {
+     "quote": "we were by no means endorsing, or even encouraging, the identification of a right to protection of private information under our law of confidence",
+     "from": "2015_SGCA_43.txt"
+    },
+    {
+     "quote": "the balance of convenience also lay in favour of granting an injunction to preserve the confidential (or private) quality of the information",
+     "from": "2015_SGCA_43.txt"
+    }
+   ]
+  },
+  {
+   "id": "confidence-receipt-08",
+   "pre": "A manufacturer asks the court to stop a law firm from acting against it. It can show a slight risk that the firm will misuse confidential information from an earlier case, but no more. In that case the firm acted",
+   "a": "for the manufacturer",
+   "b": "for the manufacturer's opponent",
+   "post": ". Is the slight risk enough?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a client's information can be confidential in the hands of a law firm.",
+     "right": false,
+     "why_not": "An opponent's information can be protected too, but more must be shown."
+    },
+    {
+     "text": "An opponent's information reaches a firm only through the court, so it is no longer confidential.",
+     "right": false,
+     "why_not": "Information learned from an opponent can be confidential, for example in settlement talks."
+    },
+    {
+     "text": "A former client is owed more protection than a former opponent.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. The manufacturer should ask the firm in writing to stand down, and apply for an injunction if it refuses.",
+   "advice_b": "No. Before applying, the manufacturer should gather evidence of a real and sensible possibility of misuse.",
+   "law": "The Court of Appeal has contrasted two cases. A former client may obtain an injunction on showing any risk of misuse. An adverse party who was never a client must show a real and sensible possibility of misuse.",
+   "takeaway": "First ask whose lawyer the firm used to be.",
+   "note": "A slight risk is enough if the law firm used to act for you, but not if it acted for your opponent. The Court of Appeal has said that a former client may have the firm stopped upon showing any risk that its confidential information will be misused ({1|LVM Law Chambers [2020] SGCA 29 at [20]}). If you were only the opposing party, you need evidence of a real and sensible possibility of misuse ({2|at [21]}), and the burden of proof is on you ({3|at [23]}). In that case, collect facts showing what the firm learned and why it matters now, because vague fears will not succeed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "LVM Law Chambers LLC v Wan Hoe Keet [2020] SGCA 29 at [20]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_29",
+     "kind": "case"
+    },
+    {
+     "label": "LVM Law Chambers LLC v Wan Hoe Keet [2020] SGCA 29 at [21]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_29",
+     "kind": "case"
+    },
+    {
+     "label": "LVM Law Chambers LLC v Wan Hoe Keet [2020] SGCA 29 at [23]",
+     "url": "https://www.elitigation.sg/gd/s/2020_SGCA_29",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "C020",
+    "C019",
+    "C022"
+   ],
+   "support": [
+    {
+     "quote": "upon the demonstration of any risk of misuse of confidential information obtained from the former client",
+     "from": "2020_SGCA_29.txt"
+    },
+    {
+     "quote": "there must be evidence that there is a real and sensible possibility of the information concerned being misused in the subsequent proceedings",
+     "from": "2020_SGCA_29.txt"
+    },
+    {
+     "quote": "this should be on the party seeking an injunction preventing the lawyer concerned from acting for the other party",
+     "from": "2020_SGCA_29.txt"
+    }
+   ]
+  }
+ ]
+}

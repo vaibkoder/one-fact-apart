@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
-"""Checks question files against RULES.md and, where the research packs are present, against their sources. Usage: check.py pdpa|eta|outsourcing"""
+"""Checks question files against RULES.md and, where the research packs are present, against their sources.
+Usage: check.py SUBJECT [TOPIC]    SUBJECT is a folder in questions/; TOPIC limits it to the file for that topic"""
 import json, re, sys, glob, os, collections
 import note_rules
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-st = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ("pdpa", "eta", "outsourcing") else sys.exit(__doc__)
-# packs.local.json is not published. It says where the research packs are: {"pdpa": {"kb": "file.json", "sources": "folder"}, "eta": {...}}
+st = sys.argv[1] if len(sys.argv) > 1 and os.path.isdir(os.path.join(HERE, "questions", sys.argv[1])) else sys.exit(__doc__)
+only = sys.argv[2] if len(sys.argv) > 2 else None
+# packs.local.json is not published. It says where the research packs are: {"pdpa": [{"kb": "file.json", "sources": "folder"}, ...], ...}
+# A subject may have several packs. One that has not been built yet is skipped.
 LOCAL = os.path.join(HERE, "tools", "packs.local.json")
-pack = json.load(open(LOCAL)).get(st) if os.path.exists(LOCAL) else None
-kb, srcs = {}, []
-if pack:
-    at = lambda p: os.path.join(HERE, p)
-    kb = json.load(open(at(pack["kb"])))
-    srcs = [p for p in glob.glob(at(pack["sources"]) + "/**/*", recursive=True) if p.endswith((".txt", ".html")) and "/commentary/" not in p]
+at = lambda p: os.path.join(HERE, p)
+pack = [p for p in json.load(open(LOCAL)).get(st, []) if os.path.exists(at(p["kb"]))] if os.path.exists(LOCAL) else []
+kb, srcs = [json.load(open(at(p["kb"]))) for p in pack], []
+for p in pack:
+    srcs += [f for f in glob.glob(at(p["sources"]) + "/**/*", recursive=True) if f.endswith((".txt", ".html")) and "/commentary/" not in f]
 
 def norm(s):
     s = re.sub(r"<[^>]+>", " ", s)
@@ -29,12 +31,12 @@ def walk(o):
         if o.startswith("http"): urls.add(o)
         else: strings.append(o)
 walk(kb)
-corpus = {os.path.basename(p): norm(open(p, errors="ignore").read()) for p in srcs}
+corpus = {p: norm(open(p, errors="ignore").read()) for p in srcs}
 kbtext = norm(" \n ".join(strings))
 stems = {u.split("#")[0].split("?")[0] for u in urls}
 errors, warns, seen, qs, weak = [], [], set(), [], []
 wc = lambda s: len((s or "").split())
-files = sorted(glob.glob(os.path.join(HERE, "questions", st, "*.json")))
+files = sorted(glob.glob(os.path.join(HERE, "questions", st, f"[0-9]*-{only}.json" if only else "[0-9]*.json")))
 for f in files:
     name = os.path.basename(f)
     try: d = json.load(open(f))
@@ -95,6 +97,8 @@ for x in range(len(S)):
         if S[x][1] and S[y][1] and len(S[x][1] & S[y][1]) / len(S[x][1] | S[y][1]) > .5: warns.append(f"near-duplicates? {S[x][0]} / {S[y][0]}")
 longest = sum(1 for q in qs if len(q.get("reasons") or []) == 3 and max(q["reasons"], key=lambda r: len(r.get("text", ""))).get("right"))
 if qs and longest / len(qs) > .42: warns.append(f"the right reason is the longest in {longest}/{len(qs)}; should be about a third")
+shortest = sum(1 for q in qs if len(q.get("reasons") or []) == 3 and min(q["reasons"], key=lambda r: len(r.get("text", ""))).get("right"))
+if len(qs) > 20 and shortest / len(qs) > .42: warns.append(f"the right reason is the shortest in {shortest}/{len(qs)}; should be about a third")
 used = {r for q in qs for r in q.get("records") or []}
 for e in errors: print("ERROR", e)
 for w in warns: print("WARN ", w)
@@ -102,6 +106,6 @@ print(f"\n{st}: {len(qs)} questions in {len(files)} topics; {sum(1 for q in qs i
 print(f"{len(errors)} errors, {len(warns)} warnings")
 if pack:
     print("supported only by a research note, not source text:", " ".join(weak) or "none")
-    print("mechanisms not yet used:", " ".join(sorted(m["id"] for m in kb["mechanisms"] if m["id"] not in used)) or "none")
+    print("mechanisms not yet used:", " ".join(sorted(m["id"] for k in kb for m in k.get("mechanisms", []) if m["id"] not in used)) or "none")
 else: print("Research packs not found: links and supporting quotations were not checked against the sources.")
 sys.exit(bool(errors))

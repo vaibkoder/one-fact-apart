@@ -1,0 +1,419 @@
+{
+ "topic": "rating",
+ "title": "Finding, listing and rating AI",
+ "blurb": "What goes in the inventory, and what makes one use riskier than another.",
+ "questions": [
+  {
+   "id": "masai-rating-01",
+   "pre": "A bank is setting the minimum scope of its process for finding AI used inside suppliers' services. It has reached a supplier that it rates as",
+   "a": "a material third-party provider",
+   "b": "a non-material third-party provider",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a material provider's AI can harm the bank, so AI from anyone else needs no attention.",
+     "right": false,
+     "why_not": "MAS says to endeavour to identify all embedded AI, and to manage the risk of any gaps."
+    },
+    {
+     "text": "A provider's materiality sets the AI risk rating, so AI from a non-material provider is always low risk.",
+     "right": false,
+     "why_not": "Risk is rated for each AI use case. It is not taken from how the supplier is classed."
+    },
+    {
+     "text": "The minimum covers AI in services from material providers, and the bank should endeavour to find the rest.",
+     "right": true
+    }
+   ],
+   "advice_a": "Include it. The process should at least cover AI built into, or used to deliver, this supplier's services.",
+   "advice_b": "The minimum does not reach it. Still try to identify its AI where you can, and manage the risk of what you may miss.",
+   "law": "Where AI is built into or used to deliver third-party services, identification should at least cover services from material providers. MAS says institutions should endeavour to identify all embedded AI. Where gaps remain, they should identify the resulting risks and put mitigating measures in place.",
+   "takeaway": "Material providers are the floor, not the ceiling.",
+   "note": "Start with your material providers, because that is the minimum. If this supplier is one, your process should cover AI built into its service or used to deliver it ({1}). If it is not, the minimum does not reach it, but you should not ignore it. MAS says you should endeavour to identify all embedded AI while recognising that this can be difficult ({2}). Where you cannot find everything, identify the risks of the gap and put measures in place to reduce them ({3|MAS AI Guidelines, para 4.4}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 4.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 6.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=16",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 4.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A056",
+    "A058",
+    "A116",
+    "A057"
+   ],
+   "support": [
+    {
+     "quote": "process should minimally cover such AI in services provided by material third-party service providers.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "While an FI should endeavour to identify all instances of embedded AI",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "that arise from such constraints, and put in place mitigating measures",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "software-as-a-service which may not be explicitly sold as AI, but contains AI features that an FI may access or",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-rating-02",
+   "pre": "A material supplier uses AI inside the records service it provides to a bank. The bank has learned this, and its contract does not mention AI. The supplier",
+   "a": "sells the service as AI-powered",
+   "b": "does not sell the service as AI",
+   "post": ". The bank asks whether to record this as AI use.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The bank should list the AI only after the contract has been amended to describe it.",
+     "right": false,
+     "why_not": "Identification does not depend on what the contract says."
+    },
+    {
+     "text": "AI inside a material supplier's service should be identified, even where it is not sold as AI.",
+     "right": true
+    },
+    {
+     "text": "A records service is administrative, so any AI inside it is treated as low risk and left out.",
+     "right": false,
+     "why_not": "Risk is assessed after the AI has been identified. It is no reason to skip that step."
+    }
+   ],
+   "advice_a": "Record it as AI use, assess the risk, and ask the supplier for enough detail to do so.",
+   "advice_b": null,
+   "law": "Identification should at least cover AI in services from material third-party providers. The Guidelines give the example of software that is not explicitly sold as AI but contains AI features the institution may use.",
+   "takeaway": "AI counts even when nobody is selling it as AI.",
+   "note": "Record this as AI use, whether or not the supplier sells it that way. Your identification process should at least cover AI inside services from material third-party providers ({1}). The Guidelines expressly mention software that is not sold as AI but contains AI features you may use ({2|footnote 21}). A silent contract does not take the AI out of scope. Ask the supplier what the AI does and what data it uses, then assess the risk. When the contract is next open, make sure it gives you suitable sight of AI being introduced or changed.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 4.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=13",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, footnote 21",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=13",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A056",
+    "A057",
+    "A099"
+   ],
+   "support": [
+    {
+     "quote": "process should minimally cover such AI in services provided by material third-party service providers.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "software-as-a-service which may not be explicitly sold as AI, but contains AI features that an FI may access or",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "that contractual agreements with third-party providers allow the FI to have a risk-appropriate degree",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-rating-03",
+   "pre": "A bank is rating the risk of an AI model that decides requests for higher card limits. Each decision will",
+   "a": "take effect with no human review",
+   "b": "be approved by a credit officer first",
+   "post": ". The model and the customers are the same.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The rating attaches to the use, and reliance on the AI rises as human involvement in each decision falls.",
+     "right": true
+    },
+    {
+     "text": "MAS fixes automated credit decisions as high risk and officer-approved ones as low risk.",
+     "right": false,
+     "why_not": "MAS sets no fixed ratings. The firm weighs impact, complexity and reliance."
+    },
+    {
+     "text": "Human review takes a use out of the risk rating process, because a person makes the decision.",
+     "right": false,
+     "why_not": "The use is still rated. Review affects the reliance part of the rating."
+    }
+   ],
+   "advice_a": "Rate reliance as higher, and consider stronger controls or adding human review before launch.",
+   "advice_b": "You may rate reliance as lower, if the officer's review is real. Still weigh the impact on customers and the model's complexity.",
+   "law": "Risk is rated for each use case, at least by impact, complexity and reliance. Reliance includes the autonomy given to the AI and the degree of human involvement. MAS says one model used automatically and with full human review may be rated differently.",
+   "takeaway": "Rate the use, not the model.",
+   "note": "Rate the way you use the model, since the model alone does not decide the answer. If its decisions take effect with no human review, you are relying on it more, so rate reliance higher and consider stronger controls. If a credit officer approves each decision, you may rate reliance lower, because the test looks at autonomy and human involvement ({1}). MAS says one model's automated and fully reviewed uses may be rated differently for this reason ({2}). In both cases, still weigh the impact on customers and how complex the model is.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 4.12(c)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=16",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 7.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=21",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A065",
+    "A064",
+    "A063",
+    "A066"
+   ],
+   "support": [
+    {
+     "quote": "including the extent of autonomy granted to the AI system or model and the degree of human",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "where the same model supports two AI use cases, but is deployed in an automated manner in one, and with",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "MAS agrees that the assessment of risk materiality should be anchored to the AI use case.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "The risk materiality assessment of an AI use case should consider various risk dimensions relevant to",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-rating-04",
+   "pre": "A bank rates an AI lending tool as high risk before any controls are applied. After controls, it rates the remaining risk as",
+   "a": "medium",
+   "b": "low",
+   "post": ". It asks whether it can skip formal independent validation.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Validation is expected for every AI use, whatever its rating before or after controls.",
+     "right": false,
+     "why_not": "It is expected for high-risk uses. Other uses may have other documented review."
+    },
+    {
+     "text": "Lending decisions affect individuals, and MAS lists every such use as high risk by default.",
+     "right": false,
+     "why_not": "MAS sets no such list. The bank's own rating makes this use high risk."
+    },
+    {
+     "text": "Expectations for high-risk uses follow the inherent rating, made before controls count.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Have the tool independently validated before deployment. Use the lower rating to check that remaining risk fits your risk appetite.",
+   "advice_b": null,
+   "law": "Use cases of high risk materiality should undergo formal independent validation before deployment. MAS says the requirements for high-risk uses apply by inherent risk, before controls. Residual risk should meet the institution's risk appetite before deployment.",
+   "takeaway": "Good controls do not remove the need for independent validation.",
+   "note": "No, plan for formal independent validation before you deploy this tool. The Guidelines expect it for uses with high risk materiality ({1}), and MAS says those expectations follow the inherent rating, before controls are counted ({2}). A medium or low rating after controls therefore does not remove the step. That second rating has a different job. It tells you whether the remaining risk fits your risk appetite, which you should confirm before deployment ({3|MAS AI Guidelines, para 4.11}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.19",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=26",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 7.21",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=25",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 4.11",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=15",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A070",
+    "A068",
+    "A069",
+    "A072"
+   ],
+   "support": [
+    {
+     "quote": "the AI use case. AI use cases assessed as having high risk materiality should undergo formal",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "are to be applied based on inherent risk materiality.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "The FI should ensure that the residual risk materiality of the AI",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "as peer reviews by qualified individuals that were not involved in development or deployment",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-rating-05",
+   "pre": "A bank that cannot rely on basic AI policies is building its AI inventory. It asks whether to include a tool that",
+   "a": "scores applicants for home loans",
+   "b": "summarises meetings for internal use",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The inventory is for third-party AI, since tools built in-house are already recorded elsewhere.",
+     "right": false,
+     "why_not": "It covers AI across the institution, whoever built it."
+    },
+    {
+     "text": "The inventory covers all AI uses where practicable, and detail can vary with risk.",
+     "right": true
+    },
+    {
+     "text": "Every tool goes in with the same set of details, so its risk makes no difference to the entry.",
+     "right": false,
+     "why_not": "MAS accepts that the level of detail will vary with the use and its risk."
+    }
+   ],
+   "advice_a": "Include it. Record more detail for higher-risk uses and less for low-risk ones, under a written policy.",
+   "advice_b": null,
+   "law": "An institution should keep an accurate inventory of AI use cases, systems or models to the extent possible or practicable. MAS says all use cases should be recorded on that basis, in a risk-proportionate way, and that the level of detail will vary.",
+   "takeaway": "Low risk earns a shorter entry, not no entry.",
+   "note": "Include the tool in both cases. You should keep an accurate inventory of AI across the bank, to the extent possible or practicable ({1}), and MAS says all AI use cases should be recorded on that footing ({2}). A meeting summary tool is low risk, but that affects how much you write about it and not whether you list it. MAS accepts that the level of detail will vary with the use and its risk ({3|para 6.15}). Set out in a written policy which details you record for each kind of tool.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 4.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=14",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 6.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=16",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 6.15",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A059",
+    "A060",
+    "A061"
+   ],
+   "support": [
+    {
+     "quote": "An FI should establish and maintain an accurate inventory of AI use cases, systems or models across",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "All AI use cases should be recorded in the AI inventory to the extent possible or practicable.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "The level of granularity and details to be collected will vary depending on",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-rating-06",
+   "pre": "An insurer is rating an AI agent that prepares supplier reports. Staff check every report. The agent has been set up so that it can open",
+   "a": "one folder of supplier invoices",
+   "b": "the payment system and all customer files",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "What an agent can reach may add to its risk, even when people check everything that it writes for them.",
+     "right": true
+    },
+    {
+     "text": "Reaching a payment system makes an agent high risk under MAS's rules, and one folder never does.",
+     "right": false,
+     "why_not": "MAS gives no automatic rating either way."
+    },
+    {
+     "text": "Only the agent with wide access belongs in the inventory, since the other is just a simple tool.",
+     "right": false,
+     "why_not": "Both are AI agents, and both belong in the inventory."
+    }
+   ],
+   "advice_a": "Record the access and guardrails in the inventory, and rate the use in the usual way. Review the rating if access grows.",
+   "advice_b": "Cut the access to what the task needs. If it stays, consider a higher rating, and record the systems and guardrails.",
+   "law": "Ratings should at least cover impact, complexity and reliance. MAS says a firm may wish to add an agent's access to tools and systems, since wider permissions may compound data risks. Security reviews should cover least-privilege access. Agent inventory entries may include tools, systems and guardrails.",
+   "takeaway": "Rate the agent by its keys as well as its job.",
+   "note": "Look at what the agent can reach as well as what it produces. If it opens only one folder of supplier invoices, rate it in the usual way and record that access. If it can open the payment system and all customer files, cut that back to what the task needs ({3|MAS AI Guidelines, para 5.22(a)}). MAS suggests you may treat access to tools and systems as an extra risk factor, because wider permissions may compound data risks ({1}). Your inventory may also record the systems an agent can reach and its guardrails ({2|MAS AI Guidelines, footnote 25}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 7.7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=21",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, footnote 25",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=15",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.22(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=26",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A067",
+    "A062",
+    "A117",
+    "A066"
+   ],
+   "support": [
+    {
+     "quote": "an FI may wish to consider the extent of access to tools and systems granted as an additional dimension",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "for AI agents, relevant attributes may include agent-specific identifiers, information on the tools and systems",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "third-party services, for secure design, environment segregation, and access controls based on the",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "The risk materiality assessment of an AI use case should consider various risk dimensions relevant to",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  }
+ ]
+}

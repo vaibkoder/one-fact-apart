@@ -1,0 +1,623 @@
+{
+ "topic": "incidents",
+ "title": "Incidents, vendors and directors",
+ "blurb": "Who must be told when something goes wrong, what a system vendor owes you, and when a director is exposed.",
+ "questions": [
+  {
+   "id": "health-incidents-01",
+   "pre": "In March 2027 a clinic finds that one of its nurses looked up a neighbour out of curiosity. Nobody outside the clinic saw anything. She used",
+   "a": "the clinic's own patient system",
+   "b": "her NEHR account",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPA requires notice in both cases, but Synapxe passes it on for NEHR cases.",
+     "right": false,
+     "why_not": "The PDPA does not require notice of a breach that stays within an organisation."
+    },
+    {
+     "text": "The PDPA leaves out breaches within an organisation, but the NEHR rules do not.",
+     "right": true
+    },
+    {
+     "text": "The clinic's own files are not personal data, while NEHR records are.",
+     "right": false,
+     "why_not": "Both are personal data. The difference lies in the rules on notification."
+    }
+   ],
+   "advice_a": "You need not notify the PDPC. Escalate it to management, deal with the nurse, and review who can open which files.",
+   "advice_b": "Notify Synapxe as soon as practicable, and take the same internal steps. The nurse may have committed an offence.",
+   "law": "In force now: under the PDPA, a breach only within an organisation is deemed not notifiable, but licensees must escalate privacy breaches to management. From 4 January 2027: a user must notify Synapxe of any unauthorised access to NEHR information as soon as practicable, with no exception for internal cases.",
+   "takeaway": "Internal snooping is not a PDPA notification. On the NEHR, it is reportable.",
+   "note": "Which system she used decides whether you must report outside. If it was your own patient system, the PDPA treats a breach that stays within your organisation as not notifiable ({1|PDPA s 26B(4)}), so you need not tell the PDPC. You must still have it escalated to management, because the licensing rules require that for a breach of a patient's privacy ({2|Healthcare Services (General) Regulations reg 45(1)}). If she used her NEHR account, you must also notify Synapxe as soon as practicable ({3|HIA Access Regulations reg 7(1)}), and she may have committed an offence ({4|Health Information Act s 38(1)}). The NEHR rules start on 4 January 2027. The others already apply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26B(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26B-#pr26B-",
+     "kind": "act"
+    },
+    {
+     "label": "Healthcare Services (General) Regulations 2021 reg 45(1)",
+     "url": "https://sso.agc.gov.sg/SL/HSA2020-S1035-2021?ProvIds=pr45-#pr45-",
+     "kind": "regulations"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 7(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H130",
+    "H118",
+    "H077",
+    "H039"
+   ],
+   "support": [
+    {
+     "quote": "a data breach that relates to the unauthorised access, collection, use, disclosure, copying or modification of personal data only within an organisation is deemed not to be a notifiable data breach.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "an incident of abuse or allegation of abuse, or of a breach of privacy, of any patient",
+     "from": "hcs_general_regs_extracts.txt"
+    },
+    {
+     "quote": "Where a user has reason to believe that any unauthorised access, collection, use, disclosure, copying or modification of accessible health information (called in this regulation an applicable data breach) has occurred, that user must notify a System Operator",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "must not access or collect accessible health information about any individual except for a specified purpose, or as otherwise required or permitted under this Act.",
+     "from": "hia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-incidents-02",
+   "pre": "In March 2027 a clinic is looking into unusual NEHR activity on a former employee's account. It",
+   "a": "has confirmed that he opened patients' records",
+   "b": "has good reason to think so, but has not confirmed it",
+   "post": ". Must it tell Synapxe now?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The duty begins when the clinic has reason to believe that it happened.",
+     "right": true
+    },
+    {
+     "text": "The duty begins at once in both cases, but only if 500 or more records are involved.",
+     "right": false,
+     "why_not": "That number comes from the PDPA. This duty has no minimum."
+    },
+    {
+     "text": "The duty begins only when patients have been identified and told of the breach.",
+     "right": false,
+     "why_not": "The clinic does not have to identify or tell patients first."
+    }
+   ],
+   "advice_a": "Yes. Notify Synapxe as soon as practicable with what you know so far, and carry on investigating.",
+   "advice_b": null,
+   "law": "From 4 January 2027: a user with reason to believe there has been unauthorised access to, or use or disclosure of, NEHR information must notify Synapxe as soon as practicable, with what it knows and believes then. Duties under other laws, such as assessing the breach under the PDPA, remain.",
+   "takeaway": "Reason to believe starts the clock. Proof can follow.",
+   "note": "Tell Synapxe now, even if you are still checking. The duty arises when you have reason to believe that there was unauthorised access, and you must then notify as soon as practicable ({1|HIA Access Regulations reg 7(1)}). You give what you know at that point, so an unfinished investigation is no reason to wait. There is no minimum number of patients. Assess it under the PDPA as well ({2|PDPA s 26C(2)}), because this notice does not replace others ({3|Access Regulations reg 7(4)(b)}). The duty in the regulations starts on 4 January 2027, and MOH's Directive already asks for the same report ({4|MOH NEHR Directive para 11(g)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 7(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 7(4)(b)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "MOH NEHR Directive 2026 para 11(g)",
+     "url": "https://isomer-user-content.by.gov.sg/377/2d3332ac-071d-42fd-82a9-5e60fcc3a624/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf#page=3",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "H077",
+    "H162",
+    "H078",
+    "H087"
+   ],
+   "support": [
+    {
+     "quote": "Where a user has reason to believe that any unauthorised access, collection, use, disclosure, copying or modification of accessible health information (called in this regulation an applicable data breach) has occurred, that user must notify a System Operator",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "under any other written law to notify any other person (including the Government or any public authority) of the occurrence of a data breach, or to provide any information relating to a data breach.",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "They report all unauthorised access and/or use of the NEHR to Synapxe as soon as they are made aware of such unauthorised access and/or use.",
+     "from": "moh_nehr_directive_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-incidents-03",
+   "pre": "A clinic emails a list of 40 named patients to the wrong company, which opens it. Beside each name, the list shows",
+   "a": "treatment for HIV",
+   "b": "only the time of a flu vaccination",
+   "post": ". Does the clinic have to notify anyone under the PDPA?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Forty people is over the limit for sensitive data, which is lower than for other data.",
+     "right": false,
+     "why_not": "There is one number, 500. Harm is a separate test."
+    },
+    {
+     "text": "HIV treatment is prescribed data, so a leak is deemed to cause significant harm.",
+     "right": true
+    },
+    {
+     "text": "All medical data is prescribed, but vaccinations are public health information.",
+     "right": false,
+     "why_not": "Only listed kinds of medical data are prescribed."
+    }
+   ],
+   "advice_a": "Yes. Tell the PDPC as soon as practicable, no later than 3 calendar days after the day you assess it as notifiable, and tell the patients unless an exception applies.",
+   "advice_b": "Probably not. Assess whether significant harm is likely, have the list deleted, and record your reasons. If harm is likely, notify.",
+   "law": "In force now: a breach is notifiable if it is likely to cause significant harm or affects 500 or more people. A leak of a full name, alias or identification number with prescribed data, such as treatment of HIV, is deemed to cause significant harm. Other data must be assessed on the facts.",
+   "takeaway": "The kind of data can matter more than the number.",
+   "note": "If the list shows HIV treatment, you have to notify. A leak of names with prescribed data ({1|Data Breach Regulations reg 3(1)(a)}), which includes HIV treatment ({2|Data Breach Regulations, Schedule, Part 1, para 18}), is deemed to cause significant harm. Tell the PDPC as soon as practicable and no later than 3 calendar days after the day you assess it as notifiable ({3|PDPA s 26D(1)}), and tell the patients unless an exception applies ({4|PDPA s 26D(2)}). If it shows only vaccination times, nothing is deemed and 40 people is well below 500 ({5|Data Breach Regulations reg 4}), so assess whether significant harm is likely and record your reasons. These rules already apply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Data Breach Regulations 2021 reg 3(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr3-#pr3-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Data Breach Regulations 2021, Schedule, Part 1, para 18",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=Sc-#Sc-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H138",
+    "H137",
+    "H133",
+    "H134",
+    "H139"
+   ],
+   "support": [
+    {
+     "quote": "the individual’s full name or alias or identification number, and any of the personal data or classes of personal data relating to the individual set out in Part 1 of the Schedule",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "Human Immunodeficiency Virus Infection; (c) schizophrenia or delusional disorder",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "the organisation must notify the Commission as soon as is practicable, but in any case no later than 3 calendar days after the day the organisation makes that assessment.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "the organisation must also notify each affected individual affected by a notifiable data breach mentioned in section 26B(1)(a) in any manner that is reasonable in the circumstances.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500.",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-incidents-04",
+   "pre": "A hospital assesses a patient data breach as notifiable under the PDPA. Its security team",
+   "a": "has already reported it to the Ministry of Health",
+   "b": "has told no one outside the hospital",
+   "post": ". Does it still have to notify the PDPC?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPA duty runs alongside any other report and is not met by it.",
+     "right": true
+    },
+    {
+     "text": "The Ministry's report replaces it, but only for hospitals and not for clinics.",
+     "right": false,
+     "why_not": "No kind of licensee is excused by a report to the Ministry."
+    },
+    {
+     "text": "The Ministry is a public agency, so telling it counts as telling the government.",
+     "right": false,
+     "why_not": "The PDPA requires notice to the PDPC itself."
+    }
+   ],
+   "advice_a": "Yes. Notify the PDPC as soon as practicable, no later than 3 calendar days after the day of assessment, and coordinate what you say to each authority.",
+   "advice_b": null,
+   "law": "In force now: the PDPA duty to notify the PDPC applies concurrently with duties under other written law to notify anyone else. MOH's November 2026 advisory asks licensees to assess whether an incident must be reported to the relevant authorities. The new Act's own reporting duty has no start date yet.",
+   "takeaway": "One incident can need several reports.",
+   "note": "You still have to notify the PDPC. The PDPA requires notice as soon as practicable and no later than 3 calendar days after the day you assess the breach as notifiable ({1|PDPA s 26D(1)}), and that duty applies alongside any duty to tell someone else ({2|PDPA s 26D(9)}). So a report to the Ministry, however prompt, does not count. MOH's own advisory tells licensees to assess what must be reported to each relevant authority ({3|MOH November 2026 advisory para 7}). Keep one table of who must be told and by when. These rules already apply. The new Act's own reporting duty has no start date yet.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26D(9)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH Security Advisory Nov 2026 para 7",
+     "url": "https://isomer-user-content.by.gov.sg/377/a23c55c0-3dce-4191-b29c-01714e3d23ca/Advisory%20on%20Cybersecurity%20and%20Data%20Security.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H133",
+    "H135",
+    "H108"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must notify the Commission as soon as is practicable, but in any case no later than 3 calendar days after the day the organisation makes that assessment.",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "apply concurrently with any obligation of the organisation under any other written law to notify any other person (including any public agency) of the occurrence of a data breach",
+     "from": "pdpa_current_extracts.txt"
+    },
+    {
+     "quote": "assess whether the incident needs to be reported to the relevant authorities in accordance with prevailing notification requirements",
+     "from": "moh_advisory_csds_nov2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-incidents-05",
+   "pre": "In March 2027 a clinic finds malware on one of its computers. There is no sign that anyone took patient data. The computer is",
+   "a": "connected to the NEHR",
+   "b": "not connected to the NEHR in any way",
+   "post": ". Must the clinic tell Synapxe?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The duty covers every clinic computer, but unconnected ones may be reported yearly.",
+     "right": false,
+     "why_not": "It covers systems connected to the NEHR. There is no yearly report."
+    },
+    {
+     "text": "Malware on a connected computer is always a data breach, but not on others.",
+     "right": false,
+     "why_not": "Connection alone does not make it a data breach, and this notice needs no loss of data."
+    },
+    {
+     "text": "The duty covers incidents on systems connected to the NEHR, even if no data is lost.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Notify Synapxe as soon as practicable, isolate the computer and assess whether anyone else must be told.",
+   "advice_b": "Not under this rule. Isolate and clean the computer, find out how the malware got in, and assess whether patient data was affected.",
+   "law": "From 4 January 2027: a user who has reason to believe that there has been a cybersecurity incident on a computer or system connected to the NEHR must notify Synapxe as soon as practicable. Loss of data is not required. Duties under other laws, such as assessing a breach under the PDPA, are separate.",
+   "takeaway": "For Synapxe, the connection matters, not the loss.",
+   "note": "Tell Synapxe if the infected computer is connected to the NEHR. The duty covers a cybersecurity incident on any system that is connected to it, and you must notify as soon as practicable ({1|HIA Access Regulations reg 6(1)}), even if no patient data seems missing. It is a separate duty from the one for unauthorised access to NEHR information ({2|Access Regulations reg 7(1)}). A computer with no connection to the NEHR falls outside it. Even then, check how the malware got in and whether patient data was affected, because you may have to assess a breach under the PDPA ({3|PDPA s 26C(2)}). The duties to Synapxe start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 6(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr6-#pr6-",
+     "kind": "regulations"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 7(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "H076",
+    "H077",
+    "H162"
+   ],
+   "support": [
+    {
+     "quote": "Where a user has reason to believe that a cybersecurity incident in respect of a computer or computer system that is interconnected with the national electronic records system",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "Where a user has reason to believe that any unauthorised access, collection, use, disclosure, copying or modification of accessible health information (called in this regulation an applicable data breach) has occurred, that user must notify a System Operator",
+     "from": "hia_access_regs_s960.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach.",
+     "from": "pdpa_current_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-incidents-06",
+   "pre": "In March 2027 a clinic decides to change its patient record system. The new system is connected to the NEHR. The current vendor stalls when asked to transfer the records to it. The current system is",
+   "a": "connected to the NEHR",
+   "b": "not connected to the NEHR",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act binds neither, but a connected vendor can be ordered to act by Synapxe.",
+     "right": false,
+     "why_not": "It binds connected vendors directly, and it is the Minister who may direct them."
+    },
+    {
+     "text": "The Act's transfer duty binds only vendors whose systems connect to the NEHR.",
+     "right": true
+    },
+    {
+     "text": "The Act binds every vendor of patient record systems, but gives connected ones longer.",
+     "right": false,
+     "why_not": "It binds only connected vendors, and there is no such grace period."
+    }
+   ],
+   "advice_a": "Put the request in writing and point to the Act. The vendor must transfer the records completely and in good time. If it does not, tell the Ministry.",
+   "advice_b": "Rely on your contract, and point to MOH's portability code as the standard MOH expects. Add a clear transfer clause to the new contract.",
+   "law": "From 4 January 2027: a vendor processing health information for a contributor or user, on a system connected to the NEHR, must transfer it on request to that client or another connected vendor, accurately, completely and in good time. Other vendors are not covered. MOH's portability code expects vendors to include migration clauses.",
+   "takeaway": "A connection to the NEHR gives you a statutory right to move.",
+   "note": "If the current system is connected to the NEHR, the Act binds the vendor directly ({1|Health Information Act, s 2, relevant HDI}). It must transfer the records when you ask ({2|the Act s 87(2)}), to you or to another connected vendor that you choose ({3|the Act s 87(1)}), and its practices must make the transfer accurate, complete and timely ({4|the Act s 87(3)}). If it still stalls, tell the Ministry, since the Minister can direct it ({5|the Act s 88(1)}). If the system is not connected, you depend on your contract. MOH's portability code expects vendors to include migration clauses ({6|MOH Data Portability Code para 5.2}), so use it as a benchmark. The Act's duty starts on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026, s 2, relevant HDI",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 87(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr87-#pr87-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 87(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr87-#pr87-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 87(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr87-#pr87-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 88(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr88-#pr88-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH Data Portability Code para 5.2",
+     "url": "https://isomer-user-content.by.gov.sg/377/c69772ea-3845-4d33-a6dd-f84002537c76/Code%20of%20Practice%20for%20Data%20Portability_%20Feb2026.pdf#page=7",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H068",
+    "H066",
+    "H158",
+    "H067",
+    "H153",
+    "H110"
+   ],
+   "support": [
+    {
+     "quote": "processes health information about individuals for the purposes of facilitating and organising the provision of any healthcare service or community health service; and (b) is interconnected with the national electronic records system",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "where the contributor or user requests that the relevant HDI transfer health information mentioned in section 86 to a person mentioned in subsection (1)(a) or (b), ensure that the health information is transferred",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "another relevant HDI designated by the contributor or user, as the case may be.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "the health information that is transferred is accurate and complete; and (b) the health information is transferred in a timely manner.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "The Minister may, by written notice, direct a relevant HDI of a contributor or user to take any one or more actions specified in subsection (2)",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "The Healthcare IT Vendor shall include clauses relating to Data Migration in each Contractual Agreement",
+     "from": "moh_portability_code_feb2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-incidents-07",
+   "pre": "A software vendor runs a patient record system connected to the NEHR. In March 2027 a clinic asks it to transfer the clinic's records to a rival that is also connected. Their contract says nothing about withholding records. The clinic",
+   "a": "has paid all its bills",
+   "b": "owes three months of fees",
+   "post": ". May the vendor hold the records back?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The vendor may hold back records only once a debt is over six months old.",
+     "right": false,
+     "why_not": "The age of the debt is irrelevant. The Act has no exception for unpaid fees."
+    },
+    {
+     "text": "The duty to transfer on request has no exception for unpaid fees.",
+     "right": true
+    },
+    {
+     "text": "The vendor may hold back recent records, but must hand over older ones at once.",
+     "right": false,
+     "why_not": "The transfer must be complete. There is no split by date."
+    }
+   ],
+   "advice_a": "No. Transfer the records completely and in good time, and pursue any unpaid fees separately.",
+   "advice_b": null,
+   "law": "From 4 January 2027: a vendor running a connected system must transfer health information when the clinic asks, to it or another connected vendor, accurately, completely and in good time. There is no exception for unpaid fees. MOH's portability code expects old and new vendors to cooperate despite contract breaches.",
+   "takeaway": "Patient records are not security for a debt.",
+   "note": "As the vendor, you must transfer the records, even if the clinic owes you money. From 4 January 2027 you have to do so when the clinic asks ({1|Health Information Act s 87(2)}), whether to the clinic itself or to another connected vendor ({2|the Act s 87(1)}), and your practices must ensure that this is accurate, complete and timely ({3|the Act s 87(3)}). The Act has no exception for unpaid fees. MOH's portability code points the same way and expects old and new vendors to help each other even where the clinic's contract has been breached ({4|MOH Data Portability Code para 5.5}). Pursue the unpaid fees separately.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 87(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr87-#pr87-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 87(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr87-#pr87-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 87(3)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr87-#pr87-",
+     "kind": "act"
+    },
+    {
+     "label": "MOH Data Portability Code para 5.5",
+     "url": "https://isomer-user-content.by.gov.sg/377/c69772ea-3845-4d33-a6dd-f84002537c76/Code%20of%20Practice%20for%20Data%20Portability_%20Feb2026.pdf#page=7",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "H066",
+    "H158",
+    "H067",
+    "H109"
+   ],
+   "support": [
+    {
+     "quote": "where the contributor or user requests that the relevant HDI transfer health information mentioned in section 86 to a person mentioned in subsection (1)(a) or (b), ensure that the health information is transferred",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "another relevant HDI designated by the contributor or user, as the case may be.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "the health information that is transferred is accurate and complete; and (b) the health information is transferred in a timely manner.",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "shall render such reasonable assistance and/or cooperation regardless of whether their respective Contractual Agreements with the Clients have been breached in any way.",
+     "from": "moh_portability_code_feb2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "health-incidents-08",
+   "pre": "From March 2027 a clinic company's staff repeatedly open NEHR records for hiring checks, and the company commits an offence. One director",
+   "a": "approved the practice",
+   "b": "read two audit reports describing it and did nothing",
+   "post": ". Is she personally at risk?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only the staff who opened the records are at risk, because the Act punishes access.",
+     "right": false,
+     "why_not": "The Act extends the company's offence to officers in certain cases."
+    },
+    {
+     "text": "A director who knew, or should have known, and took no reasonable steps is liable too.",
+     "right": true
+    },
+    {
+     "text": "Directors are at risk only if they personally held an NEHR account at the time.",
+     "right": false,
+     "why_not": "Holding an account has nothing to do with an officer's liability."
+    }
+   ],
+   "advice_a": "Yes. She should get her own legal advice, and the company should stop the practice, notify Synapxe and record what it has done.",
+   "advice_b": null,
+   "law": "From 4 January 2027: an officer is guilty of the company's offence if she consented to it, was knowingly concerned in it, or knew or ought reasonably to have known of it and failed to take all reasonable steps to prevent or stop it.",
+   "takeaway": "Reading the audit report and doing nothing is enough.",
+   "note": "She is at risk either way. If she approved the practice, she consented to the offence. If she read two audit reports and did nothing, she knew about it, and an officer who knew or ought reasonably to have known and failed to take all reasonable steps to stop it is guilty of the same offence as the company ({1|Health Information Act s 105(2)}). Opening records for hiring carries the heavier penalties ({2|the Act s 38(5)}), so this is serious. She should take her own advice. The company should stop the practice and notify Synapxe as soon as practicable ({3|HIA Access Regulations reg 7(1)}). These rules start on 4 January 2027.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Health Information Act 2026 s 105(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr105-#pr105-",
+     "kind": "act"
+    },
+    {
+     "label": "Health Information Act 2026 s 38(5)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/1-2026/Published/20260212?DocDate=20260212&ProvIds=pr38-#pr38-",
+     "kind": "act"
+    },
+    {
+     "label": "HIA Access Regulations 2026 (S 960) reg 7(1)",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S960-2026/Published/20261228?DocDate=20261228&ProvIds=pr7-#pr7-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "H073",
+    "H041",
+    "H077"
+   ],
+   "support": [
+    {
+     "quote": "knew or ought reasonably to have known that the offence by the corporation (or an offence of the same type) would be or is being committed, and failed to take all reasonable steps to prevent or stop the commission of that offence",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "by accessing or collecting accessible health information about any individual for an excluded purpose shall be guilty of an offence",
+     "from": "hia_2026.txt"
+    },
+    {
+     "quote": "Where a user has reason to believe that any unauthorised access, collection, use, disclosure, copying or modification of accessible health information (called in this regulation an applicable data breach) has occurred, that user must notify a System Operator",
+     "from": "hia_access_regs_s960.txt"
+    }
+   ]
+  }
+ ]
+}

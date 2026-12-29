@@ -1,0 +1,497 @@
+{
+ "topic": "banned",
+ "title": "Prohibited practices",
+ "blurb": "Uses that are already banned in the EU, and the facts that take a system in or out.",
+ "questions": [
+  {
+   "id": "euai-banned-01",
+   "pre": "A Singapore call-centre operator has a site in Lisbon. During calls, it wants AI to detect anger in the voices of",
+   "a": "its own agents",
+   "b": "the customers who call",
+   "post": ". Can it go ahead under the Act?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The ban covers reading emotions at work or in education, and customers are in neither place.",
+     "right": true
+    },
+    {
+     "text": "Customers agree to be recorded when they stay on the line, while employees cannot freely consent.",
+     "right": false,
+     "why_not": "Consent is not the test. The ban has exceptions only for medical or safety reasons."
+    },
+    {
+     "text": "A customer's voice is not biometric data, because the operator does not know who is calling.",
+     "right": false,
+     "why_not": "The Act treats reading emotions from a voice as emotion recognition for customers too."
+    }
+   ],
+   "advice_a": "No. Reading staff emotions from their voices is banned in the EU unless it is for medical or safety reasons. Turn the feature off for agents.",
+   "advice_b": "The ban does not stop it. Tell callers clearly at the start, make sure that agents' voices are not analysed, take EU data protection advice, and check how the high-risk rules that start on 2 December 2027 will apply.",
+   "law": "Article 5(1)(f), in force since 2 February 2025, bans AI that infers emotions in the workplace or in education, except for medical or safety reasons. The Commission's view is that customers are outside this ban. Article 50(3) requires notice to people exposed to emotion recognition.",
+   "takeaway": "The same software can be banned for staff and allowed for customers.",
+   "note": "Switch the feature off for your own agents. Using AI to read the emotions of people at work is banned in the EU, apart from medical or safety reasons ({1}). For customers, the European Commission's view is that this ban does not apply ({2|Commission Guidelines on prohibited practices, para 266}). You would still have to tell callers clearly, at the latest when the analysis begins, that the system is running ({3}). Keep your agents' voices out of it, and take EU data protection advice. Emotion recognition is also on the high-risk list ({4}), so check how those later rules will apply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 5(1)(f)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_5",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on prohibited AI practices (2025), para 266",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/112367#page=90",
+     "kind": "guidelines"
+    },
+    {
+     "label": "AI Act art 50(3) and (5)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_50",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act Annex III point 1(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#anx_III",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E042",
+    "E049",
+    "E082",
+    "E043",
+    "E044",
+    "E050",
+    "E130",
+    "E086",
+    "E126",
+    "E128"
+   ],
+   "support": [
+    {
+     "quote": "to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Emotion recognition systems used in a commercial context for addressing customers do not fall under the prohibition of Article 5(1)(f) AI Act",
+     "from": "guidelines_prohibited.txt"
+    },
+    {
+     "quote": "Deployers of an emotion recognition system or a biometric categorisation system shall inform the natural persons exposed thereto of the operation of the system",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "AI systems intended to be used for emotion recognition",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-banned-02",
+   "pre": "A Singapore retailer wants AI to judge from video interviews how anxious each person feels. The people to be interviewed for its Milan store are",
+   "a": "applicants for sales jobs",
+   "b": "its own staff seeking promotion",
+   "post": ". Can it use the tool?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any use of AI in an interview is banned in the EU, whatever the tool measures.",
+     "right": false,
+     "why_not": "Hiring tools are generally listed as high-risk, not banned. It is the reading of emotions that is banned."
+    },
+    {
+     "text": "Video interviews are recorded, and the Act forbids AI analysis of recorded people.",
+     "right": false,
+     "why_not": "The Act has no such rule. The ban concerns inferring emotions."
+    },
+    {
+     "text": "In the Commission's view, the ban on reading emotions at work also covers people being recruited.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Drop the feature for both groups. If the retailer wants AI help with interviews, use a tool that does not infer emotions, and take EU advice on the rules for hiring tools.",
+   "advice_b": null,
+   "law": "Article 5(1)(f) bans AI that infers emotions in the area of the workplace, except for medical or safety reasons. The Commission's guidelines, which are not binding, say that this should be understood to apply to candidates during selection and hiring.",
+   "takeaway": "The Commission reads the ban on emotion reading at work as covering applicants too.",
+   "note": "Do not use this tool in Milan, for applicants or for staff. AI that infers how people feel is banned in the workplace in the EU, unless it is there for medical or safety reasons ({1}). An applicant is not yet on your payroll, but the European Commission reads the ban as covering people during selection and hiring ({2|Commission Guidelines on prohibited practices, para 254}). The ban is already in force. If you want help with interviews, choose a tool that does not read emotions, and take EU advice on the separate rules for hiring tools.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 5(1)(f)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_5",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on prohibited AI practices (2025), para 254",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/112367#page=86",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E042",
+    "E046",
+    "E126",
+    "E061"
+   ],
+   "support": [
+    {
+     "quote": "to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "should also be understood to apply to candidates during the selection and hiring process",
+     "from": "guidelines_prohibited.txt"
+    },
+    {
+     "quote": "Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-banned-03",
+   "pre": "A Singapore logistics company runs trucks in Poland. It wants an AI camera in the cab that studies the driver's face for signs of",
+   "a": "burnout or depression",
+   "b": "drowsiness at the wheel",
+   "post": ". Is that allowed under the Act?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Road safety is a legal duty, and a legal duty overrides the bans in the Act.",
+     "right": false,
+     "why_not": "Safety is a narrow exception within the ban. A legal duty does not override the Act."
+    },
+    {
+     "text": "Drowsiness is a physical state, not an emotion, so the ban does not reach it.",
+     "right": true
+    },
+    {
+     "text": "Burnout is a health matter, and employers in the EU may never use AI on health data.",
+     "right": false,
+     "why_not": "The Act has no such rule. The problem is reading emotions at work."
+    }
+   ],
+   "advice_a": "No. The Commission treats this as banned emotion reading, outside the medical exception. Support drivers' wellbeing in other ways.",
+   "advice_b": "The ban does not stand in the way. Limit the tool to alertness, do not infer mood, and do not reuse the data to rate performance. Take EU advice on data protection and employment law.",
+   "law": "Article 5(1)(f) bans inferring emotions at work, except for medical or safety reasons. Recital 18 says that emotions do not include physical states such as pain or fatigue. The Commission's view is that detecting burnout or depression at work is not within the medical exception.",
+   "takeaway": "Fatigue is not an emotion. The Commission treats burnout detection at work as banned.",
+   "note": "You can consider a camera that detects drowsiness, but not one that looks for burnout or depression. The EU bans AI that infers the emotions of people at work ({1}). Fatigue is outside that ban, because the Act treats it as a physical state ({2}). The European Commission says that a system to detect burnout or depression at work stays banned, and that the medical exception does not save it ({3|Commission Guidelines on prohibited practices, para 257}). Limit the camera to alertness, and take EU data protection and employment advice before you fit it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 5(1)(f)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_5",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act recital 18",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#rct_18",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on prohibited AI practices (2025), para 257",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/112367#page=88",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E042",
+    "E045",
+    "E047",
+    "E048",
+    "E126"
+   ],
+   "support": [
+    {
+     "quote": "to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "It does not include physical states, such as pain or fatigue",
+     "from": "ai_act_oj_2024_1689.txt"
+    },
+    {
+     "quote": "an AI system intended to detect burnout or depression at the workplace or in education institutions would not be covered by the exception and would remain prohibited",
+     "from": "guidelines_prohibited.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-banned-04",
+   "pre": "A Singapore company sells an AI photo editor in the EU. Without controls, users could easily make realistic intimate images of real people who have not agreed. The company acts on reports of misuse. To prevent misuse, it relies on",
+   "a": "tested technical safeguards that reliably block such images",
+   "b": "a term in its conditions that forbids such images",
+   "post": ". Can it keep the product on sale there?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The ban looks at whether adequate safeguards reliably prevent the images, not at what users promise.",
+     "right": true
+    },
+    {
+     "text": "Users do not read conditions, and a term that nobody reads has no legal effect.",
+     "right": false,
+     "why_not": "Whether users are bound is not the test. The Act asks what reliably prevents the images."
+    },
+    {
+     "text": "Blocking the images shows that the company does not intend them, and only intended uses are banned.",
+     "right": false,
+     "why_not": "The ban also covers foreseeable results where adequate safeguards are missing."
+    }
+   ],
+   "advice_a": "Yes, on these facts. Keep testing the safeguards against foreseeable misuse, go on correcting misuse, and keep records. The Commission's guidance on this ban is still a draft, so take EU advice.",
+   "advice_b": "No. Withdraw the feature in the EU until safeguards reliably prevent these images. This has been a prohibited practice since 2 December 2026. Take EU advice now.",
+   "law": "From 2 December 2026, article 5(1)(ba) and (1a) ban selling AI that makes realistic intimate images of identifiable people without explicit consent. This applies if that is its purpose, or a reasonably foreseeable, reproducible result without significant technical modification, and adequate safeguards to reliably prevent it and correct misuse are missing.",
+   "takeaway": "A promise from users is not a safeguard. The system itself has to prevent it.",
+   "note": "If a clause in your conditions is all that prevents these images, take the feature off sale in the EU now. Since 2 December 2026, the EU bans AI systems that make realistic intimate images of identifiable people without their explicit consent ({1}). The ban also reaches a tool that was not built for this, if users can foreseeably get such results without significant technical changes, and there are no adequate safeguards to prevent them and correct misuse ({2}). If your controls reliably do both, you can keep selling. Keep the test records, and take EU advice, because official guidance is still a draft ({3|Commission page on prohibited practices}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 5(1)(ba)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_5",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 5(1a)(a)(ii)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_5",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission page on prohibited practices, draft addendum",
+     "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E052",
+    "E053",
+    "E055",
+    "E126",
+    "E054",
+    "E144"
+   ],
+   "support": [
+    {
+     "quote": "generates or manipulates realistic images, videos, audio or similar material of an identifiable natural person’s intimate parts",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "the system does not have reasonable and adequate technical safety measures and other safeguards to reliably prevent that generation or manipulation, taking into account reasonably foreseeable misuse, and to correct observed or reported misuse",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-banned-05",
+   "pre": "A Singapore security company wants its Madrid office to use a vendor's AI tool to build a face database, by collecting photos of people from the open internet without any targeting. The vendor's licence",
+   "a": "forbids this use",
+   "b": "permits this use",
+   "post": ". Can the Madrid office go ahead?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Photos on the internet belong to someone, and copyright law forbids collecting them in bulk.",
+     "right": false,
+     "why_not": "Copyright is a separate matter. The Act bans building the face database this way."
+    },
+    {
+     "text": "The ban applies to the company that uses the system, whatever its supplier's terms say.",
+     "right": true
+    },
+    {
+     "text": "The vendor commits the breach, and its customers share the vendor's liability.",
+     "right": false,
+     "why_not": "The user commits its own breach. The ban covers use as well as supply."
+    }
+   ],
+   "advice_a": "No. Building a face database by untargeted scraping is banned in the EU. Stop the project, and check whether any photos have been collected. Take EU advice before keeping, using or deleting them.",
+   "advice_b": null,
+   "law": "Article 5(1)(e), in force since 2 February 2025, bans the supply or use of AI systems that create or expand facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage. In an example about emotion recognition, the Commission says that a ban binds the user even if the supplier's terms exclude the use.",
+   "takeaway": "A licence cannot permit what the Act prohibits.",
+   "note": "Stop this project, even if the vendor's licence allows it. The EU bans the use of AI to build face recognition databases by untargeted scraping of photos from the internet ({1}). The ban covers the company that uses the tool as well as the company that sells it. The European Commission has made the same point about another ban: the user is caught whatever the supplier's terms say ({2|Commission Guidelines on prohibited practices, para 14}). So a permissive licence gives you no protection. Find out whether any photos have already been collected, and take EU advice on what to do with them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 5(1)(e)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_5",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on prohibited AI practices (2025), para 14",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/112367#page=10",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E154",
+    "E051",
+    "E126",
+    "E144"
+   ],
+   "support": [
+    {
+     "quote": "create or expand facial recognition databases through the untargeted scraping of facial images from the internet or CCTV footage",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "The prohibition applies to deployers regardless of whether the provider (the supplier of the system) has excluded such use in its contractual relationships with the deployer",
+     "from": "guidelines_prohibited.txt"
+    },
+    {
+     "quote": "Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-banned-06",
+   "pre": "The Irish subsidiary of a Singapore insurer uses AI to score motor policyholders over time. Drivers with the worst scores pay a higher premium. The scores are built from",
+   "a": "speeding and harsh braking recorded in the car",
+   "b": "drivers' posts and friendships on social media",
+   "post": ". Does the ban on social scoring stand in the way?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Drivers agreed to the device in the car, while nobody agrees to be scored on social media.",
+     "right": false,
+     "why_not": "Consent is not the test. The ban looks at the context of the data and at the treatment."
+    },
+    {
+     "text": "Social media posts are public, and an insurer in the EU may not base its prices on information that is public.",
+     "right": false,
+     "why_not": "The Act has no such rule. The question is whether the contexts are unrelated."
+    },
+    {
+     "text": "Driving behaviour relates to motor risk, while social media posts come from an unrelated part of life.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not on these facts, if the increase is proportionate to the risky driving. Write down why each factor is relevant, and check Irish insurance and data protection law.",
+   "advice_b": "Yes, treat it as banned. Take the social media data out of the scoring now, and take EU advice on premiums already charged.",
+   "law": "Article 5(1)(c) bans scoring people over time on social behaviour or personal characteristics if it leads to detrimental treatment in unrelated contexts, or treatment that is unjustified or disproportionate to the behaviour. The Commission's guidelines accept a proportionate premium increase based on driving data, and assess unrelated contexts case by case.",
+   "takeaway": "Price drivers on their driving, not on their social lives.",
+   "note": "Take social media data out of your motor pricing in Ireland. The EU bans scoring people over time on their social behaviour or personal traits if they are then treated worse in an unrelated context, or out of proportion to the behaviour ({1}). Posts and friendships have no apparent link to how someone drives. Speeding and harsh braking do. The European Commission accepts a premium increase based on driving data, if it is proportionate to the risky driving ({2|Commission Guidelines on prohibited practices, para 177}). Record why each factor matters to motor risk, and have Irish insurance and data protection law checked separately.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 5(1)(c)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_5",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commission Guidelines on prohibited AI practices (2025), para 177",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/112367#page=64",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "E056",
+    "E058",
+    "E163",
+    "E057",
+    "E059",
+    "E126"
+   ],
+   "support": [
+    {
+     "quote": "detrimental or unfavourable treatment of certain natural persons or groups of persons in social contexts that are unrelated to the contexts in which the data was originally generated or collected",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "detrimental or unfavourable treatment of certain natural persons or groups of persons that is unjustified or disproportionate to their social behaviour or its gravity",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "for the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour or known, inferred or predicted personal or personality characteristics",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "may be used to increase the premium of that policyholder due to the higher risk of an accident caused by that driving behaviour, provided the increase in the premium is proportionate to the risky behaviour of the driver",
+     "from": "guidelines_prohibited.txt"
+    },
+    {
+     "quote": "are generated or collected in social contexts unrelated to the one in which the scoring takes place",
+     "from": "guidelines_prohibited.txt"
+    }
+   ]
+  },
+  {
+   "id": "euai-banned-07",
+   "pre": "A Singapore hotel group owns a hotel in Vienna. Its AI cameras guess each guest's religion from the guest's face, so that the kitchen can plan menus. The hotel began using the system in",
+   "a": "June 2023",
+   "b": "June 2025",
+   "post": ". Can it carry on?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The relief for older systems does not apply to the banned practices.",
+     "right": true
+    },
+    {
+     "text": "Older systems had until 2 December 2026 to comply with this ban, and that date has passed.",
+     "right": false,
+     "why_not": "This ban has applied to old and new systems since 2 February 2025. The December date concerns other rules."
+    },
+    {
+     "text": "Any system that uses cameras in a hotel is banned, whenever it was installed.",
+     "right": false,
+     "why_not": "The Act does not ban cameras as such. It bans using faces to infer religion."
+    }
+   ],
+   "advice_a": "No. Switch the feature off now. Sorting individual guests by religion from their faces is banned, and there is no exception for systems bought earlier. Ask guests about their food instead, and take EU advice.",
+   "advice_b": null,
+   "law": "Article 5(1)(g) bans systems that categorise individuals by their biometric data to infer matters such as religious beliefs. It has applied since 2 February 2025. The relief for existing systems in article 111(2) covers high-risk systems and is without prejudice to article 5.",
+   "takeaway": "Old systems get no grace period for banned uses.",
+   "note": "Switch this feature off today, whenever the cameras were installed. The EU bans AI that sorts individuals by their faces to infer their religion ({1}). That ban has applied since 2 February 2025 ({2}). The Act does give some relief to older systems, but only for high-risk ones, and it says that this does not affect the bans ({3}). Buying the system in 2023 therefore gives you no protection. Ask guests what they would like to eat instead. Take EU advice on the period in which the system has been running.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AI Act art 5(1)(g)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_5",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 113(a)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_113",
+     "kind": "regulations"
+    },
+    {
+     "label": "AI Act art 111(2)",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng#art_111",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "E155",
+    "E126",
+    "E131",
+    "E130",
+    "E144"
+   ],
+   "support": [
+    {
+     "quote": "based on their biometric data to deduce or infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026",
+     "from": "ai_act_consolidated.txt"
+    },
+    {
+     "quote": "Without prejudice to the application of Article 5 as referred to in Article 113, third paragraph, point (a)",
+     "from": "ai_act_consolidated.txt"
+    }
+   ]
+  }
+ ]
+}

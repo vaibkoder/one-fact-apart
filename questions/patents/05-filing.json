@@ -1,0 +1,481 @@
+{
+ "topic": "filing",
+ "title": "Filing abroad and keeping the patent alive",
+ "blurb": "Security clearance, priority, examination, renewal and restoration.",
+ "questions": [
+  {
+   "id": "patents-filing-01",
+   "pre": "An engineer living in Singapore has invented a new drone battery. She wants to file her first patent application in India next week. She has filed nothing in Singapore. She is",
+   "a": "a Singapore citizen",
+   "b": "an Indian citizen on a work pass",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Any invention made in Singapore needs clearance, whoever files it and wherever that person lives.",
+     "right": false,
+     "why_not": "The rule is about the residence of the person who files, not where the invention was made."
+    },
+    {
+     "text": "Clearance is needed for drones because they have military uses.",
+     "right": false,
+     "why_not": "The rule covers any invention. It is not limited to military subjects."
+    },
+    {
+     "text": "The rule covers everyone resident here, including people living in Singapore on a valid pass.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell her not to file yet. She must first get written clearance from IPOS, which says it replies within 3 to 5 working days.",
+   "advice_b": null,
+   "law": "A person resident in Singapore must not file a patent application abroad without written authority, unless an application for the same invention was filed here at least two months earlier and no directions stand. A person living here on a valid pass counts as resident. Breach is an offence.",
+   "takeaway": "The clearance rule follows residence, not nationality.",
+   "note": "Get clearance from IPOS before you file in India, whatever passport you hold. A person resident in Singapore may not file a patent application abroad without written authority, unless the same invention was filed here at least two months before and no secrecy directions stand ({1|Patents Act s 34(1)}). Someone living here on a work pass counts as resident ({2|s 34(4)(c)}). Filing without clearance is an offence, with a fine of up to $5,000, up to two years in prison, or both ({3|s 34(3)}). IPOS says that it replies within 3 to 5 working days ({4|IPOS, National Security Clearance page}), so you may still be able to file next week.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 34(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 34(4)(c)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 34(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    },
+    {
+     "label": "IPOS, National Security Clearance page, How to make a National Security Clearance Request",
+     "url": "https://www.ipos.gov.sg/about-ip/patents/how-to-register-overview/national-security-clearance/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V066",
+    "V069",
+    "V067",
+    "V071",
+    "V065"
+   ],
+   "support": [
+    {
+     "quote": "no person resident in Singapore may, without written authority granted by the Registrar, file or cause to be filed outside Singapore an application for a patent for an invention",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "includes a person who, at the material time, is residing in Singapore by virtue of a valid pass lawfully issued to the person under the Immigration Act 1959",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "shall be liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 2 years or to both.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "Upon receipt of your application, IPOS will respond within 3-5 working days.",
+     "from": "ipos_national_security_clearance.txt"
+    },
+    {
+     "quote": "an application for a patent for the same invention has been filed in the Registry at least 2 months before the application outside Singapore; and",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-filing-02",
+   "pre": "A Singapore company has filed a patent application here, and no secrecy directions have been given. It wants to file for the same invention in the United States, and it has not asked IPOS for clearance. The Singapore filing was made",
+   "a": "three weeks ago",
+   "b": "three months ago",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Singapore application must be at least two months old first.",
+     "right": true
+    },
+    {
+     "text": "Priority can be claimed only from an application that is at least two months old.",
+     "right": false,
+     "why_not": "There is no minimum age for a priority claim. The two months come from the rule on filing abroad."
+    },
+    {
+     "text": "An application may be filed abroad only after the Singapore application has been published.",
+     "right": false,
+     "why_not": "Publication is not the test. The Act looks at the filing date and at any directions."
+    }
+   ],
+   "advice_a": "Tell it to wait until two months have passed since the Singapore filing, or to get written clearance first. Filing before then without clearance would be an offence.",
+   "advice_b": "Tell it to file. Confirm that there are still no directions, and ask a United States adviser about the deadline there for claiming priority.",
+   "law": "A person resident in Singapore may file abroad without written authority only if an application for the same invention was filed here at least two months earlier and no directions stand. Filing in breach is an offence.",
+   "takeaway": "Two months after filing here, you may file abroad without clearance.",
+   "note": "You may file abroad without clearance only if you filed for the same invention here at least two months earlier and no directions stand ({1|Patents Act s 34(1)}). After three weeks you are too early, and filing without clearance would be an offence ({2|s 34(3)}). IPOS's web page asks for clearance where an application is first filed overseas ({3|IPOS, National Security Clearance page}), but that is not the whole rule, because the Act adds the two months. After three months you may go ahead, if there are still no directions. Ask a United States adviser about the deadline there for claiming priority.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 34(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 34(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    },
+    {
+     "label": "IPOS, National Security Clearance page, National Security Clearance",
+     "url": "https://www.ipos.gov.sg/about-ip/patents/how-to-register-overview/national-security-clearance/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V065",
+    "V067",
+    "V070"
+   ],
+   "support": [
+    {
+     "quote": "an application for a patent for the same invention has been filed in the Registry at least 2 months before the application outside Singapore; and",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "shall be liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 2 years or to both.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "A national security clearance is required if the application is first-filed overseas",
+     "from": "ipos_national_security_clearance.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-filing-03",
+   "pre": "A Singapore company wants to protect a new hinge in China only. It has filed nothing here and has no clearance from IPOS. Its first filing in China would be for",
+   "a": "an invention patent",
+   "b": "a utility model",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A utility model is granted without a full examination, so only Singapore can check it.",
+     "right": false,
+     "why_not": "How an office abroad examines is irrelevant. The Act covers any protection for an invention."
+    },
+    {
+     "text": "The clearance rule covers any application to protect an invention, whether or not it is called a patent.",
+     "right": true
+    },
+    {
+     "text": "China will not accept a filing from a Singapore company unless IPOS has cleared it.",
+     "right": false,
+     "why_not": "The rule comes from Singapore's Act and binds the person filing. It does not rest on Chinese law."
+    }
+   ],
+   "advice_a": "Tell it to get written clearance from IPOS before filing in China.",
+   "advice_b": null,
+   "law": "A person resident in Singapore must not file abroad without written authority, unless the same invention was filed here at least two months earlier and no directions stand. The rule covers an application for a patent and an application for other protection for an invention.",
+   "takeaway": "Clearance covers utility models too, not only patents.",
+   "note": "Ask IPOS for clearance before you file in China, even if you want only a utility model. A person resident in Singapore may not file a patent application abroad without written authority, unless the same invention was filed here at least two months earlier and no secrecy directions stand ({1|Patents Act s 34(1)}). For this purpose a patent application includes an application for other protection for an invention ({2|s 34(4)(a)}), and a utility model is that kind of protection. A small product and a cheaper form of protection make no difference. IPOS says that it replies within 3 to 5 working days ({3|IPOS, National Security Clearance page}), so the delay should be short.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 34(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 34(4)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr34-#pr34-",
+     "kind": "act"
+    },
+    {
+     "label": "IPOS, National Security Clearance page, How to make a National Security Clearance Request",
+     "url": "https://www.ipos.gov.sg/about-ip/patents/how-to-register-overview/national-security-clearance/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "V066",
+    "V068",
+    "V071",
+    "V065"
+   ],
+   "support": [
+    {
+     "quote": "no person resident in Singapore may, without written authority granted by the Registrar, file or cause to be filed outside Singapore an application for a patent for an invention",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "any reference to an application for a patent includes a reference to an application for other protection for an invention;",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "Upon receipt of your application, IPOS will respond within 3-5 working days.",
+     "from": "ipos_national_security_clearance.txt"
+    },
+    {
+     "quote": "an application for a patent for the same invention has been filed in the Registry at least 2 months before the application outside Singapore; and",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-filing-04",
+   "pre": "A company made its first patent filing in Malaysia. To claim priority it should have filed in Singapore within 12 months, but it is five weeks late. The delay was",
+   "a": "a deliberate decision to save money, now regretted",
+   "b": "caused by a wrong date in its diary",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A late claim always needs proof of due care, which a decision to save money cannot show.",
+     "right": false,
+     "why_not": "Due care is only one route. A failure that was unintentional is enough without it."
+    },
+    {
+     "text": "The delay must be unintentional or have happened in spite of due care.",
+     "right": true
+    },
+    {
+     "text": "A late claim is open only to a company that did not know about the 12-month period.",
+     "right": false,
+     "why_not": "Ignorance is not the test. The failure must be unintentional or have happened in spite of due care."
+    }
+   ],
+   "advice_a": "Tell it that a late priority claim is likely to be refused. It may still file here without one, but should first check what has been made public, by whom and when.",
+   "advice_b": "File now, with a request for a late priority claim that gives the reason. The request must be made within two months after the 12 months ended.",
+   "law": "The Registrar must grant a late priority request only if the failure to file in time was unintentional, or happened in spite of due care. It must be made within two months after the 12 months ended. For a direct Singapore filing, no request for early publication may stand.",
+   "takeaway": "A slip can be rescued for two months. A choice cannot.",
+   "note": "The reason for the delay decides this. A wrong date in your diary should show that the failure was unintentional, so ask for a late priority claim ({1|Patents Act s 17(6)}). You have only two months after the 12 months ended ({2|Patents Rules r 9A(1)}), so file now and explain. Do not ask for early publication as well ({3|r 9A(3)}). If you chose not to file to save money, expect a refusal. You may still file here without priority, but check what has been made public. Your own disclosures in the last 12 months can be disregarded ({4|s 14(4)}), but not everything is.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 17(6)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Rules r 9A(1)",
+     "url": "https://sso.agc.gov.sg/SL/PA1994-R1?ProvIds=pr9A-#pr9A-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Patents Rules r 9A(3)",
+     "url": "https://sso.agc.gov.sg/SL/PA1994-R1?ProvIds=pr9A-#pr9A-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Patents Act 1994 s 14(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V073",
+    "V074",
+    "V075",
+    "V006",
+    "V072",
+    "V004",
+    "V008"
+   ],
+   "support": [
+    {
+     "quote": "occurred in spite of due care required by the circumstances having been taken; or",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "The period prescribed for the purposes of section 17(3)(b) shall be 2 months.",
+     "from": "patents_rules.txt"
+    },
+    {
+     "quote": "the applicant has not made any request under section 27(2) to publish the application in suit during the period prescribed for the purposes of section 27; or",
+     "from": "patents_rules.txt"
+    },
+    {
+     "quote": "if occurring later than the beginning of the period of 12 months immediately preceding the date of filing the application for the patent",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the period of 12 months immediately following the date of filing of the specified earlier relevant application",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "been made available to the public (whether in Singapore or elsewhere) by written or oral description, by use or in any other way.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the disclosure was made to the public by the inventor, or by a person who obtained the matter directly or indirectly from the inventor, in any circumstances not described in paragraphs (a) to (d).",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-filing-05",
+   "pre": "A company's Singapore patent lapsed when a renewal fee was missed by mistake. It was restored 14 months later. During the gap a rival, acting in good faith, began to sell the patented product",
+   "a": "three months after the fee was due",
+   "b": "ten months after the fee was due",
+   "post": ", before any notice about restoration.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A rival who began in good faith is protected only if the time for late renewal had already ended.",
+     "right": true
+    },
+    {
+     "text": "A rival must have waited at least six months to be treated as acting in good faith.",
+     "right": false,
+     "why_not": "Good faith is a separate condition. The dividing line is whether late renewal was still possible."
+    },
+    {
+     "text": "The reminder that IPOS sends about an unpaid fee protects the owner for a few months, but not for the whole gap.",
+     "right": false,
+     "why_not": "The reminder does not set the line. The end of the time for late renewal does."
+    }
+   ],
+   "advice_a": "Tell it that the rival's sales are infringing, including those made during the gap, because the patent could still have been renewed when they began.",
+   "advice_b": "Tell it that the rival may continue. It began in good faith after the time for late renewal had ended and before notice of the restoration application was published.",
+   "law": "A renewal fee may be paid late within six months. After restoration, acts done while late renewal was still possible, and repetitions of them, are treated as infringement. A person who began in good faith after that, and before notice of the application for restoration was published, may continue.",
+   "takeaway": "Six months after the due date, a lapse starts to protect others.",
+   "note": "When the rival began decides this. A renewal fee can be paid up to six months late ({1|Patents Rules r 51(3A)}). If the rival began three months after the due date, late renewal was still possible, so its sales count as infringement now that the patent has been restored ({2|Patents Act s 39(9)}). If it began ten months after the due date, in good faith and before notice of your application was published, it may continue in spite of the restoration ({3|s 39(10)}). You cannot undo that, so watch your renewal dates closely.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Rules r 51(3A)",
+     "url": "https://sso.agc.gov.sg/SL/PA1994-R1?ProvIds=pr51-#pr51-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Patents Act 1994 s 39(9)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 39(10)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V084",
+    "V088",
+    "V090",
+    "V085",
+    "V089"
+   ],
+   "support": [
+    {
+     "quote": "For the purposes of section 36(3), the prescribed period is 6 months.",
+     "from": "patents_rules.txt"
+    },
+    {
+     "quote": "if done at a time when it was possible for the patent to be renewed under section 36(3); or",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the person has the right to continue to do the act or (as the case may be) to do the act, despite the restoration of the patent.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the renewal fee and any prescribed additional fee are paid, the patent is treated for the purposes of this Act as if it had never expired",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "if it was a continuation or repetition of an earlier infringing act.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-filing-06",
+   "pre": "A company filed a patent application in Singapore in 2024, with no priority claim. It has not asked for examination here. Its United States application for the same invention is",
+   "a": "still pending",
+   "b": "already granted",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The 36 months run from the first filing anywhere, whether or not priority is claimed from it.",
+     "right": false,
+     "why_not": "They run from the declared priority date or, if none, from the Singapore filing date."
+    },
+    {
+     "text": "IPOS examines every application automatically, so a foreign result is not relevant.",
+     "right": false,
+     "why_not": "It does not. The applicant must file the request in time."
+    },
+    {
+     "text": "A foreign grant does not replace examination in Singapore.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it to file a request for examination in Singapore within 36 months of its filing date. A foreign grant does not take the place of that request.",
+   "advice_b": null,
+   "law": "An applicant must file a request for examination, or for search and examination, within 36 months of the declared priority date or, if none, the filing date. Supplementary examination, which relied on a foreign examination, is not open to an application filed on or after 1 January 2020.",
+   "takeaway": "Ask for examination here, even with a foreign patent in hand.",
+   "note": "Put the 36-month deadline in your diary now, whatever happens in the United States. You must ask for examination in Singapore ({1|Patents Act s 29(1)}), and the time runs for 36 months from your filing date here, because you claimed no priority ({2|Patents Rules r 43(1)}). Supplementary examination, which relied on a foreign examination, is closed to applications filed on or after 1 January 2020 ({3|s 29(12)}; {4|r 43(4)}). A foreign search result may still help if the two applications are linked by priority, but you must still file a request here. If you miss the deadline, the application is treated as abandoned ({5|s 29(13)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 29(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Rules r 43(1)",
+     "url": "https://sso.agc.gov.sg/SL/PA1994-R1?ProvIds=pr43-#pr43-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Patents Act 1994 s 29(12)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Rules r 43(4)",
+     "url": "https://sso.agc.gov.sg/SL/PA1994-R1?ProvIds=pr43-#pr43-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Patents Act 1994 s 29(13)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V077",
+    "V080",
+    "V081",
+    "V082",
+    "V079",
+    "V078"
+   ],
+   "support": [
+    {
+     "quote": "must comply with one of the following paragraphs within the period prescribed for that paragraph:",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the date of filing of the application in suit is before the prescribed date.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "The prescribed date mentioned in section 29(12)(a) and (b) is 1 January 2020.",
+     "from": "patents_rules.txt"
+    },
+    {
+     "quote": "file a request in the prescribed form for an examination report and (except in prescribed circumstances) the prescribed documents, where the applicant relies on the final results of",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  }
+ ]
+}

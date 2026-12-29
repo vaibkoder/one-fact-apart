@@ -1,0 +1,536 @@
+{
+ "topic": "epay",
+ "title": "Authorised or not: transfers, wallets and cards",
+ "blurb": "Losses outside the framework: the E-Payments User Protection Guidelines and card terms.",
+ "questions": [
+  {
+   "id": "scams-epay-01",
+   "pre": "A bank customer lost S$40,000 to",
+   "a": "malware that sent the money without her knowledge",
+   "b": "a fake investment fund, to which she sent the money herself",
+   "post": ". She wants a refund. The bank asks how to assess the claim under MAS's E-Payments User Protection Guidelines.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Losses on investments are for the police alone, and a bank should not examine them.",
+     "right": false,
+     "why_not": "The point is that she meant to pay. The bank should still handle her claim fairly."
+    },
+    {
+     "text": "Malware shows a weakness in the bank's own app, so the bank always bears such losses.",
+     "right": false,
+     "why_not": "The result turns on whether the bank met its duties and whether she was reckless. Malware alone settles nothing."
+    },
+    {
+     "text": "A payment she knew about and intended counts as authorised, even if a lie led to it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Treat it as unauthorised. Check whether the bank met its duties, and whether she was reckless, for example by keeping an unverified app.",
+   "advice_b": "Treat it as authorised. The guidelines leave the loss with her. Still handle her claim fairly and explain her other options.",
+   "law": "An unauthorised transaction is one made without the user's knowledge and consent. A payment the user knew of and intended is authorised even if a scam caused it, and the account holder is liable for it up to any agreed limit.",
+   "takeaway": "Ask first whether she meant to make the payment.",
+   "note": "If malware moved the money without her knowledge, treat the payment as unauthorised under the E-Payments User Protection Guidelines ({1|EUPG para 2.1}). Then check your own duties, and whether her recklessness was the main cause ({2|EUPG para 5.2}). If she sent the money herself, the payment is authorised, even though the fund was fake. The Guidelines give investment scams as an example ({3|EUPG para 2.1, footnote 4}), and leave the loss with her up to any agreed limit ({4|EUPG para 5.3}). MAS told Parliament in September 2026 that the Shared Responsibility Framework is not suitable for transfers victims make themselves ({5|MAS reply, 10 September 2026}). Still treat her claim fairly.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 5.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=26",
+     "kind": "guidelines"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 2.1, footnote 4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 5.3",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=27",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS reply to Parliament, 10 September 2026 (self-effected transfers)",
+     "url": "https://www.mas.gov.sg/news/parliamentary-replies/2026/oral-reply-to-parliamentary-question-on-adapting-shared-responsibility-to-authorised-transfer-scams",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "L034",
+    "L035",
+    "L036",
+    "L037",
+    "L038",
+    "L043",
+    "L046"
+   ],
+   "support": [
+    {
+     "quote": "transaction initiated by any person without the actual or imputed knowledge and implied or express consent of an account user",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "unauthorised transaction where any account user’s recklessness20 was the primary cause of the loss",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "The account user knew of and intended to make the payment transaction, notwithstanding that the transaction could have arisen as a result of falling victim to a scam",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "is liable for all authorised transactions up to any applicable transaction limit or daily payment limit",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "It is not suitable for scams involving self-effected transfers.",
+     "from": "mas_pq_srf_sep2026.txt"
+    },
+    {
+     "quote": "retaining sideloaded apps which are unverified or request device permissions that are unrelated to their intended functionalities",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "Section 5, the responsible FI should resolve such a claim in a fair and reasonable manner",
+     "from": "eupg_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-epay-02",
+   "pre": "A retiree is persuaded by telephone to send S$60,000 from her own banking app. She believes that it is going to",
+   "a": "a fund that promises high returns",
+   "b": "a police account for safekeeping",
+   "post": ". Her bank asks whether MAS's guidelines expect it to bear the loss.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "She knew of the payment and meant to make it, whatever story persuaded her.",
+     "right": true
+    },
+    {
+     "text": "Persuasion by telephone leaves a payment authorised, while persuasion by message would not.",
+     "right": false,
+     "why_not": "The channel does not decide it. A payment she knew of and intended is authorised however she was contacted."
+    },
+    {
+     "text": "Any payment within the customer's own transfer limit is authorised, whoever makes it.",
+     "right": false,
+     "why_not": "An agreed limit caps her liability. It does not turn someone else's payment into hers."
+    }
+   ],
+   "advice_a": "No. The guidelines treat the payment as authorised. Still review it fairly, look at any warning signs the bank saw, and tell her where else she can take the complaint.",
+   "advice_b": null,
+   "law": "A payment the user knew of and intended is not an unauthorised transaction, even if a scam caused it. The guidelines list investment scams and official impersonation scams as examples. They do not decide a claim in court.",
+   "takeaway": "The story she was told does not make the payment unauthorised.",
+   "note": "No, MAS's guidelines do not expect you to bear this loss, whichever story she was told. She knew of the payment and meant to make it. The E-Payments User Protection Guidelines treat that as authorised even where a scam caused it, and name investment and official impersonation scams together ({1|EUPG para 2.1, footnote 4}). The Shared Responsibility Framework does not cover transfers victims make themselves either ({2|MAS reply, 10 September 2026}). Your work does not end there. MAS expects you to treat victims fairly, and she may still sue in court ({3|MAS and IMDA response paper para 1.2}), so review what your staff and systems saw.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 2.1, footnote 4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=7",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS reply to Parliament, 10 September 2026 (self-effected transfers)",
+     "url": "https://www.mas.gov.sg/news/parliamentary-replies/2026/oral-reply-to-parliamentary-question-on-adapting-shared-responsibility-to-authorised-transfer-scams",
+     "kind": "other"
+    },
+    {
+     "label": "MAS and IMDA response to feedback on the Shared Responsibility Framework (October 2024) para 1.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/srf/mas-imda-response-to-consultation-on-shared-responsibility-framework.pdf#page=3",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "L035",
+    "L036",
+    "L043",
+    "L046",
+    "L126"
+   ],
+   "support": [
+    {
+     "quote": "The account user knew of and intended to make the payment transaction, notwithstanding that the transaction could have arisen as a result of falling victim to a scam",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "It is not suitable for scams involving self-effected transfers.",
+     "from": "mas_pq_srf_sep2026.txt"
+    },
+    {
+     "quote": "Scam victims can also pursue civil claims against the relevant entities through the courts.",
+     "from": "srf_response_2024.txt"
+    },
+    {
+     "quote": "is liable for all authorised transactions up to any applicable transaction limit or daily payment limit",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "Section 5, the responsible FI should resolve such a claim in a fair and reasonable manner",
+     "from": "eupg_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-epay-03",
+   "pre": "Hackers moved S$14,000 out of a florist's business account without the owner's knowledge. She runs the business as",
+   "a": "a sole proprietor",
+   "b": "a private limited company that she alone owns",
+   "post": ". She asks whether MAS's E-Payments User Protection Guidelines help her claim against the bank.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A company is a separate legal person, so its account cannot be a payment account at all.",
+     "right": false,
+     "why_not": "A company's account can be a payment account. It is not a protected one, because of who holds it."
+    },
+    {
+     "text": "A company must claim on its insurance first, while a sole proprietor may go straight to the bank.",
+     "right": false,
+     "why_not": "The guidelines say nothing about claiming on insurance first. They look at who holds the account."
+    },
+    {
+     "text": "The guidelines protect accounts held by individuals and sole proprietors, but not by companies.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Report it to the bank at once, answer its questions, and ask for its decision within the stated investigation time.",
+   "advice_b": "No. Report it to the bank at once, and base the claim on the account terms and the bank's duties to act on the company's instructions and with reasonable care.",
+   "law": "A protected account under the guidelines is held only by individuals or sole proprietors. A sole proprietor is a business owned by an individual who is personally liable for its debts. A company is neither.",
+   "takeaway": "Check whose name is on the account.",
+   "note": "If you trade as a sole proprietor, the E-Payments User Protection Guidelines help you. They cover accounts held by individuals or sole proprietors ({1|EUPG para 2.1}), meaning a business whose owner is personally liable for its debts ({1|EUPG para 2.1, definition of sole proprietor}). Ask for a decision within 21 business days, or 45 if the case is complex ({2|EUPG para 4.26}). If the account belongs to your company, the guidelines do not apply, even though you own every share. Your claim then rests on the account terms, and on the bank's duties to follow its customer's instructions and to take reasonable care ({3|Hsu v OCBC [23]}). Report the loss at once in either case.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 2.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 4.26",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=24",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Hsu Ann Mei Amy v Oversea-Chinese Banking Corp Ltd [2011] SGCA 3 [23]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_3",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L032",
+    "L033",
+    "L044",
+    "L148"
+   ],
+   "support": [
+    {
+     "quote": "is held in the name of one or more persons, all of whom are either individuals or sole proprietors",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "any business owned by an individual where the owner is personally liable for debts and losses of the business",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "should complete an investigation of any relevant claim within 21 business days for straightforward cases or 45 business days for complex cases",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "It is trite law that a bank has a duty to comply with the customer’s mandate.",
+     "from": "case_2011_SGCA_3.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-epay-04",
+   "pre": "A cardholder was tricked into giving a one-time password to a fake website, and a scammer added his card to a phone wallet. Twelve days later, S$3,400 was charged. In between, the bank had sent him",
+   "a": "no alert about the phone wallet",
+   "b": "four clear alerts, which he ignored",
+   "post": ". His card terms cap his loss at S$100 unless he was grossly negligent. He asks what he should pay.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Ignoring repeated clear alerts can be gross negligence, while falling for a fake website need not be.",
+     "right": true
+    },
+    {
+     "text": "Giving away a one-time password always removes the cap, unless the bank forgot to send an alert.",
+     "right": false,
+     "why_not": "The tribunal refused to treat falling for phishing as gross negligence in every case."
+    },
+    {
+     "text": "The cap protects only a cardholder who never received an alert about his card.",
+     "right": false,
+     "why_not": "The cap turns on fraud, gross negligence and late reporting, not simply on whether an alert was sent."
+    }
+   ],
+   "advice_a": "Dispute the charges and offer no more than S$100. Explain how you were deceived, and report the card at once if you have not done so.",
+   "advice_b": "Expect to bear the whole sum. A tribunal has held that ignoring clear alerts for days was gross negligence.",
+   "law": "Under the banks' card code and typical card terms, loss before notice is capped at S$100 unless the cardholder was fraudulent, grossly negligent or late in reporting a lost card. Phishing alone is not always gross negligence. The tribunal's decision does not bind other courts.",
+   "takeaway": "Falling for phishing need not be gross negligence. Ignoring clear alerts can be.",
+   "note": "If the bank sent you no alert, dispute the charges and offer no more than S$100. A Small Claims Tribunal has said that giving a one-time password to a phishing website is not gross negligence in every case ({1|JGX v JGZ [2026] SGSCT 11 at [30]}), and the banks' card code caps your loss unless you were grossly negligent ({2|JGX v JGZ [24]}). If you ignored four clear alerts, expect to bear all of it. The same tribunal held that a cardholder who did so for days was grossly negligent ({3|JGX v JGZ [42]}). That decision does not bind other courts, but it is close to your facts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "JGX v JGZ [2026] SGSCT 11 [30]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGSCT_11",
+     "kind": "case"
+    },
+    {
+     "label": "JGX v JGZ [2026] SGSCT 11 [24]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGSCT_11",
+     "kind": "case"
+    },
+    {
+     "label": "JGX v JGZ [2026] SGSCT 11 [42]",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGSCT_11",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L049",
+    "L050",
+    "L051"
+   ],
+   "support": [
+    {
+     "quote": "did not consider that the mere disclosure of credit card details and a one-time password through falling victim to a phishing scam necessarily constitutes gross negligence",
+     "from": "case_2026_SGSCT_11.txt"
+    },
+    {
+     "quote": "cardholder bearing responsibility for a maximum of S$100 in total",
+     "from": "case_2026_SGSCT_11.txt"
+    },
+    {
+     "quote": "it represented a sustained course of omissions that fell significantly below the standard of reasonable care as to constitute gross negligence",
+     "from": "case_2026_SGSCT_11.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-epay-05",
+   "pre": "A customer reports that S$5,000 left her bank account through a linked e-wallet that she never opened. Her bank drafts a reply saying that this is a matter for the e-wallet company, which",
+   "a": "has not yet answered her",
+   "b": "has already refused to pay her",
+   "post": ". The bank asks whether it can send the reply.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The bank holds the account, so it alone answers for money that leaves through a wallet.",
+     "right": false,
+     "why_not": "The wallet company has duties of its own. MAS expects each institution to look at its own part."
+    },
+    {
+     "text": "Each institution is expected to examine its own duties, whatever the other one decides.",
+     "right": true
+    },
+    {
+     "text": "The bank should wait until a dispute resolution centre has ruled on the wallet company's part.",
+     "right": false,
+     "why_not": "The bank should not wait for anyone. It is expected to investigate its own part now."
+    }
+   ],
+   "advice_a": "No. Investigate whether the bank met its own duties, and send her a reasoned outcome on the bank's part.",
+   "advice_b": null,
+   "law": "MAS has told Parliament that where several institutions are involved, it expects each to investigate whether it met its own obligations. An institution may not disclaim responsibility solely by citing another's involvement.",
+   "takeaway": "Answer for your own part before you point to anyone else's.",
+   "note": "No, do not send that reply, whatever the wallet company has said. MAS told Parliament in February 2026 that it expects each institution to investigate whether it met its own obligations ({1|MAS reply, 4 February 2026}). It added that an institution may not disclaim responsibility solely because another is involved ({1|MAS reply, 4 February 2026}). So look at your own alerts, checks and records for her account. You should finish within 21 business days, or 45 if the case is complex ({2|EUPG para 4.26}). Then give her a reasoned outcome on your part, and tell her that she can raise the wallet company's part with that company.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS reply to Parliament, 4 February 2026 (digital wallets)",
+     "url": "https://www.mas.gov.sg/news/parliamentary-replies/2026/written-reply-to-parliamentary-question-on-clearer-regulatory-guidance",
+     "kind": "other"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 4.26",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=24",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L034",
+    "L044",
+    "L047",
+    "L048"
+   ],
+   "support": [
+    {
+     "quote": "MAS expects each FI to investigate the matter and consider whether its individual obligations were fulfilled",
+     "from": "mas_pq_wallets_feb2026.txt"
+    },
+    {
+     "quote": "An FI may not disclaim responsibility solely by citing the involvement of another FI, and should consider the specific circumstances of each case.",
+     "from": "mas_pq_wallets_feb2026.txt"
+    },
+    {
+     "quote": "should complete an investigation of any relevant claim within 21 business days for straightforward cases or 45 business days for complex cases",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "transaction initiated by any person without the actual or imputed knowledge and implied or express consent of an account user",
+     "from": "eupg_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-epay-06",
+   "pre": "Hackers broke into an accounting app that a freelancer had linked to her bank account, and transferred",
+   "a": "S$900",
+   "b": "S$9,000",
+   "post": " out without her knowledge. Neither she nor the bank failed in any duty under MAS's E-Payments User Protection Guidelines. She asks how much of the loss those guidelines take off her.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Where an independent third party caused the loss, the guidelines protect her for the first S$1,000 only.",
+     "right": true
+    },
+    {
+     "text": "Losses above S$1,000 move to the Shared Responsibility Framework, which leaves out hacking.",
+     "right": false,
+     "why_not": "S$1,000 in that framework measures what an account can hold, not what was lost."
+    },
+    {
+     "text": "Losses above S$1,000 cannot be considered until the police have finished their investigation.",
+     "right": false,
+     "why_not": "A bank may ask for a police report, but nothing makes it wait for the police to finish."
+    }
+   ],
+   "advice_a": "Ask the bank to credit the full S$900. The guidelines say you are not liable for it.",
+   "advice_b": "Ask the bank for S$1,000 under the guidelines. Do not give up the rest: check your account terms and whether the bank had your authority to pay, and consider a claim against the app company.",
+   "law": "Where the loss arises from an independent third party's act and not from the user's failure in any duty, the account holder is not liable for the first S$1,000. If the account agreement sets a lower liability for the holder, the bank should honour it.",
+   "takeaway": "Blameless on both sides, the guidelines cover only the first S$1,000.",
+   "note": "If you lost S$900, ask the bank to credit all of it. Where an outside party caused the loss and you met your own duties, the E-Payments User Protection Guidelines say you are not liable for the first S$1,000 ({1|EUPG para 5.6}). If you lost S$9,000, that protection stops at S$1,000. Do not give up the rest. The bank should honour your account terms if they put less of the loss on you ({2|EUPG para 5.7}), and it has a duty to act on its customer's instructions ({3|Hsu v OCBC [23]}), so check whether you had authorised it to pay. Consider a claim against the app company too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 5.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=27",
+     "kind": "guidelines"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 5.7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=27",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Hsu Ann Mei Amy v Oversea-Chinese Banking Corp Ltd [2011] SGCA 3 [23]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_3",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "L039",
+    "L040",
+    "L127",
+    "L148"
+   ],
+   "support": [
+    {
+     "quote": "The account holder of a protected account is not liable for the first $1,000 of loss arising from an unauthorised transaction",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "Where the account agreement specifies a lower amount for the account holder’s liability in the same situations described in this Section",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "It is trite law that a bank has a duty to comply with the customer’s mandate.",
+     "from": "case_2011_SGCA_3.txt"
+    },
+    {
+     "quote": "unauthorised transaction if the loss arises from any action or omission by the responsible FI and does not arise from any failure by any account user",
+     "from": "eupg_guidelines.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-epay-07",
+   "pre": "A couple hold a joint bank account. The husband kept the online banking password on a note stuck to his office screen, and a visitor used it to move S$11,000. It is accepted that this was reckless and caused the loss. The refund claim is made by",
+   "a": "the husband",
+   "b": "the wife, who knew nothing about the note",
+   "post": ". The couple ask whether it will succeed.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Under the guidelines, each holder of a joint account shares the same liability for the loss.",
+     "right": true
+    },
+    {
+     "text": "She was reckless too, because a joint holder should check how others keep the password.",
+     "right": false,
+     "why_not": "The guidelines do not say that. She is liable because the account is joint, not because she was careless."
+    },
+    {
+     "text": "Married couples are treated as one customer in everything they do with a bank.",
+     "right": false,
+     "why_not": "The rule applies to every joint account. Marriage has nothing to do with it."
+    }
+   ],
+   "advice_a": "Do not expect a refund under the guidelines, except above any payment limit you agreed with the bank. Change the password now, and ask whether the bank will reduce the loss.",
+   "advice_b": null,
+   "law": "The account holder is liable for an unauthorised transaction where any account user's recklessness was the primary cause, up to any agreed payment limit. For a joint account, that liability applies jointly to each holder.",
+   "takeaway": "On a joint account, one careless user affects everyone.",
+   "note": "Do not expect a refund, whichever of you claims. Under the E-Payments User Protection Guidelines, the loss stays with the account holder where any user's recklessness was the main cause, up to any payment limit you agreed ({1|EUPG para 5.2}). Users should not keep a password in a way that lets others misuse it ({2|EUPG para 3.4}). For a joint account, that liability applies jointly to each holder ({3|EUPG para 5.9}), so it does not help that your wife knew nothing about the note. Change the password today. You can still ask the bank to reduce your share, which it may do case by case ({4|EUPG para 5.8}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 5.2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=26",
+     "kind": "guidelines"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 3.4",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 5.9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=28",
+     "kind": "guidelines"
+    },
+    {
+     "label": "E-Payments User Protection Guidelines (EUPG) para 5.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf#page=28",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "L037",
+    "L041",
+    "L042",
+    "L128"
+   ],
+   "support": [
+    {
+     "quote": "unauthorised transaction where any account user’s recklessness20 was the primary cause of the loss",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "keep a record of any access code in a way that allows any third party to easily misuse the access code",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "Section 5 apply jointly to each account holder in a joint account",
+     "from": "eupg_guidelines.txt"
+    },
+    {
+     "quote": "may offer to reduce the account holder’s liability specified in this Section 5 on a case by case basis",
+     "from": "eupg_guidelines.txt"
+    }
+   ]
+  }
+ ]
+}

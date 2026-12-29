@@ -1,0 +1,474 @@
+{
+ "topic": "platforms",
+ "title": "Platforms: police directions and codes",
+ "blurb": "What the Online Criminal Harms Act 2023 asks of online services when scammers use them.",
+ "questions": [
+  {
+   "id": "scams-platforms-01",
+   "pre": "Police direct an online marketplace to disable a seller's page that copies a well-known shop and seems to be set up to cheat buyers. So far",
+   "a": "three buyers have paid and received nothing",
+   "b": "nobody has bought anything from it",
+   "post": ". The marketplace asks whether it has to act on the direction.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The police may give a direction as soon as any member of the public complains about a page.",
+     "right": false,
+     "why_not": "No complaint is needed, and a complaint alone is not the test. The officer needs the grounds set by the Act."
+    },
+    {
+     "text": "For scams, it is enough that the page appears to be preparing the ground for an offence.",
+     "right": true
+    },
+    {
+     "text": "The police may direct a marketplace to remove any page, whatever they suspect.",
+     "right": false,
+     "why_not": "The Act sets grounds for a direction. The lower one applies to scam and malicious cyber activity offences."
+    }
+   ],
+   "advice_a": "Yes. Take all reasonable steps to disable access by the deadline. If you think it is a mistake, ask for reconsideration as well.",
+   "advice_b": null,
+   "law": "A direction may be given where an officer suspects or has reason to believe that online activity is preparatory to, or in furtherance of, a scam or malicious cyber activity offence. For other listed offences, the officer must reasonably suspect that an offence has been committed.",
+   "takeaway": "For scams, a direction can come before the first victim.",
+   "note": "Yes, act on it, even if nobody has lost money yet. Under the Online Criminal Harms Act 2023, an officer may give a direction on suspicion that online activity is preparatory to a scam offence ({1|OCHA s 6(1)}). That is a lower test than for most other listed offences, where the officer must reasonably suspect that the offence has been committed ({1|OCHA s 6(1)}). You must take all reasonable steps to disable access for people in Singapore by the deadline ({2|OCHA s 9}). If you think that the page is honest, ask for reconsideration, but keep complying, because your request does not suspend the direction ({3|OCHA s 16}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 6(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 9",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr9-#pr9-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 16",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr16-#pr16-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L067",
+    "L068",
+    "L070",
+    "L133",
+    "L136"
+   ],
+   "support": [
+    {
+     "quote": "suspects or has reason to believe that any online activity is preparatory to, or in furtherance of, the commission of a scam or malicious cyber activity offence",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "reasonably suspects that a specified offence has been committed and that any online activity is in furtherance of the commission of the offence",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "A disabling direction is a direction requiring the recipient to take all reasonable steps to disable access by Singapore persons",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "An application for reconsideration does not affect the operation of the Part 2 direction concerned.",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "is given a disabling direction; and (b) without reasonable excuse, fails to comply with any requirement of the direction",
+     "from": "ocha_2023.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-platforms-02",
+   "pre": "Police direct a chat app to stop a suspected scam account from reaching people in Singapore. The company that runs the app is",
+   "a": "incorporated in Singapore, with an office here",
+   "b": "incorporated in California, with no office or staff here",
+   "post": ". It asks whether it has to comply.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The company is bound because its users in Singapore agreed to its terms here.",
+     "right": false,
+     "why_not": "The duty comes from the Act and the direction, not from the terms agreed with users."
+    },
+    {
+     "text": "An app is treated as registered in Singapore once people here can download it.",
+     "right": false,
+     "why_not": "Registration here is not the test, and the Act does not treat the app as registered."
+    },
+    {
+     "text": "A direction can be given to an entity outside Singapore, even if it does no business here.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Cut the account off from people in Singapore by the deadline, and tell the police how you did it if the direction asks.",
+   "advice_b": null,
+   "law": "A direction may be given to any entity, formed or operating in or outside Singapore. An account restriction direction requires all reasonable steps to stop or limit contact between the account and Singapore persons. Failing to comply without reasonable excuse is an offence, in or outside Singapore.",
+   "takeaway": "An overseas address is no answer to a direction.",
+   "note": "Yes, comply, even if your company has no office here. The Online Criminal Harms Act 2023 allows a direction to be given to any entity, wherever it was formed and wherever it does business ({1|OCHA s 6(2)}). This type of direction requires all reasonable steps to stop or limit contact between the account and people in Singapore by the deadline ({2|OCHA s 11(1)}). Failing to do so without reasonable excuse is an offence, whether the failure happens in Singapore or elsewhere ({3|OCHA s 50(4)}). Send the direction to the team that can act on it today, and keep a record of what was done and when.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 6(2)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 11(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 50(4)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr50-#pr50-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L069",
+    "L131",
+    "L132"
+   ],
+   "support": [
+    {
+     "quote": "any entity whether formed, constituted or registered in Singapore or outside Singapore, and whether carrying on a business or operating in Singapore or outside Singapore",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "to disallow or restrict interaction between any relevant account on the recipient’s online service and Singapore persons, by the time specified in the direction",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "is given an account restriction direction; and (b) without reasonable excuse, fails to comply with any requirement of the direction, whether in Singapore or outside Singapore",
+     "from": "ocha_2023.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-platforms-03",
+   "pre": "Police direct a freelance marketplace to disable by tomorrow the page of a seller whom they suspect of a scam. The marketplace's contract with the seller",
+   "a": "lets it suspend any page at any time",
+   "b": "promises 14 days' notice before any suspension",
+   "post": ". The marketplace asks whether to act tomorrow.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The seller must first prove in court that the page is honest before relying on the contract.",
+     "right": false,
+     "why_not": "The Act does not depend on the seller proving anything. A contractual duty is simply no defence."
+    },
+    {
+     "text": "A contract with a suspected scammer is void from the start, so the promise never bound anyone.",
+     "right": false,
+     "why_not": "Suspicion does not make the contract void. The Act answers the point directly."
+    },
+    {
+     "text": "A promise in a contract is no defence to failing to comply with a direction.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Disable access by the deadline, and keep the direction and a record of each step. Change your seller terms so that this conflict does not arise again.",
+   "advice_b": null,
+   "law": "A contractual duty that prevents compliance is not a defence to a charge of failing to comply with a direction. A person who acts with reasonable care and in good faith to comply is protected from civil and criminal liability.",
+   "takeaway": "The direction comes before the contract.",
+   "note": "Yes, act by tomorrow, even if you promised the seller 14 days' notice. Under the Online Criminal Harms Act 2023, failing to comply with a disabling direction without reasonable excuse is an offence ({1|OCHA s 50(2)}), and a duty under a contract is not a defence ({2|OCHA s 54(1)}). The Act protects you too. If you act with reasonable care and in good faith to comply, you are not liable to the seller for doing so ({3|OCHA s 57(1)}). Do what the direction asks, and keep a record. Then change your seller terms so that they allow immediate suspension when the law requires it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 50(2)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr50-#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 54(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr54-#pr54-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 57(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr57-#pr57-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L133",
+    "L134",
+    "L135"
+   ],
+   "support": [
+    {
+     "quote": "is given a disabling direction; and (b) without reasonable excuse, fails to comply with any requirement of the direction",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "the person is subject to a duty under any written law, any rule of law, any contract or any rule of professional conduct, that prevents or restricts the person from complying",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "if the act is done or omitted to be done with reasonable care and in good faith and for the purpose of complying with or giving effect to",
+     "from": "ocha_2023.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-platforms-04",
+   "pre": "An online marketplace reads the August 2026 police code for e-commerce services, which calls for checks on sellers against Government records. The marketplace",
+   "a": "has been designated and told that the code applies to it",
+   "b": "has received no designation and no notice about the code",
+   "post": ". It asks whether it must build those checks.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The code binds a provider only once it is designated and given notice that the code applies.",
+     "right": true
+    },
+    {
+     "text": "Designation means that the police have proved scams on the service, and that finding binds it.",
+     "right": false,
+     "why_not": "Designation does not need proof of a scam, and it is not enough alone. The code applies once notice is also given."
+    },
+    {
+     "text": "The code has no legal force of its own, so breaking it becomes a crime only once notice arrives.",
+     "right": false,
+     "why_not": "Notice does not make a breach a crime. It brings a duty to take reasonable steps, and the offence comes later, if a rectification notice is ignored."
+    }
+   ],
+   "advice_a": "Yes. Build them within six months of the application date in your notice, unless the authority has set another period or waived the requirement.",
+   "advice_b": "Not at present. Use the code as a guide to good practice, and remember that the police can still give you a direction about a particular scam.",
+   "law": "The competent authority may designate an online service and give notice that a code of practice applies to it. The designated provider must then take all reasonably practicable steps to comply. A code does not have legislative effect. Police say that designated e-commerce services must comply with this one by 31 January 2027.",
+   "takeaway": "Look for the notice before you look at the code.",
+   "note": "If you have been designated and told that the code applies, build the checks within six months of the date in the notice, unless the authority sets another period ({1|OCHA E-Commerce Code para 5}) or waives the requirement. You must take all reasonably practicable steps to comply ({2|OCHA s 22(5)}), and the code calls for sellers to be checked against Government records ({3|OCHA E-Commerce Code, Section B}). If you have had no designation and no notice, you do not have to follow it, because the code applies only once notice is given ({4|OCHA s 22(1)}). The police can still direct you to disable a particular scam page ({5|OCHA s 6(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Code of Practice for e-Commerce Services (OCHA, August 2026) para 5",
+     "url": "https://www.police.gov.sg/docs/spf/spf/knowledge-hub/legislation/cop-for-e-commerce-services---2026.pdf?sfvrsn=88e781ec_0#page=1",
+     "kind": "other"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 22(5)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Code of Practice for e-Commerce Services (OCHA, August 2026), Section B",
+     "url": "https://www.police.gov.sg/docs/spf/spf/knowledge-hub/legislation/cop-for-e-commerce-services---2026.pdf?sfvrsn=88e781ec_0#page=3",
+     "kind": "other"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 22(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr22-#pr22-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 6(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr6-#pr6-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L067",
+    "L072",
+    "L073",
+    "L074",
+    "L082",
+    "L083",
+    "L084",
+    "L153"
+   ],
+   "support": [
+    {
+     "quote": "as calculated from the date of application of this Code of Practice as stated in the Code Application Notice that is issued to you",
+     "from": "cop_ecommerce_2026.txt"
+    },
+    {
+     "quote": "the designated provider must take all reasonably practicable steps to comply with every code of practice applicable to the designated provider’s service",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "or those who intend to do so, to verification against Government issued records",
+     "from": "cop_ecommerce_2026.txt"
+    },
+    {
+     "quote": "The competent authority may give notice to a designated provider that a code of practice applies to the designated provider’s service only if",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "suspects or has reason to believe that any online activity is preparatory to, or in furtherance of, the commission of a scam or malicious cyber activity offence",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "the online service is or is likely to be used in the facilitation or commission of any offence or offences within that offence group",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "The following designated e-commerce platforms under the E-Commerce Code remain unchanged",
+     "from": "spf_news_codes_aug2026.txt"
+    },
+    {
+     "quote": "All Designated Providers must take all reasonable steps to comply with this Code of Practice",
+     "from": "cop_ecommerce_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-platforms-05",
+   "pre": "A designated social media service missed a deadline for speeding up its review of scam reports, and has no good excuse. The deadline was set in",
+   "a": "a code of practice that applies to it",
+   "b": "an implementation directive given to it",
+   "post": " under the Online Criminal Harms Act 2023. It asks on 29 December 2026 whether it has already committed an offence.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A code cannot be enforced against a designated service, while a directive can.",
+     "right": false,
+     "why_not": "A code can be enforced. The authority may give a notice to rectify, and ignoring it is an offence."
+    },
+    {
+     "text": "A directive is given only after a user has lost money, and that loss is what makes the offence.",
+     "right": false,
+     "why_not": "No loss is needed for either. The offence is failing to comply without reasonable excuse."
+    },
+    {
+     "text": "Missing a directive is an offence at once, while missing a code leads first to a notice to rectify.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not yet. Fix the gap before the authority gives you a notice to rectify. Watch for the 2026 Act, which will allow a fine for missing the code itself.",
+   "advice_b": "Yes, it is exposed now. Comply at once, keep evidence of every step, and take advice before you answer the authority.",
+   "law": "If a code is not followed, the authority may give a notice to rectify within a set time. Failing to comply with that notice, or with an implementation directive, without reasonable excuse is an offence. An Act passed in 2026 but not yet in force will also allow a penalty of up to S$10 million for missing a code.",
+   "takeaway": "For now, a code gives you a chance to rectify. A directive does not.",
+   "note": "If the deadline was in a code, you have not committed an offence yet. The authority may give you a notice to put things right within a set time ({1|OCHA s 23(1)}), and it is failing to comply with that notice that is an offence ({2|OCHA s 51(1)}). So fix the gap now. An Act passed in 2026, not yet in force, will allow a penalty for missing the code itself ({3|Act 21 of 2026 s 21}). If the deadline was in an implementation directive ({4|OCHA s 24(1)}), you are exposed already, because failing to comply without reasonable excuse is itself an offence ({5|OCHA s 51(2)}). Comply now and keep evidence of every step.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 23(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 51(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    },
+    {
+     "label": "Scams (Countermeasures) and Other Matters Act 2026 (No. 21 of 2026) s 21",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/21-2026/Published/20260929?DocDate=20260929&ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 24(1)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Criminal Harms Act 2023 (OCHA) s 51(2)",
+     "url": "https://sso.agc.gov.sg/Act/OCHA2023?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "L075",
+    "L076",
+    "L077",
+    "L078",
+    "L151"
+   ],
+   "support": [
+    {
+     "quote": "the competent authority may give the designated provider a notice to rectify the non‑compliance with the code within the permitted time",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "is given a rectification notice; and (b) without reasonable excuse, fails to comply with any requirement of the notice",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "in respect of each instance of non‑compliance with the code of practice, a financial penalty of any amount not exceeding $10 million",
+     "from": "scoma_2026_uncommenced.txt"
+    },
+    {
+     "quote": "The competent authority may give a designated provider a directive to implement any system, process or measure, within the permitted time",
+     "from": "ocha_2023.txt"
+    },
+    {
+     "quote": "is given an implementation directive; and (b) without reasonable excuse, fails to comply with any requirement of the directive",
+     "from": "ocha_2023.txt"
+    }
+   ]
+  },
+  {
+   "id": "scams-platforms-06",
+   "pre": "A fund manager plans to advertise an investment product to people in Singapore on Instagram from March 2027. It",
+   "a": "is licensed by the Monetary Authority of Singapore",
+   "b": "is licensed only abroad, with no licensed partner here",
+   "post": ". It asks whether to expect Instagram to accept the advertisement.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The code covers advertising by Singapore companies, so services will turn away all others.",
+     "right": false,
+     "why_not": "The code is about who the advertisement reaches and whether the advertiser is licensed or authorised."
+    },
+    {
+     "text": "The code tells designated services to refuse financial advertisers without a Singapore licence or a licensed entity's authority.",
+     "right": true
+    },
+    {
+     "text": "Foreign funds may advertise here only after the service has checked their past returns.",
+     "right": false,
+     "why_not": "The code asks for a licence or a licensed entity's authority, not for a check of past returns."
+    }
+   ],
+   "advice_a": "Yes, if it passes the service's checks. Have your licence and business registration records ready, and confirm separately that you may offer the product to these investors.",
+   "advice_b": "No. Obtain a licence or a licensed entity's authority before you book. Check also whether you may offer the product here at all.",
+   "law": "The Social Media Code tells designated services not to publish advertisements for financial products to Singapore users unless the advertiser is licensed by MAS or another Singapore authority, or authorised by a licensed entity. Police say that Facebook, Instagram and TikTok must comply by 31 January 2027.",
+   "takeaway": "Financial advertisements here will need a Singapore licence or a licensed entity's authority.",
+   "note": "If you are licensed by MAS, expect the advertisement to be accepted if you pass the identity check and it passes the service's own screening. The police code for social media services calls for advertisers to be checked against Government-issued records ({1|OCHA Social Media Code, Section B}), so have yours ready. If you are licensed only abroad, expect a refusal. The code tells the service not to publish financial advertisements to Singapore users unless the advertiser is licensed here or authorised by a licensed entity ({2|OCHA Social Media Code, Section C}). Police have said that Instagram must comply by 31 January 2027 ({3|Police news release, 18 August 2026}), before your campaign starts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Code of Practice for Social Media Services (OCHA, August 2026), Section B",
+     "url": "https://www.police.gov.sg/docs/spf/spf/knowledge-hub/legislation/cop-for-social-media-services---2026.pdf?sfvrsn=89fcaf74_0#page=3",
+     "kind": "other"
+    },
+    {
+     "label": "Code of Practice for Social Media Services (OCHA, August 2026), Section C",
+     "url": "https://www.police.gov.sg/docs/spf/spf/knowledge-hub/legislation/cop-for-social-media-services---2026.pdf?sfvrsn=89fcaf74_0#page=3",
+     "kind": "other"
+    },
+    {
+     "label": "Singapore Police Force news release on the OCHA codes, 18 August 2026",
+     "url": "https://www.police.gov.sg/media-hub/news/2026/08/20260818_issuance_of_codes_of_practice_under_the_online_criminal_harms_act",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "L080",
+    "L081",
+    "L137"
+   ],
+   "support": [
+    {
+     "quote": "Verify the identities of advertisers8 by conducting checks against Government- issued records including but not limited to business registration records",
+     "from": "cop_social_2026.txt"
+    },
+    {
+     "quote": "Disallow the publication of advertisements 9 offering financial services and/or products to Singapore end-users unless the advertisers9 are licensed by the",
+     "from": "cop_social_2026.txt"
+    },
+    {
+     "quote": "The three Social Media services will be required to implement the appropriate systems, processes or measures to comply with the Social Media Code by 31 January 2027.",
+     "from": "spf_news_codes_aug2026.txt"
+    }
+   ]
+  }
+ ]
+}

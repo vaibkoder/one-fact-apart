@@ -929,9 +929,9 @@
   },
   {
    "id": "pdpa-exceptions-19",
-   "pre": "A consultancy holds an engineer's signed design report, which names him. Without consent, it uses his details in the report to",
-   "a": "query the design with him",
-   "b": "recruit him to another firm",
+   "pre": "An engineer's signed design report includes a page on his experience. Without consent, the consultancy that received the report uses that page to",
+   "a": "query his design choices with him",
+   "b": "recruit him for another firm",
    "post": ".",
    "changes": true,
    "reasons": [
@@ -940,27 +940,32 @@
      "right": true
     },
     {
-     "text": "A signed professional report is publicly available, so the details may be reused.",
+     "text": "His signature limits the report to questions about the design.",
      "right": false,
-     "why_not": "A report held by a client is not thereby publicly available."
+     "why_not": "The limit comes from the document's purpose, not from the signature."
     },
     {
-     "text": "The work document ground covers any use connected with the engineer's profession.",
+     "text": "Only the firm that received the report may use what it says about him.",
      "right": false,
-     "why_not": "The yardstick is the document's purpose."
+     "why_not": "The test is whether the use fits the document's purpose, not who holds it."
     }
    ],
    "advice_a": "The work document exception can apply; stay within the report's purpose.",
-   "advice_b": "Do not rely on it; that use is inconsistent with why the report was produced.",
-   "law": "No consent is needed for data about a person in a document produced for their work or profession, used for purposes consistent with the document's purpose.",
-   "takeaway": "The document's purpose travels with the name.",
-   "note": "You can use his details from the report to raise your query on the design. The report was produced in the course of his professional work, and the Act lets you use data in such a document without consent for purposes consistent with the document's purpose ({1}). Approaching him about a job at another firm is not consistent with why the report was written, even though his name is there on a signed document. So do not rely on the work document exception for recruitment.",
+   "advice_b": "Do not rely on it for recruitment, which does not fit why the report was produced. Get his consent or identify another basis first.",
+   "law": "No consent is needed for data about a person in a document produced for their work or profession, used for purposes consistent with the document's purpose. Business contact information is outside the consent rules altogether (s 4(5)).",
+   "takeaway": "The document's purpose travels with the data in it.",
+   "note": "You can use the page on his experience to query his design choices. The report was produced in the course of his professional work, and the Act lets you use data in such a document without consent for purposes consistent with the document's purpose ({1}). Recruiting him for another firm is not consistent with why the report was written, even though he signed it, so do not rely on the work document exception for that. His name and work contact details alone may be business contact information, which the consent rules do not cover ({2}).",
    "position": "settled",
    "open_note": null,
    "cites": [
     {
      "label": "PDPA First Schedule Pt 3 para 9",
      "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(5)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
      "kind": "act"
     }
    ],
@@ -970,6 +975,10 @@
    "support": [
     {
      "quote": "is included in a document produced in the course, and for the purposes, of the individual’s employment, business or profession; and",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "Except where business contact information is expressly mentioned, Parts 3, 4, 5, 6 and 6A do not apply to business contact information.",
      "from": "pdpa_whole.txt"
     }
    ]
@@ -1070,38 +1079,43 @@
   },
   {
    "id": "pdpa-exceptions-22",
-   "pre": "A benefit plan administrator, at the request of whoever established the plan, uses a member's details without consent to pay her. The arrangement is",
+   "pre": "An administration firm, at the request of whoever set up the arrangement, uses a beneficiary's details without consent to pay her. The arrangement is",
    "a": "a private family trust",
-   "b": "a staff benefit plan",
+   "b": "a staff pension plan",
    "post": ".",
    "changes": false,
    "reasons": [
     {
-     "text": "The ground is for private trusts, so a staff plan needs the members' consent.",
+     "text": "The request from whoever set it up covers any use of her data.",
      "right": false,
-     "why_not": "The paragraph includes a benefit plan."
+     "why_not": "The paragraph covers only conferring the benefit and administering the trust or plan."
     },
     {
      "text": "The ground names private trusts and benefit plans alike.",
      "right": true
     },
     {
-     "text": "A staff plan is an employment matter, so only the employment ground could cover it.",
+     "text": "Payment details are business contact information, which the consent rules leave out.",
      "right": false,
-     "why_not": "The trust or benefit plan paragraph applies to it in terms."
+     "why_not": "The details used to pay her are personal. They are not her business contact information."
     }
    ],
-   "advice_a": "Proceed with what conferring and administering the benefit requires.",
+   "advice_a": "Proceed with what conferring the benefit and administering the trust or plan requires.",
    "advice_b": null,
-   "law": "No consent is needed to confer an interest or benefit under a private trust or benefit plan and to administer it at the request of the settlor or person establishing the plan.",
-   "takeaway": "Trust or plan, administration is covered.",
-   "note": "Go ahead and use her details to pay her, keeping to what conferring and administering the benefit requires. You do not need her consent. It might seem that a staff plan is an employment matter and so stands apart from a family trust, but the exception names private trusts and benefit plans alike ({1}). What matters is that you are acting at the request of the settlor or whoever established the plan.",
+   "law": "No consent is needed to confer an interest or benefit under a private trust or benefit plan and to administer it at the request of the settlor or person establishing the plan. A benefit plan is an insurance policy, pension plan, annuity, provident fund plan or similar plan (s 2(1)).",
+   "takeaway": "Private trust or benefit plan, paying the beneficiary is covered.",
+   "note": "Go ahead and use her details to pay her, keeping to what conferring the benefit and administering the trust or plan requires. You do not need her consent. It might seem that a staff plan is an employment matter and so stands apart from a family trust, but the exception names private trusts and benefit plans alike ({1}). A pension plan is a benefit plan ({2|PDPA s 2(1)}). What matters is that you are acting at the request of the settlor or whoever established the plan.",
    "position": "settled",
    "open_note": null,
    "cites": [
     {
      "label": "PDPA First Schedule Pt 3 para 7",
      "url": "https://sso.agc.gov.sg/Act/PDPA2012#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 2(1), definition of benefit plan",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr2-",
      "kind": "act"
     }
    ],
@@ -1111,6 +1125,10 @@
    "support": [
     {
      "quote": "confer an interest or a benefit on the individual under a private trust or benefit plan; and",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "means an insurance policy, a pension plan, an annuity, a provident fund plan or other similar plan",
      "from": "pdpa_whole.txt"
     }
    ]

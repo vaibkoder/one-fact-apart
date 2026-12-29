@@ -1,0 +1,511 @@
+{
+ "topic": "bound",
+ "title": "Which notice binds whom?",
+ "blurb": "The same technology question, asked by institutions with different licences.",
+ "questions": [
+  {
+   "id": "mastech-bound-01",
+   "pre": "A payment services licensee asks whether MAS's four-hour limits on system downtime and recovery bind it. It has no role in any designated payment system. Its only licensed service is",
+   "a": "cross-border money transfer",
+   "b": "digital payment token dealing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The limits protect assets held for customers, and a transfer business holds none.",
+     "right": false,
+     "why_not": "The notice turns on the licensed service it names, not on holding assets."
+    },
+    {
+     "text": "This notice reaches a payment services licensee only if it deals in digital payment tokens.",
+     "right": true
+    },
+    {
+     "text": "Among payment licensees, the notice picks out firms by risk, and MAS rates only token firms as high-risk.",
+     "right": false,
+     "why_not": "The notice names digital payment token service providers. It applies no risk rating."
+    }
+   ],
+   "advice_a": "Tell it that the Technology Risk Management Notice does not bind it. It must still follow the Cyber Hygiene Notice, and MAS considers how far it observes the Guidelines.",
+   "advice_b": "Tell it that the limits bind it. It must identify its critical systems, keep each within four hours of unscheduled downtime in any 12 months, and set a four-hour recovery time objective.",
+   "law": "Among payment services licensees, MAS Notice FSM-N13 binds those that provide digital payment token services. It also binds operators and settlement institutions of designated payment systems. Cyber Hygiene Notice FSM-N14 binds every payment services licensee.",
+   "takeaway": "Token services bring a payment firm under the technology risk notice. Other payment services do not.",
+   "note": "What you are licensed to do decides this. If you only transfer money across borders, MAS's four-hour limits do not bind you, because the technology risk notice for your sector reaches payment licensees that provide digital payment token services ({1|Notice FSM-N13 para 1}). You must still meet the separate Cyber Hygiene Notice ({3|Notice FSM-N14 para 1.1(a)}), and MAS looks at how far you observe its Guidelines ({4|Technology Risk Management Guidelines para 2.2}). If you deal in digital payment tokens, the limits do bind you, starting with no more than four hours of unscheduled downtime for each critical system in any 12 months ({2|Notice FSM-N13 para 5}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N13 (Technology Risk Management, payment systems and token services) para 1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n13/mas-notice-fsm-n13.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N13 (Technology Risk Management, payment systems and token services) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n13/mas-notice-fsm-n13.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N14 (Cyber Hygiene, payment services licensees) para 1.1(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n14/mas-notice-fsm-n14.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T005",
+    "T035",
+    "T014",
+    "T111"
+   ],
+   "support": [
+    {
+     "quote": "holders of a payment services licence that carry on a business of providing digital payment token service",
+     "from": "trm_fsm_n13.txt"
+    },
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the relevant entity’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n13.txt"
+    },
+    {
+     "quote": "applies to all the following entities regulated under the Payment Services Act 2019: (a) holders of a payment services licence;",
+     "from": "ch_fsm_n14.txt"
+    },
+    {
+     "quote": "In supervising an FI, the degree of observance with the spirit of the Guidelines by an FI is an area of consideration by MAS.",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-bound-02",
+   "pre": "A payment services licensee asks whether MAS's Cyber Hygiene Notice for its sector binds it. Its only licensed business is",
+   "a": "money-changing at one small shop",
+   "b": "digital payment token dealing",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "MAS binds both as higher-risk businesses, since each is exposed to money laundering.",
+     "right": false,
+     "why_not": "The notice applies to every holder of a payment services licence, whatever the business's risk."
+    },
+    {
+     "text": "Each licence is granted on condition that the licensee follows all of MAS's technology notices.",
+     "right": false,
+     "why_not": "The notice binds by its own terms. It does not rest on a licence condition."
+    },
+    {
+     "text": "The notice applies to every holder of a payment services licence.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that the notice binds it. It must put all the required measures in place, from securing administrative accounts to patching, malware protection and multi-factor authentication.",
+   "advice_b": null,
+   "law": "MAS Notice FSM-N14 applies to all holders of a payment services licence, and to operators and settlement institutions of designated payment systems. MAS's page for the notice lists money-changing licensees among those covered.",
+   "takeaway": "Cyber hygiene is for every payment services licensee, down to the money-changer.",
+   "note": "Yes, the Cyber Hygiene Notice binds you. It applies to every holder of a payment services licence, whatever service the licence covers ({1|Notice FSM-N14 para 1.1(a)}), and MAS's own page lists money-changing licensees among those it covers ({2}). Being a small shop does not take you outside it, and dealing in digital payment tokens does not bring you in, because you are in already. The narrower scope you may have heard of belongs to a different notice, on technology risk. So put the required measures in place, including secured administrative accounts, patching, malware protection and multi-factor authentication.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N14 (Cyber Hygiene, payment services licensees) para 1.1(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n14/mas-notice-fsm-n14.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS web page for Notice FSM-N14",
+     "url": "https://www.mas.gov.sg/regulation/notices/notice-fsm-n14",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "T014",
+    "T015"
+   ],
+   "support": [
+    {
+     "quote": "applies to all the following entities regulated under the Payment Services Act 2019: (a) holders of a payment services licence;",
+     "from": "ch_fsm_n14.txt"
+    },
+    {
+     "quote": "Major Payment Institution , Standard Payment Institution , Money-changing Licensee",
+     "from": "mas_n14_page.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-bound-03",
+   "pre": "An insurer licensed in Singapore asks whether it must meet MAS's four-hour downtime limit for critical systems. It is",
+   "a": "a general insurer",
+   "b": "a captive insurer",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The technology risk notice for insurers leaves out captive insurers, though the cyber hygiene notice does not.",
+     "right": true
+    },
+    {
+     "text": "Captive insurers are outside all of MAS's technology notices, because they insure only their own group.",
+     "right": false,
+     "why_not": "The Cyber Hygiene Notice covers all licensed insurers, with no carve-out for captives."
+    },
+    {
+     "text": "Captive insurers are excused if they run no system that the public can use.",
+     "right": false,
+     "why_not": "The notice leaves them out by name, whatever systems they run."
+    }
+   ],
+   "advice_a": "Tell it yes. Each critical system may have no more than four hours of unscheduled downtime in total in any 12 months.",
+   "advice_b": "Tell it that this notice does not bind it, so the four-hour limit does not apply. It must still meet the Cyber Hygiene Notice, which covers every licensed insurer.",
+   "law": "MAS Notice FSM-N03 applies to all licensed insurers other than captive insurers and marine mutual insurers. Cyber Hygiene Notice FSM-N04 applies to all licensed insurers, without that exception.",
+   "takeaway": "Captives escape the technology risk notice, not the cyber hygiene one.",
+   "note": "It turns on the kind of insurer you are. As a general insurer you must keep the unscheduled downtime of each critical system within four hours in total in any 12 months ({2|Notice FSM-N03 para 5}). As a captive insurer you are not bound by that limit, because the technology risk notice leaves out captive insurers and marine mutual insurers ({1|para 1}). That does not free a captive from MAS's cyber rules altogether. The Cyber Hygiene Notice covers all licensed insurers and has no exception for captives ({3|Notice FSM-N04 para 1.1(a)}), so those measures must be in place whichever you are.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N04 (Cyber Hygiene, insurers and insurance agents) para 1.1(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n04/mas-notice-fsm-n04.pdf#page=1",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T004",
+    "T034",
+    "T016"
+   ],
+   "support": [
+    {
+     "quote": "applies to all licensed insurers under the Insurance Act 1966, other than captive insurers and marine mutual insurers",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the insurer’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "applies to all the following persons regulated under the Insurance Act 1966: (a) licensed insurers;",
+     "from": "ch_fsm_n04.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-bound-04",
+   "pre": "A money broker had a serious system failure and never told MAS. It asks whether MAS's technology risk notice for money brokers applied to the failure, which happened in",
+   "a": "March 2026",
+   "b": "June 2026",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS's FAQ dropped money brokers in May 2026, and the FAQ decides who is bound.",
+     "right": false,
+     "why_not": "The FAQ still lists them. It is the cancellation that ended the duty."
+    },
+    {
+     "text": "The notice for money brokers was cancelled from 8 May 2026, between those two dates.",
+     "right": true
+    },
+    {
+     "text": "The notice lapsed two years after it took effect in May 2024, as MAS's notices do.",
+     "right": false,
+     "why_not": "It had no expiry date. MAS cancelled it from 8 May 2026."
+    }
+   ],
+   "advice_a": "Tell it yes, the notice was still in force. If the failure met the test for a relevant incident, MAS should have been told within an hour of discovery, so tell MAS now.",
+   "advice_b": "Tell it no, that notice had been cancelled. Check whether it holds any other licence, because another notice may bind it.",
+   "law": "MAS cancelled Notice FSM-N15, the technology risk notice for money brokers, with effect from 8 May 2026. Until then, money brokers were among those required to notify MAS within an hour of discovering a relevant incident.",
+   "takeaway": "Check that the notice was in force on the day of the incident.",
+   "note": "The date of the failure decides this. MAS's technology risk notice for money brokers ({3|MAS FAQ, A1}) was cancelled, but only from 8 May 2026 ({1|Cancellation notice para 2(b)}). If your system failed in March 2026, the notice still applied. An incident with severe and widespread impact on your operations, or material impact on your customers, had to be reported within an hour of discovery ({4|MAS FAQ, A9}), so if yours met that test, tell MAS now. If it failed in June 2026, that notice no longer applied to you ({2|Cancellation notice para 2}). Check whether you hold any other licence, because another notice may.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notices 911 and FSM-N15 (Cancellation) 2026 para 2(b)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-911/mas-notice-911-and-fsm-n15-cancellation-8-may-2026.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notices 911 and FSM-N15 (Cancellation) 2026 para 2",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-911/mas-notice-911-and-fsm-n15-cancellation-8-may-2026.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=1",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T009",
+    "T010",
+    "T146",
+    "T147"
+   ],
+   "support": [
+    {
+     "quote": "MAS Notice FSM-N15 on “Technology Risk Management” dated 9 May 2024.",
+     "from": "fsm_n15_cancellation.txt"
+    },
+    {
+     "quote": "The following Notices are cancelled with effect from 8 May 2026:",
+     "from": "fsm_n15_cancellation.txt"
+    },
+    {
+     "quote": "All money brokers FSM-N15 8. All licensed credit bureaus",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "An FI must notify MAS within 1 hour upon the discovery of a system malfunction or IT security incident which has severe and widespread impact on its operations",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-bound-05",
+   "pre": "A designated financial holding company at the head of a banking group holds no other licence. It asks whether MAS has issued a technology notice that binds it on",
+   "a": "cyber hygiene",
+   "b": "system downtime and recovery times",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A holding company has computers to protect but no critical systems, so only one kind of notice fits.",
+     "right": false,
+     "why_not": "Scope is set by whom each notice names, not by which systems a company has."
+    },
+    {
+     "text": "MAS's downtime limits bind only companies that deal with the public, and a holding company does not.",
+     "right": false,
+     "why_not": "Each notice names a class of institution. Dealing with the public is not the test."
+    },
+    {
+     "text": "MAS's table shows a cyber hygiene notice for holding companies, but no technology risk notice.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes. Notice FSM-N16 binds it directly, so it must put the cyber hygiene measures in place on its own systems.",
+   "advice_b": "Tell it that MAS's table shows none for holding companies. Its bank subsidiary will have its own notice, and MAS's Guidelines on business continuity still set expectations for the holding company.",
+   "law": "Notice FSM-N16 on cyber hygiene applies to all designated financial holding companies. MAS's May 2024 table of technology notices lists no technology risk notice for them, and none was found on 29 December 2026. MAS's Business Continuity Management Guidelines apply to all financial institutions.",
+   "takeaway": "Holding companies have a cyber hygiene notice but no four-hour limits of their own.",
+   "note": "On cyber hygiene, yes: there is a notice addressed to you, and it binds you directly ({1|Notice FSM-N16, introduction}). On downtime and recovery times, no. MAS's May 2024 table of technology notices shows none for designated financial holding companies ({2|MAS's table}). That does not mean the group is free of the limits, because a bank below you has its own notice ({4|Notice FSM-N05 para 1}). MAS's guidelines on business continuity also cover every financial institution ({3|Business Continuity Guidelines para 1.9}), so you should still plan how your own operations would recover.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N16 (Cyber Hygiene, financial holding companies), introduction",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n16/mas-notice-fsm-n16.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS table of technology risk and cyber hygiene notices",
+     "url": "https://www.mas.gov.sg/regulation/cyber-security",
+     "kind": "other"
+    },
+    {
+     "label": "MAS Business Continuity Management Guidelines para 1.9",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=1",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T017",
+    "T011",
+    "T142",
+    "T003"
+   ],
+   "support": [
+    {
+     "quote": "applies to all designated financial holding companies (each a “relevant entity”).",
+     "from": "ch_fsm_n16.txt"
+    },
+    {
+     "quote": "Designated Financial Holding Companies | - | - | CHN FHC-1119 | FSM-N16",
+     "from": "mas_register_page.txt"
+    },
+    {
+     "quote": "This set of Guidelines is applicable to all FIs as defined in Section 2 of the Financial Services and Markets Act 2022.",
+     "from": "bcm_guidelines_2022.txt"
+    },
+    {
+     "quote": "This Notice is issued pursuant to section 29(1) of the Financial Services and Markets Act 2022 (the “Act”) and applies to all banks in Singapore (each a “Bank”).",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-bound-06",
+   "pre": "A fund management company holds a capital markets services licence. It asks whether MAS's Cyber Hygiene Notice for capital markets binds it. The company",
+   "a": "gives no financial advice to anyone",
+   "b": "also gives advice as an exempt financial adviser",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The capital markets services licence brings it in, and the exempt advisory work does not take it out.",
+     "right": true
+    },
+    {
+     "text": "The notice follows the fund management activity itself, and any advisory work is merely incidental to it.",
+     "right": false,
+     "why_not": "It is holding the licence that brings the company in, not how its activities are ranked."
+    },
+    {
+     "text": "The licence and exempt adviser status would each bring it in by itself, so the second adds nothing.",
+     "right": false,
+     "why_not": "MAS said in 2019 that the earlier notice was not issued to exempt financial advisers as such."
+    }
+   ],
+   "advice_a": "Tell it yes. The notice binds it as the holder of a capital markets services licence, and the measures cover the systems it uses, subject to a narrow exception for those it cannot control.",
+   "advice_b": null,
+   "law": "Notice FSM-N22 applies to holders of a capital markets services licence. MAS said in 2019 that the earlier notice was not issued to exempt financial advisers as such, but that one otherwise licensed, for example with a capital markets services licence, would be subject to it.",
+   "takeaway": "An exemption under one licence does not cancel the duties under another.",
+   "note": "Yes, you are bound. The notice applies to every holder of a capital markets services licence ({1|Notice FSM-N22 para 1.1(h)}), and you hold one. You may have read that exempt financial advisers were left out. MAS said that of the earlier notice ({2|MAS 2019 response para 2.5}), but added that an exempt adviser who is otherwise licensed, for example with your licence, would be subject to it ({3|footnote 1 to para 2.5}). So giving advice as well makes no difference. Apply the measures to the systems your company uses, on the advisory side too ({4|Notice FSM-N22 para 2.1}), subject to the narrow exception for those you cannot control.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N22 (Cyber Hygiene, capital markets) para 1.1(h)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n22/notice-fsm-n22_20-aug-2024-1.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 2.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS 2019 response to feedback on the earlier Cyber Hygiene Notice para 2.5, footnote 1",
+     "url": "https://www.mas.gov.sg/-/media/mas/notices/pdf/responses-to-feedback-received-to-draft-notice-on-cyber-hygiene---6-august.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N22 (Cyber Hygiene, capital markets) para 2.1, system",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n22/notice-fsm-n22_20-aug-2024-1.pdf#page=4",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T018",
+    "T145",
+    "T019",
+    "T078"
+   ],
+   "support": [
+    {
+     "quote": "holders of a capital markets services licence under the SFA",
+     "from": "ch_fsm_n22.txt"
+    },
+    {
+     "quote": "representatives of financial advisers and individuals who are insurance agents.",
+     "from": "response_cyber_hygiene_2019.txt"
+    },
+    {
+     "quote": "However, please note that exempt financial advisers who are otherwise licensed by MAS e.g. as a capital markets services license holder or a bank will be subject to the Notice.",
+     "from": "response_cyber_hygiene_2019.txt"
+    },
+    {
+     "quote": "means any hardware or software that is used by the relevant entity;",
+     "from": "ch_fsm_n22.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-bound-07",
+   "pre": "The Singapore branch of an overseas bank asks whether MAS's four-hour downtime limit for critical systems binds it. Its home regulator",
+   "a": "sets no downtime limit",
+   "b": "already enforces a similar limit",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The branch must follow whichever limit is stricter, and MAS's will always be the stricter one.",
+     "right": false,
+     "why_not": "No comparison is needed. The notice applies to all banks in Singapore."
+    },
+    {
+     "text": "The notice binds all banks in Singapore, and has no exception for branches supervised at home.",
+     "right": true
+    },
+    {
+     "text": "A branch is treated as a separate Singapore company for the purposes of MAS's rules.",
+     "right": false,
+     "why_not": "It is not a separate company. It is bound because it is a bank in Singapore."
+    }
+   ],
+   "advice_a": "Tell it yes. It must meet MAS's limit for its critical systems whatever the home rule is, including where head office runs the system.",
+   "advice_b": null,
+   "law": "Notice FSM-N05 applies to all banks in Singapore. MAS said of the earlier notice that a branch office of an overseas institution regulated by MAS must comply, even if its systems are outsourced. Each critical system may have at most four hours of unscheduled downtime in any 12 months.",
+   "takeaway": "A Singapore branch answers to MAS's limit, whatever its home regulator requires.",
+   "note": "Yes, MAS's limit binds your branch. The notice applies to all banks in Singapore ({1|Notice FSM-N05 para 1}), and MAS has said that the branch office of an overseas institution must comply too ({2|MAS response on the earlier notice para 3.5}). What your home regulator does makes no difference. A similar rule at home does not replace MAS's, and the absence of one does not excuse you. So each critical system you rely on may have no more than four hours of unscheduled downtime in total in any 12 months ({3|Notice FSM-N05 para 5}), even if head office runs the system for you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=1",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the earlier Technology Risk Management Notice para 3.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/consultation-papers/response-to-consultation-paper_trm-notice.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T003",
+    "T013",
+    "T012",
+    "T033"
+   ],
+   "support": [
+    {
+     "quote": "This Notice is issued pursuant to section 29(1) of the Financial Services and Markets Act 2022 (the “Act”) and applies to all banks in Singapore (each a “Bank”).",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "any FI, including a Branch office of an overseas FI that is licensed, approved, or otherwise regulated by MAS must comply with Singapore’s laws and regulations.",
+     "from": "response_trm_notice.txt"
+    },
+    {
+     "quote": "The requirements set in the Notice are applicable to all such FIs which rely on systems in its operations, even if such systems are outsourced.",
+     "from": "response_trm_notice.txt"
+    },
+    {
+     "quote": "maximum unscheduled downtime for each critical system that affects the Bank’s operations or service to its customers does not exceed a total of 4 hours within any period of 12 months.",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  }
+ ]
+}

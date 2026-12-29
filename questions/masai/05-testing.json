@@ -1,0 +1,384 @@
+{
+ "topic": "testing",
+ "title": "Testing, validation and change",
+ "blurb": "What should happen before launch, and what a later change sets off.",
+ "questions": [
+  {
+   "id": "masai-testing-01",
+   "pre": "A bank needs formal independent validation of a high-risk AI lending model. The proposed validator is a qualified specialist who",
+   "a": "interviewed the model's developers at length",
+   "b": "wrote part of the model's code",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A validator may question the developers and replicate results, but should not have helped to build the model.",
+     "right": true
+    },
+    {
+     "text": "Interviewing developers is expected of every validator, but merely reading their code would rule one out.",
+     "right": false,
+     "why_not": "Validators may replicate results. The bar is having been part of development or deployment."
+    },
+    {
+     "text": "Writing code rules a validator out only until that person moves to a different department.",
+     "right": false,
+     "why_not": "A move does not make someone independent of work they helped to build."
+    }
+   ],
+   "advice_a": "Go ahead. Record how the validator reached conclusions independently, and that the validator remains responsible for them.",
+   "advice_b": "Choose someone else. The validator should be independent of the teams that developed and deployed the model.",
+   "law": "Use cases of high risk materiality should undergo formal independent validation before deployment, by competent people independent of the development and deployment teams. MAS says validators may engage developers, but should exercise independent judgement and stay responsible for their conclusions.",
+   "takeaway": "Talking to the builders is fine. Being one is not.",
+   "note": "Independence is about who built the model, not who spoke to whom. If the specialist only interviewed the developers, you can go ahead, because MAS accepts that validators may engage developers to understand the use case or replicate results ({1}). The specialist should still exercise independent judgement and stay responsible for the conclusions. If the specialist wrote part of the code, choose someone else. The Guidelines expect validators of high-risk uses to be independent of the development and deployment teams ({2}), however well qualified they are.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 10.56",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=41",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.19",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=26",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A075",
+    "A071",
+    "A070"
+   ],
+   "support": [
+    {
+     "quote": "Validators may engage developers to understand the use case, clarify documentation or replicate results.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "from the development and deployment teams. The validation process should provide effective",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "the AI use case. AI use cases assessed as having high risk materiality should undergo formal",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-testing-02",
+   "pre": "A bank rates a new AI lending tool as high risk. It plans to launch the tool first",
+   "a": "as a three-month pilot for 50 customers",
+   "b": "for all of its customers at once",
+   "post": ". It asks whether independent validation can wait until after launch.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "MAS treats every AI lending tool as high risk, however few customers it reaches at first.",
+     "right": false,
+     "why_not": "The rating comes from the bank's own assessment, not from a MAS list."
+    },
+    {
+     "text": "Validation may follow within three months of launch, provided that a person reviews every decision until then.",
+     "right": false,
+     "why_not": "The Guidelines contain no such grace period."
+    },
+    {
+     "text": "Validation comes before any high-risk use goes live, however limited the launch.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Complete formal independent validation before the first customer is affected.",
+   "advice_b": null,
+   "law": "High-risk uses should undergo formal independent validation before deployment. MAS says this applies to pilots and partial deployments too, although other life cycle controls may be adjusted for them. Pilots should have controls set beforehand that keep remaining risk within appetite.",
+   "takeaway": "A small launch is still a launch.",
+   "note": "No, finish the independent validation first, even if you start with only 50 customers. The Guidelines expect high-risk uses to be formally and independently validated before deployment ({1}). MAS says that applies to pilots and partial deployments as well ({2}). Other life cycle controls may be adjusted for a pilot, but this one stays. If you do run a pilot, set its own controls before it starts, such as a time limit or restricted access, so that the remaining risk stays within your risk appetite ({3|para 10.78}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.19",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=26",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.79",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=46",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.78",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=46",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A070",
+    "A073",
+    "A120",
+    "A121"
+   ],
+   "support": [
+    {
+     "quote": "the AI use case. AI use cases assessed as having high risk materiality should undergo formal",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "this applies irrespective of whether such use cases are pilots or partial deployments.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "guardrails, which may include time‑bound deployment, restricting user access, or other appropriate",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "may only be conducted after information from the partial deployments are available, or pre-deployment reviews may not have",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-testing-03",
+   "pre": "A bank's high-risk AI model will be validated by competent people who had no part in building or deploying it. They are",
+   "a": "staff from the bank's own risk team",
+   "b": "consultants from an outside firm",
+   "post": ". The bank asks whether MAS expects the other choice.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Validator independence is left entirely to the bank, so MAS has no view on who carries it out.",
+     "right": false,
+     "why_not": "The Guidelines look for independence from the development and deployment teams."
+    },
+    {
+     "text": "MAS looks for expertise and independence, and does not prescribe who the validator must be.",
+     "right": true
+    },
+    {
+     "text": "Having had no part in the build is enough to qualify anyone, whether staff or consultant.",
+     "right": false,
+     "why_not": "Validators also need the expertise and objectivity to challenge the developers."
+    }
+   ],
+   "advice_a": "No. Either is acceptable. Record the validators' expertise and their independence from the development and deployment teams.",
+   "advice_b": null,
+   "law": "Formal independent validation should be done by competent people independent of the development and deployment teams. MAS does not prescribe the function or party, and says institutions may engage external expertise if the validator meets those expectations.",
+   "takeaway": "Competent and independent, in-house or not.",
+   "note": "You can use either, so pick the team with the right skills. MAS does not prescribe who must carry out formal independent validation, and it accepts outside experts ({1}). What the Guidelines look for is competence, objectivity and independence from the people who developed and deployed the model ({2}). Your own risk staff can meet that, and so can consultants. Write down why the people chosen are qualified and independent.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 10.55",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=41",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.19",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=26",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A074",
+    "A071"
+   ],
+   "support": [
+    {
+     "quote": "MAS does not prescribe the function or party that must conduct formal independent validation.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "from the development and deployment teams. The validation process should provide effective",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-testing-04",
+   "pre": "An insurer is launching an AI pricing model. After launch, the model will",
+   "a": "stay as it is until staff retrain it",
+   "b": "retrain itself on new data without staff involvement",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A model that updates itself needs limits on what may change, checks on its data and closer watching.",
+     "right": true
+    },
+    {
+     "text": "Self-updating models should not be used for pricing, because no one approves each separate change.",
+     "right": false,
+     "why_not": "They are not ruled out. They call for enhanced controls."
+    },
+    {
+     "text": "Only the self-updating model needs change controls, since retraining by staff is routine maintenance.",
+     "right": false,
+     "why_not": "Retraining by staff can also be a significant change that needs review and re-approval."
+    }
+   ],
+   "advice_a": "Use your normal change controls. When staff retrain it, assess whether the change is significant and needs review and re-approval first.",
+   "advice_b": "Justify the automatic updates, define what may change, strengthen data quality checks and monitor performance more strictly.",
+   "law": "Significant changes to deployed AI should trigger review and re-approval before implementation. AI designed to update automatically should have enhanced controls: strict justification, clear limits on what may update, enhanced data quality checks and more stringent performance monitoring.",
+   "takeaway": "If it changes itself, set its limits first.",
+   "note": "Decide first how the model will change after launch. If it stays as it is until your staff retrain it, use your normal change process and ask each time whether the change is significant enough to need review and re-approval first ({1}). If it retrains itself, you should have enhanced controls before launch. Those are a strict justification for automatic updates, clear limits on what may change, stronger data quality checks and stricter performance monitoring ({2}). Automatic updating is not ruled out, but it asks more of you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.25(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=28",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.25(c)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=29",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A079",
+    "A078"
+   ],
+   "support": [
+    {
+     "quote": "changes should trigger appropriate reviews and re-approval processes before implementation.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "Implement enhanced controls for AI that are designed to be updated",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-testing-05",
+   "pre": "A bank uses a vendor's AI model for a high-risk purpose. A significant update to the model will",
+   "a": "be installed when the bank chooses",
+   "b": "be pushed out by the vendor without warning",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A pushed update falls outside the bank's change process, because nobody at the bank can approve it first.",
+     "right": false,
+     "why_not": "MAS says the change framework should apply to vendor updates too."
+    },
+    {
+     "text": "The bank should stop using any vendor model that can change without its written approval.",
+     "right": false,
+     "why_not": "MAS accepts that this can happen and looks for compensating controls."
+    },
+    {
+     "text": "Where a high-risk use may change before review, stronger monitoring should help make up for it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Review and re-approve the update before installing it, as you would a significant change to your own model.",
+   "advice_b": "Apply enhanced monitoring now. When you learn of the update, review and re-approve it as you would your own significant change. Seek contract terms that give earlier notice.",
+   "law": "The change framework should apply to vendor updates. Significant changes should be reviewed and re-approved before implementation. For high-risk uses where vendors may update without prior assessment, compensating controls such as enhanced monitoring should be applied. Contracts should give risk-proportionate visibility of updates.",
+   "takeaway": "No warning from the vendor means closer watching by you.",
+   "note": "Treat a vendor's update like a change to your own model. If you control the timing, review and re-approve the update before you install it, because it is significant ({1}). If the vendor can push it out without warning, you cannot do that in time. For a high-risk use, MAS then looks for compensating controls such as enhanced monitoring ({2}). Once you learn of the update, review and re-approve it as a significant change, and ask for contract terms that give you sight of changes reasonably expected to affect performance, behaviour or risk ({3|para 9.14}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.25(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=28",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.74",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=45",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 9.14",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=30",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A079",
+    "A080",
+    "A104",
+    "A081"
+   ],
+   "support": [
+    {
+     "quote": "changes should trigger appropriate reviews and re-approval processes before implementation.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "The change assessment framework mentioned in paragraph 5.25. of the Guidelines should also apply consistently to vendor-driven updates of third-party AI.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "risk-proportionate degree of visibility into updates or changes to third-party AI that could reasonably be expected to affect",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "an FI should implement compensating controls such as enhanced monitoring to mitigate the risks associated with significant vendor-driven updates",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-testing-06",
+   "pre": "An insurer is documenting how it built and tested a generative AI claims assistant. Given the same prompt twice, the assistant",
+   "a": "gives exactly the same answer",
+   "b": "words its answer differently each time",
+   "post": ". Should the file let a reviewer reproduce its exact answers?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Generative AI is exempt from the documentation expectations because its answers cannot be reproduced.",
+     "right": false,
+     "why_not": "The expectations still apply. They are aimed at the testing process."
+    },
+    {
+     "text": "The file should let someone repeat the testing, not recreate each answer.",
+     "right": true
+    },
+    {
+     "text": "Keeping the final test scores is enough for a reviewer, so nothing needs to be repeatable.",
+     "right": false,
+     "why_not": "The file should let a reviewer understand and potentially repeat the testing."
+    }
+   ],
+   "advice_a": "No. Document the build and the testing well enough for an independent reviewer to understand them and repeat the testing process.",
+   "advice_b": null,
+   "law": "Documentation should let an independent party understand and potentially replicate the implementation and the evaluation and testing process, in proportion to risk. MAS says the aim is to replicate the testing process rather than the exact model outputs.",
+   "takeaway": "Make the test repeatable, not the answer.",
+   "note": "No, you do not need a file that recreates each answer. The Guidelines ask for documents that let an independent reviewer understand the build and potentially repeat the evaluation and testing ({1}). MAS changed the text to make clear that the aim is to replicate the testing process, not the exact outputs ({2}). So it makes no difference whether your assistant repeats itself word for word. Match the depth to the risk.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.17",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=25",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.44",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=39",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A077",
+    "A076"
+   ],
+   "support": [
+    {
+     "quote": "and potentially replicate the implementation of the AI system or model and its evaluation and testing",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "enable replication of the evaluation and testing process, rather than the exact model outputs",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  }
+ ]
+}

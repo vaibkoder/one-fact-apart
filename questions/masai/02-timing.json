@@ -1,0 +1,424 @@
+{
+ "topic": "timing",
+ "title": "Dates, status and other MAS rules",
+ "blurb": "What is due when, what is binding, and which existing rules still apply to AI.",
+ "questions": [
+  {
+   "id": "masai-timing-01",
+   "pre": "An insurer cannot rely on basic AI policies. It has one gap left for its low-risk AI tools:",
+   "a": "it has no inventory of them",
+   "b": "it has no process for monitoring them",
+   "post": ". It asks when MAS expects the gap to be closed.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The inventory was due when the Guidelines were issued, and monitoring is due when they take effect.",
+     "right": false,
+     "why_not": "Neither was due on issue. The dates are October 2027 and October 2028."
+    },
+    {
+     "text": "Low-risk tools need monitoring only after they have been in the inventory for a year.",
+     "right": false,
+     "why_not": "There is no such rule. Section 5 is to be met by October 2028, and sooner for high-risk uses."
+    },
+    {
+     "text": "Inventory work comes in the first stage, life cycle controls in the second.",
+     "right": true
+    }
+   ],
+   "advice_a": "Close it by 7 October 2027. The inventory is part of Section 4.",
+   "advice_b": "Close it by 7 October 2028. Monitoring is part of Section 5. Start planning now.",
+   "law": "The Guidelines take effect on 7 October 2027. Institutions may meet Sections 3 and 4 (oversight, identification, inventory and risk rating) from then, and Sections 5 and 6 (life cycle controls, capability and capacity) by 7 October 2028.",
+   "takeaway": "Know your AI by 2027, control it all by 2028.",
+   "note": "The Guidelines come in two stages, so the date depends on the gap. An inventory is in Section 4, which you should meet from 7 October 2027 ({1}). MAS confirms that oversight, identification, inventory and risk rating come first, within 12 months of issue ({2}). Monitoring is in Section 5, which you should meet by 7 October 2028. That later date suits your low-risk tools, but start planning the monitoring now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 1.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 13.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=51",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A025",
+    "A026",
+    "A059",
+    "A030"
+   ],
+   "support": [
+    {
+     "quote": "These Guidelines take effect on 7 October 2027. FIs may meet the expectations set out in Sections 3 to",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "processes for identification, inventorisation and risk materiality assessments) by 12 months.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "An FI should establish and maintain an accurate inventory of AI use cases, systems or models across",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "of all deployed AI (including third-party AI used in the FI).",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-timing-02",
+   "pre": "A bank plans to fit missing life cycle controls to an AI tool by October 2028. The bank has rated the tool",
+   "a": "high risk",
+   "b": "low risk",
+   "post": ". It asks whether that timetable is acceptable.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "High-risk tools have a fixed date of their own, exactly one year before all the others.",
+     "right": false,
+     "why_not": "MAS gives no fixed earlier date. It says as soon as possible."
+    },
+    {
+     "text": "MAS asks firms not to hold back controls on high-risk uses until the final date.",
+     "right": true
+    },
+    {
+     "text": "High-risk tools get no transition period, so their controls were due when the Guidelines were issued.",
+     "right": false,
+     "why_not": "The Guidelines do not take effect until October 2027. MAS says as soon as possible."
+    }
+   ],
+   "advice_a": "No. Bring the work forward and apply appropriate controls as soon as possible.",
+   "advice_b": "Yes. Keep the plan and finish by 7 October 2028.",
+   "law": "Sections 5 and 6 are to be met by 7 October 2028. MAS's response paper adds that appropriate life cycle controls for high-risk use cases should be applied as soon as possible, and not delayed until the end of the 24 months.",
+   "takeaway": "October 2028 is not the plan for high-risk AI.",
+   "note": "That timetable works only if the tool is low risk. Life cycle controls sit in Section 5 of the Guidelines, which you should meet by 7 October 2028 ({1}). If you have rated the tool high risk, bring the work forward. MAS says controls for high-risk uses should be applied as soon as possible and not left to the end of the 24 months ({2}). It sets no separate fixed date for them, but October 2028 should not be your target for this tool.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 1.8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 13.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=51",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A025",
+    "A027"
+   ],
+   "support": [
+    {
+     "quote": "These Guidelines take effect on 7 October 2027. FIs may meet the expectations set out in Sections 3 to",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "an FI should apply appropriate lifecycle controls for its high risk use cases as soon as possible, and not delay",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-timing-03",
+   "pre": "A small money-changer meets the test for basic AI policies. One item is unfinished:",
+   "a": "its list of approved AI tools",
+   "b": "staff education on its AI policies",
+   "post": ". It asks whether it has until October 2028 to finish.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Firms on the lighter track have one date, October 2027, for all their basic policies.",
+     "right": true
+    },
+    {
+     "text": "Small firms get no transition period, so the item was due when the Guidelines were issued.",
+     "right": false,
+     "why_not": "MAS gives these firms 12 months from issue."
+    },
+    {
+     "text": "Both items are life cycle controls, which every firm should finish by October 2027.",
+     "right": false,
+     "why_not": "They are parts of basic policies, and life cycle controls have a later date."
+    }
+   ],
+   "advice_a": "No. Finish it by 7 October 2027, along with the rest of your basic policies.",
+   "advice_b": null,
+   "law": "Basic policies should at least cover approved tools and staff education, among other items. MAS's response paper says an institution that meets the test for basic policies should complete implementation within 12 months of issue.",
+   "takeaway": "The lighter track has the shorter timetable.",
+   "note": "No, you should finish by 7 October 2027. An approved tool list and staff education are both part of the minimum for basic AI policies ({1}). MAS says firms on that lighter track should complete everything within 12 months of issue ({2}). The later date in October 2028 is for firms on the full track, which have life cycle controls and wider capability work to do. Training may look like that later work, but for you it is simply part of the basic policies.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 2.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 13.6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=51",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A018",
+    "A028",
+    "A020",
+    "A025"
+   ],
+   "support": [
+    {
+     "quote": "Basic AI governance policies and procedures should minimally include the following:",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "should complete implementation by 12 months.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "staff education on the FI’s AI-related policies;",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "These Guidelines take effect on 7 October 2027. FIs may meet the expectations set out in Sections 3 to",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-timing-04",
+   "pre": "A bank is writing its risk register and wants each entry to state the legal effect correctly. This entry covers",
+   "a": "reporting a relevant technology incident to MAS late",
+   "b": "leaving an AI tool out of the AI inventory without good reason",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Both entries are breaches of law, but late reporting carries the heavier penalty of the two.",
+     "right": false,
+     "why_not": "Contravening Guidelines is not an offence and attracts no civil penalty."
+    },
+    {
+     "text": "Only the inventory gap is a breach, because the newer Guidelines replace the older Notice.",
+     "right": false,
+     "why_not": "The Guidelines complement existing rules. The Notice still binds."
+    },
+    {
+     "text": "One lapse breaks a binding Notice. The other misses a supervisory expectation.",
+     "right": true
+    }
+   ],
+   "advice_a": "Record it as a breach of a binding requirement. The Notice requires a bank to tell MAS as soon as possible, and within one hour of discovery.",
+   "advice_b": "Record it as falling short of MAS's expectations once the Guidelines take effect, with possible supervisory consequences but no offence or civil penalty.",
+   "law": "Notices primarily impose legally binding requirements. Notice FSM-N05 requires a bank to report a relevant incident as soon as possible, and within one hour of discovery. Contravening Guidelines is not an offence and attracts no civil penalty, but observance may affect MAS's overall risk assessment.",
+   "takeaway": "Notices bind. Guidelines shape how MAS sees you.",
+   "note": "These two entries should read differently. Late reporting of a relevant technology incident breaches a binding Notice, which says a bank must tell MAS as soon as possible and within one hour of discovery ({1}). Leaving a tool out of the AI inventory without good reason would fall short of Guidelines that take effect in October 2027 ({2|MAS AI Guidelines, para 4.5}). That is not an offence and attracts no civil penalty, but how well you observe guidelines may affect MAS's overall risk assessment of you ({3|MAS's page on its regulatory instruments}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05, para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf?sc_lang=en#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS AI Guidelines, para 4.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=14",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Supervisory Approach and Regulatory Instruments, item 4",
+     "url": "https://www.mas.gov.sg/regulation/mas-supervisory-approach-and-regulatory-instruments",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A034",
+    "A059",
+    "A031",
+    "A032",
+    "A033",
+    "A025",
+    "A038"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon",
+     "from": "notice_fsm_n05.txt"
+    },
+    {
+     "quote": "An FI should establish and maintain an accurate inventory of AI use cases, systems or models across",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "How well an institution or person observes the guidelines may have an impact on MAS' overall risk assessment of that institution or person.",
+     "from": "mas_page_instruments.txt"
+    },
+    {
+     "quote": "Contravening guidelines is not a criminal offence and does not attract civil penalties, but specified institutions or persons should observe the spirit of these guidelines.",
+     "from": "mas_page_instruments.txt"
+    },
+    {
+     "quote": "Notices primarily impose legally binding requirements on a specified class of financial institutions or persons.",
+     "from": "mas_page_instruments.txt"
+    },
+    {
+     "quote": "These Guidelines take effect on 7 October 2027. FIs may meet the expectations set out in Sections 3 to",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "The Guidelines complement existing legislation and guidelines issued by the MAS.",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-timing-05",
+   "pre": "An insurer rates its AI underwriting model as high risk. The model's launch date",
+   "a": "was March 2025, before the Guidelines were issued",
+   "b": "is March 2027, after the Guidelines were issued",
+   "post": ". Should MAS's life cycle controls cover it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Neither launch date matters, because models are covered only once they are retrained or materially changed.",
+     "right": false,
+     "why_not": "The Guidelines do not wait for a change before covering deployed AI."
+    },
+    {
+     "text": "The Guidelines look at AI in use, and make no exception for older models.",
+     "right": true
+    },
+    {
+     "text": "MAS keeps a fixed list of high-risk uses, and everything on the list is covered from launch.",
+     "right": false,
+     "why_not": "There is no fixed list. MAS mentions underwriting as an example, and the insurer makes the rating."
+    }
+   ],
+   "advice_a": "Yes. Bring it into your inventory and apply appropriate life cycle controls as soon as possible, because you rate it high risk.",
+   "advice_b": null,
+   "law": "The expectations apply across the institution's AI use cases, and monitoring should cover all deployed AI. The Guidelines give no exemption for AI already in use. Controls for high-risk use cases should be applied as soon as possible.",
+   "takeaway": "There is no free pass for models already live.",
+   "note": "Yes, cover this model whichever side of the issue date it launched. The Guidelines give no exemption for AI already in use, and MAS describes life cycle controls as applying across your use cases ({1}). Monitoring, for example, should cover all deployed AI ({2}). Because you rate the model high risk, apply appropriate controls as soon as possible and do not leave them for later. Put the model in your inventory, whenever it was launched.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 13.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=51",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.23",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=27",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A029",
+    "A030",
+    "A027",
+    "A025"
+   ],
+   "support": [
+    {
+     "quote": "the application of lifecycle controls across the FI’s use cases",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "of all deployed AI (including third-party AI used in the FI).",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "an FI should apply appropriate lifecycle controls for its high risk use cases as soon as possible, and not delay",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "These Guidelines take effect on 7 October 2027. FIs may meet the expectations set out in Sections 3 to",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-timing-06",
+   "pre": "A bank's critical payment system fails and customers cannot pay for hours. The bank accepts this is a relevant incident. The cause was",
+   "a": "a faulty AI model",
+   "b": "an ordinary software bug",
+   "post": ". When should the bank tell MAS?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Existing incident reporting looks at the failure's effect, not its cause.",
+     "right": true
+    },
+    {
+     "text": "The AI Guidelines set their own one-hour limit for AI failures, which matches the limit in the Notice.",
+     "right": false,
+     "why_not": "The Guidelines set no reporting deadline, and MAS does not intend to add AI-specific reporting for now."
+    },
+    {
+     "text": "Reporting can wait until the cause is known, since the report must explain it.",
+     "right": false,
+     "why_not": "First notice is due within one hour of discovery. The root cause report comes later."
+    }
+   ],
+   "advice_a": "Tell MAS as soon as possible, and within one hour of discovering the incident. Send the root cause report within 14 days of discovery, unless MAS allows longer.",
+   "advice_b": null,
+   "law": "Notice FSM-N05 requires a bank to notify MAS as soon as possible, and within one hour, of discovering a relevant incident. A root cause report follows within 14 days of discovery, or longer if MAS allows. MAS says existing reporting applies whatever the root cause.",
+   "takeaway": "An AI cause does not stop the one-hour clock.",
+   "note": "You must tell MAS as soon as possible, and no later than one hour after discovering the incident ({1}). You must then send a root cause and impact report within 14 days of discovery, unless MAS allows longer ({2|para 8}). It makes no difference that an AI model caused the failure. MAS does not intend to add AI-specific incident reporting for now, and says existing requirements apply whatever the root cause ({3}). Do not wait to confirm the cause before you give the first notice.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05, para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf?sc_lang=en#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05, para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf?sc_lang=en#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.69",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=44",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A034",
+    "A036",
+    "A037",
+    "A035"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon",
+     "from": "notice_fsm_n05.txt"
+    },
+    {
+     "quote": "A Bank must submit a root cause and impact analysis report to the Authority, within 14",
+     "from": "notice_fsm_n05.txt"
+    },
+    {
+     "quote": "irrespective of whether the root cause of the incident is AI-",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe",
+     "from": "notice_fsm_n05.txt"
+    }
+   ]
+  }
+ ]
+}

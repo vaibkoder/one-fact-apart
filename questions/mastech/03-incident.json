@@ -1,0 +1,573 @@
+{
+ "topic": "incident",
+ "title": "Is it reportable?",
+ "blurb": "Which failures and attacks must be notified to MAS, and which need not be.",
+ "questions": [
+  {
+   "id": "mastech-incident-01",
+   "pre": "A server in a bank's critical system failed without warning. The backup took over",
+   "a": "at once, with no effect on any service",
+   "b": "after most customers' payments had failed for two hours",
+   "post": ". Must the bank notify MAS?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A failure is reportable only if the backup also fails or is slow to start.",
+     "right": false,
+     "why_not": "The backup is not the test. The effect on operations and customers is."
+    },
+    {
+     "text": "The test is the effect on operations and customers, not the failure of a component.",
+     "right": true
+    },
+    {
+     "text": "A failure becomes reportable once it has lasted for more than an hour.",
+     "right": false,
+     "why_not": "The hour is the time for telling MAS, not a minimum length."
+    }
+   ],
+   "advice_a": "Tell it no. The backup worked as designed and nothing was disrupted. Record the failure and repair the server.",
+   "advice_b": "Tell it yes. Notify MAS as soon as possible and within one hour of discovery, then prepare the root cause report.",
+   "law": "Notice FSM-N05 requires notification of a malfunction or security incident with severe and widespread impact on operations, or material impact on customer service. MAS's FAQ says that a failure recovered through high availability, without affecting the system's proper functioning, need not be reported.",
+   "takeaway": "Report the impact on customers or operations, not the broken server.",
+   "note": "Ask what customers and the business felt, not what broke. MAS must be told of a system malfunction that has a severe and widespread impact on your operations or materially impacts your service to customers ({1|Notice FSM-N05 para 2}). If the backup took over at once and nothing was affected, you need not report it ({3|MAS FAQ, A7}), so record it and repair the server. If most customers' payments failed for two hours first, you must notify MAS as soon as possible and within an hour of discovery ({2|Notice FSM-N05 para 7}). A root cause report must follow within 14 days, unless MAS allows longer ({4|para 8}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T049",
+    "T052",
+    "T056",
+    "T066"
+   ],
+   "support": [
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the bank’s operations or materially impacts the Bank’s service to its customers;",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "FIs do not need to report a system or component failure which has been recovered through a “high availability” configuration and does not affect the proper functioning of the system.",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "A Bank must submit a root cause and impact analysis report to the Authority, within 14 days or such longer period as the Authority may allow, from the discovery of the relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-incident-02",
+   "pre": "Monitoring shows that hackers attacked a digital payment token exchange's critical trading system. The attack",
+   "a": "was blocked and had no effect",
+   "b": "got through and stopped trading all day",
+   "post": ". Must the exchange notify MAS?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Blocked attacks go into a yearly return to MAS, and only successful ones are reported at once.",
+     "right": false,
+     "why_not": "The notice has no yearly return. MAS says that attempted intrusions need not be notified."
+    },
+    {
+     "text": "An attack is reportable once a full trading day is lost, and not before then.",
+     "right": false,
+     "why_not": "Loss of a trading day is not the test. Material impact on service is."
+    },
+    {
+     "text": "A failed attempt is not a relevant incident, but a breach with that effect on customers is.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it no. The technology risk notice does not call for a report of an attempt that failed. Keep the record and use it to improve defences.",
+   "advice_b": "Tell it yes. Notify MAS as soon as possible and within one hour of discovery.",
+   "law": "Notice FSM-N13 requires notification of an IT security incident with severe and widespread impact on operations, or material impact on service to customers. MAS's FAQ says that attempted intrusions are outside the definition of a relevant incident.",
+   "takeaway": "Attempts are not notifiable. Successful attacks are, if they hurt operations or service.",
+   "note": "The outcome of the attack decides this. If it was blocked and had no effect, you do not have to notify MAS under the technology risk notice, because MAS treats attempted intrusions as outside the definition ({3|MAS FAQ, A17}). Keep the record and learn from it. If the attackers got through and stopped trading all day, that is a security incident with a material impact on your service to customers ({1|Notice FSM-N13 para 2}). You must then notify MAS as soon as possible, and no later than one hour after you discover it ({2|para 7}). You must do so even if nothing was stolen.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N13 (Technology Risk Management, payment systems and token services) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n13/mas-notice-fsm-n13.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N13 (Technology Risk Management, payment systems and token services) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n13/mas-notice-fsm-n13.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A17",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T051",
+    "T054",
+    "T057"
+   ],
+   "support": [
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the relevant entity’s operations or materially impacts the relevant entity’s service to its customers;",
+     "from": "trm_fsm_n13.txt"
+    },
+    {
+     "quote": "must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n13.txt"
+    },
+    {
+     "quote": "There is no requirement for FIs to notify MAS of attempted intrusions as they do not fall within the scope of Relevant Incident under the Notice.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-incident-03",
+   "pre": "A bank learns that an unplanned fault has stopped cash withdrawals at",
+   "a": "one of its cash machines in a shopping mall",
+   "b": "all of its cash machines across the island",
+   "post": ". Must it notify MAS within the hour?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An isolated outage lacks the scale of impact that makes an incident reportable.",
+     "right": true
+    },
+    {
+     "text": "An outage is reportable once it affects more than half of a bank's cash machines.",
+     "right": false,
+     "why_not": "The notice sets no percentage. It asks about impact."
+    },
+    {
+     "text": "Cash machine faults are ordinary operational events, reportable only when the whole network goes down.",
+     "right": false,
+     "why_not": "A fault short of the whole network is reportable if its impact meets the test."
+    }
+   ],
+   "advice_a": "Tell it that this is unlikely to be reportable. Fix the machine, record the outage and check that the fault is not spreading.",
+   "advice_b": "Tell it yes. Notify MAS as soon as possible and within one hour of discovery.",
+   "law": "Under Notice FSM-N05 an incident is reportable if it has a severe and widespread impact on operations or materially impacts service to customers. MAS's FAQ says that isolated cash machine outages without that impact are unlikely to be reportable.",
+   "takeaway": "A critical system can have small faults that are not reportable.",
+   "note": "Scale is what matters here. One dead machine in a mall is unlikely to be reportable, because MAS has said so of isolated outages that have no widespread impact on operations and do not materially affect customers ({3|MAS FAQ, A6}). Fix it, record it and check that the fault is not spreading. If every machine on the island has stopped, that is a malfunction that materially impacts your service to customers ({1|Notice FSM-N05 para 2}). You must notify MAS as soon as possible and within an hour of discovering it ({2|para 7}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T049",
+    "T052",
+    "T058"
+   ],
+   "support": [
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the bank’s operations or materially impacts the Bank’s service to its customers;",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "Isolated ATM outages that do not have a widespread impact on an FI’s operations or materially impact services to customers are unlikely to be considered as reportable events.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-incident-04",
+   "pre": "Malware has infected 50 of an insurer's 1,000 office computers. As a result, the insurer",
+   "a": "replaces the machines without losing any service",
+   "b": "cannot serve its customers for two days",
+   "post": ". Must it notify MAS?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A loss of service becomes reportable once it has lasted for more than a day.",
+     "right": false,
+     "why_not": "The notice sets no minimum length. It asks about impact."
+    },
+    {
+     "text": "The number of machines does not decide it. The effect on operations and customers does.",
+     "right": true
+    },
+    {
+     "text": "Infections of office computers fall outside the notice unless they stop the insurer serving its customers.",
+     "right": false,
+     "why_not": "They are not excluded, and a severe and widespread impact on operations is also enough."
+    }
+   ],
+   "advice_a": "Tell it that notification is not required if the assessment confirms no severe and widespread impact on operations and no material impact on service. Record the assessment.",
+   "advice_b": "Tell it yes. Notify MAS as soon as possible and within one hour of discovering an incident with that impact.",
+   "law": "Notice FSM-N03 covers incidents with severe and widespread impact on operations, or material impact on service to customers. MAS was asked about malware on 50 of 1,000 computers. Its FAQ says that the institution must assess that impact.",
+   "takeaway": "Count the customers and operations affected, not the infected machines.",
+   "note": "The number of infected machines does not answer this. MAS was asked about 50 computers out of 1,000, and said that you must assess whether the breach has a severe and widespread impact on your operations or materially impacts your service to customers ({3|MAS FAQ, A18}). If you replaced the machines without losing any service, and your assessment confirms that there was no such impact, you need not notify ({4|A19}). If you cannot serve customers for two days, the test is met ({1|Notice FSM-N03 para 2}). You must then notify MAS as soon as possible and within an hour of discovery ({2|para 7}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A18",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A19",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T050",
+    "T053",
+    "T059",
+    "T061"
+   ],
+   "support": [
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the insurer’s operations or materially impacts the insurer’s service to its customers;",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "An insurer must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "the FI must assess whether the security breach has a severe and widespread impact on its operations or materially impacts the FI’s service to its customers.",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "An FI is not required to notify MAS of an IT security incident if it did not have a severe and widespread impact on the FI’s operations or materially impact the FI’s service to its customers.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-incident-05",
+   "pre": "A denial of service attack shut most of a bank's customers out of online banking for a day. Customer information was",
+   "a": "also stolen during the attack",
+   "b": "not touched at all",
+   "post": ". Must the bank notify MAS within the hour?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every denial of service attack must be notified, however small its effect.",
+     "right": false,
+     "why_not": "The attack must also have the required impact."
+    },
+    {
+     "text": "Any attack that goes on for a full day must be notified, whatever it affects.",
+     "right": false,
+     "why_not": "There is no such time test. Impact is what counts."
+    },
+    {
+     "text": "The loss of service to customers meets the test, with or without the theft.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes. Notify MAS as soon as possible and within one hour of discovery, and say what is known about customer information.",
+   "advice_b": null,
+   "law": "Under Notice FSM-N05 an IT security incident includes a denial of service attack on a critical system. It is reportable if it materially impacts service to customers. MAS's FAQ confirms this even where no customer information was compromised.",
+   "takeaway": "Losing service is enough. An incident need not involve stolen data.",
+   "note": "Yes, notify MAS whether or not information was taken. A denial of service attack on a critical system is an IT security incident ({1|Notice FSM-N05 para 2}), and shutting most customers out for a day materially impacts your service to them ({2|same paragraph}). That is enough. MAS has said that such an attack must be reported even if no customer information was compromised ({4|MAS FAQ, A16}). So tell MAS as soon as possible, and within one hour of discovering the incident ({3|Notice FSM-N05 para 7}). If information was stolen as well, say so, but do not hold back the call while you find out.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 2, IT security incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A16",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T064",
+    "T049",
+    "T052",
+    "T060"
+   ],
+   "support": [
+    {
+     "quote": "a critical system, or a system which compromises the security, integrity or confidentiality of customer information;",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the bank’s operations or materially impacts the Bank’s service to its customers;",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "materially impacts the FI’s service to its customers, even if no customer information was compromised.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-incident-06",
+   "pre": "Hackers break into a bank's customer database and copy most customers' records. The bank's services",
+   "a": "stay up throughout",
+   "b": "are down for a full day",
+   "post": ". Should it plan to notify MAS within the hour?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Theft on this scale should be treated as notifiable even if no service goes down.",
+     "right": true
+    },
+    {
+     "text": "The theft of any customer record is expressly listed as a relevant incident.",
+     "right": false,
+     "why_not": "The notice tests the impact on operations or service. It does not list theft."
+    },
+    {
+     "text": "Every successful break-in to a bank's systems must be notified within the hour.",
+     "right": false,
+     "why_not": "A break-in must also have the required impact."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify MAS as soon as possible and within one hour of discovery. Do not spend the hour debating whether theft alone affects service.",
+   "advice_b": null,
+   "law": "Under Notice FSM-N05, a breach of a system that compromises customer information is an IT security incident. It is reportable if it has a severe and widespread impact on operations or materially impacts service to customers.",
+   "takeaway": "When a large theft leaves services running, notify first and debate the wording later.",
+   "note": "Yes, plan to call MAS within the hour whether or not your services go down. A break-in that compromises customer information is a security incident ({1|Notice FSM-N05 para 2}). It is reportable if it has a severe and widespread impact on operations or materially impacts your service to customers ({2|same paragraph}). A full day's outage plainly meets that. Whether a large theft meets it while services keep running is not settled by the words of the notice, so take the prudent course and notify. The time limit is one hour from discovery ({3|para 7}), which leaves no room for a long discussion about the definition.",
+   "position": "cautious",
+   "open_note": "The Notice does not say whether theft of customer information meets the impact test when operations and services keep running. The prudent course is to notify.",
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 2, IT security incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T064",
+    "T049",
+    "T052"
+   ],
+   "support": [
+    {
+     "quote": "a critical system, or a system which compromises the security, integrity or confidentiality of customer information;",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the bank’s operations or materially impacts the Bank’s service to its customers;",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-incident-07",
+   "pre": "An insurer finds that someone got into one of its computer systems without permission. No customer information was compromised, and no operation or service was affected. The intruder was",
+   "a": "one of its own employees",
+   "b": "an outside hacker",
+   "post": ". Must it notify MAS under the technology risk notice?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Unauthorised access is reportable only where it is done for gain, and none is shown here.",
+     "right": false,
+     "why_not": "Motive is no part of the test. The impact is."
+    },
+    {
+     "text": "An intrusion without the required impact is not reportable, whoever was behind it.",
+     "right": true
+    },
+    {
+     "text": "An intrusion is reportable only when customer information has been taken.",
+     "right": false,
+     "why_not": "Impact on operations or service can be enough without that."
+    }
+   ],
+   "advice_a": "Tell it no. Record the assessment, investigate how it happened and close the gap. Notify within the hour if a severe and widespread impact on operations, or a material impact on service, comes to light.",
+   "advice_b": null,
+   "law": "Notice FSM-N03 requires notification of an incident with severe and widespread impact on operations, or material impact on service to customers. MAS's FAQ says that a security incident without that impact need not be notified.",
+   "takeaway": "Who broke in does not matter for notification. What it did to the business does.",
+   "note": "No, not on these facts. An incident must be notified only if it has a severe and widespread impact on your operations or materially impacts your service to customers ({1|Notice FSM-N03 para 2}). MAS confirmed this when asked about unauthorised access by an employee that did no major damage ({2|MAS FAQ, A19}), and the test is no different for an outsider. Still, write down how you reached the view that nothing was affected, find out how it happened and close the gap. If the investigation shows such an impact after all, notify MAS within an hour of discovering it ({3|Notice FSM-N03 para 7}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A19",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T050",
+    "T061",
+    "T053"
+   ],
+   "support": [
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the insurer’s operations or materially impacts the insurer’s service to its customers;",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "An FI is not required to notify MAS of an IT security incident if it did not have a severe and widespread impact on the FI’s operations or materially impact the FI’s service to its customers.",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "An insurer must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n03.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-incident-08",
+   "pre": "A licensed fund manager's operations will be severely and widely disrupted. It asks how quickly to tell MAS. The cause is",
+   "a": "the failure of a critical system",
+   "b": "a flood that has closed its office",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A flood that closes an office is also a system failure, so the technology notice covers both.",
+     "right": false,
+     "why_not": "A flood is not a system failure. The expectation there comes from the continuity guidelines."
+    },
+    {
+     "text": "MAS must hear within the hour of any disruption to a licensed firm, however small.",
+     "right": false,
+     "why_not": "Both sources look for a serious effect."
+    },
+    {
+     "text": "Both call for word to MAS within an hour, one by law and the other by MAS's guidelines.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it to notify MAS as soon as possible, and within one hour of discovery. For the system failure this is a legal duty. For the flood it is what MAS expects.",
+   "advice_b": null,
+   "law": "Notice FSM-N21 requires notification within one hour of discovering a relevant incident, which must involve a system malfunction or security incident. The Business Continuity Management Guidelines set the same time for any incident that will severely disrupt business operations.",
+   "takeaway": "A flood and a system failure lead to the same call within the same hour.",
+   "note": "Call MAS within the hour, whichever it is. If a critical system has failed with a severe and widespread impact on your operations, you must notify MAS as soon as possible and no later than one hour after discovery ({2|Notice FSM-N21 para 7}). A flood is not a system malfunction or a security incident, so that notice does not cover it ({1|para 2}). But MAS's guidelines on business continuity expect the same call, within one hour, for any incident that will severely disrupt your business ({3|Business Continuity Guidelines para 9.6}). One is a legal duty and the other an expectation, but what you do is the same.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Business Continuity Management Guidelines para 9.6",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf#page=19",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T140",
+    "T139",
+    "T063"
+   ],
+   "support": [
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the specified financial institution’s operations or materially impacts the specified financial institution’s service to its customers;",
+     "from": "trm_fsm_n21.txt"
+    },
+    {
+     "quote": "A specified financial institution must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident",
+     "from": "trm_fsm_n21.txt"
+    },
+    {
+     "quote": "hour upon the discovery of incidents where business operations will be severely disrupted, or when the BCP is going to be activated in response to an incident.",
+     "from": "bcm_guidelines_2022.txt"
+    }
+   ]
+  }
+ ]
+}

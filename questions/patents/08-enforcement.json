@@ -1,0 +1,466 @@
+{
+ "topic": "enforcement",
+ "title": "Threats, validity and public rights",
+ "blurb": "Warning letters, attacks on validity, marking, and use without the owner's consent.",
+ "questions": [
+  {
+   "id": "patents-enforcement-01",
+   "pre": "A patent owner wants to write to a company that makes and sells a fan. It has not yet checked whether the fan infringes. The letter will threaten proceedings for",
+   "a": "making the fans for sale, and nothing else",
+   "b": "making and selling the fans",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A manufacturer is expected to know about patents in its field, while a seller of goods is not.",
+     "right": false,
+     "why_not": "The exemption depends on the act that is threatened, not on what the recipient should know."
+    },
+    {
+     "text": "A threat about selling harms the recipient's reputation, and only that kind of harm is compensated.",
+     "right": false,
+     "why_not": "The Act allows damages for any loss caused by the threats. Reputation is not the dividing line."
+    },
+    {
+     "text": "Threats about making goods for sale are exempt from a groundless threats claim, but threats about selling them are not.",
+     "right": true
+    }
+   ],
+   "advice_a": "The letter may go. A threat limited to making a product for disposal cannot be the subject of a groundless threats claim. Keep selling and supplying out of it.",
+   "advice_b": "Do not send it yet. Check infringement and validity first, or send only a notice that the patent exists. A threat about selling can lead to a claim against the owner.",
+   "law": "A person aggrieved by a threat of patent proceedings may sue the person making it, unless the acts infringe and the patent is not shown to be invalid. No claim lies for a threat about making or importing a product for disposal, or using a process. Threats about selling are not exempt.",
+   "takeaway": "Threaten the maker over making. Adding selling opens you to a claim.",
+   "note": "One extra word in this letter matters. Anyone aggrieved by a threat to sue for patent infringement can bring a claim against you if the threat proves to be unjustified ({1|Patents Act s 77(1)}). A threat limited to making a product for disposal is exempt ({2|s 77(4)}). Once you add selling, supplying or installing, the exemption is gone, as the Court of Appeal has held ({3|Bean Innovations v Flexon [2001] SGCA 42 at [11]}). If you want to mention sales, check infringement and validity first. You can also simply tell them that the patent exists, which is not a threat ({4|s 77(5)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 77(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr77-#pr77-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 77(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr77-#pr77-",
+     "kind": "act"
+    },
+    {
+     "label": "Bean Innovations v Flexon [2001] SGCA 42 at [11]",
+     "url": "https://www.elitigation.sg/gd/s/2001_SGCA_42",
+     "kind": "case"
+    },
+    {
+     "label": "Patents Act 1994 s 77(5)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr77-#pr77-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V123",
+    "V124",
+    "V127",
+    "V125"
+   ],
+   "support": [
+    {
+     "quote": "a person aggrieved by the threats (whether or not he or she is the person to whom the threats are made) may",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "for a threat to bring proceedings for an infringement alleged to consist of making or importing a product for disposal or of using a process.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "does not apply to other acts of infringement, such as supplying, delivering, installing, selling and/or offering to sell a product, or otherwise disposing of it.",
+     "from": "2001_SGCA_42.txt"
+    },
+    {
+     "quote": "A mere notification of the existence of a patent does not constitute a threat of proceedings within the meaning of this section.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-enforcement-02",
+   "pre": "A patent owner is about to threaten a retailer with proceedings for selling a toy. Nobody has checked whether the toy infringes. The letter will be signed by",
+   "a": "the owner's managing director",
+   "b": "the owner's law firm, on its instructions",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A lawyer who signs shares the client's liability in equal parts, so nothing is gained by using one.",
+     "right": false,
+     "why_not": "The Act protects a lawyer acting professionally. The client alone is exposed."
+    },
+    {
+     "text": "The Act protects the lawyer who signs for a client, but not the client who makes the threat.",
+     "right": true
+    },
+    {
+     "text": "No letter counts as a threat until proceedings have been started.",
+     "right": false,
+     "why_not": "A letter can be a threat before any proceedings. The Act covers threats made by circulars, advertisements or otherwise."
+    }
+   ],
+   "advice_a": "Check infringement and validity before any letter goes out. The owner can be sued for a groundless threat, whoever signs the letter for it.",
+   "advice_b": null,
+   "law": "A person aggrieved by a groundless threat of patent proceedings may sue the person making it. The Act protects a lawyer who acts in a professional capacity for a client. It does not give the client that protection. Relief is at the court's discretion.",
+   "takeaway": "A law firm's letterhead protects the law firm, not its client.",
+   "note": "Do not send the letter until someone has checked that the toy infringes and that your patent is likely to be valid. A person aggrieved by a groundless threat can sue whoever made it ({1|Patents Act s 77(1)}). Sending it through your lawyers does not protect you. The Act shields a lawyer acting professionally for a client ({2|s 77(6)}), but not the client. The court has a discretion over what relief to give ({3|Lee Tat Cheng v Maka GPS [2018] SGCA 18 at [109]}), so you might not lose much, but you would still face the claim. Writing only that your patent exists is safer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 77(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr77-#pr77-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 77(6)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr77-#pr77-",
+     "kind": "act"
+    },
+    {
+     "label": "Lee Tat Cheng v Maka GPS [2018] SGCA 18 at [109]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGCA_18",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V123",
+    "V126",
+    "V129",
+    "V128",
+    "V125"
+   ],
+   "support": [
+    {
+     "quote": "a person aggrieved by the threats (whether or not he or she is the person to whom the threats are made) may",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "in respect of an act done by the advocate and solicitor or the other person in the advocate and solicitor’s or the other person’s professional capacity on behalf of a client.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the grant of relief under s 77 is ultimately discretionary.",
+     "from": "2018_SGCA_18.txt"
+    },
+    {
+     "quote": "The threats made by or on behalf of the appellants were much more extensive.",
+     "from": "2001_SGCA_42.txt"
+    },
+    {
+     "quote": "A mere notification of the existence of a patent does not constitute a threat of proceedings within the meaning of this section.",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-enforcement-03",
+   "pre": "A company has been sued in Singapore for infringing a patent. It has found an old Japanese publication that, it says, already shows the invention. The IPOS examiner",
+   "a": "never saw that publication",
+   "b": "considered it and still allowed the patent",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A granted patent can be attacked only before IPOS, and not in an infringement case.",
+     "right": false,
+     "why_not": "Invalidity can be raised as a defence in infringement proceedings."
+    },
+    {
+     "text": "IPOS checks only the form of an application, so its examiners never look at earlier publications.",
+     "right": false,
+     "why_not": "Examiners do consider earlier publications. The court is simply not bound by their view."
+    },
+    {
+     "text": "The court makes its own assessment of validity, and the examiner's findings do not bind it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it that it can rely on the publication to attack the patent, as a defence and in a counterclaim for revocation. The court will assess it afresh.",
+   "advice_b": null,
+   "law": "Validity may be put in issue as a defence to an infringement claim. In Ng Say Keong the High Court held that the examiner's findings cannot be a ground for the court to find a patent valid, and that the court must make its own assessment on the evidence.",
+   "takeaway": "The examiner's view is not the last word on validity.",
+   "note": "You can use the Japanese publication, even though the examiner looked at it and allowed the patent. Invalidity can be raised as a defence to an infringement claim ({1|Patents Act s 82(1)}). The High Court has held that the examiner's findings are not a ground for finding a patent valid, and that the court must decide for itself on the evidence ({2|Ng Say Keong v Jia Le [2025] SGHC 243 at [52]}). That gives you a fresh hearing, not a win. In that case the court reached the same view as the examiner, so get an expert to compare the publication with each claim.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 82(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr82-#pr82-",
+     "kind": "act"
+    },
+    {
+     "label": "Ng Say Keong v Jia Le [2025] SGHC 243 at [52]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_243",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V130",
+    "V132",
+    "V131"
+   ],
+   "support": [
+    {
+     "quote": "by way of defence, in proceedings for infringement of the patent under section 67",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "The IPOS examiner’s findings cannot be a ground for the court to find the patent valid.",
+     "from": "2025_SGHC_243.txt"
+    },
+    {
+     "quote": "I am satisfied that every claim in the SK Patent is valid.",
+     "from": "2025_SGHC_243.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-enforcement-04",
+   "pre": "In an overseas case, a patent owner learns of an older document that shows its claim to be too wide. Its Singapore patent has the same claim and is in dispute in court here. The owner",
+   "a": "applies to narrow the claim here within weeks",
+   "b": "threatens rivals here for two years before applying to narrow it",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A patent can be amended only within two years after the owner learns of a problem with it.",
+     "right": false,
+     "why_not": "The Act sets no such limit. The court looks at whether the delay was unreasonable."
+    },
+    {
+     "text": "A court may refuse an amendment after delay and after use of the wide claim against others.",
+     "right": true
+    },
+    {
+     "text": "By threatening its rivals, the owner has admitted that the claim is valid and cannot now change it.",
+     "right": false,
+     "why_not": "A threat is not an admission that prevents amendment. The concern is unfair advantage."
+    }
+   ],
+   "advice_a": "Go ahead with the application. Tell the court about the older document and the overseas case, and do not rely on the wide claim in the meantime.",
+   "advice_b": "Warn it that the court may refuse the amendment for undue delay and unfair advantage. Stop the threats now, and apply with a full and frank explanation.",
+   "law": "In proceedings where validity is in issue, the court may allow the owner to amend the patent. The power is discretionary. The High Court has said that an owner who unreasonably delays, or who seeks unfair advantage from a patent that it knows should be amended, will not be allowed to amend.",
+   "takeaway": "Once you know that the claim is too wide, fix it and stop using it.",
+   "note": "Act as soon as you know that the claim is too wide. The court may let you amend your patent in the course of the case ({1|Patents Act s 83(1)}), but it does not have to. If you apply within weeks and are open about the older document, you are in a good position. If you spend two years threatening rivals with a claim that you know is too wide, the court may refuse. The High Court has said that an owner who seeks an unfair advantage in this way will not be allowed to amend ({2|Ship's Equipment Centre v Fuji Trading [2015] SGHC 159 at [127]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 83(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr83-#pr83-",
+     "kind": "act"
+    },
+    {
+     "label": "Ship's Equipment Centre v Fuji Trading [2015] SGHC 159 at [127]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGHC_159",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "V135",
+    "V136",
+    "V137"
+   ],
+   "support": [
+    {
+     "quote": "allow the proprietor of the patent to amend the specification of the patent in such manner",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "Such a case is where a patentee threatens an infringer with his unamended patent after he knows or should have known of the need to amend.",
+     "from": "2015_SGHC_159.txt"
+    },
+    {
+     "quote": "the undue delay was aggravated by the fact that the Plaintiff had sought to obtain unfair advantage from the 370 Patent which it knows should be amended to avoid prior art.",
+     "from": "2015_SGHC_159.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-enforcement-05",
+   "pre": "A company is selling a new kettle in Singapore in boxes marked \"Patent pending\". Its patent application for the kettle",
+   "a": "was filed last week",
+   "b": "has been drafted and will be filed next week",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The words claim that an application has been made, so they may not be used before one is filed.",
+     "right": true
+    },
+    {
+     "text": "The words reveal that there is an invention, so using them before filing makes the invention public.",
+     "right": false,
+     "why_not": "The words reveal nothing about how the kettle works. The offence is claiming an application that does not exist."
+    },
+    {
+     "text": "The words give a right to sue anyone who copies the kettle, and that right needs a filing.",
+     "right": false,
+     "why_not": "The words give no right to sue. The Act makes it an offence to use them falsely."
+    }
+   ],
+   "advice_a": "Tell it that the words may stay. It must stop using them within a reasonable time if the application is refused, withdrawn or abandoned.",
+   "advice_b": "Stop selling the kettle in those boxes until the application has been filed. Using the words before then is an offence, and its directors could be liable too.",
+   "law": "A person who sells an article represented as the subject of a patent application, when no application has been made, commits an offence. The words \"patent pending\" are such a representation. It is a defence to prove due diligence to prevent the offence. Directors may also be liable.",
+   "takeaway": "File first, and only then print \"Patent pending\".",
+   "note": "Do not use the words \"Patent pending\" until the application is filed. If you filed last week, they may stay, but take them off within a reasonable time if the application fails. If you will not file until next week, stop selling in those boxes now, and ask what your sales are already making public. It is an offence to sell a product that is represented as having a patent application when none has been made ({1|Patents Act s 100(1)}), and these words count as that claim ({2|s 100(3)}). A director who consented to the offence, or whose neglect led to it, can be liable as well ({3|s 102(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 100(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr100-#pr100-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 100(3)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr100-#pr100-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 102(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr102-#pr102-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V139",
+    "V140",
+    "V141"
+   ],
+   "support": [
+    {
+     "quote": "If a person represents that a patent has been applied for in respect of any article disposed of for value by the person",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "is taken to represent that a patent has been applied for in respect of it.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, a director, manager, secretary or any similar officer",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-enforcement-06",
+   "pre": "During a dangerous outbreak, a ministry asks a Singapore supplier to import patented test kits for use in public hospitals. The patent owner has not agreed. The ministry has given the supplier",
+   "a": "a signed written authorisation",
+   "b": "an assurance over the telephone",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only a party that the Government has authorised in writing is protected from a claim for infringement.",
+     "right": true
+    },
+    {
+     "text": "An order placed by telephone does not create a contract, so there is nothing for the supplier to perform.",
+     "right": false,
+     "why_not": "Whether there is a contract is a separate question. The patent protection needs written authorisation."
+    },
+    {
+     "text": "Writing is needed because the patent owner must sign the authorisation before it takes effect.",
+     "right": false,
+     "why_not": "The owner's agreement is not needed. The Government's written authority is enough."
+    }
+   ],
+   "advice_a": "Tell it that it may import and supply the kits within the terms of the authorisation. Keep the document. The Government deals with payment to the patent owner.",
+   "advice_b": "Tell it to get the authorisation in writing before it imports anything. An oral assurance does not protect it against a claim by the patent owner.",
+   "law": "The Government, and any party that it authorises in writing, may use a patented invention for a public non-commercial purpose, or in a national emergency or extreme urgency, without infringing. The Government must pay the patent owner remuneration.",
+   "takeaway": "Get the Government's authorisation in writing before you act on it.",
+   "note": "Ask for the ministry's authorisation in writing before you import a single kit. The Government may use a patented invention for a public non-commercial purpose, or in an emergency, without the owner's consent, and so may a party that it authorises in writing ({1|Patents Act s 56(1)}). With a signed authorisation you can go ahead within its terms, and it is for the Government to pay the patent owner ({2|s 62(1)}). An assurance over the telephone does not give you that protection, however urgent the need. A short signed letter that names you and the kits would close the gap.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 56(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr56-#pr56-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 62(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr62-#pr62-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V144",
+    "V145"
+   ],
+   "support": [
+    {
+     "quote": "the Government and any party authorised in writing by the Government may do anything in relation to a patented invention",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the Government must pay such remuneration to the patentee as may be agreed",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "patents-enforcement-07",
+   "pre": "A factory wants a licence of a Singapore patent, but the owner refuses. The owner supplies the Singapore market from abroad, on reasonable terms. It has never made the product in Singapore, although the patent was granted",
+   "a": "one year ago",
+   "b": "six years ago",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The test is an anti-competitive practice, not how long the product has not been made here.",
+     "right": true
+    },
+    {
+     "text": "Compulsory licences are available only for medicines, and only in a national emergency.",
+     "right": false,
+     "why_not": "The Act does not limit them in that way. The ground is an anti-competitive practice."
+    },
+    {
+     "text": "An owner may refuse a licence to anyone throughout the life of the patent, and a court cannot interfere.",
+     "right": false,
+     "why_not": "The court can order a licence where one is needed to remedy an anti-competitive practice."
+    }
+   ],
+   "advice_a": "Tell the factory not to count on a compulsory licence. The market is being supplied on reasonable terms. Keep negotiating, or design around the patent.",
+   "advice_b": null,
+   "law": "Any interested person may ask the court for a licence on the ground that it is needed to remedy an anti-competitive practice. The court may so find where there is a Singapore market that is not supplied, or not on reasonable terms, and the owner has no valid reason. The Act sets no waiting period.",
+   "takeaway": "Not making the product here does not by itself lead to a compulsory licence.",
+   "note": "Do not build your plans on a compulsory licence. A court may order one if it is needed to remedy an anti-competitive practice ({1|Patents Act s 55(1)}). It may find that where the Singapore market is not supplied, or not on reasonable terms, and the owner has no valid reason ({2|s 55(2)}). Here the owner is supplying the market on reasonable terms. That it has never made the product in Singapore, for one year or for six, does not change this, because the Act sets no period after which an unused patent opens up. Keep negotiating, or ask your engineers to design around the patent.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 55(1)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr55-#pr55-",
+     "kind": "act"
+    },
+    {
+     "label": "Patents Act 1994 s 55(2)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr55-#pr55-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "V142",
+    "V143"
+   ],
+   "support": [
+    {
+     "quote": "on the ground that the grant of the licence is necessary to remedy an anti-competitive practice.",
+     "from": "patents_act_1994.txt"
+    },
+    {
+     "quote": "the court is of the view that the proprietor of the patent has no valid reason for failing to supply that market with the patented invention",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "topic": "onward",
+ "title": "After the data arrives",
+ "blurb": "Passing EU data on from Singapore, assessing local law and handling requests from authorities.",
+ "questions": [
+  {
+   "id": "crossborder-onward-01",
+   "pre": "A Singapore company holds a Dutch firm's customer data under signed EU standard clauses. It wants to pass the data to a vendor in Manila. The company holds it as",
+   "a": "the Dutch firm's processor",
+   "b": "a controller, for its own business",
+   "post": ". Does the PDPA's transfer rule bind the company as well as the EU clauses?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPA's transfer rule binds whoever presses send, whatever role that company plays.",
+     "right": false,
+     "why_not": "Under a written contract, a data intermediary is exempt from it."
+    },
+    {
+     "text": "Data that came from the EU stays under EU law, so the PDPA never applies to it here.",
+     "right": false,
+     "why_not": "The PDPA applies to personal data in Singapore wherever it came from."
+    },
+    {
+     "text": "A data intermediary under a written contract is free of most PDPA duties, transfers included.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not directly. Get the Dutch firm's documented instructions and meet the EU clauses on onward transfers and sub-processors.",
+   "advice_b": "Yes. Meet the EU clauses on onward transfer, and also use a PDPA route, usually a contract that names the Philippines.",
+   "law": "A data intermediary processing for another organisation under a written contract is exempt from the PDPA's transfer rule. A controller is not. Module 2 allows disclosure only on documented instructions, and Module 1 only on listed grounds.",
+   "takeaway": "Your role decides which export rules you carry.",
+   "note": "Work out your role first. If you are only the Dutch firm's processor under a written contract, the PDPA's transfer rule does not bind you directly ({1}). The EU standard clauses do, and they allow you to pass the data on only on the firm's documented instructions, with the vendor suitably bound ({2|EU standard clauses, Module 2 clause 8.8}). If you hold the data for your own business, you carry two sets of rules. You need a ground in the EU clauses for the onward transfer ({3|Module 1 clause 8.7}), and a route the PDPA accepts, usually a contract that binds the vendor to comparable protection and names the Philippines.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 4(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), Module 2 clause 8.8",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), Module 1 clause 8.7",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X010",
+    "X079",
+    "X078",
+    "X001",
+    "X004"
+   ],
+   "support": [
+    {
+     "quote": "do not impose any obligation on a data intermediary in respect of its processing of personal data on behalf of and for the purposes of another organisation pursuant to a contract which is evidenced or made in writing",
+     "from": "pdpa_s4.txt"
+    },
+    {
+     "quote": "The data importer shall only disclose the personal data to a third party on documented instructions from the data exporter",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "where none of the other conditions apply, the data importer has obtained the explicit consent of the data subject for an onward transfer in a specific situation",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "An organisation must not transfer any personal data to a country or territory outside Singapore except in accordance with requirements prescribed under this Act",
+     "from": "pdpa_s26.txt"
+    },
+    {
+     "quote": "specify the countries and territories to which the personal data may be transferred under the contract",
+     "from": "pdp_regulations_part3.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-onward-02",
+   "pre": "A Singapore processor received a Spanish client's data under Module 2 of the EU standard clauses. The client has approved a sub-processor in Indonesia. The sub-processor contract will be based only on model clauses from",
+   "a": "ASEAN",
+   "b": "the Council of Europe, Module 3",
+   "post": ". Will that do for the EU side?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only the EU's own clauses will do, because no other model has been accepted for onward use.",
+     "right": false,
+     "why_not": "The Commission and the EDPB accept two other sets for this."
+    },
+    {
+     "text": "Any officially published model clauses will do, because all of them follow the same principles.",
+     "right": false,
+     "why_not": "The contract must carry in substance the same duties as the EU clauses."
+    },
+    {
+     "text": "EU bodies have accepted the Council of Europe set for onward transfers, but not the ASEAN one.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not by itself. Use Module 3 of the EU clauses, or add terms until the contract matches the EU duties in substance.",
+   "advice_b": "It can. Follow the Commission's conditions, and make sure you can still meet all your own duties under the EU clauses.",
+   "law": "A sub-processor contract must provide in substance the same obligations as the EU clauses. In November 2026 the Commission and the EDPB accepted the Council of Europe and Ibero-American model clauses for onward transfers, on conditions.",
+   "takeaway": "For EU data going onward, the ASEAN clauses are not enough alone.",
+   "note": "Do not rely on the ASEAN clauses alone for the Indonesian sub-processor. Your contract with it has to carry, in substance, the same obligations that bind you under the EU standard clauses ({1|EU standard clauses, Module 2 clause 9(b)}). Use Module 3 of the EU clauses, or add terms until the contract matches. The Council of Europe clauses can serve. The EU regulators have accepted them for onward transfers ({2|EDPB Statement 3/2026}), and the Commission points to their Module 3 for sub-processors ({3|Commission Q&A, question 34}). Follow its conditions, and make sure you can still meet your own duties.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), Module 2 clause 9(b)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Statement 3/2026, page 1",
+     "url": "https://www.edpb.europa.eu/system/files/2026-11/edpb_statement_202603_useofothermodelclauses_en.pdf#page=1",
+     "kind": "guidelines"
+    },
+    {
+     "label": "European Commission Q&A on the EU clauses, question 34, processors",
+     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X081",
+    "X111",
+    "X132",
+    "X133"
+   ],
+   "support": [
+    {
+     "quote": "it shall do so by way of a written contract that provides for, in substance, the same data protection obligations as those binding the data importer under these Clauses",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "entities receiving data under the EU SCCs have also the possibility to rely on Model Contractual Clauses adopted by the Council of Europe",
+     "from": "edpb_statement_3_2026.txt"
+    },
+    {
+     "quote": "it could use Module 3 of the CoE MCCs to onward transfer the data to a subprocessor",
+     "from": "commission_scc_faq.txt"
+    },
+    {
+     "quote": "the first importer should ensure that it remains able to comply with its obligations under the EU SCCs",
+     "from": "commission_scc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-onward-03",
+   "pre": "A Singapore analytics company processes an Italian client's data under Module 2 of the EU standard clauses, with specific prior authorisation for sub-processors. It wants to add one in",
+   "a": "Japan",
+   "b": "the Philippines",
+   "post": ". Can it go ahead without asking the client?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An adequate country is treated like the EU, so no approval is needed to use a vendor there.",
+     "right": false,
+     "why_not": "Adequacy does not replace the client's authorisation or the sub-processor contract."
+    },
+    {
+     "text": "Approval is needed only where the sub-processor would see the data in readable form.",
+     "right": false,
+     "why_not": "The clause makes no such exception."
+    },
+    {
+     "text": "The client's approval of a new sub-processor is a separate step from the legal route abroad.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Send the request with enough detail and notice, and wait for written authorisation before engaging the sub-processor.",
+   "advice_b": null,
+   "law": "Under Option 1 of clause 9(a), the importer may not sub-contract without the exporter's prior specific written authorisation. Clause 9(b) then requires a written contract with, in substance, the same obligations. Complying with clause 9 also satisfies clause 8.8.",
+   "takeaway": "Adequacy opens the border, not the contract.",
+   "note": "Ask the client first, whichever country the sub-processor is in. You agreed to specific prior authorisation, so you may not sub-contract without the client's written approval ({1|EU standard clauses, Module 2 clause 9(a)}). Give it enough detail and notice to decide. Once the client agrees, sign a written contract that gives the sub-processor, in substance, the same data protection obligations as your own ({2|clause 9(b)}). You need that contract for Japan as much as for the Philippines. Japan's EU adequacy decision replaces neither the authorisation nor the contract. If you comply with all of clause 9, the clauses treat the onward transfer rule in clause 8.8 as met.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), Module 2 clause 9(a)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), Module 2 clause 9(b)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X080",
+    "X141",
+    "X081",
+    "X079"
+   ],
+   "support": [
+    {
+     "quote": "without the data exporter’s prior specific written authorisation",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "The Parties agree that, by complying with this Clause, the data importer fulfils its obligations under Clause 8.8",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "it shall do so by way of a written contract that provides for, in substance, the same data protection obligations as those binding the data importer under these Clauses",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "The data importer shall only disclose the personal data to a third party on documented instructions from the data exporter",
+     "from": "eu_scc_decision_2021_914.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-onward-04",
+   "pre": "A Singapore hosting company and its German client are assessing local law before signing the EU standard clauses. The company's only evidence is its own statement that it has never had a government request for data. The statement is in",
+   "a": "a record certified by senior management",
+   "b": "an email from its sales team",
+   "post": ". Is that enough for the assessment?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Formal certification by senior management settles the point, since directors answer for it.",
+     "right": false,
+     "why_not": "It also needs support from other relevant, objective elements."
+    },
+    {
+     "text": "Past requests are irrelevant, because the assessment looks only at the text of the laws.",
+     "right": false,
+     "why_not": "Documented practical experience may be considered as part of the whole."
+    },
+    {
+     "text": "A company's own experience can support the assessment but cannot carry it alone.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Add objective material on Singapore law and practice, assess the transfer as a whole, and document the result.",
+   "advice_b": null,
+   "law": "Footnote 12 lets documented experience of past requests count on conditions. They include a representative period, records kept continuously and certified at senior management level, and support from other relevant, objective elements. The parties must document their assessment.",
+   "takeaway": "No requests so far is a start, not an assessment.",
+   "note": "Add more before anyone signs. A statement that you have never had a request cannot carry the assessment by itself, even in a certified record. The clauses let you count documented experience only on conditions, among them that it covers a representative period, is recorded continuously and is certified at senior management level. It must also be supported by other relevant, objective elements ({1|EU standard clauses, clause 14, footnote 12}). An email from the sales team meets none of this. Gather reliable public material on Singapore law and practice, look at this transfer as a whole, and document the result ({2|clause 14(d)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 14, footnote 12",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 14(d)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X087",
+    "X085",
+    "X086",
+    "X107"
+   ],
+   "support": [
+    {
+     "quote": "it needs to be supported by other relevant, objective elements",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "The Parties agree to document the assessment under paragraph (b) and make it available to the competent supervisory authority on request",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "certified at senior management level, provided that this information can be lawfully shared with third parties",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "to assess, prior to concluding the SCCs, whether the laws and practices of the third country of destination",
+     "from": "commission_scc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-onward-05",
+   "pre": "A Singapore processor holds a French client's data under the EU standard clauses. An authority serves a binding order for some of it. The law under which the order is made",
+   "a": "allows the processor to tell the client",
+   "b": "forbids the processor to tell the client",
+   "post": ". What should it do about the client?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The clauses call for prompt notice, and for real efforts to lift the ban where there is one.",
+     "right": true
+    },
+    {
+     "text": "A lawful order is between the authority and the processor, so clients need not be told.",
+     "right": false,
+     "why_not": "The importer agrees to notify the exporter promptly of such a request."
+    },
+    {
+     "text": "The clauses override local law, so the client must be told at once whatever the order says.",
+     "right": false,
+     "why_not": "The clauses recognise that local law may prohibit notice."
+    }
+   ],
+   "advice_a": "Notify the client promptly, with details of the request. Review whether the order is lawful, and disclose only the minimum.",
+   "advice_b": "Do not breach the ban. Seek a waiver and document it, review the order, and disclose only the minimum. If you can no longer comply with the clauses, tell the client that, even if you cannot say why.",
+   "law": "Clause 15.1 requires prompt notice of a binding request. If local law prohibits notice, the importer must use best efforts to obtain a waiver and document them. Clause 15.2 requires a review of the request's legality.",
+   "takeaway": "If you cannot tell the client, try to get permission and keep a record.",
+   "note": "Tell the client promptly if the law allows it, with details of what was asked for, by whom and on what basis ({1|EU standard clauses, clause 15.1(a)}). If the law forbids it, respect the ban, but use your best efforts to have it waived and keep a record ({2|clause 15.1(b)}). If the order means you can no longer comply with the clauses, tell the client that promptly, even if you cannot say why ({3|clause 16(a)}). In every case, review whether the order is lawful, challenge it if there are reasonable grounds ({4|clause 15.2(a)}), and hand over only the minimum permissible ({5|clause 15.2(c)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 15.1(a)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 15.1(b)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 16(a)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 15.2(a)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 15.2(c)",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "X088",
+    "X089",
+    "X142",
+    "X090",
+    "X147",
+    "X108"
+   ],
+   "support": [
+    {
+     "quote": "receives a legally binding request from a public authority, including judicial authorities, under the laws of the country of destination for the disclosure of personal data transferred",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "the data importer agrees to use its best efforts to obtain a waiver of the prohibition",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "The data importer shall promptly inform the data exporter if it is unable to comply with these Clauses, for whatever reason",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "to challenge the request if, after careful assessment, it concludes that there are reasonable grounds to consider that the request is unlawful",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "The data importer agrees to provide the minimum amount of information permissible when responding to a request for disclosure",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "the data importer has to inform the exporter that it can no longer comply with the SCCs",
+     "from": "commission_scc_faq.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-onward-06",
+   "pre": "An Austrian company will store encrypted backups with a provider outside the EU. Its assessment finds that the provider's local law allows excessive government access. The only decryption key is held by",
+   "a": "the Austrian company, in Austria",
+   "b": "the provider",
+   "post": ". Can strong encryption solve the problem?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Technical measures never count, because only a change in the foreign law can cure the problem.",
+     "right": false,
+     "why_not": "The EDPB accepts encrypted storage as effective on set conditions."
+    },
+    {
+     "text": "Encryption protects against the provider's authorities only if the provider cannot unlock the data.",
+     "right": true
+    },
+    {
+     "text": "Strong encryption always solves the problem, because the data cannot be read in transit.",
+     "right": false,
+     "why_not": "The concern is access at the provider, which could be made to use its key."
+    }
+   ],
+   "advice_a": "It can, if the encryption is strong and properly managed. Record how each of the EDPB's conditions is met.",
+   "advice_b": "No. Encrypt before upload with a key that only the Austrian company holds, and meet the EDPB's other conditions, or do not make the transfer.",
+   "law": "The EDPB regards encrypted storage as an effective measure where, among other conditions, the exporter or a trusted entity in the EEA or an equivalent place alone holds the keys. Encryption does not help if the importer has them.",
+   "takeaway": "Ask who holds the key.",
+   "note": "Keep the key with the Austrian company if encryption is to solve the problem. The EU regulators accept encrypted storage as an effective extra measure where the encryption is strong and properly managed, and the keys stay solely with the exporter or with a trusted entity somewhere suitable ({1|EDPB Recommendations 01/2020, use case 1}). If the provider holds the key, that condition fails, because its authorities can reach readable data through it. The regulators take the same view of providers that hold the keys and work on readable data ({2|use case 6}). Encrypt before upload with a key only the Austrian company holds, or do not send the backups.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EDPB Recommendations 01/2020, use case 1",
+     "url": "https://www.edpb.europa.eu/system/files/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf#page=30",
+     "kind": "guidelines"
+    },
+    {
+     "label": "EDPB Recommendations 01/2020, use case 6",
+     "url": "https://www.edpb.europa.eu/system/files/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf#page=35",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X112",
+    "X113"
+   ],
+   "support": [
+    {
+     "quote": "the keys are retained solely under the control of the data exporter, or by an entity trusted by the exporter in the EEA",
+     "from": "edpb_recommendations_01_2020.txt"
+    },
+    {
+     "quote": "equivalent level of protection if the data importer is in possession of the cryptographic keys",
+     "from": "edpb_recommendations_01_2020.txt"
+    }
+   ]
+  },
+  {
+   "id": "crossborder-onward-07",
+   "pre": "A Polish company will send staff data to its Singapore affiliate. As the transfer tool it will use",
+   "a": "the EU standard clauses",
+   "b": "binding corporate rules approved by an EU authority",
+   "post": ". Does it still need to assess Singapore law and practice?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Only the standard clauses mention an assessment, so it is a term of that contract alone.",
+     "right": false,
+     "why_not": "The EDPB applies the assessment to the other safeguards as well."
+    },
+    {
+     "text": "Any private commitment can be undercut by local law, so each tool needs the same check.",
+     "right": true
+    },
+    {
+     "text": "Approval by an EU authority covers the laws of every country in which the group operates.",
+     "right": false,
+     "why_not": "The EDPB says the same reasoning applies to approved group rules."
+    }
+   ],
+   "advice_a": "Yes. Carry out and document the assessment for this transfer, and add extra measures if it shows a gap.",
+   "advice_b": null,
+   "law": "Clause 14 requires the parties to assess destination law and practice. The EDPB says the reasoning of the Schrems II judgment also applies to the other article 46 tools, since commitments by the parties cannot bind foreign authorities.",
+   "takeaway": "Changing the tool does not remove the assessment.",
+   "note": "Carry out the assessment under the clauses or under the approved group rules. With the EU standard clauses it is a term of the contract, because the parties warrant that local law does not prevent the importer from complying ({1|EU standard clauses, clause 14}). For the other tools it comes from the EU regulators, who say the reasoning in the Schrems II judgment applies to them too ({2|EDPB Recommendations 01/2020 paras 62 and 63}). Promises between companies cannot bind a country's authorities. Look at this transfer in particular, document the result, and add extra measures if you find a gap.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "EU standard clauses (Decision 2021/914), clause 14",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng#anx_1",
+     "kind": "regulations"
+    },
+    {
+     "label": "EDPB Recommendations 01/2020 paras 62 and 63",
+     "url": "https://www.edpb.europa.eu/system/files/2021-06/edpb_recommendations_202001vo.2.0_supplementarymeasurestransferstools_en.pdf#page=24",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "X084",
+    "X114"
+   ],
+   "support": [
+    {
+     "quote": "The Parties warrant that they have no reason to believe that the laws and practices in the third country of destination applicable to the processing of the personal data by the data importer",
+     "from": "eu_scc_decision_2021_914.txt"
+    },
+    {
+     "quote": "The reasoning put forward by the Schrems II judgment also applies to other transfer instruments",
+     "from": "edpb_recommendations_01_2020.txt"
+    }
+   ]
+  }
+ ]
+}

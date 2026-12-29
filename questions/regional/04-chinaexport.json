@@ -1,0 +1,775 @@
+{
+ "topic": "chinaexport",
+ "title": "China: sending data out",
+ "blurb": "Remote access, volume thresholds, exemptions and the Chinese standard contract, as they work for a Singapore parent.",
+ "questions": [
+  {
+   "id": "regional-chinaexport-01",
+   "pre": "A Singapore head office wants its analysts in Singapore to use customer records stored on the Shanghai subsidiary's server. The analysts will be able to",
+   "a": "view them on screen but not download them",
+   "b": "view and download them",
+   "post": ". Does China treat this as sending the data abroad?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Data belongs to the parent as well as the subsidiary, so any use by the parent is domestic.",
+     "right": false,
+     "why_not": "Ownership inside the group is not the test. The place of access is."
+    },
+    {
+     "text": "Access from outside China is an export, with or without a download.",
+     "right": true
+    },
+    {
+     "text": "Access counts as an export only because the analysts are employed by a separate company.",
+     "right": false,
+     "why_not": "The test is where the access happens, not who employs the person."
+    }
+   ],
+   "advice_a": "Yes. Count these people in the yearly export total, choose the right route or exemption, and complete the notice, consent and assessment steps.",
+   "advice_b": null,
+   "law": "China's regulator treats data stored in China as exported when an organisation or person outside can query, retrieve, download or export it. Its October 2025 answer says the test is whether the access takes place outside China.",
+   "takeaway": "In China, looking from abroad is an export.",
+   "note": "Treat both arrangements as exports from China. The Chinese regulator says that data stored in China leaves the country when someone outside can query, retrieve, download or export it ({1}). Blocking downloads is good security, but it does not take you out of the rules. Count the people whose records can be seen from Singapore, and check whether an exemption ({2|2024 Provisions art 5(4)}) or one of the export routes ({3}) fits. Give notice, obtain separate consent where the law requires it, and assess the impact first ({4|2024 Provisions art 10}). Narrow the access before it starts, because closing it later does not reduce this year's count.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CAC Q&A, October 2025, answer 5",
+     "url": "https://www.cac.gov.cn/2025-10/31/c_1763633376984070.htm",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 5(4)",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "PIPL (China) art 38",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_2.htm",
+     "kind": "act"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 10",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R089",
+    "R075",
+    "R057",
+    "R079",
+    "R090",
+    "R077",
+    "R064"
+   ],
+   "support": [
+    {
+     "quote": "境外机构、组织的工作人员在境内查询、调取、下载、导出调用数据处理者存储在境内的数据、没有将数据传输至境外，不属于数据出境活动",
+     "from": "cn_qa_2025_10_zh.txt"
+    },
+    {
+     "quote": "关键信息基础设施运营者以外的数据处理者自当年1月1日起累计向境外提供不满10万人个人信息（不含敏感个人信息）的",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "concluding a contract stipulating both parties' rights and obligations with the overseas recipient in accordance with the standard contract formulated by the national cyberspace department",
+     "from": "cn_pipl_en_p2.txt"
+    },
+    {
+     "quote": "数据处理者向境外提供个人信息的，应当按照法律、行政法规的规定履行告知、取得个人单独同意、进行个人信息保护影响评估等义务",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "累计向境外提供10万人以上、不满100万人个人信息（不含敏感个人信息）或者不满1万人敏感个人信息的，应当依法与境外接收方订立个人信息出境标准合同或者通过个人信息保护认证",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "providing personal information for any party outside the territory of the People's Republic of China; or",
+     "from": "cn_pipl_en_p3.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-02",
+   "pre": "An auditor employed by a Singapore parent needs to check personal information stored on its Shanghai subsidiary's system. The auditor will log in",
+   "a": "from the office in Singapore",
+   "b": "while visiting the Shanghai office, sending nothing out",
+   "post": ". Is this an export of data from China?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The regulator looks at where the access takes place.",
+     "right": true
+    },
+    {
+     "text": "Auditors have a statutory right to see records, but only on the audited company's premises.",
+     "right": false,
+     "why_not": "No such exemption is involved. The regulator's test is the place of access."
+    },
+    {
+     "text": "A visitor to the Shanghai office becomes an employee of the subsidiary for the length of the visit.",
+     "right": false,
+     "why_not": "The auditor's employer does not change, and it is not the test."
+    }
+   ],
+   "advice_a": "Yes. Before the auditor logs in, fit the access into an exemption or export route, give notice, settle consent and assess the impact.",
+   "advice_b": "No, so long as nothing leaves China. Do not let copies, screenshots or notes with personal details go back to Singapore.",
+   "law": "In an October 2025 answer, China's regulator said that \"outside\" refers to where access takes place. Foreign staff who use data while inside China, and transfer none of it abroad, are not exporting it.",
+   "takeaway": "The place of access decides, not the employer of the person looking.",
+   "note": "Logging in from Singapore is an export, but the same check done in the Shanghai office is not, provided nothing is sent out. The Chinese regulator said in October 2025 that what counts is where the access takes place ({1}), whoever employs the auditor. So a visit can avoid an export, if the auditor takes no personal details away, even in screenshots or working papers. Before any login from Singapore, even a single one, check for an exemption or set up an export route ({2}). Then give notice, settle consent and assess the impact.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CAC Q&A, October 2025, answer 5",
+     "url": "https://www.cac.gov.cn/2025-10/31/c_1763633376984070.htm",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PIPL (China) art 38",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_2.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R089",
+    "R057",
+    "R090",
+    "R064"
+   ],
+   "support": [
+    {
+     "quote": "境外机构、组织的工作人员在境内查询、调取、下载、导出调用数据处理者存储在境内的数据、没有将数据传输至境外，不属于数据出境活动",
+     "from": "cn_qa_2025_10_zh.txt"
+    },
+    {
+     "quote": "concluding a contract stipulating both parties' rights and obligations with the overseas recipient in accordance with the standard contract formulated by the national cyberspace department",
+     "from": "cn_pipl_en_p2.txt"
+    },
+    {
+     "quote": "providing personal information for any party outside the territory of the People's Republic of China; or",
+     "from": "cn_pipl_en_p3.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-03",
+   "pre": "The Shanghai subsidiary of a Singapore hotel group will send its parent, for group sales analysis, the names and emails of",
+   "a": "60,000",
+   "b": "160,000",
+   "post": " loyalty members this calendar year. It exports nothing else, and none of the data is sensitive or officially listed as important. Does it need a standard contract or certification?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Loyalty data is exempt because members joined by contract, unless the scheme is very large.",
+     "right": false,
+     "why_not": "The contract exemption has no size limit, and it needs the export to be truly necessary for the contract."
+    },
+    {
+     "text": "The volume exemption stops below 100,000 people, counted from 1 January each year.",
+     "right": true
+    },
+    {
+     "text": "Group companies may share data freely until they reach 100,000 people in total since the group began.",
+     "right": false,
+     "why_not": "There is no group exemption, and the count runs by calendar year."
+    }
+   ],
+   "advice_a": "No. Keep a running count for the year, and still give notice, settle consent and complete an impact assessment before sending.",
+   "advice_b": "Yes. Sign China's standard contract and file it, or obtain certification, before the records go.",
+   "law": "Under the 2024 cross-border provisions, companies outside critical infrastructure may export ordinary data of fewer than 100,000 people since 1 January without a contract or filing. From 100,000 to under one million, a standard contract or certification is needed.",
+   "takeaway": "Count people from 1 January, and act before you reach 100,000.",
+   "note": "At 60,000 members you need neither a standard contract nor certification, but at 160,000 you need one of them. China's 2024 provisions exempt exports of ordinary personal information of fewer than 100,000 people, counted from 1 January ({1|2024 Provisions art 5(4)}). From there up to one million, you must sign the official standard contract or be certified ({2|2024 Provisions art 8}). Even below the line you must still give notice, obtain separate consent where the law calls for it, and assess the impact ({3|2024 Provisions art 10}). Keep a running total, because a good season could carry you across the line before December.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 5(4)",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 8",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 10",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R075",
+    "R077",
+    "R079",
+    "R064"
+   ],
+   "support": [
+    {
+     "quote": "关键信息基础设施运营者以外的数据处理者自当年1月1日起累计向境外提供不满10万人个人信息（不含敏感个人信息）的",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "累计向境外提供10万人以上、不满100万人个人信息（不含敏感个人信息）或者不满1万人敏感个人信息的，应当依法与境外接收方订立个人信息出境标准合同或者通过个人信息保护认证",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "数据处理者向境外提供个人信息的，应当按照法律、行政法规的规定履行告知、取得个人单独同意、进行个人信息保护影响评估等义务",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "providing personal information for any party outside the territory of the People's Republic of China; or",
+     "from": "cn_pipl_en_p3.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-04",
+   "pre": "The Shanghai subsidiary of a Singapore fitness group will send its parent, for research, 3,000 members'",
+   "a": "names and phone numbers",
+   "b": "names and medical check-up results",
+   "post": ". It exports nothing else this year. Does it need a standard contract or certification?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The volume exemption leaves out sensitive data, so health records need a route from the first person.",
+     "right": true
+    },
+    {
+     "text": "Medical results belong to the doctor who wrote them, who must sign any contract.",
+     "right": false,
+     "why_not": "The subsidiary exports the data, so finding the route is its job."
+    },
+    {
+     "text": "Any research project abroad needs a contract, but contact details are not used in research.",
+     "right": false,
+     "why_not": "The type of data decides this, not the research purpose."
+    }
+   ],
+   "advice_a": "No, given the small number and ordinary data. Still give notice, settle consent, and do the impact assessment.",
+   "advice_b": "Yes. First give notice, get separate consent as the law requires, assess the impact, and put the standard contract or certification in place. Send as little as possible.",
+   "law": "The 2024 exemption for fewer than 100,000 people does not cover sensitive data. Exports of fewer than 10,000 people's sensitive data need a standard contract or certification. Medical and health data is sensitive under article 28 of the Personal Information Protection Law.",
+   "takeaway": "For sensitive data, China has no small-volume exemption.",
+   "note": "The medical results need a standard contract or certification before they go, while the contact list does not. China's volume exemption covers ordinary data only, because its wording leaves out sensitive personal information ({1|2024 Provisions art 5(4)}). Health data is sensitive ({2}), and exporting it for even a few people calls for one of those two routes, as long as the total stays below 10,000 people ({3|2024 Provisions art 8}). For either list, give notice, settle consent and assess the impact first. Ask too whether the parent needs named members at all. If Shanghai can send only totals, you may avoid exporting personal information altogether.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 5(4)",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "PIPL (China) art 28",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_2.htm",
+     "kind": "act"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 8",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R075",
+    "R054",
+    "R077",
+    "R055"
+   ],
+   "support": [
+    {
+     "quote": "关键信息基础设施运营者以外的数据处理者自当年1月1日起累计向境外提供不满10万人个人信息（不含敏感个人信息）的",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "including information such as biometrics, religious belief, specific identity, medical health status, financial accounts, and the person's whereabouts, as well as the personal information of a minor under the age of 14 years",
+     "from": "cn_pipl_en_p2.txt"
+    },
+    {
+     "quote": "累计向境外提供10万人以上、不满100万人个人信息（不含敏感个人信息）或者不满1万人敏感个人信息的，应当依法与境外接收方订立个人信息出境标准合同或者通过个人信息保护认证",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "For the processing of sensitive personal information, individual's separate consent shall be obtained",
+     "from": "cn_pipl_en_p2.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-05",
+   "pre": "A Singapore group already uses",
+   "a": "the EU's standard contractual clauses",
+   "b": "ASEAN's model contractual clauses",
+   "post": " between its companies. Its Shanghai subsidiary must now use the standard contract route to send 300,000 customers' details to Singapore. Can the existing contract be filed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Foreign clauses are accepted only if at least 1 million people are covered.",
+     "right": false,
+     "why_not": "No number of people makes foreign clauses acceptable, and a larger export needs a security assessment."
+    },
+    {
+     "text": "The route requires China's own official text, and foreign clauses do not replace it.",
+     "right": true
+    },
+    {
+     "text": "China accepts foreign clauses only after a Chinese court has approved them.",
+     "right": false,
+     "why_not": "There is no court approval route. The official text has to be used."
+    }
+   ],
+   "advice_a": "No. Sign China's standard contract as published, add only terms that do not conflict, and file it with the impact assessment.",
+   "advice_b": null,
+   "law": "The 2023 measures require a contract that strictly follows the regulator's template. Extra terms must not conflict with it. The contract and the impact assessment go to the provincial regulator within ten working days after the contract takes effect.",
+   "takeaway": "For China, only China's own template will do.",
+   "note": "Sign China's own standard contract, because neither set of foreign clauses can be filed in its place. The Chinese measures say the contract must strictly follow the official template, and that any extra terms must not conflict with it ({1}). You can keep your existing clauses for other countries, but say in writing that the Chinese contract prevails for this data. The export may start only once the contract is in effect. File it with the impact assessment at the provincial regulator within ten working days of that date ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Standard Contract Measures 2023 (China) art 6",
+     "url": "https://www.cac.gov.cn/2023-02/24/c_1678884830036813.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Standard Contract Measures 2023 (China) art 7",
+     "url": "https://www.cac.gov.cn/2023-02/24/c_1678884830036813.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R084",
+    "R085",
+    "R057"
+   ],
+   "support": [
+    {
+     "quote": "concluding a contract stipulating both parties' rights and obligations with the overseas recipient in accordance with the standard contract formulated by the national cyberspace department",
+     "from": "cn_pipl_en_p2.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-06",
+   "pre": "A Singapore hotel group runs a booking app used by travellers in Shanghai, with bookings stored there. The Shanghai subsidiary sends the parent in Singapore the details of guests who book a hotel in",
+   "a": "Singapore",
+   "b": "Beijing",
+   "post": ". Does the exemption for performing a contract with the guest cover this?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exemption needs an export that the guest's own contract truly calls for.",
+     "right": true
+    },
+    {
+     "text": "Beijing hotels may not share guests' details with anyone, including their own group.",
+     "right": false,
+     "why_not": "The point is which exports are exempt, not a ban on sharing."
+    },
+    {
+     "text": "Only bookings paid in a foreign currency count as contracts that cross the border.",
+     "right": false,
+     "why_not": "Currency plays no part. The test is whether the guest's contract truly needs the export."
+    }
+   ],
+   "advice_a": "Yes, for the details the Singapore hotel needs to honour the booking. Send no more than that, give the export notice, settle consent and assess the impact.",
+   "advice_b": "No. Keep those bookings in China, or count them and use another exemption or an export route.",
+   "law": "The 2024 provisions exempt exports truly necessary for a contract with the individual, and give hotel booking as an example. In October 2025 the regulator said bookings by people in China for hotels in China fall outside this exemption.",
+   "takeaway": "Ask whether the booking could be honoured without the data leaving China.",
+   "note": "The exemption covers the Singapore stay but not the Beijing one. China's 2024 provisions free an export from filing when it is truly necessary to perform a contract with the person, and hotel booking is one of their examples ({1|2024 Provisions art 5(1)}). A hotel in Singapore cannot receive a guest it knows nothing about. A hotel in Beijing can do without the parent, and the regulator confirmed in October 2025 that such domestic bookings do not qualify ({2}). For those, keep the details in China, or see whether the volume exemption fits ({3|2024 Provisions art 5(4)}). Notice, consent where required, and an impact assessment still apply.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 5(1)",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "CAC Q&A, October 2025, answer 2",
+     "url": "https://www.cac.gov.cn/2025-10/31/c_1763633376984070.htm",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 5(4)",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R073",
+    "R091",
+    "R075"
+   ],
+   "support": [
+    {
+     "quote": "为订立、履行个人作为一方当事人的合同，如跨境购物、跨境寄递、跨境汇款、跨境支付、跨境开户、机票酒店预订、签证办理、考试服务等，确需向境外提供个人信息的",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "酒店企业在境内个人预定境内酒店时出境个人信息不符合“为订立、履行个人作为一方当事人的合同，确需向境外提供个人信息”的情形",
+     "from": "cn_qa_2025_10_zh.txt"
+    },
+    {
+     "quote": "关键信息基础设施运营者以外的数据处理者自当年1月1日起累计向境外提供不满10万人个人信息（不含敏感个人信息）的",
+     "from": "cn_flows_2024_zh.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-07",
+   "pre": "A Singapore insurer sends claims by its Singapore customers to a Shanghai subsidiary for checking, and receives the results back. The Shanghai team works on",
+   "a": "those claims alone",
+   "b": "those claims combined with records of people in China",
+   "post": ". Does China's exemption for data collected abroad cover the results sent back?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exemption for data collected abroad is lost as soon as personal information from China is added to it.",
+     "right": true
+    },
+    {
+     "text": "Results produced by a Chinese team belong to China, unless the team works on foreign claims alone.",
+     "right": false,
+     "why_not": "Ownership of the results is not the test. The added Chinese data is."
+    },
+    {
+     "text": "Data that has entered China may leave only within one year, and combined files take longer.",
+     "right": false,
+     "why_not": "The provisions set no time limit for this exemption."
+    }
+   ],
+   "advice_a": "Yes. Keep the Singapore claims in a separate system, and keep proof that nothing from China is mixed in.",
+   "advice_b": "No. Treat the results as an export from China, count the people, and find another exemption or a route before sending.",
+   "law": "Article 4 of the 2024 provisions exempts personal information collected outside China, processed in China and sent out again, provided no personal information or important data from within China is brought in during the processing.",
+   "takeaway": "Keep offshore data apart in China and it can come home freely.",
+   "note": "Claims checked on their own can return to Singapore without a Chinese export filing, but combined files cannot use that exemption. China's 2024 provisions free data that was collected abroad, processed in China and sent out again, as long as no personal information from China is added on the way ({1|2024 Provisions art 4}). Once the team mixes in records of people in China, treat the results as an export and count the people for the usual thresholds ({2|2024 Provisions art 8}). The simplest protection is a separate system for your Singapore work, with a log that shows it stayed separate.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 4",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 8",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R072",
+    "R077",
+    "R079"
+   ],
+   "support": [
+    {
+     "quote": "数据处理者在境外收集和产生的个人信息传输至境内处理后向境外提供，处理过程中没有引入境内个人信息或者重要数据的，免予申报数据出境安全评估",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "累计向境外提供10万人以上、不满100万人个人信息（不含敏感个人信息）或者不满1万人敏感个人信息的，应当依法与境外接收方订立个人信息出境标准合同或者通过个人信息保护认证",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "数据处理者向境外提供个人信息的，应当按照法律、行政法规的规定履行告知、取得个人单独同意、进行个人信息保护影响评估等义务",
+     "from": "cn_flows_2024_zh.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-08",
+   "pre": "A Shanghai subsidiary will send its Singapore parent the contact details of 1.1 million customers this year. It plans to use",
+   "a": "one standard contract",
+   "b": "two standard contracts of 550,000 people each",
+   "post": ". Is the standard contract route open to it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The route is closed because a parent company cannot sign a standard contract with its own subsidiary.",
+     "right": false,
+     "why_not": "Group companies can sign one. The problem is the number of people."
+    },
+    {
+     "text": "A standard contract may cover many people but only one transfer, whichever way they are divided.",
+     "right": false,
+     "why_not": "One contract can cover continuing transfers. The problem is the yearly total."
+    },
+    {
+     "text": "From one million people a security assessment is needed, and volumes may not be split to avoid it.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Apply for a security assessment through the provincial regulator, or cut the export well below one million people and keep a count.",
+   "advice_b": null,
+   "law": "Exporting ordinary data of one million people or more since 1 January needs a security assessment under the 2024 provisions. The 2023 contract measures forbid splitting volumes to bring an export within the contract route.",
+   "takeaway": "Splitting an export does not shrink it.",
+   "note": "Neither plan works, because the total of 1.1 million people calls for a security assessment. China's 2024 provisions require one from one million people, counted from 1 January, even for simple contact details ({1|2024 Provisions art 7}). The contract measures also forbid splitting the volume so that each part looks small enough ({2}). Before you apply, ask whether the parent needs every record. A genuine cut is allowed, for example leaving out customers who have not bought anything for years. If the true total then stays under one million, the standard contract route opens again ({3|2024 Provisions art 8}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 7",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Standard Contract Measures 2023 (China) art 4",
+     "url": "https://www.cac.gov.cn/2023-02/24/c_1678884830036813.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 8",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R076",
+    "R083",
+    "R077"
+   ],
+   "support": [
+    {
+     "quote": "自当年1月1日起累计向境外提供100万人以上个人信息（不含敏感个人信息）或者1万人以上敏感个人信息",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "个人信息处理者不得采取数量拆分等手段，将依法应当通过出境安全评估的个人信息通过订立标准合同的方式向境外提供",
+     "from": "cn_scc_measures_2023_zh.txt"
+    },
+    {
+     "quote": "累计向境外提供10万人以上、不满100万人个人信息（不含敏感个人信息）或者不满1万人敏感个人信息的，应当依法与境外接收方订立个人信息出境标准合同或者通过个人信息保护认证",
+     "from": "cn_flows_2024_zh.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-09",
+   "pre": "A Shanghai subsidiary is about to sign China's standard contract with its Singapore parent. The parent will pass the customer data on to",
+   "a": "a group company in Australia",
+   "b": "an outside cloud supplier in Australia",
+   "post": ". Can the contract leave this out?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Passing data on is forbidden under the standard contract, so naming a recipient would reveal a breach.",
+     "right": false,
+     "why_not": "Onward sharing is possible if the contract's conditions are met."
+    },
+    {
+     "text": "Any third party outside China that will receive the data has to be described in the contract's appendix.",
+     "right": true
+    },
+    {
+     "text": "Australian recipients must sign a contract of their own with the Chinese regulator.",
+     "right": false,
+     "why_not": "The regulator is no party to these contracts. The appendix is where the recipient is named."
+    }
+   ],
+   "advice_a": "No. List the recipient in the appendix, tell the customers about it, make sure the parent has a written agreement with it, and check the contract's other conditions.",
+   "advice_b": null,
+   "law": "China's regulator said in October 2025 that where the overseas recipient will pass exported data to another party outside China, the parties should describe this in Appendix 1 to the standard contract when they sign. Article 3(8) of the contract sets further conditions.",
+   "takeaway": "Map every onward recipient before you sign, including your own group.",
+   "note": "Name the Australian recipient in the contract, whether it is your own group company or an outside supplier. China's regulator says the parties should set out any onward sharing outside China in Appendix 1 when they sign ({1}). Naming it is not enough. Among other conditions, customers must be told about the recipient, and the parent must have a written agreement with it ({2}). Ask the parent now for a full list of suppliers and sister companies that will touch the data. If the purpose, scope or method changes later, you must reassess, amend or re-sign the contract and file again ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CAC Q&A, October 2025, answer 9",
+     "url": "https://www.cac.gov.cn/2025-10/31/c_1763633376984070.htm",
+     "kind": "guidelines"
+    },
+    {
+     "label": "China standard contract art 3(8)",
+     "url": "https://www.cac.gov.cn/rootimages/uploadimg/1678884832607075/1678884832607075.pdf#page=8",
+     "kind": "other"
+    },
+    {
+     "label": "Standard Contract Measures 2023 (China) art 8",
+     "url": "https://www.cac.gov.cn/2023-02/24/c_1678884830036813.htm",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "R092",
+    "R101",
+    "R086",
+    "R084",
+    "R057"
+   ],
+   "support": [
+    {
+     "quote": "应在个人信息出境标准合同范本的附录一《个人信息出境说明》“（六）境外接收方只向以下中华人民共和国境外第三方提供个人信息（如适用）”部分予以说明",
+     "from": "cn_qa_2025_10_zh.txt"
+    },
+    {
+     "quote": "已告知个人信息主体该第三方的名称或者姓名、联系方式、处理目的、处理方式、个人信息种类、保存期限以及行使个人信息主体权利的方式和程序等事项",
+     "from": "cn_scc_text_zh.txt"
+    },
+    {
+     "quote": "个人信息处理者应当重新开展个人信息保护影响评估，补充或者重新订立标准合同，并履行相应备案手续",
+     "from": "cn_scc_measures_2023_zh.txt"
+    },
+    {
+     "quote": "concluding a contract stipulating both parties' rights and obligations with the overseas recipient in accordance with the standard contract formulated by the national cyberspace department",
+     "from": "cn_pipl_en_p2.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-10",
+   "pre": "A Shanghai subsidiary will send its Singapore parent 5,000 customers' ordinary contact details, within the volume exemption. It lawfully handles the data, including this export, on the basis of",
+   "a": "the customers' consent",
+   "b": "necessity for its contracts with them",
+   "post": ". Does the export need separate consent?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Separate consent is a step for marketing, which a customer's consent can cover and a contract cannot.",
+     "right": false,
+     "why_not": "Separate consent here attaches to the export, not to marketing."
+    },
+    {
+     "text": "Separate consent goes with processing based on consent, and the law lifts consent where the contract basis truly applies.",
+     "right": true
+    },
+    {
+     "text": "Customers who sign a contract give up the right to be told about exports.",
+     "right": false,
+     "why_not": "The notice about the export is still required on either basis."
+    }
+   ],
+   "advice_a": "Yes. Ask for consent to the export on its own, with the recipient, purpose, method and data types set out, before sending.",
+   "advice_b": "Probably not, but the text is open to argument. Give the full export notice, and have Chinese counsel confirm that every part of the export is necessary.",
+   "law": "Article 39 of the Personal Information Protection Law asks for separate consent to an export. Article 13 says consent is not needed where another basis applies, and the standard contract asks for separate consent where processing is based on consent.",
+   "takeaway": "Know your basis before you decide whether to ask for separate consent.",
+   "note": "If you rely on consent, get separate consent to the export before you send anything. China's privacy law asks for it, along with a notice naming the overseas recipient and the purpose ({1}). If you truly rely on necessity for the contract, you probably do not need it. The law says consent is not required where such a basis applies ({2}), and the official contract asks for it only where processing rests on consent ({3}). The wording leaves room for argument, so have Chinese counsel confirm it. Give the export notice in either case.",
+   "position": "cautious",
+   "open_note": "Article 39 does not itself refer to the exception in article 13. The regulator's template contract supports the narrower reading, but we have found no official statement that settles it for every kind of export.",
+   "cites": [
+    {
+     "label": "PIPL (China) art 39",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_2.htm",
+     "kind": "act"
+    },
+    {
+     "label": "PIPL (China) art 13, last paragraph",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419.htm",
+     "kind": "act"
+    },
+    {
+     "label": "China standard contract art 2(3)",
+     "url": "https://www.cac.gov.cn/rootimages/uploadimg/1678884832607075/1678884832607075.pdf#page=4",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "R058",
+    "R051",
+    "R087",
+    "R049"
+   ],
+   "support": [
+    {
+     "quote": "shall inform the individuals of the overseas recipient's name and contact information, the purposes and means of processing, the categories of personal information to be processed",
+     "from": "cn_pipl_en_p2.txt"
+    },
+    {
+     "quote": "Individual consent shall be obtained for processing personal information if any other relevant provisions of this Law so provide, except under the circumstances specified in Subparagraphs (2) to (7) of the preceding paragraph",
+     "from": "cn_pipl_en_p1.txt"
+    },
+    {
+     "quote": "基于个人同意向境外提供个人信息的，应当取得个人信息主体的单独同意。涉及不满十四周岁未成年人个人信息的，应当取得未成年人的父母或者其他监护人的单独同意",
+     "from": "cn_scc_text_zh.txt"
+    },
+    {
+     "quote": "A personal information processor can process personal information of an individual only if one of the following circumstances exists",
+     "from": "cn_pipl_en_p1.txt"
+    }
+   ]
+  },
+  {
+   "id": "regional-chinaexport-11",
+   "pre": "The Shanghai subsidiary of a Singapore engineering group will send its 800 employees' payroll records, including bank accounts, to the parent, which runs payroll. Its workplace rules and collective contract",
+   "a": "cover this processing",
+   "b": "say nothing about it",
+   "post": ". Does the staff-data exemption from filing apply?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The exemption is for staff management carried out under lawful workplace rules and a collective contract.",
+     "right": true
+    },
+    {
+     "text": "Bank accounts can never leave China unless a trade union asks for it.",
+     "right": false,
+     "why_not": "The regulator treats bank accounts case by case, by asking whether they are truly needed."
+    },
+    {
+     "text": "Payroll data for fewer than 1,000 employees is exempt, if the employees have a collective contract.",
+     "right": false,
+     "why_not": "The staff exemption has no number in it."
+    }
+   ],
+   "advice_a": "Yes, for data directly needed for payroll. Send only that, tell the employees, and complete the impact assessment.",
+   "advice_b": "Not as things stand. Put proper rules and a collective contract in place, or use the standard contract or certification.",
+   "law": "The 2024 provisions exempt staff data truly necessary for cross-border staff management under lawful workplace rules and a collective contract. Bank accounts are sensitive data, which outside the exemption needs a standard contract or certification below 10,000 people.",
+   "takeaway": "Fix the workplace rules and collective contract before relying on the staff exemption.",
+   "note": "The staff exemption covers your payroll transfer only if your workplace rules and collective contract support it. China's 2024 provisions tie the exemption to staff management carried out under those documents, and to data that is truly needed ({1|2024 Provisions art 5(2)}). The regulator adds that the data must relate directly to managing staff ({2}). If the documents are silent, adopt them properly, or use the standard contract or certification. You cannot fall back on the small-volume exemption, because bank accounts are sensitive data ({3}). In both cases, tell the employees and do an impact assessment first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cross-border Data Flow Provisions 2024 (China) art 5(2)",
+     "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+     "kind": "regulations"
+    },
+    {
+     "label": "CAC Q&A, October 2025, answer 3",
+     "url": "https://www.cac.gov.cn/2025-10/31/c_1763633376984070.htm",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PIPL (China) art 28",
+     "url": "https://en.spp.gov.cn/2021-12/29/c_948419_2.htm",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "R074",
+    "R093",
+    "R054",
+    "R077",
+    "R064",
+    "R075"
+   ],
+   "support": [
+    {
+     "quote": "按照依法制定的劳动规章制度和依法签订的集体合同实施跨境人力资源管理，确需向境外提供员工个人信息的",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "including information such as biometrics, religious belief, specific identity, medical health status, financial accounts, and the person's whereabouts, as well as the personal information of a minor under the age of 14 years",
+     "from": "cn_pipl_en_p2.txt"
+    },
+    {
+     "quote": "累计向境外提供10万人以上、不满100万人个人信息（不含敏感个人信息）或者不满1万人敏感个人信息的，应当依法与境外接收方订立个人信息出境标准合同或者通过个人信息保护认证",
+     "from": "cn_flows_2024_zh.txt"
+    },
+    {
+     "quote": "providing personal information for any party outside the territory of the People's Republic of China; or",
+     "from": "cn_pipl_en_p3.txt"
+    },
+    {
+     "quote": "关键信息基础设施运营者以外的数据处理者自当年1月1日起累计向境外提供不满10万人个人信息（不含敏感个人信息）的",
+     "from": "cn_flows_2024_zh.txt"
+    }
+   ]
+  }
+ ]
+}

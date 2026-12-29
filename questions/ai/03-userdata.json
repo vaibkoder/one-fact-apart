@@ -1,0 +1,352 @@
+{
+ "topic": "userdata",
+ "title": "Training on your users' data",
+ "blurb": "Notices, consent and exceptions when customers' data feeds a model.",
+ "questions": [
+  {
+   "id": "ai-userdata-01",
+   "pre": "A music app has no exception or deemed consent to rely on, so it seeks users' consent to large-scale training of a generative AI model on their recordings. Its notice says the recordings are used",
+   "a": "to develop new products",
+   "b": "to train its AI model to generate singing voices",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Training a model can never be product development, so the first notice names a false purpose.",
+     "right": false,
+     "why_not": "It may well be product development. The trouble is that users are not told about the AI."
+    },
+    {
+     "text": "The PDPC considers a general product notice insufficient for consent to large-scale AI training.",
+     "right": true
+    },
+    {
+     "text": "Voice recordings are sensitive data, so the notice has to mention singing or speech.",
+     "right": false,
+     "why_not": "The PDPC's point is notice of AI training, whatever kind of data is used."
+    }
+   ],
+   "advice_a": "Do not start training on this notice. Give users an AI-specific notice and get their consent on that basis first.",
+   "advice_b": "Train on the recordings of users who agree. Check that the notice also explains how the data is used and, as the PDPC encourages, how to decline.",
+   "law": "Consent under the PDPA needs notice of the purpose. The PDPC considers general notices insufficient for consent to large-scale training or fine-tuning of generative AI models. Users must be able to understand the data affected, how it will be used and what the model does.",
+   "takeaway": "For AI training, say that it is AI training.",
+   "note": "Tell users plainly that you will train an AI model on their recordings. Without the required notice there is no consent ({1}), and the PDPC considers a general statement such as developing new products insufficient for large-scale training or fine-tuning ({2|Generative AI Guidelines, para 4.4}). If that is all your notice says, do not start. A notice about training a model to generate singing voices is on the right track, and you can use the recordings of users who agree. Check that it also explains how the data is used and, as the PDPC encourages, how to decline.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 14(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 4.4",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=9",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I009",
+    "I038",
+    "I039"
+   ],
+   "support": [
+    {
+     "quote": "the individual has been provided with the information required under section 20",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "General Notifications are an insufficient means of obtaining consent to use User Data for Generative AI development, specifically, for large-scale Generative AI Model training and/or fine-tuning",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "individuals must be able to understand the type(s) of personal data affected and how it will be used to train and/or fine-tune AI models, as well as the function(s) of these models.",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-userdata-02",
+   "pre": "A help desk platform has only users' consent to rely on. Their consent followed a notice that it uses data to develop and improve its services, without mentioning AI. It wants to use past chats for",
+   "a": "large-scale fine-tuning of its AI model",
+   "b": "a library that its AI model searches",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Looking up past chats is not a use of personal data, because the model forgets them afterwards.",
+     "right": false,
+     "why_not": "Retrieving the chats is a use of whatever personal data they contain."
+    },
+    {
+     "text": "Fine-tuning always needs fresh consent, because the statutory exceptions do not extend to AI work.",
+     "right": false,
+     "why_not": "The PDPC says that exceptions may be considered first."
+    },
+    {
+     "text": "Under the PDPC's guidelines, only activities that change the model itself count as training.",
+     "right": true
+    }
+   ],
+   "advice_a": "Hold off. Get consent on an AI-specific notice before any fine-tuning.",
+   "advice_b": "The PDPC does not call for an AI-specific notice here, though it supports giving one. Check that the stated purpose covers this use, and protect the chats.",
+   "law": "The PDPC calls for AI-specific notices when consent is sought for large-scale training or fine-tuning of generative AI models. That means changing a model's parameters or capabilities. It does not include inference or retrieval, though the PDPC supports voluntary notices there. The PDPA's purpose and security duties still apply.",
+   "takeaway": "Training changes the model. Looking things up does not.",
+   "note": "Ask whether the work changes the model itself. If you fine-tune it on past chats at scale, the PDPC does not consider your general notice enough for consent ({1|Generative AI Guidelines, para 4.4}), so get consent on an AI-specific notice first. If the model only searches a library of past chats, the PDPC does not count that as training ({2|Response to feedback, para 3.6}). It does not call for an AI-specific notice there, though it supports giving one. Check that your stated purpose covers this use, and keep the chats secure ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Generative AI Guidelines, para 4.4",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Response to feedback, para 3.6",
+     "url": "https://www.pdpc.gov.sg/assets/e42ea070-3bf2-43f7-b1bb-ba3ad22e223d#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I038",
+    "I043",
+    "I061",
+    "I042",
+    "I040"
+   ],
+   "support": [
+    {
+     "quote": "General Notifications are an insufficient means of obtaining consent to use User Data for Generative AI development, specifically, for large-scale Generative AI Model training and/or fine-tuning",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "It does not include inference or operational activities such as Retrieval-Augmented Generation.",
+     "from": "pdpc_genai_response_2026.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "This refers only to activities that develop or modify a model’s parameters or underlying capabilities.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "organisations may consider relying on exceptions to the “Consent Obligation”7 or deemed consent to use User Data to develop Generative AI Models.",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-userdata-03",
+   "pre": "An online clothing company holds customers' purchase histories in identifiable form. Without asking them, it wants to use the histories to train a model that",
+   "a": "recommends its own clothes to them",
+   "b": "it will sell in a new AI business",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A reasonable person may accept better recommendations but not such a departure from selling clothes.",
+     "right": true
+    },
+    {
+     "text": "The business improvement exception covers recommendations only, so developing any other new product always needs consent.",
+     "right": false,
+     "why_not": "It also covers developing new goods and services, subject to its conditions."
+    },
+    {
+     "text": "Selling a trained model hands every customer's purchase history over to the people who buy it.",
+     "right": false,
+     "why_not": "Selling a model is not the same as handing over the histories. The difficulty is the purpose."
+    }
+   ],
+   "advice_a": "Rely on the business improvement exception if identifiable data is reasonably needed and the use is appropriate. This does not cover sending marketing messages.",
+   "advice_b": "Get fresh consent first. Moving from selling clothes to selling AI models is likely too great a departure for the business improvement exception.",
+   "law": "The business improvement exception covers improving, developing and personalising goods and services, if identifiable data is reasonably needed and a reasonable person would consider the use appropriate. It never covers sending marketing messages. In a similar PDPC example, a clothing company turning AI developer needed fresh consent.",
+   "takeaway": "New products are covered, but not every new business is.",
+   "note": "You can rely on the business improvement exception to recommend your own clothes, if identifiable data is reasonably needed and a reasonable person would consider the use appropriate ({1|PDPA First Schedule Pt 5}). Get fresh consent if you want to sell the model in a new AI business. The exception does cover new products, but in a similar PDPC example a clothing company turning AI developer needed fresh consent, because the use departed too far from its past business ({2|Generative AI Guidelines, para 4.2}). The exception never covers sending marketing messages.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5 para 1(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Generative AI Guidelines, para 4.2",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I048",
+    "I041",
+    "I047",
+    "I049"
+   ],
+   "support": [
+    {
+     "quote": "cannot reasonably be achieved without the use of the personal data in an individually identifiable form",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "so significant a departure from past commercial activities that a reasonable person would not consider the use to be appropriate.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "improving or enhancing any goods or services provided, or developing new goods or services to be provided, by X or Y",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "Recommendation engines in social media services that offer users content more aligned to their browsing history",
+     "from": "pdpc_ai_systems_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-userdata-04",
+   "pre": "A photo platform will ask users for consent to train its generative AI model on their pictures. It explains the data, the training and the model clearly in",
+   "a": "a separate AI notice",
+   "b": "an updated privacy policy with an in-app alert",
+   "post": ". Is the form of the notice acceptable?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A privacy policy binds every user of a platform, so its form cannot matter.",
+     "right": false,
+     "why_not": "A policy does not replace consent. Users must still be informed and agree."
+    },
+    {
+     "text": "The PDPC looks for clear content and leaves the form of the notice to the organisation.",
+     "right": true
+    },
+    {
+     "text": "Training on pictures that users have uploaded needs no consent, so neither notice matters.",
+     "right": false,
+     "why_not": "The platform is relying on consent, which needs proper notice."
+    }
+   ],
+   "advice_a": "Use either form. Make sure users can understand which data is used and how it trains the model. The PDPC also encourages telling them how to decline.",
+   "advice_b": null,
+   "law": "The PDPA requires individuals to be told the purpose before they consent. The PDPC says that organisations may choose the manner and form of an AI-specific notice, including existing policies, and that no template or standard format is required.",
+   "takeaway": "Judge an AI notice by its content, not its container.",
+   "note": "Either form is acceptable if the content is clear. The PDPC leaves the manner and form of the notice to you, and says this may include your existing policies ({1|Generative AI Guidelines, para 4.6}). It has also confirmed that it does not require a template or standard format ({2|Response to feedback, para 3.5}). Concentrate on whether users can understand which pictures are used, how they train the model and what the model does. The PDPC also encourages you to say how to decline. Whatever the form, there is no consent unless users have been told the purpose ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Generative AI Guidelines, para 4.6",
+     "url": "https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294#page=9",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Response to feedback, para 3.5",
+     "url": "https://www.pdpc.gov.sg/assets/e42ea070-3bf2-43f7-b1bb-ba3ad22e223d#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 14(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "I046",
+    "I044",
+    "I009",
+    "I039"
+   ],
+   "support": [
+    {
+     "quote": "organisations retain discretion to determine the appropriate manner and form of notification, which may include existing policies, terms of use etc.",
+     "from": "pdpc_genai_2026.txt"
+    },
+    {
+     "quote": "It does not require organisations to abide by a list-style template or standard notification format.",
+     "from": "pdpc_genai_response_2026.txt"
+    },
+    {
+     "quote": "the individual has been provided with the information required under section 20",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "individuals must be able to understand the type(s) of personal data affected and how it will be used to train and/or fine-tune AI models, as well as the function(s) of these models.",
+     "from": "pdpc_genai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "ai-userdata-05",
+   "pre": "A company's in-house AI tool shortlists job applicants. The company lawfully holds past applicants' details. Without their consent, it wants to use identifiable records to test the tool for",
+   "a": "accuracy",
+   "b": "racial bias",
+   "post": ". Can it rely on the business improvement exception?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Testing is not a use of personal data, so no exception is needed.",
+     "right": false,
+     "why_not": "Running records through the tool uses the personal data in them."
+    },
+    {
+     "text": "Applicants agree to all later testing when they send in an application.",
+     "right": false,
+     "why_not": "Consent covers the purposes people were told about, not every later use."
+    },
+    {
+     "text": "The PDPC accepts that the exception can cover both kinds of testing.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes, for either test, if identifiable data is reasonably needed and the use is appropriate. Limit the data used and secure the test environment.",
+   "advice_b": null,
+   "law": "The business improvement exception applies only if the purpose cannot reasonably be achieved without identifiable data and a reasonable person would consider the use appropriate. The PDPC says it could cover testing AI systems, and bias assessment involving characteristics such as race.",
+   "takeaway": "Testing for bias can be a business improvement too.",
+   "note": "You can rely on the business improvement exception for either test if its conditions are met. Identifiable data must be reasonably needed, and a reasonable person must consider the use appropriate ({1|PDPA First Schedule Pt 5}). Race may feel like a reason to stop. But the PDPC recognises that records may be needed to check for bias, and says that the exception could apply to that as well as to accuracy testing ({2|AI Systems Guidelines, paras 5.6 and 5.8}). Limit the data you use and secure the test environment.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA First Schedule Pt 5 para 1(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=Sc1-#Sc1-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC AI Systems Guidelines, paras 5.6 and 5.8",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-on-the-use-of-personal-data-in-ai-recommendation-and-decision-systems.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "I048",
+    "I050",
+    "I051",
+    "I052"
+   ],
+   "support": [
+    {
+     "quote": "cannot reasonably be achieved without the use of the personal data in an individually identifiable form",
+     "from": "pdpa_extracts.txt"
+    },
+    {
+     "quote": "Organisations could rely on the Business Improvement Exception to use personal data to test AI Systems, taking into consideration the requirements",
+     "from": "pdpc_ai_systems_2024.txt"
+    },
+    {
+     "quote": "The Business Improvement Exception could apply to the use of personal data for bias assessments.",
+     "from": "pdpc_ai_systems_2024.txt"
+    },
+    {
+     "quote": "to check if protected characteristics, such as race or religion, are well represented in datasets or to assess the bias of the training dataset",
+     "from": "pdpc_ai_systems_2024.txt"
+    }
+   ]
+  }
+ ]
+}

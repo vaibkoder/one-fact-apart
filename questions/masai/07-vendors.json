@@ -1,0 +1,404 @@
+{
+ "topic": "vendors",
+ "title": "Vendors, contracts and AI agents",
+ "blurb": "What to ask of suppliers, and what stays with the financial institution.",
+ "questions": [
+  {
+   "id": "masai-vendors-01",
+   "pre": "A vendor will not tell a bank how its AI model was trained and tested. To fill the gap, the vendor offers",
+   "a": "a report by a qualified, independent assessor",
+   "b": "its own signed statement that risks are managed",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Outside assurance counts when it is independent, competent and covers the key risks.",
+     "right": true
+    },
+    {
+     "text": "A signed statement is stronger, because it gives the bank someone to sue if the statement is wrong.",
+     "right": false,
+     "why_not": "MAS says unsupported vendor statements are generally not an effective way to fill the gap."
+    },
+    {
+     "text": "An independent report closes the gap completely, and leaves the bank with nothing further to check.",
+     "right": false,
+     "why_not": "The report informs the bank's own assessment. It should cover the key risks, and more testing may be needed."
+    }
+   ],
+   "advice_a": "You may take it into account. Check the assessor's expertise and independence, and that the report covers the risks you cannot see.",
+   "advice_b": "Do not rely on it alone. Ask for an independent assessment, or test the model yourself and add human oversight.",
+   "law": "Where vendor transparency is limited, an institution may consider independent, competent certifications or assessments that cover the key risks. MAS says self-attestations, particularly without evidence, would generally not be effective. Additional testing and greater human oversight are other options.",
+   "takeaway": "Independent evidence helps. A vendor's word alone generally does not.",
+   "note": "Look at who stands behind the assurance. An independent report can help, if the assessor is qualified and the report covers the key risks you cannot see for yourself ({1}). Read it before you rely on it. A vendor's own signed statement is different, because MAS says such statements, particularly without evidence, would generally not be an effective answer to missing information ({2}). In that case ask for an independent assessment, or test the model on your own use and put more human oversight around it. You remain responsible for the decision to use it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.11(a)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=21",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 9.9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=29",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A098",
+    "A097",
+    "A096"
+   ],
+   "support": [
+    {
+     "quote": "competent parties (i.e. not self-attestations) that provide coverage of key risks from AI use.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "would generally not be considered as effective approaches to address limitations in transparency.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "The decision to onboard and use third-party AI is ultimately a decision of the FI, and the FI retains",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-vendors-02",
+   "pre": "A bank buys an AI credit scoring service. Under MAS's outsourcing rules it has assessed the arrangement as",
+   "a": "a material outsourcing",
+   "b": "not an outsourcing",
+   "post": ". It asks whether it can skip a separate AI risk assessment.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "MAS rates every bought-in AI tool as high risk from the start, whatever the contract is called.",
+     "right": false,
+     "why_not": "MAS sets no such rating. The bank assesses each use case itself."
+    },
+    {
+     "text": "The AI assessment is for the vendor to carry out, because only the vendor knows how the model works.",
+     "right": false,
+     "why_not": "The bank assesses its own use of the model and keeps primary accountability for it."
+    },
+    {
+     "text": "One assessment looks at the supplier relationship and the other at the AI use, so neither replaces the other.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Rate the AI use case as well. Link the two records so the bank sees the whole relationship.",
+   "advice_b": null,
+   "law": "The outsourcing assessment looks at the service provider relationship. The AI assessment looks at the use case, including impact, complexity and reliance, whether or not there is any outsourcing. MAS does not regard them as duplicative. Its outsourcing and third-party rules still apply to third-party AI.",
+   "takeaway": "One looks at the supplier, the other at the use.",
+   "note": "No, assess the AI use as well, whatever the outsourcing answer. The outsourcing assessment looks at your relationship with the supplier, while the AI assessment looks at how you use the tool. MAS says the AI assessment should be applied to every use case, including those with no outsourcing ({1}), and that the two are not duplicates ({2|para 9.21}). An AI provider is not automatically a material outsourcing either. MAS's outsourcing and third-party rules still apply where relevant ({3|MAS AI Guidelines, footnote 39}), so link the records you keep.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 9.20",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=31",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 9.21",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=31",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, footnote 39",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=21",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A106",
+    "A105",
+    "A107",
+    "A096"
+   ],
+   "support": [
+    {
+     "quote": "Risk materiality assessments should be applied consistently across all AI use cases, including those with no related outsourcing arrangement",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "MAS does not consider risk materiality assessments of AI use cases to be duplicative of the materiality assessments of outsourcing arrangements.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "MAS expectations and requirements on managing the risks from outsourcing and use of third-party services would apply to",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "The decision to onboard and use third-party AI is ultimately a decision of the FI, and the FI retains",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-vendors-03",
+   "pre": "An insurer is renewing its contract with a material claims-processing supplier that uses no AI today. On future use of AI, the draft",
+   "a": "requires notice before AI is introduced",
+   "b": "says nothing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A notice clause settles the insurer's AI risk, so only the silent draft leaves it any work to do.",
+     "right": false,
+     "why_not": "Notice gives visibility only. The insurer still assesses and controls any AI that is introduced."
+    },
+    {
+     "text": "The contract should give the insurer a risk-appropriate view of when AI is introduced into the service.",
+     "right": true
+    },
+    {
+     "text": "MAS requires a prior-notice clause in every supplier contract, so the silent draft cannot lawfully be signed.",
+     "right": false,
+     "why_not": "There is no such requirement. Notice is one clause to consider, for visibility that matches the risk."
+    }
+   ],
+   "advice_a": "Keep the clause. Check that it also covers later updates to that AI, and gives you time to assess the change.",
+   "advice_b": "Ask for a clause requiring notice, or your agreement, before AI is introduced, and notice of later updates that matter.",
+   "law": "Contracts with third-party providers should allow a risk-appropriate degree of visibility over the introduction of AI and later updates or changes. Clauses to consider include notice when AI is introduced or updated, or seeking the institution's agreement before AI is incorporated.",
+   "takeaway": "Write the AI clause before there is any AI.",
+   "note": "Use this renewal to deal with AI, even though the supplier has none today. If the draft already requires notice before AI is introduced, keep that clause and check that it covers later updates too. If it says nothing, ask for one. The Guidelines say contracts should give you a risk-appropriate view of when AI is introduced and changed ({1}). A right to notice, or to agree before AI is added, is among the clauses they suggest you consider ({2|para 5.11(f)}). Leaving it out makes it easy for AI to arrive unseen.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.10",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=21",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.11(f)",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=22",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A099",
+    "A100"
+   ],
+   "support": [
+    {
+     "quote": "that contractual agreements with third-party providers allow the FI to have a risk-appropriate degree",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "protection, the right to audit, notification when AI is introduced and updated, or seeking the FI’s",
+     "from": "guidelines_ai.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-vendors-04",
+   "pre": "A bank uses a vendor's AI model in its call centre. The new contract requires the vendor to give notice of",
+   "a": "every update to the model",
+   "b": "updates reasonably expected to affect performance, behaviour or risk",
+   "post": ". The bank asks if the clause gives enough visibility.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "MAS looks for a view of the changes that could affect the use, in proportion to its risk, not of every change.",
+     "right": true
+    },
+    {
+     "text": "A promise of notice moves responsibility for updates to the vendor, so either clause protects the bank.",
+     "right": false,
+     "why_not": "The bank remains responsible for managing the risks of the third-party AI it uses."
+    },
+    {
+     "text": "Notice terms do not matter here, because call centre tools do not make decisions about customers.",
+     "right": false,
+     "why_not": "Visibility should match the risk. Customer-facing tools can still cause harm."
+    }
+   ],
+   "advice_a": "Generally yes. Make sure someone receives the notices and assesses them in proportion to the risk of the use.",
+   "advice_b": null,
+   "law": "MAS does not expect institutions to receive and assess all updates to third-party AI in all circumstances. Contracts should give a risk-proportionate degree of visibility into updates that could reasonably be expected to affect the performance, behaviour or risk profile of the use case.",
+   "takeaway": "Ask for the updates that matter, and read them.",
+   "note": "Either clause should generally give you enough visibility. MAS does not expect you to receive and assess every update to a vendor's AI in all circumstances ({1}). It looks for contract terms that show you the changes reasonably expected to affect performance, behaviour or risk, in proportion to the use ({2|para 9.14}). So the narrower clause does not fall short because it leaves out minor updates. Name someone to receive the notices and assess each one in proportion to the risk of the use.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Response Paper, para 9.13",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=29",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 9.14",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=30",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A103",
+    "A104"
+   ],
+   "support": [
+    {
+     "quote": "MAS thus does not expect an FI to establish processes to receive and assess all updates or changes to third-party AI in all circumstances.",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "risk-proportionate degree of visibility into updates or changes to third-party AI that could reasonably be expected to affect",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-vendors-05",
+   "pre": "A bank is about to buy an AI tool that reads loan documents. The only test results it has come from",
+   "a": "trials on a sample of the bank's own documents",
+   "b": "the vendor's published benchmark scores",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Published benchmarks are better evidence, because they let the bank compare several vendors on equal terms.",
+     "right": false,
+     "why_not": "They may help selection, but they do not show how the tool works in the bank's use."
+    },
+    {
+     "text": "Trials on the bank's own documents settle suitability by themselves, with no need for thresholds.",
+     "right": false,
+     "why_not": "Trial results still need acceptable thresholds, and a record of why the tool is suitable."
+    },
+    {
+     "text": "Tests should show how the tool performs in the bank's own setting, using its own data where practicable.",
+     "right": true
+    }
+   ],
+   "advice_a": "Use the results. Check them against thresholds you set, and record why the tool is suitable.",
+   "advice_b": "Test it on your own documents before relying on it. If you lack suitable data, consider a limited pilot with guardrails.",
+   "law": "Third-party AI should be tested in the context of the institution's use cases, including with its own data. MAS adds where practicable, and accepts pilots or phased rollouts to gather representative data. The institution should document its testing and why the tool is suitable.",
+   "takeaway": "A good score elsewhere is not a test here.",
+   "note": "What matters is how the tool performs on your work. If you have trialled it on your own loan documents, check the results against thresholds you set and record why the tool is suitable. If you have only the vendor's benchmark scores, run your own tests first. The Guidelines expect third-party AI to be tested in the context of your use, including with your own data ({1}). MAS says to use your own data where practicable, and that a pilot or phased rollout may help you gather representative data ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 5.10",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=21",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 10.31",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=37",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "A101",
+    "A102",
+    "A115"
+   ],
+   "support": [
+    {
+     "quote": "appropriate reviews, which include testing third-party AI services in the context of the FI’s use cases",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "evaluation and testing should focus primarily on the performance of third-party AI in the context of the FI’s use cases",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "pilots or phased rollouts may be considered as means to collect additional representative data",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "masai-vendors-06",
+   "pre": "A bank plans to launch a high-risk customer onboarding tool in December 2027. MAS intends to consult on AI agents in 2027. The tool is",
+   "a": "a conventional machine learning model",
+   "b": "an AI agent that acts by itself",
+   "post": ". Should the bank wait for that consultation before preparing?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "MAS expects nothing on either kind of tool until it has finished consulting on agents.",
+     "right": false,
+     "why_not": "The Guidelines are already issued, with dates that do not depend on the consultation."
+    },
+    {
+     "text": "The Guidelines already cover AI agents, and any guidance that follows the consultation would add to them.",
+     "right": true
+    },
+    {
+     "text": "MAS has already fixed minimum controls for agents, so the consultation will change nothing that matters.",
+     "right": false,
+     "why_not": "MAS says it will not mandate minimum controls at this time."
+    }
+   ],
+   "advice_a": "No. Prepare now. Rate the risk, test the tool and plan formal independent validation before launch, because high-risk uses should not wait for October 2028. Watch for further guidance on agents.",
+   "advice_b": null,
+   "law": "The Guidelines cover all AI, including agents, from 7 October 2027. Life cycle controls are to be met by 7 October 2028, but as soon as possible for high-risk uses, which should be independently validated before deployment. MAS intends to consult in 2027 on further agentic AI guidance.",
+   "takeaway": "Agents are already in. More guidance may follow.",
+   "note": "No, start preparing now for either kind of tool. The Guidelines cover all AI and name AI agents expressly ({1}). They take effect on 7 October 2027. Life cycle controls have until 7 October 2028, but MAS says high-risk uses should get them as soon as possible ({2|Response Paper, para 13.5}). So plan testing and formal independent validation before launch ({3|para 5.19 of the Guidelines}). MAS intends to consult in 2027 on further guidance on agents ({4|MAS's media release of 7 October 2026}), but that is no reason to wait.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS AI Guidelines, para 1.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Response Paper, para 13.5",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf#page=51",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS AI Guidelines, para 5.19",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf#page=26",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS media release, 7 October 2026, para 4",
+     "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "A001",
+    "A027",
+    "A070",
+    "A109",
+    "A025",
+    "A110"
+   ],
+   "support": [
+    {
+     "quote": "all FIs should adhere to as they deploy AI, including Generative AI and newer developments such as AI agents.",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "an FI should apply appropriate lifecycle controls for its high risk use cases as soon as possible, and not delay",
+     "from": "response_ai_2026.txt"
+    },
+    {
+     "quote": "the AI use case. AI use cases assessed as having high risk materiality should undergo formal",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "MAS intends to further consult the financial sector on what additional guidance on agentic AI would be useful.",
+     "from": "media_release_2026.txt"
+    },
+    {
+     "quote": "These Guidelines take effect on 7 October 2027. FIs may meet the expectations set out in Sections 3 to",
+     "from": "guidelines_ai.txt"
+    },
+    {
+     "quote": "MAS will not mandate specific testing techniques or minimum controls at this time.",
+     "from": "response_ai_2026.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,633 @@
+{
+ "topic": "status",
+ "title": "What binds today",
+ "blurb": "Passed is not the same as in force, and guidance is not law.",
+ "questions": [
+  {
+   "id": "dia-status-01",
+   "pre": "A co-location operator has run a 15 MW data centre in Singapore since 2019. It has never applied for a licence under the Digital Infrastructure Act. It is now",
+   "a": "29 December 2026",
+   "b": "seven months after Part 4 of the Act came into force",
+   "post": ". Is it breaking the Act by operating?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The licence rule bites only after it starts, and existing operators get six months to apply.",
+     "right": true
+    },
+    {
+     "text": "Older data centres are exempt until they expand, and the exemption ends when Part 4 starts.",
+     "right": false,
+     "why_not": "There is no exemption for older sites; there is only a transitional period."
+    },
+    {
+     "text": "The Act was passed with a fixed grace period, which runs from the day the President assented.",
+     "right": false,
+     "why_not": "The six months run from the start of Part 4, not from assent."
+    }
+   ],
+   "advice_a": "No, not today. Use the time to map the site against the Act and get a licence application ready for when Part 4 starts.",
+   "advice_b": "Yes. The six months have passed without an application. Apply at once, tell IMDA, and work through the exposure for the time already run.",
+   "law": "The Act starts on a date to be notified in the Gazette. Section 23 will then require a DC licence, but an operator already running a data centre may continue for six months, and longer if it applies within them.",
+   "takeaway": "Existing operators get six months from the start of Part 4, not for ever.",
+   "note": "You are not breaking the Act today. It has been passed but is not in force, and it starts only on a date notified in the Gazette ({1}). Once Part 4 starts, you will need a DC licence to operate ({2|s 23(1)}), although an operator already running a data centre has six months to apply and may continue while its application is decided ({3|s 71(2)}). If seven months have gone by without an application, that protection has ended and you are operating without a licence. Apply at once and tell IMDA. For now, prepare the application so you are never in that position.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 1",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr1-#pr1-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M001",
+    "M035",
+    "M163",
+    "M165"
+   ],
+   "support": [
+    {
+     "quote": "comes into operation on a date that the Minister appoints by notification in the Gazette",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-status-02",
+   "pre": "A cloud provider asks whether it must already hold a licence under the Digital Infrastructure Act. When it asks, the Act has been",
+   "a": "introduced in Parliament as a Bill",
+   "b": "passed and assented to, with no commencement date notified",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The licence is needed only by data centre operators, so a cloud provider is outside the Act altogether.",
+     "right": false,
+     "why_not": "Large providers of infrastructure and platform cloud services are covered by Part 3."
+    },
+    {
+     "text": "Neither a Bill nor an Act that has not started creates a duty to hold a licence.",
+     "right": true
+    },
+    {
+     "text": "A licence is needed only once IMDA has written to the provider and designated it by name.",
+     "right": false,
+     "why_not": "The licence duty does not wait for a designation; that is the Cybersecurity Act's method."
+    }
+   ],
+   "advice_a": "No licence is needed yet. Check whether the service will be caught, watch for the commencement notice, and prepare an application.",
+   "advice_b": null,
+   "law": "The Act comes into operation on a date the Minister appoints by Gazette notification, and none had been notified by 29 December 2026. Until Part 3 starts, the duty in section 7 to hold a major FDI licence does not apply.",
+   "takeaway": "Assent makes an Act; commencement makes it bind.",
+   "note": "You do not need a licence yet. The Act has been passed, but it comes into operation only on a date the Minister appoints by notice in the Gazette ({1}), and none had been notified by 29 December 2026. The rule that a major provider must hold a licence ({2|s 7(1)}) therefore does not bind you, just as it did not when the Act was still a Bill. What has changed is that the text is now settled enough to plan against. Check whether your service will be caught, watch for the commencement notice, and have your application ready.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 1",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr1-#pr1-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 7(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M001",
+    "M011"
+   ],
+   "support": [
+    {
+     "quote": "comes into operation on a date that the Minister appoints by notification in the Gazette",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "unless the person has in force a major FDI licence granted under section 8 that entitles the person to provide the service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-status-03",
+   "pre": "A company owns a designated critical system that has run on public cloud since 2024. An audit in December 2026 finds one control missing, against",
+   "a": "IMDA's Advisory Guidelines for cloud services",
+   "b": "a mandatory control in CSA's cloud code for critical systems",
+   "post": ". Must it close the gap?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "IMDA's guidelines apply only to foreign cloud providers, while CSA's code applies to local companies.",
+     "right": false,
+     "why_not": "Neither document draws that line."
+    },
+    {
+     "text": "Both are voluntary, but a critical system's owner is judged by CSA's document at its next audit.",
+     "right": false,
+     "why_not": "CSA's code is not voluntary for owners of critical systems."
+    },
+    {
+     "text": "One document is for voluntary adoption by cloud providers; the other binds the system's owner.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not as a matter of law. The guidelines are voluntary and written for cloud providers. Treat the gap as useful input to your risk assessment.",
+   "advice_b": "Yes. Plan to close it by 22 December 2027, or seek a waiver if it is a Level 1 control and you have strong reasons and sufficient compensating controls.",
+   "law": "IMDA's Cloud Guidelines are for voluntary adoption. Owners of designated critical systems must comply with CSA's codes. The cloud code took effect on 22 December 2026, and systems then on cloud have until 22 December 2027. Level 0 controls cannot be waived.",
+   "takeaway": "Ask who the document binds, and whether it binds at all.",
+   "note": "If the gap is against IMDA's guidelines, you need not close it. They are for voluntary adoption and are addressed to cloud providers ({1|IMDA Cloud Guidelines para 1.3}). A mandatory control in CSA's cloud code is different. As owner of a designated critical system you must comply with the codes that apply to you ({2}), and this one sets extra requirements for systems on cloud ({3|CSA Cloud Code para 1.5.2}). Your system was already on cloud when the code took effect, so you have until 22 December 2027 ({4|the code's compliance timeline}). A waiver is possible only for Level 1 controls, with strong justifications and sufficient compensating controls.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Cloud Guidelines (2025) para 1.3",
+     "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/codes-of-practice-dco-and-csp/ag-for-resilience-and-security-of-cloud-services.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 35A(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35A-#pr35A-",
+     "kind": "act"
+    },
+    {
+     "label": "CSA Cloud Code for CII (2026) para 1.5.2",
+     "url": "https://isomer-user-content.by.gov.sg/36/95df37d9-9b2e-45bd-8c5b-91699b753a5b/Cybersecurity%20Code%20of%20Practice%20for%20Critical%20Information%20Infrastructure%20-%20Additional%20Requirements.pdf#page=15",
+     "kind": "other"
+    },
+    {
+     "label": "CSA Cloud Code for CII (2026) compliance timeline",
+     "url": "https://isomer-user-content.by.gov.sg/36/95df37d9-9b2e-45bd-8c5b-91699b753a5b/Cybersecurity%20Code%20of%20Practice%20for%20Critical%20Information%20Infrastructure%20-%20Additional%20Requirements.pdf#page=3",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M005",
+    "M193",
+    "M191",
+    "M190",
+    "M210",
+    "M209"
+   ],
+   "support": [
+    {
+     "quote": "for voluntary adoption, CSPs are encouraged to adopt the Guidelines",
+     "from": "imda_guidelines_cloud.txt"
+    },
+    {
+     "quote": "must comply with the codes of practice and standards of performance that apply to the person",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "This Code specifies the minimum additional cybersecurity requirements that the CIIO shall implement in respect of its CII that is deployed on cloud computing systems",
+     "from": "ccop_cloud_2026.txt"
+    },
+    {
+     "quote": "the Compliance Dates set forth herein apply only to CIIOs whose CII systems are wholly or partly deployed on cloud computing systems as at the Effective Date",
+     "from": "ccop_cloud_2026.txt"
+    },
+    {
+     "quote": "Level 1 controls are mandatory requirements for which the Commissioner may grant a waiver where there are strong justifications and sufficient compensating controls",
+     "from": "ccop_cloud_2026.txt"
+    },
+    {
+     "quote": "Level 0 controls are mandatory requirements for which waivers will not be granted",
+     "from": "ccop_cloud_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-status-04",
+   "pre": "In December 2026 hackers steal customer data from a company's main system. Under the Cybersecurity Act, the company",
+   "a": "has been designated an entity of special cybersecurity interest for that system",
+   "b": "fits the description of a major foundational digital infrastructure provider",
+   "post": ". Does that status require a report to CSA?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Both regimes have started, but only an entity of special cybersecurity interest holds sensitive data.",
+     "right": false,
+     "why_not": "Part 3D has not started at all."
+    },
+    {
+     "text": "The rules for the first kind of company started on 30 October 2026; the second kind's have not.",
+     "right": true
+    },
+    {
+     "text": "A major provider reports to IMDA under the Digital Infrastructure Act instead, and need not tell CSA.",
+     "right": false,
+     "why_not": "The Digital Infrastructure Act is not in force either."
+    }
+   ],
+   "advice_a": "Yes. If it is a prescribed incident, make the first report within 24 hours after becoming aware, and send supplementary details within 72 hours.",
+   "advice_b": "Not under Part 3D, which is not in force. Check now whether any other reporting duty applies to you, such as one for critical systems.",
+   "law": "Part 3C, on entities of special cybersecurity interest, started on 30 October 2026. Part 3D, on major foundational digital infrastructure providers, has been passed but has not started, and it will apply only to providers the Commissioner designates.",
+   "takeaway": "Part 3C is in force; Part 3D is not.",
+   "note": "If you have been designated an entity of special cybersecurity interest, you must report a prescribed incident that breaches your data ({1}). The first report is due within 24 hours after you become aware ({2|ESCI Regulations 2026 reg 4(1)(a)}). That regime started on 30 October 2026 ({3|Commencement Notification S 790/2026 para 2}). If you only fit the description of a major foundational digital infrastructure provider, there is no such duty yet. Part 3D, which would create it, has not started and will apply only to providers the Commissioner designates ({4|2024 amending Act s 17}). Check your other reporting duties at once, because they do not depend on Part 3D.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 18F(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr18F-#pr18F-",
+     "kind": "act"
+    },
+    {
+     "label": "ESCI Regulations 2026 reg 4(1)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S791-2026?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Commencement Notification S 790/2026 para 2",
+     "url": "https://sso.agc.gov.sg/SL-Supp/S790-2026",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cybersecurity (Amendment) Act 2024 s 17 (new s 18G(1))",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/19-2024?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M206",
+    "M179",
+    "M004",
+    "M168",
+    "M180"
+   ],
+   "support": [
+    {
+     "quote": "results in a breach in the availability, confidentiality or integrity of the entity’s data",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "within 24 hours after becoming aware of the occurrence",
+     "from": "esci_regs_2026.txt"
+    },
+    {
+     "quote": "Section 16 of the Cybersecurity (Amendment) Act 2024 comes into operation on 30 October 2026.",
+     "from": "commencement_s790_2026.txt"
+    },
+    {
+     "quote": "designate the provider as a major foundational digital infrastructure service provider for the purposes of this Act, if the Commissioner is satisfied that",
+     "from": "cs_amendment_act_2024.txt"
+    },
+    {
+     "quote": "within 72 hours after becoming aware of the occurrence",
+     "from": "esci_regs_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-status-05",
+   "pre": "A company's infrastructure cloud service, used by hundreds of businesses here, has averaged $150 million a year from users in Singapore for three years. It",
+   "a": "has adopted IMDA's Cloud Guidelines in full",
+   "b": "has never adopted IMDA's Cloud Guidelines",
+   "post": ". Should it prepare to apply for a major provider licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The licence turns on the service and its scale, and the voluntary guidelines do not replace it.",
+     "right": true
+    },
+    {
+     "text": "The guidelines lapse on the day the Act is passed, so adopting them no longer counts for anything.",
+     "right": false,
+     "why_not": "Nothing says they lapse; MDDI says the new rules will draw on them."
+    },
+    {
+     "text": "The guidelines are meant only for smaller providers, so adoption is irrelevant for one this large.",
+     "right": false,
+     "why_not": "The guidelines are for voluntary adoption by cloud providers and set no upper size limit."
+    }
+   ],
+   "advice_a": "Yes. Prepare to apply when Part 3 starts, and expect the detailed rules to build on the guidelines.",
+   "advice_b": null,
+   "law": "Once Part 3 starts, a provider of a major foundational digital infrastructure service will need a licence. The Schedule sets the cloud threshold at revenue from users in Singapore averaging $100 million a year over three years. The guidelines are voluntary and give no exemption.",
+   "takeaway": "Good practice is preparation for a licence, not a substitute for one.",
+   "note": "Yes, prepare to apply. The Act is not yet in force, but once Part 3 starts a major cloud service will need a licence ({1}). Yours serves hundreds of businesses and is well above the threshold, an average of $100 million a year from users in Singapore over three years ({2|Sch para 3}). Whether you have adopted IMDA's guidelines does not change that, because they are voluntary ({3|IMDA Cloud Guidelines para 1.3}). Adoption still helps. MDDI has said the detailed rules will draw on the guidelines ({4|MDDI opening speech, para 49}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 7(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major regulated cloud computing service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "IMDA Cloud Guidelines (2025) para 1.3",
+     "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/codes-of-practice-dco-and-csp/ag-for-resilience-and-security-of-cloud-services.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MDDI opening speech (6 Oct 2026) para 49",
+     "url": "https://www.mddi.gov.sg/newsroom/opening-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M011",
+    "M018",
+    "M005",
+    "M008",
+    "M013"
+   ],
+   "support": [
+    {
+     "quote": "unless the person has in force a major FDI licence granted under section 8 that entitles the person to provide the service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "has generated revenue from users in Singapore of at least $100 million per year on average over the 3 preceding years",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for voluntary adoption, CSPs are encouraged to adopt the Guidelines",
+     "from": "imda_guidelines_cloud.txt"
+    },
+    {
+     "quote": "we will draw on the Advisory Guidelines I mentioned earlier, as well as relevant international and industry standards",
+     "from": "mddi_opening.txt"
+    },
+    {
+     "quote": "is likely to lead to or cause disruption or deterioration of the operations of a large number of businesses or organisations in Singapore which rely on or are enabled by that service",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-status-06",
+   "pre": "A bank runs its own 5 MW data centre and uses it only for its own systems. A Gazette notification brings into force only",
+   "a": "Part 3 of the Digital Infrastructure Act",
+   "b": "Part 4 of the Digital Infrastructure Act",
+   "post": ". Should the bank start on a licence application?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Banks are supervised by MAS, so only Part 4, which covers every regulated institution, reaches them.",
+     "right": false,
+     "why_not": "The Act has no rule based on who supervises the operator."
+    },
+    {
+     "text": "Part 3 covers data centres below 10 MW and Part 4 covers the larger ones.",
+     "right": false,
+     "why_not": "It is Part 3 that has the higher threshold, and it is about services to others."
+    },
+    {
+     "text": "Part 3 licenses major services, while Part 4 licenses operating a data centre, even for own use.",
+     "right": true
+    }
+   ],
+   "advice_a": "Not yet. Part 3 does not reach a data centre used only for the bank's own systems. Keep preparing for Part 4.",
+   "advice_b": "Yes. Apply for a DC licence within six months of the start of Part 4 and carry on operating meanwhile.",
+   "law": "The Act has not started, and the government plans to bring it in by stages. Part 4 will require a DC licence at 3 MW or more, even for own use. Part 3 covers major services, and a data centre used solely by its operator generally provides none.",
+   "takeaway": "Check which Part has started before starting the clock.",
+   "note": "Look first at which Part has started. The Act is not yet in force, and the government plans to bring it in by stages ({1|MDDI closing speech, para 17}). If only Part 3 has started, you need not apply yet, because that Part licenses major services and a data centre used solely by its own operator is generally not one ({2|Digital Infrastructure Act 2026 s 2}). If Part 4 has started, apply for a DC licence within six months of its start ({3|s 71(2)}). That Part covers operating a data centre for your own use as well as for customers ({4|s 23(2)(a)}), and 5 MW is above its 3 MW threshold ({5|s 2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 17",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre facility service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 71(2)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr71-#pr71-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(2)(a)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 2, data centre",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M003",
+    "M025",
+    "M163",
+    "M037",
+    "M040",
+    "M165"
+   ],
+   "support": [
+    {
+     "quote": "we will bring it into force in stages as the subsidiary legislation, Codes of Practice and licensing processes are finalised",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "excludes a service provided in a data centre where the service is used solely by the party operating the data centre",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "for 6 months starting on the date of commencement of Part 4; and",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "controls the introduction and implementation of one or more of the following for the data centre, whether the data centre is operated for the purposes of provision by the person of a data centre facility service or for the person’s own use",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "and that carries a critical IT load of 3 megawatts (MW) or more",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "the person applies for a DC licence for that data centre, until the earlier of the following",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-status-07",
+   "pre": "In January 2027 a developer is negotiating ten-year hosting contracts for a 12 MW data centre in Singapore. The commencement date of the Digital Infrastructure Act has",
+   "a": "not been notified",
+   "b": "been notified as 1 October 2027",
+   "post": ". Should the contracts deal with licensing and new requirements?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Contracts signed before the Act starts are exempt from it, so the terms are only a precaution.",
+     "right": false,
+     "why_not": "Nothing in the Act exempts existing contracts."
+    },
+    {
+     "text": "The contracts will run well past the start date on either footing, so they should allow for the change.",
+     "right": true
+    },
+    {
+     "text": "The Act requires every hosting contract to carry prescribed terms from the date it was passed.",
+     "right": false,
+     "why_not": "The Act contains no such requirement."
+    }
+   ],
+   "advice_a": "Yes. Provide for the licences, for access to information, and for the cost of new security and sustainability requirements.",
+   "advice_b": null,
+   "law": "The Act has been passed and will start on a notified date. Once in force it will license data centre operators and major providers, with detailed duties to be prescribed later. MDDI has said it expects the Act to come into force in 2027.",
+   "takeaway": "A long contract should allow for a law you can already read.",
+   "note": "Yes, deal with it now. The Act starts on a date to be notified ({1}), and MDDI has said it expects that to be in 2027 ({2|MDDI closing speech, para 17}). Your ten-year contracts will still be running when the Act bites. For a 12 MW site serving customers, expect the operator to need a DC licence ({3|s 23(1)}) and plan for the hosting provider to need a major provider licence if many businesses rely on the service ({4|s 7(1)}). The detailed duties are still to be prescribed, so agree now who gives information, who allows access, and who bears the cost of changes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Digital Infrastructure Act 2026 s 1",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr1-#pr1-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI closing speech (7 Oct 2026) para 17",
+     "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 s 7(1)",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=pr7-#pr7-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "M001",
+    "M002",
+    "M035",
+    "M011",
+    "M017"
+   ],
+   "support": [
+    {
+     "quote": "comes into operation on a date that the Minister appoints by notification in the Gazette",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "We expect the approved Act to come into force in 2027.",
+     "from": "mddi_closing.txt"
+    },
+    {
+     "quote": "must not operate a data centre in Singapore, unless the person has in force a DC licence granted under section 24",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "unless the person has in force a major FDI licence granted under section 8 that entitles the person to provide the service",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "means a data centre facility service delivered in a data centre which carries a critical IT load of at least 10 megawatts (MW)",
+     "from": "dia_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "dia-status-08",
+   "pre": "IMDA's Cloud Guidelines say cloud providers should carry out a risk assessment every year. It is December 2026. A provider that has skipped a year has revenue from users in Singapore of",
+   "a": "$20 million a year",
+   "b": "$250 million a year",
+   "post": ". Has it broken a legal requirement?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The guidelines bind only providers that signed up to them, whatever their size.",
+     "right": false,
+     "why_not": "There is no sign-up that makes them binding; they are for voluntary adoption."
+    },
+    {
+     "text": "The requirement applies only to designated critical systems, and revenue does not decide designation.",
+     "right": false,
+     "why_not": "The guidelines are not about designated critical systems."
+    },
+    {
+     "text": "The guidelines are voluntary for every provider, and the licensing rules for large ones have not started.",
+     "right": true
+    }
+   ],
+   "advice_a": "No, not under the guidelines. Do the assessment anyway, and if your infrastructure or platform services average over $100 million, treat it as preparation for a licence.",
+   "advice_b": null,
+   "law": "The guidelines are for voluntary adoption by cloud providers of any size. The $100 million average for infrastructure and platform services belongs to the Digital Infrastructure Act, which is not yet in force.",
+   "takeaway": "Size does not turn a voluntary guideline into a duty.",
+   "note": "No. The guidelines are for voluntary adoption ({1|IMDA Cloud Guidelines para 1.3}), so missing a yearly risk assessment is a lapse in good practice and not a breach of them. Your size does not alter that today. The $100 million threshold comes from the Digital Infrastructure Act ({2|Digital Infrastructure Act 2026 Sch para 3}), which has been passed but is not in force. Do the assessment anyway. If you sell infrastructure or platform services and average $250 million a year over three years, expect to need a licence later. MDDI has said the detailed rules will draw on these guidelines ({3|MDDI opening speech, para 49}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Cloud Guidelines (2025) para 1.3",
+     "url": "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/codes-of-practice-dco-and-csp/ag-for-resilience-and-security-of-cloud-services.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Digital Infrastructure Act 2026 Sch para 3, major regulated cloud computing service",
+     "url": "https://sso.agc.gov.sg/Acts-Supp/25-2026?ProvIds=Sc-#Sc-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI opening speech (6 Oct 2026) para 49",
+     "url": "https://www.mddi.gov.sg/newsroom/opening-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "M005",
+    "M018",
+    "M008",
+    "M211"
+   ],
+   "support": [
+    {
+     "quote": "for voluntary adoption, CSPs are encouraged to adopt the Guidelines",
+     "from": "imda_guidelines_cloud.txt"
+    },
+    {
+     "quote": "has generated revenue from users in Singapore of at least $100 million per year on average over the 3 preceding years",
+     "from": "dia_2026.txt"
+    },
+    {
+     "quote": "we will draw on the Advisory Guidelines I mentioned earlier, as well as relevant international and industry standards",
+     "from": "mddi_opening.txt"
+    },
+    {
+     "quote": "conduct formal risk assessment (including cloud-specific risks) at least annually",
+     "from": "imda_guidelines_cloud.txt"
+    }
+   ]
+  }
+ ]
+}

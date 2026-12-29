@@ -1,0 +1,441 @@
+{
+ "topic": "guidelines",
+ "title": "The Technology Risk Management Guidelines",
+ "blurb": "Not binding, but MAS looks at how far you follow them.",
+ "questions": [
+  {
+   "id": "mastech-guidelines-01",
+   "pre": "A licensed fund manager reviews its technology risk controls and finds a gap. It has not",
+   "a": "set a recovery time objective for a critical system",
+   "b": "run a yearly penetration test on its website",
+   "post": ". Could the gap itself be an offence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Whatever touches a critical system is binding, while measures for a website are only good practice.",
+     "right": false,
+     "why_not": "Criticality does not decide it. What binds is what a notice requires, and some of its duties go wider."
+    },
+    {
+     "text": "The first duty is in a binding notice. The second is only in the Guidelines.",
+     "right": true
+    },
+    {
+     "text": "Yearly penetration tests are for banks, so a fund manager does no wrong by leaving them out.",
+     "right": false,
+     "why_not": "The Guidelines are not limited to banks, but breach of them is not an offence."
+    }
+   ],
+   "advice_a": "Tell it yes. The recovery time objective is a legal requirement, so set one of no more than four hours now, and find out how long it has gone without one.",
+   "advice_b": "Tell it no, but the test should still be done. MAS looks at how well an institution observes the Guidelines when it supervises it.",
+   "law": "Notice FSM-N21 requires a recovery time objective of not more than four hours for each critical system. Breach is an offence under section 29 of the Financial Services and Markets Act 2022. Penetration testing is in the Technology Risk Management Guidelines, and breach of those is not an offence.",
+   "takeaway": "First ask whether the rule is in a notice or in guidelines.",
+   "note": "Check where each rule comes from. The recovery time objective is in a notice ({1|Notice FSM-N21 para 6}), and breach of a notice is an offence ({2|Financial Services and Markets Act 2022 s 29(2)}). Set one now, and find out how long you have gone without it. The yearly penetration test is in MAS's guidelines ({3|Technology Risk Management Guidelines para 13.2.4}). Failing to follow guidelines is not an offence, although you should observe their spirit ({4|MAS response para 2.20}). That does not make the gap harmless, because MAS considers how well you observe them when it supervises you ({5|Guidelines para 2.2}). So book the test as well.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 6",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "Financial Services and Markets Act 2022 s 29(2)",
+     "url": "https://sso.agc.gov.sg/Act/FSMA2022?ProvIds=P15-#pr29-",
+     "kind": "act"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 13.2.4",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=46",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS response to feedback on the Technology Risk Management Guidelines para 2.20",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/consultation-papers/response-to-consultation-paper_trm-guidelines-2021.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T039",
+    "T001",
+    "T112",
+    "T110",
+    "T111"
+   ],
+   "support": [
+    {
+     "quote": "A specified financial institution must establish a recovery time objective (“RTO”) of not more than 4 hours for each critical system.",
+     "from": "trm_fsm_n21.txt"
+    },
+    {
+     "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $1 million and, in the case of a continuing offence, to a further fine of $100,000 for every day",
+     "from": "fsma_2022_extracts.txt"
+    },
+    {
+     "quote": "controls at least once annually or whenever these systems undergo major changes or updates.",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "Contravening guidelines is not a criminal offence and does not attract civil penalties, but specified institutions or persons should observe the spirit of the guidelines.",
+     "from": "response_trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "In supervising an FI, the degree of observance with the spirit of the Guidelines by an FI is an area of consideration by MAS.",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-guidelines-02",
+   "pre": "An insurer ran a penetration test on its online customer portal eight months ago. Since then, the portal has",
+   "a": "had no significant changes",
+   "b": "been rebuilt on a new platform",
+   "post": ". Is another test expected now?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Testing is expected only after a major change, and only in one case was there one.",
+     "right": false,
+     "why_not": "A test at least once a year is expected too."
+    },
+    {
+     "text": "Only a change of platform brings the next test forward, and only one case has such a change.",
+     "right": false,
+     "why_not": "The trigger is any major change or update, not only a change of platform."
+    },
+    {
+     "text": "A major change calls for a new test, even within the year.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it not yet. Plan the next test so that it takes place within a year of the last one.",
+   "advice_b": "Tell it yes. The rebuild is a major change, so the portal should be tested now without waiting for the yearly date.",
+   "law": "The Technology Risk Management Guidelines expect penetration testing of systems that are directly accessible from the internet at least once a year, or whenever they undergo major changes or updates.",
+   "takeaway": "Test internet-facing systems every year, and again after a major change.",
+   "note": "Look at what has happened to the portal since the last test. MAS's guidelines expect systems that can be reached directly from the internet to be tested at least once a year, or whenever they undergo major changes ({1|Technology Risk Management Guidelines para 13.2.4}). If nothing significant has changed, eight months is within the cycle, so book the next test before the year is up. If the portal has been rebuilt on a new platform, the old test tells you little about it, so test it now. This is guidance and not a binding rule, but MAS considers how well you follow it when it supervises you ({2|para 2.2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Technology Risk Management Guidelines para 13.2.4",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=46",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 2.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=6",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T112",
+    "T111"
+   ],
+   "support": [
+    {
+     "quote": "controls at least once annually or whenever these systems undergo major changes or updates.",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "In supervising an FI, the degree of observance with the spirit of the Guidelines by an FI is an area of consideration by MAS.",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-guidelines-03",
+   "pre": "A bank's developers want to try out a new system in a test environment, separate from the live one. For the trial they will use",
+   "a": "invented customer records",
+   "b": "real customer records",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Real sensitive data should leave the live environment only in exceptional cases, with approval.",
+     "right": true
+    },
+    {
+     "text": "Real customer records may never be used outside the live system, whoever approves it.",
+     "right": false,
+     "why_not": "They may be used in exceptional situations, with approval."
+    },
+    {
+     "text": "Real records may be used only once every one is masked, so approval alone would not be enough.",
+     "right": false,
+     "why_not": "The Guidelines say that the data should be masked where possible, not in every case."
+    }
+   ],
+   "advice_a": "Tell it to go ahead. This restriction is about real data, and none is being used.",
+   "advice_b": "Tell it to use invented records instead. If real ones are truly needed, get senior management's approval, mask them where possible, and control who can reach them and when they are removed.",
+   "law": "The Technology Risk Management Guidelines say that the use of sensitive production data outside the production environment should be restricted. In exceptional situations senior management must approve it, there should be controls on access and removal, and the data should be masked where possible.",
+   "takeaway": "Test with invented data. Real data needs a real reason and senior approval.",
+   "note": "Ask the developers what data they will load. Invented records raise no issue under this part of MAS's guidelines. Real customer records do, because sensitive data from the live environment should be used elsewhere only in exceptional situations, with proper approval from senior management ({1|Technology Risk Management Guidelines para 11.1.6}). So ask first why invented data will not do. If there is a good answer, get that approval, and mask the data where possible ({2|same paragraph}). Control who can reach the data and when it is removed, so that nothing leaks from the trial.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Technology Risk Management Guidelines para 11.1.6",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=38",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 11.1.6",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=39",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T113",
+    "T114"
+   ],
+   "support": [
+    {
+     "quote": "In exceptional situations where such data needs to be used in non-production environments, proper approval has to be obtained from senior management.",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "Where possible, such data should be masked in the non-production environments.",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-guidelines-04",
+   "pre": "An insurance broker must keep using software that its maker no longer supports. Management has assessed the risk and approved continued use",
+   "a": "for nine months, with a review then",
+   "b": "with no end date",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Nine months is the longest period for which unsupported software may be used.",
+     "right": false,
+     "why_not": "There is no fixed maximum. The period should fit the risk."
+    },
+    {
+     "text": "Management's approval should last only for a period that fits the risk.",
+     "right": true
+    },
+    {
+     "text": "Only the board may approve use without an end date, and management may approve the rest.",
+     "right": false,
+     "why_not": "The Guidelines look to management, and expect a validity period."
+    }
+   ],
+   "advice_a": "Tell it that this is the right kind of approval. Check that nine months fits the risk and the controls in place, and hold the review.",
+   "advice_b": "Tell it to go back to management for a time limit that fits the risk, and to set dates for review.",
+   "law": "The Technology Risk Management Guidelines expect management dispensation for continued use of outdated and unsupported software. It should have a validity period that fits the risks and the measures that reduce them, and should be reviewed periodically.",
+   "takeaway": "Approval to run unsupported software should have an expiry date.",
+   "note": "Look at how long the approval lasts. MAS's guidelines accept that you may need to keep using unsupported software, but you should obtain a dispensation from management ({1|Technology Risk Management Guidelines para 7.3.3}). It should have a validity period that matches the risk and the measures you have taken to reduce it ({1|same paragraph}). Nine months with a review fits that, as long as you can explain why nine months is right. An approval with no end date does not, however careful the assessment was, because the risk grows as new weaknesses are found and never fixed. Ask management to set a date, and use the time to plan the replacement.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Technology Risk Management Guidelines para 7.3.3",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=24",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T115",
+    "T116"
+   ],
+   "support": [
+    {
+     "quote": "The dispensation should be assigned a validity period that is commensurate with the identified risks and risk mitigation measures.",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "The FI should obtain dispensation from its management for the continued use of outdated and unsupported hardware and software.",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-guidelines-05",
+   "pre": "An insurer will hire a firm to run penetration tests, giving it access to sensitive systems and data. Its lawyers conclude that the service",
+   "a": "is an outsourcing arrangement",
+   "b": "is not an outsourcing arrangement",
+   "post": ". Should it assess the technology risk before it signs?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every service that reaches sensitive data is outsourcing, whatever the lawyers conclude.",
+     "right": false,
+     "why_not": "MAS accepts that some third party services are not outsourcing."
+    },
+    {
+     "text": "Every contract that an insurer signs needs a technology risk assessment first.",
+     "right": false,
+     "why_not": "The expectation is about third parties that may affect its systems and data."
+    },
+    {
+     "text": "Technology risk at a third party should be assessed first, whatever the service is called.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes. Assess how the firm will protect the confidentiality, integrity and availability of systems and data before signing, and keep checking afterwards.",
+   "advice_b": null,
+   "law": "The Technology Risk Management Guidelines say that some third party services are not outsourcing but can still harm the institution. It should assess technology risk at the third party before entering into a contract. For outsourcing, MAS's Outsourcing Guidelines also expect due diligence on the provider's risks.",
+   "takeaway": "Not outsourcing does not mean no technology risk.",
+   "note": "Yes, do it before you sign, whatever the lawyers conclude. MAS's guidelines recognise that some third party services are not outsourcing, but say that a failure or breach at the third party can still hurt you and your customers ({1|Technology Risk Management Guidelines para 3.4.1}). So you should assess the risks to the systems and data at the third party before you enter into a contract ({2|para 3.4.2}). If the service is outsourcing, MAS's separate guidelines also expect due diligence to assess the risks when you are considering the arrangement ({3|Outsourcing Guidelines (non-banks) para 5.4.1}). So the label may add steps, but it never removes this one.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Technology Risk Management Guidelines para 3.4.1",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 3.4.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Outsourcing Guidelines (non-banks) para 5.4.1",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf#page=14",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T118",
+    "T117",
+    "T158"
+   ],
+   "support": [
+    {
+     "quote": "The use of certain third party services by FIs may not always constitute outsourcing.",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "The FI should assess and manage its exposure to technology risks that may affect the confidentiality, integrity and availability of the IT systems and data at the third party",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "In considering, renegotiating or renewing an outsourcing arrangement, an institution should subject the service provider to appropriate due diligence processes to assess the risks associated with the outsourcing arrangements.",
+     "from": "outsourcing_guidelines_nonbanks.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-guidelines-06",
+   "pre": "A payment institution asks who should approve its technology risk appetite statement. It proposes",
+   "a": "the full board of directors",
+   "b": "a committee to which the board has delegated this",
+   "post": ". Is that in line with MAS's Guidelines?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Guidelines give this task to the board or a committee that it delegates to.",
+     "right": true
+    },
+    {
+     "text": "The board may pass this task to anyone it chooses, so either route is in line.",
+     "right": false,
+     "why_not": "The Guidelines name the board or a committee delegated by it, not anyone the board chooses."
+    },
+    {
+     "text": "Approving the statement is a formality, so anyone authorised to sign for the board will do.",
+     "right": false,
+     "why_not": "It sets the technology risk the institution will take, and the Guidelines name who approves it."
+    }
+   ],
+   "advice_a": "Tell it yes. The board or a committee that it has delegated to may approve the statement. Keep a record of the approval and, for a committee, of the delegation.",
+   "advice_b": null,
+   "law": "The Technology Risk Management Guidelines make the board of directors, or a committee delegated by it, responsible for approving the technology risk appetite and risk tolerance statement.",
+   "takeaway": "Risk appetite is for the board or its delegated committee, not for management.",
+   "note": "Yes, either will do. MAS's guidelines give a list of tasks to the board of directors or a committee delegated by it ({1|Technology Risk Management Guidelines para 3.1.7}), and one of them is approving the statement of how much technology risk the institution is willing to take ({1|same paragraph}). If you use a committee, make sure that the board has actually delegated the task, and that the terms of reference say so. What you should avoid is leaving the approval to senior management.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Technology Risk Management Guidelines para 3.1.7",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T119",
+    "T120"
+   ],
+   "support": [
+    {
+     "quote": "The board of directors or a committee delegated by it, is responsible for:",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "approving the risk appetite and risk tolerance statement that articulates the nature and extent of technology risks that the FI is willing and able to assume;",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-guidelines-07",
+   "pre": "A fund manager encrypts its backups and tests from time to time that they can be restored. It keeps the backup media",
+   "a": "offline in its own office",
+   "b": "at another site",
+   "post": ". Does the place of storage meet MAS's current Guidelines?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Encrypted backups may be kept anywhere, because nobody else can read them.",
+     "right": false,
+     "why_not": "Encryption protects the data, but the Guidelines also say where to store it."
+    },
+    {
+     "text": "The Guidelines accept either storage that is offline or storage at another site.",
+     "right": true
+    },
+    {
+     "text": "The place does not matter, as long as restoration is tested from time to time.",
+     "right": false,
+     "why_not": "Testing is a separate expectation. The media should be offline or offsite."
+    }
+   ],
+   "advice_a": "Tell it yes. Either is acceptable. It should also think about the risk that its choice leaves open, such as a fire at the office or an attack that spreads to connected backups.",
+   "advice_b": null,
+   "law": "The Technology Risk Management Guidelines say that backup media should be stored offline or at an offsite location, that confidential data in it should be secured, and that restoration should be tested periodically.",
+   "takeaway": "Offline or offsite: the Guidelines accept either.",
+   "note": "Yes, either place meets the current guidelines, which say that backup media should be stored offline or at an offsite location ({1|Technology Risk Management Guidelines para 8.4.4}). You also meet the two points that go with it. Confidential data in the backup should be secured, for example by encryption ({1|same paragraph}), and you should test from time to time that it can be restored ({2|para 8.4.3}). Still, consider what your choice leaves open. A copy in the office can burn with the original, and a copy elsewhere can be attacked if it is connected to your network.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Technology Risk Management Guidelines para 8.4.4",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=30",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 8.4.3",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=30",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T121",
+    "T122",
+    "T123"
+   ],
+   "support": [
+    {
+     "quote": "Backup media should be stored offline or at an offsite location.",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "should ensure any confidential data stored in the backup media is secured (e.g. encrypted).",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "The FI should periodically test the restoration of its system and data backups to validate the effectiveness of its backup restoration procedures.",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  }
+ ]
+}

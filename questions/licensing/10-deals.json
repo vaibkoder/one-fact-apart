@@ -1,0 +1,498 @@
+{
+ "topic": "deals",
+ "title": "Endings, insolvency and sales",
+ "blurb": "What happens to a licence when it ends, a party fails or a business is sold.",
+ "questions": [
+  {
+   "id": "licensing-deals-01",
+   "pre": "Rambutan Navigation built its maps from a survey company's copyright data under a licence that has now ended. It wants to go on making and selling new copies of the maps with the data in them. The licence agreement",
+   "a": "requires it to delete the data",
+   "b": "does not mention deleting the data",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Using the data once the licence has ended needs a new permission from its owner.",
+     "right": true
+    },
+    {
+     "text": "Maps made while the licence was running belong to the survey company.",
+     "right": false,
+     "why_not": "Rambutan may own rights in its own work. It still needs permission to use the data."
+    },
+    {
+     "text": "Data can be used for as long as royalties are paid, with or without a licence.",
+     "right": false,
+     "why_not": "Paying does not replace the owner's permission once the licence has ended."
+    }
+   ],
+   "advice_a": "Stop making and selling new copies that contain the data. Agree a new licence, or replace the data, first.",
+   "advice_b": null,
+   "law": "The High Court has held that the absence of a term requiring deletion does not, without more, give a former licensee permission to go on using copyright data after the licence ends. It refused to imply such a right against detailed express terms.",
+   "takeaway": "No duty to delete is not the same as a right to use.",
+   "note": "Stop making and selling new copies of the maps until you have a new licence or have taken the data out. Your permission ended with the licence. In a very similar case, the High Court said that the lack of a term requiring deletion did not, without more, give the former licensee a right to go on using the data ({1}). It also refused to imply a right to continue, because the contract dealt in detail with the parties' rights ({2|[69]}). Copying the data without permission infringes ({3}). Speak to the survey company early.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Virtual Map [2008] SGHC 42 [68]",
+     "url": "https://www.elitigation.sg/gd/s/2008_SGHC_42",
+     "kind": "case"
+    },
+    {
+     "label": "Virtual Map [2008] SGHC 42 [69]",
+     "url": "https://www.elitigation.sg/gd/s/2008_SGHC_42",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 146(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr146-#pr146-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z071",
+    "Z072",
+    "Z019"
+   ],
+   "support": [
+    {
+     "quote": "This, without more, does not give VM a licence to continue to use SLA’s copyright data after the termination of the licence agreements.",
+     "from": "case_2008_SGHC_42.txt"
+    },
+    {
+     "quote": "an implied right to continue to use the licensed data after the termination of the licence agreements cannot sit comfortably with the express terms of the agreement.",
+     "from": "case_2008_SGHC_42.txt"
+    },
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-deals-02",
+   "pre": "Longan Media uses a photograph library under a sub-licence from a distributor, which had a licence from the copyright owner. The distributor's own licence ended last week. The copyright owner had",
+   "a": "agreed in writing that sub-licences would continue",
+   "b": "never dealt with what happens to sub-licences",
+   "post": ". Longan has paid until next year.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Without a written promise from the owner, a sub-licence has certainly ended.",
+     "right": false,
+     "why_not": "Without one the position is not settled. We found no Singapore decision."
+    },
+    {
+     "text": "Payment in advance protects a sub-licensee only where the owner has also agreed in writing.",
+     "right": false,
+     "why_not": "Payment is not the test. What matters is whether a licence binds the owner."
+    },
+    {
+     "text": "The owner's agreement answers the point, and without it the position is open.",
+     "right": true
+    }
+   ],
+   "advice_a": "Carry on using the library as the sub-licence allows. Keep the owner's written agreement, and confirm whom to pay from now on.",
+   "advice_b": "Ask the owner for a direct licence now. Until you have it, stop new uses of the photographs.",
+   "law": "An act is licensed only if done under a licence that binds the owner. The Court of Appeal has quoted with approval a passage saying that a sub-licence is not carved out of a head licence as a sub-lease is carved out of a lease.",
+   "takeaway": "Ask what happens to your sub-licence before the head licence ends.",
+   "note": "Look for something in writing from the owner. If it agreed that sub-licences would continue, you have permission that binds it ({1}), so carry on and confirm whom to pay. If it never dealt with the point, your position is not settled. The Court of Appeal has quoted a judge's view that a sub-licence is not carved out of the head licence as a sub-lease is carved out of a lease ({2}). Ask the owner for a direct licence, and stop new uses until you have it.",
+   "position": "cautious",
+   "open_note": "We found no Singapore decision on whether a copyright sub-licence survives the end of the head licence where the owner's terms do not say. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 101",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr101-#pr101-",
+     "kind": "act"
+    },
+    {
+     "label": "Guy Neale [2015] SGCA 28 [48]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGCA_28",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z005",
+    "Z075"
+   ],
+   "support": [
+    {
+     "quote": "An act is done with or without the licence of a copyright owner if it is done or not done under a licence that is binding on the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "does not create a lower proprietary right carved out of a superior proprietary right in the same manner as a sub-lease is carved out of a head lease.",
+     "from": "case_2015_SGCA_28.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-deals-03",
+   "pre": "Pomelo Finance's software licence says that neither party may assign its rights without the other's prior consent. Pomelo is reorganising and wants to transfer the licence to",
+   "a": "another company in its own group",
+   "b": "the buyer of one of its divisions",
+   "post": ". It has not yet spoken to the software owner.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The clause covers any assignment, including one within the group.",
+     "right": true
+    },
+    {
+     "text": "A licence of software can never be transferred, even with the owner's consent.",
+     "right": false,
+     "why_not": "It can be transferred with consent, as the clause itself contemplates."
+    },
+    {
+     "text": "Consent can be asked for after a transfer, provided that the fees are paid.",
+     "right": false,
+     "why_not": "The clause requires prior consent. An assignment without it may be invalid."
+    }
+   ],
+   "advice_a": "Ask the software owner for written consent, and wait for it before the transfer. Plan the reorganisation timetable around the answer.",
+   "advice_b": null,
+   "law": "The High Court has held that a purported assignment made without the prior consent that the contract required was invalid. A clause of this kind that makes no exception for group companies covers them too.",
+   "takeaway": "A group company is still another company.",
+   "note": "Get the owner's written consent before you transfer the licence, even within your group. Your clause says that neither party may assign its rights without prior consent, and it makes no exception for related companies. The High Court considered a clause in similar words ({1}) and held that an assignment made without that consent was invalid ({2|[32]}). If you go ahead anyway, the new company may find that it has no licence at all while it is running the software. Ask now, and set the timetable around the answer. In your next licence, ask for a right to transfer within the group without consent.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Gravitas [2022] SGHC 2 [11]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_2",
+     "kind": "case"
+    },
+    {
+     "label": "Gravitas [2022] SGHC 2 [32]",
+     "url": "https://www.elitigation.sg/gd/s/2022_SGHC_2",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z089",
+    "Z088"
+   ],
+   "support": [
+    {
+     "quote": "Neither Party may assign any of its rights under this Agreement without the prior consent of the other Party",
+     "from": "case_2022_SGHC_2.txt"
+    },
+    {
+     "quote": "failing to seek the “prior consent of the other Party”, is that the purported assignment will be invalid.",
+     "from": "case_2022_SGHC_2.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-deals-04",
+   "pre": "Soursop Devices makes a product under a licence of a Singapore patent. The licence says nothing about assignment or a change of control. A buyer, your client, will take over Soursop's business by buying",
+   "a": "all the shares in Soursop",
+   "b": "Soursop's assets and contracts",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A patent licence follows the factory where the product is made, but not the shares.",
+     "right": false,
+     "why_not": "It follows neither. The licensee is the company named in the licence."
+    },
+    {
+     "text": "Patent licences pass with the business, but new shareholders have to be approved.",
+     "right": false,
+     "why_not": "This licence does not require shareholders to be approved. A transfer of the licence does need provision for it."
+    },
+    {
+     "text": "A sale of shares leaves the same licensee in place, while a sale of assets needs a transfer.",
+     "right": true
+    }
+   ],
+   "advice_a": "The licence stays with Soursop, and no transfer is needed. Check Soursop's other contracts for change of control terms.",
+   "advice_b": "Get the patent owner's written agreement to transfer the licence, and make it a condition of completing the purchase.",
+   "law": "Under the Patents Act 1994, a patent licence may be assigned to the extent that the licence so provides. Buying the shares in the licensee assigns nothing, because the licensee remains the same company.",
+   "takeaway": "Choose the deal structure with the licences in front of you.",
+   "note": "If you buy all the shares, Soursop is still the licensee. Nothing is being assigned, and the licence does not mention a change of control. If you buy the assets and contracts, the licence has to be transferred to you. Under the Act, a patent licence can be assigned to the extent that the licence provides for it ({1}), and this one does not. You would then need the patent owner's written agreement, so make that a condition of completing.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Patents Act 1994 s 41(4)",
+     "url": "https://sso.agc.gov.sg/Act/PA1994?ProvIds=pr41-#pr41-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z025"
+   ],
+   "support": [
+    {
+     "quote": "to the extent that the licence so provides, a sub-licence may be granted under any such licence and any such licence or sub-licence may be assigned or mortgaged",
+     "from": "patents_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-deals-05",
+   "pre": "Mango Arcade has applied to the court under section 64 of the insolvency statute for a moratorium against its creditors. Jackfruit Games licenses it a game engine. The licence lets Jackfruit terminate for any insolvency filing, and for royalties unpaid for sixty days. Jackfruit wants to terminate because of",
+   "a": "the court filing alone",
+   "b": "royalties unpaid for ninety days",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The statute stops termination for the filing alone, but not for a separate breach.",
+     "right": true
+    },
+    {
+     "text": "A licensor may end a licence for money owed at any time, but never for anything else.",
+     "right": false,
+     "why_not": "Other grounds may be relied on. The bar covers termination by reason only of the proceedings or insolvency."
+    },
+    {
+     "text": "A court filing counts as a default only once the court has granted the order.",
+     "right": false,
+     "why_not": "The bar applies once the application is made. The filing alone cannot justify termination."
+    }
+   ],
+   "advice_a": "Do not terminate on this ground. You may ask for cash payment for later supplies. If the bar would cause you significant financial hardship, you may ask the court to disapply it.",
+   "advice_b": "You can rely on the unpaid royalties under the contract. Check first whether any court order restricts the step, and record the default.",
+   "law": "Once such proceedings start, nobody may terminate an agreement with the company by reason only of them or its insolvency. Contrary terms have no effect. There are exceptions, and the court may disapply the bar for significant financial hardship.",
+   "takeaway": "Terminate for the default and not for the filing.",
+   "note": "Do not end the licence just because of the court filing. Once an application like this has been made, nobody may end an agreement with the company by reason only of the proceedings or its insolvency ({1|Insolvency Act s 440(1)}), and a term that says otherwise has no effect ({2|s 440(3)}). There are exceptions, and the court may disapply the bar for significant financial hardship. Royalties unpaid for more than sixty days are a separate ground under your licence, but check for any court order before you act. If you keep supplying, you may ask for cash payment ({3|s 440(2)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Insolvency, Restructuring and Dissolution Act 2018 s 440(1)",
+     "url": "https://sso.agc.gov.sg/Act/IRDA2018?ProvIds=pr440-#pr440-",
+     "kind": "act"
+    },
+    {
+     "label": "Insolvency, Restructuring and Dissolution Act 2018 s 440(3)",
+     "url": "https://sso.agc.gov.sg/Act/IRDA2018?ProvIds=pr440-#pr440-",
+     "kind": "act"
+    },
+    {
+     "label": "Insolvency, Restructuring and Dissolution Act 2018 s 440(2)",
+     "url": "https://sso.agc.gov.sg/Act/IRDA2018?ProvIds=pr440-#pr440-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z037",
+    "Z040",
+    "Z148",
+    "Z039",
+    "Z159"
+   ],
+   "support": [
+    {
+     "quote": "by reason only that the proceedings are commenced, the company is insolvent, or the company has entered the simplified debt restructuring programme.",
+     "from": "irda_2018.txt"
+    },
+    {
+     "quote": "Any provision in an agreement that has the effect of providing for, or permitting, anything that, in substance, is contrary to this section is of no force or effect.",
+     "from": "irda_2018.txt"
+    },
+    {
+     "quote": "prohibiting a person from requiring payments to be made in cash for goods, services, use of leased property or other valuable consideration provided after the commencement of the proceedings",
+     "from": "irda_2018.txt"
+    },
+    {
+     "quote": "any application for an order under section 64 or 65; (d) any application for a judicial management order under section 91",
+     "from": "irda_2018.txt"
+    },
+    {
+     "quote": "if the applicant satisfies the Court that the operation of this section would likely cause the applicant significant financial hardship.",
+     "from": "irda_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-deals-06",
+   "pre": "Langsat Robotics is licensed to use an owner's software. The licence allows the owner to terminate if Langsat becomes subject to any insolvency process. All fees are paid. The owner wants to use that term. Langsat has just",
+   "a": "applied for a judicial management order",
+   "b": "been ordered by the court to be wound up",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Unpaid fees are needed for termination in one process but not in the other.",
+     "right": false,
+     "why_not": "Fees are not the test. The bar covers termination by reason only of listed proceedings or insolvency."
+    },
+    {
+     "text": "Only one of these proceedings is on the statute's list.",
+     "right": true
+    },
+    {
+     "text": "A winding-up order ends all the company's contracts, whereas judicial management keeps them alive.",
+     "right": false,
+     "why_not": "A winding-up order does not do that by itself. What matters is whether the section bars the term."
+    }
+   ],
+   "advice_a": "Do not terminate on that ground. Look for a default unconnected with the insolvency, or ask the court to disapply the bar if it would cause you significant financial hardship.",
+   "advice_b": "The bar in section 440 does not cover this, so the term can be used. Speak to the liquidator before you act.",
+   "law": "While listed proceedings are pending, section 440 bars termination by reason only of them or the company's insolvency. The list covers schemes, moratoria under sections 64 and 65, and judicial management, but not winding up. There are exceptions, and the court may grant relief for significant financial hardship.",
+   "takeaway": "Check the list before you use an insolvency clause.",
+   "note": "Check which process Langsat is in before you use the term. Once a company has applied for judicial management, nobody may end an agreement with it by reason only of those proceedings or its insolvency ({1|Insolvency Act s 440(1)}). Judicial management is on the statute's list ({2|s 440(6)}), and a term that gets round this has no effect. You may ask the court for relief if that would cause you significant financial hardship ({3|s 440(4)}). Winding up is not on the list. If the court has ordered Langsat to be wound up, the section does not stop you from relying on your term. Speak to the liquidator first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Insolvency, Restructuring and Dissolution Act 2018 s 440(1)",
+     "url": "https://sso.agc.gov.sg/Act/IRDA2018?ProvIds=pr440-#pr440-",
+     "kind": "act"
+    },
+    {
+     "label": "Insolvency, Restructuring and Dissolution Act 2018 s 440(6)",
+     "url": "https://sso.agc.gov.sg/Act/IRDA2018?ProvIds=pr440-#pr440-",
+     "kind": "act"
+    },
+    {
+     "label": "Insolvency, Restructuring and Dissolution Act 2018 s 440(4)",
+     "url": "https://sso.agc.gov.sg/Act/IRDA2018?ProvIds=pr440-#pr440-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z037",
+    "Z038",
+    "Z159"
+   ],
+   "support": [
+    {
+     "quote": "by reason only that the proceedings are commenced, the company is insolvent, or the company has entered the simplified debt restructuring programme.",
+     "from": "irda_2018.txt"
+    },
+    {
+     "quote": "any application for a judicial management order under section 91; or (e) the lodgment of a written notice of the appointment of an interim judicial manager",
+     "from": "irda_2018.txt"
+    },
+    {
+     "quote": "if the applicant satisfies the Court that the operation of this section would likely cause the applicant significant financial hardship.",
+     "from": "irda_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-deals-07",
+   "pre": "The owner of a clinic booking program is in liquidation. The liquidator has properly disclaimed its licence agreement with Starfruit Clinic as onerous. The agreement had three years left to run. Starfruit has paid the fees",
+   "a": "for all three years in advance",
+   "b": "up to the end of this month",
+   "post": ". It still has the program on its own servers.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Prepayment proves a loss, but does not settle the right to go on using it.",
+     "right": true
+    },
+    {
+     "text": "A liquidator can never disclaim a licence for which the licensee has paid.",
+     "right": false,
+     "why_not": "The power covers onerous property, and payment by the licensee does not remove it."
+    },
+    {
+     "text": "Disclaimer transfers the program to its users, whether or not they have paid.",
+     "right": false,
+     "why_not": "It does not transfer the copyright. That can still be sold by the liquidator."
+    }
+   ],
+   "advice_a": "Do not assume that you may keep using it. Ask the liquidator, or a buyer of the copyright, for a written licence, plan a move to another program, and claim your loss in the liquidation.",
+   "advice_b": null,
+   "law": "Disclaimer ends the company's rights and liabilities in the disclaimed property. It affects other people's rights only as far as necessary to release the company from liability. A person who suffers loss may prove for it in the winding up.",
+   "takeaway": "Pay for a licence in advance and you may become a creditor.",
+   "note": "Ask for a fresh written licence now, from the liquidator or from whoever buys the copyright. A disclaimer ends the company's own obligations, such as support. It affects other people's rights only as far as is necessary to release the company from liability ({1|Insolvency Act s 230(3)}). Whether your right to go on using the program survives is not settled, and we found no Singapore decision, so do not assume that it does. Paying in advance does not settle it either, though it makes your loss larger. You can claim that loss as a creditor in the liquidation ({2|s 230(5)}). Plan a move to another program too.",
+   "position": "cautious",
+   "open_note": "We found no Singapore decision on whether a licensee may keep using software after a liquidator disclaims the licence agreement. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Insolvency, Restructuring and Dissolution Act 2018 s 230(3)",
+     "url": "https://sso.agc.gov.sg/Act/IRDA2018?ProvIds=pr230-#pr230-",
+     "kind": "act"
+    },
+    {
+     "label": "Insolvency, Restructuring and Dissolution Act 2018 s 230(5)",
+     "url": "https://sso.agc.gov.sg/Act/IRDA2018?ProvIds=pr230-#pr230-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Z042",
+    "Z043",
+    "Z041"
+   ],
+   "support": [
+    {
+     "quote": "does not, except so far as is necessary for the purpose of releasing the company from any liability, affect the rights or liabilities of any other person.",
+     "from": "irda_2018.txt"
+    },
+    {
+     "quote": "Any person sustaining loss or damage in consequence of the operation of a disclaimer under this section is deemed to be a creditor of the company to the extent of the loss or damage",
+     "from": "irda_2018.txt"
+    },
+    {
+     "quote": "A judicial manager or liquidator may, by the giving of the prescribed notice to the creditors and the Official Receiver, disclaim any onerous property",
+     "from": "irda_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-deals-08",
+   "pre": "Cempedak Software is selling its business. In the draft sale agreement it promises that its product “contains no open source software”. The product includes one small outside library, and all of that library's terms have been met. The library is under",
+   "a": "the MIT licence",
+   "b": "the GPL, version 3",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Both are open source licences, so the promise is untrue in each case.",
+     "right": true
+    },
+    {
+     "text": "Complying with the library's terms makes the promise true for the purposes of the sale.",
+     "right": false,
+     "why_not": "Compliance is a separate matter. The promise is that there is no open source at all."
+    },
+    {
+     "text": "Only software that its customers have paid for has to be disclosed to a buyer.",
+     "right": false,
+     "why_not": "Price is irrelevant. The promise covers any open source software in the product."
+    }
+   ],
+   "advice_a": "Do not sign the promise as drafted. Disclose the library and its licence, and offer a promise that lists the open source used and confirms that its terms have been met.",
+   "advice_b": null,
+   "law": "Whether the promise is true depends on its words. The Open Source Initiative explains that open source licences include those with copyleft conditions and those that only require acknowledgement of the authors.",
+   "takeaway": "A bare “open source” warranty is likely to catch permissive licences as well as copyleft ones.",
+   "note": "Change the promise before you sign it. The product does contain open source software. That is so whether the library is under the GPL or under the MIT licence with its notice condition ({1}). The Open Source Initiative explains that the term covers licences with a copyleft condition and those that only require the authors to be acknowledged ({2|OSI FAQ}). Having met the library's terms does not make the promise true. Give the buyer a list of the open source in the product with the licence for each, and promise instead that the list is complete and that the terms have been met.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MIT licence, second paragraph",
+     "url": "https://opensource.org/license/mit",
+     "kind": "other"
+    },
+    {
+     "label": "OSI FAQ, answer on permissive licences",
+     "url": "https://opensource.org/faq",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z124",
+    "Z149"
+   ],
+   "support": [
+    {
+     "quote": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+     "from": "mit.txt"
+    },
+    {
+     "quote": "Some come with conditions – for example, a “copyleft” condition or a condition that authors be acknowledged",
+     "from": "osi_faq.txt"
+    }
+   ]
+  }
+ ]
+}

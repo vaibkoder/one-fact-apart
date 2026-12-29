@@ -341,32 +341,32 @@
   },
   {
    "id": "pdpa-deemed-07",
-   "pre": "A customer buys furniture and the retailer passes his address to a new delivery firm. The sales contract",
+   "pre": "A customer buys furniture and the retailer wants to pass his address to a new delivery firm. The sales contract",
    "a": "says nothing about who delivers",
    "b": "promises delivery only by in-house staff",
    "post": ".",
    "changes": true,
    "reasons": [
     {
-     "text": "The delivery firm is a data intermediary, so passing the address is not a disclosure that matters.",
+     "text": "The promise means that he must first be told the delivery firm's name.",
      "right": false,
-     "why_not": "The contractual promise binds what the retailer may disclose whatever the recipient's role."
+     "why_not": "Naming the firm would not make it necessary for in-house delivery."
     },
     {
-     "text": "Contractual restrictions on onward disclosure survive the statutory deeming.",
+     "text": "A contract that calls for in-house delivery does not reasonably need an outside carrier to have his address.",
      "right": true
     },
     {
-     "text": "Disclosure reasonably necessary to perform the sale overrides a term about who delivers.",
+     "text": "A term about delivery switches off deemed consent for the whole contract.",
      "right": false,
-     "why_not": "Section 15(9) preserves contractual restrictions on disclosure."
+     "why_not": "Deemed consent remains for whatever performing the contract reasonably needs."
     }
    ],
    "advice_a": "Rely on contractual deemed consent, limiting the data to what delivery reasonably requires.",
    "advice_b": "Do not pass the address on that basis; obtain his agreement to vary the term, or deliver in-house.",
    "law": "Consent to disclosure reasonably necessary for performance is deemed (s 15(6)), but this does not affect contractual obligations restricting what may be disclosed or for what purposes (s 15(9)).",
    "takeaway": "Read the customer contract before invoking deemed consent.",
-   "note": "If the sales contract says nothing about who delivers, you can pass his address to the new delivery firm, because he is deemed to consent to disclosure reasonably necessary to perform the contract ({1|PDPA s 15(6)}). Limit what you send to what delivery needs. If the contract promises delivery only by your in-house staff, do not pass it on that basis. The deemed consent does not override a contractual restriction on disclosure ({1|PDPA s 15(9)}), so agree a variation with him or deliver yourselves.",
+   "note": "If the sales contract says nothing about who delivers, you can pass his address to the new delivery firm, because he is deemed to consent to disclosure reasonably necessary to perform the contract ({1|PDPA s 15(6)}). Limit what you send to what delivery needs. If the contract promises delivery only by your in-house staff, do not pass it on that basis. An outside carrier is not reasonably necessary to perform that contract, and deemed consent does not override a term that restricts disclosure ({1|PDPA s 15(9)}). Agree a variation with him or deliver yourselves.",
    "position": "settled",
    "open_note": null,
    "cites": [

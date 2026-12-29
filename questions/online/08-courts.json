@@ -1,0 +1,531 @@
+{
+ "topic": "courts",
+ "title": "Going to court",
+ "blurb": "Choosing the statute and the defendant, and what a court can award.",
+ "questions": [
+  {
+   "id": "online-courts-01",
+   "pre": "An accountant wants to sue the person who posted material about her last month. The post falls within the new Act's definition of",
+   "a": "doxxing",
+   "b": "intimate image abuse",
+   "post": ". Her firm asks which statute gives her the claim against that person.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Doxxing is only a crime, and a victim must wait for a conviction before suing over it.",
+     "right": false,
+     "why_not": "A victim may bring civil proceedings under POHA without waiting for a conviction."
+    },
+    {
+     "text": "The new Act replaced the older harassment statute, except for claims that involve an address.",
+     "right": false,
+     "why_not": "The Protection from Harassment Act remains in force and was amended alongside the new Act."
+    },
+    {
+     "text": "The new Act's claims against posters so far cover only the two image-based harms.",
+     "right": true
+    }
+   ],
+   "advice_a": "Plan the claim under the Protection from Harassment Act 2014, and gather evidence of the poster's intention and her distress.",
+   "advice_b": "Plan the claim under the new Act. It is then for the poster to prove any defence, such as reasonable conduct.",
+   "law": "On 29 December 2026 the claims against a poster in Part 10 of the OSRAA covered only intimate image abuse and image-based child abuse. For harassment, doxxing and stalking, a claim against the poster is under POHA.",
+   "takeaway": "Which statute applies turns on which harm it is.",
+   "note": "For doxxing, plan the claim under the Protection from Harassment Act 2014. She can sue ({1|POHA s 11(1)}) where, for example, the poster published her details intending to cause distress and in fact caused it ({2|POHA s 3(1)}), so gather evidence of both. For intimate image abuse, use the new Act, which makes the communication itself a wrong she can sue on ({3|OSRAA s 83(1)}). The new Act's claims against posters cover only the image-based harms for now, and the Ministry of Law says that harassment, doxxing and stalking claims go under the older Act ({4|MinLaw guidance on claims against posters}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 11(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr11-#pr11-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 3(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr3-#pr3-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 83(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr83-#pr83-",
+     "kind": "act"
+    },
+    {
+     "label": "MinLaw guidance, Legal action against a communicator",
+     "url": "https://onlinesafety.mlaw.gov.sg/legal-action/communicators/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "O023",
+    "O026",
+    "O113",
+    "O114",
+    "O115"
+   ],
+   "support": [
+    {
+     "quote": "The victim under section 3, 4, 5 or 7 may bring civil proceedings in a court against any individual or entity alleged to have contravened that section",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "publish any identity information of the target person or a related person of the target person,\nand as a result causing the target person or any other person",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "A person (X) must not make any communication that constitutes intimate image abuse",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "For online harms relating to harassment, the statutory torts under the Protection from Harassment Act (POHA) would apply.",
+     "from": "minlaw_legal-action_communicators.txt"
+    },
+    {
+     "quote": "At present, the statutory torts under Part 10 of OSRAA apply to the following online harms",
+     "from": "minlaw_legal-action_communicators.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-courts-02",
+   "pre": "A swim coach sent a page's administrator a valid online harm notice about harassment. It was ignored for five weeks. She wants to sue the administrator. She",
+   "a": "has already reported the posts to the Online Safety Commission",
+   "b": "has never reported the posts to the Commission",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The claim depends on her notice to the administrator, not on a report to the Commission.",
+     "right": true
+    },
+    {
+     "text": "The court will send the case to the Commission first if she has not made a report by then.",
+     "right": false,
+     "why_not": "The two routes are separate, and the court can hear the claim without a report."
+    },
+    {
+     "text": "A report is needed only for claims above a set value, and harassment claims are always below it.",
+     "right": false,
+     "why_not": "No such value exists. A report is not a precondition at any level."
+    }
+   ],
+   "advice_a": "Proceed with the claim. Prepare proof that the notice was valid, when it was sent and that the posts stayed up.",
+   "advice_b": null,
+   "law": "A victim who sent a valid online harm notice may sue an administrator who failed to respond reasonably. The Ministry of Law says victims may seek relief in court without first reporting to the Commission.",
+   "takeaway": "She needs a valid notice, not a report to the Commission.",
+   "note": "She can go ahead with the claim whether or not she has been to the Commission. The Ministry of Law says a victim may seek relief in court without first making a report ({1|MinLaw FAQs}). What she does need is a valid notice that she sent as the victim ({2|OSRAA s 91(5)}). If she also proves that the harassment happened on the page and that the posts were still up after a reasonable time, the administrator is presumed to have failed to take reasonable steps unless it proves otherwise ({3|OSRAA s 91(6)}). So put the effort into proving the notice, its date and the state of the page since.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MinLaw FAQs on the OSRAA",
+     "url": "https://onlinesafety.mlaw.gov.sg/resources/faqs/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(5)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 91(6)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr91-#pr91-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O070",
+    "O071",
+    "O086"
+   ],
+   "support": [
+    {
+     "quote": "No, victims will be entitled to seek relief from the Court under the statutory torts, without first submitting a report to the OSC.",
+     "from": "minlaw_faqs.txt"
+    },
+    {
+     "quote": "sent the online harm notice in accordance with subsections (1) and (2); and\n(b)\tis a victim of the applicable online harmful activity identified in the notice,\nmay bring civil proceedings in a court against the administrator",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "after a reasonable period of time had passed since the online harm notice was sent, that online material was not removed from the online location administered by the respondent",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-courts-03",
+   "pre": "A post falsely states as fact that",
+   "a": "a logistics company dumps waste at sea",
+   "b": "a logistics company's founder was struck off as a lawyer",
+   "post": ". The target wants a quick court order to stop the post, and asks whether the Protection from Harassment Act 2014 offers one.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Orders are open to any reader of a false post, so it hardly matters whom the post is about.",
+     "right": false,
+     "why_not": "The application is made by the subject of the statement, not by any reader."
+    },
+    {
+     "text": "The subject of a false statement of fact may apply, whether an individual or an entity.",
+     "right": true
+    },
+    {
+     "text": "A company can apply in its founder's name, since a false statement about one harms both.",
+     "right": false,
+     "why_not": "The applicant is the subject of the statement. A company need not borrow a name."
+    }
+   ],
+   "advice_a": "Yes. The target can apply for a stop publication order and, for speed, an interim one. Gather evidence of falsity and of actual or likely harm.",
+   "advice_b": null,
+   "law": "Under POHA s 15A a court may, on application by the subject of a false statement of fact, order its publisher to stop, if just and equitable. An interim order needs prima facie evidence of publication, falsity and actual or likely harm, and must be just and equitable on an expedited basis. Entities may apply.",
+   "takeaway": "A company can ask a court to stop a false statement about it.",
+   "note": "Yes. Company or founder, the subject of the false statement can apply for an order to stop it ({1|POHA s 15A(1)}). The Act's title suggests that it protects only people, but the Government told Parliament in 2019 that individuals and entities can both apply ({2|MinLaw speech on the 2019 amendments}). For speed, ask for an interim order as well. It needs prima facie evidence that the statement was published, that it is false and that it has caused or is likely to cause the target harm ({3|POHA s 16A(1)}). The court must also think it just and equitable to act urgently.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 15A(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr15A-#pr15A-",
+     "kind": "act"
+    },
+    {
+     "label": "MinLaw second reading speech on the 2019 POHA amendments",
+     "url": "https://www.mlaw.gov.sg/newsroom/news/second-reading-speech-sms-edwin-tong-poha-amendments/",
+     "kind": "other"
+    },
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 16A(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr16A-#pr16A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O116",
+    "O117",
+    "O127"
+   ],
+   "support": [
+    {
+     "quote": "A court may, on an application by the subject of an alleged false statement of fact (called in this section the relevant statement), make a stop publication order against any individual or entity",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "clause 20 of the Bill states that both individuals and entities can apply for remedies under section 15",
+     "from": "speech_minlaw_poha_2019.txt"
+    },
+    {
+     "quote": "the publication of the relevant statement by the respondent has caused or is likely to cause the subject harm",
+     "from": "poha_2014.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-courts-04",
+   "pre": "A Singapore-incorporated games studio has all its staff in Manila. A freelancer applies here for a protection order, saying they sent her abusive messages. As they knew, when she read the messages she was",
+   "a": "in Singapore",
+   "b": "in Manila",
+   "post": ". The studio asks whether to contest jurisdiction.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "With the senders abroad, the victim must have been in Singapore, as they knew or had reason to believe.",
+     "right": true
+    },
+    {
+     "text": "A victim reading in Manila must first show that the messages would be an offence in the Philippines.",
+     "right": false,
+     "why_not": "Foreign criminal law is not part of the test. The victim's location at the time is."
+    },
+    {
+     "text": "The studio's incorporation here lets local residents apply, while foreign residents must sue at home.",
+     "right": false,
+     "why_not": "Incorporation by itself was held not to be enough. The Act looks at where the parties were."
+    }
+   ],
+   "advice_a": "Do not rest the defence on jurisdiction. Prepare to answer the application on its merits.",
+   "advice_b": "Yes. Ask for the application to be struck out for want of jurisdiction, relying on the 2026 decision on this point.",
+   "law": "Where the respondent was outside Singapore, POHA s 17 gives jurisdiction to make a protection order if the victim was here on perceiving the communication (or, under s 3, when distressed by it) and the respondent knew or had reason to believe so. Singapore incorporation alone was held insufficient.",
+   "takeaway": "Ask where the people were, not where the company was formed.",
+   "note": "If she was in Singapore when she read the messages, and your staff knew it, do not rest your defence on jurisdiction. The Act gives the court power to make a protection order in listed situations ({1|POHA s 17(1)}), and that is one of them, although the senders were abroad ({2|POHA s 17(3)} and {3|POHA s 17(4)}). If she was in Manila too, ask for the application to be struck out. In 2026 the Protection from Harassment Court held that a respondent's incorporation in Singapore, without more, was not a sufficient link ({4|JHS v JHT para 37}). That case is close to yours, because everyone involved was overseas.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 17(1)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 17(3)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "Protection from Harassment Act 2014 (POHA) s 17(4)",
+     "url": "https://sso.agc.gov.sg/Act/PHA2014?ProvIds=pr17-#pr17-",
+     "kind": "act"
+    },
+    {
+     "label": "JHS v JHT [2026] SGPHC 3 para 37",
+     "url": "https://www.elitigation.sg/gd/s/2026_SGPHC_3",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "O118",
+    "O119",
+    "O129",
+    "O133"
+   ],
+   "support": [
+    {
+     "quote": "jurisdiction to make any order under section 12 or 13 on the basis of a contravention of section 3, 4, 5, 6 or 7",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "the victim of the contravention was in Singapore when the use of those words or behaviour, the making of that communication or that publication of identity information caused the victim harassment, alarm, distress or humiliation",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "the victim of the contravention was in Singapore when the victim heard, saw or otherwise perceived those words or behaviour, that communication or that identity information",
+     "from": "poha_2014.txt"
+    },
+    {
+     "quote": "The Respondent being a Singapore-incorporated company, without more, did not constitute sufficient nexus as envisioned by s 17 POHA",
+     "from": "case_2026_sgphc_3.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-courts-05",
+   "pre": "A media group ignored a victim's valid online harm notice. She sues it for that, as",
+   "a": "the provider of the social media service where the posts appeared",
+   "b": "the administrator of a page on another company's service",
+   "post": ". Its insurer asks whether a maximum applies to the damages.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The regulations set a ceiling for claims against service providers but none for administrators.",
+     "right": true
+    },
+    {
+     "text": "Administrators can only be ordered to take posts down, so no maximum had to be set for them.",
+     "right": false,
+     "why_not": "Damages can be awarded against administrators as well."
+    },
+    {
+     "text": "A ceiling applies only to companies based abroad, whose assets are harder to reach from here.",
+     "right": false,
+     "why_not": "The ceiling goes by the type of claim. Where the company is based is irrelevant."
+    }
+   ],
+   "advice_a": "Yes. Tell the insurer that damages are capped at $500,000 for each set of proceedings.",
+   "advice_b": "No. Tell the insurer that no maximum is prescribed, so the award is what the court finds just and equitable.",
+   "law": "Damages in each set of proceedings against an online service provider for failing to respond to a notice are limited to $500,000. The regulations prescribe no maximum for the similar claim against an administrator.",
+   "takeaway": "The cap belongs to the platform claim.",
+   "note": "If your group is sued as the provider of the service, tell the insurer there is a ceiling. Damages in each set of proceedings on that claim cannot exceed $500,000 ({1|Damages Regulations reg 4}). If it is sued as the administrator of a page on someone else's service, no maximum has been set, and the court may award what it thinks just and equitable ({2|OSRAA s 96(1)}). That does not mean a page owner will pay more. It means you cannot promise the insurer an upper limit, so describe the harm and your response fully when you notify the claim.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Damages in Court Proceedings) Regulations 2026 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S402-2026?DocDate=20260625&ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 96(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr96-#pr96-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O067",
+    "O073",
+    "O089",
+    "O092"
+   ],
+   "support": [
+    {
+     "quote": "in each set of proceedings brought under section 94(5) in relation to one or more applicable online harmful activities (as defined in section 93(1)) related to the tort mentioned in section 94, is $500,000",
+     "from": "regs_damages_s402.txt"
+    },
+    {
+     "quote": "the court may award any damages that the court may, having regard to all the circumstances of the case, think just and equitable",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the online service provider has a duty to the victim to do the following within a reasonable time",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-courts-06",
+   "pre": "A social media service ignored a valid online harm notice about a stalker. Sued by the victim, it points out that it is",
+   "a": "fully compliant with IMDA's Code of Practice for Online Safety",
+   "b": "not a service to which IMDA's Code applies",
+   "post": ". It asks whether that is a defence.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Code lapsed when the new Act began, so no service can rely on it for events after that.",
+     "right": false,
+     "why_not": "The Code remains in effect alongside the new Act. It simply does not decide this claim."
+    },
+    {
+     "text": "The Code deals with television and radio alone, so it never touches what a user posts online.",
+     "right": false,
+     "why_not": "It applies to designated social media services and covers harmful content on them."
+    },
+    {
+     "text": "The claim turns on a separate duty, so meeting the Code or falling outside it is no defence.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Defend the claim on how the notice was assessed and what was done, and act on the notice now.",
+   "advice_b": null,
+   "law": "A designated service must take all reasonably practicable steps to comply with IMDA's Code. That duty gives no right of action and no defence in civil proceedings. The OSRAA separately requires a reasonable response to a valid notice, within a fixed time for prescribed providers.",
+   "takeaway": "A sound system does not excuse a missed notice.",
+   "note": "No, neither point is a defence. IMDA's Code asks designated services to have sound systems for reducing harmful content ({1|IMDA social media Code para 11}), and the Broadcasting Act says that duty gives no defence in a civil claim ({2|Broadcasting Act s 45R(2)}). Being outside the Code does not help either, because this claim comes from a different Act. Once a valid notice is sent, any online service provider must assess it with care and, if the harm occurred, take reasonable steps within a reasonable time ({3|OSRAA s 94(3)}), which is fixed for prescribed providers ({4|OSRAA s 94(8)}). Act on the notice now, and build your defence on what you did about it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "IMDA Code of Practice for Online Safety - Social Media Services para 11",
+     "url": "https://www.imda.gov.sg/assets/898e6d36-e303-40a8-ab55-7d67af679b04.pdf#page=2",
+     "kind": "other"
+    },
+    {
+     "label": "Broadcasting Act 1994 s 45R(2)",
+     "url": "https://sso.agc.gov.sg/Act/BA1994?ProvIds=pr45R-#pr45R-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 94(3)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr94-#pr94-",
+     "kind": "act"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 94(8)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr94-#pr94-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O073",
+    "O074",
+    "O121",
+    "O122",
+    "O123"
+   ],
+   "support": [
+    {
+     "quote": "End-users’ exposure to harmful content must be minimised via reasonable and\nproportionate measures.",
+     "from": "imda_code_sms.txt"
+    },
+    {
+     "quote": "as conferring a defence to an action in any civil proceedings or as otherwise affecting a right of action in any civil proceedings",
+     "from": "broadcasting_act_1994.txt"
+    },
+    {
+     "quote": "the online service provider has a duty to the victim to do the following within a reasonable time",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the reasonable time mentioned in subsection (3) is to be read as the prescribed period of time",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "has the duty to take all reasonably practicable steps to comply with the online Code of Practice applicable to the provider",
+     "from": "broadcasting_act_1994.txt"
+    }
+   ]
+  },
+  {
+   "id": "online-courts-07",
+   "pre": "A page's administrator is found liable for ignoring a valid online harm notice about three posts. As the Act defines the harms, the posts amount to",
+   "a": "intimate image abuse, with a different image in each",
+   "b": "doxxing, with a different address in each",
+   "post": ". It asks whether the court must award a minimum sum.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A minimum sum for each image is fixed for the image-based harms and for no others.",
+     "right": true
+    },
+    {
+     "text": "A minimum applies only where enhanced damages are available, which is never so for doxxing.",
+     "right": false,
+     "why_not": "The minimum is set for the image-based harms by regulation and does not depend on enhanced damages."
+    },
+    {
+     "text": "A minimum applies to all harms, but for doxxing it varies with how many people saw each post.",
+     "right": false,
+     "why_not": "No minimum is prescribed for doxxing on any basis."
+    }
+   ],
+   "advice_a": "Yes. Provide for at least $5,000 for each image, without proof of damage, and possibly more.",
+   "advice_b": "No minimum applies. Prepare evidence on the harm actually caused, as the court may award what is just and equitable.",
+   "law": "At least $5,000 must be awarded for each intimate image or recording, without proof of damage, including in claims against administrators. No minimum is prescribed for harassment, doxxing or stalking.",
+   "takeaway": "For images, count them. For other harms, prove the loss.",
+   "note": "For intimate image abuse, yes. The court must award at least $5,000 for each image ({1|Damages Regulations reg 5(2)}), and the victim need not prove damage ({2|Damages Regulations reg 5(3)}). That applies to claims against an administrator, not only against the person who posted ({3|Damages Regulations reg 5(1)}). Provide for all three images, and treat that sum as the least and not the likely total. For doxxing, no minimum has been set. The court may award what it thinks just and equitable in all the circumstances ({4|OSRAA s 96(1)}), so evidence of the harm caused, and of what you did about it, matters more.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Online Safety (Relief and Accountability) (Damages in Court Proceedings) Regulations 2026 reg 5(2)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S402-2026?DocDate=20260625&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Damages in Court Proceedings) Regulations 2026 reg 5(3)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S402-2026?DocDate=20260625&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) (Damages in Court Proceedings) Regulations 2026 reg 5(1)",
+     "url": "https://sso.agc.gov.sg/SL/OSRAA2025-S402-2026?DocDate=20260625&ProvIds=pr5-#pr5-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Online Safety (Relief and Accountability) Act 2025 (OSRAA) s 96(1)",
+     "url": "https://sso.agc.gov.sg/Act/OSRAA2025?ProvIds=pr96-#pr96-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "O067",
+    "O090",
+    "O091",
+    "O092",
+    "O131"
+   ],
+   "support": [
+    {
+     "quote": "a minimum amount of $5,000 in damages is specified for each child abuse image or recording or each intimate image or recording",
+     "from": "regs_damages_s402.txt"
+    },
+    {
+     "quote": "it is not necessary for the court to require any evidence to be adduced to prove that the tort or online harmful activity had caused damage",
+     "from": "regs_damages_s402.txt"
+    },
+    {
+     "quote": "intimate image abuse related to the tort mentioned in section 90, 91 or 94",
+     "from": "regs_damages_s402.txt"
+    },
+    {
+     "quote": "the court may award any damages that the court may, having regard to all the circumstances of the case, think just and equitable",
+     "from": "osraa_2025.txt"
+    },
+    {
+     "quote": "the administrator has a duty to the victim to do the following within a reasonable time:\n(a)\ttake reasonable care to assess whether the applicable online harmful activity identified in the notice has occurred",
+     "from": "osraa_2025.txt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,717 @@
+{
+ "topic": "licence",
+ "title": "Selling cybersecurity services",
+ "blurb": "Which services need a CSA licence, who needs one, and what goes wrong without it.",
+ "questions": [
+  {
+   "id": "cyber-licence-01",
+   "pre": "A Singapore IT firm without a CSA licence is offered work by a hotel group. The work is to",
+   "a": "watch the group's system logs for threats around the clock",
+   "b": "examine one hacked server and report how it happened",
+   "post": ". Does the firm need a licence first?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Work on a live system is always licensable, while work on a hacked one never is.",
+     "right": false,
+     "why_not": "The state of the system is not the test; the type of service is."
+    },
+    {
+     "text": "Security monitoring needs a licence, and a one-off forensic examination does not.",
+     "right": true
+    },
+    {
+     "text": "A single job is exempt, and a licence is needed only from the second job for the same client.",
+     "right": false,
+     "why_not": "There is no exemption for a first job."
+    }
+   ],
+   "advice_a": "Yes. Do not take on or advertise the monitoring work until the licence is granted.",
+   "advice_b": "Not for this job. Keep the scope to the examination, and do not let it grow into monitoring or testing the client's defences.",
+   "law": "No one may be in the business of providing a licensable service without a licence (s 24(1)). Two services are licensable: managed security operations centre monitoring and penetration testing (Second Schedule). Monitoring means acquiring and scanning a system's information to identify threats.",
+   "takeaway": "Two services need a licence; know exactly where they begin.",
+   "note": "It turns on the work, not on the client. Only two cybersecurity services need a licence, namely managed security operations centre monitoring and penetration testing ({1|Cybersecurity Act 2018, Second Schedule para 1}). Watching a client's logs for threats is the first of these ({2|Second Schedule para 2}), so do not start, or even advertise it, without a licence ({3|s 24(1)(b)}). Examining one hacked server and reporting on it is neither. Write the scope tightly, though. If the client later asks you to keep watching its systems, or to try to break in, stop and get the licence first.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 Second Schedule, para 1",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=Sc2-#Sc2-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 Second Schedule, para 2, SOC monitoring",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=Sc2-#Sc2-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 24(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y104",
+    "Y105",
+    "Y100",
+    "Y099",
+    "Y107"
+   ],
+   "support": [
+    {
+     "quote": "managed security operations centre (SOC) monitoring service;\n(b)\tpenetration testing service.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "means a service for the monitoring of the level of cybersecurity of a computer or computer system of another person by acquiring, identifying and scanning information",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "may advertise, or in any way hold out, that the person provides, or is willing to provide, the licensable cybersecurity service.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "means a service for assessing, testing or evaluating the level of cybersecurity of a computer or computer system, by searching for vulnerabilities in, and compromising, the cybersecurity defences",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-02",
+   "pre": "A company without a CSA licence has a strong team of penetration testers. It wants to test, for a fee, the systems of",
+   "a": "its wholly owned subsidiary",
+   "b": "a joint venture in which it holds 30% and outsiders hold the rest",
+   "post": ". Does it need a licence for that?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Testing an outsider's system needs a licence only if the tester is paid for the work.",
+     "right": false,
+     "why_not": "The fee does not separate the two; who is being served does."
+    },
+    {
+     "text": "A minority stake counts only if the tester also has a seat on that company's board.",
+     "right": false,
+     "why_not": "Board seats are not mentioned in the exemption; it covers related companies."
+    },
+    {
+     "text": "The exemption is for related companies, and a minority stake does not make one.",
+     "right": true
+    }
+   ],
+   "advice_a": "No, as long as it serves only related companies. Keep outside customers, even friendly ones, off the list.",
+   "advice_b": "Yes. Get a licence before testing the joint venture's systems, or have a licensed firm do it.",
+   "law": "The licensing rule does not apply when a company provides a cybersecurity service to its related company (s 24(3)). That term has the meaning in section 6 of the Companies Act 1967 (s 24(4)). CSA's licensing office gives a holding company, a subsidiary and a fellow subsidiary as examples.",
+   "takeaway": "Group means related companies, not every company you have shares in.",
+   "note": "Test your subsidiary if you wish, but not the joint venture. The rule against providing these services without a licence ({1|Cybersecurity Act 2018 s 24(1)(a)}) does not apply where a company serves its related company ({2|s 24(3)}). CSA's licensing office gives the usual examples: a holding company, a subsidiary, or another subsidiary of the same holding company ({3|CSRO FAQ question 1}). A joint venture mostly owned by outsiders does not fit any of those, though the exact test is in the Companies Act 1967 ({4|Cybersecurity Act 2018 s 24(4)}). For the joint venture, get a licence first or use a licensed firm.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 24(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 24(3)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "CSRO FAQ question 1",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 24(4)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y099",
+    "Y102",
+    "Y124",
+    "Y103"
+   ],
+   "support": [
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Subsection (1) does not apply to the provision of a cybersecurity service by a company to its related company.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "subsidiary of the holding company of another corporation.",
+     "from": "csro_faq_2026.txt"
+    },
+    {
+     "quote": "has the meaning given by section 6 of the Companies Act 1967.",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-03",
+   "pre": "An IT company without a CSA licence sells penetration tests to its own customers under its own name. The hands-on testing is done by",
+   "a": "its own engineers",
+   "b": "a licensed testing firm it subcontracts",
+   "post": ". Does the IT company need a licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Whoever sells the service is treated as providing it, whoever does the testing.",
+     "right": true
+    },
+    {
+     "text": "Anyone who handles payments for a regulated service needs a licence to do so.",
+     "right": false,
+     "why_not": "Handling payments is not the reason; selling the service itself is."
+    },
+    {
+     "text": "A subcontractor's licence protects only the customers that the subcontractor found itself.",
+     "right": false,
+     "why_not": "A licence belongs to its holder; it does not cover other sellers at all."
+    }
+   ],
+   "advice_a": "Yes. Apply for a licence before selling or advertising the tests. If you only want to refer customers to a licensed firm, take advice first on where referring ends and reselling begins.",
+   "advice_b": null,
+   "law": "No one may be in the business of providing a licensable service to others without a licence (s 24(1)). CSA's licensing office says that resellers who provide such services on behalf of another provider, anywhere in the distribution chain, need a licence.",
+   "takeaway": "Subcontracting the work does not subcontract the licence.",
+   "note": "Yes, apply for your own licence, even if a licensed firm does all the testing. The Act bars anyone from being in the business of providing these services without a licence ({1|Cybersecurity Act 2018 s 24(1)(a)}). CSA's licensing office says that this includes resellers ({2|CSRO FAQ question 1}), meaning those who provide the service to customers on behalf of another provider, anywhere in the chain ({3|CSRO FAQ question 3}). Your subcontractor's licence is its own. If you do not want to be licensed, stop selling the tests. Simply referring customers to a licensed firm may be different, but the line is not spelt out, so take advice before you rely on it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 24(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "CSRO FAQ question 1",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CSRO FAQ question 3",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Y099",
+    "Y119",
+    "Y120"
+   ],
+   "support": [
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Resellers, third-party vendors or overseas CSPs including the affiliates of a licensee who provide licensable cybersecurity services to the Singapore market would need to be licensed.",
+     "from": "csro_faq_2026.txt"
+    },
+    {
+     "quote": "in the business of providing licensable cybersecurity services to consumers on behalf of another service provider (anywhere in the distribution chain)",
+     "from": "csro_faq_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-04",
+   "pre": "A British company offers penetration testing to customers in Singapore. It has no CSA licence. It will do the testing",
+   "a": "at the customers' offices in Singapore",
+   "b": "entirely over the internet from London",
+   "post": ". Does it need a licence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A foreign company needs a licence unless its home country already licenses it.",
+     "right": false,
+     "why_not": "The Act has no exception for foreign licences."
+    },
+    {
+     "text": "The Act treats every test over the internet as carried out in Singapore, wherever the tester sits.",
+     "right": false,
+     "why_not": "The Act has no such rule; CSA looks at service to the Singapore market."
+    },
+    {
+     "text": "CSA expects a licence from overseas providers who serve customers in Singapore.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. Apply before signing or advertising to Singapore customers. Overseas companies can apply without being registered here, but should allow time for the extra documents.",
+   "advice_b": null,
+   "law": "No one may be in the business of providing licensable services to others without a licence (s 24(1)). CSA's licensing office says that overseas providers serving the Singapore market need one, and that this may generally include persons with customers located in Singapore.",
+   "takeaway": "The customer's location matters more than the tester's.",
+   "note": "Yes, get the licence, wherever your testers sit. The Act requires a licence to be in the business of providing penetration tests to others ({1|Cybersecurity Act 2018 s 24(1)(a)}). CSA's licensing office says that this covers overseas providers who serve the Singapore market ({2|CSRO FAQ question 1}), and that the Singapore market may include anyone with customers here ({3|CSRO FAQ question 2}). The Act itself does not spell out how it applies to work done wholly from London, so follow that view as the safe course. Apply before you sign or advertise here. You do not need to register a company in Singapore to apply, but allow time for the extra documents.",
+   "position": "cautious",
+   "open_note": "The Act does not say in terms how the licensing rule applies to a provider that works wholly from outside Singapore. The answer follows the view of CSA's licensing office, which is guidance.",
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 24(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "CSRO FAQ question 1",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CSRO FAQ question 2",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Y099",
+    "Y119",
+    "Y121",
+    "Y122"
+   ],
+   "support": [
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "Resellers, third-party vendors or overseas CSPs including the affiliates of a licensee who provide licensable cybersecurity services to the Singapore market would need to be licensed.",
+     "from": "csro_faq_2026.txt"
+    },
+    {
+     "quote": "this may include, without limitation, persons with customers located in Singapore",
+     "from": "csro_faq_2026.txt"
+    },
+    {
+     "quote": "Overseas companies which are not registered in Singapore but wish to apply to be licensed",
+     "from": "csro_faq_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-05",
+   "pre": "A software company without a CSA licence sells a threat detection tool, which Singapore businesses install without its help and run on their own systems. The alerts that it produces are",
+   "a": "watched by each customer's own staff",
+   "b": "watched for each customer by the company's analysts",
+   "post": ". Does the company need a licence?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The analysts can see customers' data, and seeing any customer data needs a licence.",
+     "right": false,
+     "why_not": "Seeing data is not the test; monitoring the system to identify threats is."
+    },
+    {
+     "text": "Supplying a tool is not a licensable service, but monitoring the customer's system is.",
+     "right": true
+    },
+    {
+     "text": "The analysts each need a personal licence, and the company needs none if they have one.",
+     "right": false,
+     "why_not": "The company provides the service, so the company needs the licence; its employees do not."
+    }
+   ],
+   "advice_a": "Not for selling the tool. Keep the support terms clear that the customer does the monitoring.",
+   "advice_b": "Yes. Get a licence before offering the analyst service, and do not advertise it until then.",
+   "law": "Selling a security program that users install without the seller's help, to protect their own computers, is not by itself a cybersecurity service (s 2(2)(a)). Monitoring another person's system by acquiring and scanning its information to identify threats is licensable (Second Schedule).",
+   "takeaway": "Selling the tool is one business; watching the alerts is another.",
+   "note": "The tool is not the problem; the people behind it may be. Selling a security program that customers install without your help, to protect their own computers, does not by itself make you a provider of cybersecurity services ({1|Cybersecurity Act 2018 s 2(2)(a)}). If your analysts watch the alerts for the customer, you are monitoring its system to identify threats, which is one of the two licensable services ({2|Second Schedule para 2}). You then need a licence before you provide it or advertise it ({3|s 24(1)(b)}). Check your sales pages for phrases that promise monitoring.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 2(2)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr2-#pr2-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 Second Schedule, para 2, SOC monitoring",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=Sc2-#Sc2-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 24(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y106",
+    "Y105",
+    "Y100",
+    "Y099",
+    "Y123"
+   ],
+   "support": [
+    {
+     "quote": "sells, or sells licences for, cybersecurity programs intended to be installed by a user without the assistance of the seller",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "means a service for the monitoring of the level of cybersecurity of a computer or computer system of another person by acquiring, identifying and scanning information",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "may advertise, or in any way hold out, that the person provides, or is willing to provide, the licensable cybersecurity service.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "to support other cybersecurity services providers would not be required to be licensed unless these business entities also provide service offerings that include licensable cybersecurity services.",
+     "from": "csro_faq_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-06",
+   "pre": "A testing firm carried out a penetration test for a customer in June. The customer has not paid. The firm obtained its CSA licence",
+   "a": "in May, before the test",
+   "b": "in July, before it sent the invoice",
+   "post": ". Can it sue for its fee?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The right to sue depends on holding a licence at the time the service was provided.",
+     "right": true
+    },
+    {
+     "text": "The right to sue depends on whether the customer asked to see the licence before the test.",
+     "right": false,
+     "why_not": "What the customer asked is irrelevant."
+    },
+    {
+     "text": "A licence works backwards only for customers who knew that it had been applied for.",
+     "right": false,
+     "why_not": "Nothing in the Act makes a licence work backwards."
+    }
+   ],
+   "advice_a": "Yes. Gather the engagement terms, the report and proof of the licence dates, and claim in the usual way.",
+   "advice_b": "No. Do not start proceedings. Take advice on the offence as well, because the test was done without a licence.",
+   "law": "A person who provides a licensable service may not sue for the fee unless it held a valid licence at the time of providing the service (s 31). Being in the business of providing the service without a licence is also an offence (s 24(2)).",
+   "takeaway": "The licence must be there on the day of the work, not the day of the bill.",
+   "note": "Compare the date of the licence with the date of the test. You can sue for the fee only if you held a valid licence when you provided the service ({1|Cybersecurity Act 2018 s 31}). With a licence from May, a June test is covered, so claim in the usual way. With a licence from July, you cannot bring that claim, even though you were licensed when you sent the invoice. There is a bigger concern too. Carrying on that business without a licence is an offence ({2|s 24(2)}), so take advice before you write to the customer about the money.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 31",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr31-#pr31-",
+     "kind": "act"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 24(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y108",
+    "Y101",
+    "Y099"
+   ],
+   "support": [
+    {
+     "quote": "unless, at the time of providing the service, the person is the holder of a valid cybersecurity service provider’s licence.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both.",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-07",
+   "pre": "A security monitoring company's CSA licence expires on 30 June 2027. It applies for renewal on",
+   "a": "28 June",
+   "b": "30 June",
+   "post": ", and the application is still being processed in July. May it keep serving its customers in July?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An application made on the last day keeps the licence alive only if a late fee is paid.",
+     "right": false,
+     "why_not": "The rules offer no late fee; an application on the expiry date is simply late."
+    },
+    {
+     "text": "An application keeps the old licence alive only if CSA acknowledges it before the expiry date.",
+     "right": false,
+     "why_not": "An acknowledgment is not needed; the date of the application is what counts."
+    },
+    {
+     "text": "An application made at least one day before expiry keeps the old licence alive.",
+     "right": true
+    }
+   ],
+   "advice_a": "Yes. The old licence continues until the application is decided. Keep the proof of the filing date.",
+   "advice_b": "No. Stop the service until a new licence is granted, and tell customers. The application is treated as a fresh one.",
+   "law": "A renewal application must be made no later than one day before expiry (Service Provider Regulations reg 2(3)). If it is made in time, the licence continues until it is renewed or refused (s 26(6)). A late one is treated as a fresh application (licence conditions para 2.3).",
+   "takeaway": "One day late can mean weeks without a licence.",
+   "note": "Check the filing date. A renewal application must be made no later than one day before the licence expires ({1|Service Provider Regulations 2022 reg 2(3)}). If you filed on 28 June, you were in time, and the old licence continues until CSA decides ({2|Cybersecurity Act 2018 s 26(6)}). If you filed on 30 June, you were late, and it is treated as an application for a new licence ({3|CSA licence conditions para 2.3}). You would have to stop the service on expiry and wait. That could mean telling every customer that nobody is watching their systems, so set the reminder months ahead.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Service Provider Regulations 2022 reg 2(3)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S304-2022?ProvIds=pr2-#pr2-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 26(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr26-#pr26-",
+     "kind": "act"
+    },
+    {
+     "label": "CSA licence conditions para 2.3",
+     "url": "https://isomer-user-content.by.gov.sg/370/4e51391e-4c46-44f4-820c-f54ea46958d7/conditions_of_licence_wef_16_march_2026.pdf#page=2",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Y112",
+    "Y109",
+    "Y114"
+   ],
+   "support": [
+    {
+     "quote": "An application for the renewal of a licence must be made no later than one day before the date of expiry of the licence.",
+     "from": "csp_regs_2022.txt"
+    },
+    {
+     "quote": "the licence continues in force until the date on which the licence is renewed or the application for its renewal is refused",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "the application will be treated as a fresh application for grant of a licence.",
+     "from": "licence_conditions_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-08",
+   "pre": "A licensed penetration testing firm has no Cyber Trust mark. It asks whether another certificate for its testing service will be enough from 1 July 2027. The certificate it holds is",
+   "a": "ISO/IEC 27001",
+   "b": "SOC 2 Type II",
+   "post": ". Will it do?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "SOC 2 Type II counts only if the audit was done by a firm based in Singapore.",
+     "right": false,
+     "why_not": "CSA has not accepted it at all; the auditor's location is not the point."
+    },
+    {
+     "text": "CSA's licensing office accepts one equivalent for now, and SOC 2 Type II is not it.",
+     "right": true
+    },
+    {
+     "text": "ISO/IEC 27001 suits testing firms, while SOC 2 Type II is accepted only for monitoring firms.",
+     "right": false,
+     "why_not": "SOC 2 Type II is not accepted for either service at present."
+    }
+   ],
+   "advice_a": "Yes, if it is active, comes from an accredited certification body and covers the testing service. Submit it to CSA's licensing office for assessment now.",
+   "advice_b": "No. Start work now on Cyber Trust mark Tier 3 or ISO/IEC 27001, because the grace period ends on 30 June 2027.",
+   "law": "A licensee must hold an active Cyber Trust mark Tier 3 certification or a listed equivalent (licence conditions para 6.1). CSA's licensing office says that ISO/IEC 27001, from an accredited body and covering the service, is currently the only equivalent, and that licensees have until 30 June 2027.",
+   "takeaway": "Check CSA's list, because a respected certificate may not be on it.",
+   "note": "Look at what CSA accepts today. Your licence conditions require an active Cyber Trust mark Tier 3 certification or a listed equivalent ({1|CSA licence conditions para 6.1}). CSA's licensing office says that ISO/IEC 27001 is currently the only equivalent ({2|CSRO FAQ question 36}). It has given licensees until 30 June 2027 to comply ({3|CSRO FAQ question 37}). So an ISO/IEC 27001 certificate should do if it covers your testing work and comes from an accredited body ({4|CSRO FAQ question 35}). SOC 2 Type II does not count for now, because CSA says that those audits can vary in scope and rigour ({5|CSA closing note, Feb 2026}). Without an accepted certificate after June, you would be in breach of your conditions.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CSA licence conditions para 6.1",
+     "url": "https://isomer-user-content.by.gov.sg/370/4e51391e-4c46-44f4-820c-f54ea46958d7/conditions_of_licence_wef_16_march_2026.pdf#page=3",
+     "kind": "other"
+    },
+    {
+     "label": "CSRO FAQ question 36",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CSRO FAQ question 37",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CSRO FAQ question 35",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CSA closing note on licensing (Feb 2026)",
+     "url": "https://www.csa.gov.sg/legislation/consultations/closing-note-to-the-consultation-on-the-licensing-framework-for-cybersecurity-service-providers/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Y118",
+    "Y126",
+    "Y128",
+    "Y127",
+    "Y133",
+    "Y129"
+   ],
+   "support": [
+    {
+     "quote": "shall maintain an active Cyber Trust mark Promoter (Tier 3) certification or equivalent, as listed on the CSRO website",
+     "from": "licence_conditions_2026.txt"
+    },
+    {
+     "quote": "ISO/IEC 27001 certification is currently the only recognised equivalent for CTM Promoter (Tier 3)",
+     "from": "csro_faq_2026.txt"
+    },
+    {
+     "quote": "are given a grace period until 30 June 2027 to obtain the CTM Promoter (Tier 3) certification or equivalent certification.",
+     "from": "csro_faq_2026.txt"
+    },
+    {
+     "quote": "Certification bodies must be accredited by the Singapore Accreditation Council or equivalent national accreditation bodies",
+     "from": "csro_faq_2026.txt"
+    },
+    {
+     "quote": "such as SOC 2 Type II, rely on audit assessment which can vary in scope and rigour",
+     "from": "csa_closing_note_2026.txt"
+    },
+    {
+     "quote": "will be in breach of their licence conditions, which may result in a revocation or suspension of the licence",
+     "from": "csro_faq_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-09",
+   "pre": "A licensed testing firm ran a penetration test for a retailer in December 2026. Part of the work was done by",
+   "a": "one of its employees",
+   "b": "an unpaid student intern",
+   "post": ". Must the firm's records include that person's name and identity number?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The records must cover every individual who delivered the service, employee or not.",
+     "right": true
+    },
+    {
+     "text": "Identity numbers are recorded only for people who are not Singapore citizens.",
+     "right": false,
+     "why_not": "The rule covers every individual; it only lists which type of number to record."
+    },
+    {
+     "text": "Records are kept for a person only if the customer asks who did the work.",
+     "right": false,
+     "why_not": "The duty does not depend on a request from the customer."
+    }
+   ],
+   "advice_a": "Yes. Record the name and the identity card, work pass, passport or foreign identification number, and keep the record for at least three years.",
+   "advice_b": null,
+   "law": "For each engagement a licensee must record the name and identity number of every individual who delivers any part of the service on its behalf, employee or not (reg 4(2)(a)). Records are kept for at least 3 years (s 29(1)(b)).",
+   "takeaway": "Whoever does the work goes in the file.",
+   "note": "Yes, record both details, whether the person is on your payroll or not. The regulations cover every individual who delivers any part of the service on your behalf, and they say in terms that it does not matter whether that person is an employee ({1|Service Provider Regulations 2022 reg 4(2)(a)}). Keep the record for at least three years after the date of the job ({2|Cybersecurity Act 2018 s 29(1)(b)}). Ask everyone on the team for these details before the work starts, because they are harder to get afterwards. A firm that keeps only its payroll list will miss people, such as interns, who help for a short time.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Service Provider Regulations 2022 reg 4(2)(a)",
+     "url": "https://sso.agc.gov.sg/SL/CA2018-S304-2022?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 29(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr29-#pr29-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "Y113",
+    "Y111"
+   ],
+   "support": [
+    {
+     "quote": "in respect of every individual who delivers any part of the cybersecurity service on behalf of the licensee, whether or not the individual is an employee of the licensee",
+     "from": "csp_regs_2022.txt"
+    },
+    {
+     "quote": "retain every such record for a period of not less than 3 years after the date of the occasion to which the record relates.",
+     "from": "cybersecurity_act_2018.txt"
+    }
+   ]
+  },
+  {
+   "id": "cyber-licence-10",
+   "pre": "A retailer has hired a firm to test its website. After the test it discovers that the firm never had a CSA licence. When it signed the contract, the retailer",
+   "a": "knew this",
+   "b": "did not know this",
+   "post": ". Has the retailer committed an offence under the Cybersecurity Act?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Buyers are exempt because a public body has to approve every test beforehand.",
+     "right": false,
+     "why_not": "No such approval exists."
+    },
+    {
+     "text": "Buyers are excused only if they report the firm to CSA within a month.",
+     "right": false,
+     "why_not": "CSA encourages reports, but the buyer's position does not depend on making one."
+    },
+    {
+     "text": "The offence falls on the provider of the service, and not on the customer who buys it.",
+     "right": true
+    }
+   ],
+   "advice_a": "No. Even so, check what access the firm still has, close it, consider telling CSA about the firm, and use a licensed one next time.",
+   "advice_b": null,
+   "law": "The offence is committed by a person in the business of providing or advertising a licensable service without a licence (s 24). CSA's licensing office says that using an unlicensed provider is not an offence under the Act, but encourages buyers to use licensed ones.",
+   "takeaway": "Buying from an unlicensed tester is unwise, not an offence under this Act.",
+   "note": "No, you have not, whatever you knew. The Act penalises the person in the business of providing the service without a licence ({1|Cybersecurity Act 2018 s 24(1)(a)}). CSA's licensing office says plainly that using an unlicensed provider is not an offence under the Act ({2|CSRO FAQ question 40}). That is not the same as saying that it was safe. The testers had deep access to your systems, and CSA encourages buyers to use only licensed providers. So close every account and connection that they were given, find out what data they kept, and check the public list of licensees before you hire again.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Cybersecurity Act 2018 s 24(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "CSRO FAQ question 40",
+     "url": "https://www.csro.gov.sg/resources/faq/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "Y099",
+    "Y131",
+    "Y132"
+   ],
+   "support": [
+    {
+     "quote": "may engage in the business of providing any licensable cybersecurity service to other persons",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "It will not be an offence under the Cybersecurity Act to use unlicensed cybersecurity service providers.",
+     "from": "csro_faq_2026.txt"
+    },
+    {
+     "quote": "Consumers are therefore encouraged to only procure licensable cybersecurity services from licensed cybersecurity service providers",
+     "from": "csro_faq_2026.txt"
+    }
+   ]
+  }
+ ]
+}

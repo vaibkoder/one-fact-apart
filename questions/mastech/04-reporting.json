@@ -1,0 +1,600 @@
+{
+ "topic": "reporting",
+ "title": "The clock and the report",
+ "blurb": "When the hour starts, whom to call, and what has to follow.",
+ "questions": [
+  {
+   "id": "mastech-reporting-01",
+   "pre": "A bank's critical system failed at 1 pm. Its staff first noticed, and confirmed that it was a relevant incident, at",
+   "a": "1.15 pm",
+   "b": "3 pm",
+   "post": ". By when must it notify MAS?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The hour runs from the end of the technical investigation, which finished later in one case.",
+     "right": false,
+     "why_not": "It runs from confirming that the incident meets the test, not from the end of the investigation."
+    },
+    {
+     "text": "The hour for notifying MAS runs from discovery, not from when the system failed.",
+     "right": true
+    },
+    {
+     "text": "The hour runs from the failure, but MAS excuses any delay until the staff have noticed.",
+     "right": false,
+     "why_not": "No excuse is needed. The hour itself starts at discovery."
+    }
+   ],
+   "advice_a": "Tell it to notify as soon as possible and by 2.15 pm at the latest. The recovery time still runs from 1 pm.",
+   "advice_b": "Tell it to notify as soon as possible and by 4 pm at the latest. The recovery time still runs from 1 pm, so ask why the failure went unnoticed.",
+   "law": "Notice FSM-N05 requires notification as soon as possible, but not later than one hour upon discovery. MAS's FAQ treats discovery as having ascertained that the incident meets the criteria, and confirms that recovery time runs from the disruption.",
+   "takeaway": "Two clocks: recovery runs from the failure, notification from the discovery.",
+   "note": "Call MAS as soon as you can. If you confirmed the incident at 1.15 pm, the latest time is 2.15 pm, and if you confirmed it at 3 pm, it is 4 pm. The hour runs from discovery ({1|Notice FSM-N05 para 7}), and MAS treats that as the point when you have ascertained that the incident meets the test for reporting ({2|MAS FAQ, A12}). Do not mix this up with recovery time, which runs from the failure itself ({3|A14}), so that clock started at 1 pm in either case. MAS also expects clear procedures for spotting incidents quickly, so look into any long gap.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A12",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A14",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T052",
+    "T065",
+    "T048"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "FIs are required to notify MAS promptly after they have ascertained that the nature and magnitude of an IT incident meets the criteria set out in the Notice.",
+     "from": "faq_trm_notice.txt"
+    },
+    {
+     "quote": "if an incident occurs at T, but FI only discovered it at T+1, then FI must report to MAS by T+2.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-reporting-02",
+   "pre": "A bank confirmed a relevant incident 50 minutes ago and has not told MAS. The cause of the failure is",
+   "a": "already known",
+   "b": "still unknown",
+   "post": ". Can it wait for its technical team's full findings?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The first call must give a cause, so the bank should offer its best guess if it has to.",
+     "right": false,
+     "why_not": "The information asked for does not include the cause."
+    },
+    {
+     "text": "The hour runs from the failure itself, so the bank is already late in either case.",
+     "right": false,
+     "why_not": "It runs from discovery, and ten minutes remain."
+    },
+    {
+     "text": "The first call to MAS reports what happened and its impact. The cause can follow later.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it no. Call MAS now with what happened, when, where and the impact on services and customers. Findings on the cause go into the later reports.",
+   "advice_b": null,
+   "law": "Notice FSM-N05 requires notification within one hour of discovery. MAS's circular on incident reporting lists what the notification should say: who is reporting, what happened, when, where and the impact. The root cause belongs in the later report.",
+   "takeaway": "Never hold the first call to MAS for the root cause.",
+   "note": "No, call MAS now, because you have ten minutes left. You must notify within an hour of discovery ({1|Notice FSM-N05 para 7}), and that does not change because the cause is still unknown. MAS's circular asks for simple facts at this stage: who is reporting, what happened, when, where, and the impact on your services and customers ({2|MAS circular on incident reporting para 6}). The written report that comes next is also based on what you know at the time, and can be corrected later ({3|para 10}). The root cause goes into the report due within 14 days ({4|Notice FSM-N05 para 8}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 6",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 10",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T052",
+    "T075",
+    "T074",
+    "T066"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "The following information should be provided to MAS in the notification:",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "FIs should submit the Initial Incident Report based on the information available to them at the time of submission.",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "A Bank must submit a root cause and impact analysis report to the Authority, within 14 days or such longer period as the Authority may allow, from the discovery of the relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-reporting-03",
+   "pre": "A bank's root cause report on a relevant incident will not be ready 14 days after discovery. It has asked MAS for more time, and MAS has",
+   "a": "agreed to a longer period",
+   "b": "not yet replied",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The deadline moves only if MAS agrees. A request alone does not move it.",
+     "right": true
+    },
+    {
+     "text": "The 14 days start again when MAS replies, and it has replied in only one case.",
+     "right": false,
+     "why_not": "The time runs from discovery. MAS may allow a longer period, but a reply does not restart it."
+    },
+    {
+     "text": "Once MAS agrees that more time is needed, the bank may set its own new date, but not before.",
+     "right": false,
+     "why_not": "The period is the one that MAS allows, not one that the bank sets."
+    }
+   ],
+   "advice_a": "Tell it to file within the period that MAS has allowed. Keep the approval on record.",
+   "advice_b": "Tell it that 14 days still governs. Press MAS for an answer, and be ready to file by the deadline with the findings it has.",
+   "law": "Notice FSM-N05 requires a root cause and impact analysis report within 14 days of discovery, or such longer period as MAS may allow. MAS's FAQ says that it may grant an extension on the merit of each request.",
+   "takeaway": "Asking for more time is not the same as having it.",
+   "note": "It turns on whether MAS has said yes. The report is due within 14 days of discovering the incident, or within any longer period that MAS allows ({1|Notice FSM-N05 para 8}). If MAS has agreed, work to the new date and keep the approval on record. If MAS has not replied, the 14 days still bind you. MAS considers each request on its merits and may grant it or not ({2|MAS FAQ, A21}), so you cannot treat silence as agreement. Press for an answer, and prepare to file on time with the findings you have.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A21",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T066",
+    "T068"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must submit a root cause and impact analysis report to the Authority, within 14 days or such longer period as the Authority may allow, from the discovery of the relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "MAS will review, and may grant an extension of the submission deadline, based on the merit of each request.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-reporting-04",
+   "pre": "An insurer phoned MAS within an hour of discovering a relevant incident. It now plans to send MAS its first written report",
+   "a": "later the same day",
+   "b": "on day ten, with the root cause report",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The first written report is due by the end of the day on which the incident was discovered.",
+     "right": false,
+     "why_not": "MAS's circular gives 24 hours from discovery, not the end of the day."
+    },
+    {
+     "text": "MAS now looks for an initial written report within 24 hours, before the root cause report.",
+     "right": true
+    },
+    {
+     "text": "The first written report is due within a week, so that MAS can follow the recovery.",
+     "right": false,
+     "why_not": "The circular sets 24 hours, not a week."
+    }
+   ],
+   "advice_a": "Tell it that the plan fits. Use MAS's current template and submit it on MAS's online portal, within 24 hours of discovery.",
+   "advice_b": "Tell it that day ten is too late for the first report. It should send the Initial Incident Report within 24 hours of discovery, and the root cause report within 14 days.",
+   "law": "Notice FSM-N03 requires notification within one hour and a root cause report within 14 days. MAS's December 2025 circular adds that institutions should submit an Initial Incident Report within 24 hours of discovery, through its portal from 1 February 2026.",
+   "takeaway": "Three steps: call in one hour, initial report in 24 hours, final report in 14 days.",
+   "note": "Aim to send the first written report within 24 hours of discovery. The binding notice sets two deadlines, the call within an hour ({1|Notice FSM-N03 para 7}) and the root cause report within 14 days, unless MAS allows longer ({3|para 8}). MAS's circular of December 2025 adds a step between them, an Initial Incident Report within 24 hours of discovery ({2|MAS circular para 8}). So sending it the same day fits, but waiting until day ten does not. Since 1 February 2026, reports should go through MAS's online portal on its updated template ({4|para 2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=2",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 2",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=1",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T053",
+    "T069",
+    "T067",
+    "T149"
+   ],
+   "support": [
+    {
+     "quote": "An insurer must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "The FI should submit an Initial Incident Report to MAS as soon as possible, but not later than 24 hours",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "An insurer must submit a root cause and impact analysis report to the Authority, within 14 days or such longer period as the Authority may allow, from the discovery of the relevant incident.",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "From 1 February 2026 onwards, reportable incidents should be submitted directly via the MAS-Tx.",
+     "from": "circular_tcrs_2025_08.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-reporting-05",
+   "pre": "A bank's critical system failed. Its staff noticed and confirmed at once that it was a relevant incident. All this happened at",
+   "a": "11 am on a normal working Tuesday",
+   "b": "11 pm on a normal working Tuesday",
+   "post": ". Whom should it contact first?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS takes calls only in office hours, so at night the bank should use the online portal.",
+     "right": false,
+     "why_not": "MAS has a 24-hour line. The portal is for the written reports."
+    },
+    {
+     "text": "The hour is suspended at night, so an email that the officer can read in the morning is enough.",
+     "right": false,
+     "why_not": "The hour runs at night too, and MAS has a 24-hour line."
+    },
+    {
+     "text": "A daytime incident goes to the bank's MAS Review Officer, and one at night to the duty line.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it to contact its MAS Review Officer now. If the officer cannot be reached, call MAS's 24-hour incident reporting line, all within the hour.",
+   "advice_b": "Tell it to call MAS's 24-hour incident reporting line now. It should not wait for the Review Officer in the morning.",
+   "law": "Notice FSM-N05 requires notification within one hour of discovery. MAS's circular says to notify the Review Officer if the incident occurs in office hours, 8.30 am to 6 pm on working weekdays, and otherwise, or if the officer cannot be reached, to use the 24-hour line.",
+   "takeaway": "After 6 pm, call the duty line. The hour does not wait for morning.",
+   "note": "For an incident at 11 am on a working day, contact your MAS Review Officer ({2|MAS circular on incident reporting para 5}). If the officer cannot be reached, use MAS's 24-hour incident reporting line. For one at 11 pm, go straight to that line, because MAS's office hours are 8.30 am to 6 pm on working weekdays ({3|footnote 1 to para 5}). What does not change is the time limit. You must notify MAS within one hour of discovery ({1|Notice FSM-N05 para 7}), and MAS applies that whenever the incident happens ({4|MAS FAQ, A9}). An email left for the officer to read in the morning would miss it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 5",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=1",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 5, footnote 1",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=1",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS FAQ on the Technology Risk Management Notice, A9",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf#page=2",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T052",
+    "T070",
+    "T071",
+    "T062"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "If the reportable incident occurs during MAS office hours1, the FI should notify their respective MAS Review Officer.",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "Monday to Friday, 8.30am to 6.00pm, excluding gazetted public holidays",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "materially impact the FI’s customers regardless of when the malfunction or incident occurs.",
+     "from": "faq_trm_notice.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-reporting-06",
+   "pre": "A bank and its sister insurer were both hit by system failures this morning, and both failures are reportable. The two failures came from",
+   "a": "a single shared incident",
+   "b": "two separate incidents",
+   "post": ". Can one incident report cover both companies?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "One report may cover several group companies only where a single incident affected them all.",
+     "right": true
+    },
+    {
+     "text": "MAS treats a group as a single institution, but only for as long as one incident is in question.",
+     "right": false,
+     "why_not": "Each company remains a separate institution. The circular only lets one report cover them."
+    },
+    {
+     "text": "The template takes only one incident, though it can cover any number of companies, related or not.",
+     "right": false,
+     "why_not": "The circular allows one report only for institutions in the same group hit by a single incident."
+    }
+   ],
+   "advice_a": "Tell it yes. The report should name every affected company and give the impact on each one.",
+   "advice_b": "Tell it no. File a separate report for each incident.",
+   "law": "MAS's circular on incident reporting says that one incident report may be submitted where a single incident affects several institutions in a group, identifying each and the impact on it. Different incidents that happen at the same time should be reported separately.",
+   "takeaway": "One incident, one report. Two incidents, two reports.",
+   "note": "Find out whether you are dealing with one incident or two. If a single shared incident hit both companies, one report may cover them ({1|MAS circular on incident reporting para 11}), but it should clearly name each company and describe the impact on each. If the failures came from two separate incidents that happened to fall on the same morning, send a separate report for each ({1|same paragraph}). Either way, make sure that MAS hears about both companies in time.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Circular TCRS/2025/08 (incident reporting) para 11",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T072",
+    "T073"
+   ],
+   "support": [
+    {
+     "quote": "Where a single incident affects multiple FIs within the same group, one incident report may be submitted.",
+     "from": "circular_tcrs_2025_08.txt"
+    },
+    {
+     "quote": "Where multiple entities within the group are affected by different incidents that occur simultaneously, separate incident reports should be submitted for each incident.",
+     "from": "circular_tcrs_2025_08.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-reporting-07",
+   "pre": "An outage at the start of trading stopped most of a licensed securities broker's clients from dealing. The broker fixed it",
+   "a": "within 40 minutes",
+   "b": "after five hours",
+   "post": ". Must it notify MAS?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every outage in trading hours must be notified, however few clients it affects.",
+     "right": false,
+     "why_not": "Impact is the test, not the time of day."
+    },
+    {
+     "text": "A quick repair does not undo the material impact on customers.",
+     "right": true
+    },
+    {
+     "text": "Any failure of a critical system must be notified, even one that nobody notices.",
+     "right": false,
+     "why_not": "It must have the required impact on operations or customers."
+    }
+   ],
+   "advice_a": "Tell it yes. Notify MAS as soon as possible and within one hour of discovery, even if the system is already working again. Reports must follow.",
+   "advice_b": null,
+   "law": "Notice FSM-N21 requires notification, within one hour of discovery, of a relevant incident: one with severe and widespread impact on operations or material impact on service to customers. The notice sets no minimum duration.",
+   "takeaway": "Fixed is not the same as not reportable.",
+   "note": "Yes, notify MAS even if everything was working again within 40 minutes. An incident is reportable if it materially impacts your service to customers ({1|Notice FSM-N21 para 2}), and most of your clients could not deal at the start of trading. The notice does not excuse incidents that are fixed quickly. You must call as soon as possible and within an hour of discovery ({2|para 7}), so do not wait to see whether the repair holds. The root cause report must follow within 14 days, unless MAS allows longer ({3|para 8}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 2, relevant incident",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N21 (Technology Risk Management, capital markets) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/fsm-n21/mas-notice-fsm-n21.pdf#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T140",
+    "T139",
+    "T150"
+   ],
+   "support": [
+    {
+     "quote": "means a system malfunction or IT security incident, which has a severe and widespread impact on the specified financial institution’s operations or materially impacts the specified financial institution’s service to its customers;",
+     "from": "trm_fsm_n21.txt"
+    },
+    {
+     "quote": "A specified financial institution must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident",
+     "from": "trm_fsm_n21.txt"
+    },
+    {
+     "quote": "within 14 days or such longer period as the Authority may allow, from the discovery of the relevant incident",
+     "from": "trm_fsm_n21.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-reporting-08",
+   "pre": "An outside vendor's faulty update caused a relevant incident at an insurer. The vendor",
+   "a": "has sent MAS its own full report",
+   "b": "has sent nothing to MAS",
+   "post": ". Must the insurer still file a root cause report?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "MAS reads reports only from institutions that it regulates, so the vendor's cannot help.",
+     "right": false,
+     "why_not": "The vendor's findings can help. But the duty to file is the insurer's."
+    },
+    {
+     "text": "The insurer is legally at fault for its vendor's mistakes, and the report is where it admits that.",
+     "right": false,
+     "why_not": "The report covers cause, impact and remedy. It is not about fault."
+    },
+    {
+     "text": "The duty to report falls on the insurer, and a vendor's own report does not discharge it.",
+     "right": true
+    }
+   ],
+   "advice_a": "Tell it yes. File within 14 days of discovery. Use the vendor's findings, but cover the impact on the insurer and what the insurer itself is doing about it.",
+   "advice_b": null,
+   "law": "Notice FSM-N03 requires the insurer to submit a root cause and impact analysis report within 14 days of discovery, or longer if MAS allows. The report must cover the impact on the insurer's compliance, operations and customers, and the remedial measures.",
+   "takeaway": "Your vendor can explain the fault. Only you can file your report.",
+   "note": "Yes, you must file your own. The notice puts the duty on you as the insurer, and the report is due within 14 days of discovery unless MAS allows longer ({1|Notice FSM-N03 para 8}). A report from the vendor cannot stand in for it, however thorough. Yours must describe the effect on your compliance with the law, your operations and your service to customers, and the steps taken to put things right ({2|same paragraph}), and the vendor cannot speak to most of that. Ask the vendor for its findings early, so that you are not still waiting for them on day thirteen.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=2",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS Notice FSM-N03 (Technology Risk Management, insurers) para 8",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n03/mas-notice-fsm-n03-1.pdf#page=3",
+     "kind": "notice"
+    }
+   ],
+   "records": [
+    "T067",
+    "T151"
+   ],
+   "support": [
+    {
+     "quote": "An insurer must submit a root cause and impact analysis report to the Authority, within 14 days or such longer period as the Authority may allow, from the discovery of the relevant incident.",
+     "from": "trm_fsm_n03.txt"
+    },
+    {
+     "quote": "a description of the remedial measures taken to address the root cause and consequences of the relevant incident.",
+     "from": "trm_fsm_n03.txt"
+    }
+   ]
+  },
+  {
+   "id": "mastech-reporting-09",
+   "pre": "A provider runs a bank's critical system overseas. It knew of a relevant incident at 2 pm but told the bank only at 4 pm. The provider is",
+   "a": "a company in the bank's group",
+   "b": "an unrelated company",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The bank should call MAS at once, because the provider's earlier knowledge may count against it.",
+     "right": true
+    },
+    {
+     "text": "For any system that a third party runs, the hour runs from the failure, so time is already short.",
+     "right": false,
+     "why_not": "The hour runs from discovery, for outsourced systems as for others."
+    },
+    {
+     "text": "MAS allows less time for an incident overseas, because it is harder to follow from Singapore.",
+     "right": false,
+     "why_not": "The limit is the same one hour from discovery."
+    }
+   ],
+   "advice_a": "Tell it to notify MAS immediately, without counting on a full hour from 4 pm. Then fix the arrangements so that the provider raises incidents at once.",
+   "advice_b": null,
+   "law": "Notice FSM-N05 requires the bank to notify MAS within one hour of discovering a relevant incident. MAS said of the earlier notice that this applies to critical systems hosted overseas, and that it expects institutions to work with providers so that information reaches them in time.",
+   "takeaway": "When the provider is late, do not treat the hour as starting fresh.",
+   "note": "Call MAS now. You must notify within an hour of discovering the incident ({1|Notice FSM-N05 para 7}), but it is not settled whether discovery means the moment your provider knew or the moment it told you. So do not count on having until 5 pm. The duty covers systems hosted overseas ({2|MAS response on the earlier notice para 13.5}), and MAS expects you to work with your providers so that word reaches you in time ({2|same paragraph}). Whether the provider is a group company makes no difference to that. Once the incident is under control, change the arrangements so that the provider alerts you at once.",
+   "position": "cautious",
+   "open_note": "The Notice does not say whether a provider's knowledge counts as the bank's discovery. MAS said of the earlier notice that institutions should work with providers so that information arrives in time. The prudent course is to notify immediately.",
+   "cites": [
+    {
+     "label": "MAS Notice FSM-N05 (Technology Risk Management, banks) para 7",
+     "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf#page=3",
+     "kind": "notice"
+    },
+    {
+     "label": "MAS response to feedback on the earlier Technology Risk Management Notice para 13.5",
+     "url": "https://www.mas.gov.sg/-/media/mas/news-and-publications/consultation-papers/response-to-consultation-paper_trm-notice.pdf#page=7",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "T052",
+    "T076",
+    "T152"
+   ],
+   "support": [
+    {
+     "quote": "A Bank must notify the Authority as soon as possible, but not later than 1 hour, upon the discovery of a relevant incident.",
+     "from": "trm_fsm_n05.txt"
+    },
+    {
+     "quote": "MAS expects FIs to work with their service providers to ensure that information is communicated on a timely basis.",
+     "from": "response_trm_notice.txt"
+    },
+    {
+     "quote": "For critical systems hosted overseas, FIs are, likewise, required to notify MAS within 1 hour upon discovery of a system malfunction or an IT security incident.",
+     "from": "response_trm_notice.txt"
+    }
+   ]
+  }
+ ]
+}

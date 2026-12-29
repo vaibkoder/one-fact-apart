@@ -1,0 +1,546 @@
+{
+ "topic": "protected",
+ "title": "What is protected",
+ "blurb": "Facts, ideas, edited photos and shared authorship: where copyright starts and stops.",
+ "questions": [
+  {
+   "id": "copyright-protected-01",
+   "pre": "A company collected the listings of every supplier in one trade and sells them as an alphabetical directory. A rival copied the bare listings into its own directory and sorted them its own way. The company wants to sue for copyright infringement. Collecting and checking the listings cost it",
+   "a": "$20,000",
+   "b": "$2 million",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A directory can never attract copyright, because all that it does is list facts.",
+     "right": false,
+     "why_not": "A compilation is protected if the selection or arrangement of its contents is an intellectual creation."
+    },
+    {
+     "text": "Money spent on gathering and checking facts earns no copyright in the facts.",
+     "right": true
+    },
+    {
+     "text": "Changing the order of copied material always defeats a claim for copyright infringement.",
+     "right": false,
+     "why_not": "Reordering helps only because the arrangement was not taken. Copied descriptions or a creative selection could still infringe."
+    }
+   ],
+   "advice_a": "Do not sue for copyright in the bare listings. Check whether the rival broke any contract with you, and restrict copying in your terms of supply.",
+   "advice_b": null,
+   "law": "Copyright protects expression, not facts or data. A compilation is protected only for the creative selection or arrangement of its contents. Effort spent on verifying facts does not count, and the Court of Appeal knew of no decision where alphabetical order was creative enough.",
+   "takeaway": "Hard work on facts earns no copyright. Contract terms may give some protection.",
+   "note": "You have no copyright claim over the bare listings, however much they cost you to collect. Copyright protects the way something is expressed, not the facts in it ({1}). Effort spent on checking facts does not count ({2|at [24]}), and alphabetical order has not been treated as creative enough ({3|at [33]}). The size of your investment therefore does not help. Look at contract instead. Check whether the rival agreed to any terms with you, and restrict copying in your terms of supply. The court noted the view that contract may give a measure of protection ({4|at [35]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Global Yellow Pages [2017] SGCA 28 at [15]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "Global Yellow Pages [2017] SGCA 28 at [24]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "Global Yellow Pages [2017] SGCA 28 at [33]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_28",
+     "kind": "case"
+    },
+    {
+     "label": "Global Yellow Pages [2017] SGCA 28 at [35]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_28",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P137",
+    "P138",
+    "P140",
+    "P141",
+    "P003"
+   ],
+   "support": [
+    {
+     "quote": "copyright protects not ideas, facts or data, but the expression thereof.",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "Effort (even intellectual) that is applied not towards the authorial creation but towards other ends such as the verification of facts will not be relevant",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "the alphabetical arrangement of data has not crossed the threshold of creativity.",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "a measure of protection may be achieved through the law of contract.",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "that is an intellectual creation because of the selection or arrangement of its contents.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-protected-02",
+   "pre": "A trade magazine ranks its 50 best caterers each year, using criteria that its editors devised. A rival guide has printed all 50 names, without permission,",
+   "a": "unmarked, within its own A to Z of every local caterer",
+   "b": "as its own list of 50, in the same ranked order",
+   "post": ". The magazine wants to demand that the rival stop.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Only the creative choice and ordering of the entries is protected.",
+     "right": true
+    },
+    {
+     "text": "Repeating the ranking would mislead readers about who did the judging, which is what copyright prevents.",
+     "right": false,
+     "why_not": "Misleading readers is not the copyright test. What is protected is the choice and order."
+    },
+    {
+     "text": "A guide that covers every caterer serves the public, so it may use any list that it finds.",
+     "right": false,
+     "why_not": "There is no such exemption. The full guide is safe because it does not take the editors' choice or order."
+    }
+   ],
+   "advice_a": "Do not allege copyright infringement. A guide that lists everyone does not take the editors' choice or ranking.",
+   "advice_b": "Demand that the rival stop. It has taken the choice and ranking that the editors created, which is what copyright protects here.",
+   "law": "A compilation is protected if the selection or arrangement of its contents is an intellectual creation. The copyright is limited to that selection or arrangement and does not extend to the facts listed. Infringement requires copying the whole or a substantial part of what is protected.",
+   "takeaway": "Ask whether the rival took the facts or the editors' choices.",
+   "note": "Your claim turns on whether the rival took your editors' choices or only facts. A list is protected where choosing or arranging its contents is an intellectual creation ({1|section 13(2)}), and the protection goes no further than that choice and arrangement ({2|section 14}). If the 50 names simply appear in an A to Z of every caterer, the rival has not taken your choice or order, so do not allege infringement. If it printed your 50 as its own ranked list, it took the very thing that is protected ({3}). In that case, demand that it stop.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 13(2)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr13-#pr13-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 14",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Global Yellow Pages [2017] SGCA 28 at [24]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGCA_28",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P003",
+    "P004",
+    "P139",
+    "P137",
+    "P005"
+   ],
+   "support": [
+    {
+     "quote": "that is an intellectual creation because of the selection or arrangement of its contents.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "is limited to the selection or arrangement of its contents that constitutes an intellectual creation",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "the resulting copyright will only protect the original expression in the form of the selection or arrangement of the material",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "copyright protects not ideas, facts or data, but the expression thereof.",
+     "from": "2017_SGCA_28.txt"
+    },
+    {
+     "quote": "Doing an act in relation to a substantial part of a work is to be treated as doing an act in relation to the work.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-protected-03",
+   "pre": "A training company's brochure opens with customer reviews, then describes its courses, then explains fees and subsidies. A competitor's new brochure follows the same sequence and sales pitch, using",
+   "a": "words and pictures of its own",
+   "b": "whole passages from the training company's brochure",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Copying the words would confuse customers about who runs the courses, while copying the sequence would not.",
+     "right": false,
+     "why_not": "Confusion belongs to passing off and trade marks. Copyright asks what expression was taken."
+    },
+    {
+     "text": "A sales message is an idea, so the claim needs its wording or images to have been copied.",
+     "right": true
+    },
+    {
+     "text": "Marketing material is too commercial to be protected by copyright unless its words are taken.",
+     "right": false,
+     "why_not": "Commercial material can be protected. The question is whether the expression was copied."
+    }
+   ],
+   "advice_a": "Do not allege copyright infringement. The competitor has adopted a similar sales approach, which copyright does not protect.",
+   "advice_b": "Demand that the competitor withdraw the brochure. It has copied your wording, which copyright can protect.",
+   "law": "Copyright protects the expression of an idea, not the idea. The High Court has held that marketing messages are ideas, and that adopting a similar marketing strategy is not copying. Taking a substantial part of the wording that expresses the message can infringe.",
+   "takeaway": "A sales pitch can be borrowed. The words that carry it cannot.",
+   "note": "You can object if the competitor took your words, but not if it only borrowed your approach. The High Court has held that marketing messages are ideas, and that there is no infringement where their expression was not copied ({1}). It also held that adopting a similar marketing strategy is not copying ({2|at [64]}). If the competitor used its own words and pictures, leave copyright out of it. If it lifted whole passages, it has copied that expression. Copying a substantial part is treated as copying the work ({3|section 39(1)}), so demand that it withdraw the brochure.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "FirstCom Academy [2025] SGHC 266 at [65]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_266",
+     "kind": "case"
+    },
+    {
+     "label": "FirstCom Academy [2025] SGHC 266 at [64]",
+     "url": "https://www.elitigation.sg/gd/s/2025_SGHC_266",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 39(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr39-#pr39-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P118",
+    "P119",
+    "P005",
+    "P137"
+   ],
+   "support": [
+    {
+     "quote": "such “marketing messages” are ideas; if the expression of these ideas has not been copied there can be no infringement.",
+     "from": "2025_SGHC_266.txt"
+    },
+    {
+     "quote": "the adoption of a similar marketing strategy in crafting one’s own Facebook posts does not amount to the copying of another’s Facebook post.",
+     "from": "2025_SGHC_266.txt"
+    },
+    {
+     "quote": "Doing an act in relation to a substantial part of a work is to be treated as doing an act in relation to the work.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "copyright protects not ideas, facts or data, but the expression thereof.",
+     "from": "2017_SGCA_28.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-protected-04",
+   "pre": "A property portal resizes the photos that agents upload and adds its logo as a watermark. A rival portal has copied the edited photos. The first portal wants to sue on its own copyright in them. Its terms of use",
+   "a": "do not mention copyright in the edited photos",
+   "b": "state that it owns copyright in the edited photos",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Resizing and watermarking create no new copyright, and a clause cannot supply what the editing lacks.",
+     "right": true
+    },
+    {
+     "text": "Terms of use that users accept online are never binding, so what they say about copyright can be ignored.",
+     "right": false,
+     "why_not": "Online terms can bind users. The difficulty is that there is no new copyright for the clause to refer to."
+    },
+    {
+     "text": "An edited photo can never have a copyright of its own, however much the editor alters it.",
+     "right": false,
+     "why_not": "A photo altered substantially enough, with artistic skill, may be an original work."
+    }
+   ],
+   "advice_a": "Do not sue on your own copyright in the edited photos. For future photos, take a signed assignment or exclusive licence from whoever owns copyright in the originals.",
+   "advice_b": null,
+   "law": "Copyright needs originality. The High Court held, under the earlier Act, that resizing, light adjustments and a watermark did not make edited photos original, and that a clause claiming copyright in them did not make it so. An assignment or exclusive licence must be written and signed, and an exclusive licensee can sue only for infringements during the licence.",
+   "takeaway": "A clause can move copyright. It cannot create copyright.",
+   "note": "Do not sue on your own copyright in the edited photos, whatever your terms say. Resizing a photo does not create a new copyright work ({1}), and the High Court held that adding a watermark did not either ({2|at [104]}). A clause saying that you own copyright in such photos does not make it so ({3|at [107]}). The copyright that matters is in the original photos. For future photos, take a signed written assignment ({4|section 138}) or exclusive licence ({5|section 142}) from its owner. An exclusive licensee can sue only for infringements that happen while the licence is in force ({6|section 153(1)}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PropertyGuru [2018] SGHC 52 at [102]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGHC_52",
+     "kind": "case"
+    },
+    {
+     "label": "PropertyGuru [2018] SGHC 52 at [104]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGHC_52",
+     "kind": "case"
+    },
+    {
+     "label": "PropertyGuru [2018] SGHC 52 at [107]",
+     "url": "https://www.elitigation.sg/gd/s/2018_SGHC_52",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 142",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr142-#pr142-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 153(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr153-#pr153-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P135",
+    "P134",
+    "P136",
+    "P019",
+    "P021",
+    "P030"
+   ],
+   "support": [
+    {
+     "quote": "the copying, enlargement or resizing of an artistic work, such as a drawing, painting or photograph, does not make the resulting image a copyrighted work.",
+     "from": "2018_SGHC_52.txt"
+    },
+    {
+     "quote": "The addition of the watermark does not, in my judgment, make the altered image an original work.",
+     "from": "2018_SGHC_52.txt"
+    },
+    {
+     "quote": "assertion in cl 10.1 that the watermarked photographs are copyrighted does not make it so.",
+     "from": "2018_SGHC_52.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An exclusive licence of a copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the owner or prospective owner of the copyright.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "if an exclusive licence of the copyright is in force at the time of the infringement — the exclusive licensee.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-protected-05",
+   "pre": "A publisher wants an exclusive licence of chapter 3 of a handbook by two freelance authors, Ms Tan and Mr Raj. No contract deals with copyright. The authors",
+   "a": "each wrote their own chapters, and Ms Tan wrote chapter 3",
+   "b": "wrote every chapter together, reworking each other's sentences",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An author who writes alone can license her work by word of mouth, but joint authors must sign.",
+     "right": false,
+     "why_not": "An exclusive licence must be written and signed in both cases."
+    },
+    {
+     "text": "Authors whose contributions cannot be separated share the copyright, and an exclusive licence then needs them both.",
+     "right": true
+    },
+    {
+     "text": "Only a work that was written by one person has a copyright that can be licensed exclusively.",
+     "right": false,
+     "why_not": "A jointly owned copyright can be licensed exclusively if every owner agrees."
+    }
+   ],
+   "advice_a": "Take a written exclusive licence signed by Ms Tan. Chapter 3 is her separate work.",
+   "advice_b": "Take a written exclusive licence signed by both authors. Each of them is a joint author of chapter 3.",
+   "law": "A work of joint authorship is made by two or more authors working together whose contributions are not separate. The authors are the first owners by default. An exclusive licence must be written and signed by or for the owner, and one joint owner cannot grant it without the others.",
+   "takeaway": "Find out how a shared text was written before deciding who signs.",
+   "note": "Who signs turns on how the two authors worked. A work is jointly authored only if they worked together and their contributions are not separate ({1|section 10}). If Ms Tan wrote chapter 3 on her own, her signature on a written exclusive licence is enough ({2|section 142}). If they wrote every chapter together, chapter 3 belongs to both. The High Court has quoted English authority that one joint owner cannot grant an exclusive licence without the other ({3}), so get both signatures. Ask how they worked before you draft.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 10",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "Copyright Act 2021 s 142",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr142-#pr142-",
+     "kind": "act"
+    },
+    {
+     "label": "Wang Choong Li [2015] SGHC 128 at [32]",
+     "url": "https://www.elitigation.sg/gd/s/2015_SGHC_128",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P001",
+    "P021",
+    "P152",
+    "P008"
+   ],
+   "support": [
+    {
+     "quote": "(a) it is produced by the collaboration of 2 or more authors; and (b) the contributions of the authors are not separate.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "An exclusive licence of a copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the owner or prospective owner of the copyright.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "one joint owner cannot grant an exclusive licence without the consent of the other owner or owners.",
+     "from": "2015_SGHC_128.txt"
+    },
+    {
+     "quote": "in the case of an authorial work — subject to subsection (2), the author",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-protected-06",
+   "pre": "A café chain asked a freelance designer to create a mascot. The designer drew every version. The café's staff suggested changes to the mascot's face, colours and clothes, in",
+   "a": "telephone calls",
+   "b": "long written comments on each draft",
+   "post": ". The café says that this makes it a joint author.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A company cannot hold copyright in a drawing, because only a human being can be an author.",
+     "right": false,
+     "why_not": "A company can own copyright, for example by assignment or as an employer."
+    },
+    {
+     "text": "Joint authorship exists only if both sides signed an agreement that says so.",
+     "right": false,
+     "why_not": "It turns on collaboration and on contributions that are not separate, not on a signed agreement."
+    },
+    {
+     "text": "Suggesting changes for someone else to draw is not authorship, whatever form the suggestions take.",
+     "right": true
+    }
+   ],
+   "advice_a": "Do not rely on joint authorship. Get a written assignment of the copyright signed by the designer.",
+   "advice_b": null,
+   "law": "Joint authorship needs authors who collaborate and whose contributions are not separate. Copyright protects the material form of a work, not ideas contributed to it. The Court of Appeal has said that a reader who writes in with suggestions for a publication is not its author. An assignment must be written and signed.",
+   "takeaway": "Feedback does not make a client a joint author. Get an assignment.",
+   "note": "Do not rely on being a joint author. Your staff gave the designer ideas, and copyright protects the finished form of a work, not the ideas in it ({1|Asia Pacific Publishing at [76]}). The Court of Appeal has said that a reader who writes in with suggestions for a publication is not its author ({2|at [80]}). Putting the suggestions in writing does not change that, because the designer still drew every version. If you want to own the mascot, get an assignment in writing signed by the designer ({3|section 138}). Do that before you spend more on using it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 at [76]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    },
+    {
+     "label": "Asia Pacific Publishing [2011] SGCA 37 at [80]",
+     "url": "https://www.elitigation.sg/gd/s/2011_SGCA_37",
+     "kind": "case"
+    },
+    {
+     "label": "Copyright Act 2021 s 138",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr138-#pr138-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "P157",
+    "P156",
+    "P019",
+    "P001",
+    "P147"
+   ],
+   "support": [
+    {
+     "quote": "copyright protects the material form of a work, and not the ideas in the work.",
+     "from": "2011_SGCA_37.txt"
+    },
+    {
+     "quote": "It certainly cannot be said that a reader who writes in with suggestions for the improvement of the publication can be considered an “author”.",
+     "from": "2011_SGCA_37.txt"
+    },
+    {
+     "quote": "An assignment of copyright is valid only if it is — (a) made in writing; and (b) signed by or on behalf of the assignor.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "(a) it is produced by the collaboration of 2 or more authors; and (b) the contributions of the authors are not separate.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "responsible for executing Johnny’s idea and producing the actual White Get-Up Picture.",
+     "from": "2016_SGCA_33.txt"
+    }
+   ]
+  },
+  {
+   "id": "copyright-protected-07",
+   "pre": "A kitchenware seller's own staff took a plain catalogue photo of its kettle on a white background. The kettle itself is a common shape. A competitor's box for a similar kettle carries",
+   "a": "a photo that the competitor took of its own kettle",
+   "b": "an exact copy of the seller's photo",
+   "post": ". The seller wants to claim copyright infringement.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The seller's photo on a rival's box would mislead shoppers, which is what copyright exists to prevent.",
+     "right": false,
+     "why_not": "Misleading shoppers is a matter for passing off or trade marks. Copyright protects the photo itself."
+    },
+    {
+     "text": "A plain picture of a common object is protected only against identical copying.",
+     "right": true
+    },
+    {
+     "text": "Taking its own photo shows that the competitor acted in good faith, and only bad faith infringes.",
+     "right": false,
+     "why_not": "Good faith is not the test. What matters is whether the seller's photo was copied."
+    }
+   ],
+   "advice_a": "Do not claim copyright infringement. The competitor's own photo of a similar product does not copy yours.",
+   "advice_b": "Claim copyright infringement and demand that the box be withdrawn. Be ready to show that the photo is original and was taken by your staff.",
+   "law": "Copying a substantial part of a work infringes. For a simple photo that straightforwardly shows a commonplace object, the Court of Appeal held, under the earlier Act, that nothing less than identical copying would do. A photo needs no artistic quality, but it must be original.",
+   "takeaway": "The simpler the picture, the closer the copy must be.",
+   "note": "You have a claim only if the competitor copied the photo itself. A photo does not need artistic quality ({1|section 20(1)}), but it must be original, so be ready to show that yours is. The Court of Appeal held that, for a straightforward photo of a commonplace object, nothing less than identical copying will infringe ({2}). If the competitor photographed its own kettle, there is no copyright claim, even if the two pictures look alike. If it printed an exact copy of yours, demand that the box be withdrawn.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 20(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr20-#pr20-",
+     "kind": "act"
+    },
+    {
+     "label": "Singsung [2016] SGCA 33 at [112]",
+     "url": "https://www.elitigation.sg/gd/s/2016_SGCA_33",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "P051",
+    "P149",
+    "P005"
+   ],
+   "support": [
+    {
+     "quote": "a painting, a sculpture, a drawing, an engraving or a photograph (whether the work is of artistic quality or not)",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "nothing less than identical copying would suffice to amount to copyright infringement.",
+     "from": "2016_SGCA_33.txt"
+    },
+    {
+     "quote": "Doing an act in relation to a substantial part of a work is to be treated as doing an act in relation to the work.",
+     "from": "copyright_act_2021.txt"
+    }
+   ]
+  }
+ ]
+}

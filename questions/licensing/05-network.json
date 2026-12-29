@@ -1,0 +1,488 @@
+{
+ "topic": "network",
+ "title": "Hosting and shipping",
+ "blurb": "When running, sharing or selling copyleft software means offering the source.",
+ "questions": [
+  {
+   "id": "licensing-network-01",
+   "pre": "Zephyr Travel runs an AGPL booking engine on its own servers. Customers use it through a browser, and no copy of it goes to anyone. Zephyr does not offer them the source. It",
+   "a": "runs the engine exactly as downloaded",
+   "b": "has rewritten the engine's pricing module",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The network duty follows from modifying the program, not from hosting it.",
+     "right": true
+    },
+    {
+     "text": "Unchanged software is exempt because its source is already public, whereas a rewrite is not.",
+     "right": false,
+     "why_not": "Public availability elsewhere is not the test. Section 13 is triggered by modification."
+    },
+    {
+     "text": "Rewriting a module turns use through a browser into conveying a copy to each customer.",
+     "right": false,
+     "why_not": "Interaction with no transfer of a copy is not conveying. The duty comes from section 13."
+    }
+   ],
+   "advice_a": "Section 13 does not require you to offer the source while the engine stays unmodified. Record that it is, and check again before any change.",
+   "advice_b": "Give every customer who uses the engine a prominent, free offer of the source of your version, including the new pricing module.",
+   "law": "Under section 13 of the AGPL, if you modify the program, your version must prominently offer all users who interact with it remotely through a network the chance to receive its source. Running the unmodified program is unrestricted.",
+   "takeaway": "Before you edit AGPL code, plan how you will share it.",
+   "note": "The point to check is whether you have changed the engine. You may run the unmodified program without limit ({1}), and use through a browser with no transfer of a copy is not conveying ({2|s 0}), so you need not offer the source while it stays as downloaded. Once you modify it, your version must prominently offer the source to all users who interact with it over the network ({3|s 13}). The rewritten pricing module is a modification, so make that offer now, at no charge, and make sure that it covers the version you actually run.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "AGPL-3.0 s 2",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    },
+    {
+     "label": "AGPL-3.0 s 0",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    },
+    {
+     "label": "AGPL-3.0 s 13",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z103",
+    "Z091",
+    "Z100"
+   ],
+   "support": [
+    {
+     "quote": "This License explicitly affirms your unlimited permission to run the unmodified Program.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "if you modify the Program, your modified version must prominently offer all users interacting with it remotely through a computer network (if your version supports such interaction) an opportunity to receive the Corresponding Source",
+     "from": "agpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-network-02",
+   "pre": "Palisade Bank has modified an AGPL reporting tool and hosts it on its own servers. It gives no copy to anyone and offers nobody the source. The people who log in to use it are",
+   "a": "all members of the bank's own staff",
+   "b": "staff of the bank's corporate customers",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The clause speaks of all remote users and has no express exception for staff.",
+     "right": true
+    },
+    {
+     "text": "The AGPL requires every modified version to be published on the internet.",
+     "right": false,
+     "why_not": "It requires an offer to the users who interact with the program, not publication to the world."
+    },
+    {
+     "text": "A bank must offer source to anyone who asks, because it is a regulated business.",
+     "right": false,
+     "why_not": "The duty comes from the licence and has nothing to do with being regulated."
+    }
+   ],
+   "advice_a": "Add a prominent offer of the source to the tool, so that everyone who logs in can get the version they are using.",
+   "advice_b": null,
+   "law": "A modified version of an AGPL program must prominently offer the source to all users interacting with it remotely through a computer network. The text does not say that employees of the operator are excluded.",
+   "takeaway": "“All users” is a wide phrase. Take it at its word.",
+   "note": "Put a link to the source inside the tool for everyone who logs in. You modified the program, so your version must prominently offer the source to all users who interact with it remotely through a network ({1}). Your customers' staff are plainly users. Whether your own staff count is not settled, because it can be argued that they act as the bank itself. The clause makes no exception for them, though, and a link on an internal page costs little. You do not have to publish your changes to the world.",
+   "position": "cautious",
+   "open_note": "It is not settled whether an operator's own employees are “users” under section 13 of the AGPL. We found no Singapore decision. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "AGPL-3.0 s 13",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z100"
+   ],
+   "support": [
+    {
+     "quote": "if you modify the Program, your modified version must prominently offer all users interacting with it remotely through a computer network (if your version supports such interaction) an opportunity to receive the Corresponding Source",
+     "from": "agpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-network-03",
+   "pre": "Cinder Learning has rewritten part of an outside program and hosts it for paying students. They use it through a browser, and nobody outside Cinder receives a copy of any of the code. The outside program is under",
+   "a": "the GPL, version 3",
+   "b": "the AGPL, version 3",
+   "post": ". Cinder does not offer the students the source.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The GPL lets changes stay private in every case, whereas the AGPL requires them to be published to all.",
+     "right": false,
+     "why_not": "The AGPL asks for an offer to network users, not publication. The GPL applies when copies are conveyed."
+    },
+    {
+     "text": "The GPL covers desktop programs, whereas the AGPL was written to cover every web service.",
+     "right": false,
+     "why_not": "The GPL can apply to any program, and the AGPL adds a duty only for modified versions."
+    },
+    {
+     "text": "Only one of these two licences attaches a source duty to use over a network.",
+     "right": true
+    }
+   ],
+   "advice_a": "No source offer is needed while no copy leaves Cinder. Check again before giving the program, or any part of it, to anyone.",
+   "advice_b": "Give all students a prominent, free offer of the source of the version you host.",
+   "law": "GPL version 3 ties its source duty to conveying copies, and says that interaction through a network with no transfer of a copy is not conveying. AGPL version 3 adds a source offer to remote users of a modified version.",
+   "takeaway": "One letter in the licence name decides whether hosting is enough.",
+   "note": "Check which of the two licences you have. Under GPL version 3, use through a network with no transfer of a copy is not conveying ({1}), and if you convey no copy you may run and change the program without conditions while your licence remains in force ({2|s 2}). So you owe the students no source while the code stays with you. Under AGPL version 3, a modified version must prominently offer its source to all users who interact with it over a network ({3}), and your students do. Make that offer now, and make it cover the version you host.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GPL-3.0 s 0",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    },
+    {
+     "label": "GPL-3.0 s 2",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    },
+    {
+     "label": "AGPL-3.0 s 13",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z105",
+    "Z107",
+    "Z100"
+   ],
+   "support": [
+    {
+     "quote": "Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying.",
+     "from": "gpl-3.0.txt"
+    },
+    {
+     "quote": "You may make, run and propagate covered works that you do not convey, without conditions so long as your license otherwise remains in force.",
+     "from": "gpl-3.0.txt"
+    },
+    {
+     "quote": "if you modify the Program, your modified version must prominently offer all users interacting with it remotely through a computer network (if your version supports such interaction) an opportunity to receive the Corresponding Source",
+     "from": "agpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-network-04",
+   "pre": "Marlowe Shipping has modified a GPL-3.0 cargo tool. It is about to hand a copy of the compiled program, without the source, to",
+   "a": "its wholly owned subsidiary",
+   "b": "an unrelated customer",
+   "post": ", which will run it on its own computers for its own business.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Every use of a modified GPL program outside the original team requires source.",
+     "right": false,
+     "why_not": "Internal use needs no source. The duty comes from conveying a copy to another party."
+    },
+    {
+     "text": "A subsidiary is another company, and the licence has no express group exception.",
+     "right": true
+    },
+    {
+     "text": "Moving software between two companies is always a sale, and the GPL applies to sales.",
+     "right": false,
+     "why_not": "A sale is not the test. Conveying a copy is enough, even for nothing."
+    }
+   ],
+   "advice_a": "Give the recipient the licence and the source with the copy, or supply the source in another way that the GPL allows.",
+   "advice_b": null,
+   "law": "To convey a GPL-3.0 work means any kind of propagation that enables other parties to make or receive copies. Copies may go to others to modify or run exclusively for you, under your control and on restrictive terms, if you meet the licence for material you do not own. The GPL does not mention groups.",
+   "takeaway": "Group companies are different people when software moves between them.",
+   "note": "Send the source with the program, or supply it in another way that the licence allows, whether it goes to your subsidiary or to a customer. Under GPL version 3 you convey a work when you enable other parties to make or receive copies ({1}). Your subsidiary is a separate company running the tool for its own business, so the exception for those who run it exclusively for you does not fit ({2|s 2}). The licence does not deal with company groups, and we found no Singapore decision on the point. The prudent course is to treat your subsidiary like anyone else.",
+   "position": "cautious",
+   "open_note": "GPL version 3 does not say whether moving a copy within a corporate group is conveying to another party. We found no Singapore decision. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "GPL-3.0 s 0",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    },
+    {
+     "label": "GPL-3.0 s 2",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z106",
+    "Z108"
+   ],
+   "support": [
+    {
+     "quote": "To “convey” a work means any kind of propagation that enables other parties to make or receive copies.",
+     "from": "gpl-3.0.txt"
+    },
+    {
+     "quote": "You may convey covered works to others for the sole purpose of having them make modifications exclusively for you, or provide you with facilities for running those works",
+     "from": "gpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-network-05",
+   "pre": "Ostrava Devices sells routers containing GPL-2.0 software. Instead of including the source, it puts in each box a written offer, valid for three years, to supply it. In the second year a written request arrives from someone who",
+   "a": "bought one of the routers",
+   "b": "never bought one of the routers",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A person who asks in writing becomes a customer and has the rights of one.",
+     "right": false,
+     "why_not": "Asking does not make someone a customer. The offer must be open to third parties anyway."
+    },
+    {
+     "text": "The licence requires the offer to be open to any third party, not only to buyers.",
+     "right": true
+    },
+    {
+     "text": "GPL source must always be published online, so anyone may ask for a copy.",
+     "right": false,
+     "why_not": "Publication online is not required. The written offer is one of the ways to comply."
+    }
+   ],
+   "advice_a": "Send the complete source for the version in the router. Charge no more than the cost of physically supplying it.",
+   "advice_b": null,
+   "law": "Under section 3 of GPL version 2, a distributor who relies on a written offer must make it valid for at least three years and open to any third party, for no more than the cost of physically performing source distribution.",
+   "takeaway": "A GPL-2.0 source offer is a promise to everyone.",
+   "note": "Send the source to whoever asks, buyer or not. You chose to rely on a written offer instead of including the source, and under GPL version 2 that offer has to be open to any third party for at least three years ({1}). You may charge no more than your cost of physically supplying it. So do not ask for a receipt or proof of purchase first. Check that what you send is the complete source for the version in the router. If you would prefer not to handle requests, you can put the source in the box with future products.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GPL-2.0 s 3",
+     "url": "https://opensource.org/license/gpl-2-0",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z113"
+   ],
+   "support": [
+    {
+     "quote": "Accompany it with a written offer, valid for at least three years, to give any third party, for a charge no more than your cost of physically performing source distribution, a complete machine-readable copy of the corresponding source code",
+     "from": "gpl-2.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-network-06",
+   "pre": "Gannet Audio's download page offers a compiled copy of version 2.1 of an outside GPL-3.0 library that works with its products. Beside the download is a link to the library project's own website. The link leads to",
+   "a": "the complete source of version 2.1",
+   "b": "the source of the latest version only",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Linking to the exact source ends the supplier's responsibility, but linking to newer source does not.",
+     "right": false,
+     "why_not": "Even with the right source, the supplier must still ensure that it stays available."
+    },
+    {
+     "text": "The source you point to has to match the compiled code you actually supply.",
+     "right": true
+    },
+    {
+     "text": "Older source is owed only when a user asks, so the link need not lead to it yet.",
+     "right": false,
+     "why_not": "For downloads, equivalent access to the source has to be offered, not held back until asked."
+    }
+   ],
+   "advice_a": "The link will do, if the site lets users copy the source freely. Check regularly that it still works, because you remain responsible for that.",
+   "advice_b": "Change the link so that it leads to the source of version 2.1, or host that source yourself. Do it before further downloads.",
+   "law": "Corresponding Source under GPL version 3 is the source needed to generate, install, run and modify the object code supplied. It may be on a third party's server that gives equivalent access free of charge, with clear directions. The supplier must ensure that it stays available.",
+   "takeaway": "Link to the source of what you ship, not of what is newest.",
+   "note": "Make sure that the link leads to the source of version 2.1. What you owe users is the source needed to generate, install, run and modify the compiled code you supply ({1}), and the latest version is not that. A link to another party's site is acceptable if users can copy the source there free of charge and you give clear directions, but you must ensure that the source stays available ({2|s 6}). If the project takes version 2.1 down, you must still make that source available. Keeping your own copy of the source for each release is the easy way to stay safe.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GPL-3.0 s 1",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    },
+    {
+     "label": "GPL-3.0 s 6",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z143",
+    "Z144"
+   ],
+   "support": [
+    {
+     "quote": "for a work in object code form means all the source code needed to generate, install, and (for an executable work) run the object code and to modify the work",
+     "from": "gpl-3.0.txt"
+    },
+    {
+     "quote": "Regardless of what server hosts the Corresponding Source, you remain obligated to ensure that it is available for as long as needed to satisfy these requirements.",
+     "from": "gpl-3.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-network-07",
+   "pre": "Dunlin Cameras shipped cameras without the source for one component. Its copyright holder sent Dunlin a notice, the first it had ever received from that holder. Dunlin put everything right within ten days. The component is licensed under",
+   "a": "version 3 of the GPL only",
+   "b": "version 2 of the GPL only",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Version 2 restores the licence as soon as the breach stops, but version 3 waits sixty days.",
+     "right": false,
+     "why_not": "Version 2 has no such clause. Version 3 restores it permanently on a first cure within thirty days."
+    },
+    {
+     "text": "Only version 2 ends the licence on a breach, so a version 3 supplier never loses it.",
+     "right": false,
+     "why_not": "Version 3 also ends the licence on a breach. It then provides for getting it back."
+    },
+    {
+     "text": "Only one version restores the licence after a prompt first cure.",
+     "right": true
+    }
+   ],
+   "advice_a": "Carry on shipping. Keep the notice and proof of the date on which everything was put right.",
+   "advice_b": "Ask the copyright holder to confirm in writing that your rights are restored before you ship more cameras.",
+   "law": "Under GPL version 3, rights are reinstated permanently if you cure within thirty days of your first violation notice from that copyright holder. Under version 2, a breach automatically terminates the rights, and the text has no cure period.",
+   "takeaway": "Fixing a breach and getting the licence back are separate steps.",
+   "note": "Check which version of the GPL applies before you ship again. Under version 3, if this is your first notice from that holder and you cure within thirty days of receiving it, your licence is restored permanently ({1}). You did it in ten, so carry on and keep the proof. Under version 2, a breach ends your rights automatically ({2}), and nothing in the text brings them back once you have fixed the problem. Ask the copyright holder to confirm in writing that your rights are restored, and send out no more cameras until you have that confirmation.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "GPL-3.0 s 8",
+     "url": "https://opensource.org/license/gpl-3-0",
+     "kind": "other"
+    },
+    {
+     "label": "GPL-2.0 s 4",
+     "url": "https://opensource.org/license/gpl-2-0",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "Z110",
+    "Z114"
+   ],
+   "support": [
+    {
+     "quote": "this is the first time you have received notice of violation of this License (for any work) from that copyright holder, and you cure the violation prior to 30 days after your receipt of the notice.",
+     "from": "gpl-3.0.txt"
+    },
+    {
+     "quote": "Any attempt otherwise to copy, modify, sublicense or distribute the Program is void, and will automatically terminate your rights under this License.",
+     "from": "gpl-2.0.txt"
+    }
+   ]
+  },
+  {
+   "id": "licensing-network-08",
+   "pre": "Rowan Kitchens sells tablets that carry AGPL software it has modified. It supplies no source. The software's owner complains to Rowan for the first time. When Rowan's engineer downloaded the software, the site",
+   "a": "made him click to accept the AGPL",
+   "b": "showed the AGPL only in a text file",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A licence file is a contract that binds everyone who downloads the software.",
+     "right": false,
+     "why_not": "The AGPL says you need not accept it to receive a copy. It is copying and modifying that need permission."
+    },
+    {
+     "text": "The AGPL applies by force of statute to all software released under it.",
+     "right": false,
+     "why_not": "It is a licence. The statute protects copyright, and the licence gives permission."
+    },
+    {
+     "text": "Without the licence, Rowan has no permission to copy the software at all.",
+     "right": true
+    }
+   ],
+   "advice_a": "Supply the source under the AGPL within thirty days of the complaint, and stop selling the tablets with that software until you have. Do not argue that nobody clicked to accept.",
+   "advice_b": null,
+   "law": "Nothing but the AGPL permits propagating or modifying the work, whether or not anyone clicked. A breach ends the licence, and curing it within 30 days of a first notice restores it. Copying without the owner's licence infringes.",
+   "takeaway": "“I never agreed to the licence” means “I had no permission”.",
+   "note": "Stop selling these tablets until you supply the source, whether or not anyone clicked to accept. Copying the software without the owner's licence infringes copyright ({1}), and only the AGPL gives you permission. By modifying or propagating the work, you show that you accept its terms ({2}). Your breach ended the licence, but putting it right within thirty days of a first notice restores it ({3|s 8}). We found no Singapore decision on enforcing open source terms. A US court has treated those of another licence as enforceable copyright conditions ({4|Jacobsen v Katzer}), which is persuasive here at most.",
+   "position": "cautious",
+   "open_note": "We found no Singapore decision on how open source terms are enforced, whether as conditions of a copyright licence, as a contract, or both. The answer takes the safe course.",
+   "cites": [
+    {
+     "label": "Copyright Act 2021 s 146(1)",
+     "url": "https://sso.agc.gov.sg/Act/CA2021?ProvIds=pr146-#pr146-",
+     "kind": "act"
+    },
+    {
+     "label": "AGPL-3.0 s 9",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    },
+    {
+     "label": "AGPL-3.0 s 8",
+     "url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+     "kind": "other"
+    },
+    {
+     "label": "Jacobsen v Katzer (US Federal Circuit, 2008), pages 11 to 14",
+     "url": "https://www.cafc.uscourts.gov/opinions-orders/08-1001.pdf#page=16",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "Z019",
+    "Z098",
+    "Z158",
+    "Z090",
+    "Z157"
+   ],
+   "support": [
+    {
+     "quote": "a person does in Singapore, or authorises the doing in Singapore of, any act comprised in the copyright; and (b) the person neither owns the copyright nor has the licence of the copyright owner.",
+     "from": "copyright_act_2021.txt"
+    },
+    {
+     "quote": "These actions infringe copyright if you do not accept this License. Therefore, by modifying or propagating a covered work, you indicate your acceptance of this License to do so.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "you cure the violation prior to 30 days after your receipt of the notice.",
+     "from": "agpl-3.0.txt"
+    },
+    {
+     "quote": "the terms of the Artistic License are enforceable copyright conditions",
+     "from": "jacobsen_katzer.txt"
+    },
+    {
+     "quote": "Any attempt otherwise to propagate or modify it is void, and will automatically terminate your rights under this License",
+     "from": "agpl-3.0.txt"
+    }
+   ]
+  }
+ ]
+}

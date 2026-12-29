@@ -341,24 +341,24 @@
     {
      "text": "Encrypted data is not personal data, so no breach has occurred.",
      "right": false,
-     "why_not": "The exception concerns individual notification only."
+     "why_not": "Encryption protects the data, but it is still data about these customers."
     },
     {
-     "text": "Card data is deemed harmful, so individuals must be told either way.",
+     "text": "Encryption takes card numbers off the list of data deemed to cause significant harm.",
      "right": false,
-     "why_not": "A prior technological measure can remove that duty."
+     "why_not": "They stay on the list. Section 26D(5)(b) removes only the individual notices."
     }
    ],
-   "advice_a": "Notify the Commission; individual notices are not required if encryption makes significant harm unlikely.",
+   "advice_a": "Still notify the Commission, as the prudent course; individual notices are not required if encryption makes significant harm unlikely.",
    "advice_b": "Notify the Commission and the affected customers.",
-   "law": "Individual notification is not required where a pre-existing technological measure makes significant harm unlikely (s 26D(5)(b)). The Commission must still be notified of a notifiable breach.",
-   "takeaway": "Encryption can spare the letters, not the report.",
-   "note": "Either way the Commission has to be told, because card data for 900 customers is a notifiable breach ({1}). What changes is whether the customers must hear from you. If the laptop was already protected by strong encryption that makes significant harm unlikely, you need not notify them individually ({1|s 26D(5)(b)}; {2|Key Concepts Guidelines}). If the files were readable by anyone, notify the customers as well. The protection has to have been in place before the loss, so check exactly how the files on it were protected.",
-   "position": "settled",
-   "open_note": null,
+   "law": "Losing a device is a data breach where unauthorised access is likely (s 26A). Individual notices are not required where a technological measure already in place makes significant harm unlikely (s 26D(5)(b)). The PDPC's view is that the Commission must still be notified.",
+   "takeaway": "Encryption can spare the letters. Still make the report.",
+   "note": "Tell the Commission either way. Whether losing a strongly encrypted laptop is a breach at all can be argued, but in the PDPC's own example of a lost encrypted drive holding financial information, the company still has to report it ({2|Key Concepts Guidelines}). Reporting is therefore the prudent course. What changes is whether the customers must hear from you. If encryption that was already in place makes significant harm unlikely, you need not notify them ({1|s 26D(5)(b)}). If the files were readable by anyone, notify the customers as well. Check exactly how the files were protected before the loss.",
+   "position": "cautious",
+   "open_note": "A lost device is a data breach where unauthorised access or use is likely (s 26A). With strong encryption it can be argued that this is unlikely, so that there is no breach to report. In the PDPC's example of a lost encrypted drive holding financial information, the company still has to notify it.",
    "cites": [
     {
-     "label": "PDPA s 26D(1), (5)(b)",
+     "label": "PDPA ss 26A, 26D(1), (5)(b)",
      "url": "https://sso.agc.gov.sg/Act/PDPA2012#pr26A-",
      "kind": "act"
     },
@@ -379,6 +379,14 @@
     },
     {
      "quote": "is still required to notify the Commission of the data breach. In the event that",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "the loss of any storage medium or device on which personal data is stored in circumstances where the unauthorised access",
+     "from": "pdpa_whole.txt"
+    },
+    {
+     "quote": "the company must notify the Commission of the data breach.",
      "from": "key_concepts_2026.txt"
     }
    ]
