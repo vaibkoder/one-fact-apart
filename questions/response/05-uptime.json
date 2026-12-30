@@ -1,0 +1,61 @@
+{
+ "topic": "uptime",
+ "title": "Staying up and recovering",
+ "blurb": "Downtime limits, recovery times and tests for critical financial systems.",
+ "questions": [
+  {
+   "from": "mastech-critical-01"
+  },
+  {
+   "from": "mastech-critical-02"
+  },
+  {
+   "from": "mastech-critical-03"
+  },
+  {
+   "from": "mastech-critical-04"
+  },
+  {
+   "from": "mastech-critical-05"
+  },
+  {
+   "from": "mastech-critical-06"
+  },
+  {
+   "from": "mastech-critical-07"
+  },
+  {
+   "from": "mastech-critical-08"
+  },
+  {
+   "from": "mastech-critical-09"
+  },
+  {
+   "from": "mastech-critical-10"
+  },
+  {
+   "from": "mastech-critical-11"
+  },
+  {
+   "from": "mastech-continuity-01"
+  },
+  {
+   "from": "mastech-continuity-02"
+  },
+  {
+   "from": "mastech-continuity-03"
+  },
+  {
+   "from": "mastech-continuity-04"
+  },
+  {
+   "from": "mastech-continuity-05"
+  },
+  {
+   "from": "mastech-continuity-06"
+  },
+  {
+   "from": "mastech-continuity-07"
+  }
+ ]
+}

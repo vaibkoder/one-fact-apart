@@ -1,0 +1,545 @@
+{
+ "topic": "ransom",
+ "title": "Ransom demands",
+ "blurb": "Whether you may pay, whom you must tell, and what paying does not change.",
+ "questions": [
+  {
+   "id": "response-ransom-01",
+   "pre": "A ransomware gang has locked a shipbroker's files and demands payment. Before any decision, the shipbroker's investigators report that the gang",
+   "a": "is named on Singapore's list of terrorist entities",
+   "b": "has no known link to terrorism or to any sanctioned person",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Paying a listed terrorist entity is a crime in itself, whatever pressure the payer is under.",
+     "right": true
+    },
+    {
+     "text": "Paying any criminal gang is a crime in Singapore, but only a listed one must be reported to the police.",
+     "right": false,
+     "why_not": "There is no general ban on paying. Extortion must be reported in either situation."
+    },
+    {
+     "text": "Paying a listed gang is allowed once the police have been told, while other ransom payments are banned.",
+     "right": false,
+     "why_not": "Telling the police does not make it lawful, and there is no general ban on the others."
+    }
+   ],
+   "advice_a": "Do not pay. Tell the police immediately about the gang and its demand, keep the investigators' report, and concentrate on recovery.",
+   "advice_b": "Report the extortion to the police immediately. Payment is not banned in general, but the Government strongly discourages it. Take advice and recheck the gang first.",
+   "law": "Terrorism (Suppression of Financing) Act s 4(1)(b) makes it an offence to provide property knowing, or having reasonable grounds to believe, that it will benefit a terrorist entity. Section 10(1) requires information that may help prevent such an offence to be given to the police immediately. Singapore has no general ban on ransom payments.",
+   "takeaway": "Find out who is asking before anyone talks about paying.",
+   "note": "Don't pay if the gang is a listed terrorist entity. It is an offence to provide money when you know, or have reasonable grounds to believe, that such an entity will benefit ({1|Terrorism Financing Act s 4(1)(b)}), and you must tell the police what you know immediately ({2|s 10(1)}). If there is no such link, paying is not banned in general, but the Government strongly discourages it and said in November 2025 that it was still studying a ban ({3|MDDI, November 2025}). You must report the extortion to the police immediately in that case too ({4|Criminal Procedure Code s 424}). A clean check today may not hold tomorrow, so repeat it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Terrorism (Suppression of Financing) Act 2002 s 4(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TSFA2002?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Terrorism (Suppression of Financing) Act 2002 s 10(1)",
+     "url": "https://sso.agc.gov.sg/Act/TSFA2002?ProvIds=pr10-#pr10-",
+     "kind": "act"
+    },
+    {
+     "label": "MDDI reply on ransom payments, 5 November 2025",
+     "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-reports-pf-ramsomware-incidents-by-singapore-based--companies-and-legislation-on-ban-of-ransom-payments/",
+     "kind": "other"
+    },
+    {
+     "label": "Criminal Procedure Code 2010 s 424",
+     "url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=pr424-#pr424-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J094",
+    "J096",
+    "J083",
+    "J099",
+    "J084",
+    "J095",
+    "J085"
+   ],
+   "support": [
+    {
+     "quote": "knowing or having reasonable grounds to believe that, in whole or in part, they will be used by or will benefit any terrorist or terrorist entity",
+     "from": "sso_tsfa2002_extracts.txt"
+    },
+    {
+     "quote": "in preventing the commission by another person of a terrorism financing offence",
+     "from": "sso_tsfa2002_extracts.txt"
+    },
+    {
+     "quote": "Singapore strongly discourages the payment of ransoms to ransomware actors",
+     "from": "mddi_ransom_reply_2025.txt"
+    },
+    {
+     "quote": "immediately give information to the officer in charge of the nearest police station or to a police officer",
+     "from": "cpc_2010_extracts.txt"
+    },
+    {
+     "quote": "We are therefore continuing engagements with our counterparts to better assess the effectiveness of legislating a ban",
+     "from": "mddi_ransom_reply_2025.txt"
+    },
+    {
+     "quote": "has information about any transaction or proposed transaction in respect of any property belonging to any terrorist or terrorist entity",
+     "from": "sso_tsfa2002_extracts.txt"
+    },
+    {
+     "quote": "Payments may not be lawful in certain circumstances, for example, if a ransom payment is made to a sanctioned entity",
+     "from": "cri_ransomware_guidance_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-ransom-02",
+   "pre": "Hackers demand money from a food importer. It asks whether to pay. Its cyber policy",
+   "a": "covers ransom payments, up to a limit",
+   "b": "excludes ransom payments",
+   "post": ". Does that change your first advice about paying?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Insurance decides who bears the cost. It does not decide whether paying is lawful or wise.",
+     "right": true
+    },
+    {
+     "text": "A cyber policy moves the legal risk of any payment to the insurer, whether or not it reimburses ransoms.",
+     "right": false,
+     "why_not": "The payer's own criminal liability is not something an insurer can take over."
+    },
+    {
+     "text": "Paying any ransom is a crime in Singapore, so nothing in a policy can make a difference.",
+     "right": false,
+     "why_not": "There is no general ban on paying. Some payments are unlawful because of who receives them."
+    }
+   ],
+   "advice_a": "No. Report to the police, notify the insurer under the policy, find out who is asking, and work on recovery without paying.",
+   "advice_b": null,
+   "law": "Payment can be an offence if it will benefit a terrorist entity, and guidance warns that paying a sanctioned entity may be unlawful. The Counter Ransomware Initiative, which Singapore supports, strongly discourages payment and says that insured organisations should follow the policy's reporting terms.",
+   "takeaway": "Cover for a ransom is not permission to pay one.",
+   "note": "No, the first advice is the same. Find out who is asking, because paying can be an offence if you have reasonable grounds to believe that the money will benefit a terrorist entity ({1|Terrorism Financing Act s 4(1)(b)}), and it may also be unlawful to pay a sanctioned entity ({2|guidance para 3}). Whether your insurer would reimburse you changes neither point. Guidance that Singapore supports strongly discourages paying ({3|guidance para 8}). Cover does affect the practical side. Tell the insurer at once, because you should follow the policy's reporting terms ({4|guidance para 7}), and ask for its help with recovery.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Terrorism (Suppression of Financing) Act 2002 s 4(1)(b)",
+     "url": "https://sso.agc.gov.sg/Act/TSFA2002?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "Counter Ransomware Initiative guidance para 3",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Counter Ransomware Initiative guidance para 8",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Counter Ransomware Initiative guidance para 7",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J094",
+    "J085",
+    "J088",
+    "J087",
+    "J083"
+   ],
+   "support": [
+    {
+     "quote": "knowing or having reasonable grounds to believe that, in whole or in part, they will be used by or will benefit any terrorist or terrorist entity",
+     "from": "sso_tsfa2002_extracts.txt"
+    },
+    {
+     "quote": "Payments may not be lawful in certain circumstances, for example, if a ransom payment is made to a sanctioned entity",
+     "from": "cri_ransomware_guidance_2024.txt"
+    },
+    {
+     "quote": "organisations are strongly discouraged from making payment",
+     "from": "cri_ransomware_guidance_2024.txt"
+    },
+    {
+     "quote": "they should comply with the reporting provisions of the insurance policy",
+     "from": "cri_ransomware_guidance_2024.txt"
+    },
+    {
+     "quote": "Singapore strongly discourages the payment of ransoms to ransomware actors",
+     "from": "mddi_ransom_reply_2025.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-ransom-04",
+   "pre": "A client asks its accountant to arrange the purchase of a large sum in cryptocurrency by tonight. The client says that the money is",
+   "a": "to pay a ransom to hackers",
+   "b": "to hold as an investment",
+   "post": ". Nothing else about the request is unusual.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Money meant for criminals may be property connected with crime, which a professional must report on suspecting it.",
+     "right": true
+    },
+    {
+     "text": "Cryptocurrency bought as an investment is exempt from reporting, while a purchase for any other use is not.",
+     "right": false,
+     "why_not": "There is no such exemption. The duty depends on knowledge or suspicion of a link with crime."
+    },
+    {
+     "text": "Arranging cryptocurrency for a ransom is banned outright, even after a report, unlike buying it to invest.",
+     "right": false,
+     "why_not": "There is no outright ban. The duty is to report the suspicion, and some payments are unlawful because of who receives them."
+    }
+   ],
+   "advice_a": "Do not arrange it. File a suspicious transaction report as soon as you reasonably can. Get urgent advice on telling the police immediately and on what you may say to the client.",
+   "advice_b": "No report is needed on these facts. Do your usual client checks, keep a note, and stay alert to changes.",
+   "law": "CDSA s 45(1) requires a person who knows or has reasonable grounds to suspect, from their work, that property is intended to be used in connection with criminal conduct to report it to a Suspicious Transaction Reporting Officer as soon as reasonably practicable. Criminal Procedure Code s 424 requires extortion to be reported immediately.",
+   "takeaway": "Helping a client to pay a ransom can create reporting duties of your own.",
+   "note": "Stop and report if the money is for hackers. If your work gives you reasonable grounds to suspect that property is intended to be used in connection with criminal conduct, you must report it as soon as reasonably practicable ({1|CDSA s 45(1)}). We found no Singapore decision that applies this to money for a ransom, so the point is not settled. Reporting is the safer course. You may also have your own duty to tell the police about the extortion immediately ({2|Criminal Procedure Code s 424}), so get advice today. A plain investment doesn't by itself raise these issues.",
+   "position": "cautious",
+   "open_note": "We found no Singapore decision on whether money that a victim plans to pay as a ransom is property 'intended to be used in connection with' criminal conduct under CDSA s 45(1).",
+   "cites": [
+    {
+     "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 (CDSA) s 45(1)",
+     "url": "https://sso.agc.gov.sg/Act/CDTOSCCBA1992?ProvIds=pr45-#pr45-",
+     "kind": "act"
+    },
+    {
+     "label": "Criminal Procedure Code 2010 s 424",
+     "url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=pr424-#pr424-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J097",
+    "J099",
+    "J098"
+   ],
+   "support": [
+    {
+     "quote": "to a Suspicious Transaction Reporting Officer as soon as is reasonably practicable after it comes to the person",
+     "from": "cdsa_scams.txt"
+    },
+    {
+     "quote": "immediately give information to the officer in charge of the nearest police station or to a police officer",
+     "from": "cpc_2010_extracts.txt"
+    },
+    {
+     "quote": "any act which may constitute drug dealing or criminal conduct (as the case may be) and the information or matter on which the knowledge or suspicion is based",
+     "from": "cdsa_scams.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-ransom-05",
+   "pre": "Ransomware locks a metal workshop's order and stock files. Its last full backup was kept on a separate drive. Tests show that the backup is",
+   "a": "clean, and can be restored in two days",
+   "b": "locked as well, and no other copy exists",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A clean backup lets the workshop recover without dealing with the criminals for a key.",
+     "right": true
+    },
+    {
+     "text": "A clean backup removes the need to report anything to the police, because no loss has been suffered.",
+     "right": false,
+     "why_not": "The extortion must still be reported. Recovery does not undo the crime."
+    },
+    {
+     "text": "A victim with no backup may lawfully pay a ransom, while one with a clean backup commits an offence by paying.",
+     "right": false,
+     "why_not": "Whether paying is lawful does not turn on backups. The Government strongly discourages it in every case."
+    }
+   ],
+   "advice_a": "Report to the police immediately. Make sure that the ransomware is gone, scan the backup again, and restore. You have no need of the criminals' key.",
+   "advice_b": "Report to the police immediately. Keep a copy of the locked files, ask the police and specialists whether a key already exists, and rebuild from paper and suppliers' records.",
+   "law": "CSA's ransomware checklist says to confirm that the ransomware is removed, scan backups before restoring, and keep locked files if no decryption tool exists yet. Under Criminal Procedure Code s 424 extortion must be reported to the police immediately, unless there is a reasonable excuse. MDDI has said that paying does not guarantee recovery.",
+   "takeaway": "Test your backups before the day you need them.",
+   "note": "If the backup is clean, restore it and leave the criminals alone. First make sure that the ransomware is gone, and scan the backup again ({1|CSA checklist, Steps 11 and 13}). If the backup is locked too, don't assume that paying is the only way back, because payment does not guarantee it ({2|MDDI, November 2025}). A key may already exist, so ask the police and specialists. If there is none, keep a copy of the locked files, since one may appear later ({3|CSA checklist, Step 14}). In both cases you must report the extortion to the police immediately ({4|Criminal Procedure Code s 424}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CSA Ransomware Response Checklist, Steps 11 and 13",
+     "url": "https://isomer-user-content.by.gov.sg/36/31599eb6-80ca-44b4-8ed5-8cd3cce83afd/Ransomware-Response-Checklist.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MDDI reply on ransom payments, 5 November 2025",
+     "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-reports-pf-ramsomware-incidents-by-singapore-based--companies-and-legislation-on-ban-of-ransom-payments/",
+     "kind": "other"
+    },
+    {
+     "label": "CSA Ransomware Response Checklist, Step 14",
+     "url": "https://isomer-user-content.by.gov.sg/36/31599eb6-80ca-44b4-8ed5-8cd3cce83afd/Ransomware-Response-Checklist.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Criminal Procedure Code 2010 s 424",
+     "url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=pr424-#pr424-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J076",
+    "J132",
+    "J077",
+    "J099",
+    "J089"
+   ],
+   "support": [
+    {
+     "quote": "Scan backups for malware to ensure that the backup has not been infected with ransomware",
+     "from": "csa_ransomware_checklist.txt"
+    },
+    {
+     "quote": "Payment does not guarantee restoration of access to affected systems and data or prevent stolen data from being published",
+     "from": "mddi_ransom_reply_2025.txt"
+    },
+    {
+     "quote": "If a decryption tool is not available, make a backup of the important files that have been encrypted and regularly check",
+     "from": "csa_ransomware_checklist.txt"
+    },
+    {
+     "quote": "immediately give information to the officer in charge of the nearest police station or to a police officer",
+     "from": "cpc_2010_extracts.txt"
+    },
+    {
+     "quote": "Take time to consider the technical situation, including availability of back-ups, alternative sources for decryption keys",
+     "from": "cri_ransomware_guidance_2024.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-ransom-06",
+   "pre": "A Singapore distributor is considering paying a ransom. Checks under Singapore law raise no concern about the group. The distributor's shares are held by",
+   "a": "a company in the United States, which would approve the payment",
+   "b": "two brothers in Singapore, with no United States links",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "United States sanctions can reach the American parent, even if nobody knew who the group really was.",
+     "right": true
+    },
+    {
+     "text": "United States law treats an American parent as the victim of the attack, so only it may decide to pay.",
+     "right": false,
+     "why_not": "The Singapore company is the victim. The concern is a payment that breaches United States sanctions."
+    },
+    {
+     "text": "United States law forbids American companies to own any foreign company that has ever paid a ransom.",
+     "right": false,
+     "why_not": "There is no such rule. The concern is a payment that breaches sanctions."
+    }
+   ],
+   "advice_a": "Stop until United States counsel has advised on sanctions and on the parent's part in the decision.",
+   "advice_b": "Confirm that no United States bank, insurer, adviser or staff member would be involved. The Singapore rules and the advice against paying still apply.",
+   "law": "The United States Treasury's OFAC says that it may impose civil penalties for sanctions violations on a strict liability basis, and that a non-US person's transaction which causes a US person to violate certain sanctions is prohibited. United States advice is needed. Singapore's Government strongly discourages payment.",
+   "takeaway": "Look at who owns you, as well as who is asking for the money.",
+   "note": "Take United States advice before you go further if an American parent would approve the payment. The US sanctions office says that it may impose penalties on a strict liability basis, so not knowing who the group was may be no answer ({1|OFAC advisory, 2021}). With Singapore owners and no other American link, that risk falls away for the most part, but check for American banks, insurers and advisers in the chain. Clearing that check doesn't make payment a good idea. The Singapore Government strongly discourages it ({2|MDDI, November 2025}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "OFAC ransomware advisory, 21 September 2021",
+     "url": "https://ofac.treasury.gov/media/912981/download?inline#page=4",
+     "kind": "other"
+    },
+    {
+     "label": "MDDI reply on ransom payments, 5 November 2025",
+     "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-reports-pf-ramsomware-incidents-by-singapore-based--companies-and-legislation-on-ban-of-ransom-payments/",
+     "kind": "other"
+    }
+   ],
+   "records": [
+    "J125",
+    "J083",
+    "J142"
+   ],
+   "support": [
+    {
+     "quote": "OFAC may impose civil penalties for sanctions violations based on strict liability",
+     "from": "ofac_ransomware_advisory_2021.txt"
+    },
+    {
+     "quote": "Singapore strongly discourages the payment of ransoms to ransomware actors",
+     "from": "mddi_ransom_reply_2025.txt"
+    },
+    {
+     "quote": "including a transaction by a non-U.S. person that causes a U.S. person to violate any IEEPA-based sanctions prohibitions, is also prohibited",
+     "from": "ofac_ransomware_advisory_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-ransom-07",
+   "pre": "Criminals have locked an events company's systems and stolen staff records. They say that they will publish everything unless they are paid within",
+   "a": "24 hours",
+   "b": "10 days",
+   "post": ". Does the length of the deadline change what the company should do first?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The first steps are the same, and a short deadline is a tactic meant to stop the company from thinking.",
+     "right": true
+    },
+    {
+     "text": "The company must first negotiate, to learn what was taken, however much time it has been given.",
+     "right": false,
+     "why_not": "Nothing requires the company to negotiate. The police must be told immediately."
+    },
+    {
+     "text": "The police must finish their inquiry before the company may do anything, however long that takes.",
+     "right": false,
+     "why_not": "The company must report immediately, and it should go on protecting its systems and assessing the breach."
+    }
+   ],
+   "advice_a": "No. Report to the police immediately, tell the insurer, protect the evidence, and work out what was taken before you discuss money.",
+   "advice_b": null,
+   "law": "Criminal Procedure Code s 424 requires extortion to be reported to the police immediately, unless there is a reasonable excuse. The Counter Ransomware Initiative's guidance says that criminals use pressure to force quick decisions, and that slowing down to review the options could lead to a better outcome. It is not binding.",
+   "takeaway": "The criminals' clock is not your clock.",
+   "note": "No. A tight deadline is there to frighten you into paying. Report to the police immediately, as the law requires for extortion ({1|Criminal Procedure Code s 424}), and tell your insurer. Then find out what was taken and what you can restore. International guidance says that criminals know how to push organisations into quick decisions, and that slowing down to review the options could lead to a better outcome ({2|guidance para 5}). Your legal deadlines still run from your own discovery and assessment, whatever the criminals say, so start assessing the stolen staff records today ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Criminal Procedure Code 2010 s 424",
+     "url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=pr424-#pr424-",
+     "kind": "act"
+    },
+    {
+     "label": "Counter Ransomware Initiative guidance para 5",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J099",
+    "J086",
+    "J007",
+    "J136"
+   ],
+   "support": [
+    {
+     "quote": "immediately give information to the officer in charge of the nearest police station or to a police officer",
+     "from": "cpc_2010_extracts.txt"
+    },
+    {
+     "quote": "But slowing down to review the options available could improve decision-making and lead to a better outcome",
+     "from": "cri_ransomware_guidance_2024.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Reporting incidents to the authorities at the earliest opportunity can support victims",
+     "from": "cri_ransomware_guidance_2024.txt"
+    }
+   ]
+  },
+  {
+   "from": "incident-police-01"
+  },
+  {
+   "from": "incident-police-02"
+  },
+  {
+   "id": "response-ransom-03",
+   "pre": "After a theft of 2,000 customers' records, a tour company paid the hackers against advice. The hackers",
+   "a": "then sent a video that seems to show the files being deleted",
+   "b": "have since been silent",
+   "post": ". Can the company tell its customers that their data has been destroyed?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The company has no reliable way to check a criminal's claim, whether or not there is a video.",
+     "right": true
+    },
+    {
+     "text": "Only the police may tell the customers what happened to data once a ransom has been paid.",
+     "right": false,
+     "why_not": "Paying does not move that task to the police. The company must deal with its customers."
+    },
+    {
+     "text": "Saying anything about the hackers' conduct would amount to admitting that the payment itself was unlawful.",
+     "right": false,
+     "why_not": "A factual statement does not have that effect. The real problem is that the claim may be false."
+    }
+   ],
+   "advice_a": "No. Tell customers that their data was taken and may still be misused, and what they can do to protect themselves.",
+   "advice_b": null,
+   "law": "The Counter Ransomware Initiative's guidance says that victims should not trust a promise to delete stolen data and are unlikely to be able to confirm it. Individuals who are likely to suffer significant harm must still be notified under PDPA s 26D(2). MDDI has said that payment does not prevent publication.",
+   "takeaway": "Never repeat a criminal's promise to your customers.",
+   "note": "No, don't say that. You have only the word of the people who stole the data. Guidance that Singapore supports says that victims should not trust a promise to delete ({1|guidance para 15}) and are unlikely to have any means of confirming it ({2|guidance para 22}). A video shows one copy being deleted, at most, and the Government has said that payment does not prevent stolen data from being published ({3|MDDI, November 2025}). If your customers are likely to suffer significant harm, you must notify them ({4}). Tell them to act as if their data is still in the wrong hands.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Counter Ransomware Initiative guidance para 15",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=4",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Counter Ransomware Initiative guidance para 22",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MDDI reply on ransom payments, 5 November 2025",
+     "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-reports-pf-ramsomware-incidents-by-singapore-based--companies-and-legislation-on-ban-of-ransom-payments/",
+     "kind": "other"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J090",
+    "J091",
+    "J132",
+    "J010"
+   ],
+   "support": [
+    {
+     "quote": "victims should not trust a promise to delete the stolen data once a ransom is paid",
+     "from": "cri_ransomware_guidance_2024.txt"
+    },
+    {
+     "quote": "you will be unlikely to have any means of confirming whether the malicious actors have, in fact, deleted stolen data",
+     "from": "cri_ransomware_guidance_2024.txt"
+    },
+    {
+     "quote": "Payment does not guarantee restoration of access to affected systems and data or prevent stolen data from being published",
+     "from": "mddi_ransom_reply_2025.txt"
+    },
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual affected by a notifiable data breach mentioned in section 26B(1)(a)",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "from": "incident-enough-02"
+  }
+ ]
+}

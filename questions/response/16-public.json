@@ -1,0 +1,254 @@
+{
+ "topic": "public",
+ "title": "Markets, insurers, clients and media",
+ "blurb": "What to say, to whom, and what your contracts and the exchange require.",
+ "questions": [
+  {
+   "id": "response-public-01",
+   "pre": "A customer threatens to sue an online pharmacy over leaked prescriptions. The pharmacy's director writes to her: 'We left the database open. We are sorry, and we offer $3,000.' The letter was sent",
+   "a": "after both sides agreed that settlement letters would not be used in court",
+   "b": "before anything had been agreed about settlement letters",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An admission made on agreed terms that it will not be used in evidence is kept out of a civil case.",
+     "right": true
+    },
+    {
+     "text": "An agreement of that kind makes the letter confidential, so the PDPC may never ask the pharmacy for it.",
+     "right": false,
+     "why_not": "The agreement keeps it out of the civil case. It does not limit what the PDPC may ask for."
+    },
+    {
+     "text": "An admission made before any such agreement is conclusive, so the pharmacy has already lost the case.",
+     "right": false,
+     "why_not": "An admission is not conclusive proof. The pharmacy could still try to explain it."
+    }
+   ],
+   "advice_a": "The letter should stay out of her civil case. Keep proof of the agreement, and mark every settlement letter in the same way.",
+   "advice_b": "You can argue that it was a genuine attempt to settle, but do not count on keeping it out. Tell your insurer today, and agree terms before you write again.",
+   "law": "Under Evidence Act s 18(1), statements by a party or its authorised agent are admissions, and s 21 allows them to be proved against it. Section 23(1) excludes an admission in a civil case if made on an express condition, or an agreement can be inferred, that evidence of it will not be given.",
+   "takeaway": "Agree the terms for settlement letters before you write one.",
+   "note": "What was agreed before the letter went out matters. The director's words 'we left the database open' are an admission by the company ({1}), and it can be proved against you in her claim ({2}). If you had both agreed that settlement letters would not be used in court, the law keeps it out of a civil case ({3}). If nothing was agreed, the court may still infer an agreement from the circumstances, but don't rely on that. Be kind to customers, and say sorry for their worry. Leave the causes out until your lawyers have settled the terms.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Evidence Act 1893 s 18(1)",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Evidence Act 1893 s 21",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Evidence Act 1893 s 23(1)",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr23-#pr23-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J110",
+    "J111",
+    "J112",
+    "J143",
+    "J113"
+   ],
+   "support": [
+    {
+     "quote": "Statements made by a party to the proceeding or by an agent to any such party whom the court regards under the circumstances of the case as expressly or impliedly authorised by him or her to make them are admissions",
+     "from": "sso_ea1893_extracts.txt"
+    },
+    {
+     "quote": "Admissions are relevant and may be proved as against the person who makes them",
+     "from": "sso_ea1893_extracts.txt"
+    },
+    {
+     "quote": "upon an express condition that evidence of it is not to be given",
+     "from": "sso_ea1893_extracts.txt"
+    },
+    {
+     "quote": "upon circumstances from which the court can infer that the parties agreed together that evidence of it should not be given",
+     "from": "sso_ea1893_extracts.txt"
+    },
+    {
+     "quote": "Admissions are not conclusive proof of the matters admitted",
+     "from": "sso_ea1893_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-public-02",
+   "pre": "A clothing chain is drafting a public statement on the first day of a breach. Investigators have not yet found the cause. The draft says that the chain is sorry",
+   "a": "for the worry that this has caused customers",
+   "b": "that it failed to update its server",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An apology for worry admits no facts, but a stated failure can be proved against the chain later.",
+     "right": true
+    },
+    {
+     "text": "A failure stated in public is treated by the courts as conclusive proof that the company was at fault.",
+     "right": false,
+     "why_not": "An admission is not conclusive. It can still be proved against the company, which is reason enough for care."
+    },
+    {
+     "text": "An apology for a named failure is safer, because it shows the PDPC that the chain has nothing to hide.",
+     "right": false,
+     "why_not": "It may turn out to be wrong, and it can be used against the chain in a claim."
+    }
+   ],
+   "advice_a": "Send it. Add what is known, what is being done and what customers can do now.",
+   "advice_b": "Take that sentence out for now. Say what is known and being done, and speak about causes once they are established.",
+   "law": "Under Evidence Act ss 18(1) and 21, a statement by a party or its authorised agent may be an admission and may be proved against it. Under s 31 an admission is not conclusive proof, but the company would have to explain why it was wrong.",
+   "takeaway": "Say sorry early. Say why it happened only when you know.",
+   "note": "You can and should say sorry for the worry. That is honest on the first day and does not state why the breach happened. 'We failed to update our server' is different. It is a statement of fact by the company, which can be an admission ({1}) and can be proved against you ({2}). An admission isn't conclusive ({3}), but you would have to explain why you said it, and your investigators may yet find another cause. Tell customers what is known and what they can do now, and explain the cause once it is established.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Evidence Act 1893 s 18(1)",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Evidence Act 1893 s 21",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Evidence Act 1893 s 31",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr31-#pr31-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J110",
+    "J111",
+    "J113"
+   ],
+   "support": [
+    {
+     "quote": "Statements made by a party to the proceeding or by an agent to any such party whom the court regards under the circumstances of the case as expressly or impliedly authorised by him or her to make them are admissions",
+     "from": "sso_ea1893_extracts.txt"
+    },
+    {
+     "quote": "Admissions are relevant and may be proved as against the person who makes them",
+     "from": "sso_ea1893_extracts.txt"
+    },
+    {
+     "quote": "Admissions are not conclusive proof of the matters admitted",
+     "from": "sso_ea1893_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-public-03",
+   "pre": "At a press conference about a stolen database, a speaker says for the company that passwords 'were stored without any protection'. That is true. The company had authorised the statement. The speaker is",
+   "a": "the company's chief executive",
+   "b": "a consultant from its public relations agency",
+   "post": ". Could a customer use those words in a claim against it?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Words spoken for the company by someone it authorised count as its own, whatever that person's job is.",
+     "right": true
+    },
+    {
+     "text": "Words spoken to journalists are always hearsay, so a court would ignore them whoever had spoken.",
+     "right": false,
+     "why_not": "An admission by a party or its authorised agent may be proved against that party."
+    },
+    {
+     "text": "Words bind a company only if its board has approved them by resolution, whoever then speaks them.",
+     "right": false,
+     "why_not": "No resolution is needed. The Act asks whether the person was expressly or impliedly authorised to speak."
+    }
+   ],
+   "advice_a": "Yes. Have a lawyer check every script, use one spokesperson, and keep statements about causes for later.",
+   "advice_b": null,
+   "law": "Evidence Act s 18(1) treats a statement by an agent whom the court regards as expressly or impliedly authorised to make it as an admission by the party. Under s 21 admissions may be proved against the person who makes them. Under s 31 they are not conclusive.",
+   "takeaway": "Your spokesperson's words are your words.",
+   "note": "Yes, whoever spoke. A statement by an agent whom you authorised to make it counts as your own admission ({1}), and it can be proved against you ({2}). An outside consultant reading an approved script is in the same position as your chief executive. The statement is not conclusive ({3}), but here it is also true, so it will be hard to answer. That does not mean hiding the facts from the PDPC or your customers. It means deciding with your lawyers who speaks, what is known for certain, and when to talk about causes.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Evidence Act 1893 s 18(1)",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr18-#pr18-",
+     "kind": "act"
+    },
+    {
+     "label": "Evidence Act 1893 s 21",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr21-#pr21-",
+     "kind": "act"
+    },
+    {
+     "label": "Evidence Act 1893 s 31",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr31-#pr31-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J110",
+    "J111",
+    "J113"
+   ],
+   "support": [
+    {
+     "quote": "Statements made by a party to the proceeding or by an agent to any such party whom the court regards under the circumstances of the case as expressly or impliedly authorised by him or her to make them are admissions",
+     "from": "sso_ea1893_extracts.txt"
+    },
+    {
+     "quote": "Admissions are relevant and may be proved as against the person who makes them",
+     "from": "sso_ea1893_extracts.txt"
+    },
+    {
+     "quote": "Admissions are not conclusive proof of the matters admitted",
+     "from": "sso_ea1893_extracts.txt"
+    }
+   ]
+  },
+  {
+   "from": "incident-listed-01"
+  },
+  {
+   "from": "incident-listed-02"
+  },
+  {
+   "from": "incident-listed-03"
+  },
+  {
+   "from": "incident-listed-04"
+  },
+  {
+   "from": "incident-listed-05"
+  },
+  {
+   "from": "incident-listed-06"
+  },
+  {
+   "from": "incident-contracts-01"
+  },
+  {
+   "from": "incident-contracts-02"
+  },
+  {
+   "from": "incident-contracts-03"
+  },
+  {
+   "from": "incident-contracts-04"
+  },
+  {
+   "from": "incident-contracts-05"
+  },
+  {
+   "from": "incident-contracts-06"
+  }
+ ]
+}

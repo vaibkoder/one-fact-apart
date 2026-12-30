@@ -52,6 +52,7 @@ Conventions for particular subjects:
 - For trade marks, the Trade Marks Act 1998, its rules, the Companies Act and judgments bind ("must", "has held"). IPOS decisions are decisions of a tribunal: write "the IPOS tribunal", never "the court". Foreign judgments are persuasive only and are not cited alone. The .sg dispute policy binds holders of .sg addresses by contract. Use invented brands; a real mark appears only in the name of a decided case.
 - For patents, the Act, the Rules and judgments bind ('must', 'has held'). IPOS's Examination Guidelines, AI guidance and web pages say how IPOS sees the law ('IPOS says') and do not bind a court. The WIPO paper and the IPOS news page are used only for facts. Foreign cases are persuasive only.
 - For IP licensing and open source, the Copyright Act 2021, Patents Act 1994, Trade Marks Act 1998, the other Acts cited and Singapore judgments bind ("must"). A licence text binds only as a licence: say "the AGPL requires" or "under section 13 of the AGPL", never "the law requires". Name the version of the licence. The Developer Certificate of Origin, contributor forms, GitHub's terms and project rules are practice or contract. The Open Source Initiative, the Free Software Foundation and the Apache Software Foundation give views: say whose. CCCS's guidelines are CCCS's view. Foreign decisions on open source licences are persuasive at most. Say "we found no Singapore decision" where that is the position.
+- For cyber incidents and data breaches, the PDPA and its regulations, the Penal Code, the Criminal Procedure Code, the Terrorism (Suppression of Financing) Act, the CDSA, the Evidence Act, the Employment Act, the Companies Act and the Limitation Act bind ("must"). CSA's checklists and playbooks, MAS's guidelines and the PDPC's guides say what is advised or expected ("should"). The Counter Ransomware Initiative's guidance is not binding: say so. MDDI's replies state policy, never law. Say that Singapore has no general ban on ransom payments and that the Government strongly discourages them. Mention United States sanctions only as a reason to take United States advice. Keep the content defensive: never describe how an attack is carried out.
 
 ## One JSON file per topic: questions/<subject>/<nn>-<topic>.json
 { "topic": "transfers", "title": "Overseas transfers", "blurb": "one short sentence on what this round sharpens",
@@ -72,6 +73,8 @@ Conventions for particular subjects:
     "records": ["S107", "M49"],
     "support": [ {"quote": "verbatim passage of 40 to 300 characters from a stored source text or a knowledge base record", "from": "regulations_current.txt"} ]
   } ] }
+
+`{"from": "incident-clocks-01"}` in place of a question uses that question from another subject. Nothing else goes in that entry. The original is the only text.
 
 Limits: `pre`+longest version+`post` 25 to 60 words. `a` and `b` 1 to 14 words each, grammatical in place, similar length.
 `advice_*` up to 45 words, starts with what to do. `law` up to 55 words. `takeaway` up to 20 words. Each reason up to 24 words.

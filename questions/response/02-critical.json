@@ -1,0 +1,146 @@
+{
+ "topic": "critical",
+ "title": "Systems CSA has designated",
+ "blurb": "What owners of critical information infrastructure must do, and what CSA can order.",
+ "questions": [
+  {
+   "from": "cyber-designate-01"
+  },
+  {
+   "from": "cyber-designate-02"
+  },
+  {
+   "from": "cyber-designate-03"
+  },
+  {
+   "from": "cyber-designate-05"
+  },
+  {
+   "from": "cyber-designate-06"
+  },
+  {
+   "from": "cyber-designate-07"
+  },
+  {
+   "from": "dia-cyber-06"
+  },
+  {
+   "from": "cyber-owners-01"
+  },
+  {
+   "from": "cyber-owners-02"
+  },
+  {
+   "from": "cyber-owners-03"
+  },
+  {
+   "from": "cyber-owners-04"
+  },
+  {
+   "from": "cyber-owners-05"
+  },
+  {
+   "from": "cyber-owners-06"
+  },
+  {
+   "id": "response-critical-01",
+   "pre": "A power company owns critical information infrastructure. Its board asks when the company must hold CSA's Cyber Trust mark at the top tier. The company was first designated as an owner in",
+   "a": "March 2019",
+   "b": "September 2026",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Code gives new owners 24 months from designation, while existing owners share one date set by CSA.",
+     "right": true
+    },
+    {
+     "text": "An owner designated in 2019 keeps to the earlier Code, while the 2026 Code covers only new owners.",
+     "right": false,
+     "why_not": "The 2026 Code replaced the earlier version, and it has a date for existing owners."
+    },
+    {
+     "text": "An owner designated in 2026 is excused from the mark, because its systems were checked on designation.",
+     "right": false,
+     "why_not": "New owners need the mark too. They have 24 months to get it."
+    }
+   ],
+   "advice_a": "By 31 December 2027. Start now, because the mark has to cover how the whole business manages cybersecurity.",
+   "advice_b": "By September 2028, which is 24 months after designation. Start now, and tell the board that the mark must then be kept valid.",
+   "law": "Clause 3.3.1 of the CII Code of Practice 2026 requires owners to hold the Cyber Trust mark at Tier 5 or its equivalent. New owners have 24 months from designation. For existing owners the Code's compliance date is 31 December 2027. Owners must comply with the Code under Cybersecurity Act s 35A(6).",
+   "takeaway": "For the Cyber Trust mark, your deadline depends on when you were designated.",
+   "note": "Look up the date on which you were first designated. If it was in 2019, you are an existing owner and must hold the mark by 31 December 2027 ({1|CII Code, Compliance Timeline}). If it was in September 2026, you have 24 months from designation ({2|cl 3.3.1}), which takes you to September 2028. The mark has to be at Tier 5, the top level, or its equivalent. This is an obligation, because the Act says that owners must comply with the Code ({3}). Start early in either case, since the mark covers more than the critical system itself.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CII Code of Practice 2026, Compliance Timeline",
+     "url": "https://isomer-user-content.by.gov.sg/36/8b555ddb-16ab-486c-9fda-e12197a4e320/Cybersecurity%20Code%20of%20Practice%20(2026).pdf#page=3",
+     "kind": "other"
+    },
+    {
+     "label": "CII Code of Practice 2026 cl 3.3.1",
+     "url": "https://isomer-user-content.by.gov.sg/36/8b555ddb-16ab-486c-9fda-e12197a4e320/Cybersecurity%20Code%20of%20Practice%20(2026).pdf#page=20",
+     "kind": "other"
+    },
+    {
+     "label": "Cybersecurity Act 2018 s 35A(6)",
+     "url": "https://sso.agc.gov.sg/Act/CA2018?ProvIds=pr35A-#pr35A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J150",
+    "J148",
+    "J152",
+    "J149",
+    "J151",
+    "J068"
+   ],
+   "support": [
+    {
+     "quote": "the Compliance Dates as set forth herein apply only to existing CIIOs",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "within 24 months of its designation as an owner of CII systems and ensure that its certification remain valid",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "must comply with the codes of practice and standards of performance that apply to the person",
+     "from": "cybersecurity_act_2018.txt"
+    },
+    {
+     "quote": "For existing CIIO, the CIIO shall be certified with Cyber Trust Mark Advocate (Tier 5) or its equivalent by the date stipulated by CSA",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "o Cyber Trust Mark Certification 3.3.1 – 3.3.3",
+     "from": "ccop_2026.txt"
+    },
+    {
+     "quote": "CIIOs will be given a two-year grace period (by end 2027) to obtain a CTM Level 5, the highest tier of the certification, for the non-CII systems under its control",
+     "from": "csa_press_release_2026_03_02.txt"
+    }
+   ]
+  },
+  {
+   "from": "dia-cyber-04"
+  },
+  {
+   "from": "dia-cyber-09"
+  },
+  {
+   "from": "dia-status-03"
+  },
+  {
+   "from": "cyber-powers-01"
+  },
+  {
+   "from": "cyber-powers-02"
+  },
+  {
+   "from": "cyber-powers-03"
+  }
+ ]
+}

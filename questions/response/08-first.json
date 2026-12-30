@@ -1,0 +1,271 @@
+{
+ "topic": "first",
+ "title": "The first hours",
+ "blurb": "Stop the attack, keep the evidence and work out when you knew.",
+ "questions": [
+  {
+   "id": "response-first-01",
+   "pre": "Ransomware is spreading from one server at a design firm. Someone suggests pulling the power plug. The IT manager",
+   "a": "can still cut the server off from the network",
+   "b": "cannot cut the server off from the network",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Powering down loses evidence held in memory, so CSA treats it as the last option for containment.",
+     "right": true
+    },
+    {
+     "text": "Powering down does no harm once a server is off the network, because nothing more can then be lost.",
+     "right": false,
+     "why_not": "What is held in memory is lost whenever the power is cut, connected or not."
+    },
+    {
+     "text": "Powering down a server is allowed by the PDPA only if there is no other way to isolate it.",
+     "right": false,
+     "why_not": "The PDPA says nothing about switching servers off. This order of steps comes from CSA's guidance."
+    }
+   ],
+   "advice_a": "Disconnect the server from every network now, and leave it switched on. Photograph the ransom note, and record the time of each step.",
+   "advice_b": "Switch the server off to stop the spread. Record why, who decided and when, and photograph the screen first.",
+   "law": "CSA's ransomware checklist says to disconnect infected devices immediately. Powering down is a last resort where disconnecting is not possible, because it loses evidence held in volatile memory. This is guidance, not a legal duty.",
+   "takeaway": "Unplug the network first. Unplug the power only if you must.",
+   "note": "Cut the network connection, not the power, if you still can. CSA's checklist says to disconnect infected devices immediately, which stops the ransomware from spreading ({1|CSA checklist, Step 5}). Switching the server off is a last resort, because evidence held in its memory is lost ({2|CSA checklist, Step 6}). If you can't disconnect it, stopping the spread comes first, so switch it off. In both cases photograph the ransom note, write down the time of every step, and note who decided. Your investigators, your insurer and the PDPC may all ask.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CSA Ransomware Response Checklist, Step 5",
+     "url": "https://isomer-user-content.by.gov.sg/36/31599eb6-80ca-44b4-8ed5-8cd3cce83afd/Ransomware-Response-Checklist.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CSA Ransomware Response Checklist, Step 6",
+     "url": "https://isomer-user-content.by.gov.sg/36/31599eb6-80ca-44b4-8ed5-8cd3cce83afd/Ransomware-Response-Checklist.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J072",
+    "J071"
+   ],
+   "support": [
+    {
+     "quote": "This will isolate the infected device(s) and disrupt the ransomware",
+     "from": "csa_ransomware_checklist.txt"
+    },
+    {
+     "quote": "as a last resort as doing so will prevent you from retaining ransomware infection artifacts and evidence stored in volatile memory",
+     "from": "csa_ransomware_checklist.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-first-02",
+   "pre": "A supplier offers to wipe a hacked server and rebuild it tonight, so that an online grocer can trade tomorrow. The attack is contained. A forensic copy of the server",
+   "a": "has been made and stored safely",
+   "b": "has not been made",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Wiping the server destroys the best record of what happened unless a proper copy has been kept.",
+     "right": true
+    },
+    {
+     "text": "Making a forensic copy completes the grocer's duty to assess the breach, so the server is then free.",
+     "right": false,
+     "why_not": "The assessment still has to be done. The copy only preserves what it needs."
+    },
+    {
+     "text": "Wiping a hacked server is an offence under the PDPA unless a forensic copy has been made first.",
+     "right": false,
+     "why_not": "The PDPA has no such offence. The advice to copy first comes from CSA and the PDPC."
+    }
+   ],
+   "advice_a": "Go ahead with the rebuild. Check first that the copy opens, note who holds it, and make sure the flaw is closed.",
+   "advice_b": "Hold the rebuild until a forensic copy and the logs have been taken. Ask for a clean spare server so that trading can resume.",
+   "law": "CSA's ransomware checklist says to create forensic copies and retain evidence before cleaning devices. The PDPC's guide says that organisations may wish to obtain copies and logs for investigation, resolution and legal proceedings. The organisation must assess the breach and document how it did so.",
+   "takeaway": "Copy first, then clean.",
+   "note": "Don't let anyone wipe the server until you have a forensic copy. You will need it to work out what was taken, and you must assess the breach reasonably and expeditiously ({1}). The PDPC's guide mentions copies and logs for investigations and legal proceedings ({2|PDPC breach guide}), and CSA's checklist also tells you to make copies ({3|CSA checklist, Step 7}). If the copy is safely stored, go ahead tonight, once the flaw is closed. If not, ask the supplier for a clean spare server, so that you can trade while the copy is made.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, Contain section",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=15",
+     "kind": "guidelines"
+    },
+    {
+     "label": "CSA Ransomware Response Checklist, Step 7",
+     "url": "https://isomer-user-content.by.gov.sg/36/31599eb6-80ca-44b4-8ed5-8cd3cce83afd/Ransomware-Response-Checklist.pdf#page=4",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J007",
+    "J032",
+    "J073",
+    "J074"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Organisations may also wish to obtain forensic copies and logs of the affected IT systems for follow-up investigations, incident resolution and legal proceedings purposes",
+     "from": "pdpc_breach_guide_2021.txt"
+    },
+    {
+     "quote": "Create forensic copies of affected devices for further analysis",
+     "from": "csa_ransomware_checklist.txt"
+    },
+    {
+     "quote": "Ensure all evidence is retained for either prosecution and/or post-incident activities",
+     "from": "csa_ransomware_checklist.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-first-03",
+   "pre": "Attackers are still inside a freight company's email system. The crisis team is keeping a running record of decisions and times. It is kept",
+   "a": "in a notebook and on phones outside the company's systems",
+   "b": "in a shared file on the company's own network",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Attackers inside the network may read, change or lock a record that is kept there.",
+     "right": true
+    },
+    {
+     "text": "The PDPC accepts only handwritten records of an incident, because electronic ones can be edited afterwards.",
+     "right": false,
+     "why_not": "The PDPC does not insist on paper. The issue is that this network is compromised."
+    },
+    {
+     "text": "A record on the company's network automatically becomes public once the breach has been notified.",
+     "right": false,
+     "why_not": "Notifying a breach does not publish the company's internal files."
+    }
+   ],
+   "advice_a": "Carry on. Photograph the pages each day, name one person to keep the record, and leave opinions about blame out of it.",
+   "advice_b": "Move the record off the network now, to paper or a system the attackers cannot reach. Name one person to keep it.",
+   "law": "The Counter Ransomware Initiative's guidance says that it is sensible to record decisions offline or on systems not affected by the incident. The PDPC's guidelines say that all steps taken in assessing a breach must be documented. Neither is legislation.",
+   "takeaway": "Do not keep your battle plan where the attacker can read it.",
+   "note": "Move the record off the network if that is where you keep it. While attackers are inside, they may be able to read your plans or lock the file. International ransomware guidance suggests recording decisions offline or on systems that the incident hasn't touched ({1|guidance para 16}). A notebook and separate phones are fine. Keep the record carefully, because the PDPC's guidelines say that you must document every step you take in assessing the breach ({2|Key Concepts para 20.5}). Write down what was decided, by whom, when and why, and leave out guesses about who is to blame.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Counter Ransomware Initiative guidance para 16",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=5",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.5",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=130",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J092",
+    "J020"
+   ],
+   "support": [
+    {
+     "quote": "it is sensible to record decision-making offline, or on systems that are not impacted by the incident",
+     "from": "cri_ransomware_guidance_2024.txt"
+    },
+    {
+     "quote": "the organisation must document all steps taken in assessing the data breach",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-first-04",
+   "pre": "A tuition centre learns that a list of its students can be opened by anyone on the internet. A manager clicks the link and sees real students' names. The warning came from",
+   "a": "the centre's own monitoring software",
+   "b": "an anonymous email from a stranger",
+   "post": ". Must the centre start assessing the breach?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The centre now has good reason to believe that data is exposed, and the source of the warning is irrelevant.",
+     "right": true
+    },
+    {
+     "text": "Anything on the open internet is publicly available, so the PDPA does not apply whoever gives the warning.",
+     "right": false,
+     "why_not": "Data exposed by mistake does not fall outside the duty to assess a breach."
+    },
+    {
+     "text": "Every warning must be reported to the PDPC within three days, whether or not it turns out to be true.",
+     "right": false,
+     "why_not": "The three days run from an assessment that the breach is notifiable, not from a warning."
+    }
+   ],
+   "advice_a": "Yes. Take the list offline, save the logs and the message, and start the assessment today. Write down when the manager opened the link.",
+   "advice_b": null,
+   "law": "PDPA s 26C(2) requires an assessment, done reasonably and expeditiously, once the organisation has reason to believe that a breach has occurred. The PDPC's guidelines say that credible grounds may come from the organisation itself, the public or its data intermediary.",
+   "takeaway": "A stranger's warning can start your duty to assess, so check it at once.",
+   "note": "Yes, start today. You must assess a breach once you have reason to believe that it has happened ({1}), and your manager has seen the list open. The PDPC's guidelines say that credible grounds can come from your own discovery, a member of the public or your data intermediary ({2}). An anonymous email is easy to dismiss as a scam, but here you checked it and it was right. Take the list offline and save the logs and the message. Record when the manager opened the link, since the PDPC may ask when you knew.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.2",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=130",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J007",
+    "J017"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "whether through self-discovery, alert from the public or notification by its data intermediary",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "from": "incident-clocks-04"
+  },
+  {
+   "from": "cyber-owners-08"
+  },
+  {
+   "from": "health-incidents-02"
+  },
+  {
+   "from": "ai-status-06"
+  },
+  {
+   "from": "ai-deploy-06"
+  },
+  {
+   "from": "pdpa-breach-05"
+  },
+  {
+   "from": "pdpa-breach-06"
+  }
+ ]
+}

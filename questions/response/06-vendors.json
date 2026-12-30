@@ -1,0 +1,342 @@
+{
+ "topic": "vendors",
+ "title": "Vendors and testers",
+ "blurb": "Who answers for the vendor, what the contract should say, and whom you may hire to test.",
+ "questions": [
+  {
+   "from": "pdpa-vendors-04"
+  },
+  {
+   "id": "response-vendors-01",
+   "pre": "Hackers reach a hotel's guest records through a flaw that its IT contractor never patched. The hotel paid the contractor to look after its servers. The contract",
+   "a": "made patching a task, with work logs that the hotel checked",
+   "b": "said only 'monthly maintenance', and the hotel checked nothing",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPC looks for security tasks written into the contract and some real check that they are being done.",
+     "right": true
+    },
+    {
+     "text": "A contractor that agrees in writing to patch becomes the only party with a duty to protect the data.",
+     "right": false,
+     "why_not": "The hotel keeps its own duty. The written task and the checks help to show that it met that duty."
+    },
+    {
+     "text": "Checking a contractor's work makes the hotel jointly liable with the contractor for any patch that was missed.",
+     "right": false,
+     "why_not": "Checking helps the hotel. The PDPC criticises organisations that do not check."
+    }
+   ],
+   "advice_a": "You have a good answer on the missed patch. Send the PDPC the contract and the logs, and expect questions about any well-publicised flaw.",
+   "advice_b": "Expect a finding against you on the missed patch. Write security tasks into the contract now, and start checking the work.",
+   "law": "PDPA s 24 stays with the organisation. The PDPC expects security work to be stated clearly in writing as the vendor's job, with reasonable oversight. Written patching duties and maintenance logs sufficed in Law Society. A general maintenance contract without oversight did not in CH Offshore.",
+   "takeaway": "Write the security task into the contract, then check that it is done.",
+   "note": "Your contract and your checks will decide how this looks. The duty to protect the data stays with you ({1}). The PDPC accepted one organisation's position on a missed patch because patching was a written task of its vendor, and maintenance logs let it follow the work ({2|Law Society at [18] to [20]}). It went against another that had only a monthly maintenance contract and failed to exercise reasonable oversight ({3|CH Offshore at [15]}). If yours says only 'monthly maintenance', change it now. Even with good terms, a well-publicised flaw may call for more from you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Law Society [2023] SGPDPC 4 at [18] to [20]",
+     "url": "https://www.pdpc.gov.sg/assets/8a95ed91-4663-4a5f-ab45-4d08d306262d#page=7",
+     "kind": "case"
+    },
+    {
+     "label": "CH Offshore [2024] SGPDPC 2 at [15]",
+     "url": "https://www.pdpc.gov.sg/assets/521c18ef-6ae7-49ac-841f-1349f587ea1c#page=11",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J001",
+    "J051",
+    "J050",
+    "J049",
+    "J140"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "patching of the VPN System had been a specific obligation explicitly outsourced by the Organisation to the Vendor via contract",
+     "from": "pdpc_law_society_2023_sgpdpc_4.txt"
+    },
+    {
+     "quote": "the Organisation failed to exercise reasonable oversight to ensure that its IT vendor did its part",
+     "from": "pdpc_ch_offshore_2024_sgpdpc_2.txt"
+    },
+    {
+     "quote": "organisations that rely on vendors to conduct security reviews must be able to show that they had stipulated such reviews as a job specification of the vendor",
+     "from": "pdpc_ch_offshore_2024_sgpdpc_2.txt"
+    },
+    {
+     "quote": "must follow through with procedures to check that the outsourced provider is delivering the services",
+     "from": "pdpc_law_society_2023_sgpdpc_4.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-vendors-05"
+  },
+  {
+   "id": "response-vendors-02",
+   "pre": "A payroll processor finds good reason to believe that a client's staff records were copied by an intruder. Its contract with the client says that incidents must be reported",
+   "a": "within 24 hours",
+   "b": "within 14 days after its investigation ends",
+   "post": ". It asks whether it must tell the client today.",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The Act itself requires prompt notice once there is reason to believe, and a contract is no excuse for delay.",
+     "right": true
+    },
+    {
+     "text": "A processor must notify the PDPC first, and it may tell its client only after that has been done.",
+     "right": false,
+     "why_not": "The processor's duty is to tell its client. The client then deals with the PDPC."
+    },
+    {
+     "text": "A processor may wait until it has assessed whether the breach is notifiable, whatever the contract may say.",
+     "right": false,
+     "why_not": "That assessment is for the client. The processor's duty starts with reason to believe."
+    }
+   ],
+   "advice_a": "Tell the client today, in writing, with what you know so far. Send updates as your investigation goes on.",
+   "advice_b": null,
+   "law": "Under PDPA s 26C(3)(a) a data intermediary with reason to believe that a breach has occurred must notify its client without undue delay. Section 4(6)(a) says that performing a contract is no excuse for contravening the Act, so a longer contractual period does not postpone the duty.",
+   "takeaway": "A generous contract does not give a processor more time.",
+   "note": "Tell your client today, even if you know little. You must notify it without undue delay once you have reason to believe that a breach has occurred ({1}). A clause that lets you wait until 14 days after your investigation does not help, because performing a contract is no excuse for contravening the Act ({2}). The 24 hour clause points the same way and is also a promise you must keep. You do not have to decide whether the breach is notifiable. That is the client's job ({3}), and it cannot start until it hears from you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(3)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 4(6)(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr4-#pr4-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.8",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=131",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J008",
+    "J126",
+    "J139",
+    "J022"
+   ],
+   "support": [
+    {
+     "quote": "the data intermediary must, without undue delay, notify that other organisation of the occurrence of the data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the performance of a contractual obligation is not an excuse for contravening this Act",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "The organisation that engaged the data intermediary remains responsible for doing so",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "without undue delay from the time it has credible grounds to believe that the data breach has occurred",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-vendors-08"
+  },
+  {
+   "id": "response-vendors-03",
+   "pre": "A charity's donor records are stolen through its network, which an IT contractor helps to run. The charity wants to tell the PDPC that the contractor shares the duty to protect the data. The contractor",
+   "a": "stores and updates the donor records for the charity",
+   "b": "maintains the network but never handles the records",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The Act puts the protection duty on a contractor only if it processes personal data for the charity.",
+     "right": true
+    },
+    {
+     "text": "The Act puts the protection duty on a contractor for running the network, but not for handling records.",
+     "right": false,
+     "why_not": "It is the other way round. Processing the data on the charity's behalf brings the duty."
+    },
+    {
+     "text": "The Act moves the whole protection duty to a contractor once it starts updating the records.",
+     "right": false,
+     "why_not": "The charity keeps its own duty for data processed on its behalf. Both owe it."
+    }
+   ],
+   "advice_a": "Say that both of you owe the duty for this data. Set out what each of you did, because yours continues alongside the contractor's.",
+   "advice_b": "Do not say so. Answer to the PDPC for the protection of the records yourself, and look to the contract for any claim against the contractor.",
+   "law": "PDPA s 24 applies to personal data in an organisation's possession or control, and a data intermediary owes it for data that it processes. In Law Society the PDPC found that an IT support vendor which did not access or process the data was not an intermediary, so the organisation alone bore the duty.",
+   "takeaway": "An IT contractor that never touches the data may owe nothing under s 24.",
+   "note": "Look at what the contractor does with the donor records. If it stores and updates them for you, it processes personal data on your behalf and must protect it, as you must ({1}). If it only maintains the network, the duty may be yours alone. The PDPC decided that an IT support vendor which did not access or process the data was not a data intermediary ({2|Law Society at [3]}), so the organisation alone bore the duty ({3|Law Society at [10]}). In that case your route against the contractor is the contract.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Law Society [2023] SGPDPC 4 at [3]",
+     "url": "https://www.pdpc.gov.sg/assets/8a95ed91-4663-4a5f-ab45-4d08d306262d#page=3",
+     "kind": "case"
+    },
+    {
+     "label": "Law Society [2023] SGPDPC 4 at [10]",
+     "url": "https://www.pdpc.gov.sg/assets/8a95ed91-4663-4a5f-ab45-4d08d306262d#page=5",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J001",
+    "J052",
+    "J053",
+    "J137"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "data intermediary as it did not access or process the personal data of the Members in the course of carrying out its IT support services",
+     "from": "pdpc_law_society_2023_sgpdpc_4.txt"
+    },
+    {
+     "quote": "the Protection Obligation in this case was borne solely by the Organisation",
+     "from": "pdpc_law_society_2023_sgpdpc_4.txt"
+    },
+    {
+     "quote": "An organisation has the same obligation under this Act in respect of personal data processed on its behalf and for its purposes by a data intermediary",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-scope-08"
+  },
+  {
+   "from": "outsourcing-contract-04"
+  },
+  {
+   "id": "response-vendors-04",
+   "pre": "A retailer is about to store customer records with a cloud provider. On what happens after a security breach, the provider's draft contract promises",
+   "a": "access logs and a written incident report",
+   "b": "'reasonable assistance' and nothing more specific",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The retailer must assess a breach itself, and it needs the provider's facts and records to do that quickly.",
+     "right": true
+    },
+    {
+     "text": "The PDPA makes a cloud contract void unless it gives the customer a right to see the logs.",
+     "right": false,
+     "why_not": "No such rule exists. The point is practical, and the guidelines recommend clear procedures."
+    },
+    {
+     "text": "A provider that promises a written report takes over the retailer's duty to notify the PDPC of a breach.",
+     "right": false,
+     "why_not": "The retailer remains responsible for assessing and notifying. The report only helps it to do so."
+    }
+   ],
+   "advice_a": "Accept the clause, and add a time limit and a named contact. Test once a year that the logs can really be obtained.",
+   "advice_b": "Do not sign yet. Ask for prompt notice, access logs, a written incident report and help with containment, each with a time limit.",
+   "law": "After a breach the organisation must assess it reasonably and expeditiously under PDPA s 26C(2). The PDPC's guidelines say that, as good practice, service agreements should set clear breach procedures, which may cover communication, confirmation, containment and remediation. They do not prescribe particular wording.",
+   "takeaway": "Agree what the provider will hand over before you need it.",
+   "note": "Settle this before you sign. After a breach you must work out quickly whether it is notifiable ({1}), and most of the facts will sit with the provider. The PDPC's guidelines recommend, as good practice, that service agreements set clear procedures for this ({2|Key Concepts para 20.9}), including how incidents are communicated and confirmed and who contains them ({3|footnote 58}). A promise of logs and a written report gives you something to rely on. 'Reasonable assistance' invites an argument on the worst day, so ask for specific documents and time limits.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.9",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=131",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.9, footnote 58",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=132",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J007",
+    "J023",
+    "J024",
+    "J139"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "organisations should establish clear procedures for complying with the DBN Obligation when entering into service agreements",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The contractual clauses may include requirements around the communication of data incidents, processes for confirming a data breach, and responsibility for containing and remediating a data breach",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The organisation that engaged the data intermediary remains responsible for doing so",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "from": "outsourcing-secrecy-01"
+  },
+  {
+   "from": "mastech-guidelines-05"
+  },
+  {
+   "from": "cyber-licence-01"
+  },
+  {
+   "from": "cyber-licence-03"
+  },
+  {
+   "from": "cyber-licence-05"
+  },
+  {
+   "from": "cyber-licence-10"
+  },
+  {
+   "from": "cyber-testing-01"
+  },
+  {
+   "from": "cyber-testing-02"
+  },
+  {
+   "from": "cyber-testing-07"
+  }
+ ]
+}

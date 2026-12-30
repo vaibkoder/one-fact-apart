@@ -1,0 +1,447 @@
+{
+ "topic": "causes",
+ "title": "Common causes",
+ "blurb": "Misdirected emails, phished mailboxes, open storage, insiders and stolen passwords.",
+ "questions": [
+  {
+   "id": "response-causes-01",
+   "pre": "Every month a sports club emails its 5,000 members about coming events. Until now nothing has gone wrong. The club worker sends the email",
+   "a": "through a mailing system that holds the list",
+   "b": "from a draft with the member list attached, which he deletes before sending",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A routine that relies on someone remembering to delete a file will sooner or later send that file out.",
+     "right": true
+    },
+    {
+     "text": "A mass email to members needs each member's fresh consent every month unless a mailing system is used.",
+     "right": false,
+     "why_not": "Consent is a different subject. The risk here is that the list goes out by accident."
+    },
+    {
+     "text": "A mailing system passes the duty to protect the list to the software company that supplies the system.",
+     "right": false,
+     "why_not": "The club keeps its own duty. The system simply removes a step where people make mistakes."
+    }
+   ],
+   "advice_a": "Carry on. Put the steps in writing, check the settings from time to time, and limit who can export the list.",
+   "advice_b": "Stop doing it this way now. Move to a mailing system or mail merge, and write the process down.",
+   "law": "PDPA s 24 requires reasonable security arrangements. In SAFRA the PDPC said that a similar manual practice created risks of human error, that verbal instructions were insufficient, and that a regular mass email needs a documented process and consideration of automation tools.",
+   "takeaway": "Do not build a monthly task around remembering to delete a file.",
+   "note": "Change the routine if the list is attached to the draft. One forgotten click sends 5,000 people's details to everyone. The PDPC found a breach of the duty to protect data ({1}) in a case like this, and said that manual processes of that kind give rise to risks of human error ({2|SAFRA at [9]}). It added that a regular mass email needs a documented process, and that automation should be considered ({3|SAFRA at [11]}). A mailing system that holds the list takes the risky step away. Even then, write the steps down, because spoken instructions are easily forgotten.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "SAFRA [2019] SGPDPC 45 at [9]",
+     "url": "https://www.pdpc.gov.sg/assets/ae6bc88f-6177-4796-84f4-e1679b9fa298#page=4",
+     "kind": "case"
+    },
+    {
+     "label": "SAFRA [2019] SGPDPC 45 at [11]",
+     "url": "https://www.pdpc.gov.sg/assets/ae6bc88f-6177-4796-84f4-e1679b9fa298#page=5",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J001",
+    "J063",
+    "J062",
+    "J064"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Manual processes such as this give rise to risks of human",
+     "from": "pdpc_safra_2019_sgpdpc_45.txt"
+    },
+    {
+     "quote": "the Organisation should have a properly documented process and consider the use of process automation tools",
+     "from": "pdpc_safra_2019_sgpdpc_45.txt"
+    },
+    {
+     "quote": "verbal instructions are insufficient as employees would be unable to refer to them in the course of their duties",
+     "from": "pdpc_safra_2019_sgpdpc_45.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-causes-02",
+   "pre": "A phished password lets an attacker into a charity's mailbox, which holds emails from 20,000 people. Before being shut out, the attacker uses it to send",
+   "a": "90 fake emails",
+   "b": "9,000 fake emails",
+   "post": ". Should the charity assess the breach on the basis of all 20,000 people?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Everyone whose address sat in the mailbox was exposed to the attacker, whether or not they got a fake email.",
+     "right": true
+    },
+    {
+     "text": "Only people who reply to a fake email count as affected, so the charity must wait for the replies.",
+     "right": false,
+     "why_not": "Exposure of their data is what matters. They need not have been deceived."
+    },
+    {
+     "text": "Sending fake emails is an offence, so the PDPC leaves the matter to the police and counts nobody.",
+     "right": false,
+     "why_not": "The crime and the data breach are separate. The charity still has to assess the breach."
+    }
+   ],
+   "advice_a": "Yes. Assess and report on all 20,000. Warn first the people who were sent fake emails.",
+   "advice_b": null,
+   "law": "PDPA s 26A(a) covers unauthorised access as well as use. In Consumers' Association of Singapore the PDPC looked at the number of email addresses in the mailbox that were exposed to harvesting, 22,542, a much larger number than the phishing emails sent.",
+   "takeaway": "Count the people in the mailbox, not the emails sent from it.",
+   "note": "Yes, start from all 20,000. Unauthorised access is a data breach by itself ({1}), and the attacker could have copied every address in the mailbox. In a similar case the PDPC noted that a phished account exposed up to 22,542 email addresses to harvesting ({2|Consumers' Association at [14]}). More than 500 people are affected, so the PDPC must be told ({3}). The number of fake emails sent matters for a different reason. The people who received one are at immediate risk, so warn them today, whether there are 90 or 9,000 of them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26A(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26A-#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Consumers' Association of Singapore [2024] SGPDPC 4 at [14]",
+     "url": "https://www.pdpc.gov.sg/assets/d4ecd37a-eab6-4645-abb9-67e080b39a60#page=6",
+     "kind": "case"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "J003",
+    "J058",
+    "J131",
+    "J057"
+   ],
+   "support": [
+    {
+     "quote": "the unauthorised access, collection, use, disclosure, copying, modification or disposal of personal data; or",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "exposed up to 22,542 email addresses to harvesting by the threat actor",
+     "from": "pdpc_case_consumers_association.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "able to harvest email addresses of the Organisation",
+     "from": "pdpc_case_consumers_association.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-causes-03",
+   "pre": "A shipping agent finds that a criminal used a stolen password to read an account manager's mailbox. IT has reset the password. A check of the mailbox settings",
+   "a": "finds a rule sending copies of new mail to an outside address",
+   "b": "finds no forwarding rules or other changes",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A forwarding rule keeps leaking mail after the password is changed, and it widens the breach.",
+     "right": true
+    },
+    {
+     "text": "A forwarding rule proves that an employee took part, so the matter is no longer a data breach.",
+     "right": false,
+     "why_not": "Criminals create these rules too. A leak of personal data is a breach either way."
+    },
+    {
+     "text": "A forwarding rule is harmless once the password is reset, but the law requires it to be reported.",
+     "right": false,
+     "why_not": "The rule can go on working after a reset, so it should be removed. No law asks for a report of the rule itself."
+    }
+   ],
+   "advice_a": "Copy the rule as evidence, then delete it. Check every other mailbox, and assess all the mail that was forwarded.",
+   "advice_b": "Keep a record of the check. Go on to assess what the criminal could read while the password worked.",
+   "law": "CSA's email compromise playbook advises extracting all forwarding rules, checking for unauthorised ones and deleting them. An organisation must assess the breach under PDPA s 26C(2). In Farrer Park Hospital two mailboxes forwarded all incoming email to an outsider.",
+   "takeaway": "After a mailbox is hacked, check where its mail is going.",
+   "note": "Resetting the password is only the first step. If there is a rule sending mail to an outside address, copy it for your records and then delete it, as CSA advises ({1|CSA playbook, Scenario 3}). Until then, new mail may keep leaking. Your assessment ({2}) must also cover every email that was forwarded. In one PDPC case, two mailboxes sent all their incoming email to an outsider ({3|Farrer Park Hospital at [7]}). If the check finds no such rule, record that, and assess what the criminal could read before the reset.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CSA Business Email Compromise Playbook, Scenario 3",
+     "url": "https://isomer-user-content.by.gov.sg/36/a5ddb9e8-d337-4c41-8abb-1197e7c89c97/Playbook-for-Business-Email-Compromise.pdf#page=8",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "Farrer Park Hospital [2022] SGPDPC 6 at [7]",
+     "url": "https://www.pdpc.gov.sg/assets/685c6f15-4fd9-49be-88e4-b86975ce7974#page=6",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J081",
+    "J007",
+    "J061",
+    "J082"
+   ],
+   "support": [
+    {
+     "quote": "Extract all email forwarding rules and check for any unauthorised rules created, such as auto forwarding rule(s)",
+     "from": "csa_bec_playbook.txt"
+    },
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the Email Accounts had been configured to automatically forward all incoming emails to the Third Party",
+     "from": "pdpc_farrer_park.txt"
+    },
+    {
+     "quote": "Delete any unauthorised forwarding rules created in the victim",
+     "from": "csa_bec_playbook.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-causes-04",
+   "pre": "A chain of physiotherapy clinics gives its marketing team web-based email protected only by a password. Every day the team receives",
+   "a": "customers' descriptions of their injuries and treatment",
+   "b": "general questions about prices and opening hours",
+   "post": ". It asks whether that log-in is good enough.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The more sensitive the data that regularly passes through a mailbox, the stronger its protection should be.",
+     "right": true
+    },
+    {
+     "text": "Marketing staff may not handle health information, so the only answer is to give the work to clinic staff.",
+     "right": false,
+     "why_not": "The PDPA does not say who may handle it. The mailbox needs protection that fits its contents."
+    },
+    {
+     "text": "The PDPA names health information as the one kind of data that needs multi-factor authentication.",
+     "right": false,
+     "why_not": "The Act has no such rule. The PDPC looks at sensitivity, volume and risk."
+    }
+   ],
+   "advice_a": "No. Add multi-factor authentication, or move these enquiries to a secure web form, and clear old health details out of the mailbox.",
+   "advice_b": "It may be, with a strong password policy. Keep health details out of the mailbox, and review this if its use changes.",
+   "law": "PDPA s 24 requires reasonable security for the data held. In Farrer Park Hospital the PDPC said that stronger controls were needed for a marketing team's web-mail that received medical information daily, and gave multi-factor authentication as an example. It accepted that not every web-mail account needs enhanced controls.",
+   "takeaway": "Protect a mailbox according to what arrives in it.",
+   "note": "If injury details arrive every day, a password alone is probably not enough. You must protect data with security that is reasonable for what it is ({1}). In a case about a hospital's marketing team, the PDPC pointed out that the team received sensitive data daily ({2|Farrer Park Hospital at [17]}), and said that multi-factor authentication was one of the stronger controls it could have used ({3|Farrer Park Hospital at [18]}). It also accepted that not every web-mail account may need enhanced controls ({4|Farrer Park Hospital at [19]}). If you receive only general questions about prices, a strong password policy may be enough, so check that this stays so.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Farrer Park Hospital [2022] SGPDPC 6 at [17]",
+     "url": "https://www.pdpc.gov.sg/assets/685c6f15-4fd9-49be-88e4-b86975ce7974#page=11",
+     "kind": "case"
+    },
+    {
+     "label": "Farrer Park Hospital [2022] SGPDPC 6 at [18]",
+     "url": "https://www.pdpc.gov.sg/assets/685c6f15-4fd9-49be-88e4-b86975ce7974#page=12",
+     "kind": "case"
+    },
+    {
+     "label": "Farrer Park Hospital [2022] SGPDPC 6 at [19]",
+     "url": "https://www.pdpc.gov.sg/assets/685c6f15-4fd9-49be-88e4-b86975ce7974#page=12",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J001",
+    "J059",
+    "J060",
+    "J135"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "marketing department routinely (on a daily basis) received and processed sensitive personal data",
+     "from": "pdpc_farrer_park.txt"
+    },
+    {
+     "quote": "Implementing enhanced access controls for the marketing department",
+     "from": "pdpc_farrer_park.txt"
+    },
+    {
+     "quote": "it may not be necessary for organisations to implement enhanced controls to regulate the use of all types of web-mail accounts",
+     "from": "pdpc_farrer_park.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-causes-05",
+   "pre": "An intruder reaches an engineering firm's client files through the remote access account of an employee who left last year. The firm has never reviewed its accounts. It",
+   "a": "forgot to close the account when she left",
+   "b": "closed it when she left, but a system move reopened it by mistake",
+   "post": ". Is the firm open to criticism by the PDPC?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A regular review of accounts would have caught this one, whichever way it came to be open.",
+     "right": true
+    },
+    {
+     "text": "The former employee is responsible for closing her own account, so any criticism would fall on her.",
+     "right": false,
+     "why_not": "Closing accounts is the firm's job. She may not even have known that it was open."
+    },
+    {
+     "text": "The PDPA makes an organisation liable for every intrusion, whatever security measures it had in place.",
+     "right": false,
+     "why_not": "The duty is to make reasonable security arrangements. It is not a guarantee."
+    }
+   ],
+   "advice_a": "Yes. Close the account, review every account now, and repeat the review on a schedule and after each system change.",
+   "advice_b": null,
+   "law": "PDPA s 24 requires reasonable security arrangements. In KLP LLP a former employee's account had been deactivated when she left, but was inadvertently reactivated. The PDPC said that organisations should review their accounts as part of a periodic security review, and found that the failure to do so led to this.",
+   "takeaway": "Closing an account once is not enough. Check that it stays closed.",
+   "note": "Yes, in both cases. If nobody closed the account, the gap is obvious. If you closed it and a system move opened it again, you did the first part well, but you have never reviewed your accounts. The PDPC dealt with a firm in that position. It said that deactivating accounts when staff leave is one step, and that organisations should also review their accounts as part of a periodic security review ({1|KLP LLP at [10]}). That is part of the reasonable security you must have ({2}). Review every account now, and again after each system change.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "KLP LLP [2025] SGPDPCS 3 at [10]",
+     "url": "https://www.pdpc.gov.sg/assets/688e3527-cd46-41a3-b800-ee7039097045.pdf#page=5",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J047",
+    "J001",
+    "J048"
+   ],
+   "support": [
+    {
+     "quote": "While account deactivation had been part of staff off-boarding, as part of a periodic security review, organisations should review their accounts",
+     "from": "pdpc_klp_2025_sgpdpcs_3.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "failure to do so resulted in the inadvertent reactivation of a former employee",
+     "from": "pdpc_klp_2025_sgpdpcs_3.txt"
+    }
+   ]
+  },
+  {
+   "from": "cyber-authority-01"
+  },
+  {
+   "from": "cyber-authority-02"
+  },
+  {
+   "from": "cyber-authority-03"
+  },
+  {
+   "from": "cyber-authority-05"
+  },
+  {
+   "from": "cyber-authority-07"
+  },
+  {
+   "from": "cyber-authority-08"
+  },
+  {
+   "from": "confidence-takers-04"
+  },
+  {
+   "from": "confidence-leavers-06"
+  },
+  {
+   "from": "confidence-disclosure-03"
+  },
+  {
+   "from": "confidence-disclosure-04"
+  },
+  {
+   "from": "scams-recovery-01"
+  },
+  {
+   "id": "response-causes-06",
+   "pre": "A contractor's finance team gets an email asking it to pay a regular supplier's next invoice into a new bank account. The invoice looks right. The email came from",
+   "a": "the supplier's usual address",
+   "b": "a new address with the supplier's name in it",
+   "post": ". Should the team call the supplier before paying?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "A genuine address proves little, because the supplier's own mailbox may be in a criminal's hands.",
+     "right": true
+    },
+    {
+     "text": "A bank must refund any payment made to a changed account, so a call mainly helps the bank.",
+     "right": false,
+     "why_not": "Nothing here gives the contractor a right to a refund. The call protects the contractor."
+    },
+    {
+     "text": "The PDPA bans changes of bank details by email, so the team has to call before it acts on one.",
+     "right": false,
+     "why_not": "The PDPA has no such rule. The advice comes from good practice against fraud."
+    }
+   ],
+   "advice_a": "Yes. Call a number you already hold, not one in the email. Do not pay until someone you know at the supplier confirms the change.",
+   "advice_b": null,
+   "law": "CSA's email compromise playbook advises a secondary confirmation, by a different medium, for changes of supplier bank account and invoice payments. It explains that this avoids talking to the criminal if the email account has been compromised. This is guidance, not a legal duty.",
+   "takeaway": "Confirm new bank details by phone, on a number you already have.",
+   "note": "Yes, call first, even if the address is the usual one. CSA advises confirming any change of a supplier's bank account by a different medium, such as a phone call, because the email account itself may have been compromised ({1|CSA playbook, finance requests}). A reply by email could go straight to the criminal. A new address with the supplier's name in it is a clearer warning sign, but the check is the same. Use a number from your own records, not one in the email. Hold the payment until someone you know confirms the change.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CSA Business Email Compromise Playbook, finance requests",
+     "url": "https://isomer-user-content.by.gov.sg/36/a5ddb9e8-d337-4c41-8abb-1197e7c89c97/Playbook-for-Business-Email-Compromise.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J079",
+    "J080"
+   ],
+   "support": [
+    {
+     "quote": "verify the authenticity of finance-related requests, including funds transfer, change of supplier or vendor bank account, and invoice payment",
+     "from": "csa_bec_playbook.txt"
+    },
+    {
+     "quote": "to prevent direct communications with the cybercriminal, in the event the email account has been compromised",
+     "from": "csa_bec_playbook.txt"
+    }
+   ]
+  }
+ ]
+}

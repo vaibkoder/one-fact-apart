@@ -1,0 +1,383 @@
+{
+ "topic": "plan",
+ "title": "Plans, people and directors",
+ "blurb": "Settle who decides, who is told and what is recorded before the bad day.",
+ "questions": [
+  {
+   "id": "response-plan-01",
+   "pre": "An insurance broker's draft breach plan tells its IT team when to alert senior management about a security incident. The trigger is that the incident is",
+   "a": "suspected",
+   "b": "confirmed",
+   "post": ". The broker asks you to approve the draft.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPC has criticised staff who held back an alert because the incident had not yet been confirmed.",
+     "right": true
+    },
+    {
+     "text": "The PDPA fixes three days from first suspicion for telling the PDPC, so management must know at once.",
+     "right": false,
+     "why_not": "The three days run from the assessment that a breach is notifiable, not from suspicion."
+    },
+    {
+     "text": "The PDPA requires every suspected incident to be reported to the PDPC, so management must know of it first.",
+     "right": false,
+     "why_not": "Only notifiable breaches go to the PDPC. Management needs to know early so that it can direct the response."
+    }
+   ],
+   "advice_a": "Approve the trigger. Add how alerts are graded, who is called, and how quickly.",
+   "advice_b": "Change the trigger to 'suspected'. Say how alerts are graded, who is called, and how quickly.",
+   "law": "PDPA s 24 requires reasonable security arrangements. The PDPC's guide says that a plan should cover suspected and confirmed breaches. In SingHealth and IHiS the PDPC criticised escalating only 'confirmed' incidents, and in Rajah & Tann it found a plan inadequate for not saying when alerts go to management.",
+   "takeaway": "Tell management when you suspect, not when you are sure.",
+   "note": "Set the trigger at 'suspected'. The PDPC's guide says a plan should explain both suspected and confirmed breaches ({1|PDPC breach guide}). In the SingHealth case, the PDPC criticised a manager who believed that an incident should go up only once it was confirmed ({2|SingHealth and IHiS at [129]}). Waiting for certainty costs you the hours when an attack can still be contained. A trigger alone is not enough. The PDPC has also found a plan inadequate because it did not tell staff how to assess alerts and when to escalate them ({3|Rajah & Tann at [26]}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, contents of a plan",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=10",
+     "kind": "guidelines"
+    },
+    {
+     "label": "SingHealth and IHiS [2019] SGPDPC 3 at [129]",
+     "url": "https://www.pdpc.gov.sg/assets/01751558-01ce-4fa2-a35c-d0b18accd201#page=47",
+     "kind": "case"
+    },
+    {
+     "label": "Rajah & Tann [2026] SGPDPC 3 at [26]",
+     "url": "https://www.pdpc.gov.sg/assets/0a3cecfc-a61c-4966-a369-d31ae5d066a7.pdf#page=16",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J029",
+    "J045",
+    "J040",
+    "J001",
+    "J046",
+    "J141"
+   ],
+   "support": [
+    {
+     "quote": "A clear explanation of what constitutes a data breach (both suspected and confirmed)",
+     "from": "pdpc_breach_guide_2021.txt"
+    },
+    {
+     "quote": "as he was labouring under the misapprehension that a cybersecurity incident should only be escalated when it is",
+     "from": "pdpc_ihis_2019_sgpdpc_3.txt"
+    },
+    {
+     "quote": "this plan was inadequate, as it did not provide sufficient clarity to members of the IS department on how to assess or manage the alerts",
+     "from": "pdpc_rajah_tann_2026_sgpdpc_3.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "timely incident reporting, in accordance with the relevant IHiS policies and standards on incident reporting, could enable more resources to be deployed",
+     "from": "pdpc_ihis_2019_sgpdpc_3.txt"
+    },
+    {
+     "quote": "When an employee becomes aware of a potential or real data breach, he or she should know how and who to report the data breach to within the organisation",
+     "from": "pdpc_breach_guide_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-plan-02",
+   "pre": "A retailer's breach plan must say who may take its online shop offline during an attack. The draft gives that decision to",
+   "a": "the operations director, with a named deputy",
+   "b": "'senior management, acting together'",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Containment decisions cannot wait for a meeting, so the plan should show exactly who can make them.",
+     "right": true
+    },
+    {
+     "text": "The PDPA says that only a director may take a trading system offline, so the plan must name one.",
+     "right": false,
+     "why_not": "The Act does not say who decides. The organisation chooses, and should write it down."
+    },
+    {
+     "text": "A decision by several managers would waive legal privilege over the advice that the company later receives.",
+     "right": false,
+     "why_not": "Privilege is not the point. The problem is delay and confusion about who decides."
+    }
+   ],
+   "advice_a": "Keep it. Add both people's out-of-hours numbers, and say what they may do without asking anyone else.",
+   "advice_b": "Replace it with one named person and a deputy. Add their out-of-hours numbers and the limits of their authority.",
+   "law": "The PDPC's breach guide says that the command and reporting structure for time-critical decisions should be clear, established and documented, so that the response is not delayed. This is guidance on good practice. The PDPA does not say who must decide.",
+   "takeaway": "Name the person who can pull the plug, and a deputy.",
+   "note": "Put a name in the plan. Attacks often start at night or on a holiday, and 'senior management, acting together' may mean that nobody acts. The PDPC's guide says that the people who will make time-critical decisions on containing a breach should be clearly established and documented ({1|PDPC breach guide}). An operations director with a named deputy meets that aim. Add their out-of-hours numbers and say what they may do alone. The Act leaves the choice of person to you, but it does expect reasonable security arrangements ({2}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, management team",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=11",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J030",
+    "J001"
+   ],
+   "support": [
+    {
+     "quote": "assessing the risks and making time-critical decisions on steps to be taken to contain and manage the data breach should be clearly established and documented",
+     "from": "pdpc_breach_guide_2021.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-plan-03",
+   "pre": "A licensed fund manager will rehearse a ransomware attack, including what it would tell investors, the press and MAS. It has invited",
+   "a": "only its own IT team",
+   "b": "its IT team, senior management, communications staff and main IT supplier",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "MAS expects the people whose part is being tested to take part, and this exercise tests more than technology.",
+     "right": true
+    },
+    {
+     "text": "MAS requires a manager's main IT supplier to lead every exercise, so an exercise without it does not count.",
+     "right": false,
+     "why_not": "The guideline has no such rule. It ties the list of people to the objectives of the exercise."
+    },
+    {
+     "text": "MAS requires a notice to be lodged at least fourteen days before any exercise that involves an outside supplier.",
+     "right": false,
+     "why_not": "The guideline contains no such step. It is about who takes part and what is tested."
+    }
+   ],
+   "advice_a": "Widen the list before you go ahead. Bring in senior management, communications staff and the supplier, since their roles are being tested.",
+   "advice_b": "Go ahead. Record who took part, what failed and who will fix it by when.",
+   "law": "MAS's Technology Risk Management Guidelines say that a financial institution should run regular scenario-based cyber exercises that test response, recovery and communication plans. Depending on the objectives, it should involve senior management, business functions, corporate communications, service providers and technical staff.",
+   "takeaway": "Rehearse with the people who will really have to act.",
+   "note": "Invite the people whose roles you are testing. MAS says that your cyber exercises should check your communication plans as well as response and recovery ({1|TRM Guidelines para 13.3.1}). It also says that you should involve senior management, corporate communications and service providers, depending on what the exercise is for ({2|TRM Guidelines para 13.3.2}). An IT team alone can't rehearse a call to MAS or a statement to investors. If you have already invited the wider group, go ahead and keep a record of what went wrong. These are guidelines, so they tell you what MAS expects.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "MAS Technology Risk Management Guidelines para 13.3.1",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=46",
+     "kind": "guidelines"
+    },
+    {
+     "label": "MAS Technology Risk Management Guidelines para 13.3.2",
+     "url": "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf#page=46",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J067",
+    "J066"
+   ],
+   "support": [
+    {
+     "quote": "regular scenario-based cyber exercises to validate its response and recovery, as well as communication plans against cyber threats",
+     "from": "trm_guidelines_2021.txt"
+    },
+    {
+     "quote": "the FI should involve relevant stakeholders, including senior management, business functions, corporate communications, crisis management team, service providers, and technical staff",
+     "from": "trm_guidelines_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-plan-04",
+   "pre": "A logistics company's director relied on a consultant's report that cyber security was 'broadly sound'. The report also listed two high-risk gaps as still open. Hackers later used one. When she read the report, she",
+   "a": "asked about both gaps and was told that they were closed",
+   "b": "saw the gaps but asked nothing about them",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A director may rely on an expert's report, but must ask questions where the circumstances call for them.",
+     "right": true
+    },
+    {
+     "text": "A director may rely on any expert's report once she has asked its author a question, whatever the answer is.",
+     "right": false,
+     "why_not": "The answer matters. She cannot rely on the report if she knows that doing so is unwarranted."
+    },
+    {
+     "text": "A director who says nothing about a report is taken by law to have agreed with every statement in it.",
+     "right": false,
+     "why_not": "There is no such rule. The section asks whether she made proper inquiry where it was called for."
+    }
+   ],
+   "advice_a": "She has a good basis to rely on the report. Find the emails showing what she asked and what she was told.",
+   "advice_b": "Her reliance is open to attack. Advise her separately on her duties, and collect what she saw and when.",
+   "law": "Companies Act s 157(1) requires reasonable diligence. Section 157C lets a director rely on a competent expert, but only if she acts in good faith, makes proper inquiry where the circumstances call for it, and does not know that reliance is unwarranted.",
+   "takeaway": "An expert's report protects a director who asks the obvious question.",
+   "note": "What she did with the two open gaps matters most. A director must use reasonable diligence ({1}). She may rely on an expert's report, but only if she makes proper inquiry where the circumstances call for it ({2}). Two high-risk gaps marked as open call for a question. If she asked and was told that they were closed, she has a good basis for relying on the report, provided that she acted in good faith and did not know that relying on it was unwarranted. If she asked nothing, she should take separate advice now.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Companies Act 1967 s 157(1)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr157-#pr157-",
+     "kind": "act"
+    },
+    {
+     "label": "Companies Act 1967 s 157C(2)",
+     "url": "https://sso.agc.gov.sg/Act/CoA1967?ProvIds=pr157C-#pr157C-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J120",
+    "J121"
+   ],
+   "support": [
+    {
+     "quote": "A director must at all times act honestly and use reasonable diligence in the discharge of the duties of his or her office",
+     "from": "sso_coa1967_s157.txt"
+    },
+    {
+     "quote": "makes proper inquiry where the need for inquiry is indicated by the circumstances",
+     "from": "sso_coa1967_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-plan-06",
+   "pre": "A small architecture practice holds clients' and staff members' personal data. It asks whether it needs a breach plan of its own. Its computer systems are run by",
+   "a": "an outside IT company",
+   "b": "one employee, who does it part time",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The practice itself must assess a breach and decide whom to tell, whoever looks after its computers.",
+     "right": true
+    },
+    {
+     "text": "The PDPA requires every organisation to file a written breach plan with the PDPC, whatever its size.",
+     "right": false,
+     "why_not": "There is no filing duty. A plan is good practice that helps the practice to meet its duties."
+    },
+    {
+     "text": "The PDPA requires a written breach plan from every organisation that has staff, to protect their records.",
+     "right": false,
+     "why_not": "The Act has no such rule. It asks for reasonable security, and a breach plan is good practice."
+    }
+   ],
+   "advice_a": "Yes. Write a short plan: who is called, who decides, who assesses, and who speaks to the PDPC and to clients.",
+   "advice_b": null,
+   "law": "PDPA s 26C(2) puts the duty to assess a breach on the organisation. The PDPC's guidelines say that it remains responsible even if a data intermediary helps. A breach plan is what the PDPC's guide recommends. The Act does not prescribe one in terms.",
+   "takeaway": "You can outsource the computers, not the decisions.",
+   "note": "Yes, and it can be two pages long. If something goes wrong, you must assess quickly whether the breach is notifiable ({1}). The PDPC's view is that you remain responsible even when a vendor helps you ({2}), so an outside IT company does not remove the need for a plan. Neither does having an employee who handles IT part time. Say who gets the first call, who can shut systems down, who assesses the breach and who speaks to the PDPC. Settle and document who makes the urgent decisions, as the PDPC's guide recommends ({3|PDPC breach guide}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.8",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=131",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, management team",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=11",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J007",
+    "J139",
+    "J030"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "The organisation that engaged the data intermediary remains responsible for doing so",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "assessing the risks and making time-critical decisions on steps to be taken to contain and manage the data breach should be clearly established and documented",
+     "from": "pdpc_breach_guide_2021.txt"
+    }
+   ]
+  },
+  {
+   "from": "mastech-guidelines-06"
+  },
+  {
+   "id": "response-plan-05",
+   "pre": "A clinic group's breach plan says to call a particular forensic firm first. Its cyber policy will pay the costs of",
+   "a": "any forensic firm that the group reasonably chooses",
+   "b": "only forensic firms that the insurer has approved",
+   "post": ", and the insurer has never heard of this one.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The policy sets the terms on which response costs are paid, so the plan has to match it.",
+     "right": true
+    },
+    {
+     "text": "The PDPA lets a forensic firm examine patients' data only if the clinic's insurer covers its work.",
+     "right": false,
+     "why_not": "The Act does not limit who may investigate in this way. The restriction comes from the policy."
+    },
+    {
+     "text": "An insurer that keeps an approved list becomes responsible for the investigation and for telling the PDPC.",
+     "right": false,
+     "why_not": "The clinic group stays responsible. The list only decides whose costs are paid."
+    }
+   ],
+   "advice_a": "Keep the firm in the plan. Add the insurer's hotline and the policy's notice deadline beside its number.",
+   "advice_b": "Change the plan now. Get the firm approved in writing, or name an approved one, before any incident happens.",
+   "law": "Whether response costs are covered is a matter of the policy's terms. The Counter Ransomware Initiative's guidance, which Singapore supports, says that insured organisations should comply with the policy's reporting provisions, and notes that insurers often recommend response firms. That guidance is not binding.",
+   "takeaway": "Match your breach plan to your cyber policy before you need either.",
+   "note": "Read the policy beside the plan. If it pays only for approved firms, calling this one first could leave you with the bill, so ask the insurer to approve it in writing or name another. If it covers any firm you reasonably choose, the plan can stay. In both cases put the insurer's hotline and notice deadline on the same page. International guidance that Singapore supports says that insured organisations should follow the policy's reporting terms, and notes that insurers often recommend response firms ({1}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Counter Ransomware Initiative guidance para 7",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=3",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J087"
+   ],
+   "support": [
+    {
+     "quote": "they should comply with the reporting provisions of the insurance policy",
+     "from": "cri_ransomware_guidance_2024.txt"
+    }
+   ]
+  },
+  {
+   "from": "health-incidents-08"
+  },
+  {
+   "from": "cyber-reach-05"
+  }
+ ]
+}

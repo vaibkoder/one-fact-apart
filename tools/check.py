@@ -2,7 +2,7 @@
 """Checks question files against RULES.md and, where the research packs are present, against their sources.
 Usage: check.py SUBJECT [TOPIC]    SUBJECT is a folder in questions/; TOPIC limits it to the file for that topic"""
 import json, re, sys, glob, os, collections
-import note_rules
+import note_rules, copies
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 st = sys.argv[1] if len(sys.argv) > 1 and os.path.isdir(os.path.join(HERE, "questions", sys.argv[1])) else sys.exit(__doc__)
 only = sys.argv[2] if len(sys.argv) > 2 else None
@@ -34,7 +34,7 @@ walk(kb)
 corpus = {p: norm(open(p, errors="ignore").read()) for p in srcs}
 kbtext = norm(" \n ".join(strings))
 stems = {u.split("#")[0].split("?")[0] for u in urls}
-errors, warns, seen, qs, weak = [], [], set(), [], []
+errors, warns, seen, qs, weak, copied = [], [], set(), [], [], set()
 wc = lambda s: len((s or "").split())
 files = sorted(glob.glob(os.path.join(HERE, "questions", st, f"[0-9]*-{only}.json" if only else "[0-9]*.json")))
 for f in files:
@@ -44,6 +44,12 @@ for f in files:
     for k in ("topic", "title", "blurb", "questions"):
         if not d.get(k): errors.append(f"{name}: missing {k}")
     L = d.get("questions") or []
+    # {"from": id} is a question copied from another subject: its text is checked here as well, its sources only in its own subject. Mend it where the original is
+    for n, q in enumerate(L):
+        if "from" not in q: continue
+        if len(q) > 1: errors.append(f"{name}: a copy has only \"from\": {q['from']}")
+        if q["from"].split("-")[0] == st: errors.append(f"{name}: {q['from']} is already in this subject")
+        L[n] = copies.find(q["from"])[0]; copied.add(q["from"])
     same = sum(1 for q in L if q.get("changes") is False)
     if L and not .35 <= same / len(L) <= .55: warns.append(f"{name}: {same}/{len(L)} stay the same; aim for 40-50%")
     for q in L:
@@ -51,13 +57,14 @@ for f in files:
         qs.append(q)
         if i in seen: E("duplicate id")
         seen.add(i)
-        if not i.startswith(f"{st}-{d.get('topic')}-"): E("id must be <statute>-<topic>-<nn>")
+        if i not in copied and not i.startswith(f"{st}-{d.get('topic')}-"): E("id must be <statute>-<topic>-<nn>")
         for k in ("pre", "a", "b", "advice_a", "law", "takeaway", "cites", "records", "support", "reasons"):
             if not q.get(k): E(f"missing {k}")
         if not isinstance(q.get("changes"), bool): E("changes must be true or false")
         if q.get("changes") and not q.get("advice_b"): E("changes but no advice_b")
         if q.get("changes") is False and q.get("advice_b"): E("stays the same but has advice_b")
         if norm(q.get("a", "")) == norm(q.get("b", "")): E("a and b are identical")
+        own = pack and i not in copied
         n = wc(q.get("pre")) + max(wc(q.get("a")), wc(q.get("b"))) + wc(q.get("post"))
         if not 20 <= n <= 66: E(f"facts are {n} words; limit 25-60")
         for k, m in (("a", 14), ("b", 14), ("advice_a", 48), ("advice_b", 48), ("law", 60), ("takeaway", 22)):
@@ -71,18 +78,18 @@ for f in files:
         if q.get("position") == "cautious" and not q.get("open_note"): E("open point without open_note")
         for c in q.get("cites") or []:
             u = c.get("url", "")
-            if not pack: pass
+            if not own: pass
             elif u.split("#")[0].split("?")[0] not in stems: E(f"url not in the pack: {u}")
             elif u not in urls: W(f"url differs from the pack's exact link: {u[:110]}")
             if c.get("kind") not in ("act", "regulations", "notice", "guidelines", "case", "other"): E("bad cite kind")
         for r in q.get("records") or []:
-            if pack and r not in ids: E(f"no such record {r}")
+            if own and r not in ids: E(f"no such record {r}")
         src = False
         for s in q.get("support") or []:
             t = norm(s.get("quote", ""))
             if len(t) < 35: E("support quote too short"); continue
             hit = [k for k, v in corpus.items() if t in v]
-            if hit or not pack: src = True
+            if hit or not own: src = True
             elif t not in kbtext: E(f"support quote not found anywhere: {s.get('quote','')[:90]}")
         if not src: weak.append(i)
         for m in note_rules.problems(q): E("note: " + m)
@@ -103,6 +110,7 @@ used = {r for q in qs for r in q.get("records") or []}
 for e in errors: print("ERROR", e)
 for w in warns: print("WARN ", w)
 print(f"\n{st}: {len(qs)} questions in {len(files)} topics; {sum(1 for q in qs if q.get('changes') is False)} stay the same; positions {dict(collections.Counter(q.get('position') for q in qs))}")
+if copied: print(f"{len(copied)} of them copied from other subjects")
 print(f"{len(errors)} errors, {len(warns)} warnings")
 if pack:
     print("supported only by a research note, not source text:", " ".join(weak) or "none")

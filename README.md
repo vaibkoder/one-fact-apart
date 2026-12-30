@@ -2,9 +2,9 @@
 
 A game for lawyers learning Singapore's data, technology, intellectual property and financial-sector technology rules, with the related regulations and official guidelines.
 
-**[Play it now](https://vaibkoder.github.io/one-fact-apart/)**: 1419 pairs in twenty subjects.
+**[Play it now](https://vaibkoder.github.io/one-fact-apart/)**: 1478 different pairs in twenty-one subjects.
 
-![Two versions of a client situation, side by side, with the one fact that differs underlined](screenshots/question.png)
+![Two versions of a client situation, side by side, with the one fact that differs highlighted](screenshots/question.png)
 
 > **Important notice**
 >
@@ -16,7 +16,7 @@ A game for lawyers learning Singapore's data, technology, intellectual property 
 >
 > **No affiliation.** This project is not affiliated with or endorsed by the Personal Data Protection Commission, the Infocomm Media Development Authority, the Monetary Authority of Singapore, the Ministry of Health, the Online Safety Commission, the Cyber Security Agency of Singapore, the Intellectual Property Office of Singapore, the Singapore Police Force or any other public body.
 
-You see two client situations that differ by one fact. Say whether your advice changes, then pick the reason. You get what to tell the client in each version, then a short note that puts the advice and the reason together, with links to the sources in line. Pairs you miss come back in later rounds.
+You see two client situations that differ by one fact. Say whether your advice changes, then pick the reason. You get what to tell the client in each version, then a short note that puts the advice and the reason together, with links to the sources in line. Questions you miss come back in later rounds.
 
 Say why (shown in dark mode):
 
@@ -24,11 +24,11 @@ Say why (shown in dark mode):
 
 Then see the answer:
 
-![The answer, with what to tell the client in each version and a short note with its sources](screenshots/answer.png)
+![The answer: the reason picked, the right reason, what to tell the client in each version and a short note with its sources](screenshots/answer.png)
 
-Each pair is worth two points: one for the call, one for the reason. Your score counts your latest attempt at each pair, so it goes up as you learn and down if you slip.
+There is one count: the questions you have right. A question is right when your latest attempt got both the call and the reason. Miss either and it goes on the list to revisit. Green marks what is right and red what is wrong, always with a tick or a cross.
 
-Play it online, or download this repository and open `index.html` in a browser. It works offline and needs nothing installed. Your score and progress stay in that browser. There is a dark mode, and you can drag the bar at the right edge to change the page width (double-click it to reset).
+Play it online, or download this repository and open `index.html` in a browser. It works offline and needs nothing installed. Your progress stays in that browser. There is a dark mode, and you can drag the bar at the right edge to change the page width (double-click it to reset).
 
 ## What the answers are
 
@@ -42,6 +42,7 @@ Play it online, or download this repository and open `index.html` in a browser. 
 | MAS technology risk rules | 62 | 29 December 2026 | The Notices on Technology Risk Management and Cyber Hygiene, and the technology risk and business continuity guidelines |
 | MAS AI risk guidelines | 46 | 29 December 2026 | MAS's October 2026 guidelines, which **take effect in stages from 7 October 2027** |
 | Scam losses and prevention | 47 | 29 December 2026 | The Shared Responsibility Framework, the E-Payments User Protection Guidelines, the Protection from Scams Act 2025, the Online Criminal Harms Act 2023 and claims to recover money |
+| Cyber incidents and data breaches | 339, of which 59 are only here | 29 December 2026 | One incident from start to finish: security, vendors and plans, the first hours, evidence and privilege, ransom demands, who must be told and when, public statements, PDPC investigations and claims. The other 280 pairs come from twelve other subjects |
 | One incident, many reports | 51 | 29 December 2026 | One data or cyber incident across the PDPA, MAS, the Cybersecurity Act, health rules, the GDPR, SGX, insurers, contracts and the police: which deadline starts first and who reports |
 | Cybersecurity and computer misuse | 54 | 29 December 2026 | The Cybersecurity Act 2018 and the Computer Misuse Act 1993: critical systems, CSA's powers, licensing, security testing and authority to access a system |
 | Digital Infrastructure Act | 98 | 29 December 2026 | The Digital Infrastructure Act 2026, **passed but not yet in force**, with the parts of the Cybersecurity Act 2018 that meet it and IMDA's voluntary guidelines |
@@ -55,11 +56,13 @@ Play it online, or download this repository and open `index.html` in a browser. 
 | IP licensing and open source | 74 | 29 December 2026 | Moving a project from one open source licence to another, such as AGPL to MIT with many contributors; using open source in products; and commercial licences |
 | Confidential information | 54 | 29 December 2026 | What is confidential, who must prove what after *I-Admin* [2020] SGCA 32, departing employees, confidentiality agreements, accidental receipt and remedies |
 
+- A question used in two subjects counts once. Answer it in either place and it counts in both.
 - Some of this law has not started. The first page of each subject says what is in force, and what is about to change, on its date.
 - Proposals under consultation are not covered, except to warn that a change may be coming.
 - PDPC decisions show how the regulator applies the Act. They do not bind the courts.
 - The subjects on cross-border transfers, on India, China and Malaysia, and on the EU AI Act cover foreign law only far enough to spot the issue. Where the answer turns on it, the advice is to ask a local lawyer.
 - We found no Singapore decision on an open source licence, and those questions say so where it matters.
+- We found no Singapore decision on whether a forensic report made after a cyber attack is privileged when no claim is in sight, or on whether money meant for a ransom must be reported as a suspicious transaction. Those questions say so.
 - The online safety subject mentions the image-based harms only by legal category, and does not test image-based child abuse.
 - The suggested advice is cautious and the facts are simplified. Where a point is open, the answer says so.
 
@@ -73,6 +76,8 @@ After an edit, check the subject by its folder name and rebuild (Python 3, nothi
     python3 tools/build.py
 
 The research packs behind the questions are not included here. Without them the checker tests the format and the writing rules, but not the links or supporting passages.
+
+A question used in a second subject is listed there as `{"from": "its-id"}`. Edit it in its own subject, and do not rename or delete it.
 
 Once people are playing, add new questions with new ids and do not renumber old ones, because saved progress is kept by id.
 

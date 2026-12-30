@@ -1,0 +1,341 @@
+{
+ "topic": "pdpc",
+ "title": "The PDPC investigates",
+ "blurb": "Requests, undertakings, directions, penalties and what reduces them.",
+ "questions": [
+  {
+   "from": "pdpa-enforcement-01"
+  },
+  {
+   "from": "pdpa-enforcement-02"
+  },
+  {
+   "from": "pdpa-enforcement-03"
+  },
+  {
+   "from": "pdpa-enforcement-04"
+  },
+  {
+   "id": "response-pdpc-03",
+   "pre": "A gym operator gave the PDPC a voluntary undertaking to install multi-factor authentication by 30 June. The supplier is running late, and it will not be ready until August. The operator asks whether it can still treat this as a simple request for more time. Today's date is",
+   "a": "1 June",
+   "b": "15 July",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Before the date passes the PDPC can agree to change the undertaking. Afterwards the operator is already in breach of it.",
+     "right": true
+    },
+    {
+     "text": "Before the date passes the operator may change the undertaking itself, by writing to tell the PDPC.",
+     "right": false,
+     "why_not": "A change needs the PDPC's agreement as well as the operator's."
+    },
+    {
+     "text": "After the date passes the undertaking ends by itself, so the operator may simply start a new one.",
+     "right": false,
+     "why_not": "It does not end by itself. The PDPC may give directions or go back to investigating."
+    }
+   ],
+   "advice_a": "Yes. Ask the PDPC now to agree to vary the date. Explain the delay, and offer temporary protection until the work is done.",
+   "advice_b": "No. Tell the PDPC today that you have broken the undertaking. Take advice, add temporary protection, and prepare for a direction or a full investigation.",
+   "law": "Under PDPA s 48L(3) the PDPC may vary an undertaking with the agreement of the organisation that gave it. Under s 48L(4), if the organisation fails to comply, the PDPC may give a direction to ensure compliance. The PDPC's guide says that it may also start or resume a full investigation.",
+   "takeaway": "Ask for more time before the deadline, not after it.",
+   "note": "The date matters a great deal. On 1 June you have not broken your promise, and the PDPC can agree with you to vary it ({1}), so ask now and explain the supplier's delay. By 15 July you have broken it, and this is no longer just a request for more time. The PDPC may give you a direction ({2}), and its guide says that it may start or resume a full investigation, which could end in a penalty ({3|enforcement guide}). Own up that day and bring a firm new date. Whichever date it is, protect members' data in the meantime.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 48L(3)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr48L-#pr48L-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 48L(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr48L-#pr48L-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Guide on Active Enforcement, undertaking not kept",
+     "url": "https://www.pdpc.gov.sg/assets/6bb655ef-0ae0-4db4-bc8c-2f0fcbb578ce#page=20",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J012",
+    "J013",
+    "J038",
+    "J128"
+   ],
+   "support": [
+    {
+     "quote": "with the agreement of the organisation or person who gave the voluntary undertaking",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the Commission may give the organisation or person concerned any direction that the Commission thinks fit in the circumstances to ensure the compliance",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "instituting or resuming a full investigation into the incident which could lead to the imposition of directions and/or a financial penalty",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "an undertaking to take specified action within a specified time",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-pdpc-04",
+   "pre": "A phished password has exposed a tuition group's student records. The group accepts responsibility and has a full repair plan ready. It wants to offer the PDPC a voluntary undertaking. Two years ago it",
+   "a": "had a breach caused by another phished password",
+   "b": "had no breach of any kind",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPC says that it is unlikely to accept an undertaking for a repeat incident with a similar cause.",
+     "right": true
+    },
+    {
+     "text": "The PDPC may accept only one undertaking from an organisation, so an earlier breach uses up the chance.",
+     "right": false,
+     "why_not": "There is no such limit. The guide looks at whether the causes are similar."
+    },
+    {
+     "text": "The PDPC must impose a financial penalty for any second breach, so an undertaking has no purpose.",
+     "right": false,
+     "why_not": "Nothing makes a penalty automatic. The PDPC decides which outcome is appropriate."
+    }
+   ],
+   "advice_a": "Do not build your plan around an undertaking. Prepare for a full investigation, and explain honestly why the first repair did not work.",
+   "advice_b": "Ask for an undertaking early. Send the full repair plan and proof of your data protection practices with the request.",
+   "law": "PDPA s 48L lets the PDPC accept a voluntary undertaking. Its Guide on Active Enforcement says that it is unlikely to accept one where the organisation refutes responsibility, the incident is a repeat with similar causes, or more time is needed for a remediation plan. The guide is policy, not law.",
+   "takeaway": "A second breach of the same kind closes the easier door.",
+   "note": "Your history matters here. The PDPC's guide says that it is unlikely to accept an undertaking for a repeat incident with a similar cause ({1|enforcement guide, requests refused}), and two phished passwords in two years look very alike. You can still ask, but prepare for a full investigation and be ready to explain why the first repair failed. If this is your first breach, you may well be able to use this route. The guide looks for accountable data protection practices and a repair plan that is ready to carry out at once ({2|enforcement guide, undertakings}), so send proof of both.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Guide on Active Enforcement, voluntary undertakings refused",
+     "url": "https://www.pdpc.gov.sg/assets/6bb655ef-0ae0-4db4-bc8c-2f0fcbb578ce#page=20",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Guide on Active Enforcement, voluntary undertakings",
+     "url": "https://www.pdpc.gov.sg/assets/6bb655ef-0ae0-4db4-bc8c-2f0fcbb578ce#page=18",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J036",
+    "J039",
+    "J147"
+   ],
+   "support": [
+    {
+     "quote": "It is a repeat incident entailing similar cause(s) of breach",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "The organisation is ready with a remediation plan and is committed to implement it forthwith",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "The organisation is able to demonstrate that it has accountable policies and practices in place",
+     "from": "guide_active_enforcement_2022.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-enforcement-05"
+  },
+  {
+   "id": "response-pdpc-02",
+   "pre": "A courier company wants the PDPC to use its expedited decision procedure, and is ready to admit the breach. It holds a highly critical report on the cause, written by",
+   "a": "its own internal auditors",
+   "b": "an outside forensic firm",
+   "post": ". Must it be prepared to hand over the full report?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPC's guide asks for full copies of all reports of the investigation, internal and external alike.",
+     "right": true
+    },
+    {
+     "text": "The PDPC owns every report on a breach from the day it is written, whoever the author is.",
+     "right": false,
+     "why_not": "The report belongs to the company. It must be handed over because this procedure asks for it."
+    },
+    {
+     "text": "The PDPC has no power to look for evidence itself, so a company must always send it every document.",
+     "right": false,
+     "why_not": "The PDPC can investigate and call for documents. The report is needed here because this route asks for it."
+    }
+   ],
+   "advice_a": "Yes. Read the report closely first. If you may want to claim privilege over it, take advice before you ask for this route.",
+   "advice_b": null,
+   "law": "The PDPC's Guide on Active Enforcement says that an organisation seeking an expedited decision must make an upfront admission and provide a written statement with full copies of the reports of all internal and external investigations, if any. The guide describes the PDPC's procedure. It is not legislation.",
+   "takeaway": "The quick route is an open-book route.",
+   "note": "Yes, whoever wrote it. The PDPC's guide says that your statement must include full copies of the reports of all internal and external investigations ({1|enforcement guide, expedited procedure}). The PDPC won't use this route unless you also admit the breach at the outset. A critical report from your own auditors has to go in, just like one from an outside firm. So read it before you choose this route, and check that your admission fits what it says. If you may need to claim privilege over a report because customers might sue, take advice before you ask for an expedited decision.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Guide on Active Enforcement, expedited decision procedure",
+     "url": "https://www.pdpc.gov.sg/assets/6bb655ef-0ae0-4db4-bc8c-2f0fcbb578ce#page=24",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J037",
+    "J134"
+   ],
+   "support": [
+    {
+     "quote": "Full copies of the reports of all internal and/or external investigations of the incident, if any",
+     "from": "guide_active_enforcement_2022.txt"
+    },
+    {
+     "quote": "The organisation refuses to provide an upfront voluntary admission of liability",
+     "from": "guide_active_enforcement_2022.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-enforcement-06"
+  },
+  {
+   "from": "pdpa-enforcement-07"
+  },
+  {
+   "from": "pdpa-enforcement-08"
+  },
+  {
+   "from": "pdpa-enforcement-09"
+  },
+  {
+   "from": "pdpa-enforcement-10"
+  },
+  {
+   "from": "pdpa-enforcement-11"
+  },
+  {
+   "id": "response-pdpc-01",
+   "pre": "A manufacturer told the PDPC in writing that all of its stolen files were encrypted. Most were not. Before the letter went out, its operations director",
+   "a": "had read a report saying that most were not encrypted",
+   "b": "had been wrongly assured by two sensible checks that all were",
+   "post": ". The director asks about personal risk.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A director who knows or ought to know of a false statement, and does nothing, can be guilty as well.",
+     "right": true
+    },
+    {
+     "text": "A director who has had a statement checked twice has a complete defence to any offence under the Act.",
+     "right": false,
+     "why_not": "There is no such defence. Sensible checks help because they bear on what the director ought to have known."
+    },
+    {
+     "text": "A director who learns facts about a breach must report them to the PDPC in person, apart from the company.",
+     "right": false,
+     "why_not": "The Act puts no such separate duty on a director. The risk comes from the false statement."
+    }
+   ],
+   "advice_a": "The risk is real. Take separate advice now, and have the company correct the letter at once.",
+   "advice_b": "The risk is low if the checks were reasonable. Have the company correct the letter at once, and keep the records of the checks.",
+   "law": "PDPA s 51(3)(c) makes it an offence to give the PDPC information that one knows or ought reasonably to know is false or misleading in a material particular. Under s 52(2) an officer who is knowingly concerned, or who knew or ought to have known and did not take all reasonable steps, is guilty too.",
+   "takeaway": "A director who knows that the letter is wrong must stop it.",
+   "note": "Your risk turns on what you knew or should have known. It is an offence for the company to give the PDPC information that it knows, or ought reasonably to know, is false or misleading ({1}). An officer who knew or ought to have known, and did not take all reasonable steps to stop it, can be guilty too ({2}). If you had read a report that contradicted the letter, get your own lawyer now. If two sensible checks told you that the letter was right, your position is much better. Either way, the company should correct the letter today.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 51(3)(c)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 52(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr52-#pr52-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J014",
+    "J016",
+    "J133"
+   ],
+   "support": [
+    {
+     "quote": "which the organisation or person knows, or ought reasonably to know, to be false or misleading in any material particular",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "an individual involved in the management of the corporation and in a position to influence the conduct of the corporation in relation to the commission of the offence",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "and failed to take all reasonable steps to prevent or stop the commission of that offence",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-pdpc-05",
+   "pre": "An insurance agency told the PDPC that a breach affected 2,000 people. The real number was 9,000. The figure was wrong because the author",
+   "a": "knew the real number and left it out",
+   "b": "did not open a report on her desk that gave the real number",
+   "post": ". Has the agency committed an offence?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The offence covers a person who ought reasonably to have known, as well as one who did know.",
+     "right": true
+    },
+    {
+     "text": "The offence covers any mistake in a letter to the PDPC, even one that nobody could have avoided.",
+     "right": false,
+     "why_not": "Careful mistakes are outside it. The test is knowledge, or what one ought reasonably to know."
+    },
+    {
+     "text": "The offence covers only statements made on oath, so an ordinary letter to the PDPC can't be one.",
+     "right": false,
+     "why_not": "It covers any statement, information or document given to the PDPC under the Act."
+    }
+   ],
+   "advice_a": "Very probably. Correct the number today in writing, explain how it happened, and have a second person check every figure from now on.",
+   "advice_b": null,
+   "law": "PDPA s 51(3)(c) makes it an offence to give the PDPC information that the organisation or person knows, or ought reasonably to know, is false or misleading in any material particular. The number of people affected is likely to be material.",
+   "takeaway": "An unread report on your desk is unlikely to excuse a wrong figure.",
+   "note": "Very probably, on either set of facts. The offence covers information that you know to be false or misleading, and also information that you ought reasonably to know is wrong ({1}). A report with the right number was on the author's desk, so not opening it is unlikely to help. Leaving the number out on purpose is even harder to defend. Correct the figure in writing today, before the PDPC finds it, and explain what happened. Then check every other fact in the letter, and have a second person check whatever you send next.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 51(3)(c)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J014"
+   ],
+   "support": [
+    {
+     "quote": "which the organisation or person knows, or ought reasonably to know, to be false or misleading in any material particular",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-enforcement-12"
+  },
+  {
+   "from": "pdpa-enforcement-13"
+  }
+ ]
+}

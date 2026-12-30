@@ -1,0 +1,326 @@
+{
+ "topic": "notify",
+ "title": "Telling the PDPC and individuals",
+ "blurb": "Exceptions, police requests, and what the messages must say.",
+ "questions": [
+  {
+   "from": "pdpa-breach-07"
+  },
+  {
+   "id": "response-notify-04",
+   "pre": "A theme park has told the PDPC about a leak of 40,000 members' names and email addresses. It rightly concluded that the members need not be told by law. Members",
+   "a": "have begun to ask about rumours of a leak",
+   "b": "have not raised any questions",
+   "post": ". Is it still worth telling them?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Telling members lets them protect themselves, and the PDPC has given credit for doing so voluntarily.",
+     "right": true
+    },
+    {
+     "text": "Telling members removes the PDPC's power to impose a penalty for the weak security behind the leak.",
+     "right": false,
+     "why_not": "It may reduce a penalty. It does not take away the power to impose one."
+    },
+    {
+     "text": "Telling members is compulsory in any event, because more than 500 of them are affected by the leak.",
+     "right": false,
+     "why_not": "The number triggers notice to the PDPC. Individuals must be told where significant harm is likely."
+    }
+   ],
+   "advice_a": "Yes. Send a short, factual message saying what was leaked, what was not, and how to spot fake emails.",
+   "advice_b": null,
+   "law": "PDPA s 26D(2) requires individuals to be told where significant harm is likely. In Marina Bay Sands the PDPC gave some additional mitigating weight to voluntarily notifying all affected individuals, because it lets them act promptly and shows accountability.",
+   "takeaway": "You may tell people even when the law does not make you.",
+   "note": "Yes, tell them, whether or not anyone has asked. You have to tell individuals only where significant harm is likely ({1}), but names and email addresses are useful to people who send fake messages, and a warning helps your members. It can help you as well. The PDPC gave another organisation some additional credit for notifying everyone although the law did not require it ({2|Marina Bay Sands at [117]}). It won't shield you from a finding on security. Keep the message short: what was leaked, what was not, and how to spot a fake email from you.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "Marina Bay Sands [2025] SGPDPC 6 at [117]",
+     "url": "https://www.pdpc.gov.sg/assets/25ee3edf-acd0-4172-afdc-f3e5bf1071e3#page=89",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J010",
+    "J044"
+   ],
+   "support": [
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual affected by a notifiable data breach mentioned in section 26B(1)(a)",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "When organisations involved in data breaches voluntarily notify affected individuals, they demonstrate accountability for their data protection practices",
+     "from": "pdpc_mbs_2025_sgpdpc_6.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-breach-08"
+  },
+  {
+   "id": "response-notify-03",
+   "pre": "An accounting firm has notified the PDPC of a theft of scanned letters and forms. Many contain clients' salaries. Working out who is named in them will take",
+   "a": "two weeks of sorting by its own staff",
+   "b": "four months and a costly outside team",
+   "post": ". Must it still find and tell the people affected?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The work is hard and expensive, but the Act still requires notice to each person likely to be harmed.",
+     "right": true
+    },
+    {
+     "text": "The work is needed only because the PDPC has been notified, and could have been avoided by staying silent.",
+     "right": false,
+     "why_not": "The duty to tell individuals comes from the Act. The firm had to notify the PDPC in any event."
+    },
+    {
+     "text": "The work must be finished before any client is told, so its length does not affect the duty.",
+     "right": false,
+     "why_not": "People should be told as soon as practicable. The firm can tell them in batches as it identifies them."
+    }
+   ],
+   "advice_a": "Yes. Start sorting now, tell people in batches as you identify them, and keep a record of the hours and cost.",
+   "advice_b": null,
+   "law": "PDPA s 26D(2) requires notice to each affected individual where significant harm is likely, and salary with a name is prescribed data. The PDPC may waive notice on a written application under s 26D(7). In Rajah & Tann it treated the effort of identifying people from unstructured files as mitigating, but notification was still mandatory.",
+   "takeaway": "A messy file is a reason to start early, not a reason to stop.",
+   "note": "Yes, you must still find them. Each person likely to suffer significant harm has to be told ({1}), and names with salaries are on the prescribed list ({2|Schedule, para 1}). In one case an organisation spent a six-figure sum on identifying people from unstructured files. The PDPC treated the notification as mandatory all the same, and gave credit for the effort ({3|Rajah & Tann at [35]}). You can apply in writing for a waiver ({4}), but keep sorting while you wait. Tell people in batches, and record the hours and the cost.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021, Schedule, Part 1, para 1",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=Sc-#Sc-",
+     "kind": "regulations"
+    },
+    {
+     "label": "Rajah & Tann [2026] SGPDPC 3 at [35]",
+     "url": "https://www.pdpc.gov.sg/assets/0a3cecfc-a61c-4966-a369-d31ae5d066a7.pdf#page=20",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 26D(7)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J010",
+    "J130",
+    "J041",
+    "J146",
+    "J042",
+    "J043"
+   ],
+   "support": [
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual affected by a notifiable data breach mentioned in section 26B(1)(a)",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "The amount of any wages, salary, fee, commission, bonus, gratuity, allowance or other remuneration paid or payable to the individual by any person",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "While notification to affected individuals was mandatory in the present instance, the Commission recognises that it can be difficult for Organisations to identify affected individuals",
+     "from": "pdpc_rajah_tann_2026_sgpdpc_3.txt"
+    },
+    {
+     "quote": "waive the requirement to notify an affected individual under subsection (2) subject to any conditions that the Commission thinks fit",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the Organisation incurred a significant six-figure expenditure and also expended at least 2,023 man-hours to put together each affected individual",
+     "from": "pdpc_rajah_tann_2026_sgpdpc_3.txt"
+    },
+    {
+     "quote": "the Commission finds no breach of the DBN Obligation by the Organisation",
+     "from": "pdpc_rajah_tann_2026_sgpdpc_3.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-breach-12"
+  },
+  {
+   "from": "pdpa-breach-13"
+  },
+  {
+   "from": "pdpa-breach-14"
+  },
+  {
+   "from": "incident-words-01"
+  },
+  {
+   "from": "incident-words-02"
+  },
+  {
+   "from": "incident-words-03"
+  },
+  {
+   "from": "incident-words-04"
+  },
+  {
+   "id": "response-notify-01",
+   "pre": "Thieves take ticket buyers' card numbers from a concert promoter. It is about to notify the PDPC and then email the buyers within the hour. The theft is",
+   "a": "likely to be front-page news",
+   "b": "unlikely to interest anyone but the buyers",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "For a breach likely to draw wide attention, the PDPC encourages asking its advice before individuals are told.",
+     "right": true
+    },
+    {
+     "text": "For a breach likely to draw wide attention, the PDPC takes over and writes to the individuals itself.",
+     "right": false,
+     "why_not": "The organisation remains the one that must tell them. The PDPC can give guidance."
+    },
+    {
+     "text": "For a breach likely to draw wide attention, the law lets the promoter tell the press in place of buyers.",
+     "right": false,
+     "why_not": "Each affected buyer must be notified. A press report does not replace that."
+    }
+   ],
+   "advice_a": "Notify the PDPC now, and ask for its advice before the emails go out. Keep them drafted and ready, so that you lose little time.",
+   "advice_b": "Notify the PDPC, then send the emails straight away. You can do both at the same time.",
+   "law": "PDPA s 26D(2) requires affected individuals to be told on or after notifying the PDPC. The PDPC's guide strongly encourages organisations to seek its advice before telling individuals where a breach is likely to attract widespread public attention. That step is guidance, not a condition in the Act.",
+   "takeaway": "If it will make the news, speak to the PDPC before the customers.",
+   "note": "If this will make the news, ask the PDPC for advice before you email the buyers. Its guide strongly encourages that for breaches likely to attract widespread public attention ({1|PDPC breach guide}). The Act itself only says that you must tell the individuals on or after telling the PDPC ({2}), so this is guidance and must not become a reason for delay. Have the email approved and ready. If the theft is unlikely to attract attention, notify the PDPC and send the emails straight away. The buyers need the time to watch their cards.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, Report section",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=19",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J033",
+    "J010"
+   ],
+   "support": [
+    {
+     "quote": "organisations are strongly encouraged to notify and seek advice from the PDPC first before notifying the affected individuals",
+     "from": "pdpc_breach_guide_2021.txt"
+    },
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual affected by a notifiable data breach mentioned in section 26B(1)(a)",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-notify-02",
+   "pre": "A social service agency's stolen laptop holds readable files that identify 40 families by name. They describe",
+   "a": "adoptions that the agency arranged",
+   "b": "cooking classes that the agency ran for the public, with parents' bank account numbers",
+   "post": ". It is preparing to write to the families.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPC asks to be consulted first where telling people about a breach involves adoption matters.",
+     "right": true
+    },
+    {
+     "text": "Adoption files are court records, so only a court may tell the families that a laptop was stolen.",
+     "right": false,
+     "why_not": "The agency keeps its own duty to notify. It should ask the PDPC how to do so."
+    },
+    {
+     "text": "Forty families is below 500, so the agency has to tell the PDPC only about the adoption files.",
+     "right": false,
+     "why_not": "Prescribed data is notifiable whatever the number. Bank account numbers are prescribed too."
+    }
+   ],
+   "advice_a": "Notify the PDPC first and ask how to approach the families. Send nothing to them until you have that guidance.",
+   "advice_b": "Notify the PDPC, and write to the families at the same time or soon after. Tell them to watch their bank accounts.",
+   "law": "Individuals must be told on or after the PDPC under PDPA s 26D(2). The PDPC's guidelines say that where a breach involves adoption matters or identifying vulnerable individuals, the organisation should first notify the PDPC for guidance on telling them. Names with bank account numbers are prescribed data.",
+   "takeaway": "Some letters can hurt more than the breach. Ask the PDPC first.",
+   "note": "Speak to the PDPC before you write to the adoptive families. A letter opened by the wrong person could reveal an adoption that a child does not know about. The PDPC's guidelines say that you should notify it first for guidance where a breach involves adoption matters ({1|Key Concepts para 20.43}). The files on cooking classes are more routine. Names with bank account numbers are prescribed data ({2|Schedule, para 4}), so you must tell the PDPC and then the families ({3}), and you can do both on the same day. Tell them to watch their accounts.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.43",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=149",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Data Breach Regulations 2021, Schedule, Part 1, para 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=Sc-#Sc-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J027",
+    "J129",
+    "J010"
+   ],
+   "support": [
+    {
+     "quote": "organisations should first notify the Commission for guidance on notifying affected individuals",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The number assigned to any account the individual has with any organisation that is a bank or finance company",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual affected by a notifiable data breach mentioned in section 26B(1)(a)",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "from": "incident-words-05"
+  },
+  {
+   "from": "incident-words-06"
+  },
+  {
+   "from": "incident-words-07"
+  },
+  {
+   "from": "incident-words-08"
+  },
+  {
+   "from": "incident-police-03"
+  },
+  {
+   "from": "incident-police-04"
+  },
+  {
+   "from": "incident-police-05"
+  },
+  {
+   "from": "incident-police-06"
+  }
+ ]
+}

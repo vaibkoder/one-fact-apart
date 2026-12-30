@@ -1,0 +1,506 @@
+{
+ "topic": "evidence",
+ "title": "Investigating",
+ "blurb": "Keep evidence, protect legal advice and treat staff fairly while you find out what happened.",
+ "questions": [
+  {
+   "id": "response-evidence-01",
+   "pre": "After a data theft, a customer's lawyers write threatening to sue a logistics firm. The firm's lawyers hire a forensic company. Its written instructions say that the report is mainly",
+   "a": "to help the lawyers defend that claim",
+   "b": "to help the IT team repair the systems",
+   "post": ". The firm asks whether it could keep the report from the customer.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Litigation privilege needs a real prospect of litigation, and litigation as the main purpose of the report.",
+     "right": true
+    },
+    {
+     "text": "Litigation privilege follows the words of the instructions, so naming the claim in them settles the matter.",
+     "right": false,
+     "why_not": "The words are only evidence. The real dominant purpose decides."
+    },
+    {
+     "text": "Litigation privilege covers any outside expert's report unless its instructions mention repairing systems.",
+     "right": false,
+     "why_not": "There is no such rule about wording. The court asks what the dominant purpose was."
+    }
+   ],
+   "advice_a": "You have good grounds to claim litigation privilege. Keep the report with the lawyers, limit copies, and order a separate document for repairs.",
+   "advice_b": "Assume that the customer may obtain it. If you also need a report for the claim, ask the lawyers to commission a separate one.",
+   "law": "The Court of Appeal has held that litigation privilege needs two things: a reasonable prospect of litigation, which need not be more than even, and a document made for the dominant purpose of litigation. Purpose is judged when the document was created.",
+   "takeaway": "The main purpose of the report decides who may read it.",
+   "note": "It turns on what the report is mainly for. The customer's threat gives you a reasonable prospect of litigation, and that is enough without a filed claim ({1|Skandinaviska at [73]}). The report must also be made for the dominant purpose of that litigation ({2|Skandinaviska at [90]}). If the instructions say that it is to help your lawyers defend the claim, and that is true, you have good grounds to keep it back. If it is mainly to repair your systems, expect to hand it over if asked. Labels won't help if the facts say otherwise, so get two separate reports if you need both.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [73]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    },
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [90]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J100",
+    "J101",
+    "J103"
+   ],
+   "support": [
+    {
+     "quote": "it is clear that there is no requirement that the chance of litigation must be higher than 50%",
+     "from": "case_2007_sgca_9.txt"
+    },
+    {
+     "quote": "the only issue is whether the PWC draft reports were commissioned and prepared for the dominant purpose of litigation",
+     "from": "case_2007_sgca_9.txt"
+    },
+    {
+     "quote": "the question of dominant purpose is to be determined by the purpose at the time when the documents were created",
+     "from": "case_2007_sgca_9.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-evidence-02",
+   "pre": "A listed retailer faces a likely lawsuit over a data breach. It wants one forensic report to serve two equal purposes: defending the lawsuit and fixing its systems. The engagement letter is signed by",
+   "a": "its external lawyers",
+   "b": "its head of technology",
+   "post": ". Can it count on the report being privileged?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Equal purposes are not enough, because litigation has to be the main reason why the report was made.",
+     "right": true
+    },
+    {
+     "text": "A report made for two purposes is privileged in the half that deals with the lawsuit and open in the other.",
+     "right": false,
+     "why_not": "The test looks at the dominant purpose of the document when it was created."
+    },
+    {
+     "text": "A listed company must publish every forensic report to its shareholders, so nothing in it is ever privileged.",
+     "right": false,
+     "why_not": "Listing does not remove privilege. The difficulty here is the purpose."
+    }
+   ],
+   "advice_a": "No. Split the work: one report for the lawsuit through your lawyers, and another for repairs that you are content for others to read.",
+   "advice_b": null,
+   "law": "Litigation privilege needs a reasonable prospect of litigation, and litigation as the dominant purpose. In Skandinaviska the Court of Appeal protected reports whose other purposes were only subsidiary. Two equal purposes leave none dominant. Who signs the letter may be evidence of purpose, but it is not the test.",
+   "takeaway": "One report for two equal purposes may protect neither.",
+   "note": "No, don't count on it. The Court of Appeal asks whether the report was commissioned and prepared for the dominant purpose of litigation ({1|Skandinaviska at [90]}). It protected reports in that case because the other aims, such as preventing future fraud, were only subsidiary. If fixing your systems matters as much as the lawsuit, litigation isn't dominant. Having your lawyers sign the letter may help to show why the report was wanted, but it can't change the real purpose. Split the work instead. Have your lawyers order a report for the lawsuit, and get a separate one for repairs.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [90]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J101"
+   ],
+   "support": [
+    {
+     "quote": "the only issue is whether the PWC draft reports were commissioned and prepared for the dominant purpose of litigation",
+     "from": "case_2007_sgca_9.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-evidence-03",
+   "pre": "A software company suffers a breach. Both a PDPC inquiry and customer lawsuits are likely. It is ordering a forensic report. The report is wanted mainly for",
+   "a": "answering the PDPC",
+   "b": "defending the lawsuits",
+   "post": ". The company wants to know how safely it can claim privilege over it.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A report made mainly for a regulator's inquiry has something other than litigation as its first purpose.",
+     "right": true
+    },
+    {
+     "text": "A report made mainly for the PDPC has the stronger claim, because section 24 of the PDPA forbids the PDPC to share it.",
+     "right": false,
+     "why_not": "Section 24 is about protecting personal data. It says nothing about privilege."
+    },
+    {
+     "text": "A report made mainly for lawsuits is privileged even if no lawsuit was ever likely when it was ordered.",
+     "right": false,
+     "why_not": "A reasonable prospect of litigation is needed as well as the right purpose."
+    }
+   ],
+   "advice_a": "Do not count on privilege. Write the report as one that others may read, and get separate legal advice on the lawsuits.",
+   "advice_b": "You have better grounds to claim it. Have the lawyers instruct the expert, and record the purpose at the start.",
+   "law": "Litigation privilege needs litigation as the dominant purpose. In Comptroller of Income Tax v ARW the High Court said that where another course of action, such as a regulatory determination, comes first, it can rarely be said that the primary objective is litigation. That case concerned a tax audit.",
+   "takeaway": "A report for the regulator is rarely a report for the court.",
+   "note": "Decide now what the report is mainly for. The High Court has said that where a regulatory determination comes in between, litigation can rarely be called the primary objective ({1|ARW at [40]}). That was a tax case, and we found no Singapore decision on a report made for the PDPC, so the point is not settled. Treat a report written mainly to answer the PDPC as one that others may read. If its main purpose is to defend likely lawsuits, you have better grounds, because the test is the dominant purpose ({2|Skandinaviska at [90]}). Record that purpose at the start.",
+   "position": "cautious",
+   "open_note": "We found no Singapore decision on whether a report made mainly for a PDPC inquiry can attract litigation privilege. The High Court's remarks in ARW were about a tax audit.",
+   "cites": [
+    {
+     "label": "Comptroller of Income Tax v ARW [2017] SGHC 16 at [40]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGHC_16",
+     "kind": "case"
+    },
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [90]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J106",
+    "J101"
+   ],
+   "support": [
+    {
+     "quote": "where some other course of action, such as a regulatory determination, is interposed, it can rarely be said that the primary objective is litigation",
+     "from": "case_2017_sghc_16.txt"
+    },
+    {
+     "quote": "the only issue is whether the PWC draft reports were commissioned and prepared for the dominant purpose of litigation",
+     "from": "case_2007_sgca_9.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-evidence-04",
+   "pre": "During an incident a bank's security team emails a daily technical update to thirty managers. The in-house lawyer",
+   "a": "is copied on every update",
+   "b": "is not copied on any update",
+   "post": ". Nobody has asked her for advice in them. Are the updates protected by legal privilege?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Copying a lawyer does not make an operational update a request for legal advice.",
+     "right": true
+    },
+    {
+     "text": "Updates by technical staff can never be privileged, even where they are written to obtain legal advice.",
+     "right": false,
+     "why_not": "Staff can write privileged messages when they are seeking legal advice. These were not."
+    },
+    {
+     "text": "In-house lawyers have no privilege in Singapore, so copying her could make no difference to the updates.",
+     "right": false,
+     "why_not": "Communications with in-house counsel can be protected. The purpose must be to seek legal advice."
+    }
+   ],
+   "advice_a": "No. Keep the updates factual. When the team needs legal advice, it should ask the lawyer in a separate message sent to few people.",
+   "advice_b": null,
+   "law": "Evidence Act s 128A protects communications with in-house counsel, but not those that were not made for the purpose of seeking her legal advice. In ARW the High Court said that other recipients in the group weaken the argument that a message was made in a legal context.",
+   "takeaway": "Copying the lawyer does not make an email privileged.",
+   "note": "No. The law protects what staff send to an in-house lawyer to get legal advice, and it excludes messages that were not made for that purpose ({1}). A daily technical update to thirty managers is a working document. Adding the lawyer's name to the list doesn't change that, and the High Court has said that having others in the group of recipients weakens the argument that a message was sent in a legal context ({2|ARW at [45]}). Keep the updates to facts. If someone needs legal advice, ask for it in a separate message to the lawyer.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Evidence Act 1893 s 128A(2)(c)",
+     "url": "https://sso.agc.gov.sg/Act/EA1893?ProvIds=pr128A-#pr128A-",
+     "kind": "act"
+    },
+    {
+     "label": "Comptroller of Income Tax v ARW [2017] SGHC 16 at [45]",
+     "url": "https://www.elitigation.sg/gd/s/2017_SGHC_16",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J109",
+    "J107"
+   ],
+   "support": [
+    {
+     "quote": "any such communication made to the legal counsel which was not made for the purpose of seeking his or her legal advice",
+     "from": "sso_ea1893_ss17_128_131.txt"
+    },
+    {
+     "quote": "the presence of others in the group of recipients would weaken the argument that the communications were made in a legal context",
+     "from": "case_2017_sghc_16.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-evidence-05",
+   "pre": "A hospitality group wants a frank forensic report after a break-in. It faces no claim or inquiry, and none is in sight. It plans to instruct the forensic firm",
+   "a": "itself",
+   "b": "through its external law firm, to help the lawyers advise",
+   "post": ". May the authors write on the footing that the report will stay private?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "No litigation is in prospect, and whether legal advice privilege covers an outside expert's report is still open.",
+     "right": true
+    },
+    {
+     "text": "Privilege belongs only to individuals, so a company cannot claim it for any report in any situation.",
+     "right": false,
+     "why_not": "Companies can claim privilege. The difficulty is an outside expert's report with no litigation in sight."
+    },
+    {
+     "text": "The PDPC must be given a copy of every forensic report within three days after it has been completed.",
+     "right": false,
+     "why_not": "There is no such rule. The PDPC may ask for documents, and some procedures call for reports."
+    }
+   ],
+   "advice_a": "No. Ask for facts and evidence, without blame or speculation. Take legal views from the lawyers in their own separate advice.",
+   "advice_b": null,
+   "law": "Litigation privilege needs a reasonable prospect of litigation. The Court of Appeal has said that legal advice privilege does not cover third party communications unless made as the client's agent. It called a wider approach sound in Skandinaviska, but left the point open.",
+   "takeaway": "With no lawsuit in sight, write the report as if others will read it.",
+   "note": "No. With no claim in sight you can't rely on litigation privilege, which needs a reasonable prospect of litigation ({1|Skandinaviska at [73]}). Hiring the firm through your lawyers may give you an argument that the report is part of their legal advice, but that point is not settled here. The traditional rule leaves out third parties unless they speak as the client's agent ({2|Skandinaviska at [43]}). The Court of Appeal has called a wider approach sound without deciding the point ({3|Skandinaviska at [63]}). So have the report stick to facts and evidence, and take your lawyers' views separately.",
+   "position": "cautious",
+   "open_note": "Whether legal advice privilege protects a report by an outside expert, commissioned so that lawyers can advise, has not been decided in Singapore. The Court of Appeal discussed a wider approach in Skandinaviska with approval but did not need to rule on it.",
+   "cites": [
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [73]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    },
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [43]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    },
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [63]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J100",
+    "J105",
+    "J104"
+   ],
+   "support": [
+    {
+     "quote": "it is clear that there is no requirement that the chance of litigation must be higher than 50%",
+     "from": "case_2007_sgca_9.txt"
+    },
+    {
+     "quote": "it does not apply to communications by third parties to the solicitor unless they were made to the solicitor as agent for the client",
+     "from": "case_2007_sgca_9.txt"
+    },
+    {
+     "quote": "the reasoning in Pratt Holdings appears sound and provides a sensible and a workable basis",
+     "from": "case_2007_sgca_9.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-evidence-06",
+   "pre": "A forensic report was written in May, mainly to help an insurer repair its own systems. In August a customer sues over the breach. The insurer's lawyers now propose to",
+   "a": "commission a second report to defend the claim",
+   "b": "stamp the May report 'prepared for litigation'",
+   "post": ". The insurer asks whether this would give it a privileged report.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Purpose is judged when a document is made, so a later label cannot turn a repair report into a litigation one.",
+     "right": true
+    },
+    {
+     "text": "Purpose is judged by the date on a document, so only one dated after the claim began can be privileged.",
+     "right": false,
+     "why_not": "The date is only evidence. A report made before a claim can qualify if litigation was in prospect and was its main purpose."
+    },
+    {
+     "text": "Purpose does not matter for a document made after a claim is filed, which is always privileged.",
+     "right": false,
+     "why_not": "Timing helps, but litigation must still be the dominant purpose."
+    }
+   ],
+   "advice_a": "Yes, that can work for the new report. Record its purpose, send it to the lawyers, and expect to disclose the May report if it is relevant.",
+   "advice_b": "No. Leave the May report as it is, and expect to disclose it if relevant. A false label would also damage your credibility.",
+   "law": "Litigation privilege depends on the dominant purpose when the document was created, the Court of Appeal has held. A report made to repair systems before any claim is not turned into a litigation document by a later label. A new report made mainly for the claim may qualify.",
+   "takeaway": "A label cannot change why a report was written.",
+   "note": "A new report can be privileged, but the old one can't be made so. The court looks at the purpose at the time when the document was created ({1|Skandinaviska at [97]}). In May the report was written mainly to repair your systems. Stamping it in August changes nothing and will look bad if it comes out. A second report, ordered by your lawyers for the dominant purpose of defending the claim ({2|Skandinaviska at [90]}), is on much firmer ground. Keep the May report exactly as it is, and expect to hand it over if it is relevant.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [97]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    },
+    {
+     "label": "Skandinaviska [2007] SGCA 9 at [90]",
+     "url": "https://www.elitigation.sg/gd/s/2007_SGCA_9",
+     "kind": "case"
+    }
+   ],
+   "records": [
+    "J103",
+    "J101"
+   ],
+   "support": [
+    {
+     "quote": "the question of dominant purpose is to be determined by the purpose at the time when the documents were created",
+     "from": "case_2007_sgca_9.txt"
+    },
+    {
+     "quote": "the only issue is whether the PWC draft reports were commissioned and prepared for the dominant purpose of litigation",
+     "from": "case_2007_sgca_9.txt"
+    }
+   ]
+  },
+  {
+   "from": "cyber-powers-04"
+  },
+  {
+   "id": "response-evidence-07",
+   "pre": "An online shop expects the PDPC to investigate a leak. Staff chat messages about it are embarrassing, and a manager wants to delete them so that the PDPC never sees them. The PDPC",
+   "a": "has already required the shop to produce them",
+   "b": "has not yet asked for anything",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "Destroying records to keep them from an investigation can be a crime even before anyone has asked for them.",
+     "right": true
+    },
+    {
+     "text": "Chat messages belong to the employees who wrote them, so the shop has no power to delete or keep them.",
+     "right": false,
+     "why_not": "Work messages held by the shop are records it may be made to produce."
+    },
+    {
+     "text": "Deleting messages is lawful so long as a written summary of them is kept for the PDPC to read.",
+     "right": false,
+     "why_not": "A summary does not replace the records. Destroying them with this purpose is the problem."
+    }
+   ],
+   "advice_a": "Stop the manager. Suspend automatic deletion, copy the chats and phones that matter, and tell staff in writing to keep everything.",
+   "advice_b": null,
+   "law": "Penal Code s 204 makes it an offence to destroy an electronic record that one may lawfully be compelled to produce, with the intention of preventing its use as evidence. Under PDPA s 51(3)(b) it is also an offence to obstruct or hinder the PDPC.",
+   "takeaway": "Embarrassing messages are survivable. Deleted ones may not be.",
+   "note": "Don't delete anything. Destroying an electronic record that you could lawfully be made to produce, in order to keep it from being used as evidence, is an offence ({1}). The intention is what counts, so it does not help that the PDPC has not asked yet. If it has already asked, the position is worse, because obstructing or hindering the PDPC is an offence too ({2}). Switch off automatic deletion today, copy the chats, and tell staff in writing to keep everything. Then let your lawyers read the messages and advise you on how to explain them.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Penal Code 1871 s 204",
+     "url": "https://sso.agc.gov.sg/Act/PC1871?ProvIds=pr204-#pr204-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 51(3)(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr51-#pr51-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J114",
+    "J015",
+    "J115"
+   ],
+   "support": [
+    {
+     "quote": "with the intention of preventing the same from being produced or used as evidence before such court or public servant",
+     "from": "sso_pc1871_extracts.txt"
+    },
+    {
+     "quote": "obstructs or hinders the Commission, an inspector or an authorised officer in the performance of any function or duty",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "Whoever does an act that has a tendency to obstruct, prevent, pervert or defeat the course of justice",
+     "from": "sso_pc1871_extracts.txt"
+    }
+   ]
+  },
+  {
+   "from": "cyber-powers-05"
+  },
+  {
+   "from": "cyber-powers-06"
+  },
+  {
+   "from": "dia-duties-07"
+  },
+  {
+   "from": "dia-duties-06"
+  },
+  {
+   "from": "cyber-authority-04"
+  },
+  {
+   "id": "response-evidence-08",
+   "pre": "A furniture shop suspects that a salesman, who is covered by the Employment Act, sold customer details to a rival. It wants to suspend him while it holds an inquiry. It expects that to take",
+   "a": "five days",
+   "b": "three weeks",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "An employer may suspend for up to one week on its own, and needs the Commissioner's approval for longer.",
+     "right": true
+    },
+    {
+     "text": "An employer may suspend for up to two weeks on its own, and longer than that ends the employment.",
+     "right": false,
+     "why_not": "The limit is one week unless the Commissioner for Labour allows longer. Suspension does not end the employment."
+    },
+    {
+     "text": "An employer may suspend on half salary for ten days, and for longer than that if it pays full salary.",
+     "right": false,
+     "why_not": "Full pay does not buy more time. Beyond one week the Commissioner for Labour must allow it."
+    }
+   ],
+   "advice_a": "Go ahead. Suspend him in writing on at least half salary, copy his work devices first, and hear his side before you decide.",
+   "advice_b": "Suspend him for no more than a week on at least half salary, and apply to the Commissioner for Labour now for a longer period.",
+   "law": "Under Employment Act s 14(8), for a misconduct inquiry the employer may suspend for up to one week, or longer if the Commissioner allows it on application, and must pay at least half salary. Under s 14(9), if no misconduct is found, the withheld salary must be restored.",
+   "takeaway": "One week of suspension is yours to decide. More needs permission.",
+   "note": "You may suspend him for up to a week on your own decision. For longer, you must apply to the Commissioner for Labour, and in either case you must pay at least half his salary ({1}). So five days is fine, but for three weeks make the application now or shorten the inquiry. Secure his laptop and access before you speak to him. Hear his side fairly, because the Act allows dismissal without notice for misconduct only after due inquiry ({2}). If the inquiry clears him, you must immediately pay back the salary you withheld ({3}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Employment Act 1968 s 14(8)",
+     "url": "https://sso.agc.gov.sg/Act/EmA1968?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Employment Act 1968 s 14(1)",
+     "url": "https://sso.agc.gov.sg/Act/EmA1968?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    },
+    {
+     "label": "Employment Act 1968 s 14(9)",
+     "url": "https://sso.agc.gov.sg/Act/EmA1968?ProvIds=pr14-#pr14-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J117",
+    "J116",
+    "J119",
+    "J118"
+   ],
+   "support": [
+    {
+     "quote": "such longer period as the Commissioner may determine on an application by the employer",
+     "from": "sso_ema1968_extracts.txt"
+    },
+    {
+     "quote": "An employer may after due inquiry dismiss without notice an employee employed by the employer on the grounds of misconduct",
+     "from": "sso_ema1968_extracts.txt"
+    },
+    {
+     "quote": "the employer must immediately restore to the employee the full amount of the salary so withheld",
+     "from": "sso_ema1968_extracts.txt"
+    },
+    {
+     "quote": "must pay the employee at least half the employee",
+     "from": "sso_ema1968_extracts.txt"
+    }
+   ]
+  }
+ ]
+}

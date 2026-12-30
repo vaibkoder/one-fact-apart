@@ -1,0 +1,433 @@
+{
+ "topic": "assess",
+ "title": "Is the breach notifiable?",
+ "blurb": "Significant harm, 500 people, and the breaches that look reportable but are not.",
+ "questions": [
+  {
+   "from": "pdpa-breach-01"
+  },
+  {
+   "id": "response-assess-02",
+   "pre": "An online florist finds that part of its customer database was copied. Only names and delivery addresses were in it. The exact number of customers will take two weeks to work out. The first estimate is",
+   "a": "probably more than 500 people",
+   "b": "probably fewer than 100 people",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Reason to believe that at least 500 people are affected is enough, and the exact number can follow.",
+     "right": true
+    },
+    {
+     "text": "An estimate above 500 passes the counting to the PDPC, so the florist can stop work on the number.",
+     "right": false,
+     "why_not": "The florist must still work out the number and may update the PDPC."
+    },
+    {
+     "text": "Names and delivery addresses become prescribed data once 500 or more people are affected.",
+     "right": false,
+     "why_not": "Prescribed data depends on the kind of data, not on the number of people."
+    }
+   ],
+   "advice_a": "Notify the PDPC now, within three calendar days after reaching that view. Give the estimate, and send the exact number when you have it.",
+   "advice_b": "Do not notify yet. Finish the count quickly, write down the basis for the estimate, and notify if you come to believe that it is at least 500.",
+   "law": "A breach affecting 500 or more people is of a significant scale. The PDPC's guidelines say that an organisation unable to determine the number should notify when it has reason to believe that it is at least 500, based on a preliminary estimate, and may update the number later.",
+   "takeaway": "Notify on a sound estimate. Correct the number later.",
+   "note": "Don't wait for the final count if you already believe that it is 500 or more. That number makes the breach notifiable ({1}), and the PDPC's guidelines say that you should notify once you have reason to believe that you have reached it ({2|Key Concepts para 20.21}). You then have no more than three calendar days after the day of that assessment ({3}). Give your estimate and update it. If the first estimate is under 100, and nothing more sensitive was taken, keep counting and record how you got there. Notify if you come to believe that it is at least 500.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.21",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=142",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J131",
+    "J026",
+    "J009"
+   ],
+   "support": [
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "the organisation should notify the Commission when it has reason to believe that the number of affected individuals is at least 500",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-assess-05",
+   "pre": "A travel agency has reason to believe that customer data was stolen. It began its assessment 30 days ago and still cannot say whether the breach is notifiable. Its file",
+   "a": "records every step and why more time is needed",
+   "b": "shows nothing done after the first week",
+   "post": ". Can it safely carry on as it is?",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPC expects a documented, expeditious assessment, and a good explanation if it takes longer than 30 days.",
+     "right": true
+    },
+    {
+     "text": "A full record extends the legal limit of 30 days, so only an agency with an empty file is out of time.",
+     "right": false,
+     "why_not": "There is no such legal limit to extend. The 30 days is guidance on timing."
+    },
+    {
+     "text": "The PDPC may act on a delay only where the file shows no work at all after the first week.",
+     "right": false,
+     "why_not": "Any unreasonable delay can be a breach, even where some work was done."
+    }
+   ],
+   "advice_a": "Yes, if the reasons are real. Keep recording each step, finish as soon as you can, and prepare a short explanation for the PDPC.",
+   "advice_b": "No. Put more people on it today, set a finishing date, and take advice on the lost weeks. Record the gap honestly.",
+   "law": "PDPA s 26C(2) requires a reasonable and expeditious assessment. The PDPC's guidelines say that it should generally take no more than 30 calendar days, that every step must be documented, and that an organisation taking longer should be ready to explain the time taken.",
+   "takeaway": "Thirty days is a guide. The record of what you did is what helps you.",
+   "note": "Day 30 is a warning, not a cliff. The Act asks for a reasonable and expeditious assessment ({1}), and the PDPC's guidelines say that this should generally take no more than 30 calendar days ({2|Key Concepts para 20.4}). If your file shows steady work and why more time is needed, finish quickly and be ready to explain. If nothing happened after the first week, you have a real problem, because the guidelines also say that you must document every step ({3|Key Concepts para 20.5}). Start work today and record the gap honestly. Never create records to fill it.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26C(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-#pr26C-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.4",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=130",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.5",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=130",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J007",
+    "J018",
+    "J020",
+    "J019",
+    "J144"
+   ],
+   "support": [
+    {
+     "quote": "the organisation must conduct, in a reasonable and expeditious manner, an assessment of whether the data breach is a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "organisations should generally do so within 30 calendar days",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "the organisation must document all steps taken in assessing the data breach",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "it would be prudent for the organisation to be prepared to provide the Commission an explanation for the time taken to carry out the assessment",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "Any unreasonable delay in assessing a data breach will be a breach of the DBN Obligation",
+     "from": "key_concepts_2026.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-breach-02"
+  },
+  {
+   "id": "response-assess-03",
+   "pre": "In March a charity assessed that a theft of 80 donors' names and phone numbers was not notifiable. In September the same thieves post a list online. It shows the same donors' names with their",
+   "a": "bank account numbers, taken in a second break-in at the charity",
+   "b": "phone numbers, exactly as they were taken in March",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Names with bank account numbers are deemed to cause significant harm, and linked thefts are assessed together.",
+     "right": true
+    },
+    {
+     "text": "Any second incident within twelve months is notifiable, whatever kind of data the thieves have taken.",
+     "right": false,
+     "why_not": "There is no twelve month rule. The kind of data and the number of people decide."
+    },
+    {
+     "text": "Stolen data becomes notifiable only if it is posted online beside data from a second theft.",
+     "right": false,
+     "why_not": "Posting is not a condition. The added bank details would matter even if nothing had been posted."
+    }
+   ],
+   "advice_a": "Assess the two thefts together. Notify the PDPC within three calendar days after that assessment, and then tell the donors.",
+   "advice_b": "Reassess in light of the posting and record your reasons. The kind of data and the number of people still point to no notification.",
+   "law": "The PDPC's guidelines say that breaches at different times should be notified if they are likely to be linked and the combined data meets the test. Bank account numbers held with a name are prescribed data, so significant harm is deemed. A breach likely to cause such harm must be notified.",
+   "takeaway": "An old breach can become notifiable when new data is added to it.",
+   "note": "Look at the two thefts together. The PDPC's guidelines say that breaches at different times may be linked, for example because the same thief is involved ({1|Key Concepts para 20.17}). If the list now shows names with bank account numbers, which are prescribed data ({2|Schedule, para 4}), the breach is notifiable. Tell the PDPC within three calendar days after that assessment ({3}), and then the donors ({4}). If the list only repeats the names and phone numbers from March, your earlier answer probably stands. Reassess it anyway and keep a note of why, because the data is now public.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.17",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=141",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Data Breach Regulations 2021, Schedule, Part 1, para 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=Sc-#Sc-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 26D(2)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J025",
+    "J129",
+    "J009",
+    "J010",
+    "J005"
+   ],
+   "support": [
+    {
+     "quote": "This may be based on whether the same perpetrator is involved or based on the surrounding circumstances of the data breaches",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "The number assigned to any account the individual has with any organisation that is a bank or finance company",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "on or after notifying the Commission under subsection (1), the organisation must also notify each affected individual affected by a notifiable data breach mentioned in section 26B(1)(a)",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "is, or is likely to be, of a significant scale",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-breach-03"
+  },
+  {
+   "from": "pdpa-breach-04"
+  },
+  {
+   "id": "response-assess-04",
+   "pre": "A shipping company's HR manager loses an unencrypted drive holding 600 employees' names and salaries. Next morning it is found, and there is no sign that anyone opened it. It was",
+   "a": "in a meeting room inside the company's own office",
+   "b": "in a public car park across the road",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A breach that stays inside the organisation is not notifiable, but a drive lost outside may be.",
+     "right": true
+    },
+    {
+     "text": "A drive found in a public place is deemed by law to have been opened, unlike one found indoors.",
+     "right": false,
+     "why_not": "Nothing is deemed. The test is whether unauthorised access was likely in the circumstances."
+    },
+    {
+     "text": "Salaries become prescribed data only once they have left the organisation's own premises.",
+     "right": false,
+     "why_not": "A name with a salary is prescribed wherever it is. The place affects whether access was likely."
+    }
+   ],
+   "advice_a": "No notification is needed if it never left the office and no outsider had access. Record what you checked, and encrypt the drive.",
+   "advice_b": "Assess it as a possible breach at once. Unless you can show that access was unlikely, plan to notify the PDPC and the employees.",
+   "law": "Under PDPA s 26A(b), losing a storage device is a breach where unauthorised access is likely in the circumstances. Section 26B(4) says that a breach only within an organisation is not notifiable. A name with a salary is prescribed data, and 600 people is a significant scale.",
+   "takeaway": "Lost inside the building and lost in the street are different breaches.",
+   "note": "Find out where the drive spent the night and who could have reached it. If it never left your office and no outsider could have used it, you do not have to notify, because a breach only within the organisation is not notifiable ({1}). The PDPC gives a similar example of a drive mislaid and found in the office ({2|Key Concepts para 20.6}). A public car park is different. Losing a device is a breach where unauthorised access is likely ({3}), the drive was unencrypted, and names with salaries are prescribed data ({4|Schedule, para 1}). Assess that now, and be ready to notify.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 26B(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26B-#pr26B-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPC Key Concepts Guidelines para 20.6",
+     "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/advisory-guidelines-on-key-concepts-in-the-pdpa-17-may-2022.pdf#page=131",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPA s 26A(b)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26A-#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021, Schedule, Part 1, para 1",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=Sc-#Sc-",
+     "kind": "regulations"
+    }
+   ],
+   "records": [
+    "J006",
+    "J021",
+    "J004",
+    "J130",
+    "J131"
+   ],
+   "support": [
+    {
+     "quote": "only within an organisation is deemed not to be a notifiable data breach",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "that no one accessed the storage drive while it was misplaced",
+     "from": "key_concepts_2026.txt"
+    },
+    {
+     "quote": "the loss of any storage medium or device on which personal data is stored in circumstances where the unauthorised access",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "The amount of any wages, salary, fee, commission, bonus, gratuity, allowance or other remuneration paid or payable to the individual by any person",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-breach-09"
+  },
+  {
+   "from": "pdpa-breach-10"
+  },
+  {
+   "from": "pdpa-breach-11"
+  },
+  {
+   "from": "pdpa-breach-15"
+  },
+  {
+   "from": "pdpa-breach-16"
+  },
+  {
+   "id": "response-assess-01",
+   "pre": "Ransomware locks a gym chain's file of 4,000 members' names, addresses and phone numbers. The logs show no sign that anything was copied out. The chain",
+   "a": "restores every record from a clean backup by evening",
+   "b": "has no backup and cannot get the records back",
+   "post": ". Should it treat the breach as one that it must report to the PDPC?",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "An intruder reached and locked 4,000 people's data, and restoring the file afterwards does not undo that.",
+     "right": true
+    },
+    {
+     "text": "Every ransomware attack must be reported to the PDPC within three days, however few people it affects.",
+     "right": false,
+     "why_not": "The Act has no special rule for ransomware. Harm and scale decide, and here the scale is large."
+    },
+    {
+     "text": "Names and phone numbers are always treated as causing significant harm once a criminal has seen them.",
+     "right": false,
+     "why_not": "They are not on the prescribed list by themselves. The number of people is what counts here."
+    }
+   ],
+   "advice_a": "Treat it as notifiable. Report to the PDPC within three calendar days after assessing it, and say plainly what the logs show and what was restored.",
+   "advice_b": null,
+   "law": "PDPA s 26A(a) covers unauthorised access to and modification of personal data as well as copying. A breach affecting 500 or more people is of a significant scale and must be notified. The PDPC's guidelines do not deal expressly with encryption where nothing is shown to have been copied.",
+   "takeaway": "A good backup saves the data. It does not cancel the breach.",
+   "note": "Report it, even if every record is back by evening. A data breach includes unauthorised access to and modification of personal data, as well as copying ({1}), and an attacker who locks a file has at least interfered with it. With 4,000 people affected, the scale test is met ({2}). The PDPC's guidelines do not say expressly how they treat locked files where nothing was copied, so the point is not fully settled. The safer course is to notify within three calendar days after your assessment ({3}). Tell the PDPC what the logs show and that the backup worked.",
+   "position": "cautious",
+   "open_note": "Neither the PDPA nor the PDPC's guidelines say expressly whether files locked by ransomware, with no sign of copying, are a notifiable breach. The wording of s 26A(a) is wide enough to cover it.",
+   "cites": [
+    {
+     "label": "PDPA s 26A(a)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26A-#pr26A-",
+     "kind": "act"
+    },
+    {
+     "label": "Data Breach Regulations 2021 reg 4",
+     "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-#pr4-",
+     "kind": "regulations"
+    },
+    {
+     "label": "PDPA s 26D(1)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26D-#pr26D-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J003",
+    "J131",
+    "J009",
+    "J005",
+    "J065",
+    "J075"
+   ],
+   "support": [
+    {
+     "quote": "the unauthorised access, collection, use, disclosure, copying, modification or disposal of personal data; or",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "the prescribed number of affected individuals is 500",
+     "from": "breach_regulations_current.txt"
+    },
+    {
+     "quote": "in any case no later than 3 calendar days after the day the organisation makes that assessment",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "is, or is likely to be, of a significant scale",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "investigation found no evidence of any exfiltration of the Affected Personal Data from the Server",
+     "from": "pdpc_hmi_2021_sgpdpc_4.txt"
+    },
+    {
+     "quote": "Organisations may need to assume that data could have been exfiltrated, if the threat actor has successfully gained access to your infrastructure or systems",
+     "from": "csa_ransomware_checklist.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-nric-14"
+  },
+  {
+   "from": "health-incidents-03"
+  },
+  {
+   "from": "pdpa-tech-11"
+  }
+ ]
+}

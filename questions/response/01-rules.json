@@ -1,0 +1,52 @@
+{
+ "topic": "rules",
+ "title": "Which rules apply to you",
+ "blurb": "Tell a notice that binds you from guidance, and law in force from law still to come.",
+ "questions": [
+  {
+   "from": "cyber-designate-04"
+  },
+  {
+   "from": "dia-status-04"
+  },
+  {
+   "from": "dia-cyber-01"
+  },
+  {
+   "from": "dia-cyber-03"
+  },
+  {
+   "from": "mastech-bound-01"
+  },
+  {
+   "from": "mastech-bound-02"
+  },
+  {
+   "from": "mastech-bound-03"
+  },
+  {
+   "from": "mastech-bound-04"
+  },
+  {
+   "from": "mastech-bound-05"
+  },
+  {
+   "from": "mastech-bound-06"
+  },
+  {
+   "from": "mastech-bound-07"
+  },
+  {
+   "from": "mastech-guidelines-01"
+  },
+  {
+   "from": "incident-enough-06"
+  },
+  {
+   "from": "health-start-03"
+  },
+  {
+   "from": "ai-status-03"
+  }
+ ]
+}

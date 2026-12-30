@@ -1,0 +1,43 @@
+{
+ "topic": "clocks",
+ "title": "When each clock starts",
+ "blurb": "Hours or days, from discovery or assessment, for your regulator or your customer.",
+ "questions": [
+  {
+   "from": "incident-clocks-01"
+  },
+  {
+   "from": "incident-clocks-02"
+  },
+  {
+   "from": "incident-clocks-03"
+  },
+  {
+   "from": "incident-clocks-05"
+  },
+  {
+   "from": "incident-clocks-06"
+  },
+  {
+   "from": "mastech-reporting-01"
+  },
+  {
+   "from": "mastech-reporting-02"
+  },
+  {
+   "from": "mastech-reporting-03"
+  },
+  {
+   "from": "mastech-reporting-04"
+  },
+  {
+   "from": "mastech-reporting-05"
+  },
+  {
+   "from": "dia-cyber-02"
+  },
+  {
+   "from": "dia-cyber-05"
+  }
+ ]
+}

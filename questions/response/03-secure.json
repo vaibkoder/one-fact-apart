@@ -1,0 +1,278 @@
+{
+ "topic": "secure",
+ "title": "Reasonable security",
+ "blurb": "What the PDPA and other rules expect before anything goes wrong, and what does not count as enough.",
+ "questions": [
+  {
+   "from": "pdpa-security-01"
+  },
+  {
+   "from": "pdpa-security-02"
+  },
+  {
+   "from": "pdpa-security-03"
+  },
+  {
+   "from": "pdpa-security-04"
+  },
+  {
+   "id": "response-secure-03",
+   "pre": "A property agency is reviewing its cloud email settings after hearing of a rival's hacked mailbox. The system keeps the record of who logged in, and from where, for",
+   "a": "two weeks",
+   "b": "eight months",
+   "post": ". The agency asks whether to change that setting.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "CSA advises keeping email access logs for at least six months, so that a later investigation has something to work with.",
+     "right": true
+    },
+    {
+     "text": "The PDPA requires every organisation to keep its log-in records for at least six months after a breach.",
+     "right": false,
+     "why_not": "The Act sets no period for logs. The six months comes from CSA's advice."
+    },
+    {
+     "text": "Log-in records are personal data of staff, so the PDPC expects them to be deleted within one month.",
+     "right": false,
+     "why_not": "The PDPC has set no such limit, and logs serve a real security purpose."
+    }
+   ],
+   "advice_a": "Extend the setting to six months or more, protect the logs from being altered, and have someone review them regularly.",
+   "advice_b": "Leave the period as it is. Check that the logs cannot be altered and that someone reviews them regularly.",
+   "law": "CSA's email compromise playbook advises keeping audit and access logs for at least six months. The PDPC's breach guide says that logs should be reviewed regularly for anomalies. The PDPC listed poor log retention among the lapses in Academy of Medicine. None of these is a fixed rule in the PDPA.",
+   "takeaway": "Keep email access logs for at least six months, and read them.",
+   "note": "Lengthen the setting if it is only two weeks. CSA advises keeping email audit and access logs for at least six months ({1|CSA's email compromise playbook}), because a hacked mailbox is often found late. Without the logs you may never learn what the intruder opened. The PDPC has counted poor log retention among an organisation's lapses ({2|Academy of Medicine at [5]}). Eight months meets CSA's advice, so leave it there. In both cases someone should read the logs regularly, which the PDPC's breach guide also expects ({3|PDPC breach guide, monitoring}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "CSA Business Email Compromise Playbook, system hygiene",
+     "url": "https://isomer-user-content.by.gov.sg/36/a5ddb9e8-d337-4c41-8abb-1197e7c89c97/Playbook-for-Business-Email-Compromise.pdf#page=3",
+     "kind": "guidelines"
+    },
+    {
+     "label": "Academy of Medicine [2024] SGPDPCS 4 at [5]",
+     "url": "https://www.pdpc.gov.sg/assets/8cd579ec-0bdc-4664-8c28-fe4e93a2ae23#page=3",
+     "kind": "case"
+    },
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, monitoring",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=8",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J078",
+    "J056",
+    "J034"
+   ],
+   "support": [
+    {
+     "quote": "Ensure your email infrastructure can store audit and access logs for a minimum of six months",
+     "from": "csa_bec_playbook.txt"
+    },
+    {
+     "quote": "There had been a lack of essential threat detection solutions and proper logs retention",
+     "from": "pdpc_academy_of_medicine.txt"
+    },
+    {
+     "quote": "and network devices should be regularly reviewed for anomalies and can help to identify malicious attacks on systems",
+     "from": "pdpc_breach_guide_2021.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-security-05"
+  },
+  {
+   "id": "response-secure-02",
+   "pre": "A training institute lets members pay for later courses with a saved card. After each payment is authorised, its database keeps the member's name and",
+   "a": "card number",
+   "b": "card number with its three-digit security code",
+   "post": ", stored in encrypted form. It asks whether it may go on keeping all of this.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "The PDPC has told an organisation to delete security codes and never keep them once a payment is authorised.",
+     "right": true
+    },
+    {
+     "text": "A security code is personal data under the PDPA, whereas a card number belongs to the bank that issued it.",
+     "right": false,
+     "why_not": "Both are personal data when held with the member's name."
+    },
+    {
+     "text": "The PDPA bans keeping any security code, whereas card numbers may be kept without limit once encrypted.",
+     "right": false,
+     "why_not": "The Act has no such list. Security and retention both turn on what is reasonable and needed."
+    }
+   ],
+   "advice_a": "Keep the card number only while you need it for payments. Encrypt it, limit who can reach it, and delete it when the member leaves.",
+   "advice_b": "Delete the stored codes now, and set a rule that no code is kept after a payment is authorised.",
+   "law": "PDPA s 24 requires reasonable security. In Academy of Medicine the PDPC directed the organisation to delete stored security codes and adopt a policy against keeping them after authorisation. Under s 25, card numbers may be kept only while they are needed for the purpose or for legal or business reasons.",
+   "takeaway": "Never keep a card's security code after the payment goes through.",
+   "note": "Delete the security codes, even though they are encrypted. The PDPC directed another organisation to remove stored codes and to stop keeping them after a payment is authorised ({1|Academy of Medicine at [17]}). A card number is different, because you may need it to take the next payment. Keep it only for as long as that need lasts ({2}), encrypt it and limit who can reach it, because you must protect it with reasonable security ({3}). When a member leaves, delete the number too.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Academy of Medicine [2024] SGPDPCS 4 at [17]",
+     "url": "https://www.pdpc.gov.sg/assets/8cd579ec-0bdc-4664-8c28-fe4e93a2ae23#page=10",
+     "kind": "case"
+    },
+    {
+     "label": "PDPA s 25",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr25-#pr25-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J054",
+    "J002",
+    "J001",
+    "J055"
+   ],
+   "support": [
+    {
+     "quote": "Delete any stored CVV numbers and implement policy against storing CVV numbers after the initial transaction authorisation",
+     "from": "pdpc_academy_of_medicine.txt"
+    },
+    {
+     "quote": "retention is no longer necessary for legal or business purposes",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "These had been stored in servers in plain text without password protection",
+     "from": "pdpc_academy_of_medicine.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-security-06"
+  },
+  {
+   "from": "pdpa-security-07"
+  },
+  {
+   "from": "pdpa-security-08"
+  },
+  {
+   "from": "pdpa-security-09"
+  },
+  {
+   "from": "pdpa-security-10"
+  },
+  {
+   "from": "pdpa-security-11"
+  },
+  {
+   "from": "pdpa-security-12"
+  },
+  {
+   "id": "response-secure-01",
+   "pre": "A recruitment firm loses candidates' records to an attacker who guessed a weak administrator password. The firm asks whether it has an answer to the PDPC. Six months earlier it had",
+   "a": "obtained CSA's Cyber Essentials mark",
+   "b": "decided not to seek CSA's Cyber Essentials mark",
+   "post": ".",
+   "changes": false,
+   "reasons": [
+    {
+     "text": "The PDPC will ask whether the firm's actual security was reasonable, and the weak password speaks to that.",
+     "right": true
+    },
+    {
+     "text": "The mark covers only the systems of critical information infrastructure owners, so the PDPC would disregard it.",
+     "right": false,
+     "why_not": "The mark is open to organisations generally. It just does not decide the PDPA question."
+    },
+    {
+     "text": "The mark must be renewed every three months, so it would have lapsed before the attack took place.",
+     "right": false,
+     "why_not": "CSA says that the mark is valid for two years. The date is not the problem."
+    }
+   ],
+   "advice_a": "Do not rely on the mark or its absence. Fix the password controls now, and gather evidence of what security was in place on the day.",
+   "advice_b": null,
+   "law": "PDPA s 24 asks for reasonable security arrangements for the personal data held. The Cyber Essentials mark rests on an assessor's desktop review of the firm's own self-assessment. It may be useful evidence of effort, but it does not decide whether security was reasonable.",
+   "takeaway": "A cybersecurity mark is evidence of effort, not a defence.",
+   "note": "The mark will not answer the PDPC for you, and not having it is not a breach. What counts is whether you made reasonable security arrangements for the data you held ({1}), and an administrator password that could be guessed is hard to defend. The mark comes from a desktop review of your own self-assessment ({2|CSA's certification page}), so it cannot show how each account was run on the day. Use it as evidence of effort if you have it. Then fix the passwords, and collect proof of the other controls you had.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "CSA, Cyber Essentials certification page",
+     "url": "https://www.csa.gov.sg/our-programmes/support-for-enterprises/sg-cyber-safe-programme/cybersecurity-certification-for-organisations/cyber-essentials/certification-for-the-cyber-essentials-mark/",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J001",
+    "J070"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "The mode of assessment will involve desktop review and verification of the organisation",
+     "from": "csa_cyber_essentials_page.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-security-13"
+  },
+  {
+   "from": "pdpa-nric-01"
+  },
+  {
+   "from": "pdpa-nric-03"
+  },
+  {
+   "from": "pdpa-nric-04"
+  },
+  {
+   "from": "pdpa-nric-02"
+  },
+  {
+   "from": "pdpa-nric-12"
+  },
+  {
+   "from": "pdpa-nric-13"
+  },
+  {
+   "from": "pdpa-nric-16"
+  },
+  {
+   "from": "outsourcing-secrecy-08"
+  },
+  {
+   "from": "health-people-03"
+  },
+  {
+   "from": "health-people-04"
+  },
+  {
+   "from": "ai-deploy-05"
+  },
+  {
+   "from": "ai-agents-02"
+  }
+ ]
+}

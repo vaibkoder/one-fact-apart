@@ -2,11 +2,14 @@
 "use strict";
 var KEY="one-fact-apart:v1", ROUND=10, GAP=[1,3,8,20];
 var main=document.getElementById("main"), where=document.getElementById("where"), live=document.getElementById("live");
-var ALL={};
-DATA.forEach(function(s){s.topics.forEach(function(t){t.questions.forEach(function(q){q.topic=t.topic;q.statute=s.id;ALL[q.id]=q;});});});
+var notesLink=document.getElementById("notesLink"),leaving=false;
+var ALL={},IN={};
+DATA.forEach(function(s){s.topics.forEach(function(t){t.questions.forEach(function(q){if(q.id){q.topic=t.topic;q.statute=s.id;ALL[q.id]=q;}});});});
+/* a question copied from another subject is only its id here, and becomes the same question object. IN lists the subjects each question is in */
+DATA.forEach(function(s){s.topics.forEach(function(t){t.questions=t.questions.map(function(q){return q.id?q:ALL[q];});t.questions.forEach(function(q){(IN[q.id]=IN[q.id]||[]).push(s.id);});});});
 
-/* what is remembered: per question {box, due, seen, pts}, and per statute a round counter and a streak; flags */
-var mem={statute:DATA[0].id,rounds:{},streak:{},q:{},flags:{}}, saves=true;
+/* what is remembered: per question {box, due, seen, also}, and per statute a round counter; flags */
+var mem={statute:DATA[0].id,rounds:{},q:{},flags:{}}, saves=true;
 try{var old=JSON.parse(localStorage.getItem(KEY)||"null");if(old&&old.q)for(var k in mem)if(old[k])mem[k]=old[k];}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(mem));}catch(e){saves=false;}}
 if(!DATA.some(function(s){return s.id===mem.statute;}))mem.statute=DATA[0].id;
@@ -23,14 +26,15 @@ function statute(id){return DATA.filter(function(s){return s.id===(id||mem.statu
 function state(q){return mem.q[q.id];}
 function roundNo(){return mem.rounds[mem.statute]||0;}
 function count(n,one,many){return n+" "+(n===1?one:many);}
-/* two points a pair, one for the call and one for the reason, from the latest attempt, so replaying cannot inflate it */
-function points(q){var s=state(q);return !s?0:s.pts!=null?s.pts:s.box>0?2:0;}
-function total(qs){return qs.reduce(function(n,q){return n+points(q);},0);}
-function streak(){return mem.streak[mem.statute]||{now:0,best:0};}
+/* one count everywhere: a question is right if the call and the reason were both right at the latest attempt, else it is to revisit */
+function gotRight(q){var s=state(q);return s&&s.box>0;}
 function pairsOf(s){return [].concat.apply([],s.topics.map(function(t){return t.questions;}));}
-function stacked(){return document.getElementById("body").clientWidth<=640;}
 function missed(q){var s=state(q);return s&&s.box===0;}
-function due(q){var s=state(q);return s&&s.due<=roundNo()+1;}
+/* a question in two subjects has one score, but each subject counts its own rounds: due is for the subject its id names, also[subject] for the others */
+function origin(q){return q.id.split("-")[0];}
+function due(q){var s=state(q);return s&&((mem.statute===origin(q)?s.due:(s.also||{})[mem.statute])||GAP[s.box])<=roundNo()+1;}
+function setDue(q,s){s.also={};IN[q.id].forEach(function(id){var at=(mem.rounds[id]||0)+GAP[s.box];if(id===origin(q))s.due=at;else s.also[id]=at;});}
+function shared(q){return IN[q.id].length>1;}
 function cites(q){
   var p=el("p",{cls:"cites"});
   q.cites.forEach(function(c){p.appendChild(el("a",{href:c.url,target:"_blank",rel:"noopener noreferrer",text:c.label}));p.appendChild(document.createTextNode(" "));});
@@ -45,11 +49,14 @@ function note(q){
     p.appendChild(el("a",{href:c.url,target:"_blank",rel:"noopener noreferrer",title:c.label,text:m[2]||c.label}));at=re.lastIndex;
   }
   p.appendChild(document.createTextNode(q.note.slice(at)));
-  return el("div",{cls:"note"},el("h3",{text:"How a partner might put it to the client"}),p);
+  return el("div",{cls:"note"},el("h2",{text:"How to explain it to the client"}),verify("Check the linked sources."),p);
 }
-function show(label){
-  main.textContent="";where.textContent=label||"";window.scrollTo(0,0);
-  for(var i=1;i<arguments.length;i++)if(arguments[i])main.appendChild(arguments[i]);
+function verify(where){return el("p",{cls:"verify",text:"AI-generated, not reviewed by a lawyer, not legal advice. "+where});}
+/* status is a string or a node; inRound turns the Notes link into a way out of the round */
+function show(status,inRound){
+  main.textContent="";where.textContent="";if(status)where.appendChild(typeof status==="string"?document.createTextNode(status):status);window.scrollTo(0,0);
+  notesLink.textContent=inRound?"Leave round":"Notes";notesLink.setAttribute("aria-label",inRound?"Leave round. Answers so far are kept":"Revision notes");leaving=!!inRound;
+  for(var i=2;i<arguments.length;i++)if(arguments[i])main.appendChild(arguments[i]);
   var h=main.querySelector("h1");if(h){h.tabIndex=-1;h.focus({preventScroll:true});}
 }
 
@@ -57,59 +64,84 @@ function show(label){
 var NOTICE="This material is provided for general educational purposes only. It does not constitute legal advice and must not be relied on as such. "+
   "The questions, answers and explanations were generated by artificial intelligence and have not been reviewed or verified by a qualified lawyer. "+
   "They may be inaccurate, incomplete or out of date. Consult the primary sources and obtain professional advice before acting on any matter.";
+/* one segment per question in the round: green for right, half-height red for missed, outlined for the one being played */
+function strip(results,at,n){
+  var e=el("div",{cls:"strip","aria-hidden":"true"});
+  for(var i=0;i<n;i++)e.appendChild(el("i",{cls:results[i]?(results[i].full?"ok":"bad"):i===at?"now":null}));
+  return e;
+}
+function sign(ok){
+  var e=el("span",{cls:"sign "+(ok?"ok":"bad")});
+  e.innerHTML='<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="'+(ok?"M3 11l5 5 9-12":"M4 4l12 12M16 4L4 16")+'"/></svg>';
+  return e;
+}
+/* the outcome in marked rows: colour, mark and words together */
+function row(ok,lead,text,more){return el("div",{cls:"row "+(ok?"ok":"bad")},sign(ok),el("div",null,el("p",null,el("b",{text:lead}),text?" "+text:null),more?el("p",{text:more}):null));}
 function notice(){return el("p",{cls:"notice"},el("b",{text:"Important notice. "}),NOTICE);}
 
 /* ---------- home ---------- */
 var keyHandler=null;
 function topicState(t){
   var bad=t.questions.filter(missed).length,e=el("span",{cls:"state"});
-  if(!t.questions.some(state))e.appendChild(el("i",{text:count(t.questions.length,"pair","pairs")}));
-  else{e.appendChild(el("i",{text:total(t.questions)+" of "+t.questions.length*2+" points"}));if(bad)e.appendChild(el("i",{text:bad+" to revisit"}));}
+  if(!t.questions.some(state))e.appendChild(el("i",{text:count(t.questions.length,"question","questions")}));
+  else{e.appendChild(el("i",{text:t.questions.filter(gotRight).length+" of "+t.questions.length+" right"}));if(bad)e.appendChild(el("i",{cls:"bad",text:bad+" to revisit"}));e.appendChild(meter(t.questions));}
   return e;
 }
 function nextTopic(s){
   return s.topics.filter(function(t){return t.questions.some(function(q){return !state(q);});})[0]
     ||s.topics.filter(function(t){return t.questions.some(missed);})[0]||s.topics[Math.floor(Math.random()*s.topics.length)];
 }
+/* the subject menu, grouped; the other subjects show how far the player has got */
+function chooser(after){
+  var menu=el("select",{id:"subject"}),part,last={};
+  DATA.forEach(function(d){
+    if(d.group!==last){part=el("optgroup",{label:d.group||"Subject"});menu.appendChild(part);last=d.group;}
+    var all=pairsOf(d);
+    part.appendChild(el("option",{value:d.id,text:d.name+(d.id!==mem.statute&&all.some(state)?": "+all.filter(gotRight).length+" of "+all.length+" right":"")}));
+  });
+  menu.value=mem.statute;
+  menu.addEventListener("change",function(){mem.statute=menu.value;save();after();var m=document.getElementById("subject");if(m)m.focus();});
+  return DATA.length>1?el("div",{cls:"chooser"},el("label",{"for":"subject",text:"Subject ("+DATA.length+" to choose from)"}),menu):el("p",{cls:"chooser",text:DATA[0].name});
+}
+var HOW="Make the call, then pick the reason. Get both and the question counts as right. Miss either and it comes back in a later round.";
+function nextButton(label,nt,main){return el("button",{type:"button",cls:main?"btn main":"btn",on:function(){start(nt);}},label,el("small",{text:nt.title}));}
 function home(){
   keyHandler=null;
-  var s=statute(),nt=nextTopic(s),all=pairsOf(s);
-  var bad=all.filter(missed),started=all.some(state);
-  /* the subjects under their headings, and the same list as a menu for narrow screens; style.css shows one of the two */
-  var tabs=el("div",{cls:"tabs"+(DATA.length>1?"":" only"),role:"group","aria-label":"Subject"}),menu=el("select",{id:"subject"}),row,part,last;
-  function pick(id){mem.statute=id;save();home();}
-  DATA.forEach(function(d){
-    if(!row||d.group!==last){
-      row=el("div",{cls:"row"});if(d.group)row.appendChild(el("span",{cls:"group",text:d.group}));tabs.appendChild(row);
-      row=row.appendChild(el("div",{cls:"names"}));part=el("optgroup",{label:d.group||"Subject"});menu.appendChild(part);last=d.group;
-    }
-    row.appendChild(el("button",{type:"button","aria-pressed":String(d.id===s.id),text:d.name,on:function(){pick(d.id);}}));
-    part.appendChild(el("option",{value:d.id,text:d.name}));
-  });
-  menu.value=s.id;menu.addEventListener("change",function(){pick(menu.value);var m=document.getElementById("subject");if(m)m.focus();});
-  var chooser=el("div",{cls:"chooser"},el("label",{"for":"subject",text:"Subject"}),menu);
-  var go=el("div",{cls:"go"},
-    el("button",{type:"button",cls:"btn main",text:(started?"Next round: ":"Start with: ")+nt.title,on:function(){start(nt);}}),
-    bad.length?el("button",{type:"button",cls:"btn",text:"Revisit "+count(bad.length,"missed pair","missed pairs"),on:function(){play(shuffle(bad).slice(0,ROUND),"Missed pairs",null);}}):null);
+  var s=statute(),nt=nextTopic(s),all=pairsOf(s),bad=all.filter(missed),started=all.some(state),back=Object.keys(mem.q).length>0;
   var ul=el("ul",{cls:"topics"});
   s.topics.forEach(function(t){
     ul.appendChild(el("li",null,el("button",{type:"button",on:function(){start(t);}},el("b",{text:t.title}),el("span",{text:t.blurb}),topicState(t))));
   });
-  show("",el("div",{cls:"intro"},
-    el("h1",{text:"Two client situations, one fact apart. Does your advice change?"}),
-    el("p",{cls:"soft",text:"Make the call, then say why: a point for each. Pairs you miss come back in later rounds."}),notice()),tabs,chooser,scorePanel(all,started),go,ul,el("p",{cls:"asat",text:"Law as at "+s.asAt+"."}),s.pending?el("p",{cls:"asat pending",text:s.pending}):null,flagsPanel(),started?resetPanel(s,all):null);
+  show("",false,
+    back?el("h1",{cls:"sr",text:"One Fact Apart: choose a round"}):el("div",{cls:"intro"},el("h1",{text:"Two client situations, one fact apart. Does your advice change?"}),el("p",{cls:"soft",text:HOW})),
+    chooser(home),back?scorePanel(all):null,
+    el("div",{cls:"go"},nextButton(started?"Next round":"Start the first round",nt,true),
+      bad.length?el("button",{type:"button",cls:"btn",text:"Revisit "+(bad.length>ROUND?ROUND+" of ":"")+count(bad.length,"missed question","missed questions"),on:function(){play(shuffle(bad).slice(0,ROUND),"Missed questions",null);}}):null),
+    notice(),el("h2",{cls:"topics-head",text:"Or choose a topic"}),ul,
+    el("div",{cls:"small"},el("p",{text:"Law as at "+s.asAt+"."}),s.pending?el("p",{text:s.pending}):null,sharedLine(all),back?el("p",{text:"How it works: "+HOW}):null,flagsPanel(),started?resetPanel(s,all):null));
 }
-function scorePanel(all,started){
-  if(!started)return null;
-  var k=streak();
-  return el("div",{cls:"score"},el("span",null,"Score ",el("b",{text:String(total(all))})," of "+all.length*2),
-    el("span",null,"Streak ",el("b",{text:String(k.now)})),el("span",null,"Best streak ",el("b",{text:String(k.best)})));
+function sharedLine(all){
+  var n=all.filter(shared).length;
+  return n?el("p",{text:count(n,"question here is","questions here are")+" also in another subject. Answer one in either place and it counts in both."}):null;
+}
+function meter(qs){
+  var bar=el("span",{cls:"meter","aria-hidden":"true"},el("i",{cls:"ok"}),el("i",{cls:"bad"}));
+  bar.children[0].style.width=100*qs.filter(gotRight).length/qs.length+"%";bar.children[1].style.width=100*qs.filter(missed).length/qs.length+"%";
+  return bar;
+}
+function scorePanel(all){
+  var n=all.length,ok=all.filter(gotRight).length,bad=all.filter(missed).length,rest=n-ok-bad,more=[];
+  if(bad)more.push(bad+" to revisit");
+  if(rest)more.push(rest+" not tried yet");
+  return el("div",{cls:"score"},el("p",null,el("b",{text:String(ok)})," of "+n+" questions right"),meter(all),more.length?el("p",{cls:"soft",text:more.join(", ")}):null);
 }
 function resetPanel(s,all){
-  var box=el("p",{cls:"soft"});
-  function ask(){box.textContent="";box.appendChild(el("button",{type:"button",cls:"link",text:"Clear my "+s.name+" progress and score",on:function(){
-    box.textContent="This forgets every "+s.name+" pair you have played. ";
-    box.appendChild(el("button",{type:"button",cls:"link",text:"Clear it",on:function(){all.forEach(function(q){delete mem.q[q.id];});delete mem.rounds[s.id];delete mem.streak[s.id];save();home();}}));
+  var box=el("p");
+  function ask(){box.textContent="";box.appendChild(el("button",{type:"button",cls:"link",text:"Clear my progress in "+s.name,on:function(){
+    var both=all.filter(function(q){return state(q)&&shared(q);}),others={};
+    both.forEach(function(q){IN[q.id].forEach(function(id){if(id!==s.id)others[statute(id).name]=1;});});
+    box.textContent="This forgets every question you have answered in "+s.name+". "+(both.length?count(both.length,"of them is","of them are")+" also in other subjects and will be forgotten there too: "+Object.keys(others).join(", ")+". ":"");
+    box.appendChild(el("button",{type:"button",cls:"link",text:"Clear it",on:function(){all.forEach(function(q){delete mem.q[q.id];});delete mem.rounds[s.id];save();home();}}));
     box.appendChild(document.createTextNode("  "));
     box.appendChild(el("button",{type:"button",cls:"link",text:"Keep it",on:ask}));}}));}
   ask();return box;
@@ -145,66 +177,70 @@ function start(t){
 }
 function play(queue,title,topic){
   mem.rounds[mem.statute]=roundNo()+1;save();
-  var results=[];step(0);
+  var results=[],first=Object.keys(mem.q).length===0;step(0);
 
   function step(i){
     if(i>=queue.length)return finish(results,title,topic);
-    var q=queue[i],flip=Math.random()<.5,answered=false;
+    var q=queue[i],flip=Math.random()<.5,answered=false,tag=q.tag||(statute(origin(q))||{}).tag;
     var sides=flip?["b","a"]:["a","b"];
-    var ask=el("h1",{cls:"ask",text:"Does your advice change?"});
     var pair=el("div",{cls:"pair"});
     sides.forEach(function(k,n){
       var p=el("p",{cls:"facts"},join(q.pre,"",true),el("mark",{text:q[k]}),join("",q.post||"",false));
       pair.appendChild(el("article",{cls:"half","aria-label":n?"Second version":"First version"},p));
     });
-    var stage=el("div");
-    stage.appendChild(el("div",{cls:"actions"},
+    /* everything the player does and learns appears here, under the two situations, which never move */
+    var stage=el("div",{cls:"stage"},el("div",{cls:"actions"},
       el("button",{type:"button",cls:"btn",text:"My advice changes",on:function(){call(true);}}),
-      el("button",{type:"button",cls:"btn",text:"It stays the same",on:function(){call(false);}})));
-    stage.appendChild(el("p",{cls:"keys",text:"Keys: left arrow for changes, right arrow for the same, 1 to 3 for the reason, Enter for next."}));
-    function status(){var got=results.reduce(function(n,r){return n+r.pts;},0);return title+", "+(i+1)+" of "+queue.length+(results.length?". Score "+got+" of "+results.length*2:"")+(statute().tag?". "+statute().tag:"");}
-    show(status(),ask,pair,stage);
+      el("button",{type:"button",cls:"btn",text:"It stays the same",on:function(){call(false);}})),
+      el("p",{cls:"keys",text:"Keys: left arrow for changes, right arrow for the same, 1 to 3 for the reason, Enter for next."}));
+    function status(at){
+      var ok=results.filter(function(r){return r.full;}).length;
+      return el("div",{cls:"status"},el("p",null,el("span",{cls:"round",text:title+". "}),"Question "+(i+1)+" of "+queue.length,el("span",{cls:"tally",text:ok+" right"})),strip(results,at,queue.length));
+    }
+    show(status(i),true,tag?el("p",{cls:"tag",text:tag+"."}):null,el("h1",{text:"Does your advice change?"}),
+      first?el("p",{cls:"soft hint",text:"Only the highlighted words differ."}):null,pair,stage);
     keyHandler=function(e){if(e.key==="ArrowLeft"){e.preventDefault();call(true);}else if(e.key==="ArrowRight"){e.preventDefault();call(false);}};
 
+    /* the verdict in words, with only the words that say right or wrong in colour */
+    function verdict(parts){
+      var h=el("h2",{cls:"verdict",tabindex:"-1"});
+      parts.forEach(function(x){h.appendChild(typeof x==="string"?document.createTextNode(x):el("span",{cls:x[0]?"ok":"bad",text:x[1]}));});
+      return h;
+    }
     function call(v){
       if(answered)return;answered=true;
       if(v!==q.changes)return reveal(false,null);
-      ask.textContent=q.changes?"Right, it changes. Why?":"Right, it stays the same. Why?";
-      stage.textContent="";
-      var opts=shuffle(q.reasons),ul=el("ol",{cls:"reasons"}),chosen=false;
+      var opts=shuffle(q.reasons),ul=el("ol",{cls:"reasons"}),chosen=false,h=verdict([[true,"Right"],q.changes?", it changes. Why?":", it stays the same. Why?"]);
       function choose(r){if(chosen)return;chosen=true;reveal(true,r);}
       opts.forEach(function(r,n){ul.appendChild(el("li",null,el("button",{type:"button",on:function(){choose(r);}},el("span",{cls:"n",text:String(n+1)}),el("span",{text:r.text}))));});
-      stage.appendChild(el("div",{cls:"why"},ul));
+      stage.textContent="";stage.appendChild(h);stage.appendChild(ul);
       keyHandler=function(e){var n="123".indexOf(e.key);if(e.key&&n>=0&&opts[n]){e.preventDefault();choose(opts[n]);}};
-      ask.tabIndex=-1;ask.focus({preventScroll:true});if(stacked())ask.scrollIntoView({block:"start"});
+      h.focus({preventScroll:true});stage.scrollIntoView({block:"nearest"});
     }
 
     function reveal(callRight,r){
-      var full=callRight&&r.right,s=mem.q[q.id]||{box:0,seen:0},k=streak();
-      s.pts=full?2:callRight?1:0;k={now:full?k.now+1:0,best:Math.max(k.best,full?k.now+1:0)};mem.streak[mem.statute]=k;
-      s.seen++;s.box=full?Math.min((s.seen===1?0:s.box)+1,3):0;s.due=roundNo()+GAP[s.box];
-      mem.q[q.id]=s;save();results.push({q:q,call:callRight,full:full,pts:s.pts});where.textContent=status();
-      var right=q.reasons.filter(function(x){return x.right;})[0];
-      ask.textContent=full?"Right call, right reason.":callRight?"Right call, but not for that reason.":q.changes?"No, the advice changes.":"No, the advice stays the same.";
-      live.textContent=ask.textContent+" "+count(s.pts,"point","points")+".";
+      var full=callRight&&r.right,s=mem.q[q.id]||{box:0,seen:0};
+      s.seen++;s.box=full?Math.min((s.seen===1?0:s.box)+1,3):0;setDue(q,s);
+      mem.q[q.id]=s;save();results.push({q:q,call:callRight,full:full});
+      where.textContent="";where.appendChild(status(-1));
+      var why=q.reasons.filter(function(x){return x.right;})[0].text;
+      var h=verdict(full?[[true,"Right call, right reason"]]:callRight?[[true,"Right call"],", ",[false,"wrong reason"]]:[[false,"Wrong call."],q.changes?" The advice changes.":" The advice stays the same."]);
+      var result=el("div",{cls:"result"},h,
+        full?row(true,"Your reason.",why):callRight?row(false,"Your reason.",r.text,r.why_not):row(false,q.changes?"You said it stays the same.":"You said your advice changes."),
+        full?null:row(true,"The reason.",why));
+      live.textContent=h.textContent;
+      var tell=el("section",null,el("h2",{text:q.changes?"What to tell the client":"What to tell the client, either way"}));
+      if(q.changes)tell.appendChild(el("div",{cls:"advice"},advice(sides[0]),advice(sides[1])));else tell.appendChild(el("p",{text:q.advice_a}));
+      function advice(k){return el("div",null,el("p",null,el("mark",{text:q[k]})),el("p",{text:k==="a"?q.advice_a:q.advice_b}));}
+      var next=el("button",{type:"button",cls:"btn main",text:i===queue.length-1?"See how you did":"Next question",on:function(){step(i+1);}});
       stage.textContent="";
-      var adv=el("div",{cls:"advice"+(q.changes?"":" one")});
-      if(q.changes)sides.forEach(function(k,n){adv.appendChild(el("div",null,el("h3",null,"What to tell the client",el("span",{cls:"narrow-only",text:n?" in the second version":" in the first version"})),el("p",{text:k==="a"?q.advice_a:q.advice_b})));});
-      else adv.appendChild(el("div",null,el("h3",{text:"What to tell the client, either way"}),el("p",{text:q.advice_a})));
-      stage.appendChild(adv);
-      var next=el("button",{type:"button",cls:"btn main",text:i===queue.length-1?"See how you did":"Next pair",on:function(){step(i+1);}});
-      var text=el("div",null,
-        el("p",{cls:"remember",text:q.takeaway}),
-        callRight&&!full?el("p",{cls:"wrong",text:"Your reason: \u201c"+r.text+"\u201d "+r.why_not}):null,
-        full?null:el("p",{text:"The reason: "+right.text}),
-        q.note?null:el("p",{text:q.law}));
-      var rest=el("div",{cls:"rest"},q.note?note(q):null,
-        q.open_note?el("p",{cls:"open",text:"The law here is not settled, so this is prudent advice and not a ruling. "+q.open_note}):null,
-        el("p",{cls:"verify",text:"AI-generated and not reviewed by a lawyer. Not legal advice. Verify against the sources "+(q.note?"linked above.":"cited:")}),q.note?null:cites(q),flagger(q));
-      stage.appendChild(el("div",{cls:"expl"},text,el("div",{cls:"onward"},next),rest));
+      [result,tell,
+       el("section",null,el("h2",{text:"Remember"}),el("p",{cls:"remember",text:q.takeaway})),
+       q.note?note(q):el("div",{cls:"note"},el("h2",{text:"The rule"}),verify("Check the sources cited:"),el("p",{text:q.law}),cites(q)),
+       q.open_note?el("section",{cls:"open"},el("h2",{text:"The law here is not settled"}),el("p",{text:"This is prudent advice and not a ruling. "+q.open_note})):null,
+       flagger(q),el("div",{cls:"onward"},next)].forEach(function(e){if(e)stage.appendChild(e);});
       keyHandler=function(e){if(e.key==="Enter"&&!e.target.closest("a,button,textarea")){e.preventDefault();step(i+1);}};
-      if(stacked())ask.scrollIntoView({block:"start"});
-      next.focus({preventScroll:true});
+      next.focus({preventScroll:true});result.scrollIntoView({block:"nearest"});
     }
   }
 }
@@ -228,47 +264,51 @@ function flagger(q){
 }
 
 /* ---------- end of a round ---------- */
+function missedItem(q){return el("li",{cls:"miss"},sign(false),el("div",null,el("p",{text:q.takeaway}),cites(q)));}
 function finish(results,title,topic){
   keyHandler=null;
   var full=results.filter(function(r){return r.full;}).length,calls=results.filter(function(r){return r.call;}).length,bad=results.filter(function(r){return !r.full;});
-  var s=statute(),nt=nextTopic(s),got=results.reduce(function(n,r){return n+r.pts;},0),all=pairsOf(s),k=streak();
+  var s=statute(),nt=nextTopic(s),half=calls-full,all=pairsOf(s);
   var ul=el("ul",{cls:"list"});
-  bad.forEach(function(r){ul.appendChild(el("li",null,el("p",{text:r.q.takeaway}),cites(r.q)));});
-  show(title,el("div",{cls:"narrow"},
-    el("h1",{cls:"big",text:"You scored "+got+" of "+results.length*2+"."}),
-    el("p",{text:full+" of "+results.length+" with the right call and the right reason. Your "+s.name+" score is now "+total(all)+" of "+all.length*2+", and your best streak is "+k.best+"."}),
-    el("p",{cls:"soft",text:calls===full?(bad.length?"The points to take away from the ones you missed:":"Nothing to revisit from this round."):"You made the right call on "+calls+". The points to take away from the ones you missed:"}),
-    bad.length?ul:null,
-    el("div",{cls:"bar"},
+  bad.forEach(function(r){ul.appendChild(missedItem(r.q));});
+  show(title,false,el("div",{cls:"narrow"},
+    el("h1",{text:full+" of "+results.length+" right."}),strip(results,-1,results.length),
+    el("p",{text:(half?"On "+(full?half+" more":half)+", you made the right call but picked the wrong reason. ":"")+"In "+s.name+" you now have "+all.filter(gotRight).length+" of "+all.length+" questions right."}),
+    saves?null:el("p",{cls:"soft",text:"This browser is not saving progress, so it will be lost when you close the page."}),
+    el("div",{cls:"go"},
       bad.length?el("button",{type:"button",cls:"btn main",text:"Play the missed ones again",on:function(){play(shuffle(bad.map(function(r){return r.q;})),title,topic);}}):null,
-      el("button",{type:"button",cls:bad.length?"btn":"btn main",text:"Next round: "+nt.title,on:function(){start(nt);}}),
+      nextButton("Next round",nt,!bad.length),
       el("button",{type:"button",cls:"link",text:"All topics",on:home})),
-    saves?null:el("p",{cls:"soft",text:"This browser is not saving progress, so it will be lost when you close the page."})));
+    bad.length?el("h2",{text:"What to remember from the ones you missed"}):null,bad.length?ul:null));
 }
 
 /* ---------- revision notes ---------- */
 function notes(){
   keyHandler=null;
-  var s=statute(),box=el("div",{cls:"narrow notes"},el("h1",{cls:"big",text:"Revision notes: "+s.name})),any=false;
-  var lines=[];
+  var s=statute(),played=pairsOf(s).filter(state),again=played.filter(missed),ul,lines=[];
+  var box=el("div",{cls:"narrow notes"},el("button",{type:"button",cls:"link back",text:"Back to topics",on:home}),el("h1",{text:"Revision notes: "+s.name}),chooser(notes));
+  if(!played.length){
+    box.appendChild(el("p",{cls:"soft",text:"Play a round and the point of each question is kept here."}));
+    return show("",false,box);
+  }
+  var out=[notice(),
+    el("div",{cls:"bar"},el("button",{type:"button",cls:"btn",text:"Print",on:function(){window.print();}}),
+      el("button",{type:"button",cls:"btn",text:"Copy as text",on:function(e){copy("One Fact Apart: "+s.name+"\nLaw as at "+s.asAt+"."+(s.pending?"\n"+s.pending:"")+"\n\nImportant notice. "+NOTICE+"\n"+lines.join("\n"),e.target);}})),
+    el("p",{cls:"soft",text:"One line for each question you have answered."})];
+  if(again.length){ul=el("ul",{cls:"list"});again.forEach(function(q){ul.appendChild(missedItem(q));});out.push(el("h2",{text:"To revisit"}),ul);}
   s.topics.forEach(function(t){
-    var qs=t.questions.filter(state);if(!qs.length)return;any=true;
-    box.appendChild(el("h2",{text:t.title}));lines.push("",t.title);
-    var ul=el("ul",{cls:"list"});
-    qs.forEach(function(q){ul.appendChild(el("li",null,el("p",{text:q.takeaway+(missed(q)?" (to revisit)":"")}),cites(q)));
-      lines.push("- "+q.takeaway+" ["+q.cites.map(function(c){return c.label;}).join("; ")+"]");});
-    box.appendChild(ul);
+    var qs=t.questions.filter(state),known=qs.filter(gotRight);if(!qs.length)return;
+    lines.push("",t.title);
+    qs.forEach(function(q){lines.push("- "+q.takeaway+" ["+q.cites.map(function(c){return c.label;}).join("; ")+"]");});
+    if(!known.length)return;
+    ul=el("ul",{cls:"list"});known.forEach(function(q){ul.appendChild(el("li",null,el("p",{text:q.takeaway}),cites(q)));});
+    out.push(el("h2",{text:t.title}),ul);
   });
-  if(any)box.insertBefore(el("div",{cls:"bar"},el("button",{type:"button",cls:"btn",text:"Print",on:function(){window.print();}}),
-    el("button",{type:"button",cls:"btn",text:"Copy as text",on:function(e){copy("One Fact Apart: "+s.name+"\nLaw as at "+s.asAt+"."+(s.pending?"\n"+s.pending:"")+"\n\nImportant notice. "+NOTICE+"\n"+lines.join("\n"),e.target);}})),box.children[1]);
-  box.insertBefore(el("p",{cls:"soft",text:any?"One line for each pair you have played.":"Play a round and the point of each pair is kept here."}),box.children[1]);
-  if(any)box.insertBefore(notice(),box.children[2]);
-  if(!any)box.appendChild(el("div",{cls:"bar"},el("button",{type:"button",cls:"btn main",text:"Choose a topic",on:home})));
-  show("",box);
+  out.forEach(function(e){box.appendChild(e);});show("",false,box);
 }
 
 document.getElementById("home").addEventListener("click",home);
-document.getElementById("notesLink").addEventListener("click",notes);
+notesLink.addEventListener("click",function(){if(leaving)home();else notes();});
 document.addEventListener("keydown",function(e){
   if(!keyHandler||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.repeat||/^(TEXTAREA|INPUT)$/.test(e.target.tagName))return;
   keyHandler(e);

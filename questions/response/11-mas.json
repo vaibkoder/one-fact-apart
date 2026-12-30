@@ -1,0 +1,55 @@
+{
+ "topic": "mas",
+ "title": "Telling MAS",
+ "blurb": "Which failures are reportable, and what MAS wants to hear and when.",
+ "questions": [
+  {
+   "from": "mastech-incident-01"
+  },
+  {
+   "from": "mastech-incident-02"
+  },
+  {
+   "from": "mastech-incident-03"
+  },
+  {
+   "from": "mastech-incident-04"
+  },
+  {
+   "from": "mastech-incident-05"
+  },
+  {
+   "from": "mastech-incident-06"
+  },
+  {
+   "from": "mastech-incident-07"
+  },
+  {
+   "from": "mastech-incident-08"
+  },
+  {
+   "from": "mastech-reporting-06"
+  },
+  {
+   "from": "mastech-reporting-07"
+  },
+  {
+   "from": "mastech-reporting-08"
+  },
+  {
+   "from": "mastech-reporting-09"
+  },
+  {
+   "from": "outsourcing-exit-03"
+  },
+  {
+   "from": "outsourcing-exit-07"
+  },
+  {
+   "from": "outsourcing-regimes-07"
+  },
+  {
+   "from": "masai-timing-06"
+  }
+ ]
+}

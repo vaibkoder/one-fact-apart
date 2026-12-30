@@ -1,0 +1,58 @@
+{
+ "topic": "controls",
+ "title": "MAS security controls",
+ "blurb": "The security basics and log-in rules that bind financial institutions.",
+ "questions": [
+  {
+   "from": "mastech-hygiene-01"
+  },
+  {
+   "from": "mastech-hygiene-02"
+  },
+  {
+   "from": "mastech-hygiene-03"
+  },
+  {
+   "from": "mastech-hygiene-04"
+  },
+  {
+   "from": "mastech-hygiene-05"
+  },
+  {
+   "from": "mastech-hygiene-06"
+  },
+  {
+   "from": "mastech-accounts-01"
+  },
+  {
+   "from": "mastech-accounts-02"
+  },
+  {
+   "from": "mastech-accounts-03"
+  },
+  {
+   "from": "mastech-accounts-04"
+  },
+  {
+   "from": "mastech-accounts-05"
+  },
+  {
+   "from": "mastech-accounts-06"
+  },
+  {
+   "from": "mastech-accounts-07"
+  },
+  {
+   "from": "mastech-guidelines-02"
+  },
+  {
+   "from": "mastech-guidelines-03"
+  },
+  {
+   "from": "mastech-guidelines-04"
+  },
+  {
+   "from": "mastech-guidelines-07"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "topic": "after",
+ "title": "Claims and recovery",
+ "blurb": "Claims by individuals, claims against vendors and attackers, and stolen information.",
+ "questions": [
+  {
+   "from": "pdpa-claims-01"
+  },
+  {
+   "from": "pdpa-claims-02"
+  },
+  {
+   "from": "pdpa-claims-04"
+  },
+  {
+   "from": "pdpa-claims-05"
+  },
+  {
+   "from": "pdpa-claims-06"
+  },
+  {
+   "from": "pdpa-claims-07"
+  },
+  {
+   "from": "pdpa-claims-08"
+  },
+  {
+   "id": "response-after-01",
+   "pre": "An IT vendor's careless set-up exposed an architects' firm's files in November 2020. The firm wants to sue the vendor for negligence. It is now December 2026. The firm first learned what had happened, and who was to blame, in",
+   "a": "June 2021",
+   "b": "June 2025",
+   "post": ", and could not have found out sooner.",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "A negligence claim may be brought within three years of learning the key facts, if that ends later than six years.",
+     "right": true
+    },
+    {
+     "text": "A negligence claim may be brought within five years of learning the key facts, if that ends later than six years.",
+     "right": false,
+     "why_not": "The further period is three years from knowledge, not five."
+    },
+    {
+     "text": "A negligence claim is lost once the claimant has known the facts for two years without writing to the vendor.",
+     "right": false,
+     "why_not": "There is no such rule. Time ends at the later of the six years and the three years from knowledge."
+    }
+   ],
+   "advice_a": "You are probably out of time. The six years ended in November 2026 and the three years in June 2024. Check for any agreement extending time.",
+   "advice_b": "You may still have until June 2028. Do not wait: send a claim letter, and collect proof of when you learned the facts.",
+   "law": "Limitation Act s 24A(3) allows a negligence or breach of duty claim until the later of six years from when the claim arose, and three years from first having the knowledge needed to sue. Under s 24A(6), knowledge includes what one might reasonably have been expected to acquire.",
+   "takeaway": "Write down the day you learned what the vendor did wrong.",
+   "note": "The date you found out decides this. An ordinary claim must be brought within six years ({1}), and if the harm was done in November 2020, that time has just passed. For negligence you may have longer: three years from when you first had the knowledge you needed to sue ({2}). If you learned the facts in June 2021, that ended in June 2024, so it does not help. If you learned them in June 2025, you may have until June 2028. The vendor will argue that you should have found out earlier ({3}), so keep your proof.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "Limitation Act 1959 s 6(1)(a)",
+     "url": "https://sso.agc.gov.sg/Act/LA1959?ProvIds=pr6-#pr6-",
+     "kind": "act"
+    },
+    {
+     "label": "Limitation Act 1959 s 24A(3)",
+     "url": "https://sso.agc.gov.sg/Act/LA1959?ProvIds=pr24A-#pr24A-",
+     "kind": "act"
+    },
+    {
+     "label": "Limitation Act 1959 s 24A(6)",
+     "url": "https://sso.agc.gov.sg/Act/LA1959?ProvIds=pr24A-#pr24A-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J122",
+    "J123",
+    "J124"
+   ],
+   "support": [
+    {
+     "quote": "the following actions shall not be brought after the expiration of 6 years from the date on which the cause of action accrued",
+     "from": "sso_la1959_extracts.txt"
+    },
+    {
+     "quote": "3 years from the earliest date on which the claimant or any person in whom the cause of action was vested before him first had both the knowledge required",
+     "from": "sso_la1959_extracts.txt"
+    },
+    {
+     "quote": "knowledge which he might reasonably have been expected to acquire",
+     "from": "sso_la1959_extracts.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-after-02",
+   "pre": "Three months after a break-in, a publisher's systems are running again and its board wants to close the incident. The investigators' final report",
+   "a": "shows how the attackers got in, and that the gap is closed",
+   "b": "could not establish how the attackers got in",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Until the cause is known, the publisher cannot show that the same attack would fail today.",
+     "right": true
+    },
+    {
+     "text": "Until the cause is known, the law forbids the publisher to use the systems that were attacked.",
+     "right": false,
+     "why_not": "No law says that. The concern is that the same gap may still be open."
+    },
+    {
+     "text": "Until the cause is known, the law treats the breach as continuing, so it can never be closed.",
+     "right": false,
+     "why_not": "No rule says that. An incident can be closed once the likely ways in are shut and watched."
+    }
+   ],
+   "advice_a": "Close it once the changes have been tested. Set a date for an audit, and update the breach plan with what you learned.",
+   "advice_b": "Keep it open. Treat the gap as still there, get a second independent review, and add monitoring until the likely ways in are closed.",
+   "law": "PDPA s 24 is a continuing duty. The PDPC's guide suggests a root cause analysis, a prevention plan and audits after a breach. The Counter Ransomware Initiative's guidance says that organisations should seek to validate independently how a compromise happened and fix any flaws. Both are guidance.",
+   "takeaway": "If the cause is unknown, close the likely ways in before you close the incident.",
+   "note": "Don't close it if nobody knows how the attackers got in. They may still have a way back, and your duty to protect the data continues ({1}). International ransomware guidance says that you should seek independent validation of how a compromise happened, and fix any flaws ({2|guidance para 23}). If a second review can't find the cause either, list the likely ways in, close each of them and watch the systems closely. If the report does show the cause, test the repair and then close the incident. The PDPC's guide suggests a prevention plan and audits after that ({3|PDPC breach guide, Evaluate}).",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 24",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr24-#pr24-",
+     "kind": "act"
+    },
+    {
+     "label": "Counter Ransomware Initiative guidance para 23",
+     "url": "https://isomer-user-content.by.gov.sg/36/88408d23-36f6-4143-bccf-e3dca1602d30/annex_cri-guidance-for-organisations-facing-ransomware-incidents.pdf#page=6",
+     "kind": "guidelines"
+    },
+    {
+     "label": "PDPC Guide on Managing and Notifying Data Breaches, Evaluate section",
+     "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf#page=19",
+     "kind": "guidelines"
+    }
+   ],
+   "records": [
+    "J001",
+    "J093",
+    "J035"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "should seek to independently validate how the compromise happened and remediate any flaws",
+     "from": "cri_ransomware_guidance_2024.txt"
+    },
+    {
+     "quote": "A review including a root cause analysis of the data breach",
+     "from": "pdpc_breach_guide_2021.txt"
+    }
+   ]
+  },
+  {
+   "id": "response-after-03",
+   "pre": "The PDPC has concluded its investigation into a florist's data breach and has set no special period for keeping records. No claim is in sight. The florist wants to destroy the whole file, including a copy of 3,000 customers' stolen records. The investigation ended",
+   "a": "eight months ago",
+   "b": "two years ago",
+   "post": ".",
+   "changes": true,
+   "reasons": [
+    {
+     "text": "Records of a PDPC investigation must be kept for a year after it ends, and personal data only while needed.",
+     "right": true
+    },
+    {
+     "text": "Records of a PDPC investigation must be kept for eighteen months, so that the PDPC has time to reopen it.",
+     "right": false,
+     "why_not": "The Act says one year, or longer if the PDPC says so in writing."
+    },
+    {
+     "text": "Records of a PDPC investigation belong to the PDPC for the first year, and pass to the organisation after that.",
+     "right": false,
+     "why_not": "The organisation holds its own records throughout. The Act tells it how long to keep them."
+    }
+   ],
+   "advice_a": "Not yet. Keep the file for the full year, lock it away with very few people allowed to open it, and set a date for review.",
+   "advice_b": "You may destroy it. Delete the customers' records first, and consider keeping a short report without personal data.",
+   "law": "PDPA s 50(4) requires an organisation to retain records relating to an investigation for one year after it concludes, or longer if the PDPC says so in writing. Under s 25 personal data must not be kept once its purpose is over and there is no legal or business need.",
+   "takeaway": "Keep the investigation file for a year, then let the personal data go.",
+   "note": "Wait until the year is up. You must keep records relating to a PDPC investigation for one year after it ends, or longer if the PDPC tells you so in writing ({1}). Eight months is too soon, so lock the file away and limit who can open it. After two years that duty is over, but you must stop keeping personal data once there is no legal or business reason for it ({2}). So delete the copy of 3,000 customers' stolen records, which is a risk to them and to you. A short report without names is worth keeping.",
+   "position": "settled",
+   "open_note": null,
+   "cites": [
+    {
+     "label": "PDPA s 50(4)",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr50-#pr50-",
+     "kind": "act"
+    },
+    {
+     "label": "PDPA s 25",
+     "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr25-#pr25-",
+     "kind": "act"
+    }
+   ],
+   "records": [
+    "J127",
+    "J002"
+   ],
+   "support": [
+    {
+     "quote": "An organisation must retain records relating to an investigation under this section for one year after the conclusion of the investigation or any longer period specified in writing by the Commission",
+     "from": "pdpa_2012.txt"
+    },
+    {
+     "quote": "retention is no longer necessary for legal or business purposes",
+     "from": "pdpa_2012.txt"
+    }
+   ]
+  },
+  {
+   "from": "pdpa-claims-09"
+  },
+  {
+   "from": "cyber-reach-01"
+  },
+  {
+   "from": "cyber-reach-02"
+  },
+  {
+   "from": "cyber-reach-03"
+  },
+  {
+   "from": "cyber-reach-04"
+  },
+  {
+   "from": "cyber-reach-06"
+  },
+  {
+   "from": "cyber-reach-07"
+  },
+  {
+   "from": "cyber-reach-08"
+  },
+  {
+   "from": "cyber-authority-06"
+  },
+  {
+   "from": "scams-recovery-06"
+  },
+  {
+   "from": "scams-recovery-07"
+  },
+  {
+   "from": "confidence-quality-05"
+  },
+  {
+   "from": "confidence-takers-03"
+  },
+  {
+   "from": "confidence-takers-01"
+  },
+  {
+   "from": "confidence-takers-02"
+  },
+  {
+   "from": "confidence-takers-07"
+  },
+  {
+   "from": "confidence-remedies-02"
+  },
+  {
+   "from": "confidence-remedies-03"
+  },
+  {
+   "from": "confidence-leavers-03"
+  }
+ ]
+}
